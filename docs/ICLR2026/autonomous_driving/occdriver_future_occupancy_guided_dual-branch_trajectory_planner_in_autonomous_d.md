@@ -13,8 +13,12 @@ tags:
   - "应急规划(contingency planning)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccDriver: Future Occupancy Guided Dual-branch Trajectory Planner in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/](https://papernotes.org/ICLR2026/autonomous_driving/occdriver_future_occupancy_guided_dual-branch_trajectory_planner_in_autonomous_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=abJCjkIwi5](https://openreview.net/forum?id=abJCjkIwi5)  
 **代码**: 待确认  

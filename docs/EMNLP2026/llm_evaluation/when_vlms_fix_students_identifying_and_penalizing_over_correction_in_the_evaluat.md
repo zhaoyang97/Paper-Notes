@@ -14,8 +14,12 @@ tags:
   - "PINK评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When VLMs 'Fix' Students: Identifying and Penalizing Over-Correction in the Evaluation of Multi-line Handwritten Math OCR
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/](https://papernotes.org/EMNLP2026/llm_evaluation/when_vlms_fix_students_identifying_and_penalizing_over_correction_in_the_evaluat/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.476/)  
 **代码**: [https://github.com/9115jin/PINK](https://github.com/9115jin/PINK)  

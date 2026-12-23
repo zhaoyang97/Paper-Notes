@@ -13,8 +13,12 @@ tags:
   - "信息处理率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUMINA: Detecting Hallucinations in RAG System with Context-Knowledge Signals
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals/](https://papernotes.org/ICLR2026/hallucination/lumina_detecting_hallucinations_in_rag_system_with_context-knowledge_signals/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21875](https://arxiv.org/abs/2509.21875)  
 **代码**: [有](https://github.com/deeplearning-wisc/LUMINA)  

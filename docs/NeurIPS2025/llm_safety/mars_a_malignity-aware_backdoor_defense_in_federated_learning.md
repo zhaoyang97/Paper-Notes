@@ -13,8 +13,12 @@ tags:
   - "聚类检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: A Malignity-Aware Backdoor Defense in Federated Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/](https://papernotes.org/NeurIPS2025/llm_safety/mars_a_malignity-aware_backdoor_defense_in_federated_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20383](https://arxiv.org/abs/2509.20383)  
 **代码**: [GitHub](https://github.com/yunming181920/MARS)  

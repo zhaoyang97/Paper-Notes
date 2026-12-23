@@ -13,8 +13,12 @@ tags:
   - "通信效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/](https://papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22265](https://arxiv.org/abs/2511.22265)  
 **代码**: [GitHub](https://github.com/AIResearch-Group/FedRE)  

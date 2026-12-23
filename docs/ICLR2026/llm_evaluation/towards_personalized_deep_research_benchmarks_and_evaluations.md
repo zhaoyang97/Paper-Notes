@@ -13,8 +13,12 @@ tags:
   - "用户画像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Personalized Deep Research: Benchmarks and Evaluations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/](https://papernotes.org/ICLR2026/llm_evaluation/towards_personalized_deep_research_benchmarks_and_evaluations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=51LIRzF53v](https://openreview.net/forum?id=51LIRzF53v)  
 **代码**: https://github.com/OPPO-PersonalAI/PersonalizedDeepResearchBench (有)  

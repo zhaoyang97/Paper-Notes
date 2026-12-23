@@ -14,8 +14,12 @@ tags:
   - "normative Z-score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoV3D: Grounding Cognitive Prognosis Reasoning in Longitudinal 3D Brain MRI via Regional Volume Assessments
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/](https://papernotes.org/CVPR2025/medical_imaging/paper_title_lov3d_grounding_cognitive_prognosis_reasoning_in_longitudinal_3d_bra/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12071](https://arxiv.org/abs/2603.12071)  
 **代码**: [GitHub](https://github.com/Anonymous-TEVC/LoV-3D)  

@@ -13,8 +13,12 @@ tags:
   - "异质图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deciphering Genotype-Phenotype Mechanisms from High-Content Profiling via Knowledge-Guided Multi-modal Graph Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/](https://papernotes.org/CVPR2026/computational_biology/deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Deciphering_Genotype-Phenotype_Mechanisms_from_High-Content_Profiling_via_Knowledge-Guided_Multi-modal_Graph_CVPR_2026_paper.html)  
 **代码**: 论文未公开  

@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/interlv_search_benchmarking_interleaved_multimodal_agentic_search/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07510](https://arxiv.org/abs/2605.07510)  
 **OpenReview**: [https://openreview.net/forum?id=f8reCCiMzH](https://openreview.net/forum?id=f8reCCiMzH)  

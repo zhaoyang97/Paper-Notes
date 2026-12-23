@@ -13,8 +13,12 @@ tags:
   - "证据定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciMDR: Advancing Scientific Multimodal Document Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/](https://papernotes.org/ACL2026/vlm_reasoning/scimdr_advancing_scientific_multimodal_document_reasoning/)  
 **会议**: ACL2026  
 **arXiv**: [2603.12249](https://arxiv.org/abs/2603.12249)  
 **代码**: 未找到公开代码链接  

@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/data_mixing_agent_learning_to_re-weight_domains_for_continual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Mixing Agent: Learning to Re-weight Domains for Continual Pre-training
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/data_mixing_agent_learning_to_re-weight_domains_for_continual_pre-training/](https://papernotes.org/ACL2026/llm_pretraining/data_mixing_agent_learning_to_re-weight_domains_for_continual_pre-training/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.15640](https://arxiv.org/abs/2507.15640)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "频率感知学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/eigengs_representation_from_eigenspace_to_gaussian_image_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EigenGS: Representation from Eigenspace to Gaussian Image Space
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/eigengs_representation_from_eigenspace_to_gaussian_image_space/](https://papernotes.org/CVPR2025/image_restoration/eigengs_representation_from_eigenspace_to_gaussian_image_space/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07446](https://arxiv.org/abs/2503.07446)  
 **代码**: 无  

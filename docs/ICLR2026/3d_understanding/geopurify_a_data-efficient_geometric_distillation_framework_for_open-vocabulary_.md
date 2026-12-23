@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoPurify: A Data-Efficient Geometric Distillation Framework for Open-Vocabulary 3D Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/](https://papernotes.org/ICLR2026/3d_understanding/geopurify_a_data-efficient_geometric_distillation_framework_for_open-vocabulary_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02186](https://arxiv.org/abs/2510.02186)  
 **代码**: [有](https://github.com/tj12323/GeoPurify)  

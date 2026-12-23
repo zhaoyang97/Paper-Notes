@@ -13,8 +13,12 @@ tags:
   - "接触约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TROPHIES: Temporal Reconstruction of Places, Humans, and Cameras from Multi-view Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/](https://papernotes.org/CVPR2026/3d_reconstruction/trophies_temporal_reconstruction_of_places_humans_and_cameras_from_multi-view_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TROPHIES_Temporal_Reconstruction_of_Places_Humans_and_Cameras_from_Multi-view_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

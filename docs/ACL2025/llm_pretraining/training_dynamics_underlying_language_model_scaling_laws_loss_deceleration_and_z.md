@@ -13,8 +13,12 @@ tags:
   - "破缺幂律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Dynamics Underlying Language Model Scaling Laws: Loss Deceleration and Zero-Sum Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/](https://papernotes.org/ACL2025/llm_pretraining/training_dynamics_underlying_language_model_scaling_laws_loss_deceleration_and_z/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05447](https://arxiv.org/abs/2506.05447)  
 **代码**: [https://github.com/mirandrom/zsl](https://github.com/mirandrom/zsl)  

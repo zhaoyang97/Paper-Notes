@@ -12,8 +12,12 @@ tags:
   - "语义表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/can_uniform_meaning_representation_help_gpt-4_translate_from_indigenous_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Uniform Meaning Representation Help GPT-4 Translate from Indigenous Languages?
 
+**网页版**: [https://papernotes.org/ACL2025/others/can_uniform_meaning_representation_help_gpt-4_translate_from_indigenous_language/](https://papernotes.org/ACL2025/others/can_uniform_meaning_representation_help_gpt-4_translate_from_indigenous_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.08900](https://arxiv.org/abs/2502.08900)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Single-Object Tracking in Point Clouds with High Temporal Variation
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.02049](https://arxiv.org/abs/2408.02049)  
 **代码**: 无公开代码  

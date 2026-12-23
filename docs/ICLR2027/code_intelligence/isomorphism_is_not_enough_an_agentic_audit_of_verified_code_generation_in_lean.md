@@ -13,8 +13,12 @@ tags:
   - "同构评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation in Lean
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/](https://papernotes.org/ICLR2027/code_intelligence/isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.23772](https://arxiv.org/abs/2605.23772)  
 **OpenReview**: [https://openreview.net/forum?id=vpeBqISgks](https://openreview.net/forum?id=vpeBqISgks)  

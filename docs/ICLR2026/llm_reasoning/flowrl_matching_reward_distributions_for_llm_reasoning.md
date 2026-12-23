@@ -14,8 +14,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowRL: Matching Reward Distributions for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lObnTKbm9U](https://openreview.net/forum?id=lObnTKbm9U)  
 **代码**: [https://github.com/Xuekai-Zhu/FlowRL](https://github.com/Xuekai-Zhu/FlowRL)  

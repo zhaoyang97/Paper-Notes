@@ -13,8 +13,12 @@ tags:
   - "缓存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Optimal Algorithms Still Optimal? Rethinking Sorting in LLM-Based Pairwise Ranking with Batching and Caching
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/](https://papernotes.org/ACL2025/llm_nlp/are_optimal_algorithms_still_optimal_rethinking_sorting_in_llm-based_pairwise_ra/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24643](https://arxiv.org/abs/2505.24643)  
 **领域**: LLM / 信息检索  

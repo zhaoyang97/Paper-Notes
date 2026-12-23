@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Any Endoscopy: Towards Self-Supervised Generalizable Depth Estimation in Monocular Endoscopy
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/](https://papernotes.org/CVPR2026/medical_imaging/depth_any_endoscopy_towards_self-supervised_generalizable_depth_estimation_in_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Depth_Any_Endoscopy_Towards_Self-Supervised_Generalizable_Depth_Estimation_in_Monocular_CVPR_2026_paper.html)  
 **代码**: https://github.com/ShuweiShao/DAE  

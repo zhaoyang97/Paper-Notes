@@ -13,8 +13,12 @@ tags:
   - "Rule Compliance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideBench: Benchmarking Domain-Oriented Guideline Following for LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/](https://papernotes.org/ACL2025/llm_agent/guidebench_guideline_following/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11368](https://arxiv.org/abs/2505.11368)  
 **代码**: [https://github.com/Dlxxx/GuideBench](https://github.com/Dlxxx/GuideBench)  

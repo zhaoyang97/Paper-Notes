@@ -14,8 +14,12 @@ tags:
   - "难题学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Reinforcement Learning Can't: Interleaved Online Fine-Tuning for Hardest Questions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/](https://papernotes.org/ICLR2026/llm_reasoning/learning_what_reinforcement_learning_cant_interleaved_online_fine-tuning_for_har/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LzCBLrNoyM](https://openreview.net/forum?id=LzCBLrNoyM)  
 **代码**: 已开源（论文 abstract 提供链接）  

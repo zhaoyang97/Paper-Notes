@@ -13,8 +13,12 @@ tags:
   - "controllable generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdiText: Controllable Coarse-to-Fine Text Editing with Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/](https://papernotes.org/ACL2025/llm_nlp/editext_diffusion_text_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19765](https://arxiv.org/abs/2502.19765)  
 **代码**: -  

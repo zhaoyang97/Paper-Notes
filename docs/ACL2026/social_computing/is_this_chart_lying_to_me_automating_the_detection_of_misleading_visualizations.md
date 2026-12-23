@@ -13,8 +13,12 @@ tags:
   - "多标签分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is this chart lying to me? Automating the detection of misleading visualizations
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/](https://papernotes.org/ACL2026/social_computing/is_this_chart_lying_to_me_automating_the_detection_of_misleading_visualizations/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.21675](https://arxiv.org/abs/2508.21675)  
 **代码**: [GitHub](https://github.com/UKPLab/acl2026-misviz)  

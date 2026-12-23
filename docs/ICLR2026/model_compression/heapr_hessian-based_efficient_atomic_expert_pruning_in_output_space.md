@@ -13,8 +13,12 @@ tags:
   - "原子专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEAPr: Hessian-based Efficient Atomic Expert Pruning in Output Space
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/](https://papernotes.org/ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JAbMgS7gl6](https://openreview.net/forum?id=JAbMgS7gl6)  
 **代码**: [https://github.com/LLIKKE/HEAPr](https://github.com/LLIKKE/HEAPr)  

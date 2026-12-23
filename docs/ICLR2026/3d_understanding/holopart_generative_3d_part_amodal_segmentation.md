@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloPart: Generative 3D Part Amodal Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/](https://papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2VsBJwefDC](https://openreview.net/forum?id=2VsBJwefDC)  
 **代码**: 待确认  

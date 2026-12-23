@@ -14,8 +14,12 @@ tags:
   - "Youden指数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Verification via Optimal Transport: Coverage, ROC, & Sub-Optimality
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/](https://papernotes.org/ICLR2026/learning_theory/test-time_verification_via_optimal_transport_coverage_roc_sub-optimality/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BBDhQJh6GB](https://openreview.net/forum?id=BBDhQJh6GB)  
 **代码**: https://github.com/marcellobullo/ot-resampling  

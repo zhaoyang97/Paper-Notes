@@ -13,8 +13,12 @@ tags:
   - "标注策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Selection to Generation: A Survey of LLM-based Active Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/](https://papernotes.org/ACL2025/llm_nlp/from_selection_to_generation_a_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11767](https://arxiv.org/abs/2502.11767)  
 **代码**: 无  

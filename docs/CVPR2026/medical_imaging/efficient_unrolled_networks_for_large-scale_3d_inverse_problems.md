@@ -13,8 +13,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Unrolled Networks for Large-Scale 3D Inverse Problems
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/](https://papernotes.org/CVPR2026/medical_imaging/efficient_unrolled_networks_for_large-scale_3d_inverse_problems/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vo_Efficient_Unrolled_Networks_for_Large-Scale_3D_Inverse_Problems_CVPR_2026_paper.html)  
 **代码**: https://github.com/romainvo/efficientunrolling  

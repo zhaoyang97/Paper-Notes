@@ -13,8 +13,12 @@ tags:
   - "MC-Dropout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Cast: A Surprisingly Simple and Efficient Frontier Probabilistic AI Weather Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/](https://papernotes.org/ICML2026/time_series/u-cast_a_surprisingly_simple_and_efficient_frontier_probabilistic_ai_weather_for/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.09041](https://arxiv.org/abs/2604.09041)  
 **代码**: 待确认  

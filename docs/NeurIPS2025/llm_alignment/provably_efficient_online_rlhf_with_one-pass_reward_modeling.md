@@ -13,8 +13,12 @@ tags:
   - "computational efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Efficient Online RLHF with One-Pass Reward Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/](https://papernotes.org/NeurIPS2025/llm_alignment/provably_efficient_online_rlhf_with_one-pass_reward_modeling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07193](https://arxiv.org/abs/2502.07193)  
 **代码**: [github.com/ZinYY/Online_RLHF](https://github.com/ZinYY/Online_RLHF)  

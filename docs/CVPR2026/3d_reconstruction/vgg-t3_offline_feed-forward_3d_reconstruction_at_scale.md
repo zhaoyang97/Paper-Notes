@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGG-T3: Offline Feed-Forward 3D Reconstruction at Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/](https://papernotes.org/CVPR2026/3d_reconstruction/vgg-t3_offline_feed-forward_3d_reconstruction_at_scale/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23361](https://arxiv.org/abs/2602.23361)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamSwapV: Mask-guided Subject Swapping for Any Customized Video Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/](https://papernotes.org/ICLR2026/video_generation/dreamswapv_mask-guided_subject_swapping_for_any_customized_video_editing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xH0pSRWbFi](https://openreview.net/forum?id=xH0pSRWbFi)  
 **代码**: 待确认  

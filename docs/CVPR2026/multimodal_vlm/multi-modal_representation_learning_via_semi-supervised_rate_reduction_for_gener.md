@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19910](https://arxiv.org/abs/2602.19910)  
 **代码**: 待确认  

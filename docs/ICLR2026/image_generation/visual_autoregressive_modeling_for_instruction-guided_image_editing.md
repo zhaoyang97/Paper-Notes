@@ -13,8 +13,12 @@ tags:
   - "尺度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/visual_autoregressive_modeling_for_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Autoregressive Modeling for Instruction-Guided Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/visual_autoregressive_modeling_for_instruction-guided_image_editing/](https://papernotes.org/ICLR2026/image_generation/visual_autoregressive_modeling_for_instruction-guided_image_editing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.15772](https://arxiv.org/abs/2508.15772)  
 **代码**: [GitHub](https://github.com/HiDream-ai/VAREdit)  

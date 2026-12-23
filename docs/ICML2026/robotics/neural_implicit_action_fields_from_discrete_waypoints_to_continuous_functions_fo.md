@@ -13,8 +13,12 @@ tags:
   - "动作分块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Implicit Action Fields: From Discrete Waypoints to Continuous Functions for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/](https://papernotes.org/ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.01766](https://arxiv.org/abs/2603.01766)  
 **代码**: 待确认  

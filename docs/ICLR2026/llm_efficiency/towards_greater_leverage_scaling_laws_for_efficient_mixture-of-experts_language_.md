@@ -13,8 +13,12 @@ tags:
   - "专家粒度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/towards_greater_leverage_scaling_laws_for_efficient_mixture-of-experts_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Greater Leverage: Scaling Laws for Efficient Mixture-of-Experts Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/towards_greater_leverage_scaling_laws_for_efficient_mixture-of-experts_language_/](https://papernotes.org/ICLR2026/llm_efficiency/towards_greater_leverage_scaling_laws_for_efficient_mixture-of-experts_language_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7r2lkhDGUj](https://openreview.net/forum?id=7r2lkhDGUj)  
 **领域**: LLM效率  

@@ -14,8 +14,12 @@ tags:
   - "Pearl 因果阶梯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiverse Mechanica: A Testbed for Learning Game Mechanics via Counterfactual Worlds
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/](https://papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5Q8r8ZubAH](https://openreview.net/forum?id=5Q8r8ZubAH)  
 **代码**: [https://github.com/ricardocannizzaro/multiverse-mechanica](https://github.com/ricardocannizzaro/multiverse-mechanica)  

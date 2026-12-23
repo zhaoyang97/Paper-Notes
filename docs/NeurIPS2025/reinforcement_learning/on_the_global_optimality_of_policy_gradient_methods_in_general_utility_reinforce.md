@@ -13,8 +13,12 @@ tags:
   - "最大似然估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Global Optimality of Policy Gradient Methods in General Utility Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/](https://papernotes.org/NeurIPS2025/reinforcement_learning/on_the_global_optimality_of_policy_gradient_methods_in_general_utility_reinforce/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.04108](https://arxiv.org/abs/2410.04108)  
 **代码**: 无  

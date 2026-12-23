@@ -13,8 +13,12 @@ tags:
   - "Pooling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BugSweeper: Function-Level Detection of Smart Contract Vulnerabilities Using Graph Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/](https://papernotes.org/AAAI2026/graph_learning/bugsweeper_function-level_detection_of_smart_contract_vulnerabilities_using_grap/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.09385](https://arxiv.org/abs/2512.09385)  
 **代码**: 待确认  

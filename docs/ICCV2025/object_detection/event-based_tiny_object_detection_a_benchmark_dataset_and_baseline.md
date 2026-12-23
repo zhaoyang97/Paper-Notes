@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-based Tiny Object Detection: A Benchmark Dataset and Baseline
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/](https://papernotes.org/ICCV2025/object_detection/event-based_tiny_object_detection_a_benchmark_dataset_and_baseline/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23575](https://arxiv.org/abs/2506.23575)  
 **代码**: [https://github.com/ChenYichen9527/Ev-UAV](https://github.com/ChenYichen9527/Ev-UAV)  

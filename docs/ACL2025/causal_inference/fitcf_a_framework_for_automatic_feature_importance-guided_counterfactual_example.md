@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FitCF: A Framework for Automatic Feature Importance-guided Counterfactual Example Generation
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/](https://papernotes.org/ACL2025/causal_inference/fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.00777](https://arxiv.org/abs/2501.00777)  
 **代码**: [https://github.com/qiaw99/FitCF](https://github.com/qiaw99/FitCF)  

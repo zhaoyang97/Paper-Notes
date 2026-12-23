@@ -13,8 +13,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrospective In-Context Learning for Temporal Credit Assignment with Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/](https://papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.17497](https://arxiv.org/abs/2602.17497)  
 **代码**: 无  

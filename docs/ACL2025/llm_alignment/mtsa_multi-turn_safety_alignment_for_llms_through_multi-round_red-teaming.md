@@ -15,8 +15,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTSA: Multi-Turn Safety Alignment for LLMs through Multi-Round Red-Teaming
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/](https://papernotes.org/ACL2025/llm_alignment/mtsa_multi-turn_safety_alignment_for_llms_through_multi-round_red-teaming/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.17147](https://arxiv.org/abs/2505.17147)  
 **代码**: [GitHub](https://github.com/yuki-younai/MTSA)  

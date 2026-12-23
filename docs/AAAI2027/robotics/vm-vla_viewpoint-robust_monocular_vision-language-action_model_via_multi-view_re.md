@@ -12,8 +12,12 @@ tags:
   - "视觉-语言-动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/](https://papernotes.org/AAAI2027/robotics/vm-vla_viewpoint-robust_monocular_vision-language-action_model_via_multi-view_re/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10381](https://arxiv.org/abs/2612.10381)  
 **论文**: [项目页](https://vmvla.github.io)  

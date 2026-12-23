@@ -13,8 +13,12 @@ tags:
   - "语言模型认知对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Grow Less Humanlike beyond Phase Transition
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/](https://papernotes.org/ACL2025/llm_nlp/language_models_grow_less_humanlike_beyond_phase_transition/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18802](https://arxiv.org/abs/2502.18802)  
 **代码**: 无  

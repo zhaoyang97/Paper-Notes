@@ -14,8 +14,12 @@ tags:
   - "加权 SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bird's-eye-view Informed Reasoning Driver (BIRDriver)
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/](https://papernotes.org/ICLR2026/autonomous_driving/birds-eye-view_informed_reasoning_driver/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TuU95FWkyH](https://openreview.net/forum?id=TuU95FWkyH)  
 **代码**: 待确认  

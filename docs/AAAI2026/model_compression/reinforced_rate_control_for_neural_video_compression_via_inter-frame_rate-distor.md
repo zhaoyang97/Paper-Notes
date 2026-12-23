@@ -14,8 +14,12 @@ tags:
   - "率失真优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Rate Control for Neural Video Compression via Inter-Frame Rate-Distortion Awareness
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/](https://papernotes.org/AAAI2026/model_compression/reinforced_rate_control_for_neural_video_compression_via_inter-frame_rate-distor/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.19293](https://arxiv.org/abs/2601.19293)  
 **作者**: Wuyang Cong, Junqi Shi, Lizhong Wang, Weijing Shi, Ming Lu, Hao Chen, Zhan Ma (南京大学)  

@@ -13,8 +13,12 @@ tags:
   - "Rich-Text"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Parts for Expressive Object Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/](https://papernotes.org/CVPR2025/image_generation/composing_parts_for_expressive_object_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.10197](https://arxiv.org/abs/2406.10197)  
 **代码**: 无（使用标准 SD 1.5/2.1/XL，无需额外代码）  

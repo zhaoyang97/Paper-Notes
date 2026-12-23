@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/](https://papernotes.org/CVPR2026/multimodal_vlm/eaglenet_energy-aware_fine-grained_relationship_learning_network_for_text-video_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25267](https://arxiv.org/abs/2603.25267)  
 **代码**: [https://github.com/draym28/EagleNet](https://github.com/draym28/EagleNet)  

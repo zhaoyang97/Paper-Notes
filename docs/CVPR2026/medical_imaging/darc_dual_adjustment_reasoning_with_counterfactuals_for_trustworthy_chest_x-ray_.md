@@ -13,8 +13,12 @@ tags:
   - "多标签分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARC: Dual Adjustment Reasoning with Counterfactuals for Trustworthy Chest X-ray Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/](https://papernotes.org/CVPR2026/medical_imaging/darc_dual_adjustment_reasoning_with_counterfactuals_for_trustworthy_chest_x-ray_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_DARC_Dual_Adjustment_Reasoning_with_Counterfactuals_for_Trustworthy_Chest_X-ray_CVPR_2026_paper.html)  
 **代码**: 待确认  

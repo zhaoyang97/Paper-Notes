@@ -13,8 +13,12 @@ tags:
   - "开放式环境合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI GAMESTORE: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.17594](https://arxiv.org/abs/2602.17594)  
 **OpenReview**: [https://openreview.net/forum?id=zFv5xwDcsy](https://openreview.net/forum?id=zFv5xwDcsy)  

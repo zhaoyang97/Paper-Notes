@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group-in-Group Policy Optimization for LLM Agent Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/](https://papernotes.org/NeurIPS2025/llm_agent/groupingroup_policy_optimization_for_llm_agent_training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10978](https://arxiv.org/abs/2505.10978)  
 **代码**: [https://github.com/langfengQ/verl-agent](https://github.com/langfengQ/verl-agent)  

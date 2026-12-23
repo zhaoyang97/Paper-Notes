@@ -14,8 +14,12 @@ tags:
   - "噪声鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry of Uncertainty: Learning Metric Spaces for Multimodal State Estimation in RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/](https://papernotes.org/ICLR2026/reinforcement_learning/geometry_of_uncertainty_learning_metric_spaces_for_multimodal_state_estimation_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rw0vvcHZPe](https://openreview.net/forum?id=rw0vvcHZPe)  
 **代码**: [https://github.com/reichlin/MetricMultiModal](https://github.com/reichlin/MetricMultiModal)  

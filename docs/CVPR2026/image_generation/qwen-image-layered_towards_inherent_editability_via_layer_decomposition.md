@@ -13,8 +13,12 @@ tags:
   - "MMDiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Qwen-Image-Layered: Towards Inherent Editability via Layer Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/](https://papernotes.org/CVPR2026/image_generation/qwen-image-layered_towards_inherent_editability_via_layer_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Qwen-Image-Layered_Towards_Inherent_Editability_via_Layer_Decomposition_CVPR_2026_paper.html)  
 **代码**: https://github.com/QwenLM/Qwen-Image-Layered  

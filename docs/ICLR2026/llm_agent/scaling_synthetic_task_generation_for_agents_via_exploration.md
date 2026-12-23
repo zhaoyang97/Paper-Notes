@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Synthetic Task Generation for Agents via Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/](https://papernotes.org/ICLR2026/llm_agent/scaling_synthetic_task_generation_for_agents_via_exploration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ng4KgSRAW8](https://openreview.net/forum?id=ng4KgSRAW8)  
 **代码**: 无公开代码  

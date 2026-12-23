@@ -13,8 +13,12 @@ tags:
   - "全流程诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGENTSAFE: Benchmarking the Safety of Embodied Agents on Hazardous Instructions
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/](https://papernotes.org/CVPR2026/robotics/agentsafe_benchmarking_the_safety_of_embodied_agents_on_hazardous_instructions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ying_AGENTSAFE_Benchmarking_the_Safety_of_Embodied_Agents_on_Hazardous_Instructions_CVPR_2026_paper.html)  
 **代码**: 论文称 SAFE-THOR 为开源 sandbox，但正文未给出仓库链接（待确认）  

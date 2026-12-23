@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose-Free Omnidirectional Gaussian Splatting for 360-Degree Videos with Consistent Depth Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/](https://papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Pose-Free_Omnidirectional_Gaussian_Splatting_for_360-Degree_Videos_with_Consistent_Depth_CVPR_2026_paper.html)  
 **代码**: https://github.com/zcq15/PFGS360  

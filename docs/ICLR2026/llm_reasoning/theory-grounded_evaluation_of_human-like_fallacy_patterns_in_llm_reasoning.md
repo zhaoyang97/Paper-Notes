@@ -13,8 +13,12 @@ tags:
   - "顺序效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory-Grounded Evaluation of Human-Like Fallacy Patterns in LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/theory-grounded_evaluation_of_human-like_fallacy_patterns_in_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1HjzhdTEC7](https://openreview.net/forum?id=1HjzhdTEC7)  
 **代码**: PyETR（ETR 开源实现，论文基于此构建生成管线）  

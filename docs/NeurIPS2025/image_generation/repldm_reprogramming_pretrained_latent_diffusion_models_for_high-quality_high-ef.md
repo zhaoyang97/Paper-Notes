@@ -13,8 +13,12 @@ tags:
   - "渐进上采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepLDM: Reprogramming Pretrained Latent Diffusion Models for High-Quality, High-Efficiency, High-Resolution Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/](https://papernotes.org/NeurIPS2025/image_generation/repldm_reprogramming_pretrained_latent_diffusion_models_for_high-quality_high-ef/)  
 **会议**: NeurIPS 2025 (Spotlight)
 
 **arXiv**: [2410.06055](https://arxiv.org/abs/2410.06055)

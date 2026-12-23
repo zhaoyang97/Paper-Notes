@@ -13,8 +13,12 @@ tags:
   - "computational social science"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Valid Inference with Imperfect Synthetic Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/](https://papernotes.org/NeurIPS2025/llm_nlp/valid_inference_with_imperfect_synthetic_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.06635](https://arxiv.org/abs/2508.06635)  
 **代码**: 待确认  

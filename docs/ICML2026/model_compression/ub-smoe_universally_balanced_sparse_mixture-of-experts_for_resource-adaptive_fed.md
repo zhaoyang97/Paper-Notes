@@ -13,8 +13,12 @@ tags:
   - "伪梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UB-SMoE: Universally Balanced Sparse Mixture-of-Experts for Resource-Adaptive Federated Fine-tuning of Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/](https://papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16690](https://arxiv.org/abs/2605.16690)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "目标条件行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Predictive Representations for Combinatorial Generalization in Behavioral Cloning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/](https://papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FkeURAdA0h](https://openreview.net/forum?id=FkeURAdA0h)  
 **论文**: [Project Page](https://self-pred-bc.github.io/)  

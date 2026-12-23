@@ -14,8 +14,12 @@ tags:
   - "工具集成推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPO: Self-Hint Policy Optimization for RLVR
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/](https://papernotes.org/ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rcb20pHmT1](https://openreview.net/forum?id=rcb20pHmT1)  
 **代码**: 待确认  

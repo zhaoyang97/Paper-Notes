@@ -13,8 +13,12 @@ tags:
   - "物体中心化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalSpatial: A Benchmark for Object-Centric Causal Spatial Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.13304](https://arxiv.org/abs/2601.13304)  
 **代码**: [https://github.com/CausalSpatial/CausalSpatial](https://github.com/CausalSpatial/CausalSpatial)  

@@ -13,8 +13,12 @@ tags:
   - "闭环框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASG: A Closed-Loop Framework for Automated Geometric Primitive Extraction and Semantic Anchoring in Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/](https://papernotes.org/ICCV2025/robotics/pasg_a_closed-loop_framework_for_automated_geometric_primitive_extraction_and_se/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05976](https://arxiv.org/abs/2508.05976)  
 **代码**: 无  

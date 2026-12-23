@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tortoise and Hare Guidance: Accelerating Diffusion Model Inference with Multirate Integration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/](https://papernotes.org/NeurIPS2025/image_generation/tortoise_and_hare_guidance_accelerating_diffusion_model_inference_with_multirate/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04117](https://arxiv.org/abs/2511.04117)  
 **代码**: 有 ([https://github.com/yhlee-add/THG](https://github.com/yhlee-add/THG))  

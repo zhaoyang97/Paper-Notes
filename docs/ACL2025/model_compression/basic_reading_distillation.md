@@ -13,8 +13,12 @@ tags:
   - "小模型增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Basic Reading Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/](https://papernotes.org/ACL2025/model_compression/basic_reading_distillation/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.19741](https://arxiv.org/abs/2507.19741)  
 **代码**: 无  

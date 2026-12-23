@@ -13,8 +13,12 @@ tags:
   - "文本到动作生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoMo: A Large-Scale, Richly Organized Dataset and Semantic Taxonomy for Human Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/](https://papernotes.org/CVPR2026/human_understanding/romo_a_large-scale_richly_organized_dataset_and_semantic_taxonomy_for_human_moti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RoMo_A_Large-Scale_Richly_Organized_Dataset_and_Semantic_Taxonomy_for_CVPR_2026_paper.html)  
 **代码**: https://davidzhang73.github.io/romo-website （项目页）  

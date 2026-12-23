@@ -12,8 +12,12 @@ tags:
   - "成对微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position-Aware Machine-Generated Text Detection via Contrastive Likelihood Trajectories
 
+**网页版**: [https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/](https://papernotes.org/AAAI2027/aigc_detection/position-aware_machine-generated_text_detection_via_contrastive_likelihood_traje/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10386](https://arxiv.org/abs/2612.10386)  
 **代码**: [https://github.com/UESTC1010/ContraDetect](https://github.com/UESTC1010/ContraDetect)  

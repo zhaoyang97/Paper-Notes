@@ -13,8 +13,12 @@ tags:
   - "点云投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoWorld: Translating Exocentric View to Egocentric View using Rich Exocentric Observations
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/](https://papernotes.org/ICLR2026/3d_reconstruction/egoworld_translating_exocentric_view_to_egocentric_view_using_rich_exocentric_ob/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.17896](https://arxiv.org/abs/2506.17896)  
 **代码**: [有](https://redorangeyellowy.github.io/EgoWorld/)  

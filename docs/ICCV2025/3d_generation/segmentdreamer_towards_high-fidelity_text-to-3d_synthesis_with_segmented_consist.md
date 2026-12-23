@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegmentDreamer: Towards High-Fidelity Text-to-3D Synthesis with Segmented Consistency Trajectory Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/](https://papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.05256](https://arxiv.org/abs/2507.05256)  
 **代码**: [https://zjhJOJO.github.io/segmentdreamer](https://zjhJOJO.github.io/segmentdreamer)  

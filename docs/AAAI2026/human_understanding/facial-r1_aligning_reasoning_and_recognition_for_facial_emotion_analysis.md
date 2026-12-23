@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Facial-R1: Aligning Reasoning and Recognition for Facial Emotion Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/](https://papernotes.org/AAAI2026/human_understanding/facial-r1_aligning_reasoning_and_recognition_for_facial_emotion_analysis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10254](https://arxiv.org/abs/2511.10254)  
 **代码**: [https://github.com/RobitsG/Facial-R1](https://github.com/RobitsG/Facial-R1)  

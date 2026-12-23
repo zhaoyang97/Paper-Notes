@@ -13,8 +13,12 @@ tags:
   - "概念漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Forecast After the Forecast: A Post-Processing Shift in Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/](https://papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=syfWdclGE1](https://openreview.net/forum?id=syfWdclGE1)  
 **代码**: 待确认  

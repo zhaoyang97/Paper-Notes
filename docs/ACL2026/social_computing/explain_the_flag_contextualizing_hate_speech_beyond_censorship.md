@@ -13,8 +13,12 @@ tags:
   - "混合系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explain the Flag: Contextualizing Hate Speech Beyond Censorship
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/](https://papernotes.org/ACL2026/social_computing/explain_the_flag_contextualizing_hate_speech_beyond_censorship/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14970](https://arxiv.org/abs/2604.14970)  
 **代码**: [GitHub](https://github.com/ails-lab/detoex)  

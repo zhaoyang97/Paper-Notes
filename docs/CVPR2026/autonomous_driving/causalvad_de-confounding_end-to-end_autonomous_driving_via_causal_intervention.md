@@ -14,8 +14,12 @@ tags:
   - "VAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/causalvad_de-confounding_end-to-end_autonomous_driving_via_causal_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalVAD: De-confounding End-to-End Autonomous Driving via Causal Intervention
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/causalvad_de-confounding_end-to-end_autonomous_driving_via_causal_intervention/](https://papernotes.org/CVPR2026/autonomous_driving/causalvad_de-confounding_end-to-end_autonomous_driving_via_causal_intervention/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.18561](https://arxiv.org/abs/2603.18561)  
 **代码**: 待公开  

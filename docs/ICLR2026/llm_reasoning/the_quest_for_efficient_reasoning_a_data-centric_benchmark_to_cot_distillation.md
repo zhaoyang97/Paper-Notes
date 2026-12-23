@@ -13,8 +13,12 @@ tags:
   - "小模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quest for Efficient Reasoning: A Data-Centric Benchmark to CoT Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/](https://papernotes.org/ICLR2026/llm_reasoning/the_quest_for_efficient_reasoning_a_data-centric_benchmark_to_cot_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dud8FtScW7](https://openreview.net/forum?id=Dud8FtScW7)  
 **代码**: 已开源（论文中以匿名仓库提供）  

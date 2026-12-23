@@ -13,8 +13,12 @@ tags:
   - "多视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Describe, Adapt and Combine: Empowering CLIP Encoders for Open-set 3D Object Retrieval
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/](https://papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.21489](https://arxiv.org/abs/2507.21489)  
 **代码**: [GitHub](https://github.com/wangzhichuan123/DAC)  

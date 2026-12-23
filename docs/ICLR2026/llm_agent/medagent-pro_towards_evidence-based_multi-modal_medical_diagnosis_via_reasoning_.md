@@ -14,8 +14,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAgent-Pro: Towards Evidence-based Multi-modal Medical Diagnosis via Reasoning Agentic Workflow
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/](https://papernotes.org/ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOuU0udyA4](https://openreview.net/forum?id=ZOuU0udyA4)  
 **代码**: 待确认（论文复现声明中给出匿名链接）  

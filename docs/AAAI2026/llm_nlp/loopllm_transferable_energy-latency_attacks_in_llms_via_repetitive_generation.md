@@ -13,8 +13,12 @@ tags:
   - "跨模型迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopLLM: Transferable Energy-Latency Attacks in LLMs via Repetitive Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/](https://papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07876](https://arxiv.org/abs/2511.07876)  
 **代码**: [https://github.com/neuron-insight-lab/LoopLLM](https://github.com/neuron-insight-lab/LoopLLM)  

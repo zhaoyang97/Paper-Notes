@@ -13,8 +13,12 @@ tags:
   - "树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Through Execution: Unifying Process and Outcome Rewards for Code Generation
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/](https://papernotes.org/ICML2025/code_intelligence/reasoning_through_execution_unifying_process_and_outcome_rewards_for_code_genera/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.15118](https://arxiv.org/abs/2412.15118)  
 **代码**: [github.com/zhuohaoyu/ORPS](https://github.com/zhuohaoyu/ORPS)  

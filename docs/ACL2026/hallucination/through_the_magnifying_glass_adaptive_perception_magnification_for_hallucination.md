@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Magnifying Glass: Adaptive Perception Magnification for Hallucination-Free VLM Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/](https://papernotes.org/ACL2026/hallucination/through_the_magnifying_glass_adaptive_perception_magnification_for_hallucination/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.10183](https://arxiv.org/abs/2503.10183)  
 **代码**: [GitHub](https://github.com/ShunqiM/PM)  

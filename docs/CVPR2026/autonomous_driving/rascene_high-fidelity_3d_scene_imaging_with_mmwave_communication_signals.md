@@ -13,8 +13,12 @@ tags:
   - "ISAC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rascene: High-Fidelity 3D Scene Imaging with mmWave Communication Signals
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/](https://papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02603](https://arxiv.org/abs/2604.02603)  
 **代码**: 无  

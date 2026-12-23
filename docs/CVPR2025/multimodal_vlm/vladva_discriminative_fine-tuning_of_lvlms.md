@@ -13,8 +13,12 @@ tags:
   - "组合性理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VladVA: Discriminative Fine-tuning of LVLMs
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/](https://papernotes.org/CVPR2025/multimodal_vlm/vladva_discriminative_fine-tuning_of_lvlms/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04378](https://arxiv.org/abs/2412.04378)  
 **代码**: 无  

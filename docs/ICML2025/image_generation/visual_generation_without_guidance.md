@@ -13,8 +13,12 @@ tags:
   - "蒸馏替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Generation Without Guidance
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/](https://papernotes.org/ICML2025/image_generation/visual_generation_without_guidance/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15420](https://arxiv.org/abs/2501.15420)  
 **代码**: [https://github.com/thu-ml/GFT](https://github.com/thu-ml/GFT)  

@@ -13,8 +13,12 @@ tags:
   - "输运性质"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIDE: Trajectory-Informed Distillation with Hierarchical Multi-Scale Alignment for Electrolyte Property Prediction
 
+**网页版**: [https://papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/](https://papernotes.org/AAAI2027/physics/tide_trajectory-informed_distillation_with_hierarchical_multi-scale_alignment_fo/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08844](https://arxiv.org/abs/2612.08844)  
 **代码**: [https://github.com/ScienceOne-AI/S1-Electrolyte](https://github.com/ScienceOne-AI/S1-Electrolyte)  

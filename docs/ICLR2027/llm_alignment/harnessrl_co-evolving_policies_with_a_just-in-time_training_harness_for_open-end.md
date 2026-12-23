@@ -13,8 +13,12 @@ tags:
   - "开放式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/](https://papernotes.org/ICLR2027/llm_alignment/harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26426](https://arxiv.org/abs/2610.26426)  
 **OpenReview**: [https://openreview.net/forum?id=8d1C6Gf5cl](https://openreview.net/forum?id=8d1C6Gf5cl)  

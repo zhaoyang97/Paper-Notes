@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneDesigner: Controllable Multi-Object Image Generation with 9-DoF Pose Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/](https://papernotes.org/NeurIPS2025/image_generation/scenedesigner_controllable_multi-object_image_generation_with_9-dof_pose_manipul/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.16666](https://arxiv.org/abs/2511.16666)  
 **代码**: [https://henghuiding.com/SceneDesigner/](https://henghuiding.com/SceneDesigner/) (项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "场景图预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGLM: HyperGraph for Video Scene Graph Generation and Anticipation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/](https://papernotes.org/CVPR2025/video_understanding/hyperglm_hypergraph_for_video_scene_graph_generation_and_anticipation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18042](https://arxiv.org/abs/2411.18042)  
 **代码**: [https://uark-cviu.github.io/projects/HyperGLM](https://uark-cviu.github.io/projects/HyperGLM)  

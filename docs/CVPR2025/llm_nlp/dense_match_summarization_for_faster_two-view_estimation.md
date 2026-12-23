@@ -13,8 +13,12 @@ tags:
   - "几何约束摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Match Summarization for Faster Two-view Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/](https://papernotes.org/CVPR2025/llm_nlp/dense_match_summarization_for_faster_two-view_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.02893](https://arxiv.org/abs/2506.02893)  
 **代码**: 无  

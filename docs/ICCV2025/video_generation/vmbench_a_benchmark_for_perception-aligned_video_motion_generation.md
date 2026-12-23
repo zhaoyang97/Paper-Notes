@@ -13,8 +13,12 @@ tags:
   - "Motion Quality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMBench: A Benchmark for Perception-Aligned Video Motion Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/](https://papernotes.org/ICCV2025/video_generation/vmbench_a_benchmark_for_perception-aligned_video_motion_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10076](https://arxiv.org/abs/2503.10076)  
 **代码**: [https://github.com/GD-AIGC/VMBench](https://github.com/GD-AIGC/VMBench)  

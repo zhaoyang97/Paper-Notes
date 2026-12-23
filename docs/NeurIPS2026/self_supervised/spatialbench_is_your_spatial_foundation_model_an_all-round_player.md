@@ -13,8 +13,12 @@ tags:
   - "DA-Next"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialBench: Is Your Spatial Foundation Model an All-Round Player
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/](https://papernotes.org/NeurIPS2026/self_supervised/spatialbench_is_your_spatial_foundation_model_an_all-round_player/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27367](https://arxiv.org/abs/2605.27367)  
 **OpenReview**: [https://openreview.net/forum?id=5Fvw97JTqm](https://openreview.net/forum?id=5Fvw97JTqm)  

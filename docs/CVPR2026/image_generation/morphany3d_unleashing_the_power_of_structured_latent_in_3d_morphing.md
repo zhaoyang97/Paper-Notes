@@ -13,8 +13,12 @@ tags:
   - "Trellis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/](https://papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.00204](https://arxiv.org/abs/2601.00204)  
 **代码**: [https://xiaokunsun.github.io/MorphAny3D.github.io/](https://xiaokunsun.github.io/MorphAny3D.github.io/)  

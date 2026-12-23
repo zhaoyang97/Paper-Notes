@@ -13,8 +13,12 @@ tags:
   - "模型仓库搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning on Model Weights using Tree Experts
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/](https://papernotes.org/CVPR2025/interpretability/learning_on_model_weights_using_tree_experts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.13569](https://arxiv.org/abs/2410.13569)  
 **代码**: [https://horwitz.ai/probex/](https://horwitz.ai/probex/)  

@@ -13,8 +13,12 @@ tags:
   - "子空间对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/](https://papernotes.org/ICML2026/model_compression/fedrot-lora_mitigating_rotational_misalignment_in_federated_lora/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.23638](https://arxiv.org/abs/2602.23638)  
 **代码**: https://github.com/haoran-zh/FedRot-LoRA (有)  

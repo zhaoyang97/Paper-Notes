@@ -14,8 +14,12 @@ tags:
   - "dLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bringing Stability to Diffusion: Decomposing and Reducing Variance of Training Masked Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/](https://papernotes.org/ICLR2026/image_generation/bringing_stability_to_diffusion_decomposing_and_reducing_variance_of_training_ma/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IobTEbQ3vt](https://openreview.net/forum?id=IobTEbQ3vt)  
 **代码**: [https://github.com/Qwen-Applications/StableDLLM](https://github.com/Qwen-Applications/StableDLLM)  

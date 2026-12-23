@@ -13,8 +13,12 @@ tags:
   - "程序化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspGen-X: Cross-Embodiment 6-DOF Diffusion-based Grasping
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/](https://papernotes.org/CVPR2026/robotics/graspgen-x_cross-embodiment_6-dof_diffusion-based_grasping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_GraspGen-X_Cross-Embodiment_6-DOF_Diffusion-based_Grasping_CVPR_2026_paper.html)  
 **代码**: https://graspgenx.github.io （项目页，宣布开源模型/代码/3.95 亿抓取数据集）  

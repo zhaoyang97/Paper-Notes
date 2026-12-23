@@ -13,8 +13,12 @@ tags:
   - "指标元评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/](https://papernotes.org/ICLR2027/llm_safety/open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10358](https://arxiv.org/abs/2610.10358)  
 **OpenReview**: [https://openreview.net/forum?id=sDQ8S6CKCh](https://openreview.net/forum?id=sDQ8S6CKCh)  

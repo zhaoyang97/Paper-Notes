@@ -13,8 +13,12 @@ tags:
   - "树结构推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Thought Space Exploration Through Strategic Intervention
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/](https://papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10038](https://arxiv.org/abs/2511.10038)  
 **代码**: 无  

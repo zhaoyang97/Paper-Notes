@@ -8,8 +8,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REPRO-Bench: Can Agentic AI Systems Assess the Reproducibility of Social Science Research?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/](https://papernotes.org/ACL2025/llm_agent/repro-bench_can_agentic_ai_systems_assess_the_reproducibility_of_research_claims/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM智能体  

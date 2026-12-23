@@ -13,8 +13,12 @@ tags:
   - "频率感知损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCo: Frequency-Decoupled Pixel Diffusion for End-to-End Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/](https://papernotes.org/CVPR2026/image_generation/deco_frequency-decoupled_pixel_diffusion_for_end-to-end_image_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19365](https://arxiv.org/abs/2511.19365)  
 **代码**: [https://github.com/Zehong-Ma/DeCo](https://github.com/Zehong-Ma/DeCo)  

@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DextER: Language-driven Dexterous Grasp Generation with Embodied Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/](https://papernotes.org/CVPR2026/robotics/dexter_language-driven_dexterous_grasp_generation_with_embodied_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.16046](https://arxiv.org/abs/2601.16046)  
 **代码**: https://junha-l.github.io/dexter (项目主页)  

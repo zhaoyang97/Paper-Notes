@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Negative Interference in Multilingual Sequential Knowledge Editing through Null-Space Constraints
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/](https://papernotes.org/ACL2025/llm_nlp/mitigating_negative_interference_in_multilingual_sequential_knowledge_editing_th/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10800](https://arxiv.org/abs/2506.10800)  
 **代码**: [有 (GitHub)](https://github.com/VRCMF/LangEdit.git)  

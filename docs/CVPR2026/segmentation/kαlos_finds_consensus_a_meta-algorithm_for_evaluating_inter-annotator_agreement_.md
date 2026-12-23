@@ -13,8 +13,12 @@ tags:
   - "基准评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kαlos finds Consensus: A Meta-Algorithm for Evaluating Inter-Annotator Agreement in Complex Vision Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/](https://papernotes.org/CVPR2026/segmentation/kαlos_finds_consensus_a_meta-algorithm_for_evaluating_inter-annotator_agreement_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27197](https://arxiv.org/abs/2603.27197)  
 **代码**: [GitHub](https://github.com/Madave94/kalos)  

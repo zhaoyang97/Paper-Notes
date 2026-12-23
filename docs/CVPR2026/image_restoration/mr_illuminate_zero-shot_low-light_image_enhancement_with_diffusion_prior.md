@@ -14,8 +14,12 @@ tags:
   - "色彩恒常性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR. Illuminate: Zero-Shot Low-Light Image Enhancement with Diffusion Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/](https://papernotes.org/CVPR2026/image_restoration/mr_illuminate_zero-shot_low-light_image_enhancement_with_diffusion_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_MR._Illuminate_Zero-Shot_Low-Light_Image_Enhancement_with_Diffusion_Prior_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

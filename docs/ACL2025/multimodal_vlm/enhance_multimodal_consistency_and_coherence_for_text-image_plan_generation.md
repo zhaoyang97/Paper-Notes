@@ -13,8 +13,12 @@ tags:
   - "自回归框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhance Multimodal Consistency and Coherence for Text-Image Plan Generation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/](https://papernotes.org/ACL2025/multimodal_vlm/enhance_multimodal_consistency_and_coherence_for_text-image_plan_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.11380](https://arxiv.org/abs/2506.11380)  
 **代码**: [有](https://github.com/psunlpgroup/MPlanner)  

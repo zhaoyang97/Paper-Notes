@@ -13,8 +13,12 @@ tags:
   - "多阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboAgent: Chaining Basic Capabilities for Embodied Task Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/](https://papernotes.org/CVPR2026/robotics/roboagent_chaining_basic_capabilities_for_embodied_task_planning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07774](https://arxiv.org/abs/2604.07774)  
 **代码**: [https://github.com/woyut/RoboAgent_CVPR26](https://github.com/woyut/RoboAgent_CVPR26)  

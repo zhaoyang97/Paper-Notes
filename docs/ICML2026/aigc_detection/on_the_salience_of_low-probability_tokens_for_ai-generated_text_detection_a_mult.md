@@ -13,8 +13,12 @@ tags:
   - "条件独立采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Salience of Low-Probability Tokens for AI-Generated Text Detection: A Multiscale Uncertainty Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/](https://papernotes.org/ICML2026/aigc_detection/on_the_salience_of_low-probability_tokens_for_ai-generated_text_detection_a_mult/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02158](https://arxiv.org/abs/2606.02158)  
 **代码**: https://github.com/guoyikai2000/Uncertainty-AIGT  

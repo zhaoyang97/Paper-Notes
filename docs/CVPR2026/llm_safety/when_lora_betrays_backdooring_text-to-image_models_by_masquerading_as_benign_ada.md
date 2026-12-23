@@ -13,8 +13,12 @@ tags:
   - "语义冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When LoRA Betrays: Backdooring Text-to-Image Models by Masquerading as Benign Adapters
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/](https://papernotes.org/CVPR2026/llm_safety/when_lora_betrays_backdooring_text-to-image_models_by_masquerading_as_benign_ada/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21977](https://arxiv.org/abs/2602.21977)  
 **代码**: https://github.com/spectre-init/MasqLora (待发布)  

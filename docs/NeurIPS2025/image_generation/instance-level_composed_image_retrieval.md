@@ -13,8 +13,12 @@ tags:
   - "特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-Level Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/](https://papernotes.org/NeurIPS2025/image_generation/instance-level_composed_image_retrieval/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25387](https://arxiv.org/abs/2510.25387)  
 **代码**: [GitHub](https://github.com/billpsomas/icir) | [项目页](https://vrg.fel.cvut.cz/icir/)  

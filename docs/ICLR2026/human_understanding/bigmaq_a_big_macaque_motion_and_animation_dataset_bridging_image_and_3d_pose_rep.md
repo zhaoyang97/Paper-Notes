@@ -14,8 +14,12 @@ tags:
   - "非人灵长类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BigMaQ: A Big Macaque Motion and Animation Dataset Bridging Image and 3D Pose Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/](https://papernotes.org/ICLR2026/human_understanding/bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n7viYE7Xbo](https://openreview.net/forum?id=n7viYE7Xbo)  
 **代码/项目主页**: [https://martinivis.github.io/BigMaQ/](https://martinivis.github.io/BigMaQ/)  

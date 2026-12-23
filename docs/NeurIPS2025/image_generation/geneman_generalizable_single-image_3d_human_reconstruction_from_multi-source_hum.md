@@ -14,8 +14,12 @@ tags:
   - "纹理优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeneMAN: Generalizable Single-Image 3D Human Reconstruction from Multi-Source Human Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/](https://papernotes.org/NeurIPS2025/image_generation/geneman_generalizable_single-image_3d_human_reconstruction_from_multi-source_hum/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.18624](https://arxiv.org/abs/2411.18624)  
 **代码**: [项目页面](https://roooooz.github.io/GeneMAN/)  

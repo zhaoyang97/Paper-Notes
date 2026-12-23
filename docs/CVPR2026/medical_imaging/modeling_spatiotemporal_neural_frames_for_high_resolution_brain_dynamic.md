@@ -13,8 +13,12 @@ tags:
   - "视觉解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Spatiotemporal Neural Frames for High Resolution Brain Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/](https://papernotes.org/CVPR2026/medical_imaging/modeling_spatiotemporal_neural_frames_for_high_resolution_brain_dynamic/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24176](https://arxiv.org/abs/2603.24176)  
 **代码**: 无  

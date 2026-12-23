@@ -13,8 +13,12 @@ tags:
   - "事件预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEN-DM: Topology-Enhanced Diffusion Model for Spatio-Temporal Event Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/](https://papernotes.org/ICLR2026/time_series/ten-dm_topology-enhanced_diffusion_model_for_spatio-temporal_event_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BZ1vutP53o](https://openreview.net/forum?id=BZ1vutP53o)  
 **代码**: https://github.com/yl3564/TEN-DM  

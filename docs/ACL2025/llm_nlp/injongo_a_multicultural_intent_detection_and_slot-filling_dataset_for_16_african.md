@@ -13,8 +13,12 @@ tags:
   - "多文化数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INJONGO: A Multicultural Intent Detection and Slot-filling Dataset for 16 African Languages
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/](https://papernotes.org/ACL2025/llm_nlp/injongo_a_multicultural_intent_detection_and_slot-filling_dataset_for_16_african/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.09814](https://arxiv.org/abs/2502.09814)  
 **代码**: 无  

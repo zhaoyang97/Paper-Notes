@@ -13,8 +13,12 @@ tags:
   - "诊断驱动精化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefineStat: Efficient Exploration for Probabilistic Program Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/](https://papernotes.org/ICLR2026/code_intelligence/refinestat_efficient_exploration_for_probabilistic_program_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAl337ZX5d](https://openreview.net/forum?id=SAl337ZX5d)  
 **代码**: https://github.com/structuredllm/RefineStat  

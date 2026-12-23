@@ -14,8 +14,12 @@ tags:
   - "text-to-CT synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Tokens for Better 3D: Advancing Vision-Language Modeling in 3D Medical Imaging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/](https://papernotes.org/NeurIPS2025/multimodal_vlm/better_tokens_for_better_3d_advancing_vision-language_modeling_in_3d_medical_ima/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20639](https://arxiv.org/abs/2510.20639)  
 **代码**: [ibrahimethemhamamci/BTB3D](https://github.com/ibrahimethemhamamci/BTB3D)  

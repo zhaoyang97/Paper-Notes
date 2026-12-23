@@ -14,8 +14,12 @@ tags:
   - "知识库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Following the Navigation: Enhancing Small Language Models Contextual Reasoning with LLM Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/](https://papernotes.org/ICLR2026/llm_reasoning/following_the_navigation_enhancing_small_language_models_contextual_reasoning_wi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R8A12kykPG](https://openreview.net/forum?id=R8A12kykPG)  
 **代码**: 待确认  

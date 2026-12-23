@@ -14,8 +14,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Koopman Representations with Controllability Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/](https://papernotes.org/ICLR2026/time_series/learning_koopman_representations_with_controllability_guarantees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jITPFROpWN](https://openreview.net/forum?id=jITPFROpWN)  
 **代码**: [https://github.com/KYMiao/Controllable-Koopman](https://github.com/KYMiao/Controllable-Koopman)  

@@ -13,8 +13,12 @@ tags:
   - "CoT compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Level Attribution for Selective Learning of Long Reasoning Traces
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/](https://papernotes.org/ICLR2026/llm_reasoning/segment-level_attribution_for_selective_learning_of_long_reasoning_traces/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.00425](https://arxiv.org/abs/2602.00425)  
 **代码**: [GitHub](https://github.com/SiyuanWangw/SegmentSelectiveSFT)  

@@ -13,8 +13,12 @@ tags:
   - "target existence discrimination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination
 
+**网页版**: [https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/](https://papernotes.org/ICCV2025/social_computing/propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.04833](https://arxiv.org/abs/2509.04833)  
 **代码**: [GitHub](https://github.com/Dmmm1997/PropVG)  

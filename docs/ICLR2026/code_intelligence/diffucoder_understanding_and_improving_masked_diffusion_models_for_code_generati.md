@@ -13,8 +13,12 @@ tags:
   - "耦合采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/](https://papernotes.org/ICLR2026/code_intelligence/diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=58NA3unZj5](https://openreview.net/forum?id=58NA3unZj5)  
 **代码**: https://github.com/apple/ml-diffucoder (有)  

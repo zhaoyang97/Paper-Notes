@@ -13,8 +13,12 @@ tags:
   - "无训练架构工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CureAgent: A Training-Free Executor-Analyst Framework for Clinical Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/](https://papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05576](https://arxiv.org/abs/2512.05576)  
 **代码**: [https://github.com/June01/CureAgent](https://github.com/June01/CureAgent)  

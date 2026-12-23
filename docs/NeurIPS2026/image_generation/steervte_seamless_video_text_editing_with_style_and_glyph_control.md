@@ -13,8 +13,12 @@ tags:
   - "空间焦点损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SteerVTE: Seamless Video Text Editing with Style and Glyph Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/](https://papernotes.org/NeurIPS2026/image_generation/steervte_seamless_video_text_editing_with_style_and_glyph_control/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.23254](https://arxiv.org/abs/2606.23254)  
 **OpenReview**: [https://openreview.net/forum?id=vMuUnsiZxf](https://openreview.net/forum?id=vMuUnsiZxf)  

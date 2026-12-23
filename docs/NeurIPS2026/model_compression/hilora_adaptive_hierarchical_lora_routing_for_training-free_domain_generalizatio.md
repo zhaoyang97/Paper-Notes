@@ -13,8 +13,12 @@ tags:
   - "秩一分量 (ROC)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/](https://papernotes.org/NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.12266](https://arxiv.org/abs/2510.12266)  
 **领域**: 模型压缩 / Model Compression  

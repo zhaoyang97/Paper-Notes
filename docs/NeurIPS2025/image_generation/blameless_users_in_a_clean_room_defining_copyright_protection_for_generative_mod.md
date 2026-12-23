@@ -13,8 +13,12 @@ tags:
   - "NAF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blameless Users in a Clean Room: Defining Copyright Protection for Generative Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/](https://papernotes.org/NeurIPS2025/image_generation/blameless_users_in_a_clean_room_defining_copyright_protection_for_generative_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.19881](https://arxiv.org/abs/2506.19881)  
 **代码**: 有  

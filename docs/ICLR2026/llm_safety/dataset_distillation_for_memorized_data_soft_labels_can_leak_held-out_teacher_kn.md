@@ -14,8 +14,12 @@ tags:
   - "温度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation for Memorized Data: Soft Labels can Leak Held-Out Teacher Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/](https://papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lmVfTPQF3a](https://openreview.net/forum?id=lmVfTPQF3a)  
 **代码**: [https://github.com/SPOC-group/dataset-distillation-memorization](https://github.com/SPOC-group/dataset-distillation-memorization)  

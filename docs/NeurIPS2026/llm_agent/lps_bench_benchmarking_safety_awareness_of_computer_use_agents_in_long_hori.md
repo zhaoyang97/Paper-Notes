@@ -13,8 +13,12 @@ tags:
   - "轨迹级评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/](https://papernotes.org/NeurIPS2026/llm_agent/lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.03255](https://arxiv.org/abs/2602.03255)  
 **代码**: [https://github.com/tychenn/LPS-Bench](https://github.com/tychenn/LPS-Bench)  

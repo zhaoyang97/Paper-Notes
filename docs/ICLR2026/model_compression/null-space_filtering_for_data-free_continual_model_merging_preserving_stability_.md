@@ -13,8 +13,12 @@ tags:
   - "无数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Null-Space Filtering for Data-Free Continual Model Merging: Preserving Stability, Promoting Plasticity
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/](https://papernotes.org/ICLR2026/model_compression/null-space_filtering_for_data-free_continual_model_merging_preserving_stability_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21413](https://arxiv.org/abs/2509.21413)  
 **代码**: [GitHub](https://github.com/zihuanqiu/NUFILT)  

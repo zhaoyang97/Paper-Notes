@@ -13,8 +13,12 @@ tags:
   - "contextual bandits"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greedy Algorithm for Structured Bandits: A Sharp Characterization of Asymptotic Success / Failure
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/](https://papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04010](https://arxiv.org/abs/2503.04010)  
 **代码**: 无  

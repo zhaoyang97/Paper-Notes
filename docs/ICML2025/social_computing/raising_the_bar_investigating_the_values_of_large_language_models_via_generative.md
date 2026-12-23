@@ -13,8 +13,12 @@ tags:
   - "评估时效性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing
 
+**网页版**: [https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/](https://papernotes.org/ICML2025/social_computing/raising_the_bar_investigating_the_values_of_large_language_models_via_generative/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.14230](https://arxiv.org/abs/2406.14230)  
 **代码**: 无  

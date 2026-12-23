@@ -13,8 +13,12 @@ tags:
   - "parallelizable"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-optimal, Scalable and Parallelizable Framework for Stochastic Bandits Robust to Adversarial Corruptions and Beyond
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_nearoptimal_scalable_and_parallelizable_framework_for_stoc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07514](https://arxiv.org/abs/2502.07514)  
 **代码**: 无  

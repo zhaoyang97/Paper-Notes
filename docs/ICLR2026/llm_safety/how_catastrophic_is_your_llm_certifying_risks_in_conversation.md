@@ -14,8 +14,12 @@ tags:
   - "红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Catastrophic is Your LLM? Certifying Risks in Conversation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/](https://papernotes.org/ICLR2026/llm_safety/how_catastrophic_is_your_llm_certifying_risks_in_conversation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt9TW2WtpG](https://openreview.net/forum?id=yt9TW2WtpG)  
 **代码**: 见论文 GitHub 仓库（论文中标注）  

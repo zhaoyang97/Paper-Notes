@@ -13,8 +13,12 @@ tags:
   - "轨迹预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCast: Trajectory Forecasting for Scalable Zero-Cost Speculative Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/](https://papernotes.org/ICLR2026/image_generation/flowcast_trajectory_forecasting_for_scalable_zero-cost_speculative_flow_matching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01329](https://arxiv.org/abs/2602.01329)  
 **代码**: 无  

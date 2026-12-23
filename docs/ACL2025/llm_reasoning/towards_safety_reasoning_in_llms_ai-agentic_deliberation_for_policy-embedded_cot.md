@@ -15,8 +15,12 @@ tags:
   - "偏好数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Safety Reasoning in LLMs: AI-agentic Deliberation for Policy-embedded CoT Data Creation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/](https://papernotes.org/ACL2025/llm_reasoning/towards_safety_reasoning_in_llms_ai-agentic_deliberation_for_policy-embedded_cot/)  
 **会议**: ACL2025  
 **arXiv**: [2505.21784](https://arxiv.org/abs/2505.21784)  
 **代码**: 无（数据集已开源）  

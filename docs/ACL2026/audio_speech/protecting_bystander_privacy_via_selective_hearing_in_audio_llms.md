@@ -13,8 +13,12 @@ tags:
   - "隐私保护微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protecting Bystander Privacy via Selective Hearing in Audio LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/](https://papernotes.org/ACL2026/audio_speech/protecting_bystander_privacy_via_selective_hearing_in_audio_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.06380](https://arxiv.org/abs/2512.06380)  
 **代码**: [GitHub](https://github.com/Elocinacademia/SelectiveHearing-Bench)  

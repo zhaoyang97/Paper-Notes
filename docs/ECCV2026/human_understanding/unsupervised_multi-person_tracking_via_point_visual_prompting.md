@@ -13,8 +13,12 @@ tags:
   - "不确定性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-MOT: Cultivating Instance Awareness from Point Seeds for Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30476](https://arxiv.org/abs/2606.30476)  
 **代码**: 有（开源）  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROVER: Graph-guided Representation of Omics and Vision with Expert Regulation for Cancer Survival Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/](https://papernotes.org/AAAI2026/medical_imaging/grover_graph-guided_representation_of_omics_and_vision_with_expert_regulation_fo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11730](https://arxiv.org/abs/2511.11730)  
 **代码**: [GitHub](https://github.com/Xubin-s-Lab/GROVER)  

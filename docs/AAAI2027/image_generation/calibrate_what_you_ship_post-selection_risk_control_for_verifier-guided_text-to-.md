@@ -12,8 +12,12 @@ tags:
   - "风险控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrate What You SHIP: Post-Selection Risk Control for Verifier-Guided Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/](https://papernotes.org/AAAI2027/image_generation/calibrate_what_you_ship_post-selection_risk_control_for_verifier-guided_text-to-/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2608.21748](https://arxiv.org/abs/2608.21748)  
 **代码**: [https://github.com/xuanhuayin/SHIP](https://github.com/xuanhuayin/SHIP)  

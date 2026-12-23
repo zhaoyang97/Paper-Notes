@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test time training enhances in-context learning of nonlinear functions
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/](https://papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.25741](https://arxiv.org/abs/2509.25741)  
 **代码**: 无  

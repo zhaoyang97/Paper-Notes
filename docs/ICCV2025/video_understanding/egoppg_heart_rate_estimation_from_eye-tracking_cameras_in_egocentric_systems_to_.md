@@ -13,8 +13,12 @@ tags:
   - "physiological sensing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # egoPPG: Heart Rate Estimation from Eye-Tracking Cameras in Egocentric Systems to Benefit Downstream Vision Tasks
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/](https://papernotes.org/ICCV2025/video_understanding/egoppg_heart_rate_estimation_from_eye-tracking_cameras_in_egocentric_systems_to_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.20879](https://arxiv.org/abs/2502.20879)  
 **代码**: [https://siplab.org/projects/egoPPG](https://siplab.org/projects/egoPPG)  

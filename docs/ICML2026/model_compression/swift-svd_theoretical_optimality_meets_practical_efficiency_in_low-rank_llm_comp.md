@@ -13,8 +13,12 @@ tags:
   - "动态秩分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Swift-SVD: Theoretical Optimality Meets Practical Efficiency in Low-Rank LLM Compression
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/](https://papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.01609](https://arxiv.org/abs/2604.01609)  
 **代码**: https://github.com/hiahei/Swift-SVD  

@@ -13,8 +13,12 @@ tags:
   - "安全拒答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recognition–Refusal Misalignment in LLMs: Why Models Answer Structurally Unanswerable Questions
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/](https://papernotes.org/EMNLP2026/llm_safety/recognitionrefusal_misalignment_in_llms_why_models_answer_structurally_unanswera/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1078/)  
 **代码**: [https://github.com/yucheng-du/recognition-refusal-misalignment](https://github.com/yucheng-du/recognition-refusal-misalignment)  

@@ -13,8 +13,12 @@ tags:
   - "因果干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Language Models Lose Their Mind: The Consequences of Brain Misalignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/](https://papernotes.org/ICLR2026/llm_nlp/when_language_models_lose_their_mind_the_consequences_of_brain_misalignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MkrsbXl1GI](https://openreview.net/forum?id=MkrsbXl1GI)  
 **代码**: 待确认  

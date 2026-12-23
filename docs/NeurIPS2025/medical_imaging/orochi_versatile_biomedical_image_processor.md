@@ -13,8 +13,12 @@ tags:
   - "图像配准/融合/复原/超分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orochi: Versatile Biomedical Image Processor
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/](https://papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.22583](https://arxiv.org/abs/2509.22583)  
 **代码**: 暂无（论文承诺开源）  

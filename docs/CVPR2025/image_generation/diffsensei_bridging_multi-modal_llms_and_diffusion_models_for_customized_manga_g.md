@@ -13,8 +13,12 @@ tags:
   - "MangaZero"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/](https://papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07589](https://arxiv.org/abs/2412.07589)  
 **代码**: [https://jianzongwu.github.io/projects/diffsensei/](https://jianzongwu.github.io/projects/diffsensei/) (项目页)  

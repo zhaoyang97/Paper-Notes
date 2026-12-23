@@ -13,8 +13,12 @@ tags:
   - "多场景推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/](https://papernotes.org/ICLR2026/vlm_reasoning/jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zg1YH8R5GG](https://openreview.net/forum?id=Zg1YH8R5GG)  
 **代码**: [Project Page](https://roverx12345.github.io/jointavbench_webpage/)  

@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/](https://papernotes.org/ICCV2025/vlm_reasoning/reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.16403](https://arxiv.org/abs/2507.16403)  
 **代码**: [ReasonVQA](https://duong-tr.github.io/ReasonVQA)  

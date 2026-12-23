@@ -12,8 +12,12 @@ tags:
   - "特征发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/](https://papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22332](https://arxiv.org/abs/2510.22332)  
 **代码**: [https://muyo8692.com/projects/ff-kv-sae](https://muyo8692.com/projects/ff-kv-sae)  

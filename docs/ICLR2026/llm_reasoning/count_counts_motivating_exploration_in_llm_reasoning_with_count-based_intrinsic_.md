@@ -13,8 +13,12 @@ tags:
   - "LLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Count Counts: Motivating Exploration in LLM Reasoning with Count-based Intrinsic Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/](https://papernotes.org/ICLR2026/llm_reasoning/count_counts_motivating_exploration_in_llm_reasoning_with_count-based_intrinsic_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9xIBbfItGP](https://openreview.net/forum?id=9xIBbfItGP)  
 **代码**: https://github.com/dd88s87/MERCI  

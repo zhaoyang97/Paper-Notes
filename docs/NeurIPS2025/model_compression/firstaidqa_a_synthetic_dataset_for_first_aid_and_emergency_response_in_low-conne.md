@@ -14,8 +14,12 @@ tags:
   - "指令调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FirstAidQA: A Synthetic Dataset for First Aid and Emergency Response in Low-Connectivity Settings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/](https://papernotes.org/NeurIPS2025/model_compression/firstaidqa_a_synthetic_dataset_for_first_aid_and_emergency_response_in_low-conne/)  
 **会议**: NeurIPS 2025 (Workshop: Muslims in ML)  
 **arXiv**: [2511.01289](https://arxiv.org/abs/2511.01289)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/i-am-mushfiq/FirstAidQA)  

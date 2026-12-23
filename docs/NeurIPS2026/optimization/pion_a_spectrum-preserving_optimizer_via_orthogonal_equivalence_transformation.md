@@ -13,8 +13,12 @@ tags:
   - "大语言模型预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/](https://papernotes.org/NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12492](https://arxiv.org/abs/2605.12492)  
 **OpenReview**: [https://openreview.net/forum?id=xFbqlwBtwM](https://openreview.net/forum?id=xFbqlwBtwM)  

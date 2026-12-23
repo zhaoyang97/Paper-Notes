@@ -14,8 +14,12 @@ tags:
   - "Figma 元数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Figma2Code: Automating Multimodal Design to Code in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/](https://papernotes.org/ICLR2026/multimodal_vlm/figma2code_automating_multimodal_design_to_code_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CaXZB6bI31](https://openreview.net/forum?id=CaXZB6bI31)  
 **代码**: GitHub + Hugging Face（论文中提供，地址待确认）  

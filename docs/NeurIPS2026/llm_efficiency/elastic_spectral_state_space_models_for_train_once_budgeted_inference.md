@@ -13,8 +13,12 @@ tags:
   - "预算丢弃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Spectral State Space Models for Train-Once Budgeted Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/](https://papernotes.org/NeurIPS2026/llm_efficiency/elastic_spectral_state_space_models_for_train_once_budgeted_inference/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.22488](https://arxiv.org/abs/2601.22488)  
 **领域**: LLM效率  

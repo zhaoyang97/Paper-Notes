@@ -13,8 +13,12 @@ tags:
   - "局部视图融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sheaf-ADMM: Learning Multi-Agent Coordination via Sheaf-ADMM
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/](https://papernotes.org/ICML2026/llm_agent/learning_multi-agent_coordination_via_sheaf-admm/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31005](https://arxiv.org/abs/2605.31005)  
 **代码**: 待确认  

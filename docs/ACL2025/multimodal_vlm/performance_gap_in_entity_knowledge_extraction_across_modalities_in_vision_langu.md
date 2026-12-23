@@ -13,8 +13,12 @@ tags:
   - "POPVQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performance Gap in Entity Knowledge Extraction Across Modalities in Vision Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/](https://papernotes.org/ACL2025/multimodal_vlm/performance_gap_in_entity_knowledge_extraction_across_modalities_in_vision_langu/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14133](https://arxiv.org/abs/2412.14133)  
 **代码**: 有（POPVQA 数据集及实验代码）  

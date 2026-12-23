@@ -13,8 +13,12 @@ tags:
   - "latent space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fused-Planes: Why Train a Thousand Tri-Planes When You Can Share?
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/](https://papernotes.org/ICLR2026/3d_reconstruction/fused-planes_why_train_a_thousand_tri-planes_when_you_can_share/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.23742](https://arxiv.org/abs/2410.23742)  
 **代码**: [https://fused-planes.github.io](https://fused-planes.github.io)  

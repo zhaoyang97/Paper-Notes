@@ -13,8 +13,12 @@ tags:
   - "表格修剪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 当 TableQA 遇到噪声：复杂问题与大表的双重去噪框架
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/](https://papernotes.org/ACL2026/llm_nlp/when_tableqa_meets_noise_a_dual_denoising_framework_for_complex_questions_and_la/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.17680](https://arxiv.org/abs/2509.17680)  
 **代码**: 未提供  

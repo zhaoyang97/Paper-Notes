@@ -13,8 +13,12 @@ tags:
   - "进度奖励建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think&Cite: Improving Attributed Text Generation with Self-Guided Tree Search and Progress Reward Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/](https://papernotes.org/ACL2025/llm_alignment/think_cite_attributed_text_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14860](https://arxiv.org/abs/2412.14860)  
 **代码**: [https://github.com/nusnlp/Think-Cite](https://github.com/nusnlp/Think-Cite)  

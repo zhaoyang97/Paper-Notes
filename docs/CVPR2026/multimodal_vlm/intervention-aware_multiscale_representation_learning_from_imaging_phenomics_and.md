@@ -13,8 +13,12 @@ tags:
   - "弱配对数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervention-Aware Multiscale Representation Learning from Imaging Phenomics and Perturbation Transcriptomics
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/](https://papernotes.org/CVPR2026/multimodal_vlm/intervention-aware_multiscale_representation_learning_from_imaging_phenomics_and/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22832](https://arxiv.org/abs/2604.22832)  
 **代码**: https://github.com/The-Real-JerryChen/BioMicroscopyProfiler (有)  

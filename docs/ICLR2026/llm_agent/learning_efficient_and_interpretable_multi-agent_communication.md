@@ -14,8 +14,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Efficient and Interpretable Multi-Agent Communication
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/](https://papernotes.org/ICLR2026/llm_agent/learning_efficient_and_interpretable_multi-agent_communication/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a3CUE06G5Y](https://openreview.net/forum?id=a3CUE06G5Y)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "特征适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural-Centric Video Processing Pipeline for Unified Multi-Task Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/](https://papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Neural-Centric_Video_Processing_Pipeline_for_Unified_Multi-Task_Inference_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 视频编码 / 推理效率  

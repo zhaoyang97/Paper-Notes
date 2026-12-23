@@ -13,8 +13,12 @@ tags:
   - "一致性正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsat Core Prediction through Polarity-Aware Representation Learning over Clause-Literal Hypergraphs
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/](https://papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04819](https://arxiv.org/abs/2605.04819)  
 **代码**: 无  

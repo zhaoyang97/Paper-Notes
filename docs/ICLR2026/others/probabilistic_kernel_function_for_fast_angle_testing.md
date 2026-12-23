@@ -12,8 +12,12 @@ tags:
   - "相似性搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Kernel Function for Fast Angle Testing
 
+**网页版**: [https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/](https://papernotes.org/ICLR2026/others/probabilistic_kernel_function_for_fast_angle_testing/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.20274](https://arxiv.org/abs/2505.20274)  
 **代码**: [GitHub](https://github.com/KejingLu-810/KS)  

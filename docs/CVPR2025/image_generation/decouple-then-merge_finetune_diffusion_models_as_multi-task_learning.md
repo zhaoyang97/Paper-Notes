@@ -13,8 +13,12 @@ tags:
   - "时间步解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple-Then-Merge: Finetune Diffusion Models as Multi-Task Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/](https://papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.06664](https://arxiv.org/abs/2410.06664)  
 **代码**: [GitHub](https://github.com/qianli-ma/deme)  

@@ -13,8 +13,12 @@ tags:
   - "π3重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoMotion: Rethinking Motion Segmentation via Latent 4D Geometry
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/](https://papernotes.org/CVPR2026/segmentation/geomotion_rethinking_motion_segmentation_via_latent_4d_geometry/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_GeoMotion_Rethinking_Motion_Segmentation_via_Latent_4D_Geometry_CVPR_2026_paper.html)  
 **代码**: https://github.com/zjutcvg/GeoMotion  

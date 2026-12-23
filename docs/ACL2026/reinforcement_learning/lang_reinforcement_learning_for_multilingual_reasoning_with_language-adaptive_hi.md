@@ -13,8 +13,12 @@ tags:
   - "reward sparsity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LANG: Reinforcement Learning for Multilingual Reasoning with Language-Adaptive Hint Guidance
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/](https://papernotes.org/ACL2026/reinforcement_learning/lang_reinforcement_learning_for_multilingual_reasoning_with_language-adaptive_hi/)  
 **会议**: ACL2026  
 **arXiv**: [2605.22567](https://arxiv.org/abs/2605.22567)  
 **代码**: https://github.com/fmm170/LANG  

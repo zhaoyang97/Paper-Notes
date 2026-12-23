@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Flag Decomposition for Hierarchical Datasets
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/](https://papernotes.org/CVPR2025/image_restoration/a_flag_decomposition_for_hierarchical_datasets/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07782](https://arxiv.org/abs/2502.07782)  
 **代码**: [https://github.com/nmank/FD](https://github.com/nmank/FD)  

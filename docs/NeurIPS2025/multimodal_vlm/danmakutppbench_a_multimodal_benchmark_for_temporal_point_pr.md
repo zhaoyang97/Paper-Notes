@@ -13,8 +13,12 @@ tags:
   - "multi-agent pipeline"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DanmakuTPPBench: A Multi-modal Benchmark for Temporal Point Process Modeling and Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/](https://papernotes.org/NeurIPS2025/multimodal_vlm/danmakutppbench_a_multimodal_benchmark_for_temporal_point_pr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18411](https://arxiv.org/abs/2505.18411)  
 **代码**: [GitHub](https://github.com/FRENKIE-CHIANG/DanmakuTPPBench)  

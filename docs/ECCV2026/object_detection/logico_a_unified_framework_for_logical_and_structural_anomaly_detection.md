@@ -13,8 +13,12 @@ tags:
   - "工业视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogiCo: A Unified Framework for Logical and Structural Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/](https://papernotes.org/ECCV2026/object_detection/logico_a_unified_framework_for_logical_and_structural_anomaly_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28688](https://arxiv.org/abs/2606.28688)  
 **代码**: [https://github.com/cnulab/LogiCo](https://github.com/cnulab/LogiCo) (有)  

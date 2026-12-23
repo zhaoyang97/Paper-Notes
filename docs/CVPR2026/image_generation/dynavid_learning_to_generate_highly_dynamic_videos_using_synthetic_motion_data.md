@@ -13,8 +13,12 @@ tags:
   - "相机控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaVid: Learning to Generate Highly Dynamic Videos using Synthetic Motion Data
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/](https://papernotes.org/CVPR2026/image_generation/dynavid_learning_to_generate_highly_dynamic_videos_using_synthetic_motion_data/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01666](https://arxiv.org/abs/2604.01666)  
 **代码**: 无  

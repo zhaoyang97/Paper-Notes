@@ -8,8 +8,12 @@ tags:
   - "时间序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Sparse Transition Matrices to Enable State Tracking in State-Space Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/](https://papernotes.org/NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.22284](https://arxiv.org/abs/2509.22284)  
 **代码**: [https://github.com/IBM/expressive-sparse-state-space-model](https://github.com/IBM/expressive-sparse-state-space-model)  

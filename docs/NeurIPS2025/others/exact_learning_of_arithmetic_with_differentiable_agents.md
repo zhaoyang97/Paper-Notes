@@ -12,8 +12,12 @@ tags:
   - "Turing-complete"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Learning of Arithmetic with Differentiable Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/](https://papernotes.org/NeurIPS2025/others/exact_learning_of_arithmetic_with_differentiable_agents/)  
 **会议**: NeurIPS 2025 (MATH-AI Workshop)  
 **arXiv**: [2511.22751](https://arxiv.org/abs/2511.22751)  
 **代码**: [GitHub](https://github.com/dngfra/differentiable-exact-algorithmic-learner)  

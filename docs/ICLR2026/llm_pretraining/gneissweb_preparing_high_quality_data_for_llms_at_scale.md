@@ -13,8 +13,12 @@ tags:
   - "集成过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GneissWeb: Preparing High Quality Data for LLMs at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/](https://papernotes.org/ICLR2026/llm_pretraining/gneissweb_preparing_high_quality_data_for_llms_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NRWUAo075J](https://openreview.net/forum?id=NRWUAo075J)  
 **代码**: [IBM/data-prep-kit](https://github.com/IBM/data-prep-kit) · [数据集 ibm-granite/GneissWeb](https://huggingface.co/datasets/ibm-granite/GneissWeb)  

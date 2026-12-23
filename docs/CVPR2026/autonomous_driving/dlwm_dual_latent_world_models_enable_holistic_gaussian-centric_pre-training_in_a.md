@@ -13,8 +13,12 @@ tags:
   - "运动规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/](https://papernotes.org/CVPR2026/autonomous_driving/dlwm_dual_latent_world_models_enable_holistic_gaussian-centric_pre-training_in_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00969](https://arxiv.org/abs/2604.00969)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "DH-FaceEmoVid-150"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoEE: Mixture of Emotion Experts for Audio-Driven Portrait Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/](https://papernotes.org/CVPR2025/human_understanding/moee_mixture_of_emotion_experts_for_audio-driven_portrait_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.01808](https://arxiv.org/abs/2501.01808)  
 **代码**: 待确认（数据集将公开发布）  

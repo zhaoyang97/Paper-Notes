@@ -13,8 +13,12 @@ tags:
   - "反物理场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $PhyWorldBench$: A Comprehensive Evaluation of Physical Realism in Text-to-Video Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/](https://papernotes.org/ICLR2026/video_generation/phyworldbench_a_comprehensive_evaluation_of_physical_realism_in_text-to-video_mo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rlZeILv3fm](https://openreview.net/forum?id=rlZeILv3fm)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "零样本注册"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORM: Segment, Track, and Object Re-Localization from a Single Image
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/](https://papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.09771](https://arxiv.org/abs/2511.09771)  
 **代码**: https://github.com/YuDeng321/STORM  

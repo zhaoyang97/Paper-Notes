@@ -13,8 +13,12 @@ tags:
   - "教师采样方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single-Sample: Reliable Multi-Sample Distillation for Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/beyond_single-sample_reliable_multi-sample_distillation_for_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11423](https://arxiv.org/abs/2603.11423)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Chronos 压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/](https://papernotes.org/ICLR2026/time_series/understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axR2KZwaD3](https://openreview.net/forum?id=axR2KZwaD3)  
 **代码**: https://github.com/amazon-science/tsfm-compression  

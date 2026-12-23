@@ -13,8 +13,12 @@ tags:
   - "无损加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Morse: Dual-Sampling for Lossless Acceleration of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/](https://papernotes.org/ICML2025/image_generation/morse_dual-sampling_for_lossless_acceleration_of_diffusion_models/)  
 **会议**: ICML2025  
 **arXiv**: [2506.18251](https://arxiv.org/abs/2506.18251)  
 **代码**: [deep-optimization/Morse](https://github.com/deep-optimization/Morse)  

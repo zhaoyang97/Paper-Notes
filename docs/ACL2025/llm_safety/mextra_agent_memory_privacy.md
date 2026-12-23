@@ -13,8 +13,12 @@ tags:
   - "Agent安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Privacy Risks in LLM Agent Memory
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/](https://papernotes.org/ACL2025/llm_safety/mextra_agent_memory_privacy/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13172](https://arxiv.org/abs/2502.13172)  
 **代码**: [https://github.com/wangbo9719/MEXTRA](https://github.com/wangbo9719/MEXTRA)  

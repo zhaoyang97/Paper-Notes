@@ -13,8 +13,12 @@ tags:
   - "MRI reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Architecture-Agnostic Untrained Network Priors for Image Reconstruction with Frequency Regularization
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/](https://papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)  
 **会议**: ECCV2024  
 **arXiv**: [2312.09988](https://arxiv.org/abs/2312.09988)  
 **代码**: [GitHub](https://github.com/YilinLiu97/Untrained-Recon)  

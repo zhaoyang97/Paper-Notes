@@ -13,8 +13,12 @@ tags:
   - "可验证奖励强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/](https://papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deria_MedMO_Grounding_and_Understanding_Multimodal_Large_Language_Model_for_Medical_CVPR_2026_paper.html)  
 **代码**: https://github.com/genmilab/MedMO （有）  

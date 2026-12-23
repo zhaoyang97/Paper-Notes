@@ -13,8 +13,12 @@ tags:
   - "跨相机适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpiralDiff: Spiral Diffusion with LoRA for RGB-to-RAW Conversion Across Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/](https://papernotes.org/CVPR2026/object_detection/spiraldiff_spiral_diffusion_with_lora_for_rgb-to-raw_conversion_across_cameras/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.14885](https://arxiv.org/abs/2603.14885)  
 **代码**: [Chuancy-TJU/SpiralDiff](https://github.com/Chuancy-TJU/SpiralDiff)  

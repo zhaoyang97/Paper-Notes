@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMNP: Row-Momentum Normalized Preconditioning for Scalable Matrix-Based Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/](https://papernotes.org/ICML2026/optimization/rmnp_row-momentum_normalized_preconditioning_for_scalable_matrix-based_optimizat/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.20527](https://arxiv.org/abs/2603.20527)  
 **代码**: 论文正文提到「Our code is available at this link」  

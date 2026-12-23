@@ -12,8 +12,12 @@ tags:
   - "感知掩蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CASIAL: Geometric Distortion Robust Image Watermarking
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/](https://papernotes.org/AAAI2027/llm_safety/casial_geometric_distortion_robust_image_watermarking/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2607.26729](https://arxiv.org/abs/2607.26729)  
 **领域**: 安全  

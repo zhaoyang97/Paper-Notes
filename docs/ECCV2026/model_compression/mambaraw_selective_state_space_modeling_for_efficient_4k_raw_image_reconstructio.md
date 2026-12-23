@@ -13,8 +13,12 @@ tags:
   - "能量感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/mambaraw_selective_state_space_modeling_for_efficient_4k_raw_image_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaRaw: Selective State Space Modeling for Efficient 4K Raw Image Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/mambaraw_selective_state_space_modeling_for_efficient_4k_raw_image_reconstructio/](https://papernotes.org/ECCV2026/model_compression/mambaraw_selective_state_space_modeling_for_efficient_4k_raw_image_reconstructio/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24479](https://arxiv.org/abs/2606.24479)  
 **代码**: [https://github.com/Peizeli1/MambaRaw](https://github.com/Peizeli1/MambaRaw)  

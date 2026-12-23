@@ -13,8 +13,12 @@ tags:
   - "多面体校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Polyhedral Conformal Sets for Robust Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/](https://papernotes.org/NeurIPS2026/optimization/learning_polyhedral_conformal_sets_for_robust_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08506](https://arxiv.org/abs/2605.08506)  
 **OpenReview**: [https://openreview.net/forum?id=eeozf66KYf](https://openreview.net/forum?id=eeozf66KYf)  

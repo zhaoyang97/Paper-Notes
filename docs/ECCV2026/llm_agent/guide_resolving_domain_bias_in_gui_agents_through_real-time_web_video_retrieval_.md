@@ -13,8 +13,12 @@ tags:
   - "网络视频检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUIDE: Resolving Domain Bias in GUI Agents through Real-Time Web Video Retrieval and Plug-and-Play Annotation
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/](https://papernotes.org/ECCV2026/llm_agent/guide_resolving_domain_bias_in_gui_agents_through_real-time_web_video_retrieval_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.26266](https://arxiv.org/abs/2603.26266)  
 **论文**: [Project Page](https://sharryXR.github.io/GUIDE/)  

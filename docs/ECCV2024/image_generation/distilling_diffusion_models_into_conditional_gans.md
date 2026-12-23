@@ -13,8 +13,12 @@ tags:
   - "单步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Diffusion Models into Conditional GANs
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/](https://papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.05967](https://arxiv.org/abs/2405.05967)  
 **代码**: 有（项目页面提供）  

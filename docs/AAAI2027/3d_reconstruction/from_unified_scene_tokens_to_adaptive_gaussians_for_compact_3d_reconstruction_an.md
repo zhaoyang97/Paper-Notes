@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Unified Scene Tokens to Adaptive Gaussians for Compact 3D Reconstruction and Understanding
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/](https://papernotes.org/AAAI2027/3d_reconstruction/from_unified_scene_tokens_to_adaptive_gaussians_for_compact_3d_reconstruction_an/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.09495](https://arxiv.org/abs/2612.09495)  
 **领域**: 重建与渲染  

@@ -13,8 +13,12 @@ tags:
   - "实时色彩分级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SA-LUT: Spatial Adaptive 4D Look-Up Table for Photorealistic Style Transfer
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/](https://papernotes.org/ICCV2025/image_generation/sa-lut_spatial_adaptive_4d_look-up_table_for_photorealistic_style_transfer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.13465](https://arxiv.org/abs/2506.13465)  
 **代码**: [https://github.com/Ry3nG/SA-LUT](https://github.com/Ry3nG/SA-LUT)  

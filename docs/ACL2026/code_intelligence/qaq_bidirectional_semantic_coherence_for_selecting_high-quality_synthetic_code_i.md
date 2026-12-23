@@ -13,8 +13,12 @@ tags:
   - "模型分歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QAQ: Bidirectional Semantic Coherence for Selecting High-Quality Synthetic Code Instructions
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/](https://papernotes.org/ACL2026/code_intelligence/qaq_bidirectional_semantic_coherence_for_selecting_high-quality_synthetic_code_i/)  
 **会议**: ACL2026  
 **arXiv**: [2603.12165](https://arxiv.org/abs/2603.12165)  
 **代码**: 未开源  

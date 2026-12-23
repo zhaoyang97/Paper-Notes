@@ -13,8 +13,12 @@ tags:
   - "检索增强事实核查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Lie or Not to Lie? Investigating The Biased Spread of Global Lies by LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/](https://papernotes.org/ACL2026/social_computing/to_lie_or_not_to_lie_investigating_the_biased_spread_of_global_lies_by_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06552](https://arxiv.org/abs/2604.06552)  
 **代码**: [GitHub](https://github.com/zohaib-khan5040/globallies)  

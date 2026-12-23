@@ -13,8 +13,12 @@ tags:
   - "双教师蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/](https://papernotes.org/ICLR2026/vlm_reasoning/vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l1cLdEjESj](https://openreview.net/forum?id=l1cLdEjESj)  
 **项目页**: https://chenhaijier.github.io/Vid-LLM/  

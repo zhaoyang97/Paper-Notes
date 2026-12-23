@@ -13,8 +13,12 @@ tags:
   - "数据高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Histopathology-Genomics Multi-modal Structural Representation Learning for Data-Efficient Precision Oncology
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/](https://papernotes.org/ICLR2026/medical_imaging/histopathology-genomics_multi-modal_structural_representation_learning_for_data-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=24QX6XpvSL](https://openreview.net/forum?id=24QX6XpvSL)  
 **代码**: [https://github.com/WkEEn/MSRL](https://github.com/WkEEn/MSRL)  

@@ -13,8 +13,12 @@ tags:
   - "随机最优控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Out of Control -- Why Alignment Needs Formal Control Theory (and an Alignment Control Stack)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/](https://papernotes.org/NeurIPS2025/interpretability/out_of_control_--_why_alignment_needs_formal_control_theory_and_an_alignment_con/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17846](https://arxiv.org/abs/2506.17846)  
 **代码**: 无  

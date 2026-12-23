@@ -13,8 +13,12 @@ tags:
   - "元控制器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Stateful Specialization for Adaptive Agent Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/](https://papernotes.org/ICLR2026/model_compression/automated_stateful_specialization_for_adaptive_agent_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UESTP6dR1K](https://openreview.net/forum?id=UESTP6dR1K)  
 **代码**: https://github.com/myanvoos/ASpec  

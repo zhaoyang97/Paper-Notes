@@ -13,8 +13,12 @@ tags:
   - "文学创作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Wrote This Line? Evaluating the Detection of LLM-Generated Classical Chinese Poetry
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/](https://papernotes.org/ACL2026/aigc_detection/who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10101](https://arxiv.org/abs/2604.10101)  
 **代码**: [GitHub](https://github.com/VelikayaScarlet/ChangAn)  

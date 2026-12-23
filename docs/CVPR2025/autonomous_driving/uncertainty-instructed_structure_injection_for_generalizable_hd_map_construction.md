@@ -13,8 +13,12 @@ tags:
   - "蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Instructed Structure Injection for Generalizable HD Map Construction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/](https://papernotes.org/CVPR2025/autonomous_driving/uncertainty-instructed_structure_injection_for_generalizable_hd_map_construction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23109](https://arxiv.org/abs/2503.23109)  
 **代码**: [https://github.com/xiaolul2/UIGenMap](https://github.com/xiaolul2/UIGenMap)  

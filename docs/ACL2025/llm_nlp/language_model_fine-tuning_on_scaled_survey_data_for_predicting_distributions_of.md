@@ -13,8 +13,12 @@ tags:
   - "Wasserstein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Fine-Tuning on Scaled Survey Data for Predicting Distributions of Public Opinions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/](https://papernotes.org/ACL2025/llm_nlp/language_model_fine-tuning_on_scaled_survey_data_for_predicting_distributions_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16761](https://arxiv.org/abs/2502.16761)  
 **代码**: [GitHub](https://github.com/JosephJeesungSuh/subpop)  

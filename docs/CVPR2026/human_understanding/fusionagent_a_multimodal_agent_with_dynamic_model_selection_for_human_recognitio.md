@@ -13,8 +13,12 @@ tags:
   - "强化学习微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FusionAgent: A Multimodal Agent with Dynamic Model Selection for Human Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/](https://papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26908](https://arxiv.org/abs/2603.26908)  
 **代码**: [https://github.com/FusionAgent](https://github.com/FusionAgent) (项目页面)  

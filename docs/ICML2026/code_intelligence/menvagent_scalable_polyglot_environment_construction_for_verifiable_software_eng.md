@@ -13,8 +13,12 @@ tags:
   - "SWE 数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEnvAgent: Scalable Polyglot Environment Construction for Verifiable Software Engineering
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/](https://papernotes.org/ICML2026/code_intelligence/menvagent_scalable_polyglot_environment_construction_for_verifiable_software_eng/)  
 **会议**: ICML2026  
 **arXiv**: [2601.22859](https://arxiv.org/abs/2601.22859)  
 **代码**: 已开源（论文称 code/benchmark/dataset 均在 GitHub，链接以原文为准）  

@@ -13,8 +13,12 @@ tags:
   - "可信AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistency in Language Models: Current Landscape, Challenges, and Future Directions
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/](https://papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/)  
 **会议**: ICML 2025 (Workshop on Reliable and Responsible Foundation Models)  
 **arXiv**: [2505.00268](https://arxiv.org/abs/2505.00268)  
 **代码**: 无  

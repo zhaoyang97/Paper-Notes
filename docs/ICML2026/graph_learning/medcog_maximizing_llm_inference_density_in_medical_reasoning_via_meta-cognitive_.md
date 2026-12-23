@@ -13,8 +13,12 @@ tags:
   - "按需推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCoG: Maximizing LLM Inference Density in Medical Reasoning via Meta-Cognitive Regulation
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/](https://papernotes.org/ICML2026/graph_learning/medcog_maximizing_llm_inference_density_in_medical_reasoning_via_meta-cognitive_/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07905](https://arxiv.org/abs/2602.07905)  
 **代码**: 未公开  

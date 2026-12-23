@@ -13,8 +13,12 @@ tags:
   - "零示范"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/](https://papernotes.org/ICLR2026/robotics/robotic_manipulation_by_imitating_generated_videos_without_physical_demonstratio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tv0Sz8A9Tc](https://openreview.net/forum?id=tv0Sz8A9Tc)  
 **论文**: [项目页 rigvid-robot.github.io](https://rigvid-robot.github.io/)  

@@ -12,8 +12,12 @@ tags:
   - "有害内容对抗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterspeech the Ultimate Shield! Multi-Conditioned Counterspeech Generation through Attributed Prefix Learning
 
+**网页版**: [https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/](https://papernotes.org/ACL2025/others/hippro_counterspeech_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11958](https://arxiv.org/abs/2505.11958)  
 **代码**: GitHub 开源  

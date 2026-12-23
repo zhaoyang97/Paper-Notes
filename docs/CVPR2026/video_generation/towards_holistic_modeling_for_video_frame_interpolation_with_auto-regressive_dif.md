@@ -13,8 +13,12 @@ tags:
   - "4K 可扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Holistic Modeling for Video Frame Interpolation with Auto-regressive Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/](https://papernotes.org/CVPR2026/video_generation/towards_holistic_modeling_for_video_frame_interpolation_with_auto-regressive_dif/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Towards_Holistic_Modeling_for_Video_Frame_Interpolation_with_Auto-regressive_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/xypeng9903/LDF-VFI  

@@ -13,8 +13,12 @@ tags:
   - "context window"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Bit-Size Transformers Are Turing Complete
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/](https://papernotes.org/NeurIPS2025/llm_efficiency/constant_bit-size_transformers_are_turing_complete/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12027](https://arxiv.org/abs/2506.12027)  
 **代码**: 无  

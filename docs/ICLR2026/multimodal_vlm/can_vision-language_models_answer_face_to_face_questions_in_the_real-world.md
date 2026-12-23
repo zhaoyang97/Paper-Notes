@@ -13,8 +13,12 @@ tags:
   - "streaming VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Vision-Language Models Answer Face to Face Questions in the Real-World?
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/](https://papernotes.org/ICLR2026/multimodal_vlm/can_vision-language_models_answer_face_to_face_questions_in_the_real-world/)  
 **会议**: ICLR2026  
 **arXiv**: [2503.19356](https://arxiv.org/abs/2503.19356)  
 **代码**: [https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd](https://www.qualcomm.com/developer/software/qualcomm-interactive-video-dataset-qivd)  

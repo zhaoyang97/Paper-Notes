@@ -13,8 +13,12 @@ tags:
   - "AprilTag"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Corners to Fiducial Tags: Revisiting Checkerboard Calibration for Event Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/](https://papernotes.org/CVPR2026/localization_slam/from_corners_to_fiducial_tags_revisiting_checkerboard_calibration_for_event_came/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ryu_From_Corners_to_Fiducial_Tags_Revisiting_Checkerboard_Calibration_for_Event_CVPR_2026_paper.html)  
 **代码**: [项目页](https://vision3dlab.github.io/corner2tag/)  

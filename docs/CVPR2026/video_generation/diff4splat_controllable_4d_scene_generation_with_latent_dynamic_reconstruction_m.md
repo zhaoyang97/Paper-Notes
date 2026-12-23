@@ -13,8 +13,12 @@ tags:
   - "前馈式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff4Splat: Repurposing Video Diffusion Models for Dynamic Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/](https://papernotes.org/CVPR2026/video_generation/diff4splat_controllable_4d_scene_generation_with_latent_dynamic_reconstruction_m/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.00503](https://arxiv.org/abs/2511.00503)  
 **代码**: [项目页面](https://paulpanwang.github.io/Diff4Splat)  

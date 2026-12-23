@@ -13,8 +13,12 @@ tags:
   - "比例搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple Searching from Training: Scaling Data Mixing via Model Merging for Large Language Model Pre-training
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/](https://papernotes.org/ICML2026/model_compression/decouple_searching_from_training_scaling_data_mixing_via_model_merging_for_large/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00747](https://arxiv.org/abs/2602.00747)  
 **代码**: https://github.com/Lucius-lsr/DeMix  

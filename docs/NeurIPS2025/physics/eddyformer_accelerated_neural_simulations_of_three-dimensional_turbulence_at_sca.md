@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EddyFormer: Accelerated Neural Simulations of Three-Dimensional Turbulence at Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/](https://papernotes.org/NeurIPS2025/physics/eddyformer_accelerated_neural_simulations_of_three-dimensional_turbulence_at_sca/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24173](https://arxiv.org/abs/2510.24173)  
 **代码**: [https://github.com/ASK-Berkeley/EddyFormer](https://github.com/ASK-Berkeley/EddyFormer)  

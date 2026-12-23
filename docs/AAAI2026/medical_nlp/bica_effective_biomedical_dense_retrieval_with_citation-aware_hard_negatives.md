@@ -13,8 +13,12 @@ tags:
   - "PubMed"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/](https://papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.08029](https://arxiv.org/abs/2511.08029)  
 **代码**: [bisect-group/BiCA](https://github.com/bisect-group/BiCA)  

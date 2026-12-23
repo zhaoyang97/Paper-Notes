@@ -12,8 +12,12 @@ tags:
   - "顶点采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinMix: Data Mixing as Linear Domain Attribution
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/](https://papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.37390](https://arxiv.org/abs/2610.37390)  
 **OpenReview**: [https://openreview.net/forum?id=VO8iMqGA6p](https://openreview.net/forum?id=VO8iMqGA6p)  

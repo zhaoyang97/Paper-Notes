@@ -13,8 +13,12 @@ tags:
   - "Hallucination Reduction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Importance Sampling for Multi-Negative Multimodal Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/](https://papernotes.org/ICLR2026/multimodal_vlm/importance_sampling_for_multi-negative_multimodal_direct_preference_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HEFPwoGtTj](https://openreview.net/forum?id=HEFPwoGtTj)  
 **代码**: 待确认  

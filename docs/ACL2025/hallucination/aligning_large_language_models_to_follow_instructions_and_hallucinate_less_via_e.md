@@ -13,8 +13,12 @@ tags:
   - "内部一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Large Language Models to Follow Instructions and Hallucinate Less via Effective Data Filtering
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/](https://papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.07340](https://arxiv.org/abs/2502.07340)  
 **代码**: [GitHub](https://github.com/S1s-Z/NOVA)  

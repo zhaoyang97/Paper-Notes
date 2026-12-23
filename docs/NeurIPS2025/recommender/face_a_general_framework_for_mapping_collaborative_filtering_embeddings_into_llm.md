@@ -13,8 +13,12 @@ tags:
   - "可解释推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/](https://papernotes.org/NeurIPS2025/recommender/face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15729](https://arxiv.org/abs/2510.15729)  
 **代码**: [https://github.com/YixinRoll/FACE](https://github.com/YixinRoll/FACE)  

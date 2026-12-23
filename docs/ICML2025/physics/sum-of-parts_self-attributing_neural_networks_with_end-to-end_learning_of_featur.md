@@ -8,8 +8,12 @@ tags:
   - "物理/科学计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sum-of-Parts: Self-Attributing Neural Networks with End-to-End Learning of Feature Groups
 
+**网页版**: [https://papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/](https://papernotes.org/ICML2025/physics/sum-of-parts_self-attributing_neural_networks_with_end-to-end_learning_of_featur/)  
 **会议**: ICML 2025  
 **arXiv**: [2310.16316](https://arxiv.org/abs/2310.16316)  
 **领域**: 可解释性  

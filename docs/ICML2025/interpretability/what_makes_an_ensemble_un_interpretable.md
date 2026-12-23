@@ -13,8 +13,12 @@ tags:
   - "transparency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an Ensemble (Un)interpretable?
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/](https://papernotes.org/ICML2025/interpretability/what_makes_an_ensemble_un_interpretable/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08216](https://arxiv.org/abs/2506.08216)  
 **代码**: 无  

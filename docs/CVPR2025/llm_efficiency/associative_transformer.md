@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Associative Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/](https://papernotes.org/CVPR2025/llm_efficiency/associative_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2309.12862](https://arxiv.org/abs/2309.12862)  
 **代码**: 暂无公开  

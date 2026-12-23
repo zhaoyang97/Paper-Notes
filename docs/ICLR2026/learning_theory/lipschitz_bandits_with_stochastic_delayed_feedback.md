@@ -15,8 +15,12 @@ tags:
   - "分位数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lipschitz Bandits with Stochastic Delayed Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/](https://papernotes.org/ICLR2026/learning_theory/lipschitz_bandits_with_stochastic_delayed_feedback/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00309](https://arxiv.org/abs/2510.00309)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "knowledge transmission"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Noisy Path from Source to Citation: Measuring How Scholars Engage with Past Research
 
+**网页版**: [https://papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/](https://papernotes.org/ACL2025/others/the_noisy_path_from_source_to_citation_measuring_how_scholars_engage_with_past_r/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20581](https://arxiv.org/abs/2502.20581)  
 **代码**: [hongcchen/citation](https://github.com/hongcchen/citation)  

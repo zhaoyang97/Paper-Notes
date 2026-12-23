@@ -13,8 +13,12 @@ tags:
   - "符号回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/](https://papernotes.org/AAAI2026/computational_biology/efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15977](https://arxiv.org/abs/2511.15977)  
 **代码**: 无（商业产品StrataRisk™相关）  

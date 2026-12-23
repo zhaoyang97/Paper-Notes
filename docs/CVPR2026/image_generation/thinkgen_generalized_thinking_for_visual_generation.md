@@ -13,8 +13,12 @@ tags:
   - "统一生成框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkGen: Generalized Thinking for Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/](https://papernotes.org/CVPR2026/image_generation/thinkgen_generalized_thinking_for_visual_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_ThinkGen_Generalized_Thinking_for_Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/jiaosiyuu/ThinkGen  

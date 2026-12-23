@@ -13,8 +13,12 @@ tags:
   - "潜在扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Dance-to-Music Generation via Negative Conditioning Latent Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/](https://papernotes.org/CVPR2025/audio_speech/enhancing_dance-to-music_generation_via_negative_conditioning_latent_diffusion_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22138](https://arxiv.org/abs/2503.22138)  
 **代码**: [https://github.com/Changchangsun/PN-Diffusion](https://github.com/Changchangsun/PN-Diffusion)  

@@ -13,8 +13,12 @@ tags:
   - "大学录取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Fair Representations with Kolmogorov-Arnold Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/](https://papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11767](https://arxiv.org/abs/2511.11767)  
 **代码**: 无  

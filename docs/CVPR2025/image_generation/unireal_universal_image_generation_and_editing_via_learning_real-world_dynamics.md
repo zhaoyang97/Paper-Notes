@@ -13,8 +13,12 @@ tags:
   - "多任务生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniReal: Universal Image Generation and Editing via Learning Real-world Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/](https://papernotes.org/CVPR2025/image_generation/unireal_universal_image_generation_and_editing_via_learning_real-world_dynamics/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07774](https://arxiv.org/abs/2412.07774)  
 **代码**: [项目页面](https://xavierchen34.github.io/UniReal-Page/)  

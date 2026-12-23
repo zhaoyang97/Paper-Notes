@@ -12,8 +12,12 @@ tags:
   - "FFT 加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting F-measure Optimization in Multi-Label Classification: A Sampling-based Approach
 
+**网页版**: [https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/](https://papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Revisiting_F-measure_Optimization_in_Multi-Label_Classification_A_Sampling-based_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZixunWang/MLC-F1-Sampling  

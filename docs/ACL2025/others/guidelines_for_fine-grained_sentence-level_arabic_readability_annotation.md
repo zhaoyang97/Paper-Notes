@@ -12,8 +12,12 @@ tags:
   - "Text Complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guidelines for Fine-grained Sentence-level Arabic Readability Annotation
 
+**网页版**: [https://papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/](https://papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.08674](https://arxiv.org/abs/2410.08674)  
 **代码**: 有（公开数据集和标注指南）  

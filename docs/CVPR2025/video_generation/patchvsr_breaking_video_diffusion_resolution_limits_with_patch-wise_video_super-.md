@@ -13,8 +13,12 @@ tags:
   - "双分支适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchVSR: Breaking Video Diffusion Resolution Limits with Patch-Wise Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/](https://papernotes.org/CVPR2025/video_generation/patchvsr_breaking_video_diffusion_resolution_limits_with_patch-wise_video_super-/)  
 **会议**: CVPR 2025  
 **arXiv**: [2509.26025](https://arxiv.org/abs/2509.26025)  
 **代码**: 无  

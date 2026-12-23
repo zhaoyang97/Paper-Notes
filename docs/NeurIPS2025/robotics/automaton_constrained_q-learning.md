@@ -13,8 +13,12 @@ tags:
   - "CMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automaton Constrained Q-Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/](https://papernotes.org/NeurIPS2025/robotics/automaton_constrained_q-learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05061](https://arxiv.org/abs/2510.05061)  
 **代码**: 无  

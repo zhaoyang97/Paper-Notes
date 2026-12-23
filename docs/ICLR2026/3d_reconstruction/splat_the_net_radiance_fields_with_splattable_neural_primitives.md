@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat the Net: Radiance Fields with Splattable Neural Primitives
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/](https://papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v3ejhJxT1W](https://openreview.net/forum?id=v3ejhJxT1W)  
 **论文**: [项目主页](https://vcai.mpi-inf.mpg.de/projects/SplatNet/)  

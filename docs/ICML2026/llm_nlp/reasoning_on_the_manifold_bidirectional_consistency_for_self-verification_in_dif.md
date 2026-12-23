@@ -13,8 +13,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/reasoning_on_the_manifold_bidirectional_consistency_for_self-verification_in_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning on the Manifold: Bidirectional Consistency for Self-Verification in Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/reasoning_on_the_manifold_bidirectional_consistency_for_self-verification_in_dif/](https://papernotes.org/ICML2026/llm_nlp/reasoning_on_the_manifold_bidirectional_consistency_for_self-verification_in_dif/)  
 **会议**: ICML2026  
 **arXiv**: [2604.16565](https://arxiv.org/abs/2604.16565)  
 **代码**: 待确认  

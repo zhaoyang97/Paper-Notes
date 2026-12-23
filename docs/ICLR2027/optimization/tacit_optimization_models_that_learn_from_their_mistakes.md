@@ -13,8 +13,12 @@ tags:
   - "割平面与模板"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACIT: Optimization Models that Learn from Their Mistakes
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/](https://papernotes.org/ICLR2027/optimization/tacit_optimization_models_that_learn_from_their_mistakes/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38434](https://arxiv.org/abs/2609.38434)  
 **OpenReview**: [https://openreview.net/forum?id=VCf1kb8ntA](https://openreview.net/forum?id=VCf1kb8ntA)  

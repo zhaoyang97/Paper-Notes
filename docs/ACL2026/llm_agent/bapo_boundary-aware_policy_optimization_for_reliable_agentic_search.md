@@ -13,8 +13,12 @@ tags:
   - "可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAPO: Boundary-Aware Policy Optimization for Reliable Agentic Search
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/](https://papernotes.org/ACL2026/llm_agent/bapo_boundary-aware_policy_optimization_for_reliable_agentic_search/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.11037](https://arxiv.org/abs/2601.11037)  
 **代码**: https://github.com/Liushiyu-0709/BAPO-Reliable-Search (有)  

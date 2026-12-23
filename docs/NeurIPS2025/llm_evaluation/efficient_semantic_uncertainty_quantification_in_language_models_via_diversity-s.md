@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Semantic Uncertainty Quantification in Language Models via Diversity-Steered Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/](https://papernotes.org/NeurIPS2025/llm_evaluation/efficient_semantic_uncertainty_quantification_in_language_models_via_diversity-s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21310](https://arxiv.org/abs/2510.21310)  
 **代码**: 无  

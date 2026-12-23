@@ -13,8 +13,12 @@ tags:
   - "refusal 激励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowRL: Exploring Knowledgeable Reinforcement Learning for Factuality
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/](https://papernotes.org/ACL2026/reinforcement_learning/knowrl_exploring_knowledgeable_reinforcement_learning_for_factuality/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.19807](https://arxiv.org/abs/2506.19807)  
 **代码**: https://github.com/zjunlp/KnowRL  

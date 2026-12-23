@@ -13,8 +13,12 @@ tags:
   - "预训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KoCo: Conditioning Language Model Pre-training on Knowledge Coordinates
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/](https://papernotes.org/ACL2026/llm_pretraining/koco_conditioning_language_model_pre-training_on_knowledge_coordinates/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12397](https://arxiv.org/abs/2604.12397)  
 **代码**: 无  

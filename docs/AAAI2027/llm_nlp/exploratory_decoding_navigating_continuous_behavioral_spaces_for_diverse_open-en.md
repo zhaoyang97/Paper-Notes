@@ -13,8 +13,12 @@ tags:
   - "语义聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/](https://papernotes.org/AAAI2027/llm_nlp/exploratory_decoding_navigating_continuous_behavioral_spaces_for_diverse_open-en/)  
 **会议**: AAAI 2027（作者自报录用，未独立核验）  
 **arXiv**: [2612.03587](https://arxiv.org/abs/2612.03587)  
 **代码**: [https://github.com/KaihuaTang/ExploratoryDecoding](https://github.com/KaihuaTang/ExploratoryDecoding)  

@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussFusion: Improving 3D Reconstruction in the Wild with A Geometry-Informed Video Generator
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussfusion_improving_3d_reconstruction_in_the_wild_with_a_geometry-informed_vid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25053](https://arxiv.org/abs/2603.25053)  
 **代码**: 无  

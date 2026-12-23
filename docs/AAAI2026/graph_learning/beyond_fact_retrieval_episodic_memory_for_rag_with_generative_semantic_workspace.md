@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fact Retrieval: Episodic Memory for RAG with Generative Semantic Workspaces
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/](https://papernotes.org/AAAI2026/graph_learning/beyond_fact_retrieval_episodic_memory_for_rag_with_generative_semantic_workspace/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.07587](https://arxiv.org/abs/2511.07587)  
 **代码**: [有](https://github.com/roychowdhuryresearch/gsw-memory)  

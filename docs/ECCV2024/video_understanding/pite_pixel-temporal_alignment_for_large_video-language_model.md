@@ -12,8 +12,12 @@ tags:
   - "instruction tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiTe: Pixel-Temporal Alignment for Large Video-Language Model
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/](https://papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.07239](https://arxiv.org/abs/2409.07239)  
 **代码**: [https://github.com/yliu-cs/PiTe](https://github.com/yliu-cs/PiTe)  

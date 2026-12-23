@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Distance Distracts: Representation Distance Bias in BT-Loss for Reward Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/](https://papernotes.org/ICML2026/llm_alignment/when_distance_distracts_representation_distance_bias_in_bt-loss_for_reward_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.06343](https://arxiv.org/abs/2512.06343)  
 **代码**: 待确认  

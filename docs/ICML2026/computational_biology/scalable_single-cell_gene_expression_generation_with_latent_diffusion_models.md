@@ -14,8 +14,12 @@ tags:
   - "多条件 CFG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Single-Cell Gene Expression Generation with Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/](https://papernotes.org/ICML2026/computational_biology/scalable_single-cell_gene_expression_generation_with_latent_diffusion_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.02986](https://arxiv.org/abs/2511.02986)  
 **代码**: https://github.com/czi-ai/scldm (有)  

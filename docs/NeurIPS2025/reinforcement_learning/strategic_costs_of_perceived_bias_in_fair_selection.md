@@ -13,8 +13,12 @@ tags:
   - "社会福利"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/strategic_costs_of_perceived_bias_in_fair_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Costs of Perceived Bias in Fair Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/strategic_costs_of_perceived_bias_in_fair_selection/](https://papernotes.org/NeurIPS2025/reinforcement_learning/strategic_costs_of_perceived_bias_in_fair_selection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20606](https://arxiv.org/abs/2510.20606)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "物体恒存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Primitive-Mâché: Glueing Primitives for Persistent 4D Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/4d_primitive-mache_glueing_primitives_for_persistent_4d_scene_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mazur_4D_Primitive-Mache_Glueing_Primitives_for_Persistent_4D_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 项目页 https://makezur.github.io/4DPM/ （未明确给出代码仓库）  

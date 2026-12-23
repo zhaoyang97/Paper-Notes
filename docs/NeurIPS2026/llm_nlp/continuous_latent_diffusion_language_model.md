@@ -14,8 +14,12 @@ tags:
   - "非自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Latent Diffusion Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06548](https://arxiv.org/abs/2605.06548)  
 **论文**: [https://arxiv.org/abs/2605.06548](https://arxiv.org/abs/2605.06548)  

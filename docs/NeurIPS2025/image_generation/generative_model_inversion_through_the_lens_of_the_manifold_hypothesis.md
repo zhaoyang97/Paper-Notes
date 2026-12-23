@@ -13,8 +13,12 @@ tags:
   - "隐私安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Model Inversion Through the Lens of the Manifold Hypothesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/](https://papernotes.org/NeurIPS2025/image_generation/generative_model_inversion_through_the_lens_of_the_manifold_hypothesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20177](https://arxiv.org/abs/2509.20177)  
 **作者**: Xiong Peng, Bo Han, Fengfei Yu, Tongliang Liu, Feng Liu, Mingyuan Zhou

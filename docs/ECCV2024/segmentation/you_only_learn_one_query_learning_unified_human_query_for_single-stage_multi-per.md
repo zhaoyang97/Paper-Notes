@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Only Learn One Query: Learning Unified Human Query for Single-Stage Multi-Person Multi-Task Human-Centric Perception
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.05525](https://arxiv.org/abs/2312.05525)  
 **代码**: [https://github.com/lishuhuai527/COCO-UniHuman](https://github.com/lishuhuai527/COCO-UniHuman)  

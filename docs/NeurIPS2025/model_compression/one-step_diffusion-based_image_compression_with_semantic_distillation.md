@@ -13,8 +13,12 @@ tags:
   - "生成式编解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Diffusion-Based Image Compression with Semantic Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/](https://papernotes.org/NeurIPS2025/model_compression/one-step_diffusion-based_image_compression_with_semantic_distillation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16687](https://arxiv.org/abs/2505.16687)  
 **代码**: [onedc-codec.github.io](https://onedc-codec.github.io/)  

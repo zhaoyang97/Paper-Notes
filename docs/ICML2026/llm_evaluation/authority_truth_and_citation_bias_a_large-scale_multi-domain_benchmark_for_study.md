@@ -13,8 +13,12 @@ tags:
   - "多领域基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/](https://papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13104](https://arxiv.org/abs/2606.13104)  
 **代码**: https://github.com/floating-reeds/AuthorityBench  

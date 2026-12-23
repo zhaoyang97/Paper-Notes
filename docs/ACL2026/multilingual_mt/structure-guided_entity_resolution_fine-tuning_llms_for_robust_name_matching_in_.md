@@ -14,8 +14,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Guided Entity Resolution: Fine-Tuning LLMs for Robust Name Matching in Complex Linguistic Contexts
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/](https://papernotes.org/ACL2026/multilingual_mt/structure-guided_entity_resolution_fine-tuning_llms_for_robust_name_matching_in_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.23597](https://arxiv.org/abs/2605.23597)  
 **代码**: 待确认  

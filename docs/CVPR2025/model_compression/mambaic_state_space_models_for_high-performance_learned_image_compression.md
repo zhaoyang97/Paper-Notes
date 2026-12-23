@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaIC: State Space Models for High-Performance Learned Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/](https://papernotes.org/CVPR2025/model_compression/mambaic_state_space_models_for_high-performance_learned_image_compression/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12461](https://arxiv.org/abs/2503.12461)  
 **代码**: [GitHub](https://github.com/AuroraZengfh/MambaIC)  

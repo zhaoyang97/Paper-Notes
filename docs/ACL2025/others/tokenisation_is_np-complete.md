@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/tokenisation_is_np-complete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenisation is NP-Complete
 
+- **网页版**: [https://papernotes.org/ACL2025/others/tokenisation_is_np-complete/](https://papernotes.org/ACL2025/others/tokenisation_is_np-complete/)
 - **会议**: ACL 2025
 - **arXiv**: [2412.15210](https://arxiv.org/abs/2412.15210)
 - **代码**: 未提供

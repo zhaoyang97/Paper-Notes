@@ -13,8 +13,12 @@ tags:
   - "多策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOTIF: Multi-strategy Optimization via Turn-based Interactive Framework
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/](https://papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.03929](https://arxiv.org/abs/2508.03929)  
 **代码**: [https://github.com/HaiAu2501/MOTIF](https://github.com/HaiAu2501/MOTIF)  

@@ -13,8 +13,12 @@ tags:
   - "权重扩散生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Space Representation Learning via Neural Field Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/](https://papernotes.org/CVPR2026/self_supervised/weight_space_representation_learning_via_neural_field_adaptation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Weight_Space_Representation_Learning_via_Neural_Field_Adaptation_CVPR_2026_paper.html)  
 **代码**: 待确认  

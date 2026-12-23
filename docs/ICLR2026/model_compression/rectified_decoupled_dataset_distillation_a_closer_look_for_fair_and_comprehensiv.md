@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified Decoupled Dataset Distillation: A Closer Look for Fair and Comprehensive Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/](https://papernotes.org/ICLR2026/model_compression/rectified_decoupled_dataset_distillation_a_closer_look_for_fair_and_comprehensiv/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.19743](https://arxiv.org/abs/2509.19743)  
 **代码**: [GitHub](https://github.com/ndhg1213/RD3)  

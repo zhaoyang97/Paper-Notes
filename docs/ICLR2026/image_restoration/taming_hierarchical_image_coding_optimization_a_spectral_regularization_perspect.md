@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Hierarchical Image Coding Optimization: A Spectral Regularization Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/](https://papernotes.org/ICLR2026/image_restoration/taming_hierarchical_image_coding_optimization_a_spectral_regularization_perspect/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lO6I66lweK](https://openreview.net/forum?id=lO6I66lweK)  
 **代码**: 无  

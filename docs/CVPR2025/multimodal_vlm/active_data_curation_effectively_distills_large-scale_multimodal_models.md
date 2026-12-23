@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Data Curation Effectively Distills Large-Scale Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/](https://papernotes.org/CVPR2025/multimodal_vlm/active_data_curation_effectively_distills_large-scale_multimodal_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18674](https://arxiv.org/abs/2411.18674)  
 **代码**: 无  

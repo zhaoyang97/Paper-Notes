@@ -13,8 +13,12 @@ tags:
   - "dual-channel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaterialMVP: Illumination-Invariant Material Generation via Multi-view PBR Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/](https://papernotes.org/ICCV2025/3d_generation/materialmvp_illumination-invariant_material_generation_via_multi-view_pbr_diffus/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10289](https://arxiv.org/abs/2503.10289)  
 **代码**: [GitHub](https://github.com/ZebinHe/MaterialMVP)  

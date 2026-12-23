@@ -12,8 +12,12 @@ tags:
   - "高质量数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Learning Rate Decay Wastes Your Best Data in Curriculum-Based LLM Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/](https://papernotes.org/ICLR2026/llm_pretraining/how_learning_rate_decay_wastes_your_best_data_in_curriculum-based_llm_pretrainin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T5wkZJqzkz](https://openreview.net/forum?id=T5wkZJqzkz)  
 **领域**: LLM 预训练 / 课程学习 / 优化  

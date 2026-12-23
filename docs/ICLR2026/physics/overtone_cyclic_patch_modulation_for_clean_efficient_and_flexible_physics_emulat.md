@@ -13,8 +13,12 @@ tags:
   - "算力自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overtone: Cyclic Patch Modulation for Clean, Efficient, and Flexible Physics Emulators
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/](https://papernotes.org/ICLR2026/physics/overtone_cyclic_patch_modulation_for_clean_efficient_and_flexible_physics_emulat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=itUo64aUeK](https://openreview.net/forum?id=itUo64aUeK)  
 **代码**: https://github.com/payelmuk150/patch-modulator  

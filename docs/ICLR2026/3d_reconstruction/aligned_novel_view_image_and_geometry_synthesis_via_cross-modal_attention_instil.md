@@ -13,8 +13,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligned Novel View Image and Geometry Synthesis via Cross-modal Attention Instillation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/](https://papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vjvwYexMQn](https://openreview.net/forum?id=vjvwYexMQn)  
 **代码**: [https://cvlab-kaist.github.io/MoAI/](https://cvlab-kaist.github.io/MoAI/)  

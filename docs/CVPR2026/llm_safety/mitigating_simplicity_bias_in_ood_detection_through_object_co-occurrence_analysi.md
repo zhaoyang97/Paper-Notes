@@ -13,8 +13,12 @@ tags:
   - "分而治之打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Simplicity Bias in OOD Detection through Object Co-occurrence Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/](https://papernotes.org/CVPR2026/llm_safety/mitigating_simplicity_bias_in_ood_detection_through_object_co-occurrence_analysi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Mitigating_Simplicity_Bias_in_OOD_Detection_through_Object_Co-occurrence_Analysis_CVPR_2026_paper.html)  
 **代码**: https://github.com/MichaelMcQueen/OCO  

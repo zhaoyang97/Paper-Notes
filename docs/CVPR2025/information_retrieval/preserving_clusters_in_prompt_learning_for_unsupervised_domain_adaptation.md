@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Clusters in Prompt Learning for Unsupervised Domain Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/](https://papernotes.org/CVPR2025/information_retrieval/preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.11493](https://arxiv.org/abs/2506.11493)  
 **代码**: 无  

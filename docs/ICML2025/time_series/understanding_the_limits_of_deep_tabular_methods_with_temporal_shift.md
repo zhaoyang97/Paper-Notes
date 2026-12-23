@@ -13,8 +13,12 @@ tags:
   - "傅里叶级数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Limits of Deep Tabular Methods with Temporal Shift
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/](https://papernotes.org/ICML2025/time_series/understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.20260](https://arxiv.org/abs/2502.20260)  
 **代码**: [有](https://github.com/LAMDA-Tabular/Tabular-Temporal-Shift)  

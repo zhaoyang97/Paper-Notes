@@ -13,8 +13,12 @@ tags:
   - "初始化策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Provably Improves the Convergence of Gradient Descent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/](https://papernotes.org/NeurIPS2025/optimization/learning_provably_improves_the_convergence_of_gradient_descent/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.18092](https://arxiv.org/abs/2501.18092)  
 **作者**: Qingyu Song (Xiamen University), Wei Lin, Hong Xu (CUHK)  

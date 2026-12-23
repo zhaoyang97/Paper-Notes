@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Data Mixing Scaling Laws
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/](https://papernotes.org/ICML2026/llm_pretraining/explaining_data_mixing_scaling_laws/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08167](https://arxiv.org/abs/2606.08167)  
 **代码**: https://github.com/meiqwq/Explaining-Data-Mixing-Scaling-Laws  

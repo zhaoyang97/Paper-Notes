@@ -13,8 +13,12 @@ tags:
   - "插入删除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards A Generative Protein Evolution Machine with DPLM-Evo
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/](https://papernotes.org/ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00182](https://arxiv.org/abs/2605.00182)  
 **代码**: 无  

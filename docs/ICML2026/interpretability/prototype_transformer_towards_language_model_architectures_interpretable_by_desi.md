@@ -13,8 +13,12 @@ tags:
   - "行为编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype Transformer: Towards Language Model Architectures Interpretable by Design
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/](https://papernotes.org/ICML2026/interpretability/prototype_transformer_towards_language_model_architectures_interpretable_by_desi/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11852](https://arxiv.org/abs/2602.11852)  
 **代码**: https://github.com/YDYordanov/prototype_transformer  

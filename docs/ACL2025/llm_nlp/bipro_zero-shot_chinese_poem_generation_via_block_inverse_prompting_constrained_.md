@@ -13,8 +13,12 @@ tags:
   - "GLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIPro: Zero-shot Chinese Poem Generation via Block Inverse Prompting Constrained Generation Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/](https://papernotes.org/ACL2025/llm_nlp/bipro_zero-shot_chinese_poem_generation_via_block_inverse_prompting_constrained_/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.13237](https://arxiv.org/abs/2411.13237)  
 **代码**: 无  

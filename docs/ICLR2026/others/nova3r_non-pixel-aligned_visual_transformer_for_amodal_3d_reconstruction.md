@@ -13,8 +13,12 @@ tags:
   - "完整点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOVA3R: Non-pixel-aligned Visual Transformer for Amodal 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/](https://papernotes.org/ICLR2026/others/nova3r_non-pixel-aligned_visual_transformer_for_amodal_3d_reconstruction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04179](https://arxiv.org/abs/2603.04179)  
 **代码**: [项目页面](https://wrchen530.github.io/nova3r)  

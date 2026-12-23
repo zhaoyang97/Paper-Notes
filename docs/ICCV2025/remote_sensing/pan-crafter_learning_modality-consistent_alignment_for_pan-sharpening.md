@@ -13,8 +13,12 @@ tags:
   - "遥感图像融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/](https://papernotes.org/ICCV2025/remote_sensing/pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.23367](https://arxiv.org/abs/2505.23367)  
 **代码**: [https://kaist-viclab.github.io/PAN-Crafter_site](https://kaist-viclab.github.io/PAN-Crafter_site)  

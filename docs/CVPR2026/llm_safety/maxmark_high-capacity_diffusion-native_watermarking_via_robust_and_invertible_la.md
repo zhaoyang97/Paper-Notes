@@ -13,8 +13,12 @@ tags:
   - "纠错码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaxMark: High-Capacity Diffusion-Native Watermarking via Robust and Invertible Latent Embedding
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/](https://papernotes.org/CVPR2026/llm_safety/maxmark_high-capacity_diffusion-native_watermarking_via_robust_and_invertible_la/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_MaxMark_High-Capacity_Diffusion-Native_Watermarking_via_Robust_and_Invertible_Latent_Embedding_CVPR_2026_paper.html)  
 **代码**: https://github.com/SeRAlab/MaxMark  

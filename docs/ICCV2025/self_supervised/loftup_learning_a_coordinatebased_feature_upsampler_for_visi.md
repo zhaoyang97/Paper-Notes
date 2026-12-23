@@ -14,8 +14,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/](https://papernotes.org/ICCV2025/self_supervised/loftup_learning_a_coordinatebased_feature_upsampler_for_visi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.14032](https://arxiv.org/abs/2504.14032)  
 **代码**: [https://github.com/andrehuang/loftup](https://github.com/andrehuang/loftup)  

@@ -13,8 +13,12 @@ tags:
   - "配对数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K/DA: Automated Data Generation Pipeline for Detoxifying Implicitly Offensive Language in Korean
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/](https://papernotes.org/ACL2025/social_computing/kda_automated_data_generation_pipeline_for_detoxifying_implicitly_offensive_lang/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.13513](https://arxiv.org/abs/2506.13513)  
 **代码**: 无（数据集在 CC BY-NC 4.0 下发布）  

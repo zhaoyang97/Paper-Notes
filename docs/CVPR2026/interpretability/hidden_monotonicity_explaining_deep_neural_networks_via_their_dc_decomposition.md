@@ -12,8 +12,12 @@ tags:
   - "ReLU 分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Monotonicity: Explaining Deep Neural Networks via their DC Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/](https://papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zimmermann_Hidden_Monotonicity_Explaining_Deep_Neural_Networks_via_their_DC_Decomposition_CVPR_2026_paper.html)  
 **代码**: 未公开（补充材料含代码）  

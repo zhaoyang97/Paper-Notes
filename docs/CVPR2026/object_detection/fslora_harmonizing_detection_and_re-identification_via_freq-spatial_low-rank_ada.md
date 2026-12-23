@@ -13,8 +13,12 @@ tags:
   - "频域解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSLoRA: Harmonizing Detection and Re-Identification via Freq-Spatial Low-Rank Adapter for One-Stage Person Search
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/](https://papernotes.org/CVPR2026/object_detection/fslora_harmonizing_detection_and_re-identification_via_freq-spatial_low-rank_ada/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_FSLoRA_Harmonizing_Detection_and_Re-Identification_via_Freq-Spatial_Low-Rank_Adapter_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/personsearch/FSLoRA.git  

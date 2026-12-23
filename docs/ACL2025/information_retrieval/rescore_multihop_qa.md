@@ -13,8 +13,12 @@ tags:
   - "LLM distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSCORE: Label-free Iterative Retriever Training for Multi-hop Question Answering with Relevance-Consistency Supervision
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/](https://papernotes.org/ACL2025/information_retrieval/rescore_multihop_qa/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2505.21250](https://arxiv.org/abs/2505.21250)  
 **代码**: [项目页](https://leeds1219.github.io/ReSCORE)  

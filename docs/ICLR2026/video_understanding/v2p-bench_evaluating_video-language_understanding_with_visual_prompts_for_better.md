@@ -13,8 +13,12 @@ tags:
   - "时空理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2P-Bench: Evaluating Video-Language Understanding with Visual Prompts for Better Human-Model Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/](https://papernotes.org/ICLR2026/video_understanding/v2p-bench_evaluating_video-language_understanding_with_visual_prompts_for_better/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l85ODqN0sc](https://openreview.net/forum?id=l85ODqN0sc)  
 **代码**: https://github.com/gaotiexinqu/v2p-bench  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softplus Attention with Re-weighting Boosts Length Extrapolation in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/](https://papernotes.org/ICML2026/physics/softplus_attention_with_re-weighting_boosts_length_extrapolation_in_large_langua/)  
 **会议**: ICML 2026  
 **arXiv**: [2501.13428](https://arxiv.org/abs/2501.13428)  
 **代码**: 论文未明确给出（实验基于 GPT-2 small + RoPE 复现）  

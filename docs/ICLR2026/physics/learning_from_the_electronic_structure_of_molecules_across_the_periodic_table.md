@@ -14,8 +14,12 @@ tags:
   - "DFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Electronic Structure of Molecules across the Periodic Table
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/](https://papernotes.org/ICLR2026/physics/learning_from_the_electronic_structure_of_molecules_across_the_periodic_table/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PS1YS8Wv4t](https://openreview.net/forum?id=PS1YS8Wv4t)  
 **代码**: 待确认  

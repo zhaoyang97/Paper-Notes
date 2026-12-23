@@ -13,8 +13,12 @@ tags:
   - "Non-IID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forgetting Through Transforming: Enabling Federated Unlearning via Class-Aware Representation Transformation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/](https://papernotes.org/ICCV2025/llm_safety/forgetting_through_transforming_enabling_federated_unlearning_via_class-aware_re/)  
 **会议**: ICCV2025  
 **arXiv**: [2410.06848](https://arxiv.org/abs/2410.06848)  
 **代码**: 待确认  

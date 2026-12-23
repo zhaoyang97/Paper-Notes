@@ -13,8 +13,12 @@ tags:
   - "Douglas-Rachford"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/](https://papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2508.10480](https://arxiv.org/abs/2508.10480)  
 **代码**: [github.com/antonioterpin/pinet](https://github.com/antonioterpin/pinet)  

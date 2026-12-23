@@ -13,8 +13,12 @@ tags:
   - "代码质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiFileTest: A Multi-File-Level LLM Unit Test Generation Benchmark and Impact of Error Fixing Mechanisms
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/](https://papernotes.org/ACL2026/llm_evaluation/multifiletest_a_multi-file-level_llm_unit_test_generation_benchmark_and_impact_o/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.06556](https://arxiv.org/abs/2502.06556)  
 **代码**: [GitHub](https://github.com/MultiFileTest)  

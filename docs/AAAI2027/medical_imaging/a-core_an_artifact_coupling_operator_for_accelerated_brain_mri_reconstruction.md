@@ -13,8 +13,12 @@ tags:
   - "数据一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A-CORE: An Artifact Coupling Operator for Accelerated Brain MRI Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/](https://papernotes.org/AAAI2027/medical_imaging/a-core_an_artifact_coupling_operator_for_accelerated_brain_mri_reconstruction/)  
 **会议**: AAAI2027（作者声明录用）  
 **arXiv**: [2612.10175](https://arxiv.org/abs/2612.10175)  
 **领域**: 医学图像  

@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Student Guides Teacher: Weak-to-Strong Inference via Spectral Orthogonal Exploration
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/](https://papernotes.org/ACL2026/llm_alignment/student_guides_teacher_weak-to-strong_inference_via_spectral_orthogonal_explorat/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.06160](https://arxiv.org/abs/2601.06160)  
 **代码**: https://github.com/dayuwang401/spectral-orthogonal-exploration  

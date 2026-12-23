@@ -13,8 +13,12 @@ tags:
   - "相变约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACT: Phase-Like Transition Constraints in Adapter-Based Continual Learning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/](https://papernotes.org/CVPR2026/multimodal_vlm/pact_phase-like_transition_constraints_in_adapter-based_continual_learning_of_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PACT_Phase-Like_Transition_Constraints_in_Adapter-Based_Continual_Learning_of_Vision-Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/xwangrs/PACTCVPR2026.git  

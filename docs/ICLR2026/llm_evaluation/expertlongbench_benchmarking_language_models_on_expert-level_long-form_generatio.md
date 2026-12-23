@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/](https://papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nJvgBolRcR](https://openreview.net/forum?id=nJvgBolRcR)  
 **代码/Leaderboard**: [https://huggingface.co/spaces/launch/ExpertLongBench](https://huggingface.co/spaces/launch/ExpertLongBench)  

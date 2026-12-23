@@ -15,8 +15,12 @@ tags:
   - "universality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Algorithm Emulation in Fixed-Weight Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/](https://papernotes.org/ICLR2026/learning_theory/in-context_algorithm_emulation_in_fixed-weight_transformers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.17550](https://arxiv.org/abs/2508.17550)  
 **代码**: [MAGICS-LAB/algo_emu](https://github.com/MAGICS-LAB/algo_emu)  

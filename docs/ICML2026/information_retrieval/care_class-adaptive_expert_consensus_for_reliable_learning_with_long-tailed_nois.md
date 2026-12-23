@@ -13,8 +13,12 @@ tags:
   - "标签矫正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/](https://papernotes.org/ICML2026/information_retrieval/care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23254](https://arxiv.org/abs/2605.23254)  
 **代码**: https://github.com/qwq123-study/CARE (有)  

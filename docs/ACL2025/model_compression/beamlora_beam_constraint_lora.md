@@ -13,8 +13,12 @@ tags:
   - "dynamic allocation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeamLoRA: Beam-Constraint Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/](https://papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13604](https://arxiv.org/abs/2502.13604)  
 **代码**: [https://github.com/gccnlp/BeamLoRA](https://github.com/gccnlp/BeamLoRA)  

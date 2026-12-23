@@ -14,8 +14,12 @@ tags:
   - "Transferability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/](https://papernotes.org/ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G3uNHQpP7J](https://openreview.net/forum?id=G3uNHQpP7J)  
 **代码**: [https://github.com/RiemannGraph/GraphGlue](https://github.com/RiemannGraph/GraphGlue)  

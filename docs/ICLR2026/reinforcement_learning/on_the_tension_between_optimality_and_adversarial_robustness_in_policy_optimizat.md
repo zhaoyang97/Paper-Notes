@@ -13,8 +13,12 @@ tags:
   - "最优-鲁棒张力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Tension Between Optimality and Adversarial Robustness in Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/](https://papernotes.org/ICLR2026/reinforcement_learning/on_the_tension_between_optimality_and_adversarial_robustness_in_policy_optimizat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ion4VYJWvo](https://openreview.net/forum?id=ion4VYJWvo)  
 **代码**: https://github.com/RyanHaoranLi/BARPO  

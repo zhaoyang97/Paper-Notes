@@ -13,8 +13,12 @@ tags:
   - "homologous preference data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HermesFlow: Seamlessly Closing the Gap in Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/](https://papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12148](https://arxiv.org/abs/2502.12148)  
 **代码**: [https://github.com/Gen-Verse/HermesFlow](https://github.com/Gen-Verse/HermesFlow)  

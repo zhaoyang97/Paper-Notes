@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AP-OOD: Attention Pooling for Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/ap-ood_attention_pooling_for_out-of-distribution_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06031](https://arxiv.org/abs/2602.06031)  
 **代码**: [https://github.com/ml-jku/ap-ood](https://github.com/ml-jku/ap-ood)  

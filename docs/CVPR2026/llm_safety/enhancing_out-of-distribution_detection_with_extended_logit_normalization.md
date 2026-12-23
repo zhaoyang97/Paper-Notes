@@ -13,8 +13,12 @@ tags:
   - "模型校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Out-of-Distribution Detection with Extended Logit Normalization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/](https://papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2504.11434](https://arxiv.org/abs/2504.11434)  
 **代码**: [https://github.com/limchaos/ElogitNorm](https://github.com/limchaos/ElogitNorm)  

@@ -13,8 +13,12 @@ tags:
   - "性能预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseEval: Efficient Evaluation of Large Language Models by Sparse Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/](https://papernotes.org/ICLR2026/llm_evaluation/sparseeval_efficient_evaluation_of_large_language_models_by_sparse_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CZAzAedGSV](https://openreview.net/forum?id=CZAzAedGSV)  
 **代码**: https://github.com/taolinzhang/SparseEval  

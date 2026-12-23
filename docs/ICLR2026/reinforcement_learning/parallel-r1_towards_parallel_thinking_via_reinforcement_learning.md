@@ -12,8 +12,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel-R1: Towards Parallel Thinking via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/parallel-r1_towards_parallel_thinking_via_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wOmjeBN6hP](https://openreview.net/forum?id=wOmjeBN6hP)  
 **代码**: 待开源（作者承诺整理后放出）  

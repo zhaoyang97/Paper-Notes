@@ -13,8 +13,12 @@ tags:
   - "视觉引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSIFT: Modality-Asymmetric Token Compression for Efficient Omni-modal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/](https://papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04804](https://arxiv.org/abs/2602.04804)  
 **代码**: https://github.com/dingyue772/OmniSIFT  

@@ -13,8 +13,12 @@ tags:
   - "信息增益奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Conversational Search with Contextualized Reasoning via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/](https://papernotes.org/ACL2026/information_retrieval/agentic_conversational_search_with_contextualized_reasoning_via_reinforcement_le/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.13115](https://arxiv.org/abs/2601.13115)  
 **代码**: 无  

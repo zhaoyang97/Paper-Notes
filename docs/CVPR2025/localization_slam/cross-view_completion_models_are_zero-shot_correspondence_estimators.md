@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-View Completion Models are Zero-shot Correspondence Estimators
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/](https://papernotes.org/CVPR2025/localization_slam/cross-view_completion_models_are_zero-shot_correspondence_estimators/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09072](https://arxiv.org/abs/2412.09072)  
 **代码**: [cvlab-kaist.github.io/ZeroCo](https://cvlab-kaist.github.io/ZeroCo/)  

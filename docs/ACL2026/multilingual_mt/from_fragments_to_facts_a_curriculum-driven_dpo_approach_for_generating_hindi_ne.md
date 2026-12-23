@@ -13,8 +13,12 @@ tags:
   - "hallucination mitigation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fragments to Facts: A Curriculum-Driven DPO Approach for Generating Hindi News Veracity Explanations
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/](https://papernotes.org/ACL2026/multilingual_mt/from_fragments_to_facts_a_curriculum-driven_dpo_approach_for_generating_hindi_ne/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2507.05179](https://arxiv.org/abs/2507.05179)  
 **代码**: Project Page: From Fragments to Facts（缓存未提供 URL）  

@@ -13,8 +13,12 @@ tags:
   - "随机特征神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Model's Generalization Can Be Characterized by Inductive Biases toward a Data-Dependent Ridge Manifold
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/](https://papernotes.org/NeurIPS2026/learning_theory/diffusion_models_generalization_can_be_characterized_by_inductive_biases_toward_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06021](https://arxiv.org/abs/2602.06021)  
 **OpenReview**: [https://openreview.net/forum?id=lIze4Hj7sl](https://openreview.net/forum?id=lIze4Hj7sl)  

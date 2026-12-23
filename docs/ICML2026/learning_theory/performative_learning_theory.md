@@ -13,8 +13,12 @@ tags:
   - "分布鲁棒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performative Learning Theory
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/](https://papernotes.org/ICML2026/learning_theory/performative_learning_theory/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04402](https://arxiv.org/abs/2602.04402)  
 **代码**: https://github.com/rodemann/plt-jobseekers (案例研究复现)  

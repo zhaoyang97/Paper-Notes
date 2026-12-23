@@ -13,8 +13,12 @@ tags:
   - "事实验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Core: Robust Factual Precision with Informative Sub-Claim Identification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/](https://papernotes.org/ACL2025/llm_safety/core_robust_factual_precision_with_informative_sub-claim_identification/)  
 **会议**: ACL 2025  
 **领域**: LLM安全  
 **关键词**: 事实精度评估、子声明分解、鲁棒评估、信息性过滤、事实验证

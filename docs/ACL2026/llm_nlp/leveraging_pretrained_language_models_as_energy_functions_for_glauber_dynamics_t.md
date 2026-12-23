@@ -13,8 +13,12 @@ tags:
   - "能量函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Pretrained Language Models as Energy Functions for Glauber Dynamics Text Diffusion
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/](https://papernotes.org/ACL2026/llm_nlp/leveraging_pretrained_language_models_as_energy_functions_for_glauber_dynamics_t/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.04291](https://arxiv.org/abs/2605.04291)  
 **代码**: 待确认  

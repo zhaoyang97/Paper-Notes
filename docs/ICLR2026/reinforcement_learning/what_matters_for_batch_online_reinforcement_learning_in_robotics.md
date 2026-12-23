@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters for Batch Online Reinforcement Learning in Robotics?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/](https://papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=usw1NVkczu](https://openreview.net/forum?id=usw1NVkczu)  
 **代码**: https://pd-perry.github.io/batch-online-rl/ (项目页，承诺开源)  

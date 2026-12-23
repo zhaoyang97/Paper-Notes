@@ -14,8 +14,12 @@ tags:
   - "量子算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Optimization via Gradient-Based Hamiltonian Descent
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/](https://papernotes.org/ICML2025/optimization/quantum_optimization_via_gradient-based_hamiltonian_descent/)  
 **会议**: ICML2025  
 **arXiv**: [2505.14670](https://arxiv.org/abs/2505.14670)  
 **代码**: [jiaqileng/Gradient-Based-QHD](https://github.com/jiaqileng/Gradient-Based-QHD)  

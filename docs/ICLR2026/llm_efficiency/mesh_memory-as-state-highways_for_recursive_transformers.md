@@ -13,8 +13,12 @@ tags:
   - "参数效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeSH: Memory-as-State-Highways for Recursive Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/](https://papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IhTrFvY7p3](https://openreview.net/forum?id=IhTrFvY7p3)  
 **代码**: [https://github.com/LivingFutureLab/MeSH](https://github.com/LivingFutureLab/MeSH)  

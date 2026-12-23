@@ -15,8 +15,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning Theory-Informed Inductive Biases using Deep Kernel Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/](https://papernotes.org/ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7dvYWzOiEu](https://openreview.net/forum?id=7dvYWzOiEu)  
 **代码**: 待确认  

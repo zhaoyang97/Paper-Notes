@@ -13,8 +13,12 @@ tags:
   - "熵编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 70% Size, 100% Accuracy: Lossless LLM Compression for Efficient GPU Inference via Dynamic-Length Float (DFloat11)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/](https://papernotes.org/NeurIPS2025/image_generation/70_size_100_accuracy_lossless_llm_compression_for_efficient/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.11651](https://arxiv.org/abs/2504.11651)  
 **代码**: [https://github.com/LeanModels/DFloat11](https://github.com/LeanModels/DFloat11)  

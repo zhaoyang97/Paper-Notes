@@ -12,8 +12,12 @@ tags:
   - "材质估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TensoFlow: Tensorial Flow-based Sampler for Inverse Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/](https://papernotes.org/CVPR2025/others/tensoflow_tensorial_flow-based_sampler_for_inverse_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18328](https://arxiv.org/abs/2503.18328)  
 **代码**: [https://github.com/fudan-zvg/tensoflow](https://github.com/fudan-zvg/tensoflow)  

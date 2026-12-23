@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More than the Sum: Panorama-Language Models for Adverse Omni-Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/](https://papernotes.org/CVPR2026/multimodal_vlm/more_than_the_sum_panorama-language_models_for_adverse_omni-scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09573](https://arxiv.org/abs/2603.09573)  
 **代码**: [https://github.com/InSAI-Lab/PanoVQA](https://github.com/InSAI-Lab/PanoVQA)  

@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMN: A Compositional Framework for Jailbreaking Multimodal LLMs with Multi-Image Inputs
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/](https://papernotes.org/ACL2026/multimodal_vlm/dmn_a_compositional_framework_for_jailbreaking_multimodal_llms_with_multi-image_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.18915](https://arxiv.org/abs/2605.18915)  
 **代码**: 未在 cache 中报告  

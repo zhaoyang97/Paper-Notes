@@ -13,8 +13,12 @@ tags:
   - "变分界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEAT: Free Energy Estimators with Adaptive Transport
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/](https://papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.11516](https://arxiv.org/abs/2504.11516)  
 **代码**: [GitHub](https://github.com/jiajunhe98/FEAT)  

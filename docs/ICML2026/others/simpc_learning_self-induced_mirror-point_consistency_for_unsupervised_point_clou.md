@@ -13,8 +13,12 @@ tags:
   - "确定性对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMPC: Learning Self-Induced Mirror-Point Consistency for Unsupervised Point Cloud Denoising
 
+**网页版**: [https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/](https://papernotes.org/ICML2026/others/simpc_learning_self-induced_mirror-point_consistency_for_unsupervised_point_clou/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26894](https://arxiv.org/abs/2605.26894)  
 **代码**: 无  

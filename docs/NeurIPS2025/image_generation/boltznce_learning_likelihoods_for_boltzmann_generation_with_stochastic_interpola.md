@@ -13,8 +13,12 @@ tags:
   - "自由能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoltzNCE: Learning Likelihoods for Boltzmann Generation with Stochastic Interpolants
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/](https://papernotes.org/NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.00846](https://arxiv.org/abs/2507.00846)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MINIMA: Modality Invariant Image Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/](https://papernotes.org/CVPR2025/image_generation/minima_modality_invariant_image_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19412](https://arxiv.org/abs/2412.19412)  
 **代码**: [https://github.com/LSXI7/MINIMA](https://github.com/LSXI7/MINIMA)  

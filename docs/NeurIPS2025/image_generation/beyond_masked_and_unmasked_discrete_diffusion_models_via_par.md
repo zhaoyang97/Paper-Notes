@@ -13,8 +13,12 @@ tags:
   - "文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Masked and Unmasked: Discrete Diffusion Models via Partial Masking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/](https://papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18495](https://arxiv.org/abs/2505.18495)  
 **代码**: 无  

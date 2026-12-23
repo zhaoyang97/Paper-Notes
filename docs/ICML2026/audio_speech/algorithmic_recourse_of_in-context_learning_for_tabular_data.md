@@ -13,8 +13,12 @@ tags:
   - "可行动性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Recourse of In-Context Learning for Tabular Data
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/](https://papernotes.org/ICML2026/audio_speech/algorithmic_recourse_of_in-context_learning_for_tabular_data/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31272](https://arxiv.org/abs/2605.31272)  
 **代码**: 无公开代码  

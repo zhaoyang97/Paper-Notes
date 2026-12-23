@@ -13,8 +13,12 @@ tags:
   - "模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Story Frames: Contextual Reasoning about Narrative Intent and Reception
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/](https://papernotes.org/ACL2026/model_compression/social_story_frames_contextual_reasoning_about_narrative_intent_and_reception/)  
 **会议**: ACL2026  
 **arXiv**: [2512.15925](https://arxiv.org/abs/2512.15925)  
 **代码**: social-story-frames（论文给出项目名，未在正文中展开完整 URL）  

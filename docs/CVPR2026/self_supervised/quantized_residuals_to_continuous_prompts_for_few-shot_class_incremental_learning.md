@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Residuals to Continuous Prompts for Few-Shot Class Incremental Learning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/](https://papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Sinha_Quantized_Residuals_to_Continuous_Prompts_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

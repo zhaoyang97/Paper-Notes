@@ -12,8 +12,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-UBS: Towards Robust Understanding of Implicit Feedback via Group-Aware User Behavior Simulation
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/](https://papernotes.org/AAAI2026/reinforcement_learning/g-ubs_towards_robust_understanding_of_implicit_feedback_via_group-aware_user_beh/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.05709](https://arxiv.org/abs/2508.05709)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "拓扑控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Splatting for End-to-end Multiview Surface Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/](https://papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSgps4JXTb](https://openreview.net/forum?id=PSgps4JXTb)  
 **代码**: 待确认  

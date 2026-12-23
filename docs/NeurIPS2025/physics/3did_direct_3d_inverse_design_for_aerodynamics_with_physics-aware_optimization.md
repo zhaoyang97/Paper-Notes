@@ -13,8 +13,12 @@ tags:
   - "topology-preserving refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DID: Direct 3D Inverse Design for Aerodynamics with Physics-Aware Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/](https://papernotes.org/NeurIPS2025/physics/3did_direct_3d_inverse_design_for_aerodynamics_with_physics-aware_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.08987](https://arxiv.org/abs/2512.08987)  
 **代码**: 无  

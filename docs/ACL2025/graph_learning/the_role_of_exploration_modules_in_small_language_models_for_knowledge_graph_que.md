@@ -13,8 +13,12 @@ tags:
   - "探索模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Role of Exploration Modules in Small Language Models for Knowledge Graph Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/](https://papernotes.org/ACL2025/graph_learning/the_role_of_exploration_modules_in_small_language_models_for_knowledge_graph_que/)  
 **会议**: ACL 2025  
 **arXiv**: [2509.07399](https://arxiv.org/abs/2509.07399)  
 **代码**: [yijie-cheng/SLM-ToG](https://github.com/yijie-cheng/SLM-ToG/)  

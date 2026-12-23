@@ -13,8 +13,12 @@ tags:
   - "静动态分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldSplat: Gaussian-Centric Feed-Forward 4D Scene Generation for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/](https://papernotes.org/ICLR2026/autonomous_driving/worldsplat_gaussian-centric_feed-forward_4d_scene_generation_for_autonomous_driv/)  
 **会议**: ICLR 2026  
 **论文**: [Project Page](https://wm-research.github.io/worldsplat/)  
 **代码**: 见项目页（暂未明确开源链接）  

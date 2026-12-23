@@ -13,8 +13,12 @@ tags:
   - "词汇攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Broken Tokens: Your Language Model Can Secretly Handle Non-Canonical Tokenization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/](https://papernotes.org/NeurIPS2025/llm_pretraining/broken_tokens_your_language_model_can_secretly_handle_non-canonical_tokenization/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.19004](https://arxiv.org/abs/2506.19004)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "强化学习奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Ligand-based Virtual Screening and Molecular Generation with Pretrained Molecular Embedding Distance
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/](https://papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.24474](https://arxiv.org/abs/2604.24474)  
 **代码**: 待确认  

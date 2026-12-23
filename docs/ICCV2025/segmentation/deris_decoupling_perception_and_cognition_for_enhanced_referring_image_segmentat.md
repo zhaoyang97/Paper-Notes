@@ -13,8 +13,12 @@ tags:
   - "GRES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRIS: Decoupling Perception and Cognition for Enhanced Referring Image Segmentation through Loopback Synergy
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/](https://papernotes.org/ICCV2025/segmentation/deris_decoupling_perception_and_cognition_for_enhanced_referring_image_segmentat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01738](https://arxiv.org/abs/2507.01738)  
 **代码**: 有（论文中提及link）  

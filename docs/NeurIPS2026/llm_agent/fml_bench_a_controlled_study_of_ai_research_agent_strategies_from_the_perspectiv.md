@@ -5,8 +5,12 @@ tags: [AI Research Agent, Search Dynamics, Benchmark, AutoML, NeurIPS 2026]
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/](https://papernotes.org/NeurIPS2026/llm_agent/fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17373](https://arxiv.org/abs/2605.17373)  
 **代码**: [https://github.com/qrzou/FML-bench](https://github.com/qrzou/FML-bench)  

@@ -13,8 +13,12 @@ tags:
   - "人口统计偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic History: Evaluating Visual Representations of the Past in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/](https://papernotes.org/ICLR2026/image_generation/synthetic_history_evaluating_visual_representations_of_the_past_in_diffusion_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ix0vw6Mdzs](https://openreview.net/forum?id=Ix0vw6Mdzs)  
 **代码**: 有（论文称公开评测脚本，缓存未保留具体 GitHub URL）  

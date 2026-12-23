@@ -14,8 +14,12 @@ tags:
   - "前缀后缀匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focused-DPO: Enhancing Code Generation Through Focused Preference Optimization on Error-Prone Points
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/](https://papernotes.org/ACL2025/llm_alignment/focused-dpo_enhancing_code_generation_through_focused_preference_optimization_on/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11475](https://arxiv.org/abs/2502.11475)  
 **代码**: 无  

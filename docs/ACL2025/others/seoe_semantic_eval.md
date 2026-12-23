@@ -12,8 +12,12 @@ tags:
   - "Event Extraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/seoe_semantic_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEOE: A Scalable and Reliable Semantic Evaluation Framework for Open Domain Event Detection
 
+**网页版**: [https://papernotes.org/ACL2025/others/seoe_semantic_eval/](https://papernotes.org/ACL2025/others/seoe_semantic_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03303](https://arxiv.org/abs/2503.03303)  
 **代码**: [https://github.com/Lyfralston/SEOE](https://github.com/Lyfralston/SEOE)  

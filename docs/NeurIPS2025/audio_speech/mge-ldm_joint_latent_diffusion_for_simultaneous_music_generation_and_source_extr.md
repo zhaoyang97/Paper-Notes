@@ -13,8 +13,12 @@ tags:
   - "CLAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGE-LDM: Joint Latent Diffusion for Simultaneous Music Generation and Source Extraction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/](https://papernotes.org/NeurIPS2025/audio_speech/mge-ldm_joint_latent_diffusion_for_simultaneous_music_generation_and_source_extr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23305](https://arxiv.org/abs/2505.23305)  
 **代码**: 无（提供了音频样例页面）  

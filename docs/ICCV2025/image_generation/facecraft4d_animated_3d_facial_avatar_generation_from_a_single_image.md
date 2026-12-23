@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaceCraft4D: Animated 3D Facial Avatar Generation from a Single Image
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/](https://papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.15179](https://arxiv.org/abs/2504.15179)  
 **代码**: 无  

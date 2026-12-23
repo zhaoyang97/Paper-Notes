@@ -13,8 +13,12 @@ tags:
   - "离线目标条件RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laplacian Representations for Decision-Time Planning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/](https://papernotes.org/ICML2026/reinforcement_learning/laplacian_representations_for_decision-time_planning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05031](https://arxiv.org/abs/2602.05031)  
 **代码**: https://github.com/machado-research/ALPS  

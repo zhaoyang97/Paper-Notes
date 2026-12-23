@@ -13,8 +13,12 @@ tags:
   - "致密化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAD-GS: Visibility-Aware Densification for 3D Gaussian Splatting in Dynamic Urban Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/](https://papernotes.org/CVPR2026/3d_reconstruction/vad-gs_visibility-aware_densification_for_3d_gaussian_splatting_in_dynamic_urban/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VAD-GS_Visibility-Aware_Densification_for_3D_Gaussian_Splatting_in_Dynamic_Urban_CVPR_2026_paper.html)  
 **代码**: 项目页 mias.group/VAD-GS/（代码待确认）  

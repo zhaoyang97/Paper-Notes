@@ -13,8 +13,12 @@ tags:
   - "长视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVideoBench: Towards Audio-Visual Understanding Evaluation for Omni MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/omnivideobench_towards_audio-visual_understanding_evaluation_for_omni_mllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItRYEe8E61](https://openreview.net/forum?id=ItRYEe8E61)  
 **代码**: https://github.com/NJU-LINK/OmniVideoBench  

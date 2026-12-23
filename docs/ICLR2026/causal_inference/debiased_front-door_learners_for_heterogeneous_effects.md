@@ -14,8 +14,12 @@ tags:
   - "R-Learner"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Front-Door Learners for Heterogeneous Effects
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/](https://papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/yonghanjung/FD-CATE](https://github.com/yonghanjung/FD-CATE)  
 **领域**: 因果推断 / 异质处理效应  

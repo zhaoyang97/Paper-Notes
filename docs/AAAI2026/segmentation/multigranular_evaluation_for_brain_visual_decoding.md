@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multigranular Evaluation for Brain Visual Decoding
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/](https://papernotes.org/AAAI2026/segmentation/multigranular_evaluation_for_brain_visual_decoding/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2507.07993](https://arxiv.org/abs/2507.07993)  
 **代码**: [GitHub](https://github.com/weihaox/BASIC)  

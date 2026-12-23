@@ -13,8 +13,12 @@ tags:
   - "3D轨迹监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoWorld: Geometry-Consistent Panoramic Video World Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/](https://papernotes.org/NeurIPS2026/video_generation/panoworld_geometry-consistent_panoramic_video_world_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15391](https://arxiv.org/abs/2605.15391)  
 **OpenReview**: [https://openreview.net/forum?id=vq6RcMt70J](https://openreview.net/forum?id=vq6RcMt70J)  

@@ -14,8 +14,12 @@ tags:
   - "LLM 编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRACE: Generative Representation Learning via Contrastive Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/grace_generative_representation_learning_via_contrastive_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hs9lwjH1bJ](https://openreview.net/forum?id=hs9lwjH1bJ)  
 **代码**: [https://github.com/GasolSun36/GRACE](https://github.com/GasolSun36/GRACE)  

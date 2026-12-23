@@ -13,8 +13,12 @@ tags:
   - "计算社会选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Voting and the Splitting of Cycles
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/](https://papernotes.org/AAAI2026/llm_reasoning/stable_voting_and_the_splitting_of_cycles/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00616](https://arxiv.org/abs/2512.00616)  
 **代码**: [https://github.com/chasenorman/ssv-sc](https://github.com/chasenorman/ssv-sc)  

@@ -13,8 +13,12 @@ tags:
   - "特征翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FBTA: Enabling Single-GPU End-to-End Gigapixel WSI Classification with Feature Bridging and Translation Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/](https://papernotes.org/CVPR2026/medical_imaging/fbta_enabling_single-gpu_end-to-end_gigapixel_wsi_classification_with_feature_br/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_FBTA_Enabling_Single-GPU_End-to-End_Gigapixel_WSI_Classification_with_Feature_Bridging_CVPR_2026_paper.html)  
 **代码**: 待开源（原文称 "The code will be available"）  

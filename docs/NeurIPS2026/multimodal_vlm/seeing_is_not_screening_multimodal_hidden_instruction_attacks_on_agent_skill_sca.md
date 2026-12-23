@@ -13,8 +13,12 @@ tags:
   - "执行级安全审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/](https://papernotes.org/NeurIPS2026/multimodal_vlm/seeing_is_not_screening_multimodal_hidden_instruction_attacks_on_agent_skill_sca/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18198](https://arxiv.org/abs/2606.18198)  
 **OpenReview**: [https://openreview.net/forum?id=TU6XyrLcIu](https://openreview.net/forum?id=TU6XyrLcIu)  

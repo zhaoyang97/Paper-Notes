@@ -13,8 +13,12 @@ tags:
   - "操作任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/reinforcement_learning_with_action_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning with Action Chunking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/reinforcement_learning_with_action_chunking/](https://papernotes.org/NeurIPS2025/robotics/reinforcement_learning_with_action_chunking/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2507.07969](https://arxiv.org/abs/2507.07969)

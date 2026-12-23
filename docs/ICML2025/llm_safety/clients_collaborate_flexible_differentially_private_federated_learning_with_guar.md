@@ -13,8 +13,12 @@ tags:
   - "语义互补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clients Collaborate: Flexible Differentially Private Federated Learning with Guaranteed Improvement of Utility-Privacy Trade-off
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/](https://papernotes.org/ICML2025/llm_safety/clients_collaborate_flexible_differentially_private_federated_learning_with_guar/)  
 **会议**: ICML 2025  
 **arXiv**: [2402.07002](https://arxiv.org/abs/2402.07002)  
 **代码**: [https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other](https://github.com/6lyc/FedCEO_Collaborate-with-Each-Other)  

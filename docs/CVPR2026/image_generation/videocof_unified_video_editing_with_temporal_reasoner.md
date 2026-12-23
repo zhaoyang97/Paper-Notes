@@ -13,8 +13,12 @@ tags:
   - "长度外推"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoCoF: Unified Video Editing with Temporal Reasoner
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/](https://papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.07469](https://arxiv.org/abs/2512.07469)  
 **代码**: [https://github.com/knightyxp/VideoCoF](https://github.com/knightyxp/VideoCoF)  

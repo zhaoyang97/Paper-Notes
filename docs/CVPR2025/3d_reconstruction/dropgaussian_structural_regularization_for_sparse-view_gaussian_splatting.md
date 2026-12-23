@@ -13,8 +13,12 @@ tags:
   - "无先验方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DropGaussian: Structural Regularization for Sparse-view Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/dropgaussian_structural_regularization_for_sparse-view_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00773](https://arxiv.org/abs/2504.00773)  
 **代码**: [https://github.com/DCVL-3D/DropGaussian_release](https://github.com/DCVL-3D/DropGaussian_release)  

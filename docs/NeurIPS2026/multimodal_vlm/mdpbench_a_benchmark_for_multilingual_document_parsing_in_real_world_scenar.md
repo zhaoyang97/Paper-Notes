@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mdpbench_a_benchmark_for_multilingual_document_parsing_in_real_world_scenar/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28130](https://arxiv.org/abs/2603.28130)  
 **代码**: [https://github.com/Yuliang-Liu/MultimodalOCR](https://github.com/Yuliang-Liu/MultimodalOCR)  

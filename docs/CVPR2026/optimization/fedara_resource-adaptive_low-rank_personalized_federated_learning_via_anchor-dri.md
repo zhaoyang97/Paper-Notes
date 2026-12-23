@@ -13,8 +13,12 @@ tags:
   - "边缘设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedARA: Resource-adaptive Low-rank Personalized Federated Learning via Anchor-driven Representation Alignment on Heterogeneous Edge Devices
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/](https://papernotes.org/CVPR2026/optimization/fedara_resource-adaptive_low-rank_personalized_federated_learning_via_anchor-dri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedARA_Resource-adaptive_Low-rank_Personalized_Federated_Learning_via_Anchor-driven_Representation_Alignment_CVPR_2026_paper.html)  
 **代码**: 无  

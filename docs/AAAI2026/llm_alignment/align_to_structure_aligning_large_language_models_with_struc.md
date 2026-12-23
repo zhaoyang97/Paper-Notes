@@ -13,8 +13,12 @@ tags:
   - "密集奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align to Structure: Aligning Large Language Models with Structural Information
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/](https://papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.03622v2](https://arxiv.org/abs/2504.03622v2)  
 **代码**: [https://github.com/minnesotanlp/struct_align](https://github.com/minnesotanlp/struct_align)  

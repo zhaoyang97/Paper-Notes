@@ -13,8 +13,12 @@ tags:
   - "CUDA内核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyBCQ: Hardware Efficient Flexible Binary-Coded Quantization for Multi-Precision LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/](https://papernotes.org/ICLR2026/model_compression/anybcq_hardware_efficient_flexible_binary-coded_quantization_for_multi-precision/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.10467](https://arxiv.org/abs/2510.10467)  
 **代码**: [https://github.com/naver-aics/anybcq](https://github.com/naver-aics/anybcq)  

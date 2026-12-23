@@ -13,8 +13,12 @@ tags:
   - "多样性塌缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits and Pitfalls of Reinforcement Learning for Language Model Planning: A Theoretical Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/](https://papernotes.org/ICLR2026/reinforcement_learning/benefits_and_pitfalls_of_reinforcement_learning_for_language_model_planning_a_th/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=34a6DfHOUF](https://openreview.net/forum?id=34a6DfHOUF)  
 **代码**: 有（随 supplementary materials 提供）  

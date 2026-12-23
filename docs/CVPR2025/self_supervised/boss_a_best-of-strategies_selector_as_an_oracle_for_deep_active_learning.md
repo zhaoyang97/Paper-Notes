@@ -13,8 +13,12 @@ tags:
   - "深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoSS: A Best-of-Strategies Selector as an Oracle for Deep Active Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/](https://papernotes.org/CVPR2025/self_supervised/boss_a_best-of-strategies_selector_as_an_oracle_for_deep_active_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13109](https://arxiv.org/abs/2603.13109)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "书法机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Human-Like Robot Handwriting via Contour-Aware Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/](https://papernotes.org/CVPR2026/robotics/towards_human-like_robot_handwriting_via_contour-aware_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Towards_Human-Like_Robot_Handwriting_via_Contour-Aware_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/RittoQin/CHTR  

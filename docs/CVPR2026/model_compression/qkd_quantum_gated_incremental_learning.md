@@ -13,8 +13,12 @@ tags:
   - "适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QKD: Quantum-Gated Task-interaction Knowledge Distillation for Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/](https://papernotes.org/CVPR2026/model_compression/qkd_quantum_gated_incremental_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.11112](https://arxiv.org/abs/2604.11112)  
 **代码**: [https://github.com/Frank-lilinjie/CVPR26-QKD](https://github.com/Frank-lilinjie/CVPR26-QKD)  

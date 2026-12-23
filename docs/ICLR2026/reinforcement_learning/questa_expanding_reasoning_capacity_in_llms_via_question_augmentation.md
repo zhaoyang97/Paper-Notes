@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuestA: Expanding Reasoning Capacity in LLMs via Question Augmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/](https://papernotes.org/ICLR2026/reinforcement_learning/questa_expanding_reasoning_capacity_in_llms_via_question_augmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3MifB0f7qR](https://openreview.net/forum?id=3MifB0f7qR)  
 **代码**: https://github.com/foreverlasting1202/QuestA  

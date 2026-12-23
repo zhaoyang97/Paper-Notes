@@ -13,8 +13,12 @@ tags:
   - "策略逻辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Formal Verification of Diffusion Auctions
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/](https://papernotes.org/AAAI2026/reinforcement_learning/formal_verification_of_diffusion_auctions/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08765](https://arxiv.org/abs/2511.08765)  
 **代码**: 无  

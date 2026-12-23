@@ -13,8 +13,12 @@ tags:
   - "parallel greedy search"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Memory-Enhanced Improvement Heuristics for Flexible Job Shop Scheduling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2603.02846](https://arxiv.org/abs/2603.02846)  
 **代码**: 无  

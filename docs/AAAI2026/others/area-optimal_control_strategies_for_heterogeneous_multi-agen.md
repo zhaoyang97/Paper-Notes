@@ -14,8 +14,12 @@ tags:
   - "零和博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Area-Optimal Control Strategies for Heterogeneous Multi-Agent Pursuit
 
+**网页版**: [https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/](https://papernotes.org/AAAI2026/others/area-optimal_control_strategies_for_heterogeneous_multi-agen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15036v2](https://arxiv.org/abs/2511.15036v2)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "约束稀释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/](https://papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/)  
 **标题**: Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following  
 **作者**: Yanzhao Zheng, Yuanqiang Yu, Tianze Xu, Chao Ma, Zhentao Zhang, Jihuai Zhu, Baohua Dong, Hangcheng Zhu, Ruohui Huang  
 **机构**: Alibaba Group  

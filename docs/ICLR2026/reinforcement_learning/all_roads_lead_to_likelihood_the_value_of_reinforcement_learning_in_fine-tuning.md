@@ -13,8 +13,12 @@ tags:
   - "生成-验证差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Roads Lead to Likelihood: The Value of Reinforcement Learning in Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/](https://papernotes.org/ICLR2026/reinforcement_learning/all_roads_lead_to_likelihood_the_value_of_reinforcement_learning_in_fine-tuning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sCL5mSTpKm](https://openreview.net/forum?id=sCL5mSTpKm)  
 **代码**: 待公开  

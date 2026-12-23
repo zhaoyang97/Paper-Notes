@@ -14,8 +14,12 @@ tags:
   - "Fréchet 均值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exponential-Wrapped Mechanisms: Differential Privacy on Hadamard Manifolds Made Practical
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/](https://papernotes.org/ICLR2026/llm_safety/exponential-wrapped_mechanisms_differential_privacy_on_hadamard_manifolds_made_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ulCVfMOo30](https://openreview.net/forum?id=ulCVfMOo30)  
 **代码**: 待确认  

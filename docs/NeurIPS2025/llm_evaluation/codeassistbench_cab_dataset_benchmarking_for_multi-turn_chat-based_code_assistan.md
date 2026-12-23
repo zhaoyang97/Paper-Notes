@@ -15,8 +15,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeAssistBench (CAB): Dataset & Benchmarking for Multi-turn Chat-Based Code Assistance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/](https://papernotes.org/NeurIPS2025/llm_evaluation/codeassistbench_cab_dataset_benchmarking_for_multi-turn_chat-based_code_assistan/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.10646](https://arxiv.org/abs/2507.10646)  
 **代码**: [amazon-science/CodeAssistBench](https://github.com/amazon-science/CodeAssistBench/)  

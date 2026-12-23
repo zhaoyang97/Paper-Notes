@@ -13,8 +13,12 @@ tags:
   - "IMU替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred Image
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/](https://papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17358](https://arxiv.org/abs/2503.17358)  
 **代码**: 无  

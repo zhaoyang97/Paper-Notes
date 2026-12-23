@@ -13,8 +13,12 @@ tags:
   - "能力诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can MLLMs Reason Beyond Language? VisReason: A Comprehensive Benchmark for Vision-Centric Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/](https://papernotes.org/ACL2026/vlm_reasoning/can_mllms_reason_beyond_language_visreason_a_comprehensive_benchmark_for_vision-/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.25364](https://arxiv.org/abs/2605.25364)  
 **代码**: https://github.com/CASIA-IVA-Lab/VisReason  

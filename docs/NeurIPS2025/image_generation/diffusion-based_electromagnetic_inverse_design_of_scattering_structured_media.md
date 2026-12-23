@@ -13,8 +13,12 @@ tags:
   - "元结构生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Electromagnetic Inverse Design of Scattering Structured Media
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/](https://papernotes.org/NeurIPS2025/image_generation/diffusion-based_electromagnetic_inverse_design_of_scattering_structured_media/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05357](https://arxiv.org/abs/2511.05357)  
 **代码**: 有 ([https://github.com/mikzuker/inverse_design_metasurface_generation](https://github.com/mikzuker/inverse_design_metasurface_generation))  

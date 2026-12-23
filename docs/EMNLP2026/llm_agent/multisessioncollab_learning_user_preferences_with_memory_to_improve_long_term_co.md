@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiSessionCollab: Learning User Preferences with Memory to Improve Long-Term Collaboration
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/](https://papernotes.org/EMNLP2026/llm_agent/multisessioncollab_learning_user_preferences_with_memory_to_improve_long_term_co/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.124/)  
 **代码**: [https://github.com/Shuhaibm/multisessioncollab](https://github.com/Shuhaibm/multisessioncollab)  

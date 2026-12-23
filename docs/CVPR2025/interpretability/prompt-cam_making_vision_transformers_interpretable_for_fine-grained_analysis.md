@@ -12,8 +12,12 @@ tags:
   - "注意力图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/](https://papernotes.org/CVPR2025/interpretability/prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09333](https://arxiv.org/abs/2501.09333)  
 **代码**: [https://github.com/Imageomics/Prompt_CAM](https://github.com/Imageomics/Prompt_CAM)  

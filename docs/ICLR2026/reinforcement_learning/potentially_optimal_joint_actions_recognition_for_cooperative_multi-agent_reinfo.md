@@ -13,8 +13,12 @@ tags:
   - "QMIX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Potentially Optimal Joint Actions Recognition for Cooperative Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/](https://papernotes.org/ICLR2026/reinforcement_learning/potentially_optimal_joint_actions_recognition_for_cooperative_multi-agent_reinfo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YQ1muQBDV4](https://openreview.net/forum?id=YQ1muQBDV4)  
 **代码**: 待确认  

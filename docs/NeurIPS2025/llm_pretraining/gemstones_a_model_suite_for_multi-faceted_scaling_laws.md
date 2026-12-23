@@ -13,8 +13,12 @@ tags:
   - "凸包拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gemstones: A Model Suite for Multi-Faceted Scaling Laws
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/](https://papernotes.org/NeurIPS2025/llm_pretraining/gemstones_a_model_suite_for_multi-faceted_scaling_laws/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.06857](https://arxiv.org/abs/2502.06857)  
 **代码**: [GitHub](https://github.com/mcleish7/gemstone-scaling-laws)  

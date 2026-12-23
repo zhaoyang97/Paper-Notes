@@ -13,8 +13,12 @@ tags:
   - "瞬时预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Knowledge Distillation-based Human Trajectory Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/](https://papernotes.org/CVPR2025/model_compression/multi-modal_knowledge_distillation-based_human_trajectory_forecasting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22201](https://arxiv.org/abs/2503.22201)  
 **代码**: [https://github.com/Jaewoo97/KDTF](https://github.com/Jaewoo97/KDTF)  

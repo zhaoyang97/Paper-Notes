@@ -14,8 +14,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternSVG: Towards Unified SVG Tasks with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/internsvg_towards_unified_svg_tasks_with_multimodal_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YxqnNNs3sf](https://openreview.net/forum?id=YxqnNNs3sf)  
 **项目主页**: [https://hmwang2002.github.io/release/internsvg](https://hmwang2002.github.io/release/internsvg)  

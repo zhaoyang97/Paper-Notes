@@ -13,8 +13,12 @@ tags:
   - "DUSt3R"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanarGS: High-Fidelity Indoor 3D Gaussian Splatting Guided by Vision-Language Planar Priors
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/](https://papernotes.org/NeurIPS2025/3d_reconstruction/planargs_high-fidelity_indoor_3d_gaussian_splatting_guided_by_vision-language_pl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23930](https://arxiv.org/abs/2510.23930)  
 **代码**: [项目主页](https://planargs.github.io)  

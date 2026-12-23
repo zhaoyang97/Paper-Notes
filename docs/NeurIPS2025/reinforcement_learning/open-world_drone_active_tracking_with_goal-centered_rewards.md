@@ -12,8 +12,12 @@ tags:
   - "Open-World Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-World Drone Active Tracking with Goal-Centered Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/](https://papernotes.org/NeurIPS2025/reinforcement_learning/open-world_drone_active_tracking_with_goal-centered_rewards/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.00744](https://arxiv.org/abs/2412.00744)  
 **代码**: [DAT_Benchmark](https://github.com/SHWplus/DAT_Benchmark)  

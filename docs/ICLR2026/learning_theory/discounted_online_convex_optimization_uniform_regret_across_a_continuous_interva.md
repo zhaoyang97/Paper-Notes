@@ -13,8 +13,12 @@ tags:
   - "未知折扣因子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discounted Online Convex Optimization: Uniform Regret Across a Continuous Interval
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/](https://papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=65iFtHZ8Cu](https://openreview.net/forum?id=65iFtHZ8Cu)  
 **代码**: 待确认  

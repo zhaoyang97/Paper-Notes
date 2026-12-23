@@ -13,8 +13,12 @@ tags:
   - "大多模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning to Attend: Try to Understand How \<SEG\> Token Works
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/](https://papernotes.org/CVPR2025/multimodal_vlm/reasoning_to_attend_try_to_understand_how_seg_token_works/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17741](https://arxiv.org/abs/2412.17741)  
 **代码**: [https://github.com/rui-qian/READ](https://github.com/rui-qian/READ)  

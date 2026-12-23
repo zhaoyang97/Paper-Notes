@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-DUSt3R(+): Single-Stage Scene Reconstruction from Sparse Views In 2 Seconds
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/](https://papernotes.org/CVPR2025/3d_reconstruction/mv-dust3r_single-stage_scene_reconstruction_from_sparse_views_in_2_seconds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06974](https://arxiv.org/abs/2412.06974)  
 **代码**: [https://mv-dust3rp.github.io/](https://mv-dust3rp.github.io/) (项目页)  

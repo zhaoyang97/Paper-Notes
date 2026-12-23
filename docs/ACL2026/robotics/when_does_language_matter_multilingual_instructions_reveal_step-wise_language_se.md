@@ -13,8 +13,12 @@ tags:
   - "LIBERO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does Language Matter? Multilingual Instructions Reveal Step-wise Language Sensitivity in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/](https://papernotes.org/ACL2026/robotics/when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/)  
 **会议**: ACL2026  
 **arXiv**: [2606.11906](https://arxiv.org/abs/2606.11906)  
 **代码**: 待确认  

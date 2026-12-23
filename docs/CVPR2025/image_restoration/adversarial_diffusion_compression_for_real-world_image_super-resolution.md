@@ -13,8 +13,12 @@ tags:
   - "剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdcSR: Adversarial Diffusion Compression for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/](https://papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13383](https://arxiv.org/abs/2411.13383)  
 **代码**: [Guaishou74851/AdcSR](https://github.com/Guaishou74851/AdcSR)  

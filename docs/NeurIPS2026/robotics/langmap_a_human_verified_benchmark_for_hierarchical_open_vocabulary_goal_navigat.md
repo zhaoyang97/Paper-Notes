@@ -13,8 +13,12 @@ tags:
   - "有界多样性记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangMap: A Human-Verified Benchmark for Hierarchical Open-Vocabulary Goal Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/](https://papernotes.org/NeurIPS2026/robotics/langmap_a_human_verified_benchmark_for_hierarchical_open_vocabulary_goal_navigat/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02220](https://arxiv.org/abs/2602.02220)  
 **代码**: [https://github.com/bo-miao/LangMap](https://github.com/bo-miao/LangMap)  

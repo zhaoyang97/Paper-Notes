@@ -13,8 +13,12 @@ tags:
   - "black-box reduction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Average-Iterate to Last-Iterate Convergence in Games: A Reduction and Its Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/](https://papernotes.org/NeurIPS2025/optimization/from_average-iterate_to_last-iterate_convergence_in_games_a_reduction_and_its_ap/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03464](https://arxiv.org/abs/2506.03464)  
 **代码**: 无  

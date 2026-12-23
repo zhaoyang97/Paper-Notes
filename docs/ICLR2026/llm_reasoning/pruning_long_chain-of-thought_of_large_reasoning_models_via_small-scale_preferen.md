@@ -13,8 +13,12 @@ tags:
   - "Bradley-Terry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pruning Long Chain-of-Thought of Large Reasoning Models via Small-Scale Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/](https://papernotes.org/ICLR2026/llm_reasoning/pruning_long_chain-of-thought_of_large_reasoning_models_via_small-scale_preferen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xSU8Oscvg](https://openreview.net/forum?id=8xSU8Oscvg)  
 **代码**: 待确认  

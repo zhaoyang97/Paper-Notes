@@ -13,8 +13,12 @@ tags:
   - "稳定性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/](https://papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 音频语音  

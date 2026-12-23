@@ -14,8 +14,12 @@ tags:
   - "Offline RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goal Reaching with Eikonal-Constrained Hierarchical Quasimetric Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/](https://papernotes.org/ICLR2026/reinforcement_learning/goal_reaching_with_eikonal-constrained_hierarchical_quasimetric_reinforcement_le/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5WhsCB0Vty](https://openreview.net/forum?id=5WhsCB0Vty)  
 **代码**: 待确认（camera-ready 承诺开源）  

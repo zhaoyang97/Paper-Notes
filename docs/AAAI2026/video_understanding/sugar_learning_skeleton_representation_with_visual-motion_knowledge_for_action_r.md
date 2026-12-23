@@ -13,8 +13,12 @@ tags:
   - "零样本识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUGAR: Learning Skeleton Representation with Visual-Motion Knowledge for Action Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/](https://papernotes.org/AAAI2026/video_understanding/sugar_learning_skeleton_representation_with_visual-motion_knowledge_for_action_r/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10091](https://arxiv.org/abs/2511.10091)  
 **代码**: 无  

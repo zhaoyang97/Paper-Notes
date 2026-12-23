@@ -13,8 +13,12 @@ tags:
   - "一致性保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorCtrl: 基于多模态扩散 Transformer 的免训练文本引导颜色编辑
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/](https://papernotes.org/ICLR2026/image_generation/training-free_text-guided_color_editing_with_multi-modal_diffusion_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1DfzTVuUY](https://openreview.net/forum?id=N1DfzTVuUY)  
 **代码**: 项目主页见论文（有）  

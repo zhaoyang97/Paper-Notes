@@ -13,8 +13,12 @@ tags:
   - "模型在环验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EntropyLong: Effective Long-Context Training via Predictive Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/](https://papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SFXX5Pjl5K](https://openreview.net/forum?id=SFXX5Pjl5K)  
 **代码**: 待确认（论文声明将开源数据集）  

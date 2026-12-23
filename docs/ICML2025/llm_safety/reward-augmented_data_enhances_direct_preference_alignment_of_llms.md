@@ -14,8 +14,12 @@ tags:
   - "LLM 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward-Augmented Data Enhances Direct Preference Alignment of LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/](https://papernotes.org/ICML2025/llm_safety/reward-augmented_data_enhances_direct_preference_alignment_of_llms/)  
 **会议**: ICML2025  
 **arXiv**: [2410.08067](https://arxiv.org/abs/2410.08067)  
 **代码**: [shenao-zhang/reward-augmented-preference](https://github.com/shenao-zhang/reward-augmented-preference)  

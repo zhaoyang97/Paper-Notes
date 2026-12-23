@@ -13,8 +13,12 @@ tags:
   - "morphology grouping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Embodiment Offline Reinforcement Learning for Heterogeneous Robot Datasets
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/](https://papernotes.org/ICLR2026/robotics/cross-embodiment_offline_reinforcement_learning_for_heterogeneous_robot_datasets/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.18025](https://arxiv.org/abs/2602.18025)  
 **代码**: 待确认  

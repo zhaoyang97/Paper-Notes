@@ -14,8 +14,12 @@ tags:
   - "NP-hard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Fair Clustering to Multiple Groups: Algorithms and Applications
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/](https://papernotes.org/AAAI2026/llm_safety/generalizing_fair_clustering_to_multiple_groups_algorithms_and_applications/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11539](https://arxiv.org/abs/2511.11539)  
 **代码**: 待确认  

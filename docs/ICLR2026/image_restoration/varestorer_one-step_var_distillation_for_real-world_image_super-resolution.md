@@ -13,8 +13,12 @@ tags:
   - "跨尺度条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VARestorer: One-Step VAR Distillation for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/varestorer_one-step_var_distillation_for_real-world_image_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T2Oihh7zN8](https://openreview.net/forum?id=T2Oihh7zN8)  
 **代码**: https://github.com/EternalEvan/VARestorer  

@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Backwards: Minimal Synthetic Pre-training?
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/](https://papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00677](https://arxiv.org/abs/2408.00677)  
 **代码**: [GitHub](https://github.com/SUPER-TADORY/1p-frac)  

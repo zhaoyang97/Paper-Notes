@@ -14,8 +14,12 @@ tags:
   - "维度灾难"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Rates for Learning Pairwise Interactions in Attention-Style Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/](https://papernotes.org/ICLR2026/learning_theory/minimax_rates_for_learning_pairwise_interactions_in_attention-style_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Gfheg6seM](https://openreview.net/forum?id=7Gfheg6seM)  
 **代码**: 待确认  

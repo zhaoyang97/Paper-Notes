@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Inter-Intra Modal Measure: A Predictive Lens on Fine-Tuning Outcomes in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/](https://papernotes.org/ICCV2025/multimodal_vlm/the_inter-intra_modal_measure_a_predictive_lens_on_fine-tuning_outcomes_in_visio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.15731](https://arxiv.org/abs/2407.15731)  
 **代码**: [GitHub](https://github.com/mit-ll/IIMM)  

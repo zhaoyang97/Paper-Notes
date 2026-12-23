@@ -14,8 +14,12 @@ tags:
   - "属性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Zero-Shot Learning with Locally-Aligned Vision-Language Model
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/](https://papernotes.org/ICCV2025/multimodal_vlm/interpretable_zero-shot_learning_with_locally-aligned_vision-language_model/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/shiming-chen/LaZSL](https://github.com/shiming-chen/LaZSL)  
 **领域**: 多模态VLM  

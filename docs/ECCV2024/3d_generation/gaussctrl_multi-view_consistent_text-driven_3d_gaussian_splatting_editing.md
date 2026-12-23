@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussCtrl: Multi-View Consistent Text-Driven 3D Gaussian Splatting Editing
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/](https://papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.08733](https://arxiv.org/abs/2403.08733)  
 **代码**: [https://gaussctrl.active.vision/](https://gaussctrl.active.vision/)  

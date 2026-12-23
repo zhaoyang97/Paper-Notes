@@ -13,8 +13,12 @@ tags:
   - "多步前瞻"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing the Unknown: Black Box Bayesian Optimization with Energy-Based Model and Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/](https://papernotes.org/NeurIPS2025/reinforcement_learning/optimizing_the_unknown_black_box_bayesian_optimization_with_energy-based_model_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19530](https://arxiv.org/abs/2510.19530)  
 **代码**: 无（未明确提供链接）  

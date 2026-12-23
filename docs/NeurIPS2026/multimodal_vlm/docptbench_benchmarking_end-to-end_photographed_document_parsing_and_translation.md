@@ -13,8 +13,12 @@ tags:
   - "端到端基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocPTBench: Benchmarking End-to-End Photographed Document Parsing and Translation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/](https://papernotes.org/NeurIPS2026/multimodal_vlm/docptbench_benchmarking_end-to-end_photographed_document_parsing_and_translation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.18434](https://arxiv.org/abs/2511.18434)  
 **代码**: [https://github.com/Topdu/DocPTBench](https://github.com/Topdu/DocPTBench)  

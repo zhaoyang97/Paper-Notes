@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging 3D Anomaly Localization and Repair via High-Quality Continuous Geometric Representation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/](https://papernotes.org/ICCV2025/3d_understanding/bridging_3d_anomaly_localization_and_repair_via_high-qualit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.24431](https://arxiv.org/abs/2505.24431)  
 **代码**: [https://github.com/ZZZBBBZZZ/PASDF](https://github.com/ZZZBBBZZZ/PASDF)  

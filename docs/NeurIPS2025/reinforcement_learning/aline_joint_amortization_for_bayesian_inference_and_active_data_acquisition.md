@@ -13,8 +13,12 @@ tags:
   - "信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALINE: Joint Amortization for Bayesian Inference and Active Data Acquisition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/](https://papernotes.org/NeurIPS2025/reinforcement_learning/aline_joint_amortization_for_bayesian_inference_and_active_data_acquisition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07259](https://arxiv.org/abs/2506.07259)  
 **代码**: 有  

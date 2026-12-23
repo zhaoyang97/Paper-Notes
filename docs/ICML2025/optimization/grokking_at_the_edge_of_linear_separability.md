@@ -15,8 +15,12 @@ tags:
   - "梯度下降隐式偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grokking at the Edge of Linear Separability
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/](https://papernotes.org/ICML2025/optimization/grokking_at_the_edge_of_linear_separability/)  
 **会议**: ICML2025  
 **arXiv**: [2410.04489](https://arxiv.org/abs/2410.04489)  
 **代码**: 无公开代码  

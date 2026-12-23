@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/](https://papernotes.org/AAAI2027/autonomous_driving/robust_advisory_autonomy_for_traffic_optimization_via_hierarchical_adversarial_r/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08707](https://arxiv.org/abs/2612.08707)  
 **领域**: 自动驾驶  

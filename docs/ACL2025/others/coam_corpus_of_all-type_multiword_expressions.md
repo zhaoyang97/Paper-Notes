@@ -12,8 +12,12 @@ tags:
   - "LLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoAM: Corpus of All-Type Multiword Expressions
 
+**网页版**: [https://papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/](https://papernotes.org/ACL2025/others/coam_corpus_of_all-type_multiword_expressions/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18151](https://arxiv.org/abs/2412.18151)  
 **代码**: [https://github.com/Yusuke196/CAIGen](https://github.com/Yusuke196/CAIGen)  

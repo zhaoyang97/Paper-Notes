@@ -13,8 +13,12 @@ tags:
   - "概念干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Generative Models through Post-hoc Concept Bottlenecks
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/](https://papernotes.org/CVPR2025/image_generation/interpretable_generative_models_through_post-hoc_concept_bottlenecks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19377](https://arxiv.org/abs/2503.19377)  
 **代码**: [https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm](https://github.com/Trustworthy-ML-Lab/posthoc-generative-cbm)  

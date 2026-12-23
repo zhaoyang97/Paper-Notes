@@ -13,8 +13,12 @@ tags:
   - "侧视图评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-Static Decomposition for Novel View Synthesis of Dynamic Scenes with Spiking Neurons
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic-static_decomposition_for_novel_view_synthesis_of_dynamic_scenes_with_spi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Dynamic-Static_Decomposition_for_Novel_View_Synthesis_of_Dynamic_Scenes_with_CVPR_2026_paper.html)  
 **代码**: https://zju-bmi-lab.github.io/SpikeMaskGS-homepage （项目主页）  

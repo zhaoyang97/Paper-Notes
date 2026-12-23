@@ -14,8 +14,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Aligned Semantic Knowledge for Unpaired Image-text Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_aligned_semantic_knowledge_for_unpaired_image-text_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d3CISVVO6v](https://openreview.net/forum?id=d3CISVVO6v)  
 **代码**: 待确认  

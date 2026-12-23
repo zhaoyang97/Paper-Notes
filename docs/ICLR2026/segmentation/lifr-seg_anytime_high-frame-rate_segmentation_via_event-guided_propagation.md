@@ -13,8 +13,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiFR-Seg: Anytime High-Frame-Rate Segmentation via Event-Guided Propagation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/](https://papernotes.org/ICLR2026/segmentation/lifr-seg_anytime_high-frame-rate_segmentation_via_event-guided_propagation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9oS7DHIg7f](https://openreview.net/forum?id=9oS7DHIg7f)  
 **代码**: 待确认  

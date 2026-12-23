@@ -13,8 +13,12 @@ tags:
   - "存储效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Storage-Efficient Visual Document Retrieval: An Empirical Study on Reducing Patch-Level Embeddings
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/](https://papernotes.org/ACL2025/multimodal_vlm/towards_storage-efficient_visual_document_retrieval_an_empirical_study_on_reduci/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04997](https://arxiv.org/abs/2506.04997)  
 **代码**: 无（提及但未明确链接）  

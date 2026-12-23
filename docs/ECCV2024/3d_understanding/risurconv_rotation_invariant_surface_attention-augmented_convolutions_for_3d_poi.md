@@ -13,8 +13,12 @@ tags:
   - "3D分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISurConv: Rotation Invariant Surface Attention-Augmented Convolutions for 3D Point Cloud Classification and Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/](https://papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.06110](https://arxiv.org/abs/2408.06110)  
 **代码**: [有](https://github.com/cszyzhang/RISurConv)  

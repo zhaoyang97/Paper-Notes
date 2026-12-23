@@ -15,8 +15,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual SFT Matches Multimodal RLHF with Negative Supervision
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/](https://papernotes.org/CVPR2025/llm_alignment/continual_sft_matches_multimodal_rlhf_with_negative_supervision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14797](https://arxiv.org/abs/2411.14797)  
 **代码**: [https://github.com/Kevinz-code/nSFT/](https://github.com/Kevinz-code/nSFT/)  

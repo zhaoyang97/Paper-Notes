@@ -13,8 +13,12 @@ tags:
   - "扩散模型安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/](https://papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Roots_Beneath_the_Cut_Uncovering_the_Risk_of_Concept_Revival_CVPR_2026_paper.html)  
 **代码**: https://github.com/Brankozz/Roots-Beneath-the-Cut  

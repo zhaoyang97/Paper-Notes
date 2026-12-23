@@ -14,8 +14,12 @@ tags:
   - "层级归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Trust: Privacy, Adversarial Robustness, Ethics, and Fairness in Low-Rank LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/](https://papernotes.org/ACL2026/llm_safety/decomposed_trust_privacy_adversarial_robustness_ethics_and_fairness_in_low-rank_/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2511.22099](https://arxiv.org/abs/2511.22099)  
 **代码**: 待确认  

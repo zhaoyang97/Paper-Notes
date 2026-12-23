@@ -13,8 +13,12 @@ tags:
   - "scientific discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSciDACT: Automated Scientific Discovery through Contrastive Embedding and Hypothesis Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/](https://papernotes.org/NeurIPS2025/object_detection/autoscidact_automated_scientific_discovery_through_contrastive_embedding_and_hyp/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21935](https://arxiv.org/abs/2510.21935)  
 **代码**: 待确认  

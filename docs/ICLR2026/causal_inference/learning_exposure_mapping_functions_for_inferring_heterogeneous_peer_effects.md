@@ -14,8 +14,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/](https://papernotes.org/ICLR2026/causal_inference/learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bXYp5AIMju](https://openreview.net/forum?id=bXYp5AIMju)  
 **代码**: 待确认  

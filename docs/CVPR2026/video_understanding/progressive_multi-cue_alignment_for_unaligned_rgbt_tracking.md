@@ -13,8 +13,12 @@ tags:
   - "可变形注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Multi-cue Alignment for Unaligned RGBT Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/](https://papernotes.org/CVPR2026/video_understanding/progressive_multi-cue_alignment_for_unaligned_rgbt_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_Progressive_Multi-cue_Alignment_for_Unaligned_RGBT_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/NOP1224/Unaligned_RGBT_Tracking  

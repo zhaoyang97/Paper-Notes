@@ -16,8 +16,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KELPS: A Framework for Verified Multi-Language Autoformalization via Semantic-Syntactic Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/](https://papernotes.org/ICML2025/multilingual_mt/kelps_a_framework_for_verified_multi-language_autoformalization_via_semantic-syn/)  
 **会议**: ICML2025  
 **arXiv**: [2507.08665](https://arxiv.org/abs/2507.08665)  
 **代码**: 补充材料中提供  

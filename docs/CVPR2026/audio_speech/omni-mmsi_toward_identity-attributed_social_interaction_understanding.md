@@ -13,8 +13,12 @@ tags:
   - "参考引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/](https://papernotes.org/CVPR2026/audio_speech/omni-mmsi_toward_identity-attributed_social_interaction_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00267](https://arxiv.org/abs/2604.00267)  
 **代码**: [项目页](https://sampson-lee.github.io/omni-mmsi-project-page)  

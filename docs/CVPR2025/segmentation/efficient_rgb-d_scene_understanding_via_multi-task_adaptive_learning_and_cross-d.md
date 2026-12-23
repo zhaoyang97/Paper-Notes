@@ -13,8 +13,12 @@ tags:
   - "高效融合编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient RGB-D Scene Understanding via Multi-task Adaptive Learning and Cross-dimensional Feature Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/](https://papernotes.org/CVPR2025/segmentation/efficient_rgb-d_scene_understanding_via_multi-task_adaptive_learning_and_cross-d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.07570](https://arxiv.org/abs/2603.07570)  
 **代码**: 待确认  

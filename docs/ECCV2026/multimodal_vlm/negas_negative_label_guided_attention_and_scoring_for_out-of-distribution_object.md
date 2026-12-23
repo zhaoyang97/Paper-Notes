@@ -13,8 +13,12 @@ tags:
   - "开放词汇检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/negas_negative_label_guided_attention_and_scoring_for_out-of-distribution_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegAS: Negative Label Guided Attention and Scoring for Out-of-Distribution Object Detection with Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/negas_negative_label_guided_attention_and_scoring_for_out-of-distribution_object/](https://papernotes.org/ECCV2026/multimodal_vlm/negas_negative_label_guided_attention_and_scoring_for_out-of-distribution_object/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.22537](https://arxiv.org/abs/2606.22537)  
 **代码**: 待确认  

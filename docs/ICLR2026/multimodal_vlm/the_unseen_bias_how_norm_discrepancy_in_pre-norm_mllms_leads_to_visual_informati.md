@@ -13,8 +13,12 @@ tags:
   - "梯度补偿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Unseen Bias: How Norm Discrepancy in Pre-Norm MLLMs Leads to Visual Information Loss
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/](https://papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GVVNG2EMQv](https://openreview.net/forum?id=GVVNG2EMQv)  
 **领域**: 多模态VLM  

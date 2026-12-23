@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaGa: Tackling View-Dependent Semantics in 3D Language Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/](https://papernotes.org/ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.24746](https://arxiv.org/abs/2505.24746)  
 **代码**: [GitHub](https://github.com/SJTU-DeepVisionLab/LaGa)  

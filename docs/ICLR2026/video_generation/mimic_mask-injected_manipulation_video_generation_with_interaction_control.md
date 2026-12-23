@@ -13,8 +13,12 @@ tags:
   - "运动解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMIC: Mask-Injected Manipulation Video Generation with Interaction Control
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/](https://papernotes.org/ICLR2026/video_generation/mimic_mask-injected_manipulation_video_generation_with_interaction_control/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=COrUdVuInH](https://openreview.net/forum?id=COrUdVuInH)  
 **代码**: 待确认  

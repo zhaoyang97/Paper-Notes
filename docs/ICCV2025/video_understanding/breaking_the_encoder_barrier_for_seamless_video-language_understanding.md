@@ -13,8 +13,12 @@ tags:
   - "hybrid resolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Encoder Barrier for Seamless Video-Language Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/](https://papernotes.org/ICCV2025/video_understanding/breaking_the_encoder_barrier_for_seamless_video-language_understanding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18422](https://arxiv.org/abs/2503.18422)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "message-passing-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Graph Pattern Machine
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/](https://papernotes.org/NeurIPS2025/graph_learning/generative_graph_pattern_machine/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16130](https://arxiv.org/abs/2505.16130)  
 **作者**: Zehong Wang, Zheyuan Zhang, Tianyi Ma, Chuxu Zhang, Yanfang Ye (University of Notre Dame, University of Connecticut)

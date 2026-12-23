@@ -15,8 +15,12 @@ tags:
   - "POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssistanceZero: Scalably Solving Assistance Games
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/](https://papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.07091](https://arxiv.org/abs/2504.07091)  
 **代码**: [https://github.com/cassidylaidlaw/minecraft-building-assistance-game](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)  

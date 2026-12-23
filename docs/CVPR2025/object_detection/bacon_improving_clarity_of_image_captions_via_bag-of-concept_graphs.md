@@ -13,8 +13,12 @@ tags:
   - "开放词汇检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BACON: Improving Clarity of Image Captions via Bag-of-Concept Graphs
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/](https://papernotes.org/CVPR2025/object_detection/bacon_improving_clarity_of_image_captions_via_bag-of-concept_graphs/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.03314](https://arxiv.org/abs/2407.03314)  
 **代码**: 无  

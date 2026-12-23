@@ -13,8 +13,12 @@ tags:
   - "图文生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/ode_open-set_evaluation_of_hallucinations_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODE: Open-Set Evaluation of Hallucinations in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/ode_open-set_evaluation_of_hallucinations_in_multimodal_large_language_models/](https://papernotes.org/CVPR2025/hallucination/ode_open-set_evaluation_of_hallucinations_in_multimodal_large_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.09318](https://arxiv.org/abs/2409.09318)  
 **代码**: [https://github.com/Iridescent-y/ODE](https://github.com/Iridescent-y/ODE)  

@@ -13,8 +13,12 @@ tags:
   - "少样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Tuning Decision Transformers with Structured and Scalable Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/](https://papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04979](https://arxiv.org/abs/2502.04979)  
 **代码**: 已提供（附录材料）  

@@ -14,8 +14,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobuSTereo: Robust Zero-Shot Stereo Matching under Adverse Weather
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/](https://papernotes.org/ICCV2025/depth_stereo/robustereo_robust_zero-shot_stereo_matching_under_adverse_weather/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01653](https://arxiv.org/abs/2507.01653)  
 **代码**: 待确认  

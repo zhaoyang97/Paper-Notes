@@ -12,8 +12,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DRealCar: An In-the-wild RGB-D Car Dataset with 360-degree Views
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/](https://papernotes.org/ICCV2025/autonomous_driving/3drealcar_an_in-the-wild_rgb-d_car_dataset_with_360-degree_views/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.04875](https://arxiv.org/abs/2406.04875)  
 **代码**: 无（数据集项目）  

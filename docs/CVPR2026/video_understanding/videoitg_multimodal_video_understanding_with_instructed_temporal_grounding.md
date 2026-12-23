@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoITG: Multimodal Video Understanding with Instructed Temporal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/videoitg_multimodal_video_understanding_with_instructed_temporal_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VideoITG_Multimodal_Video_Understanding_with_Instructed_Temporal_Grounding_CVPR_2026_paper.html)  
 **代码**: https://nvlabs.github.io/VideoITG/ （项目页）  

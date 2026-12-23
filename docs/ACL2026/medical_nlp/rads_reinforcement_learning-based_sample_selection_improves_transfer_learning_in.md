@@ -13,8 +13,12 @@ tags:
   - "临床NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADS: Reinforcement Learning-Based Sample Selection Improves Transfer Learning in Low-resource and Imbalanced Clinical Settings
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/](https://papernotes.org/ACL2026/medical_nlp/rads_reinforcement_learning-based_sample_selection_improves_transfer_learning_in/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20256](https://arxiv.org/abs/2604.20256)  
 **代码**: [https://github.com/Wei-0808/RADS](https://github.com/Wei-0808/RADS)  

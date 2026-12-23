@@ -14,8 +14,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Fréchet Loss for Visual Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/](https://papernotes.org/NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28190](https://arxiv.org/abs/2604.28190)  
 **OpenReview**: [https://openreview.net/forum?id=9OK87o8Wkf](https://openreview.net/forum?id=9OK87o8Wkf)  

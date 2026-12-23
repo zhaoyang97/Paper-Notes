@@ -13,8 +13,12 @@ tags:
   - "synthetic-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Reconstruction of Objects in Hands without Real World 3D Supervision
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.03036](https://arxiv.org/abs/2305.03036)  
 **代码**: 无（有项目主页）  

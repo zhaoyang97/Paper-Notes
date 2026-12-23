@@ -12,8 +12,12 @@ tags:
   - "细粒度标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Comprehensive Argument Analysis in Education: Dataset, Tasks, and Method
 
+**网页版**: [https://papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/](https://papernotes.org/ACL2025/others/towards_comprehensive_argument_analysis_in_education_dataset_tasks_and_method/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12028](https://arxiv.org/abs/2505.12028)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "注意力适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/reflex_text-guided_editing_of_real_images_in_rectified_flow_via_mid-step_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFlex: Text-Guided Editing of Real Images in Rectified Flow via Mid-Step Feature Extraction and Attention Adaptation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/reflex_text-guided_editing_of_real_images_in_rectified_flow_via_mid-step_feature/](https://papernotes.org/ICCV2025/image_generation/reflex_text-guided_editing_of_real_images_in_rectified_flow_via_mid-step_feature/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01496](https://arxiv.org/abs/2507.01496)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "deanthropomorphization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dehumanizing Machines: Mitigating Anthropomorphic Behaviors in Text Generation Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/](https://papernotes.org/ACL2025/llm_nlp/dehumanizing_machines_anthropomorphic/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14019](https://arxiv.org/abs/2502.14019)  
 **代码**: 无  

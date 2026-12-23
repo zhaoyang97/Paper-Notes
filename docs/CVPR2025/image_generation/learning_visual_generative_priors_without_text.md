@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Visual Generative Priors without Text
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/](https://papernotes.org/CVPR2025/image_generation/learning_visual_generative_priors_without_text/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07767](https://arxiv.org/abs/2412.07767)  
 **代码**: [https://ant-research.github.io/lumos](https://ant-research.github.io/lumos) (项目页)  

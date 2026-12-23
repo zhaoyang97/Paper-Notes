@@ -13,8 +13,12 @@ tags:
   - "MLP值向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Answers: Unravelling Positional Bias in GPT-2's Multiple-Choice Questions
 
+**网页版**: [https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/](https://papernotes.org/ACL2025/object_detection/anchored_answers_unravelling_positional_bias_in_gpt-2s_multiple-choice_questions/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.03205](https://arxiv.org/abs/2405.03205)  
 **代码**: [GitHub](https://github.com/ruizheliUOA/Anchored_Bias_GPT2)  

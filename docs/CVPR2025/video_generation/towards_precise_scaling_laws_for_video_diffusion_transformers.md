@@ -13,8 +13,12 @@ tags:
   - "计算预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/towards_precise_scaling_laws_for_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Precise Scaling Laws for Video Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/towards_precise_scaling_laws_for_video_diffusion_transformers/](https://papernotes.org/CVPR2025/video_generation/towards_precise_scaling_laws_for_video_diffusion_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17470](https://arxiv.org/abs/2411.17470)  
 **代码**: 无  

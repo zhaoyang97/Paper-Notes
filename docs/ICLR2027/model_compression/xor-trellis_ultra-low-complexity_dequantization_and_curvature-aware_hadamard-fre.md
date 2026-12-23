@@ -13,8 +13,12 @@ tags:
   - "FP4 反量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/](https://papernotes.org/ICLR2027/model_compression/xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00432](https://arxiv.org/abs/2610.00432)  
 **OpenReview**: [https://openreview.net/forum?id=bITW1JwxpG](https://openreview.net/forum?id=bITW1JwxpG)  

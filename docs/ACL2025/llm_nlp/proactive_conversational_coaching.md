@@ -13,8 +13,12 @@ tags:
   - "Mixed-Initiative Dialogue"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Substance over Style: Evaluating Proactive Conversational Coaching Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/](https://papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.19328](https://arxiv.org/abs/2503.19328)  
 **代码**: 无  

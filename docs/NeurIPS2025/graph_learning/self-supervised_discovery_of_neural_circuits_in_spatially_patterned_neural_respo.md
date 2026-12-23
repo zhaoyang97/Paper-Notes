@@ -13,8 +13,12 @@ tags:
   - "突触连接推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Discovery of Neural Circuits in Spatially Patterned Neural Responses with Graph Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/](https://papernotes.org/NeurIPS2025/graph_learning/self-supervised_discovery_of_neural_circuits_in_spatially_patterned_neural_respo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17174](https://arxiv.org/abs/2509.17174)  
 **代码**: 暂无  

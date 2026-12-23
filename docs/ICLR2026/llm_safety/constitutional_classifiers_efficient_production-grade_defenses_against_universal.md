@@ -13,8 +13,12 @@ tags:
   - "分类器级联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Classifiers++: Efficient Production-Grade Defenses against Universal Jailbreaks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/](https://papernotes.org/ICLR2026/llm_safety/constitutional_classifiers_efficient_production-grade_defenses_against_universal/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eNvsH5Ye2V](https://openreview.net/forum?id=eNvsH5Ye2V)  
 **论文**: OpenReview  

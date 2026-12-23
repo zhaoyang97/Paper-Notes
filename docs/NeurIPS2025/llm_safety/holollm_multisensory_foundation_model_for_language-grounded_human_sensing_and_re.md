@@ -14,8 +14,12 @@ tags:
   - "Modality Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloLLM: Multisensory Foundation Model for Language-Grounded Human Sensing and Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/](https://papernotes.org/NeurIPS2025/llm_safety/holollm_multisensory_foundation_model_for_language-grounded_human_sensing_and_re/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2505.17645](https://arxiv.org/abs/2505.17645)  
 **代码**: [NTUMARS/HoloLLM](https://github.com/NTUMARS/HoloLLM)  

@@ -13,8 +13,12 @@ tags:
   - "探索引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reinforcement Learning by Guiding World Models with Non-Curated Data
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_reinforcement_learning_by_guiding_world_models_with_non-curated_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oBXfPyi47m](https://openreview.net/forum?id=oBXfPyi47m)  
 **代码**: https://github.com/zhaoyi11/ncrl  

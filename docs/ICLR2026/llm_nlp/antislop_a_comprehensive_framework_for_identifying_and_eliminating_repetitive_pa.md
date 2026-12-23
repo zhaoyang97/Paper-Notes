@@ -13,8 +13,12 @@ tags:
   - "词汇多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Antislop: A Comprehensive Framework for Identifying and Eliminating Repetitive Patterns in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/](https://papernotes.org/ICLR2026/llm_nlp/antislop_a_comprehensive_framework_for_identifying_and_eliminating_repetitive_pa/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gLcyM1khyp](https://openreview.net/forum?id=gLcyM1khyp)  
 **代码**: https://github.com/sam-paech/auto-antislop （MIT）  

@@ -13,8 +13,12 @@ tags:
   - "量化模型部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOZO: Forward-Only Zeroth-Order Prompt Optimization for Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/](https://papernotes.org/CVPR2026/model_compression/fozo_forward-only_zeroth-order_prompt_optimization_for_test-time_adaptation/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.04733](https://arxiv.org/abs/2603.04733)  
 **代码**: [eVI-group-SCU/FOZO](https://github.com/eVI-group-SCU/FOZO)  

@@ -14,8 +14,12 @@ tags:
   - "概率鲁棒性保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certifying the Full YOLO Pipeline: A Probabilistic Verification Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/](https://papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AMCFpquOtZ](https://openreview.net/forum?id=AMCFpquOtZ)  
 **代码**: 待确认  

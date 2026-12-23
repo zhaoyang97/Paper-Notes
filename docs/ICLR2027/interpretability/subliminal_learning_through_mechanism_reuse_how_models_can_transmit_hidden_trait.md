@@ -13,8 +13,12 @@ tags:
   - "动态权重嫁接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/](https://papernotes.org/ICLR2027/interpretability/subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.00831](https://arxiv.org/abs/2606.00831)  
 **OpenReview**: [https://openreview.net/forum?id=9ZuIeQQvE1](https://openreview.net/forum?id=9ZuIeQQvE1)  

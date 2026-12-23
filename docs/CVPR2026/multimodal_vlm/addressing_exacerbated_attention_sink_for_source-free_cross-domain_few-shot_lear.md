@@ -13,8 +13,12 @@ tags:
   - "source-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Exacerbated Attention Sink for Source-Free Cross-Domain Few-Shot Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/](https://papernotes.org/CVPR2026/multimodal_vlm/addressing_exacerbated_attention_sink_for_source-free_cross-domain_few-shot_lear/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.25799](https://arxiv.org/abs/2605.25799)  
 **代码**: https://github.com/shuaiyi308/TIR (有)  

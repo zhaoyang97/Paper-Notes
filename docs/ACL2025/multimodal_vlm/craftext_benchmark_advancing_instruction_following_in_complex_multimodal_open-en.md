@@ -13,8 +13,12 @@ tags:
   - "语言接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrafText Benchmark: Advancing Instruction Following in Complex Multimodal Open-Ended World
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/](https://papernotes.org/ACL2025/multimodal_vlm/craftext_benchmark_advancing_instruction_following_in_complex_multimodal_open-en/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11962](https://arxiv.org/abs/2505.11962)  
 **代码**: [GitHub](https://anonymous.4open.science/r/CrafText-D217/)  

@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # anyECG-chat: A Generalist ECG-MLLM for Flexible ECG Input and Multi-Task Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/](https://papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.00942v2](https://arxiv.org/abs/2506.00942v2)  
 **代码**: [https://github.com/CuCl-2/anyECG-chat](https://github.com/CuCl-2/anyECG-chat)  

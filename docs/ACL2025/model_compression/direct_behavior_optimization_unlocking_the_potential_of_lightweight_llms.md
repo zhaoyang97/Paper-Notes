@@ -13,8 +13,12 @@ tags:
   - "CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Behavior Optimization: Unlocking the Potential of Lightweight LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/](https://papernotes.org/ACL2025/model_compression/direct_behavior_optimization_unlocking_the_potential_of_lightweight_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06401](https://arxiv.org/abs/2506.06401)  
 **代码**: [GitHub](https://github.com/VastOcean-Yang/DeBoP.git)  

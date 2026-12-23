@@ -13,8 +13,12 @@ tags:
   - "逐模块超参"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Completed Hyperparameter Transfer across Modules, Width, Depth, Batch and Duration
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/](https://papernotes.org/ICLR2026/optimization/completed_hyperparameter_transfer_across_modules_width_depth_batch_and_duration/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=elB9k4nTL1](https://openreview.net/forum?id=elB9k4nTL1)  
 **代码**: 待确认  

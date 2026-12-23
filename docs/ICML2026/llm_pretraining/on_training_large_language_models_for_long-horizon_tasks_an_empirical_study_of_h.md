@@ -13,8 +13,12 @@ tags:
   - "horizon generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Training Large Language Models for Long-Horizon Tasks: An Empirical Study of Horizon Length
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/](https://papernotes.org/ICML2026/llm_pretraining/on_training_large_language_models_for_long-horizon_tasks_an_empirical_study_of_h/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02572](https://arxiv.org/abs/2605.02572)  
 **代码**: 未公开  

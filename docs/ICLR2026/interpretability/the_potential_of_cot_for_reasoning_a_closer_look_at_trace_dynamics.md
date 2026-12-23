@@ -13,8 +13,12 @@ tags:
   - "CoT 可迁移性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Potential of CoT for Reasoning: A Closer Look at Trace Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/](https://papernotes.org/ICLR2026/interpretability/the_potential_of_cot_for_reasoning_a_closer_look_at_trace_dynamics/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uwuSD63wbe](https://openreview.net/forum?id=uwuSD63wbe)  
 **代码**: 无  

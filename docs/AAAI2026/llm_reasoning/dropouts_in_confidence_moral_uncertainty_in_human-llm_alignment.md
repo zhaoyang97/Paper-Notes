@@ -13,8 +13,12 @@ tags:
   - "Moral Machine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropouts in Confidence: Moral Uncertainty in Human-LLM Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/](https://papernotes.org/AAAI2026/llm_reasoning/dropouts_in_confidence_moral_uncertainty_in_human-llm_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13290](https://arxiv.org/abs/2511.13290)  
 **代码**: [GitHub](https://github.com/jeakwon/MoralUncertainty)  

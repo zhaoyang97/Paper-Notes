@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IA2: Alignment with ICL Activations improves Supervised Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/](https://papernotes.org/ICLR2026/llm_nlp/ia2_alignment_with_icl_activations_improves_supervised_fine-tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r99m9ziONQ](https://openreview.net/forum?id=r99m9ziONQ)  
 **代码**: 有（论文附代码，含答案解析函数）  

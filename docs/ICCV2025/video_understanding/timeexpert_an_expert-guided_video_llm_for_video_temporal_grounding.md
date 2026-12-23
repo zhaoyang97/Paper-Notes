@@ -14,8 +14,12 @@ tags:
   - "Moment Retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeExpert: An Expert-Guided Video LLM for Video Temporal Grounding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/](https://papernotes.org/ICCV2025/video_understanding/timeexpert_an_expert-guided_video_llm_for_video_temporal_grounding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01699](https://arxiv.org/abs/2508.01699)  
 **代码**: [项目页面](https://mwxely.github.io/projects/yang2025time/index)  

@@ -13,8 +13,12 @@ tags:
   - "符号验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Code-as-Policies: A Neuro-Symbolic Framework for Embodied Task Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/](https://papernotes.org/NeurIPS2025/robotics/towards_reliable_code-as-policies_a_neuro-symbolic_framework_for_embodied_task_p/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.21302](https://arxiv.org/abs/2510.21302)  
 **代码**: 无  

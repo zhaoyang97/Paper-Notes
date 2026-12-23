@@ -13,8 +13,12 @@ tags:
   - "激活重填"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Long-Context Information Seeking via Query-Guided Activation Refilling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/](https://papernotes.org/ACL2025/llm_efficiency/boosting_long-context_information_seeking_via_query-guided_activation_refilling/)  
 **会议**: ACL 2025 Main  
 **arXiv**: [2412.12486](https://arxiv.org/abs/2412.12486)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "指令锚点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction Anchor: Dissecting the Mechanistic Dynamics of Modality Arbitration
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/](https://papernotes.org/NeurIPS2026/multimodal_vlm/instruction_anchor_dissecting_the_mechanistic_dynamics_of_modality_arbitration/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.03677](https://arxiv.org/abs/2602.03677)  
 **OpenReview**: [https://openreview.net/forum?id=i55gKixTsv](https://openreview.net/forum?id=i55gKixTsv)  

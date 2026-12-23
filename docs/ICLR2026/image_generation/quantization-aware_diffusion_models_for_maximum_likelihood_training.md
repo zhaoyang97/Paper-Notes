@@ -13,8 +13,12 @@ tags:
   - "反向 SDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantization-Aware Diffusion Models for Maximum Likelihood Training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/](https://papernotes.org/ICLR2026/image_generation/quantization-aware_diffusion_models_for_maximum_likelihood_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ekhMkawuT](https://openreview.net/forum?id=5ekhMkawuT)  
 **代码**: 待确认  

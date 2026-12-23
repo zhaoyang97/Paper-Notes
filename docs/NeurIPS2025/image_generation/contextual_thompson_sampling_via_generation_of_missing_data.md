@@ -14,8 +14,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Thompson Sampling via Generation of Missing Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/](https://papernotes.org/NeurIPS2025/image_generation/contextual_thompson_sampling_via_generation_of_missing_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07064](https://arxiv.org/abs/2502.07064)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/](https://papernotes.org/ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ihucMuRXcY](https://openreview.net/forum?id=ihucMuRXcY)  
 **代码**: 待确认  

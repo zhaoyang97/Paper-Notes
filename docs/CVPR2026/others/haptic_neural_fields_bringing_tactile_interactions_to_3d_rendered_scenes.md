@@ -13,8 +13,12 @@ tags:
   - "NeRF/3DGS交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Haptic Neural Fields: Bringing Tactile Interactions to 3D Rendered Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/](https://papernotes.org/CVPR2026/others/haptic_neural_fields_bringing_tactile_interactions_to_3d_rendered_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stefani_Haptic_Neural_Fields_Bringing_Tactile_Interactions_to_3D_Rendered_Scenes_CVPR_2026_paper.html)  
 **代码**: 项目页（论文提及，未给明确 GitHub 链接，⚠️ 以原文为准）  

@@ -12,8 +12,12 @@ tags:
   - "过程验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImpRIF: Stronger Implicit Reasoning Leads to Better Complex Instruction Following
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/](https://papernotes.org/ACL2026/reinforcement_learning/imprif_stronger_implicit_reasoning_leads_to_better_complex_instruction_following/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.21228](https://arxiv.org/abs/2602.21228)  
 **代码**: 无  

@@ -8,8 +8,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoNight: Towards Egocentric Vision Understanding at Night with a Challenging Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/](https://papernotes.org/ICLR2026/multimodal_vlm/egonight_towards_egocentric_vision_understanding_at_night_with_a_challenging_ben/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06218](https://arxiv.org/abs/2510.06218)  
 **代码**: [https://github.com/dehezhang2/EgoNight](https://github.com/dehezhang2/EgoNight)  

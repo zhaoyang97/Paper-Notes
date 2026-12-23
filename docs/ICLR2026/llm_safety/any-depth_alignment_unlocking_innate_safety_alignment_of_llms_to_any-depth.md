@@ -13,8 +13,12 @@ tags:
   - "推理时防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/](https://papernotes.org/ICLR2026/llm_safety/any-depth_alignment_unlocking_innate_safety_alignment_of_llms_to_any-depth/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0fuYOuJyzl](https://openreview.net/forum?id=0fuYOuJyzl)  
 **代码**: 待确认  

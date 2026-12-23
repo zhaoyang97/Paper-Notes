@@ -14,8 +14,12 @@ tags:
   - "OOD 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Curiosity to Caution: Mitigating Reward Hacking for Best-of-$N$ with Pessimism
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/](https://papernotes.org/ICLR2026/llm_safety/from_curiosity_to_caution_mitigating_reward_hacking_for_best-of-n_with_pessimism/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EZn2TmBBfF](https://openreview.net/forum?id=EZn2TmBBfF)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "机器人抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPR: Unified Object-level Real-to-Sim Perception and Reconstruction from a Single Stereo Pair
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/](https://papernotes.org/CVPR2026/3d_reconstruction/unipr_unified_object-level_real-to-sim_perception_and_reconstruction_from_a_sing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniPR_Unified_Object-level_Real-to-Sim_Perception_and_Reconstruction_from_a_Single_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

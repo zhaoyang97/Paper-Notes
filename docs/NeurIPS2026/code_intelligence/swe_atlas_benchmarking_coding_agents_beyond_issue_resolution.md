@@ -12,8 +12,12 @@ tags:
   - "代码重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/](https://papernotes.org/NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08366](https://arxiv.org/abs/2605.08366)  
 **代码**: [https://github.com/scaleapi/SWE-Atlas](https://github.com/scaleapi/SWE-Atlas)  

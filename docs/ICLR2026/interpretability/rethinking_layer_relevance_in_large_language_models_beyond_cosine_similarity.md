@@ -13,8 +13,12 @@ tags:
   - "准确率驱动剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Layer Relevance in Large Language Models Beyond Cosine Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/](https://papernotes.org/ICLR2026/interpretability/rethinking_layer_relevance_in_large_language_models_beyond_cosine_similarity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRLnS8jQWt](https://openreview.net/forum?id=mRLnS8jQWt)  
 **代码**: 待确认  

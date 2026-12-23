@@ -13,8 +13,12 @@ tags:
   - "免训练方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Miss the Forest for the Trees: Attentional Vision Calibration for Large Vision Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/](https://papernotes.org/ACL2025/multimodal_vlm/dont_miss_the_forest_for_the_trees_attentional_vision_calibration_for_large_visi/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.17820](https://arxiv.org/abs/2405.17820)  
 **代码**: [项目页面](https://sangminwoo.github.io/AvisC/)  

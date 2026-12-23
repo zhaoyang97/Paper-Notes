@@ -15,8 +15,12 @@ tags:
   - "策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Optimization via Generative Ambiguity Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/](https://papernotes.org/ICLR2026/optimization/distributionally_robust_optimization_via_generative_ambiguity_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q67t0gFrdY](https://openreview.net/forum?id=q67t0gFrdY)  
 **代码**: [https://github.com/CIGLAB-Houston/GAS-DRO](https://github.com/CIGLAB-Houston/GAS-DRO)  

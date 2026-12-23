@@ -13,8 +13,12 @@ tags:
   - "极坐标解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/](https://papernotes.org/NeurIPS2026/image_generation/disrfm_polar_riemannian_flow_matching_for_structure-preserving_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00656](https://arxiv.org/abs/2602.00656)  
 **领域**: 图像生成  

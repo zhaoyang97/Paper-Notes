@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuDETR: Rethinking Detection Transformers with Denoising Diffusion Process
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/](https://papernotes.org/ICLR2026/object_detection/diffudetr_rethinking_detection_transformers_with_denoising_diffusion_process/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nkp4LdWDOr](https://openreview.net/forum?id=nkp4LdWDOr)  
 **代码**: https://mbadran2000.github.io/DiffuDETR  

@@ -13,8 +13,12 @@ tags:
   - "自进化采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Effective Tool-Integrated Reasoning via Self-Evolved Preference Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/](https://papernotes.org/ICLR2026/llm_reasoning/toward_effective_tool-integrated_reasoning_via_self-evolved_preference_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mNeitRAdWV](https://openreview.net/forum?id=mNeitRAdWV)  
 **代码**: https://github.com/RUC-NLPIR/Tool-Light  

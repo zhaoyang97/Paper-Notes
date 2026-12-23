@@ -14,8 +14,12 @@ tags:
   - "最大流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/](https://papernotes.org/ICLR2026/llm_efficiency/global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gpsczXOsHn](https://openreview.net/forum?id=gpsczXOsHn)  
 **代码**: 待确认  

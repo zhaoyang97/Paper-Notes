@@ -13,8 +13,12 @@ tags:
   - "参考无关评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXPERT: An Explainable Image Captioning Evaluation Metric with Structured Explanations
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/](https://papernotes.org/ACL2025/interpretability/expert_an_explainable_image_captioning_evaluation_metric_with_structured_explana/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.24016](https://arxiv.org/abs/2506.24016)  
 **代码**: [有](https://github.com/hjkim811/EXPERT)  

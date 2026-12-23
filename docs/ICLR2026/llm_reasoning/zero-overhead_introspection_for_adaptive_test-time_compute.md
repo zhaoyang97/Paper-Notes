@@ -13,8 +13,12 @@ tags:
   - "采样效用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Overhead Introspection for Adaptive Test-Time Compute
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/](https://papernotes.org/ICLR2026/llm_reasoning/zero-overhead_introspection_for_adaptive_test-time_compute/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GqZYGOYuF2](https://openreview.net/forum?id=GqZYGOYuF2)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Hard Negative Mining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASAP: Advancing Semantic Alignment Promotes Multi-Modal Manipulation Detecting and Grounding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/](https://papernotes.org/CVPR2025/multimodal_vlm/asap_advancing_semantic_alignment_promotes_multi-modal_manipulation_de/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.12718](https://arxiv.org/abs/2412.12718)  
 **代码**: [https://github.com/CriliasMiller/ASAP](https://github.com/CriliasMiller/ASAP)  

@@ -12,8 +12,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Concept Drift Threshold Determination
 
+**网页版**: [https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/](https://papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09953](https://arxiv.org/abs/2511.09953)  
 **代码**: [有](https://github.com/AAII-DeSI/concept-drift-RocStone/tree/main/AAAI2026-DTD)  

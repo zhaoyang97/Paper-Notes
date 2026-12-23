@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventFly: Event Camera Perception from Ground to the Sky
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/](https://papernotes.org/CVPR2025/segmentation/eventfly_event_camera_perception_from_ground_to_the_sky/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19916](https://arxiv.org/abs/2503.19916)  
 **代码**: 有（[https://event-fly.github.io](https://event-fly.github.io)）  

@@ -13,8 +13,12 @@ tags:
   - "极值理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 阈值差分注意力：无 Sink、超稀疏且非分散的长上下文注意力
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/](https://papernotes.org/ACL2026/llm_efficiency/threshold_differential_attention_for_sink-free_ultra-sparse_and_non-dispersive_l/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12145](https://arxiv.org/abs/2601.12145)  
 **代码**: https://github.com/snap-research/TDA  

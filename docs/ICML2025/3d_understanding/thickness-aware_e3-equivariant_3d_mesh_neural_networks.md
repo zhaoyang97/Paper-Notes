@@ -13,8 +13,12 @@ tags:
   - "形变预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thickness-aware E(3)-Equivariant 3D Mesh Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/](https://papernotes.org/ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.21572](https://arxiv.org/abs/2505.21572)  
 **代码**: 无  

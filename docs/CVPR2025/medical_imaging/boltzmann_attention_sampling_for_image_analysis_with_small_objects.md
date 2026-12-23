@@ -13,8 +13,12 @@ tags:
   - "文本提示分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boltzmann Attention Sampling for Image Analysis with Small Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/](https://papernotes.org/CVPR2025/medical_imaging/boltzmann_attention_sampling_for_image_analysis_with_small_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02841](https://arxiv.org/abs/2503.02841)  
 **代码**: [https://aka.ms/boltzformer](https://aka.ms/boltzformer)  

@@ -13,8 +13,12 @@ tags:
   - "知识库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAG-TP: A General Framework for Vehicle Trajectory Prediction via Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/](https://papernotes.org/CVPR2026/autonomous_driving/rag-tp_a_general_framework_for_vehicle_trajectory_prediction_via_retrieval-augme/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RAG-TP_A_General_Framework_for_Vehicle_Trajectory_Prediction_via_Retrieval-Augmented_CVPR_2026_paper.html)  
 **代码**: 无  

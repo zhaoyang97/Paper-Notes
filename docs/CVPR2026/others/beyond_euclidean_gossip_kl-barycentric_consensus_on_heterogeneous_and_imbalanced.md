@@ -12,8 +12,12 @@ tags:
   - "信息几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Euclidean Gossip: KL-Barycentric Consensus on Heterogeneous and Imbalanced Images
 
+**网页版**: [https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/](https://papernotes.org/CVPR2026/others/beyond_euclidean_gossip_kl-barycentric_consensus_on_heterogeneous_and_imbalanced/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Euclidean_Gossip_KL-Barycentric_Consensus_on_Heterogeneous_and_Imbalanced_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/x-lu/Beyond-euclidean-gossip  

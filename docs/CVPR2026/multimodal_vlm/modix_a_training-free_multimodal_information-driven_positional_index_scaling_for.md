@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MODIX: A Training-Free Multimodal Information-Driven Positional Index Scaling for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/](https://papernotes.org/CVPR2026/multimodal_vlm/modix_a_training-free_multimodal_information-driven_positional_index_scaling_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MODIX_A_Training-Free_Multimodal_Information-Driven_Positional_Index_Scaling_for_Vision-Language_CVPR_2026_paper.html)  
 **代码**: 无  

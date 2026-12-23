@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Guided Camera Motion Understanding in VideoLLMs
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/](https://papernotes.org/CVPR2025/interpretability/geometry-guided_camera_motion_understanding_in_videollms/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13119](https://arxiv.org/abs/2603.13119)  
 **代码**: 待确认  

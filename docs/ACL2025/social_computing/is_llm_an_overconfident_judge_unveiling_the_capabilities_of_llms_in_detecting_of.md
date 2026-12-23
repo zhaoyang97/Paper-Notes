@@ -14,8 +14,12 @@ tags:
   - "置信度校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is LLM an Overconfident Judge? Unveiling the Capabilities of LLMs in Detecting Offensive Language with Annotation Disagreement
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/](https://papernotes.org/ACL2025/social_computing/is_llm_an_overconfident_judge_unveiling_the_capabilities_of_llms_in_detecting_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.06207](https://arxiv.org/abs/2502.06207)  
 **代码**: [github.com/DUT-lujunyu/Disagreement](https://github.com/DUT-lujunyu/Disagreement)  

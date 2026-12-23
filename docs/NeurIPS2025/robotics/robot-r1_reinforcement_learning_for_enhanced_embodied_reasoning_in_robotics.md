@@ -13,8 +13,12 @@ tags:
   - "大视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robot-R1: Reinforcement Learning for Enhanced Embodied Reasoning in Robotics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/](https://papernotes.org/NeurIPS2025/robotics/robot-r1_reinforcement_learning_for_enhanced_embodied_reasoning_in_robotics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00070](https://arxiv.org/abs/2506.00070)  
 **代码**: [GitHub](https://github.com/hiyouga/EasyR1)  

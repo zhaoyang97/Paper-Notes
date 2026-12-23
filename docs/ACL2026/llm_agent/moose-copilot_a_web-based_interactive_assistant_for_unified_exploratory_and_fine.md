@@ -13,8 +13,12 @@ tags:
   - "MOOSE-Chem"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOOSE-Copilot: A Web-Based Interactive Assistant for Unified Exploratory and Fine-Grained Scientific Hypothesis Discovery
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/](https://papernotes.org/ACL2026/llm_agent/moose-copilot_a_web-based_interactive_assistant_for_unified_exploratory_and_fine/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.29475](https://arxiv.org/abs/2605.29475)  
 **代码**: https://moosedemo.com (演示网站；缓存未提供 GitHub 仓库链接)  

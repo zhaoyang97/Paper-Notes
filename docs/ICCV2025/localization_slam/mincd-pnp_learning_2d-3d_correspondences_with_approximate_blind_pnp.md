@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MinCD-PnP: Learning 2D-3D Correspondences with Approximate Blind PnP
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/](https://papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15257](https://arxiv.org/abs/2507.15257)  
 **代码**: [https://github.com/anpei96/mincd-pnp-demo](https://github.com/anpei96/mincd-pnp-demo)  

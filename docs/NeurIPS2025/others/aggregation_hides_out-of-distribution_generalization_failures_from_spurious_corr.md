@@ -12,8 +12,12 @@ tags:
   - "子集分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregation Hides OOD Generalization Failures from Spurious Correlations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/](https://papernotes.org/NeurIPS2025/others/aggregation_hides_out-of-distribution_generalization_failures_from_spurious_corr/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24884](https://arxiv.org/abs/2510.24884)  
 **代码**: [https://github.com/olawalesalaudeen/OODSELECT](https://github.com/olawalesalaudeen/OODSELECT)  

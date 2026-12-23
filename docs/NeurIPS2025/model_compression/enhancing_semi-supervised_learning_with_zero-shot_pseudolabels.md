@@ -13,8 +13,12 @@ tags:
   - "小模型训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Semi-supervised Learning with Zero-shot Pseudolabels
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/](https://papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.12584](https://arxiv.org/abs/2502.12584)  
 **代码**: 无  

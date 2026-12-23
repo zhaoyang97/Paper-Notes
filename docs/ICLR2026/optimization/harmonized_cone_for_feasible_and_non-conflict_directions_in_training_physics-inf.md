@@ -13,8 +13,12 @@ tags:
   - "锥几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonized Cone for Feasible and Non-conflict Directions in Training Physics-Informed Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/](https://papernotes.org/ICLR2026/optimization/harmonized_cone_for_feasible_and_non-conflict_directions_in_training_physics-inf/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PRYl1mO1go](https://openreview.net/forum?id=PRYl1mO1go)  
 **代码**: 补充材料提供可复现实验代码  

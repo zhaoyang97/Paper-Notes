@@ -14,8 +14,12 @@ tags:
   - "code agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatureBench: Benchmarking Agentic Coding for Complex Feature Development
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/](https://papernotes.org/ICLR2026/llm_agent/membership_privacy_risks_of_sharpness_aware_minimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10975](https://arxiv.org/abs/2602.10975)  
 **代码**: [github.com/LiberCoders/FeatureBench](https://github.com/LiberCoders/FeatureBench)  

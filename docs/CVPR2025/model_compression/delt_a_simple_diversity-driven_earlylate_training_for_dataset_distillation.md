@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DELT: A Simple Diversity-driven EarlyLate Training for Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/](https://papernotes.org/CVPR2025/model_compression/delt_a_simple_diversity-driven_earlylate_training_for_dataset_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19946](https://arxiv.org/abs/2411.19946)  
 **代码**: [https://github.com/VILA-Lab/DELT](https://github.com/VILA-Lab/DELT)  

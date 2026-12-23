@@ -14,8 +14,12 @@ tags:
   - "ReAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-SafetyBench: A Benchmark for Safety Evaluation of Large Language Models with Real-World MCP Servers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/](https://papernotes.org/ICLR2026/llm_safety/mcp-safetybench_a_benchmark_for_safety_evaluation_of_large_language_models_with_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7XYjeL46co](https://openreview.net/forum?id=7XYjeL46co)  
 **代码**: [https://github.com/xjzzzzzzzz/MCPSafety](https://github.com/xjzzzzzzzz/MCPSafety)  

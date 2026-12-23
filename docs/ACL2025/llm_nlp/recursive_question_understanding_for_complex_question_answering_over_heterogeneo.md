@@ -13,8 +13,12 @@ tags:
   - "端侧部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recursive Question Understanding for Complex Question Answering over Heterogeneous Personal Data
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/](https://papernotes.org/ACL2025/llm_nlp/recursive_question_understanding_for_complex_question_answering_over_heterogeneo/)  
 **会议**: ACL2025  
 **arXiv**: [2505.11900](https://arxiv.org/abs/2505.11900)  
 **作者**: Philipp Christmann, Gerhard Weikum (Max Planck Institute for Informatics)

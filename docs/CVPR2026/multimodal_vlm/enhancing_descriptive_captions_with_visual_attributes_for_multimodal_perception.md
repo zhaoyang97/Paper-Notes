@@ -13,8 +13,12 @@ tags:
   - "LMM 预训练数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Descriptive Captions with Visual Attributes for Multimodal Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/](https://papernotes.org/CVPR2026/multimodal_vlm/enhancing_descriptive_captions_with_visual_attributes_for_multimodal_perception/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Enhancing_Descriptive_Captions_with_Visual_Attributes_for_Multimodal_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/syp2ysy/CapWorkflow  

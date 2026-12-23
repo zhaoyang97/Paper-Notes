@@ -13,8 +13,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Generative Models with Experimental Data for Protein Fitness Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/](https://papernotes.org/NeurIPS2025/computational_biology/steering_generative_models_with_experimental_data_for_protein_fitness_optimizati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15093](https://arxiv.org/abs/2505.15093)  
 **代码**: [有](https://github.com/jsunn-y/SGPO)  

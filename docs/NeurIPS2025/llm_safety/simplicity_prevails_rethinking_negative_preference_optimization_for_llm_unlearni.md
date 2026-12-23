@@ -13,8 +13,12 @@ tags:
   - "length normalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simplicity Prevails: Rethinking Negative Preference Optimization for LLM Unlearning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/](https://papernotes.org/NeurIPS2025/llm_safety/simplicity_prevails_rethinking_negative_preference_optimization_for_llm_unlearni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.07163](https://arxiv.org/abs/2410.07163)  
 **代码**: [GitHub](https://github.com/OPTML-Group/Unlearn-Simple)  

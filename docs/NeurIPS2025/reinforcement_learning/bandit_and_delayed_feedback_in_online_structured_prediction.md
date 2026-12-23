@@ -13,8 +13,12 @@ tags:
   - "Fenchel-Young 损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit and Delayed Feedback in Online Structured Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/](https://papernotes.org/NeurIPS2025/reinforcement_learning/bandit_and_delayed_feedback_in_online_structured_prediction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18709](https://arxiv.org/abs/2502.18709)  
 **代码**: 无  

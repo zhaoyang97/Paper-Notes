@@ -13,8 +13,12 @@ tags:
   - "解耦表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Identification of Latent Concepts
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/](https://papernotes.org/ICML2025/image_generation/nonparametric_identification_of_latent_concepts/)  
 **会议**: ICML2025  
 **arXiv**: [2510.00136](https://arxiv.org/abs/2510.00136)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behavioral Embeddings of Programs: A Quasi-Dynamic Approach for Optimization Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/](https://papernotes.org/ICLR2026/code_intelligence/behavioral_embeddings_of_programs_a_quasi-dynamic_approach_for_optimization_pred/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QDmoLEJifR](https://openreview.net/forum?id=QDmoLEJifR)  
 **代码**: https://github.com/Panhaolin2001/PREP/  

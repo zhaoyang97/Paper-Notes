@@ -13,8 +13,12 @@ tags:
   - "患者亚型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporally Detailed Hypergraph Neural ODEs for Disease Progression Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/](https://papernotes.org/ICLR2026/computational_biology/temporally_detailed_hypergraph_neural_ode_for_disease_progression_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3XRAkZtMPK](https://openreview.net/forum?id=3XRAkZtMPK)  
 **代码**: 随补充材料提供（论文未给独立仓库链接）  

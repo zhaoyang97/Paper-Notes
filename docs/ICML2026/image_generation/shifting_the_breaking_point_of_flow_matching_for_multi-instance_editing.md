@@ -13,8 +13,12 @@ tags:
   - "Infographic 文本编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shifting the Breaking Point of Flow Matching for Multi-Instance Editing
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/](https://papernotes.org/ICML2026/image_generation/shifting_the_breaking_point_of_flow_matching_for_multi-instance_editing/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08749](https://arxiv.org/abs/2602.08749)  
 **代码**: https://github.com/Blowing-Up-Groundhogs/IDAttn  

@@ -13,8 +13,12 @@ tags:
   - "认知图编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.01664](https://arxiv.org/abs/2602.01664)  
 **代码**: [https://anonymous.4open.science/r/FlowSteer-9B2E](https://anonymous.4open.science/r/FlowSteer-9B2E)  

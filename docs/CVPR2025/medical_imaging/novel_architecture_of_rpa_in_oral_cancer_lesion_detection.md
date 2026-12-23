@@ -13,8 +13,12 @@ tags:
   - "批处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Novel Architecture of RPA In Oral Cancer Lesion Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/](https://papernotes.org/CVPR2025/medical_imaging/novel_architecture_of_rpa_in_oral_cancer_lesion_detection/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.10928](https://arxiv.org/abs/2603.10928)  
 **代码**: 待确认  

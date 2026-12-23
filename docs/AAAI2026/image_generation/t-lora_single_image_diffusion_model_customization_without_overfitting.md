@@ -13,8 +13,12 @@ tags:
   - "正交初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-LoRA: Single Image Diffusion Model Customization Without Overfitting
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/](https://papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.05964](https://arxiv.org/abs/2507.05964)  
 **代码**: [https://controlgenai.github.io/T-LoRA/](https://controlgenai.github.io/T-LoRA/)  

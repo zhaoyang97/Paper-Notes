@@ -13,8 +13,12 @@ tags:
   - "零训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Framework for Mitigating Dialect Biases in Privacy Policy Question-Answering Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/](https://papernotes.org/ACL2025/llm_agent/multi_agent_dialect_bias_privacy_qa/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02998](https://arxiv.org/abs/2506.02998)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "information theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Explains Inference Scaling Laws: Through a Case Study of Minimum Bayes Risk Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/](https://papernotes.org/ACL2025/llm_pretraining/diversity_explains_inference_scaling_laws_through_a_case_study_of_minimum_bayes_/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.15021](https://arxiv.org/abs/2410.15021)  
 **代码**: [https://github.com/naist-nlp/mbr-bias-diversity](https://github.com/naist-nlp/mbr-bias-diversity)  

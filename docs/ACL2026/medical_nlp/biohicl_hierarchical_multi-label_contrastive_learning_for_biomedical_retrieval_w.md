@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioHiCL: Hierarchical Multi-Label Contrastive Learning for Biomedical Retrieval with MeSH Labels
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/](https://papernotes.org/ACL2026/medical_nlp/biohicl_hierarchical_multi-label_contrastive_learning_for_biomedical_retrieval_w/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15591](https://arxiv.org/abs/2604.15591)  
 **代码**: [https://github.com/MengfeiLan/BioHiCL](https://github.com/MengfeiLan/BioHiCL)  

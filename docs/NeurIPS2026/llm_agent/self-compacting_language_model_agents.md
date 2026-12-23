@@ -13,8 +13,12 @@ tags:
   - "KV缓存复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Compacting Language Model Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/](https://papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.23525](https://arxiv.org/abs/2606.23525)  
 **论文**: [https://arxiv.org/abs/2606.23525](https://arxiv.org/abs/2606.23525)  

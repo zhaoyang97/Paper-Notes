@@ -13,8 +13,12 @@ tags:
   - "稀疏标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise Multi-grained Boundary Detector for Point-Supervised Temporal Action Localization
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)  
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/1159_ECCV_2024_paper.php)
 **代码**: 无  

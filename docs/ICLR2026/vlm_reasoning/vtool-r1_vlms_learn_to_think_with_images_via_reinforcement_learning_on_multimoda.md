@@ -7,7 +7,12 @@ tags:
   - "VLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use
+
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/](https://papernotes.org/ICLR2026/vlm_reasoning/vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

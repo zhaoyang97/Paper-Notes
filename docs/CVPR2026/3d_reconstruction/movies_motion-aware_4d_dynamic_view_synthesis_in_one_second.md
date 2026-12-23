@@ -13,8 +13,12 @@ tags:
   - "前馈式重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoVieS: Motion-Aware 4D Dynamic View Synthesis in One Second
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/](https://papernotes.org/CVPR2026/3d_reconstruction/movies_motion-aware_4d_dynamic_view_synthesis_in_one_second/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.10065](https://arxiv.org/abs/2507.10065)  
 **代码**: [有](https://chenguolin.github.io/projects/MoVieS)  

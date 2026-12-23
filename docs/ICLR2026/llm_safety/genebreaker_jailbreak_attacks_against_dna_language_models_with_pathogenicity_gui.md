@@ -7,7 +7,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeneBreaker: Jailbreak Attacks Against DNA Language Models with Pathogenicity Guidance
+
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/](https://papernotes.org/ICLR2026/llm_safety/genebreaker_jailbreak_attacks_against_dna_language_models_with_pathogenicity_gui/)  
 
 会议：ICLR 2026  
 arXiv：暂无  

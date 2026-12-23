@@ -13,8 +13,12 @@ tags:
   - "Token相似性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOAL: Global-Local Object Alignment Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/](https://papernotes.org/CVPR2025/information_retrieval/goal_global-local_object_alignment_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17782](https://arxiv.org/abs/2503.17782)  
 **代码**: [GitHub](https://perceptualai-lab.github.io/GOAL)  

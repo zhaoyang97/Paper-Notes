@@ -12,8 +12,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URS：统一的神经路由求解器
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/](https://papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.23413](https://arxiv.org/abs/2509.23413)  
 **代码**: https://github.com/CIAM-Group/URS  

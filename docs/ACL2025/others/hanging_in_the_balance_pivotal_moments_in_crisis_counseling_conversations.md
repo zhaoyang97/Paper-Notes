@@ -12,8 +12,12 @@ tags:
   - "Unsupervised Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hanging in the Balance: Pivotal Moments in Crisis Counseling Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/](https://papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03941](https://arxiv.org/abs/2506.03941)  
 **代码**: 有（集成到 ConvoKit）  

@@ -13,8 +13,12 @@ tags:
   - "密集奖励信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-as-a-Verifier: A General-Purpose Verification Framework
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/](https://papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.05391](https://arxiv.org/abs/2607.05391)  
 **OpenReview**: [https://openreview.net/forum?id=XkPHo8tXiS](https://openreview.net/forum?id=XkPHo8tXiS)  

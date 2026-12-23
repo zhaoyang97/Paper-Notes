@@ -13,8 +13,12 @@ tags:
   - "过拟合缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaAug: Meta-Data Augmentation for Post-Training Quantization
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/](https://papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14726](https://arxiv.org/abs/2407.14726)  
 **代码**: 有  

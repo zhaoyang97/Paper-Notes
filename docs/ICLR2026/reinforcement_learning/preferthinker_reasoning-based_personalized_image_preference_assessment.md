@@ -14,8 +14,12 @@ tags:
   - "CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreferThinker: Reasoning-based Personalized Image Preference Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/](https://papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/)  
 **会议**: ICLR2026  
 **arXiv**: [2511.00609](https://arxiv.org/abs/2511.00609)  
 **代码**: [项目页面](https://preferthinker.github.io/)  

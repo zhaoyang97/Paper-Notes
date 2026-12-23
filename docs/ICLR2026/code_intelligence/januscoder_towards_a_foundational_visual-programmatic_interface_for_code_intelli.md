@@ -13,8 +13,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/](https://papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N4BB09TXad](https://openreview.net/forum?id=N4BB09TXad)  
 **代码**: 有（论文宣称开源 Code / Checkpoints / JanusCode-800K，详见 OpenReview 项目页）  

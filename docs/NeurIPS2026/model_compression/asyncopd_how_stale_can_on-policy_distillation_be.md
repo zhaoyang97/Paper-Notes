@@ -13,8 +13,12 @@ tags:
   - "蒙特卡洛估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncOPD: How Stale Can On-Policy Distillation Be?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/](https://papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.24143](https://arxiv.org/abs/2606.24143)  
 **论文**: [https://arxiv.org/abs/2606.24143](https://arxiv.org/abs/2606.24143)  

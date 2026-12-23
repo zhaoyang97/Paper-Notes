@@ -13,8 +13,12 @@ tags:
   - "推理时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Diffusion: Uncovering Hallucination Patterns and Failure Modes in Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/](https://papernotes.org/ACL2026/hallucination/lost_in_diffusion_uncovering_hallucination_patterns_and_failure_modes_in_diffusi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10556](https://arxiv.org/abs/2604.10556)  
 **代码**: [github.com/ZeroLoss-Lab/Lost-in-Diffusion](https://github.com/ZeroLoss-Lab/Lost-in-Diffusion)  

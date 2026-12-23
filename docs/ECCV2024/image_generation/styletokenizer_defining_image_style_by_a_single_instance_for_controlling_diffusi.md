@@ -13,8 +13,12 @@ tags:
   - "内容-风格分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleTokenizer: Defining Image Style by a Single Instance for Controlling Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/](https://papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.02543](https://arxiv.org/abs/2409.02543)  
 **代码**: 无  

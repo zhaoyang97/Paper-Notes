@@ -13,8 +13,12 @@ tags:
   - "大规模全景数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoVGGT: Feed-Forward 3D Reconstruction from Panoramic Imagery
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/](https://papernotes.org/CVPR2026/3d_reconstruction/panovggt_feed-forward_3d_reconstruction_from_panoramic_imagery/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17571](https://arxiv.org/abs/2603.17571)  
 **代码**: 有（即将发布）  

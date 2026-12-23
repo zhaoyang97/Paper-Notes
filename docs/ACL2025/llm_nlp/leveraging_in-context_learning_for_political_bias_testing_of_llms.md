@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging In-Context Learning for Political Bias Testing of LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/](https://papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.22232](https://arxiv.org/abs/2506.22232)  
 **代码**: 有（论文注明公开可用）  

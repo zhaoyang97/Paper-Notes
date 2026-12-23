@@ -13,8 +13,12 @@ tags:
   - "PLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Variational Approach for Mitigating Entity Bias in Relation Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/](https://papernotes.org/ACL2025/llm_nlp/a_variational_approach_for_mitigating_entity_bias_in_relation_extraction/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM 其他  

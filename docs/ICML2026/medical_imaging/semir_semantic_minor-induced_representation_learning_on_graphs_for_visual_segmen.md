@@ -13,8 +13,12 @@ tags:
   - "精确 lifting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMIR: Semantic Minor-Induced Representation Learning on Graphs for Visual Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/](https://papernotes.org/ICML2026/medical_imaging/semir_semantic_minor-induced_representation_learning_on_graphs_for_visual_segmen/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12389](https://arxiv.org/abs/2605.12389)  
 **代码**: 无（论文未提供仓库链接）  

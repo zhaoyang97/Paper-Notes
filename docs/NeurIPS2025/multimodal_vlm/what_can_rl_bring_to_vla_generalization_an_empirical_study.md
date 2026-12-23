@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Can RL Bring to VLA Generalization? An Empirical Study
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/](https://papernotes.org/NeurIPS2025/multimodal_vlm/what_can_rl_bring_to_vla_generalization_an_empirical_study/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19789](https://arxiv.org/abs/2505.19789)  
 **代码**: [项目页](https://rlvla.github.io)  

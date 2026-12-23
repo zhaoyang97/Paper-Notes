@@ -13,8 +13,12 @@ tags:
   - "多任务平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Knowledge Distillation for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-aware_knowledge_distillation_for_multimodal_large_language_models/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.21426](https://arxiv.org/abs/2603.21426)  
 **代码**: [github.com/Jingchensun/beta-kd](https://github.com/Jingchensun/beta-kd)  

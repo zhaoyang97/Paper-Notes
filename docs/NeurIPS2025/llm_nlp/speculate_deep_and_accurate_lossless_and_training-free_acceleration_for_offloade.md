@@ -13,8 +13,12 @@ tags:
   - "KV-Cache共享"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SubSpec: Speculate Deep and Accurate — Lossless and Training-Free Acceleration for Offloaded LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/](https://papernotes.org/NeurIPS2025/llm_nlp/speculate_deep_and_accurate_lossless_and_training-free_acceleration_for_offloade/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18344](https://arxiv.org/abs/2509.18344)  
 **代码**: 无  

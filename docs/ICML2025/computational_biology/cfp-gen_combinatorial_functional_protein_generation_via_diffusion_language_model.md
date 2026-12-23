@@ -13,8 +13,12 @@ tags:
   - "功能注释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFP-Gen: Combinatorial Functional Protein Generation via Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/](https://papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22869](https://arxiv.org/abs/2505.22869)  
 **代码**: 无  

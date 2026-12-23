@@ -13,8 +13,12 @@ tags:
   - "基因组学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JanusDNA: A Powerful Bi-directional Hybrid DNA Foundation Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/](https://papernotes.org/NeurIPS2025/computational_biology/janusdna_a_powerful_bi-directional_hybrid_dna_foundation_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17257](https://arxiv.org/abs/2505.17257)  
 **代码**: [GitHub](https://github.com/Qihao-Duan/JanusDNA)  

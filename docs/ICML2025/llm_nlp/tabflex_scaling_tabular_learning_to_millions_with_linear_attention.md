@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabFlex: Scaling Tabular Learning to Millions with Linear Attention
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/](https://papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05584](https://arxiv.org/abs/2506.05584)  
 **代码**: [microsoft/ticl](https://github.com/microsoft/ticl)  

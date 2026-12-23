@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Multi-Domain Reasoning of LLMs via Curvature-Guided Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/boosting_multi-domain_reasoning_of_llms_via_curvature-guided_policy_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=R2EZtdHWJT](https://openreview.net/forum?id=R2EZtdHWJT)  
 **代码**: https://github.com/MIRALab-USTC/CGPO  

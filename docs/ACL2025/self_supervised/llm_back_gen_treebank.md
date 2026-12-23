@@ -13,8 +13,12 @@ tags:
   - "Treebank Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/](https://papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20976](https://arxiv.org/abs/2505.20976)  
 **代码**: [GitHub](https://github.com/guopeiming/Back_Parsing_LLM)  

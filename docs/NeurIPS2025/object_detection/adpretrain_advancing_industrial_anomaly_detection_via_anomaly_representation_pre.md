@@ -13,8 +13,12 @@ tags:
   - "特征预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADPretrain: Advancing Industrial Anomaly Detection via Anomaly Representation Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/](https://papernotes.org/NeurIPS2025/object_detection/adpretrain_advancing_industrial_anomaly_detection_via_anomaly_representation_pre/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05245](https://arxiv.org/abs/2511.05245)  
 **代码**: [xcyao00/ADPretrain](https://github.com/xcyao00/ADPretrain)  

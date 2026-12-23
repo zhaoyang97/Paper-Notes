@@ -12,8 +12,12 @@ tags:
   - "MCTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Feasible to Practical: Pareto-Optimal Synthesis Planning
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/](https://papernotes.org/ICML2026/computational_biology/from_feasible_to_practical_pareto-optimal_synthesis_planning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29113](https://arxiv.org/abs/2605.29113)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Weisfeiler-Leman"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Persistence goes Spectral
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/](https://papernotes.org/NeurIPS2025/graph_learning/graph_persistence_goes_spectral/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06571](https://arxiv.org/abs/2506.06571)  
 **代码**: [GitHub](https://github.com/Aalto-QuML/SpectRe/)  

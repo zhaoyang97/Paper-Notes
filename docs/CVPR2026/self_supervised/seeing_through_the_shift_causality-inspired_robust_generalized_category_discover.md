@@ -13,8 +13,12 @@ tags:
   - "流形约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Shift: Causality-Inspired Robust Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/](https://papernotes.org/CVPR2026/self_supervised/seeing_through_the_shift_causality-inspired_robust_generalized_category_discover/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Seeing_Through_the_Shift_Causality-Inspired_Robust_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "I-最优采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prescriptive Scaling Reveals the Evolution of Language Model Capabilities
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/](https://papernotes.org/ICML2026/llm_evaluation/prescriptive_scaling_reveals_the_evolution_of_language_model_capabilities/)  
 **会议**: ICML2026  
 **arXiv**: [2602.15327](https://arxiv.org/abs/2602.15327)  
 **代码**: 有（论文附 Blog / Datasets / Code 链接，发布 Proteus-2k 数据集）  

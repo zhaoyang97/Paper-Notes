@@ -15,8 +15,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magnet: Multi-turn Tool-use Data Synthesis and Distillation via Graph Translation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/](https://papernotes.org/ACL2025/model_compression/magnet_multi-turn_tool-use_data_synthesis_and_distillation_via_graph_translation/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.07826](https://arxiv.org/abs/2503.07826)  
 **代码**: 未公开  

@@ -12,8 +12,12 @@ tags:
   - "人口代理值函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Multi-Round Allocation with Stochastic Arrivals
 
+**网页版**: [https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/](https://papernotes.org/ICML2026/others/adaptive_multi-round_allocation_with_stochastic_arrivals/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12111](https://arxiv.org/abs/2605.12111)  
 **代码**: 可公开获取  

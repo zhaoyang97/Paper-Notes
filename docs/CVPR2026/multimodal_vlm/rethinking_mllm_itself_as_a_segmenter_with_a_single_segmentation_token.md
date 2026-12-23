@@ -13,8 +13,12 @@ tags:
   - "特征精化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking MLLM Itself as a Segmenter with a Single Segmentation Token
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_mllm_itself_as_a_segmenter_with_a_single_segmentation_token/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19026](https://arxiv.org/abs/2603.19026)  
 **代码**: [https://github.com/ANDYZAQ/SELF1E](https://github.com/ANDYZAQ/SELF1E)  

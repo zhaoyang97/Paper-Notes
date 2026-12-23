@@ -13,8 +13,12 @@ tags:
   - "自我中心注视估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cortical Policy: A Dual-Stream View Transformer for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/cortical_policy_a_dual-stream_view_transformer_for_robotic_manipulation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWe8zqGvs5](https://openreview.net/forum?id=eWe8zqGvs5)  
 **代码**: 待确认（补充材料含匿名源码）  

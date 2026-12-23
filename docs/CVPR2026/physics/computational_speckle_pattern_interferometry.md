@@ -13,8 +13,12 @@ tags:
   - "光流重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computational Speckle Pattern Interferometry
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/](https://papernotes.org/CVPR2026/physics/computational_speckle_pattern_interferometry/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Computational_Speckle_Pattern_Interferometry_CVPR_2026_paper.html)  
 **代码**: 无  

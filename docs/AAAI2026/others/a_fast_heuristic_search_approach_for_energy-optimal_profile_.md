@@ -12,8 +12,12 @@ tags:
   - "多目标搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Fast Heuristic Search Approach for Energy-Optimal Profile Routing for Electric Vehicles
 
+**网页版**: [https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/](https://papernotes.org/AAAI2026/others/a_fast_heuristic_search_approach_for_energy-optimal_profile_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.01331](https://arxiv.org/abs/2512.01331)  
 **代码**: 论文称代码已公开（脚注3），arXiv页面未附链接  

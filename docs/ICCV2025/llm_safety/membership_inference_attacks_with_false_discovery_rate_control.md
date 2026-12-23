@@ -13,8 +13,12 @@ tags:
   - "隐私安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Inference Attacks with False Discovery Rate Control
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/](https://papernotes.org/ICCV2025/llm_safety/membership_inference_attacks_with_false_discovery_rate_control/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07066](https://arxiv.org/abs/2508.07066)  
 **代码**: 无  

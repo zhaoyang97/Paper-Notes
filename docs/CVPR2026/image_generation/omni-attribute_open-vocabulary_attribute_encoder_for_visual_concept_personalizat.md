@@ -13,8 +13,12 @@ tags:
   - "可组合生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Attribute: Open-vocabulary Attribute Encoder for Visual Concept Personalization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/](https://papernotes.org/CVPR2026/image_generation/omni-attribute_open-vocabulary_attribute_encoder_for_visual_concept_personalizat/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10955](https://arxiv.org/abs/2512.10955)  
 **代码**: https://snap-research.github.io/omni-attribute (项目页)  

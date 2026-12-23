@@ -13,8 +13,12 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeX-Portrait: Disentangled and Expressive Portrait Animation via Explicit and Latent Motion Representations
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/](https://papernotes.org/CVPR2026/human_understanding/dex-portrait_disentangled_and_expressive_portrait_animation_via_explicit_and_lat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_DeX-Portrait_Disentangled_and_Expressive_Portrait_Animation_via_Explicit_and_Latent_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://syx132.github.io/DeX-Portrait/)（代码状态待确认）  

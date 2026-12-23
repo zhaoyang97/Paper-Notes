@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UP2You: Fast Reconstruction of Yourself from Unconstrained Photo Collections
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/](https://papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oFsNco4aMm](https://openreview.net/forum?id=oFsNco4aMm)  
 **代码**: 论文称模型与代码将开源（暂未提供链接）  

@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRADIEND: Feature Learning within Neural Networks Exemplified through Biases
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/](https://papernotes.org/ICLR2026/social_computing/gradiend_feature_learning_within_neural_networks_exemplified_through_biases/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.01406](https://arxiv.org/abs/2502.01406)  
 **代码**: [https://github.com/aieng-lab/gradiend](https://github.com/aieng-lab/gradiend)  

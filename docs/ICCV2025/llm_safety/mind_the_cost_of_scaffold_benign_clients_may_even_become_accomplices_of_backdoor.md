@@ -13,8 +13,12 @@ tags:
   - "Non-IID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Cost of Scaffold! Benign Clients May Even Become Accomplices of Backdoor Attack
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/](https://papernotes.org/ICCV2025/llm_safety/mind_the_cost_of_scaffold_benign_clients_may_even_become_accomplices_of_backdoor/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16167](https://arxiv.org/abs/2411.16167)  
 **代码**: 无  

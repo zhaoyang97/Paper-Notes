@@ -13,8 +13,12 @@ tags:
   - "2D基础模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # χ: Symmetry Understanding of 3D Shapes via Chirality Disentanglement
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/](https://papernotes.org/ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05505](https://arxiv.org/abs/2508.05505)  
 **代码**: [项目页面](https://wei-kang-wang.github.io/chirality/)  

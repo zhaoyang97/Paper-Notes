@@ -14,8 +14,12 @@ tags:
   - "MCQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/](https://papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zCYXhSy9UH](https://openreview.net/forum?id=zCYXhSy9UH)  
 **代码/数据**: 待确认  

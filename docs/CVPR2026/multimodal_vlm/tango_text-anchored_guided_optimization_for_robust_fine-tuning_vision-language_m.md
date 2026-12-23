@@ -13,8 +13,12 @@ tags:
   - "跨模态监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tango_text-anchored_guided_optimization_for_robust_fine-tuning_vision-language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Text-Anchored Guided Optimization for Robust Fine-tuning Vision-Language Models under Label Noise
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tango_text-anchored_guided_optimization_for_robust_fine-tuning_vision-language_m/](https://papernotes.org/CVPR2026/multimodal_vlm/tango_text-anchored_guided_optimization_for_robust_fine-tuning_vision-language_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_TANGO_Text-Anchored_Guided_Optimization_for_Robust_Fine-tuning_Vision-Language_Models_under_CVPR_2026_paper.html)  
 **代码**: 无  

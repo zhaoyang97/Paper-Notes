@@ -13,8 +13,12 @@ tags:
   - "效率-效果权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaseFormer: From Patches to Phases for Efficient and Effective Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/](https://papernotes.org/ICLR2026/time_series/phaseformer_from_patches_to_phases_for_efficient_and_effective_time_series_forec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lk9SqMQzhX](https://openreview.net/forum?id=Lk9SqMQzhX)  
 **代码**: https://github.com/neumyor/PhaseFormer_TSL  

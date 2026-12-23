@@ -13,8 +13,12 @@ tags:
   - "心理测量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERSIST: Persistent Instability in LLM's Personality Measurements
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/](https://papernotes.org/AAAI2026/llm_nlp/persistent_instability_in_llms_personality_measurements_effects_of_scale_reasoni/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04826](https://arxiv.org/abs/2508.04826)  
 **代码**: [https://github.com/tosatot/PERSIST](https://github.com/tosatot/PERSIST)  

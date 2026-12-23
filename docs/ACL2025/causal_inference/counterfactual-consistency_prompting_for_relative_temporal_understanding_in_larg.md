@@ -13,8 +13,12 @@ tags:
   - "时间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual-Consistency Prompting for Relative Temporal Understanding in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/](https://papernotes.org/ACL2025/causal_inference/counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/)  
 **会议**: ACL 2025 (Short)  
 **arXiv**: [2502.11425](https://arxiv.org/abs/2502.11425)  
 **代码**: 无  

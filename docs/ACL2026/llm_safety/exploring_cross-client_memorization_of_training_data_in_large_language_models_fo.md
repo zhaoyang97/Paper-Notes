@@ -13,8 +13,12 @@ tags:
   - "PAN2014"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Cross-Client Memorization of Training Data in Large Language Models for Federated Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/](https://papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.08750](https://arxiv.org/abs/2510.08750)  
 **代码**: https://github.com/tinnakitudsa/FL_memorization_framework.git  

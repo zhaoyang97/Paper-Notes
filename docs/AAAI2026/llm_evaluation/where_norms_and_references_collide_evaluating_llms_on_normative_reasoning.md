@@ -13,8 +13,12 @@ tags:
   - "隐式知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Norms and References Collide: Evaluating LLMs on Normative Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/](https://papernotes.org/AAAI2026/llm_evaluation/where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.02975](https://arxiv.org/abs/2602.02975)  
 **代码**: [https://github.com/TheSittingCat/SNIC](https://github.com/TheSittingCat/SNIC)  

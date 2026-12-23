@@ -13,8 +13,12 @@ tags:
   - "安全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/](https://papernotes.org/ICLR2026/social_computing/socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04891](https://arxiv.org/abs/2510.04891)  
 **代码**: [huggingface.co/datasets/psyonp/SocialHarmBench](https://huggingface.co/datasets/psyonp/SocialHarmBench)  

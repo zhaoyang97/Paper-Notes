@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Merge Your Multimodal Models Over Time?
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/](https://papernotes.org/CVPR2025/optimization/how_to_merge_your_multimodal_models_over_time/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06712](https://arxiv.org/abs/2412.06712)  
 **代码**: [https://github.com/explainableml/time](https://github.com/explainableml/time)  

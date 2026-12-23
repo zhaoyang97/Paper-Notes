@@ -13,8 +13,12 @@ tags:
   - "直觉判断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/gaia_a_data_flywheel_system_for_training_gui_test-time_scaling_critic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAIA: A Data Flywheel System for Training GUI Test-Time Scaling Critic Models
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/gaia_a_data_flywheel_system_for_training_gui_test-time_scaling_critic_models/](https://papernotes.org/ECCV2026/vlm_reasoning/gaia_a_data_flywheel_system_for_training_gui_test-time_scaling_critic_models/)  
 **会议**: ECCV2026  
 **arXiv**: [2601.18197](https://arxiv.org/abs/2601.18197)  
 **代码**: [https://github.com/SeerRay-Lab/GAIA](https://github.com/SeerRay-Lab/GAIA)  

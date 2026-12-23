@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Policy Optimization for Simultaneous Translation of Unbounded Speech
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/](https://papernotes.org/ACL2026/multilingual_mt/hierarchical_policy_optimization_for_simultaneous_translation_of_unbounded_speec/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2604.21045](https://arxiv.org/abs/2604.21045)  
 **代码**: [https://github.com/owaski/HPO](https://github.com/owaski/HPO)  

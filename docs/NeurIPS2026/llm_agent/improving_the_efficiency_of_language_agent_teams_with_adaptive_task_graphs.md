@@ -13,8 +13,12 @@ tags:
   - "容错机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/](https://papernotes.org/NeurIPS2026/llm_agent/improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06320](https://arxiv.org/abs/2605.06320)  
 **OpenReview**: [https://openreview.net/forum?id=sjSjyEGmnu](https://openreview.net/forum?id=sjSjyEGmnu)  

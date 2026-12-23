@@ -13,8 +13,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaffold Diffusion: Sparse Multi-Category Voxel Structure Generation with Discrete Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/](https://papernotes.org/NeurIPS2025/3d_generation/scaffold_diffusion_sparse_multi-category_voxel_structure_generation_with_discret/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.00062](https://arxiv.org/abs/2509.00062)  
 **代码**: [https://scaffold.deepexploration.org/](https://scaffold.deepexploration.org/) (在线Demo)  

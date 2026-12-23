@@ -12,8 +12,12 @@ tags:
   - "GPU加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Decision Trees to Boolean Logic: A Fast and Unified SHAP Algorithm
 
+**网页版**: [https://papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/](https://papernotes.org/AAAI2026/others/from_decision_trees_to_boolean_logic_a_fast_and_unified_shap_algorithm/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09376](https://arxiv.org/abs/2511.09376)  
 **代码**: [GitHub](https://github.com/ron-wettenstein/woodelf)  

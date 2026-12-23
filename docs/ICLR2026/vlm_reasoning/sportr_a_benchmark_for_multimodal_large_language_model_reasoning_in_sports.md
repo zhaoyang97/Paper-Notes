@@ -13,8 +13,12 @@ tags:
   - "跨模态泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/](https://papernotes.org/ICLR2026/vlm_reasoning/sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPCGB402ff](https://openreview.net/forum?id=cPCGB402ff)  
 **代码**: https://github.com/chili-lab/SportR  

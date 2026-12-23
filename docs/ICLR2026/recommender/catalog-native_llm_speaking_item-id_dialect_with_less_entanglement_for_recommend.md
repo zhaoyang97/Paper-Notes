@@ -12,8 +12,12 @@ tags:
   - "知识干扰"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catalog-Native LLM: Speaking Item-ID dialect with Less Entanglement for Recommendation
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/](https://papernotes.org/ICLR2026/recommender/catalog-native_llm_speaking_item-id_dialect_with_less_entanglement_for_recommend/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ia9vDh0Ltn](https://openreview.net/forum?id=ia9vDh0Ltn)  
 **代码**: 待确认  

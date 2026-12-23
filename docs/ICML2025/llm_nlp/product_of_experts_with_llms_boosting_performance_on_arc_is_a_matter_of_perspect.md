@@ -13,8 +13,12 @@ tags:
   - "测试时训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Product of Experts with LLMs: Boosting Performance on ARC Is a Matter of Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/](https://papernotes.org/ICML2025/llm_nlp/product_of_experts_with_llms_boosting_performance_on_arc_is_a_matter_of_perspect/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.07859](https://arxiv.org/abs/2505.07859)  
 **代码**: [GitHub](https://github.com/da-fr/Product-of-Experts-ARC-Paper)  

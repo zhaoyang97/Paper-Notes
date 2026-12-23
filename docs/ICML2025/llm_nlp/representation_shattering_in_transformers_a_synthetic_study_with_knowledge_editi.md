@@ -13,8 +13,12 @@ tags:
   - "mechanistic interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Shattering in Transformers: A Synthetic Study with Knowledge Editing
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/](https://papernotes.org/ICML2025/llm_nlp/representation_shattering_in_transformers_a_synthetic_study_with_knowledge_editi/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.17194](https://arxiv.org/abs/2410.17194)  
 **代码**: 无  

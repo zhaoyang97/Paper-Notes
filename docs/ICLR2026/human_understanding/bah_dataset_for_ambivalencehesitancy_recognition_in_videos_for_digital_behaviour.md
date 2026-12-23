@@ -13,8 +13,12 @@ tags:
   - "领域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAH Dataset for Ambivalence/Hesitancy Recognition in Videos for Digital Behaviour Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/](https://papernotes.org/ICLR2026/human_understanding/bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19328](https://arxiv.org/abs/2505.19328)  
 **代码**: [github.com/sbelharbi/bah-dataset](https://github.com/sbelharbi/bah-dataset)  

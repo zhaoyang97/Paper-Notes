@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEMOIR: Lifelong Model Editing with Minimal Overwrite and Informed Retention for LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/](https://papernotes.org/NeurIPS2025/llm_pretraining/memoir_lifelong_model_editing_with_minimal_overwrite_and_informed_retention_for_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07899](https://arxiv.org/abs/2506.07899)  
 **代码**: [https://github.com/qym7/MEMOIR](https://github.com/qym7/MEMOIR)  

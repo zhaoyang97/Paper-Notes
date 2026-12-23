@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Unleashing Spatial Reasoning in Multimodal Large Language Models via Textual Representation Guided Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/](https://papernotes.org/ACL2026/vlm_reasoning/unleashing_spatial_reasoning_in_multimodal_large_language_models_via_textual_rep/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.23404](https://arxiv.org/abs/2603.23404)  
 **代码**: [https://trace-reasoning.github.io](https://trace-reasoning.github.io)  

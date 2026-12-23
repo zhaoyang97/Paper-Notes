@@ -12,8 +12,12 @@ tags:
   - "tabular-learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/test-time_training_provably_improves_transformers_as_in-context_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training Provably Improves Transformers as In-Context Learners
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/test-time_training_provably_improves_transformers_as_in-context_learners/](https://papernotes.org/ICML2025/self_supervised/test-time_training_provably_improves_transformers_as_in-context_learners/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.11842](https://arxiv.org/abs/2503.11842)  
 **代码**: 无  

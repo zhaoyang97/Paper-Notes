@@ -13,8 +13,12 @@ tags:
   - "物种分布建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIAM: Modality Imbalance-Aware Masking for Multimodal Ecological Applications
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/](https://papernotes.org/ICLR2026/multimodal_vlm/miam_modality_imbalance-aware_masking_for_multimodal_ecological_applications/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/zbirobin/MIAM](https://github.com/zbirobin/MIAM)  
 **领域**: 多模态学习 / 数据掩码 / 生态应用  

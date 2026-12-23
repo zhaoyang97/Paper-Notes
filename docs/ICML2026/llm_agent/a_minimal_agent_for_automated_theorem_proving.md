@@ -13,8 +13,12 @@ tags:
   - "自管理记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Minimal Agent for Automated Theorem Proving
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/](https://papernotes.org/ICML2026/llm_agent/a_minimal_agent_for_automated_theorem_proving/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.24273](https://arxiv.org/abs/2602.24273)  
 **代码**: https://github.com/Axiomatic-AI/ax-prover-base  

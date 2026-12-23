@@ -13,8 +13,12 @@ tags:
   - "VLM-as-a-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImagenWorld: Stress-Testing Image Generation Models with Explainable Human Evaluation on Open-ended Real-World Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/](https://papernotes.org/ICLR2026/image_generation/imagenworld_stress-testing_image_generation_models_with_explainable_human_evalua/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bld9g6jFh9](https://openreview.net/forum?id=bld9g6jFh9)  
 **项目主页**: [https://tiger-ai-lab.github.io/ImagenWorld/](https://tiger-ai-lab.github.io/ImagenWorld/)  

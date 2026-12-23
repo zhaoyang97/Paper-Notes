@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/](https://papernotes.org/ICLR2027/video_generation/merope_metric_rotary_position_embedding_for_camera-controlled_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.01252](https://arxiv.org/abs/2609.01252)  
 **OpenReview**: [https://openreview.net/forum?id=RAEvAORlmQ](https://openreview.net/forum?id=RAEvAORlmQ)  

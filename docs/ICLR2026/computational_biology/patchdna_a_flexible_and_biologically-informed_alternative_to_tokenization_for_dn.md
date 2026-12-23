@@ -13,8 +13,12 @@ tags:
   - "长序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchDNA: A Flexible and Biologically-Informed Alternative to Tokenization for DNA
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/](https://papernotes.org/ICLR2026/computational_biology/patchdna_a_flexible_and_biologically-informed_alternative_to_tokenization_for_dn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AFZeojzjoG](https://openreview.net/forum?id=AFZeojzjoG)  
 **代码**: 待确认  

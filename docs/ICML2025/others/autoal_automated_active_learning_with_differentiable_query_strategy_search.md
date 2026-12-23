@@ -12,8 +12,12 @@ tags:
   - "数据高效学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoAL: Automated Active Learning with Differentiable Query Strategy Search
 
+**网页版**: [https://papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/](https://papernotes.org/ICML2025/others/autoal_automated_active_learning_with_differentiable_query_strategy_search/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.13853](https://arxiv.org/abs/2410.13853)  
 **代码**: [有](https://github.com/haizailache999/AutoAL)  

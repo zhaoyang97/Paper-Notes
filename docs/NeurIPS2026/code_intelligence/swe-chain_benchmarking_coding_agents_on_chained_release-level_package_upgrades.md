@@ -13,8 +13,12 @@ tags:
   - "规范合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/](https://papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14415](https://arxiv.org/abs/2605.14415)  
 **OpenReview**: [https://openreview.net/forum?id=pQ3yrw2J9j](https://openreview.net/forum?id=pQ3yrw2J9j)  

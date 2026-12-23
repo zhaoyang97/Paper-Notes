@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Boundaries of Fair AI in Medical Image Prognosis: A Causal Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/](https://papernotes.org/NeurIPS2025/medical_imaging/the_boundaries_of_fair_ai_in_medical_image_prognosis_a_causal_perspective/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08840](https://arxiv.org/abs/2510.08840)  
 **代码**: [https://github.com/pth1993/FairTTE](https://github.com/pth1993/FairTTE)  

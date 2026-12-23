@@ -13,8 +13,12 @@ tags:
   - "robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxEval: Benchmarking the Knowledge Understanding Capabilities of End-to-End Spoken Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/](https://papernotes.org/ACL2025/llm_evaluation/voxeval_benchmarking_the_knowledge_understanding_capabilities_of_end-to-end_spok/)  
 **会议**: ACL2025  
 **arXiv**: [2501.04962](https://arxiv.org/abs/2501.04962)  
 **代码**: [dreamtheater123/VoxEval](https://github.com/dreamtheater123/VoxEval)  

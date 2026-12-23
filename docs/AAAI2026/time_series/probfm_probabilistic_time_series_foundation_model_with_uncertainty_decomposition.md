@@ -13,8 +13,12 @@ tags:
   - "financial forecasting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/](https://papernotes.org/AAAI2026/time_series/probfm_probabilistic_time_series_foundation_model_with_uncertainty_decomposition/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.10591](https://arxiv.org/abs/2601.10591)  
 **代码**: 待确认  

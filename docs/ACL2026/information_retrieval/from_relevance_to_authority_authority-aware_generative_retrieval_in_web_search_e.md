@@ -13,8 +13,12 @@ tags:
   - "网络搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Relevance to Authority: Authority-aware Generative Retrieval in Web Search Engines
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/](https://papernotes.org/ACL2026/information_retrieval/from_relevance_to_authority_authority-aware_generative_retrieval_in_web_search_e/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.13468](https://arxiv.org/abs/2604.13468)  
 **代码**: 无  

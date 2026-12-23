@@ -13,8 +13,12 @@ tags:
   - "多目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/](https://papernotes.org/ACL2026/multilingual_mt/msmo-absa_multi-scale_and_multi-objective_optimization_for_cross-lingual_aspect-/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.13718](https://arxiv.org/abs/2502.13718)  
 **代码**: https://github.com/swaggy66/MSMO  

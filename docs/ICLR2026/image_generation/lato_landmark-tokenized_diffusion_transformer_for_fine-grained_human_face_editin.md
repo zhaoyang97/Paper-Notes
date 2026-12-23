@@ -13,8 +13,12 @@ tags:
   - "指令编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTo: Landmark-tokenized Diffusion Transformer for Fine-grained Human Face Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/](https://papernotes.org/ICLR2026/image_generation/lato_landmark-tokenized_diffusion_transformer_for_fine-grained_human_face_editin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7bv3jLhlYZ](https://openreview.net/forum?id=7bv3jLhlYZ)  
 **代码**: [https://github.com/alibaba/landmark-tokenized-dit](https://github.com/alibaba/landmark-tokenized-dit)  

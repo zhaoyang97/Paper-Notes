@@ -13,8 +13,12 @@ tags:
   - "前沿探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniNav: A Unified Framework for Prospective Exploration and Visual-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/](https://papernotes.org/ICLR2026/robotics/omninav_a_unified_framework_for_prospective_exploration_and_visual-language_navi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zGtTQTD1zu](https://openreview.net/forum?id=zGtTQTD1zu)  
 **代码**: 待确认  

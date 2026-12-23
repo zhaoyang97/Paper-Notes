@@ -14,8 +14,12 @@ tags:
   - "语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorDS: Anchoring Dynamic Sources for Semantically Consistent Text-to-3D Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/](https://papernotes.org/AAAI2026/3d_generation/anchords_anchoring_dynamic_sources_for_semantically_consiste/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11692](https://arxiv.org/abs/2511.11692)  
 **代码**: [https://github.com/viridityzhu/AnchorDS](https://github.com/viridityzhu/AnchorDS)  

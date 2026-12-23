@@ -13,8 +13,12 @@ tags:
   - "公平驱逐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pitfalls of KV Cache Compression
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/](https://papernotes.org/ACL2026/model_compression/the_pitfalls_of_kv_cache_compression/)  
 **会议**: ACL2026  
 **arXiv**: [2510.00231](https://arxiv.org/abs/2510.00231)  
 **代码**: https://github.com/alexluchen/pitfalls-of-kv-cache-compression  

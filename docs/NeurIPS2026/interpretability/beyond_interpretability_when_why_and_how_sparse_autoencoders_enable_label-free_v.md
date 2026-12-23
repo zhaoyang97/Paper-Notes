@@ -13,8 +13,12 @@ tags:
   - "重构与任务显著性鸿沟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Interpretability: When, Why, and How Sparse Autoencoders Enable Label-Free Visual Steering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/](https://papernotes.org/NeurIPS2026/interpretability/beyond_interpretability_when_why_and_how_sparse_autoencoders_enable_label-free_v/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2506.01247](https://arxiv.org/abs/2506.01247)  
 **领域**: 模型可解释性  

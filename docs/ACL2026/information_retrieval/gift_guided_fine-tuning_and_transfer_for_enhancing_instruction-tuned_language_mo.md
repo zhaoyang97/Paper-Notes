@@ -13,8 +13,12 @@ tags:
   - "置信度加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFT: Guided Fine-Tuning and Transfer for Enhancing Instruction-Tuned Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/](https://papernotes.org/ACL2026/information_retrieval/gift_guided_fine-tuning_and_transfer_for_enhancing_instruction-tuned_language_mo/)  
 **会议**: ACL2026  
 **arXiv**: [2605.01256](https://arxiv.org/abs/2605.01256)  
 **代码**: https://github.com/sustech-nlp/gift  

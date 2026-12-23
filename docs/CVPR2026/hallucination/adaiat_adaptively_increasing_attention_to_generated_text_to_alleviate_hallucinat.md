@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaIAT: Adaptively Increasing Attention to Generated Text to Alleviate Hallucinations in LVLM
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/](https://papernotes.org/CVPR2026/hallucination/adaiat_adaptively_increasing_attention_to_generated_text_to_alleviate_hallucinat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_AdaIAT_Adaptively_Increasing_Attention_to_Generated_Text_to_Alleviate_Hallucinations_CVPR_2026_paper.html)  
 **代码**: https://github.com/XianguiKang/AdaIAT.git  

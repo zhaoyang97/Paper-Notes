@@ -13,8 +13,12 @@ tags:
   - "抓取迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRIM: Task-Oriented Grasping with Conditioning on Generative Examples
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/](https://papernotes.org/AAAI2026/robotics/grim_task-oriented_grasping_with_conditioning_on_generative_examples/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.15607](https://arxiv.org/abs/2506.15607)  
 **代码**: [项目主页](https://grim-tog.github.io/)  

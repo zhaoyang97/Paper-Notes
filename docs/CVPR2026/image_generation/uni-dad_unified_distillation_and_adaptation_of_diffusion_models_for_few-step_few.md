@@ -13,8 +13,12 @@ tags:
   - "分布匹配蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-DAD: Unified Distillation and Adaptation of Diffusion Models for Few-step Few-shot Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/](https://papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18281](https://arxiv.org/abs/2511.18281)  
 **代码**: [GitHub](https://github.com/yaramohamadi/uni-DAD)  

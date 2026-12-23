@@ -13,8 +13,12 @@ tags:
   - "NeuroAI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Optimized Convolutional Recurrent Networks Align with Tactile Processing in the Rodent Brain
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/](https://papernotes.org/NeurIPS2025/robotics/task-optimized_convolutional_recurrent_networks_align_with_tactile_processing_in/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2505.18361](https://arxiv.org/abs/2505.18361)  
 **代码**: [GitHub](https://github.com/neuroagents-lab/2025-tactile-whisking)  

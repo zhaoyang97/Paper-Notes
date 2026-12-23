@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Tell Apart: Weakly Supervised Video Anomaly Detection via Disentangled Semantic Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/](https://papernotes.org/AAAI2026/video_understanding/learning_to_tell_apart_weakly_supervised_video_anomaly_detection_via_disentangle/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10334](https://arxiv.org/abs/2511.10334)  
 **代码**: [https://github.com/lessiYin/DSANet](https://github.com/lessiYin/DSANet)  

@@ -13,8 +13,12 @@ tags:
   - "状态-语言对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Left Is Right? Camera-Motion Understanding beyond Screen
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/](https://papernotes.org/ICLR2027/video_understanding/when_left_is_right_camera-motion_understanding_beyond_screen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17242](https://arxiv.org/abs/2610.17242)  
 **OpenReview**: [https://openreview.net/forum?id=X3rhwUJdfD](https://openreview.net/forum?id=X3rhwUJdfD)  

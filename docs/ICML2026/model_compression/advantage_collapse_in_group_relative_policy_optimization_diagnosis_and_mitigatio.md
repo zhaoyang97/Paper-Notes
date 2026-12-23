@@ -13,8 +13,12 @@ tags:
   - "虚拟样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advantage Collapse in Group Relative Policy Optimization: Diagnosis and Mitigation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/](https://papernotes.org/ICML2026/model_compression/advantage_collapse_in_group_relative_policy_optimization_diagnosis_and_mitigatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21125](https://arxiv.org/abs/2605.21125)  
 **代码**: https://github.com/hexixiang/Advantage-Collapse-Rate  

@@ -13,8 +13,12 @@ tags:
   - "个性化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Patch: Robust ID Association for Group Photo Personalization
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/](https://papernotes.org/CVPR2025/segmentation/id-patch_robust_id_association_for_group_photo_personalization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13632](https://arxiv.org/abs/2411.13632)  
 **代码**: [https://github.com/bytedance/ID-Patch](https://github.com/bytedance/ID-Patch)  

@@ -13,8 +13,12 @@ tags:
   - "CLIP+SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Open-Vocabulary Camouflaged Object Segmentation via Fine-Grained Object Binding and Adaptive Hybrid Prompt
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/](https://papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_Training-Free_Open-Vocabulary_Camouflaged_Object_Segmentation_via_Fine-Grained_Object_Binding_and_CVPR_2026_paper.html)  
 **领域**: 语义分割 / 开放词表 / 伪装目标分割  

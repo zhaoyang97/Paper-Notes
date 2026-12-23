@@ -12,8 +12,12 @@ tags:
   - "Markov核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimation of Stochastic Optimal Transport Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/](https://papernotes.org/NeurIPS2025/others/estimation_of_stochastic_optimal_transport_maps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.09499](https://arxiv.org/abs/2512.09499)  
 **代码**: 无  

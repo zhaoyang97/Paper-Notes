@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OXtal: An All-Atom Diffusion Model for Organic Crystal Structure Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/](https://papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6Jd5aBml0y](https://openreview.net/forum?id=6Jd5aBml0y)  
 **代码**: 待确认  

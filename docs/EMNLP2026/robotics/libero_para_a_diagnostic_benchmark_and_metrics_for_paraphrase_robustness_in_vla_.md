@@ -14,8 +14,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/](https://papernotes.org/EMNLP2026/robotics/libero_para_a_diagnostic_benchmark_and_metrics_for_paraphrase_robustness_in_vla_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.101/)  
 **代码**: [https://github.com/cau-hai-lab/LIBERO-Para](https://github.com/cau-hai-lab/LIBERO-Para)  

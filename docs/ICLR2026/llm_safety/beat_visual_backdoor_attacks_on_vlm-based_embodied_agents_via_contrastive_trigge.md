@@ -13,8 +13,12 @@ tags:
   - "visual trigger"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAT: Visual Backdoor Attacks on VLM-based Embodied Agents via Contrastive Trigger Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/](https://papernotes.org/ICLR2026/llm_safety/beat_visual_backdoor_attacks_on_vlm-based_embodied_agents_via_contrastive_trigge/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.27623](https://arxiv.org/abs/2510.27623)  
 **代码**: [https://zqs1943.github.io/BEAT](https://zqs1943.github.io/BEAT)  

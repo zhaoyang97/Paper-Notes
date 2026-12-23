@@ -13,8 +13,12 @@ tags:
   - "离群点度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dehallu3D: Hallucination-Mitigated 3D Generation from a Single Image via Cyclic View Consistency Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/](https://papernotes.org/CVPR2026/3d_reconstruction/dehallu3d_hallucination-mitigated_3d_generation_from_a_single_image_via_cyclic_v/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dehallu3D_Hallucination-Mitigated_3D_Generation_from_a_Single_Image_via_Cyclic_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASER: Attention with Exponential Transformation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/](https://papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.03493](https://arxiv.org/abs/2411.03493)  
 **代码**: 无  

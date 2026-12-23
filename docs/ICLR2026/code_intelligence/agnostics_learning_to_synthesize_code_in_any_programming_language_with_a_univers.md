@@ -13,8 +13,12 @@ tags:
   - "语言无关验证器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agnostics: Learning to Synthesize Code in Any Programming Language with a Universal Reinforcement Learning Environment
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/](https://papernotes.org/ICLR2026/code_intelligence/agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mjDT60Ffms](https://openreview.net/forum?id=mjDT60Ffms)  
 **代码**: [agnostics.abgru.me](https://agnostics.abgru.me)  

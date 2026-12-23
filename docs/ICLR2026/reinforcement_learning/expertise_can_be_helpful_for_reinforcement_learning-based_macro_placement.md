@@ -13,8 +13,12 @@ tags:
   - "时序优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expertise Can Be Helpful for Reinforcement Learning-based Macro Placement
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/](https://papernotes.org/ICLR2026/reinforcement_learning/expertise_can_be_helpful_for_reinforcement_learning-based_macro_placement/)  
 **会议**: ICLR 2026  
 **代码**: [lamda-bbo/EXPlace](https://github.com/lamda-bbo/EXPlace)  
 **领域**: 强化学习 / AI for EDA / 芯片宏单元布局  

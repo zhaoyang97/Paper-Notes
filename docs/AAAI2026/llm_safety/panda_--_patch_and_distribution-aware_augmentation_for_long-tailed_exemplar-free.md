@@ -13,8 +13,12 @@ tags:
   - "Distribution Smoothening"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PANDA: Patch and Distribution-Aware Augmentation for Long-Tailed Exemplar-Free Continual Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/](https://papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09791](https://arxiv.org/abs/2511.09791)  
 **代码**: [GitLab](https://gitlab.com/viper-purdue/panda)  

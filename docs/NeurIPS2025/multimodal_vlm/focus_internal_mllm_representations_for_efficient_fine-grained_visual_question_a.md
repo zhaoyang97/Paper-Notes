@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/focus_internal_mllm_representations_for_efficient_fine-grained_visual_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: Internal MLLM Representations for Efficient Fine-Grained Visual Question Answering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/focus_internal_mllm_representations_for_efficient_fine-grained_visual_question_a/](https://papernotes.org/NeurIPS2025/multimodal_vlm/focus_internal_mllm_representations_for_efficient_fine-grained_visual_question_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21710](https://arxiv.org/abs/2506.21710)  
 **代码**: [https://focus-mllm-vqa.github.io](https://focus-mllm-vqa.github.io) (项目页)  

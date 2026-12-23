@@ -13,8 +13,12 @@ tags:
   - "推理多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Tokens, Hard Truths
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/](https://papernotes.org/ICLR2026/llm_reasoning/soft_tokens_hard_truths/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9JjKTp8Jmy](https://openreview.net/forum?id=9JjKTp8Jmy)  
 **代码**: 待确认  

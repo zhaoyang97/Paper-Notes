@@ -13,8 +13,12 @@ tags:
   - "神经光线追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Radio-Frequency Radiance Fields for Spatial Spectrum Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/](https://papernotes.org/CVPR2026/time_series/generalizable_radio-frequency_radiance_fields_for_spatial_spectrum_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Generalizable_Radio-Frequency_Radiance_Fields_for_Spatial_Spectrum_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

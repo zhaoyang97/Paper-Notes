@@ -13,8 +13,12 @@ tags:
   - "反馈路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EngiAgent: Fully Connected Coordination of LLM Agents for Solving Open-ended Engineering Problems with Feasible Solutions
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/](https://papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02289](https://arxiv.org/abs/2605.02289)  
 **代码**: https://github.com/AI4Engi/EngiAgent (有)  

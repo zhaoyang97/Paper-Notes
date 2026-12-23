@@ -13,8 +13,12 @@ tags:
   - "物理反馈强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/](https://papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
 **会议**: ICLR 2027  
 **arXiv**: [2511.22963](https://arxiv.org/abs/2511.22963)  
 **OpenReview**: [https://openreview.net/forum?id=MAiXYYMfGy](https://openreview.net/forum?id=MAiXYYMfGy)  

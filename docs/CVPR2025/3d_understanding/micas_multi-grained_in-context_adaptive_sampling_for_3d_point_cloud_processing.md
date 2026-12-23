@@ -13,8 +13,12 @@ tags:
   - "多任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICAS: Multi-grained In-Context Adaptive Sampling for 3D Point Cloud Processing
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/](https://papernotes.org/CVPR2025/3d_understanding/micas_multi-grained_in-context_adaptive_sampling_for_3d_point_cloud_processing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16773](https://arxiv.org/abs/2411.16773)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "无定形物体检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RipVIS: Rip Currents Video Instance Segmentation Benchmark for Beach Monitoring
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/](https://papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01128](https://arxiv.org/abs/2504.01128)  
 **代码**: [https://ripvis.ai](https://ripvis.ai)  

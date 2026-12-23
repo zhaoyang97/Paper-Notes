@@ -13,8 +13,12 @@ tags:
   - "隐式偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Matters: Unveiling Geometric Implicit Bias via Curvature-Aware Sparse View Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/](https://papernotes.org/ICLR2026/3d_reconstruction/path_matters_unveiling_geometric_implicit_bias_via_curvature-aware_sparse_view_o/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=egE7czf8qg](https://openreview.net/forum?id=egE7czf8qg)  
 **代码**: 待确认  

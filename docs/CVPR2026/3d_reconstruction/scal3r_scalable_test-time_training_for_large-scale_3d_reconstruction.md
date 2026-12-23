@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Scal3R_Scalable_Test-Time_Training_for_Large-Scale_3D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://zju3dv.github.io/scal3r （项目页，含代码）  

@@ -13,8 +13,12 @@ tags:
   - "金融NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study on Detecting AI-Generated Text in Financial Reports
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/](https://papernotes.org/ACL2025/aigc_detection/an_empirical_study_on_detecting_ai-generated_text_in_financial_reports/)  
 **会议**: ACL 2025  
 **领域**: AIGC检测  
 **关键词**: AI生成文本检测、金融报告、LLM检测、文本真实性、金融NLP

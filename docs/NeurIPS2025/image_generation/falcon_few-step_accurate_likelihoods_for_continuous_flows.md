@@ -13,8 +13,12 @@ tags:
   - "Molecular Sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Few-step Accurate Likelihoods for Continuous Flows
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/](https://papernotes.org/NeurIPS2025/image_generation/falcon_few-step_accurate_likelihoods_for_continuous_flows/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2512.09914](https://arxiv.org/abs/2512.09914)  
 **代码**: 待确认  

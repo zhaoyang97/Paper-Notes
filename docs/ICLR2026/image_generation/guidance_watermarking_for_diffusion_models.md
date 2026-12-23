@@ -13,8 +13,12 @@ tags:
   - "PCGrad"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guidance Watermarking for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/guidance_watermarking_for_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ifzhjMCKq](https://openreview.net/forum?id=5ifzhjMCKq)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention! Your Vision Language Model Could Be Maliciously Manipulated
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/](https://papernotes.org/NeurIPS2025/llm_safety/attention_your_vision_language_model_could_be_maliciously_manipulated/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19911](https://arxiv.org/abs/2505.19911)  
 **代码**: [GitHub](https://github.com/Trustworthy-AI-Group/VMA)  

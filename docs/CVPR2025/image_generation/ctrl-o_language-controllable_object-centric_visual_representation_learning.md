@@ -13,8 +13,12 @@ tags:
   - "物体发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTRL-O: Language-Controllable Object-Centric Visual Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/](https://papernotes.org/CVPR2025/image_generation/ctrl-o_language-controllable_object-centric_visual_representation_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21747](https://arxiv.org/abs/2503.21747)  
 **代码**: [https://ctrl-o-paper.github.io](https://ctrl-o-paper.github.io)  

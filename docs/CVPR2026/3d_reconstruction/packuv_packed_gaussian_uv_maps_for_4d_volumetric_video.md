@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PackUV: Packed Gaussian UV Maps for 4D Volumetric Video
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/](https://papernotes.org/CVPR2026/3d_reconstruction/packuv_packed_gaussian_uv_maps_for_4d_volumetric_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rai_PackUV_Packed_Gaussian_UV_Maps_for_4D_Volumetric_Video_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://ivl.cs.brown.edu/packuv)  

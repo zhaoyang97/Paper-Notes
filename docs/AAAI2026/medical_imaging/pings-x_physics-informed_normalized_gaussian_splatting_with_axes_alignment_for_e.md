@@ -14,8 +14,12 @@ tags:
   - "归一化核回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINGS-X: Physics-Informed Normalized Gaussian Splatting with Axes Alignment for Efficient Super-Resolution of 4D Flow MRI
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/](https://papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11048](https://arxiv.org/abs/2511.11048)  
 **代码**: [GitHub](https://github.com/SpatialAILab/PINGS-X)  

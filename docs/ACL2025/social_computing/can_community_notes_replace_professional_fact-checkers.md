@@ -13,8 +13,12 @@ tags:
   - "Twitter/X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Community Notes Replace Professional Fact-Checkers?
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/](https://papernotes.org/ACL2025/social_computing/can_community_notes_replace_professional_fact-checkers/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14132](https://arxiv.org/abs/2502.14132)  
 **代码**: 无  

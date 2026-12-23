@@ -13,8 +13,12 @@ tags:
   - "频域损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/vsrm_a_robust_mamba-based_framework_for_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSRM: A Robust Mamba-Based Framework for Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/vsrm_a_robust_mamba-based_framework_for_video_super-resolution/](https://papernotes.org/ICCV2025/video_generation/vsrm_a_robust_mamba-based_framework_for_video_super-resolution/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22762](https://arxiv.org/abs/2506.22762)  
 **代码**: 无  

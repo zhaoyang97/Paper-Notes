@@ -12,8 +12,12 @@ tags:
   - "状态空间模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning From the Past with Cascading Eligibility Traces
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_from_the_past_with_cascading_eligibility_traces/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yQ7ssakeKM](https://openreview.net/forum?id=yQ7ssakeKM)  
 **代码**: https://github.com/avecplezir/CET  

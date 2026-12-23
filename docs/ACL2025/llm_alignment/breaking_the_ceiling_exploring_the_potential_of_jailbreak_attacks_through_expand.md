@@ -14,8 +14,12 @@ tags:
   - "CL-GSO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Ceiling: Exploring the Potential of Jailbreak Attacks through Expanding Strategy Space
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/](https://papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21277](https://arxiv.org/abs/2505.21277)  
 **代码**: [Aries-iai/CL-GSO](https://github.com/Aries-iai/CL-GSO)  

@@ -14,8 +14,12 @@ tags:
   - "生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Schrödinger Bridge Matching for Tree-Structured Costs and Entropic Wasserstein Barycentres
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/](https://papernotes.org/NeurIPS2025/image_generation/schrödinger_bridge_matching_for_tree-structured_costs_and_entropic_wasserstein_b/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17197](https://arxiv.org/abs/2506.17197)  
 **作者**: Samuel Howard, Peter Potaptchik, George Deligiannidis (Oxford)  

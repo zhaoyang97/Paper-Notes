@@ -13,8 +13,12 @@ tags:
   - "自适应Token融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGTrack: Language-aware RGBT Tracking with Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/](https://papernotes.org/CVPR2026/video_understanding/ragtrack_language-aware_rgbt_tracking_with_retrieval-augmented_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.03617](https://arxiv.org/abs/2603.03617)  
 **代码**: [IdolLab/RAGTrack](https://github.com/IdolLab/RAGTrack)  

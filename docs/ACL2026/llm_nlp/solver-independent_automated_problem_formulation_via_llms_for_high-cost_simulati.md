@@ -13,8 +13,12 @@ tags:
   - "天线设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solver-Independent Automated Problem Formulation via LLMs for High-Cost Simulation-Driven Design
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/](https://papernotes.org/ACL2026/llm_nlp/solver-independent_automated_problem_formulation_via_llms_for_high-cost_simulati/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.18682](https://arxiv.org/abs/2512.18682)  
 **代码**: 无  

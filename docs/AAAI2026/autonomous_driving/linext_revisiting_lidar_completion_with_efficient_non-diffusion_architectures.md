@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiNeXt: Revisiting LiDAR Completion with Efficient Non-Diffusion Architectures
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/](https://papernotes.org/AAAI2026/autonomous_driving/linext_revisiting_lidar_completion_with_efficient_non-diffusion_architectures/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10209](https://arxiv.org/abs/2511.10209)  
 **代码**: 无  

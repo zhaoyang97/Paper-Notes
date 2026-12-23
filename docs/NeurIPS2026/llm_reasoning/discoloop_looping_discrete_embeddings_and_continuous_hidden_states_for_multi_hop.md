@@ -13,8 +13,12 @@ tags:
   - "表示失配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/](https://papernotes.org/NeurIPS2026/llm_reasoning/discoloop_looping_discrete_embeddings_and_continuous_hidden_states_for_multi_hop/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.00341](https://arxiv.org/abs/2607.00341)  
 **领域**: Reasoning  

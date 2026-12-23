@@ -13,8 +13,12 @@ tags:
   - "CLIP微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPC: Dual-Prompt Collaboration for Tuning Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/dpc_dual-prompt_collaboration_for_tuning_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13443](https://arxiv.org/abs/2503.13443)  
 **代码**: [https://github.com/JREion/DPC](https://github.com/JREion/DPC)  

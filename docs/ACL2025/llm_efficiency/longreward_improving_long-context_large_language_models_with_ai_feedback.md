@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongReward: Improving Long-context Large Language Models with AI Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/](https://papernotes.org/ACL2025/llm_efficiency/longreward_improving_long-context_large_language_models_with_ai_feedback/)  
 **会议**: ACL2025  
 **arXiv**: [2410.21252](https://arxiv.org/abs/2410.21252)  
 **代码**: [THUDM/LongReward](https://github.com/THUDM/LongReward)  

@@ -13,8 +13,12 @@ tags:
   - "蕴含判断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLBFF: Binary Flexible Feedback to Bridge Between Human Feedback & Verifiable Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/](https://papernotes.org/ICLR2026/llm_alignment/rlbff_binary_flexible_feedback_to_bridge_between_human_feedback_verifiable_rewar/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P3R3S6S5Km](https://openreview.net/forum?id=P3R3S6S5Km)  
 **代码**: https://huggingface.co/collections/nvidia/reward-models-10-2025 (模型与数据开源)  

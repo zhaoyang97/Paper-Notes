@@ -13,8 +13,12 @@ tags:
   - "MICE-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/](https://papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi-turn_image_editing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05950](https://arxiv.org/abs/2606.05950)  
 **OpenReview**: [https://openreview.net/forum?id=kbEhNKUbYG](https://openreview.net/forum?id=kbEhNKUbYG)  

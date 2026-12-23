@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helix: Evolutionary Reinforcement Learning for Open-Ended Scientific Problem Solving
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/](https://papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07642](https://arxiv.org/abs/2603.07642)  
 **代码**: 无（论文未提供）  

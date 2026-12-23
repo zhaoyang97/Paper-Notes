@@ -13,8 +13,12 @@ tags:
   - "inference-time leakage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentDAM: Privacy Leakage Evaluation for Autonomous Web Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/](https://papernotes.org/NeurIPS2025/llm_safety/agentdam_privacy_leakage_evaluation_for_autonomous_web_agent/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09780](https://arxiv.org/abs/2503.09780)  
 **代码**: [https://github.com/facebookresearch/ai-agent-privacy](https://github.com/facebookresearch/ai-agent-privacy)  

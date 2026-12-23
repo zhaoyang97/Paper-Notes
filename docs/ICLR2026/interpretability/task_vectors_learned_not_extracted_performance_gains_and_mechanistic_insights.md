@@ -13,8 +13,12 @@ tags:
   - "线性传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Vectors, Learned Not Extracted: Performance Gains and Mechanistic Insights
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/](https://papernotes.org/ICLR2026/interpretability/task_vectors_learned_not_extracted_performance_gains_and_mechanistic_insights/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RGEbVZgf4E](https://openreview.net/forum?id=RGEbVZgf4E)  
 **代码**: https://github.com/HLYang2001/Learned_TV  

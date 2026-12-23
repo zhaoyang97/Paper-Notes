@@ -13,8 +13,12 @@ tags:
   - "cooperative"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean-Field Sampling for Cooperative Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mean-field_sampling_for_cooperative_multi-agent_reinforcement_learning/)  
 **会议**: NeurIPS 2025 Best Paper Spotlight  
 **arXiv**: [2412.00661](https://arxiv.org/abs/2412.00661)  
 **代码**: [emiletimothy/Mean-Field-Subsample-Q-Learning](https://github.com/emiletimothy/Mean-Field-Subsample-Q-Learning)  

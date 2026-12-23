@@ -13,8 +13,12 @@ tags:
   - "文化差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/are_rules_meant_to_be_broken_understanding_multilingual_moral_reasoning_as_a_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Rules Meant to be Broken? Understanding Multilingual Moral Reasoning as a Computational Pipeline with UniMoral
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/are_rules_meant_to_be_broken_understanding_multilingual_moral_reasoning_as_a_com/](https://papernotes.org/ACL2025/multilingual_mt/are_rules_meant_to_be_broken_understanding_multilingual_moral_reasoning_as_a_com/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14083](https://arxiv.org/abs/2502.14083)  
 **代码**: 无  

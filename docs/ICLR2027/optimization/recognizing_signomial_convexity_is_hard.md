@@ -13,8 +13,12 @@ tags:
   - "间隙保持归约"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recognizing Signomial Convexity is Hard
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/](https://papernotes.org/ICLR2027/optimization/recognizing_signomial_convexity_is_hard/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01812](https://arxiv.org/abs/2610.01812)  
 **OpenReview**: [https://openreview.net/forum?id=WoWPD7sfty](https://openreview.net/forum?id=WoWPD7sfty)  

@@ -13,8 +13,12 @@ tags:
   - "OLMo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atyaephyra at SemEval-2025 Task 4: Low-Rank Negative Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/](https://papernotes.org/ACL2025/llm_alignment/atyaephyra_at_semeval-2025_task_4_low-rank_negative_preference_optimization/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.13690](https://arxiv.org/abs/2503.13690)  
 **代码**: [https://github.com/XelfXendr/peft_unlearning](https://github.com/XelfXendr/peft_unlearning)  

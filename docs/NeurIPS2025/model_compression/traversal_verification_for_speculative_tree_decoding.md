@@ -13,8 +13,12 @@ tags:
   - "序列级接受"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traversal Verification for Speculative Tree Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/](https://papernotes.org/NeurIPS2025/model_compression/traversal_verification_for_speculative_tree_decoding/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12398](https://arxiv.org/abs/2505.12398)  
 **代码**: 暂无  

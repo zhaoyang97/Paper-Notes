@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimVLA: Attributing Gains in VLA Models Through Controlled Ablation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/](https://papernotes.org/NeurIPS2026/robotics/simvla_attributing_gains_in_vla_models_through_controlled_ablation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.18224](https://arxiv.org/abs/2602.18224)  
 **项目主页**: [https://frontierrobo.github.io/SimVLA/](https://frontierrobo.github.io/SimVLA/)  

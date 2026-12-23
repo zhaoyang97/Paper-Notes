@@ -13,8 +13,12 @@ tags:
   - "SMILES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepTune: De Novo Generation of Therapeutic Peptides with Multi-Objective-Guided Discrete Diffusion
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/](https://papernotes.org/ICML2025/computational_biology/peptune_de_novo_generation_of_therapeutic_peptides_with_multi-objective-guided_d/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.17780](https://arxiv.org/abs/2412.17780)  
 **代码**: [https://huggingface.co/ChatterjeeLab/PepTune](https://huggingface.co/ChatterjeeLab/PepTune)  

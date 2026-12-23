@@ -13,8 +13,12 @@ tags:
   - "跨视角图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4Diff: 3D-Aware Diffusion Model for Third-to-First Viewpoint Translation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/](https://papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)  
 **会议**: ECCV 2024  
 **代码**: [https://klauscc.github.io/4diff](https://klauscc.github.io/4diff)  
 **领域**: 图像生成  

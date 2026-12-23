@@ -15,8 +15,12 @@ tags:
   - "rollout 探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lookahead Tree-Based Rollouts for Enhanced Trajectory-Level Exploration in Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/](https://papernotes.org/ICLR2026/reinforcement_learning/lookahead_tree-based_rollouts_for_enhanced_trajectory-level_exploration_in_reinf/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4nLvUk8edu](https://openreview.net/forum?id=4nLvUk8edu)  
 **代码**: [https://github.com/starreeze/latr](https://github.com/starreeze/latr)  

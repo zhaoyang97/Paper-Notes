@@ -12,8 +12,12 @@ tags:
   - "高效架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPDiT: Multi-Patch Global-to-Local Transformer Architecture for Efficient Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/](https://papernotes.org/CVPR2026/image_generation/mpdit_multi-patch_global-to-local_transformer_architecture_for_efficient_flow_ma/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26357](https://arxiv.org/abs/2603.26357)  
 **代码**: [https://github.com/quandao10/MPDiT](https://github.com/quandao10/MPDiT)  

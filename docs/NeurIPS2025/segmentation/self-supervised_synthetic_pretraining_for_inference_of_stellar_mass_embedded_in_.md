@@ -15,8 +15,12 @@ tags:
   - "零样本语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Synthetic Pretraining for Inference of Stellar Mass Embedded in Dense Gas
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/](https://papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/)  
 **会议**: NeurIPS 2025 (Workshop: ML and the Physical Sciences)  
 **arXiv**: [2510.24159](https://arxiv.org/abs/2510.24159)  
 **代码**: 无  

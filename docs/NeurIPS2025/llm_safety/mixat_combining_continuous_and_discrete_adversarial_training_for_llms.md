@@ -12,8 +12,12 @@ tags:
   - "连续扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixAT: Combining Continuous and Discrete Adversarial Training for LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/](https://papernotes.org/NeurIPS2025/llm_safety/mixat_combining_continuous_and_discrete_adversarial_training_for_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16947](https://arxiv.org/abs/2505.16947)  
 **代码**: [GitHub](https://github.com/insait-institute/MixAT)  

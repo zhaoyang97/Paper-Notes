@@ -13,8 +13,12 @@ tags:
   - "分子构象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Inference-Time Annealing of Diffusion Models for Sampling from Boltzmann Densities
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/](https://papernotes.org/NeurIPS2025/image_generation/progressive_inference-time_annealing_of_diffusion_models_for_sampling_from_boltz/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.16471](https://arxiv.org/abs/2506.16471)  
 **代码**: [GitHub](https://github.com/taraak/pita)  

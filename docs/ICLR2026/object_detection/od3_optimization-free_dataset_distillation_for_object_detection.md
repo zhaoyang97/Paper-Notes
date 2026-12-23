@@ -12,8 +12,12 @@ tags:
   - "软标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OD3: Optimization-Free Dataset Distillation for Object Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/](https://papernotes.org/ICLR2026/object_detection/od3_optimization-free_dataset_distillation_for_object_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W6gbWvvovB](https://openreview.net/forum?id=W6gbWvvovB)  
 **代码**: https://github.com/VILA-Lab/OD3  

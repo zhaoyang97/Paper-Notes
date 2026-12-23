@@ -13,8 +13,12 @@ tags:
   - "粗到精策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Layout: LLM-driven Co-optimization for Interior Layout
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/](https://papernotes.org/AAAI2026/optimization/co-layout_llm-driven_co-optimization_for_interior_layout/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12474](https://arxiv.org/abs/2511.12474)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCMoE: Completing Missing Modalities with Mixture of Experts for Incomplete Multimodal Action Quality Assessment
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/](https://papernotes.org/AAAI2026/multimodal_vlm/mcmoe_completing_missing_modalities_with_mixture_of_experts_for_incomplete_multi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17397](https://arxiv.org/abs/2511.17397)  
 **代码**: [https://github.com/XuHuangbiao/MCMoE](https://github.com/XuHuangbiao/MCMoE)  

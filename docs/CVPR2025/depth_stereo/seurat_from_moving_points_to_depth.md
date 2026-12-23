@@ -13,8 +13,12 @@ tags:
   - "时序深度比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seurat: From Moving Points to Depth
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/](https://papernotes.org/CVPR2025/depth_stereo/seurat_from_moving_points_to_depth/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14687](https://arxiv.org/abs/2504.14687)  
 **代码**: [https://seurat-cvpr.github.io](https://seurat-cvpr.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "多目标编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALE: Attribute-Leakage-free Editing for Text-based Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/](https://papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04715](https://arxiv.org/abs/2412.04715)  
 **代码**: [https://mtablo.github.io/ALE_Edit_page/](https://mtablo.github.io/ALE_Edit_page/)  

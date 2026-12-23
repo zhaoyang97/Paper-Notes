@@ -13,8 +13,12 @@ tags:
   - "稀疏 query"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTeD: Unified Temporal Diffusion for Joint Perception and Planning in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/](https://papernotes.org/ECCV2026/autonomous_driving/united_unified_temporal_diffusion_for_joint_perception_and_planning_in_autonomou/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25736](https://arxiv.org/abs/2606.25736)  
 **代码**: 无  

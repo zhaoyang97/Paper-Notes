@@ -13,8 +13,12 @@ tags:
   - "多粒度去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained GRPO for Precise Preference Alignment in Flow Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/](https://papernotes.org/CVPR2026/image_generation/fine-grained_grpo_for_precise_preference_alignment_in_flow_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Fine-Grained_GRPO_for_Precise_Preference_Alignment_in_Flow_Models_CVPR_2026_paper.html)  
 **代码**: https://bujiazi.github.io/g2rpo.github.io/ (项目页)  

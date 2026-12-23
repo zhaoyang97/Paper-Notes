@@ -15,8 +15,12 @@ tags:
   - "反向传播替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Fine-Tuning of Direct Feedback Alignment via Feedback-Weight Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/](https://papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ASwAmbKJHr](https://openreview.net/forum?id=ASwAmbKJHr)  
 **代码**: https://github.com/eai-lab/FeedbackWeightMatching  

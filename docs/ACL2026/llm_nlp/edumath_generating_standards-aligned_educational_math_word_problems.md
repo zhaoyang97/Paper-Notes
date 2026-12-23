@@ -13,8 +13,12 @@ tags:
   - "ModernBERT 过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDUMATH: Generating Standards-aligned Educational Math Word Problems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/](https://papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.06965](https://arxiv.org/abs/2510.06965)  
 **代码**: https://github.com/bryanchrist/EDUMATH  

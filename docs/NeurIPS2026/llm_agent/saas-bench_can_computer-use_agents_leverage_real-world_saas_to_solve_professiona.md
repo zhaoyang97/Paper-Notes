@@ -13,8 +13,12 @@ tags:
   - "错误级联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaaS-Bench: Can Computer-Use Agents Leverage Real-World SaaS to Solve Professional Workflows?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/](https://papernotes.org/NeurIPS2026/llm_agent/saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15777](https://arxiv.org/abs/2605.15777)  
 **代码**: [https://github.com/UniPat-AI/SaaS-Bench](https://github.com/UniPat-AI/SaaS-Bench)  

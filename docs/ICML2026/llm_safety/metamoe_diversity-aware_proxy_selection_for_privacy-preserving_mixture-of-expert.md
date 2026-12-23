@@ -13,8 +13,12 @@ tags:
   - "路由训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaMoE: Diversity-Aware Proxy Selection for Privacy-Preserving Mixture-of-Experts Unification
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/](https://papernotes.org/ICML2026/llm_safety/metamoe_diversity-aware_proxy_selection_for_privacy-preserving_mixture-of-expert/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14289](https://arxiv.org/abs/2605.14289)  
 **代码**: [GitHub](https://github.com/ws-jiang/MetaMoE)  

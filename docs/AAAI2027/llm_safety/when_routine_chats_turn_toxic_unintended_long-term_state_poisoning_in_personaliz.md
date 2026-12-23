@@ -12,8 +12,12 @@ tags:
   - "写回审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/](https://papernotes.org/AAAI2027/llm_safety/when_routine_chats_turn_toxic_unintended_long-term_state_poisoning_in_personaliz/)  
 **会议**: AAAI2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2605.06731](https://arxiv.org/abs/2605.06731)  
 **领域**: 安全  

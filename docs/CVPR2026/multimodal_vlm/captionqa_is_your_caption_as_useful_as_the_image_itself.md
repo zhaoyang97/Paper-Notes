@@ -13,8 +13,12 @@ tags:
   - "领域 taxonomy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionQA: Is Your Caption as Useful as the Image Itself?
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/](https://papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_CaptionQA_Is_Your_Caption_as_Useful_as_the_Image_Itself_CVPR_2026_paper.html)  
 **代码**: https://captionqa.github.io/website/ （项目页，含开源构建 pipeline）  

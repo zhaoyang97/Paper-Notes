@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Reasoning Trajectories Teach Students to Reason Better? A Simple Metric of Informative Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/](https://papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.14249](https://arxiv.org/abs/2601.14249)  
 **代码**: [GitHub](https://github.com/UmeanNever/RankSurprisalRatio)  

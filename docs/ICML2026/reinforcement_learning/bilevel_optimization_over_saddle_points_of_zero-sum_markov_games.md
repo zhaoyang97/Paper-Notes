@@ -13,8 +13,12 @@ tags:
   - "鞍点均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel Optimization over Saddle Points of Zero-Sum Markov Games
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/](https://papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/)  
 **会议**: ICML2026  
 **arXiv**: [2605.26654](https://arxiv.org/abs/2605.26654)  
 **代码**: 无  

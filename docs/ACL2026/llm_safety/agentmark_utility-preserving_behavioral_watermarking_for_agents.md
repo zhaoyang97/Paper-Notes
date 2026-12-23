@@ -13,8 +13,12 @@ tags:
   - "provenance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentMark: Utility-Preserving Behavioral Watermarking for Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/](https://papernotes.org/ACL2026/llm_safety/agentmark_utility-preserving_behavioral_watermarking_for_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03294](https://arxiv.org/abs/2601.03294)  
 **代码**: https://github.com/Tooooa/AgentMark (有)  

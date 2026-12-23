@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VESSA: Video-based objEct-centric Self-Supervised Adaptation for Visual Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/](https://papernotes.org/NeurIPS2025/model_compression/vessa_video-based_object-centric_self-supervised_adaptation_for_visual_foundatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20994](https://arxiv.org/abs/2510.20994)  
 **代码**: [GitHub](https://github.com/jesimonbarreto/VESSA)  

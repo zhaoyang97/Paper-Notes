@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SITE: Soft Head Selection for Injecting ICL-Derived Task Embeddings
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/](https://papernotes.org/ACL2026/interpretability/soft_head_selection_for_injecting_icl-derived_task_embeddings/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.20906](https://arxiv.org/abs/2507.20906)  
 **代码**: [https://github.com/SNU-DRL/Soft_Injection](https://github.com/SNU-DRL/Soft_Injection)  

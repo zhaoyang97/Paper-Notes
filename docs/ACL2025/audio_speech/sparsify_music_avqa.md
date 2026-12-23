@@ -13,8 +13,12 @@ tags:
   - "data efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsify: Learning Sparsity for Effective and Efficient Music Performance Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/](https://papernotes.org/ACL2025/audio_speech/sparsify_music_avqa/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01319](https://arxiv.org/abs/2506.01319)  
 **代码**: 无  

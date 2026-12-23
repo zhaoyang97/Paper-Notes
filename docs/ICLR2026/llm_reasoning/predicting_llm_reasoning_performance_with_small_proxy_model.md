@@ -12,8 +12,12 @@ tags:
   - "negative log-likelihood"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting LLM Reasoning Performance with Small Proxy Model
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/](https://papernotes.org/ICLR2026/llm_reasoning/predicting_llm_reasoning_performance_with_small_proxy_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21013](https://arxiv.org/abs/2509.21013)  
 **代码**: 有（计划开源数据集和代码）  

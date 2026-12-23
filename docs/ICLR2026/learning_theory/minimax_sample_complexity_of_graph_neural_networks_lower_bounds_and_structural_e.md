@@ -14,8 +14,12 @@ tags:
   - "有效样本量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Sample Complexity of Graph Neural Networks: Lower Bounds and Structural Effects
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/](https://papernotes.org/ICLR2026/learning_theory/minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P2GIT8LpV2](https://openreview.net/forum?id=P2GIT8LpV2)  
 **代码**: 待确认  

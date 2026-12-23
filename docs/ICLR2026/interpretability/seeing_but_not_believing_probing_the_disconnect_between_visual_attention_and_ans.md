@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing but Not Believing: Probing the Disconnect Between Visual Attention and Answer Correctness in VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/](https://papernotes.org/ICLR2026/interpretability/seeing_but_not_believing_probing_the_disconnect_between_visual_attention_and_ans/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JAI7afWA9e](https://openreview.net/forum?id=JAI7afWA9e)  
 **论文**: [OpenReview](https://openreview.net/forum?id=JAI7afWA9e)  

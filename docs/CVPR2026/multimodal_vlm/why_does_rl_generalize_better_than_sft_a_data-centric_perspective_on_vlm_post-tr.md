@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Does RL Generalize Better Than SFT? A Data-Centric Perspective on VLM Post-Training
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/](https://papernotes.org/CVPR2026/multimodal_vlm/why_does_rl_generalize_better_than_sft_a_data-centric_perspective_on_vlm_post-tr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Why_Does_RL_Generalize_Better_Than_SFT_A_Data-Centric_Perspective_CVPR_2026_paper.html)  
 **代码**: https://github.com/byyx666/DC-SFT  

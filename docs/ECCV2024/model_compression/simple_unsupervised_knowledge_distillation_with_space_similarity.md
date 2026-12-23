@@ -13,8 +13,12 @@ tags:
   - "同胚映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple Unsupervised Knowledge Distillation With Space Similarity
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/](https://papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.13939](https://arxiv.org/abs/2409.13939)  
 **代码**: 无（未提供）  

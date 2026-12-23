@@ -13,8 +13,12 @@ tags:
   - "Neural Collapse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Double Descent Meets Out-of-Distribution Detection: Theoretical Insights and Empirical Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/](https://papernotes.org/NeurIPS2025/llm_safety/double_descent_meets_out-of-distribution_detection_theoretical_insights_and_empi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.02184](https://arxiv.org/abs/2411.02184)  
 **代码**: 有（论文中提供链接）  

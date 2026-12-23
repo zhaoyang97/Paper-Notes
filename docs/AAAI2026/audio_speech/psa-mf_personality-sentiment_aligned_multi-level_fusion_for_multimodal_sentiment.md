@@ -14,8 +14,12 @@ tags:
   - "个性化情感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSA-MF: Personality-Sentiment Aligned Multi-Level Fusion for Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/](https://papernotes.org/AAAI2026/audio_speech/psa-mf_personality-sentiment_aligned_multi-level_fusion_for_multimodal_sentiment/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.01442](https://arxiv.org/abs/2512.01442)  
 **作者**: Heng Xie, Kang Zhu, Zhengqi Wen, Jianhua Tao, Xuefei Liu, Ruibo Fu, Changsheng Li  

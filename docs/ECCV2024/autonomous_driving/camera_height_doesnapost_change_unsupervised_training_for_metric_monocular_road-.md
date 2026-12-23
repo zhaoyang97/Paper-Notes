@@ -13,8 +13,12 @@ tags:
   - "车辆尺寸先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Camera Height Doesn't Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/](https://papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.04530](https://arxiv.org/abs/2312.04530)  
 **代码**: 无  

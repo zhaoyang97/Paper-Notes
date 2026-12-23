@@ -13,8 +13,12 @@ tags:
   - "CoT推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/](https://papernotes.org/ACL2026/causal_inference/itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06902](https://arxiv.org/abs/2604.06902)  
 **代码**: 有  

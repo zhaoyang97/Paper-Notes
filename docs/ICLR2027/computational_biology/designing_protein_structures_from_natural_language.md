@@ -13,8 +13,12 @@ tags:
   - "智能体结合蛋白设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Protein Structures from Natural Language
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/](https://papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13917](https://arxiv.org/abs/2610.13917)  
 **OpenReview**: [https://openreview.net/forum?id=25Brkn2TKR](https://openreview.net/forum?id=25Brkn2TKR)  

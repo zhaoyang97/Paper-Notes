@@ -13,8 +13,12 @@ tags:
   - "GPT-2微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultural Alien Sampler: Open-ended Art Generation Balancing Originality and Coherence
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/](https://papernotes.org/NeurIPS2025/llm_nlp/cultural_alien_sampler_open-ended_art_generation_balancing_originality_and_coher/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20849](https://arxiv.org/abs/2510.20849)  
 **代码**: 待确认  

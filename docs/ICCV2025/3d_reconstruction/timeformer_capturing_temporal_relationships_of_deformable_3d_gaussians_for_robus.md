@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeFormer: Capturing Temporal Relationships of Deformable 3D Gaussians for Robust Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/](https://papernotes.org/ICCV2025/3d_reconstruction/timeformer_capturing_temporal_relationships_of_deformable_3d_gaussians_for_robus/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.11941](https://arxiv.org/abs/2411.11941)  
 **代码**: [项目页面](https://patrickddj.github.io/TimeFormer/)  

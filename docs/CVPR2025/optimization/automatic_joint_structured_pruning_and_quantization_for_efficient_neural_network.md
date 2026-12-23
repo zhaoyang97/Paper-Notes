@@ -13,8 +13,12 @@ tags:
   - "QADG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Joint Structured Pruning and Quantization for Efficient Neural Network Training and Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/](https://papernotes.org/CVPR2025/optimization/automatic_joint_structured_pruning_and_quantization_for_efficient_neural_network/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.16638](https://arxiv.org/abs/2502.16638)  
 **代码**: —  

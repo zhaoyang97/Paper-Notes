@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAgentTrek: Computer Use Pretraining from Unlabeled Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/](https://papernotes.org/ICLR2026/llm_agent/videoagenttrek_computer-use_pretraining_from_unlabeled_videos/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xxYPqm1qWz](https://openreview.net/forum?id=xxYPqm1qWz)  
 **代码**: https://videoagenttrek.github.io （SCREENFILTER 与 VIDEO2ACTION 开源）  

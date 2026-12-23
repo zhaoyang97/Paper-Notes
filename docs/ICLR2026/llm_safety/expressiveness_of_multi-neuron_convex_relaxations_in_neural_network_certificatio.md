@@ -14,8 +14,12 @@ tags:
   - "形式化验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressiveness of Multi-Neuron Convex Relaxations in Neural Network Certification
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/](https://papernotes.org/ICLR2026/llm_safety/expressiveness_of_multi-neuron_convex_relaxations_in_neural_network_certificatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=f07Kf4pD0f](https://openreview.net/forum?id=f07Kf4pD0f)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "单图3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComboVerse: Compositional 3D Assets Creation Using Spatially-Aware Diffusion Guidance
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12409](https://arxiv.org/abs/2403.12409)  
 **代码**: [https://cyw-3d.github.io/ComboVerse/](https://cyw-3d.github.io/ComboVerse/) (项目页面)  

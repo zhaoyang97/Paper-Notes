@@ -14,8 +14,12 @@ tags:
   - "计算复杂度差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Learning Verifiers and Implications to Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22650](https://arxiv.org/abs/2505.22650)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "人类偏好判别器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMORCHAIN: Theory-Guided Multi-Stage Reasoning for Interpretable Multimodal Humor Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/](https://papernotes.org/CVPR2026/interpretability/humorchain_theory-guided_multi-stage_reasoning_for_interpretable_multimodal_humo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HUMORCHAIN_Theory-Guided_Multi-Stage_Reasoning_for_Interpretable_Multimodal_Humor_Generation_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

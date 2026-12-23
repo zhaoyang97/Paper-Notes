@@ -13,8 +13,12 @@ tags:
   - "puzzlehunt"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PuzzleWorld: A Benchmark for Multimodal, Open-Ended Reasoning in Puzzlehunts
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/](https://papernotes.org/ICLR2026/vlm_reasoning/puzzleworld_a_benchmark_for_multimodal_open-ended_reasoning_in_puzzlehunts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5sAsjb2jCb](https://openreview.net/forum?id=5sAsjb2jCb)  
 **代码**: https://github.com/MIT-MI/PuzzleWorld  

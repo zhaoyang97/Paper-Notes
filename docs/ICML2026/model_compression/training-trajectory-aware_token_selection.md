@@ -13,8 +13,12 @@ tags:
   - "AR + dLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T3S: 训练轨迹感知的 token 选择，破解推理蒸馏的「Imitation Shock」
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/](https://papernotes.org/ICML2026/model_compression/training-trajectory-aware_token_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.10348](https://arxiv.org/abs/2601.10348)  
 **代码**: 未列  

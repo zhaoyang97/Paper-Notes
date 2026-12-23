@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music-Aligned Holistic 3D Dance Generation via Hierarchical Motion Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/](https://papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.14915](https://arxiv.org/abs/2507.14915)  
 **代码**: [项目主页](https://xjli360.github.io/SoulDance)  

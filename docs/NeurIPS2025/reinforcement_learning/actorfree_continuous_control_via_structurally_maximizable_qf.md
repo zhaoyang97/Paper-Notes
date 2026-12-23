@@ -13,8 +13,12 @@ tags:
   - "结构化最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actor-Free Continuous Control via Structurally Maximizable Q-Functions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/](https://papernotes.org/NeurIPS2025/reinforcement_learning/actorfree_continuous_control_via_structurally_maximizable_qf/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18828](https://arxiv.org/abs/2510.18828)  
 **代码**: [https://github.com/USC-Lira/Q3C](https://github.com/USC-Lira/Q3C)  

@@ -13,8 +13,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDeRe: A Lightweight Readout for Fast and Data-Efficient Dense Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/](https://papernotes.org/CVPR2026/model_compression/lidere_a_lightweight_readout_for_fast_and_data-efficient_dense_prediction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luddecke_LiDeRe_A_Lightweight_Readout_for_Fast_and_Data-Efficient_Dense_Prediction_CVPR_2026_paper.html)  
 **代码**: https://eckerlab.org/code/lidere  

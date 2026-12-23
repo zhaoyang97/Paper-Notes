@@ -13,8 +13,12 @@ tags:
   - "模块化部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/](https://papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.03008](https://arxiv.org/abs/2503.03008)  
 **代码**: [HuggingFace](https://huggingface.co/modularStarEncoder)  

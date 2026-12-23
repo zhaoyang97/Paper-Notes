@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegGen: Supercharging Segmentation Models with Text2Mask and Mask2Img Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.03355](https://arxiv.org/abs/2311.03355)  
 **代码**: 未明确提及  

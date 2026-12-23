@@ -13,8 +13,12 @@ tags:
   - "POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/](https://papernotes.org/ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio/)  
 **会议**: ICLR 2026  
 **arXiv**: https://enact-embodied-cognition.github.io  
 **代码**: https://github.com/enact-embodied-cognition  

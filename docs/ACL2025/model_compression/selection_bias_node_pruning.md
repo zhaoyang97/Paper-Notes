@@ -13,8 +13,12 @@ tags:
   - "LLM去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Selection Bias with Node Pruning and Auxiliary Options
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/](https://papernotes.org/ACL2025/model_compression/selection_bias_node_pruning/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.18857](https://arxiv.org/abs/2409.18857)  
 **机构**: University of Wisconsin-Madison, Amazon

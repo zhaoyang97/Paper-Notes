@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Higher Rank: Token-wise Input-Output Projections for Efficient Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/](https://papernotes.org/NeurIPS2025/model_compression/beyond_higher_rank_token-wise_input-output_projections_for_efficient_low-rank_ad/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23123](https://arxiv.org/abs/2510.23123)  
 **代码**: [https://github.com/Leopold1423/toplora-neurips25](https://github.com/Leopold1423/toplora-neurips25)  

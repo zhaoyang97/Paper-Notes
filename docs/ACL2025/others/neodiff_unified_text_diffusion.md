@@ -12,8 +12,12 @@ tags:
   - "连续离散统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Continuous and Discrete Text Diffusion with Non-simultaneous Diffusion Processes
 
+**网页版**: [https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/](https://papernotes.org/ACL2025/others/neodiff_unified_text_diffusion/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22165](https://arxiv.org/abs/2505.22165)  
 **代码**: 无  

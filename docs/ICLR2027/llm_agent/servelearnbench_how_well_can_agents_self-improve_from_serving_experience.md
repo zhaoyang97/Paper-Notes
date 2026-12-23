@@ -13,8 +13,12 @@ tags:
   - "探索与知识获取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/](https://papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07792](https://arxiv.org/abs/2610.07792)  
 **OpenReview**: [https://openreview.net/forum?id=ln32dm0b7b](https://openreview.net/forum?id=ln32dm0b7b)  

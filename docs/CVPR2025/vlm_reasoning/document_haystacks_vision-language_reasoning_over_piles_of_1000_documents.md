@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Document Haystacks: Vision-Language Reasoning Over Piles of 1000+ Documents
+
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/](https://papernotes.org/CVPR2025/vlm_reasoning/document_haystacks_vision-language_reasoning_over_piles_of_1000_documents/)  
 
 | 属性 | 值 |
 |------|------|

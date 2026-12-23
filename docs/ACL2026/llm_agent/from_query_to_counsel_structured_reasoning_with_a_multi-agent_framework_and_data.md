@@ -12,8 +12,12 @@ tags:
   - "中文法律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Query to Counsel: Structured Reasoning with a Multi-Agent Framework and Dataset for Legal Consultation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/](https://papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10470](https://arxiv.org/abs/2604.10470)  
 **代码**: 无  

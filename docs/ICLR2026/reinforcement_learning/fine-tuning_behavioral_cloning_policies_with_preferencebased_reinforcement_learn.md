@@ -13,8 +13,12 @@ tags:
   - "Hellinger 置信集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-tuning Behavioral Cloning Policies with Preference-Based Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/](https://papernotes.org/ICLR2026/reinforcement_learning/fine-tuning_behavioral_cloning_policies_with_preferencebased_reinforcement_learn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oIiQZfnSxP](https://openreview.net/forum?id=oIiQZfnSxP)  
 **代码**: https://github.com/pfriedric/bridge  

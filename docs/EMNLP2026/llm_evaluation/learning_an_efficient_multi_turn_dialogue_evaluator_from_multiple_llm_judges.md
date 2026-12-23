@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning an Efficient Multi-Turn Dialogue Evaluator from Multiple LLM Judges
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/](https://papernotes.org/EMNLP2026/llm_evaluation/learning_an_efficient_multi_turn_dialogue_evaluator_from_multiple_llm_judges/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.188/)  
 **领域**: LLM评测  

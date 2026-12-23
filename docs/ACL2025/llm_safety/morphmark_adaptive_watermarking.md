@@ -14,8 +14,12 @@ tags:
   - "model-agnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MorphMark: Flexible Adaptive Watermarking for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/](https://papernotes.org/ACL2025/llm_safety/morphmark_adaptive_watermarking/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11541](https://arxiv.org/abs/2505.11541)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "镜头无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Spherical Frontend: Learning Rotation-Equivariant Representations of Spherical Images from Any Camera
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/](https://papernotes.org/CVPR2026/segmentation/unified_spherical_frontend_learning_rotation-equivariant_representations_of_sphe/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18174](https://arxiv.org/abs/2511.18174)  
 **代码**: [https://tomnotch.com/USF](https://tomnotch.com/USF) (项目页面)  

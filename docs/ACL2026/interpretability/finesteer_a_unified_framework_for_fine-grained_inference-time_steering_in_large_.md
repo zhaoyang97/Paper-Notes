@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineSteer: A Unified Framework for Fine-Grained Inference-Time Steering in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/](https://papernotes.org/ACL2026/interpretability/finesteer_a_unified_framework_for_fine-grained_inference-time_steering_in_large_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15488](https://arxiv.org/abs/2604.15488)  
 **代码**: [GitHub](https://github.com/YukinoAsuna/FineSteer)  

@@ -13,8 +13,12 @@ tags:
   - "Sliced Wasserstein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLOT: Closed Loop Optimal Transport for Unsupervised Action Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/](https://papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03539](https://arxiv.org/abs/2507.03539)  
 **代码**: [https://github.com/elenabbbuenob/CLOT](https://github.com/elenabbbuenob/CLOT)  

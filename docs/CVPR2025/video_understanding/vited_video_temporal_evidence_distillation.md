@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViTED: Video Temporal Evidence Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/](https://papernotes.org/CVPR2025/video_understanding/vited_video_temporal_evidence_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12855](https://arxiv.org/abs/2503.12855)  
 **代码**: 无  

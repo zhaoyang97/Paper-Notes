@@ -13,8 +13,12 @@ tags:
   - "KL 散度上界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models Observe Only Gradients: A Geometric Perspective on Score Matching Errors
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/](https://papernotes.org/NeurIPS2026/image_generation/diffusion_models_observe_only_gradients_a_geometric_perspective_on_score_matchin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06179](https://arxiv.org/abs/2606.06179)  
 **OpenReview**: [https://openreview.net/forum?id=ZfRxNzTSSZ](https://openreview.net/forum?id=ZfRxNzTSSZ)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/](https://papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=webscale-rl)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/SalesforceAIResearch/PretrainRL-pipeline  

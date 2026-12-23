@@ -13,8 +13,12 @@ tags:
   - "定义-应用鸿沟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Concept-Oriented Reinforcement for Bridging the Definition–Application Gap in Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/](https://papernotes.org/ICLR2026/llm_reasoning/core_concept-oriented_reinforcement_for_bridging_the_definitionapplication_gap_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pRSRiXdpkm](https://openreview.net/forum?id=pRSRiXdpkm)  
 **代码**: https://github.com/ARC-ASU/CORE  

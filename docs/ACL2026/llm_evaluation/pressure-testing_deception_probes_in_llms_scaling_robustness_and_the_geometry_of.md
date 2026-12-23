@@ -13,8 +13,12 @@ tags:
   - "Gemma 3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pressure-Testing Deception Probes in LLMs: Scaling, Robustness, and the Geometry of Deceptive Representations
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/](https://papernotes.org/ACL2026/llm_evaluation/pressure-testing_deception_probes_in_llms_scaling_robustness_and_the_geometry_of/)  
 **会议**: ACL2026  
 **arXiv**: [2605.27958](https://arxiv.org/abs/2605.27958)  
 **代码**: https://github.com/techsachinkr/llm-deception-probe-stress-test  

@@ -13,8 +13,12 @@ tags:
   - "科学机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Seismic Wavefield Common Task Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/](https://papernotes.org/ICLR2026/physics/the_seismic_wavefield_common_task_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u4N7Kl6gzE](https://openreview.net/forum?id=u4N7Kl6gzE)  
 **代码**: https://github.com/CTF-for-Science/ctf4science  

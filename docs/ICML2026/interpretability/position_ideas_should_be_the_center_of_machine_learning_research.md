@@ -13,8 +13,12 @@ tags:
   - "计算公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Ideas Should be the Center of Machine Learning Research
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/](https://papernotes.org/ICML2026/interpretability/position_ideas_should_be_the_center_of_machine_learning_research/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15253](https://arxiv.org/abs/2605.15253)  
 **代码**: 无  

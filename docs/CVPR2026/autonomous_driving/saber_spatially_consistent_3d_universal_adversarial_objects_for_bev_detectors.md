@@ -14,8 +14,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SABER: Spatially Consistent 3D Universal Adversarial Objects for BEV Detectors
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/](https://papernotes.org/CVPR2026/autonomous_driving/saber_spatially_consistent_3d_universal_adversarial_objects_for_bev_detectors/)  
 **会议**: CVPR2026  
 **arXiv**: [2505.22499](https://arxiv.org/abs/2505.22499)  
 **代码**: [项目页](https://npucvr.github.io/SABER)  

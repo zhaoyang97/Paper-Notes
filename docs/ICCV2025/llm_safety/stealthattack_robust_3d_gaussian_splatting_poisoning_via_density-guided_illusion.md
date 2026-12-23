@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StealthAttack: Robust 3D Gaussian Splatting Poisoning via Density-Guided Illusions
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/](https://papernotes.org/ICCV2025/llm_safety/stealthattack_robust_3d_gaussian_splatting_poisoning_via_density-guided_illusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.02314](https://arxiv.org/abs/2510.02314)  
 **领域**: 安全  

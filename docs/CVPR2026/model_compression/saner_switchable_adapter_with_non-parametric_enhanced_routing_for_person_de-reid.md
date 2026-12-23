@@ -13,8 +13,12 @@ tags:
   - "测试时路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANER: Switchable Adapter with Non-parametric Enhanced Routing for Person De-Reidentification
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/](https://papernotes.org/CVPR2026/model_compression/saner_switchable_adapter_with_non-parametric_enhanced_routing_for_person_de-reid/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SANER_Switchable_Adapter_with_Non-parametric_Enhanced_Routing_for_Person_De-Reidentification_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yimin-Liu/SANER  

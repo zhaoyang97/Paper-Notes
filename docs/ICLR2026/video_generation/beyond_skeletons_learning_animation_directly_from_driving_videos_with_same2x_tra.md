@@ -13,8 +13,12 @@ tags:
   - "表示对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Skeletons: Learning Animation Directly from Driving Videos with Same2X Training Strategy
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/](https://papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HdEpZE3wFa](https://openreview.net/forum?id=HdEpZE3wFa)  
 **代码**: 待确认（项目页 https://directanimator.github.io/）  

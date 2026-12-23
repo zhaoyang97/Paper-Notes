@@ -13,8 +13,12 @@ tags:
   - "细粒度知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Dense Logit Relations for Enhanced Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/](https://papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15911](https://arxiv.org/abs/2507.15911)  
 **代码**: 无（论文承诺公开）  

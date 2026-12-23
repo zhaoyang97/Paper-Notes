@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/fingertip_20k_a_benchmark_for_proactive_and_personalized_mobile_llm_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.21071](https://arxiv.org/abs/2507.21071)  
 **代码**: [https://github.com/tsinghua-fib-lab/FingerTip-20K](https://github.com/tsinghua-fib-lab/FingerTip-20K)  

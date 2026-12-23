@@ -13,8 +13,12 @@ tags:
   - "小样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Contrastive Learning is Approximately Supervised Contrastive Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/](https://papernotes.org/NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04411](https://arxiv.org/abs/2506.04411)  
 **代码**: 有 (project page)  

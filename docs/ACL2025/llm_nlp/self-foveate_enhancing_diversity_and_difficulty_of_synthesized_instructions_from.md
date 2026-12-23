@@ -13,8 +13,12 @@ tags:
   - "数据难度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Foveate: Enhancing Diversity and Difficulty of Synthesized Instructions from Unsupervised Text via Multi-Level Foveation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/](https://papernotes.org/ACL2025/llm_nlp/self-foveate_enhancing_diversity_and_difficulty_of_synthesized_instructions_from/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.23440](https://arxiv.org/abs/2507.23440)  
 **代码**: [有](https://github.com/Mubuky/Self-Foveate)  

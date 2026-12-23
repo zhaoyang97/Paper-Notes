@@ -13,8 +13,12 @@ tags:
   - "负引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FantasyStyle: Controllable Stylized Distillation for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/3d_reconstruction/fantasystyle_controllable_stylized_distillation_for_3d_gaussian_splatting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08136](https://arxiv.org/abs/2508.08136)  
 **代码**: [https://github.com/yangyt46/FantasyStyle](https://github.com/yangyt46/FantasyStyle)  

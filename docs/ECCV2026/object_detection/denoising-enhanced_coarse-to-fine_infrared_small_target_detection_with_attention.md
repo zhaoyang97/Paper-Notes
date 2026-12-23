@@ -13,8 +13,12 @@ tags:
   - "区域二分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising-Enhanced Coarse-to-Fine Infrared Small Target Detection with Attention Prior-Guided Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/](https://papernotes.org/ECCV2026/object_detection/denoising-enhanced_coarse-to-fine_infrared_small_target_detection_with_attention/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.21956](https://arxiv.org/abs/2606.21956)  
 **代码**: 无  

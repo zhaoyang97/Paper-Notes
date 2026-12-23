@@ -13,8 +13,12 @@ tags:
   - "慢思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMMCoT: Enhancing Complex Multi-Image Comprehension via Multi-Modal Chain-of-Thought and Memory Augmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/](https://papernotes.org/AAAI2026/llm_reasoning/cmmcot_enhancing_complex_multi-image_comprehension_via_multi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.05255](https://arxiv.org/abs/2503.05255)  
 **代码**: [https://github.com/zhangguanghao523/CMMCoT](https://github.com/zhangguanghao523/CMMCoT)  

@@ -13,8 +13,12 @@ tags:
   - "量化交易"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Aware Sentiment Factors from LLM-Augmented Financial Tweets: A Transparent Framework for Interpretable Quant Trading
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/](https://papernotes.org/ICML2025/time_series/event-aware_sentiment_factors_from_llm-augmented_financial_tweets_a_transparent_/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.07408](https://arxiv.org/abs/2508.07408)  
 **代码**: 有（论文承诺全部代码和方法开源）  

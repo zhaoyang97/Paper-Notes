@@ -13,8 +13,12 @@ tags:
   - "噪声估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outlier-Robust Diffusion Solvers for Inverse Problems
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/outlier-robust_diffusion_solvers_for_inverse_problems/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09477](https://arxiv.org/abs/2605.09477)  
 **代码**: 无  

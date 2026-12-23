@@ -15,8 +15,12 @@ tags:
   - "高维渐近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk and Cross Validation in Ridge Regression with Correlated Samples
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/](https://papernotes.org/ICML2025/time_series/risk_and_cross_validation_in_ridge_regression_with_correlated_samples/)  
 **会议**: ICML2025  
 **arXiv**: [2408.04607](https://arxiv.org/abs/2408.04607)  
 **代码**: [Pehlevan-Group/S_transform](https://github.com/Pehlevan-Group/S_transform)  

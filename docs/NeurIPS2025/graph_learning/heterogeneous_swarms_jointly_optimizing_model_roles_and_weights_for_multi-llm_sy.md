@@ -13,8 +13,12 @@ tags:
   - "模型权重优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Swarms: Jointly Optimizing Model Roles and Weights for Multi-LLM Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/](https://papernotes.org/NeurIPS2025/graph_learning/heterogeneous_swarms_jointly_optimizing_model_roles_and_weights_for_multi-llm_sy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04510](https://arxiv.org/abs/2502.04510)  
 **代码**: [https://github.com/BunsenFeng/heterogeneous_swarm](https://github.com/BunsenFeng/heterogeneous_swarm)  

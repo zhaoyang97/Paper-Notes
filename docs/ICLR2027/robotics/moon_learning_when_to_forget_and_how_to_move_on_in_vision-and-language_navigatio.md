@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/](https://papernotes.org/ICLR2027/robotics/moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.33546](https://arxiv.org/abs/2610.33546)  
 **OpenReview**: [https://openreview.net/forum?id=enCg96m4Dp](https://openreview.net/forum?id=enCg96m4Dp)  

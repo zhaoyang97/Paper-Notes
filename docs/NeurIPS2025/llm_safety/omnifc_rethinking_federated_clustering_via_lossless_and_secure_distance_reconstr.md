@@ -13,8 +13,12 @@ tags:
   - "安全计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFC: Rethinking Federated Clustering via Lossless and Secure Distance Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/](https://papernotes.org/NeurIPS2025/llm_safety/omnifc_rethinking_federated_clustering_via_lossless_and_secure_distance_reconstr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13071](https://arxiv.org/abs/2505.13071)  
 **代码**: 待发布  

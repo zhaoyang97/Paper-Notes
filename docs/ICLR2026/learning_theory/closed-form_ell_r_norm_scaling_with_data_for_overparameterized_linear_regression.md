@@ -15,8 +15,12 @@ tags:
   - "隐式偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-form $\ell_r$ norm scaling with data for overparameterized linear regression and diagonal linear networks under $\ell_p$ bias
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/](https://papernotes.org/ICLR2026/learning_theory/closed-form_ell_r_norm_scaling_with_data_for_overparameterized_linear_regression/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qPKTDOJ5Xs](https://openreview.net/forum?id=qPKTDOJ5Xs)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "内在奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/](https://papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05262](https://arxiv.org/abs/2505.05262)  
 **代码**: [github.com/ddaedalus/smpe](https://github.com/ddaedalus/smpe)  

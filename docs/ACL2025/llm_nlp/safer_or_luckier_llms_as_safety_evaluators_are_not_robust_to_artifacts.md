@@ -13,8 +13,12 @@ tags:
   - "jury评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/](https://papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/)  
 **会议**: ACL2025  
 **arXiv**: [2503.09347](https://arxiv.org/abs/2503.09347)  
 **代码**: 未开源  

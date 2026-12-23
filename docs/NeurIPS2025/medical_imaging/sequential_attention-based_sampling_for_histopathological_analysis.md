@@ -13,8 +13,12 @@ tags:
   - "病理诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Attention-based Sampling for Histopathological Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/](https://papernotes.org/NeurIPS2025/medical_imaging/sequential_attention-based_sampling_for_histopathological_analysis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05077](https://arxiv.org/abs/2507.05077)  
 **代码**: [GitHub](https://github.com/coglabiisc/SASHA)  

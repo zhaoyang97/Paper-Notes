@@ -13,8 +13,12 @@ tags:
   - "数据 curation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iMontage: Unified, Versatile, Highly Dynamic Many-to-many Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/](https://papernotes.org/CVPR2026/image_generation/imontage_unified_versatile_highly_dynamic_many-to-many_image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_iMontage_Unified_Versatile_Highly_Dynamic_Many-to-many_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://kr1sjfu.github.io/iMontage-web/ （承诺开源代码与权重）  

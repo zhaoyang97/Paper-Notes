@@ -13,8 +13,12 @@ tags:
   - "单细胞转录组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Count Bridges enable Modeling and Deconvolving Transcriptomic Data
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/](https://papernotes.org/ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4nOZBufbLC](https://openreview.net/forum?id=4nOZBufbLC)  
 **代码**: 有（论文中提供匿名仓库链接）  

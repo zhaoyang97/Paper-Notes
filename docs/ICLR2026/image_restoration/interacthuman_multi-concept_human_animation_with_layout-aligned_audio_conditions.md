@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/](https://papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.09984](https://arxiv.org/abs/2506.09984)  
 **代码**: 部分开源（基于 Wan2.1 的复现版本）  

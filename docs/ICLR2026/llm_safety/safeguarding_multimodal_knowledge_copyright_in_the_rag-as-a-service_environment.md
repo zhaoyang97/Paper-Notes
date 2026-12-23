@@ -13,8 +13,12 @@ tags:
   - "黑盒审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safeguarding Multimodal Knowledge Copyright in the RAG-as-a-Service Environment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/](https://papernotes.org/ICLR2026/llm_safety/safeguarding_multimodal_knowledge_copyright_in_the_rag-as-a-service_environment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eWBu4tY9ta](https://openreview.net/forum?id=eWBu4tY9ta)  
 **代码**: https://github.com/tychenn/AQUA  

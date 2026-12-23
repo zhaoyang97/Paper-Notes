@@ -13,8 +13,12 @@ tags:
   - "反馈效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/](https://papernotes.org/ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.16856](https://arxiv.org/abs/2606.16856)  
 **代码**: https://github.com/tunglm2203/votp (有)  

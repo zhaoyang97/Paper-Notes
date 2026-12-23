@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Dual Quality in Product Reviews: An NLP-Based Approach
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/](https://papernotes.org/ACL2025/llm_nlp/unveiling_dual_quality_in_product_reviews_an_nlp-based_approach/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19254](https://arxiv.org/abs/2505.19254)  
 **代码**: 未公开  

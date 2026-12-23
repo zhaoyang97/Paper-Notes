@@ -13,8 +13,12 @@ tags:
   - "语义正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Latent Space for Understanding and Generation via Semantic Auto-encoder
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/](https://papernotes.org/CVPR2026/image_generation/unified_latent_space_for_understanding_and_generation_via_semantic_auto-encoder/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Unified_Latent_Space_for_Understanding_and_Generation_via_Semantic_Auto-encoder_CVPR_2026_paper.html)  
 **领域**: 扩散模型 / 图像生成  

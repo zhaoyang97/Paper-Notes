@@ -13,8 +13,12 @@ tags:
   - "ByT5"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy
 
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/](https://papernotes.org/ACL2025/image_restoration/prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20429](https://arxiv.org/abs/2505.20429)  
 **代码**: [https://github.com/NikoGuan/PreP-OCR](https://github.com/NikoGuan/PreP-OCR)  

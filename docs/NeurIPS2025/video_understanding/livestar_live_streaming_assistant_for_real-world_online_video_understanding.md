@@ -12,8 +12,12 @@ tags:
   - "response timing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveStar: Live Streaming Assistant for Real-World Online Video Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/](https://papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.05299](https://arxiv.org/abs/2511.05299)  
 **代码**: [yzy-bupt/LiveStar](https://github.com/yzy-bupt/LiveStar)  

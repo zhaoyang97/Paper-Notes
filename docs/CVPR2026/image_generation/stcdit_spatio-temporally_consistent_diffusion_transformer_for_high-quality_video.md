@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STCDiT: Spatio-Temporally Consistent Diffusion Transformer for High-Quality Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/](https://papernotes.org/CVPR2026/image_generation/stcdit_spatio-temporally_consistent_diffusion_transformer_for_high-quality_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_STCDiT_Spatio-Temporally_Consistent_Diffusion_Transformer_for_High-Quality_Video_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://jychen9811.github.io/STCDiT_page （项目页）

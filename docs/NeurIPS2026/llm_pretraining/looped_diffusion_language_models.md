@@ -13,8 +13,12 @@ tags:
   - "自适应测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Looped Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/looped_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26106](https://arxiv.org/abs/2605.26106)  
 **OpenReview**: [https://openreview.net/forum?id=UqgMsw7AZH](https://openreview.net/forum?id=UqgMsw7AZH)  

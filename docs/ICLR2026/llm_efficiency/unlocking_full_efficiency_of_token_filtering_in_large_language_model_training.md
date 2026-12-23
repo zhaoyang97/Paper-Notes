@@ -13,8 +13,12 @@ tags:
   - "计算图改写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Full Efficiency of Token Filtering in Large Language Model Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/](https://papernotes.org/ICLR2026/llm_efficiency/unlocking_full_efficiency_of_token_filtering_in_large_language_model_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eshXwEnENV](https://openreview.net/forum?id=eshXwEnENV)  
 **代码**: 待确认（论文称已封装为 `centrifuge.ops.backward_filter` 一行 API）  

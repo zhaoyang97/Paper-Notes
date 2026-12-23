@@ -13,8 +13,12 @@ tags:
   - "1-bit量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CommVQ: Commutative Vector Quantization for KV Cache Compression
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/](https://papernotes.org/ICML2025/robotics/commvq_commutative_vector_quantization_for_kv_cache_compression/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.18879](https://arxiv.org/abs/2506.18879)  
 **代码**: [https://github.com/UMass-Embodied-AGI/CommVQ](https://github.com/UMass-Embodied-AGI/CommVQ)  

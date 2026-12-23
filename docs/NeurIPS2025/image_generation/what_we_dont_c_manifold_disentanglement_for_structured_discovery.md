@@ -13,8 +13,12 @@ tags:
   - "结构化发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What We Don't C: Manifold Disentanglement for Structured Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/](https://papernotes.org/NeurIPS2025/image_generation/what_we_dont_c_manifold_disentanglement_for_structured_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09433](https://arxiv.org/abs/2511.09433)  
 **代码**: 有  

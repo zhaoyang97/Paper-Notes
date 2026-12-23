@@ -13,8 +13,12 @@ tags:
   - "变分推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Multinomial Logistic Regression for Neural Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/](https://papernotes.org/ICLR2026/computational_biology/continuous_multinomial_logistic_regression_for_neural_decoding/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=theeeNBSTG](https://openreview.net/forum?id=theeeNBSTG)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Parseval定理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecGuard: Spectral Projection-based Advanced Invisible Watermarking
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/](https://papernotes.org/ICCV2025/llm_safety/specguard_spectral_projection-based_advanced_invisible_watermarking/)  
 **会议**: ICCV2025  
 **arXiv**: [2510.07302](https://arxiv.org/abs/2510.07302)  
 **代码**: [https://github.com/SpecGuard](https://github.com/SpecGuard) (已开源)  

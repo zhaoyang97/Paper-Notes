@@ -13,8 +13,12 @@ tags:
   - "量化开销"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALQON: Accelerating LoRA Fine-tuning with Low-Bit Floating-Point Arithmetic
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/](https://papernotes.org/NeurIPS2025/model_compression/falqon_accelerating_lora_fine-tuning_with_low-bit_floating-point_arithmetic/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24061](https://arxiv.org/abs/2510.24061)  
 **代码**: [https://github.com/iamkanghyunchoi/falqon](https://github.com/iamkanghyunchoi/falqon)  

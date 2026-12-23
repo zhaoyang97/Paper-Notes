@@ -13,8 +13,12 @@ tags:
   - "位置偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsistRM: Improving Generative Reward Models via Consistency-Aware Self-Training
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/](https://papernotes.org/ACL2026/llm_alignment/consistrm_improving_generative_reward_models_via_consistency-aware_self-training/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07484](https://arxiv.org/abs/2604.07484)  
 **代码**: [GitHub](https://github.com/yuliangCarmelo/ConsistRM)  

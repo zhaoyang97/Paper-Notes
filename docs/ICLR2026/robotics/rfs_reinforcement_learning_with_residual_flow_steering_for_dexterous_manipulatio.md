@@ -13,8 +13,12 @@ tags:
   - "Sim-to-Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFS: Reinforcement Learning with Residual Flow Steering for Dexterous Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/](https://papernotes.org/ICLR2026/robotics/rfs_reinforcement_learning_with_residual_flow_steering_for_dexterous_manipulatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Kt9tJeOwjy](https://openreview.net/forum?id=Kt9tJeOwjy)  
 **论文**: [Project Website](https://weirdlabuw.github.io/rfs/)  

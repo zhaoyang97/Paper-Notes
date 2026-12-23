@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyInv: Toward Fast and Better DDIM Inversion
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/](https://papernotes.org/ICML2025/llm_efficiency/easyinv_toward_fast_and_better_ddim_inversion/)  
 **会议**: ICML 2025  
 **arXiv**: [2408.05159](https://arxiv.org/abs/2408.05159)  
 **代码**: [potato-kitty/EasyInv](https://github.com/potato-kitty/EasyInv)  

@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComfyBench: Benchmarking LLM-based Agents in ComfyUI for Autonomously Designing Collaborative AI Systems
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/](https://papernotes.org/CVPR2025/llm_agent/comfybench_benchmarking_llm-based_agents_in_comfyui_for_autonomously_designing_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.01392](https://arxiv.org/abs/2409.01392)  
 **代码**: [https://github.com/xxyQwQ/ComfyBench](https://github.com/xxyQwQ/ComfyBench)  

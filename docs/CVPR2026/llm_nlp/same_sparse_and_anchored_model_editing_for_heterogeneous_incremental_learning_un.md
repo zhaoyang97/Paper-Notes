@@ -13,8 +13,12 @@ tags:
   - "双锚约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAME: Sparse and Anchored Model Editing for Heterogeneous Incremental Learning under Limited Data
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/](https://papernotes.org/CVPR2026/llm_nlp/same_sparse_and_anchored_model_editing_for_heterogeneous_incremental_learning_un/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_SAME_Sparse_and_Anchored_Model_Editing_for_Heterogeneous_Incremental_Learning_CVPR_2026_paper.html)  
 **代码**: 原文标注有 Project Page，但未给出明确代码仓库 ⚠️  

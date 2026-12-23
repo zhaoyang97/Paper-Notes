@@ -13,8 +13,12 @@ tags:
   - "AIGC治理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPYLENS: Towards Copyrighted Characters Infringement Detection via Copyright-Aware Prompt Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/](https://papernotes.org/CVPR2026/llm_safety/copylens_towards_copyrighted_characters_infringement_detection_via_copyright-awa/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_COPYLENS_Towards_Copyrighted_Characters_Infringement_Detection_via_Copyright-Aware_Prompt_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/yaoyujin-qm/copylens  

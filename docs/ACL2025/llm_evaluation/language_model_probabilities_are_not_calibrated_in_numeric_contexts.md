@@ -13,8 +13,12 @@ tags:
   - "系统性偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Probabilities are Not Calibrated in Numeric Contexts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/](https://papernotes.org/ACL2025/llm_evaluation/language_model_probabilities_are_not_calibrated_in_numeric_contexts/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16007](https://arxiv.org/abs/2410.16007)  
 **代码**: 未公开  

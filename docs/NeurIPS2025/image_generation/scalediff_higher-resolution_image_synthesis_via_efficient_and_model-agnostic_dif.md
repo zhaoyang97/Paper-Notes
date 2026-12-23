@@ -13,8 +13,12 @@ tags:
   - "结构引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleDiff: Higher-Resolution Image Synthesis via Efficient and Model-Agnostic Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/](https://papernotes.org/NeurIPS2025/image_generation/scalediff_higher-resolution_image_synthesis_via_efficient_and_model-agnostic_dif/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25818](https://arxiv.org/abs/2510.25818)  
 **代码**: 无  

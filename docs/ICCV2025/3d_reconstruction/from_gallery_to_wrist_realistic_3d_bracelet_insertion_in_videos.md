@@ -14,8 +14,12 @@ tags:
   - "虚拟试戴"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Gallery to Wrist: Realistic 3D Bracelet Insertion in Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/](https://papernotes.org/ICCV2025/3d_reconstruction/from_gallery_to_wrist_realistic_3d_bracelet_insertion_in_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20331](https://arxiv.org/abs/2507.20331)  
 **代码**: [https://cjeen.github.io/BraceletPaper/](https://cjeen.github.io/BraceletPaper/)  

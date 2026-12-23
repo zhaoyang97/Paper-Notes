@@ -13,8 +13,12 @@ tags:
   - "轨迹一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaFlow: Understanding and Improving MeanFlow Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/](https://papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=adacb4JTIv](https://openreview.net/forum?id=adacb4JTIv)  
 **代码**: https://github.com/snap-research/alphaflow  

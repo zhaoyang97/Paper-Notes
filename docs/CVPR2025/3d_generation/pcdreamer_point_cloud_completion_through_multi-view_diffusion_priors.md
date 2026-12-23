@@ -13,8 +13,12 @@ tags:
   - "置信度过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/](https://papernotes.org/CVPR2025/3d_generation/pcdreamer_point_cloud_completion_through_multi-view_diffusion_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19036](https://arxiv.org/abs/2411.19036)  
 **代码**: [https://gsw-d.github.io/PCDreamer/](https://gsw-d.github.io/PCDreamer/)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GA3CE: Unconstrained 3D Gaze Estimation with Gaze-Aware 3D Context Encoding
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/](https://papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.10671](https://arxiv.org/abs/2505.10671)  
 **代码**: [https://woven-visionai.github.io/ga3ce-project](https://woven-visionai.github.io/ga3ce-project) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "Post-Training Efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaVLA: Unified Meta Co-Training for Efficient Embodied Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/](https://papernotes.org/ICLR2026/robotics/metavla_unified_meta_co-training_for_efficient_embodied_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1K2Ph3LtS](https://openreview.net/forum?id=E1K2Ph3LtS)  
 **代码**: 待开源（论文承诺 Code will be available）  

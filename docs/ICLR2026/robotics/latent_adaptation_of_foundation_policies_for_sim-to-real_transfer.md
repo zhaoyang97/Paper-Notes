@@ -13,8 +13,12 @@ tags:
   - "机器人运动控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Adaptation of Foundation Policies for Sim-to-Real Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/](https://papernotes.org/ICLR2026/robotics/latent_adaptation_of_foundation_policies_for_sim-to-real_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yn9dzttHvT](https://openreview.net/forum?id=yn9dzttHvT)  
 **论文**: [OpenReview Forum](https://openreview.net/forum?id=yn9dzttHvT)  

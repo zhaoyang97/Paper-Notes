@@ -13,8 +13,12 @@ tags:
   - "未知扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Adversarial Attacks Against Unknown Disturbances via Inverse Gradient Sample
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/](https://papernotes.org/ICLR2026/llm_safety/robust_adversarial_attacks_against_unknown_disturbance_via_inverse_gradient_samp/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WhFS8mxWJh](https://openreview.net/forum?id=WhFS8mxWJh)  
 **代码**: https://github.com/nimingck/IGSA  

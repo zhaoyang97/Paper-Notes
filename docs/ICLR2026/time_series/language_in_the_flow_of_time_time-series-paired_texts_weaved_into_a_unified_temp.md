@@ -12,8 +12,12 @@ tags:
   - "plug-and-play framework"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/](https://papernotes.org/ICLR2026/time_series/language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/)  
 **会议**: ICLR2026  
 **arXiv**: [2502.08942](https://arxiv.org/abs/2502.08942)  
 **代码**: [iDEA-iSAIL-Lab-UIUC/TaTS](https://github.com/iDEA-iSAIL-Lab-UIUC/TaTS)  

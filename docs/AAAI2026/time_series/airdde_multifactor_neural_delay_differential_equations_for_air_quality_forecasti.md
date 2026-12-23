@@ -12,8 +12,12 @@ tags:
   - "spatiotemporal graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirDDE: Multifactor Neural Delay Differential Equations for Air Quality Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/](https://papernotes.org/AAAI2026/time_series/airdde_multifactor_neural_delay_differential_equations_for_air_quality_forecasti/)  
 **会议**: AAAI2026  
 **arXiv**: [2603.17529](https://arxiv.org/abs/2603.17529)  
 **代码**: [github.com/w2obin/airdde-aaai](https://github.com/w2obin/airdde-aaai)  

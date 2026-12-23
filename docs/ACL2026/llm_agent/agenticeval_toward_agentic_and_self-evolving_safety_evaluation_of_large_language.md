@@ -13,8 +13,12 @@ tags:
   - "EU AI Act"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/](https://papernotes.org/ACL2026/llm_agent/agenticeval_toward_agentic_and_self-evolving_safety_evaluation_of_large_language/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2509.26100](https://arxiv.org/abs/2509.26100)  
 **代码**: 无  

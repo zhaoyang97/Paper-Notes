@@ -13,8 +13,12 @@ tags:
   - "agent evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark for Deep Information Synthesis (DeepSynth)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/](https://papernotes.org/ICLR2026/llm_agent/a_benchmark_for_deep_information_synthesis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.21143](https://arxiv.org/abs/2602.21143)  
 **代码**: 有（公开数据和代码）  

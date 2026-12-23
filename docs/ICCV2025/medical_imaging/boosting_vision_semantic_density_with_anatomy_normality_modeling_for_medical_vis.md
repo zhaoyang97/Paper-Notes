@@ -13,8 +13,12 @@ tags:
   - "zero-shot diagnosis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Vision Semantic Density with Anatomy Normality Modeling for Medical Vision-language Pre-training
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/](https://papernotes.org/ICCV2025/medical_imaging/boosting_vision_semantic_density_with_anatomy_normality_modeling_for_medical_vis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03742](https://arxiv.org/abs/2508.03742)  
 **代码**: [alibaba-damo-academy/ViSD-Boost](https://github.com/alibaba-damo-academy/ViSD-Boost)  

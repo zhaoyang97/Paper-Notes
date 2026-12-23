@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layered 4D-Rotor Gaussian Splatting: A Compressed Representation for Long Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/](https://papernotes.org/CVPR2026/3d_reconstruction/layered_4d-rotor_gaussian_splatting_a_compressed_representation_for_long_dynamic/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Layered_4D-Rotor_Gaussian_Splatting_A_Compressed_Representation_for_Long_Dynamic_CVPR_2026_paper.html)  
 **代码**: [项目页](https://m1sak1mei.github.io/layered-4d-rotor/)  

@@ -9,8 +9,12 @@ tags:
   - "CMR诊断 / 长尾VLM / 强化学习后训练 / Thompson采样 / 病灶接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CMR-RD: Long-Tailed Adaptive VLM for Explainable CMR Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/](https://papernotes.org/CVPR2026/medical_imaging/cmr-rd_long-tailed_adaptive_vlm_for_explainable_cmr_diagnosis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CMR-RD_Long-Tailed_Adaptive_VLM_for_Explainable_CMR_Diagnosis_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "统计学习理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/](https://papernotes.org/NeurIPS2025/learning_theory/diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02216](https://arxiv.org/abs/2510.02216)  
 **代码**: [有](https://github.com/liamyzq/DiT_time_series_imputation)  

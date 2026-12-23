@@ -13,8 +13,12 @@ tags:
   - "causal ordering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/](https://papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.12650](https://arxiv.org/abs/2508.12650)  
 **代码**: 无  

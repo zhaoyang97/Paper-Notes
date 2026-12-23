@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaWriter: Personalized Handwritten Text Recognition Using Meta-Learned Prompt Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/](https://papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20513](https://arxiv.org/abs/2505.20513)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "区域级对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fusion in Your Way: Aligning Image Fusion with Heterogeneous Demands via Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/](https://papernotes.org/CVPR2026/image_generation/fusion_in_your_way_aligning_image_fusion_with_heterogeneous_demands_via_direct_p/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06049](https://arxiv.org/abs/2605.06049)  
 **代码**: https://github.com/suweijian1996/DPOFusion （有）  

@@ -13,8 +13,12 @@ tags:
   - "Multi-Shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGA: Mixture-of-Groups Attention for End-to-End Long Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/moga_mixture-of-groups_attention_for_end-to-end_long_video_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0hy9kJ1ULB](https://openreview.net/forum?id=0hy9kJ1ULB)  
 **代码**: [项目主页](https://jiawn-creator.github.io/mixture-of-groups-attention/)  

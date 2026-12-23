@@ -12,8 +12,12 @@ tags:
   - "语义网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/leanrag_knowledge-graph-based_generation_with_semantic_aggregation_and_hierarchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanRAG: Knowledge-Graph-Based Generation with Semantic Aggregation and Hierarchical Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/others/leanrag_knowledge-graph-based_generation_with_semantic_aggregation_and_hierarchi/](https://papernotes.org/AAAI2026/others/leanrag_knowledge-graph-based_generation_with_semantic_aggregation_and_hierarchi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.10391](https://arxiv.org/abs/2508.10391)  
 **代码**: [GitHub](https://github.com/RaZzzyz/LeanRAG)  

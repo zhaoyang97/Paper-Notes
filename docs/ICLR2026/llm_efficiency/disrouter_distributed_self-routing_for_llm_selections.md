@@ -13,8 +13,12 @@ tags:
   - "Cost-Performance Trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiSRouter: Distributed Self-Routing for LLM Selections
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/](https://papernotes.org/ICLR2026/llm_efficiency/disrouter_distributed_self-routing_for_llm_selections/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KDcwXKr0NU](https://openreview.net/forum?id=KDcwXKr0NU)  
 **代码**: 待确认  

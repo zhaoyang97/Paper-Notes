@@ -13,8 +13,12 @@ tags:
   - "novel view synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Matters in Dynamic Gaussian Splatting for Monocular 4D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/](https://papernotes.org/ICLR2026/3d_reconstruction/uncertainty_matters_in_dynamic_gaussian_splatting_for_monocular_4d_reconstructio/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.12768](https://arxiv.org/abs/2510.12768)  
 **代码**: [tamu-visual-ai/usplat4d](https://tamu-visual-ai.github.io/usplat4d/)  

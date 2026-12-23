@@ -13,8 +13,12 @@ tags:
   - "MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score Distillation Beyond Acceleration: Generative Modeling from Corrupted Data
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/](https://papernotes.org/ICLR2026/image_generation/score_distillation_beyond_acceleration_generative_modeling_from_corrupted_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ROGCckKICU](https://openreview.net/forum?id=ROGCckKICU)  
 **代码**: 有，TianyuCodings/RSD  

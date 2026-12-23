@@ -13,8 +13,12 @@ tags:
   - "树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Robust In-Context Segmentation via Concept Guidance
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/](https://papernotes.org/ECCV2026/segmentation/toward_robust_in-context_segmentation_via_concept_guidance/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.28149](https://arxiv.org/abs/2606.28149)  
 **代码**: [https://github.com/MAC-AutoML/CG-ICS](https://github.com/MAC-AutoML/CG-ICS)  

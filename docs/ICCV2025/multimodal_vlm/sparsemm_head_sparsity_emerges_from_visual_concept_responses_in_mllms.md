@@ -14,8 +14,12 @@ tags:
   - "Inference Acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseMM: Head Sparsity Emerges from Visual Concept Responses in MLLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/](https://papernotes.org/ICCV2025/multimodal_vlm/sparsemm_head_sparsity_emerges_from_visual_concept_responses_in_mllms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.05344](https://arxiv.org/abs/2506.05344)  
 **代码**: [https://github.com/CR400AF-A/SparseMM](https://github.com/CR400AF-A/SparseMM)  

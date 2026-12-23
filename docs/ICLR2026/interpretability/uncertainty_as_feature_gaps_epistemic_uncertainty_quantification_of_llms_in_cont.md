@@ -13,8 +13,12 @@ tags:
   - "top-down 可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty as Feature Gaps: Epistemic Uncertainty Quantification of LLMs in Contextual Question-Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/](https://papernotes.org/ICLR2026/interpretability/uncertainty_as_feature_gaps_epistemic_uncertainty_quantification_of_llms_in_cont/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OWvvdl27CE](https://openreview.net/forum?id=OWvvdl27CE)  
 **代码**: [https://github.com/Ybakman/Feature-Gaps](https://github.com/Ybakman/Feature-Gaps)  

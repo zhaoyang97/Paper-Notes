@@ -13,8 +13,12 @@ tags:
   - "RL 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expand and Prune: Maximizing Trajectory Diversity for Effective GRPO in Generative Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/](https://papernotes.org/CVPR2026/image_generation/expand_and_prune_maximizing_trajectory_diversity_for_effective_grpo_in_generativ/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Expand_and_Prune_Maximizing_Trajectory_Diversity_for_Effective_GRPO_in_CVPR_2026_paper.html)  
 **代码**: 待确认  

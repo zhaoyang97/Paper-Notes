@@ -12,8 +12,12 @@ tags:
   - "跨形态迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Motion Matters: A Deconstruct-Recompose Paradigm for Reinforcement Learning Pre-training from Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/](https://papernotes.org/CVPR2026/reinforcement_learning/local_motion_matters_a_deconstruct-recompose_paradigm_for_reinforcement_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Local_Motion_Matters_A_Deconstruct-Recompose_Paradigm_for_Reinforcement_Learning_Pre-training_CVPR_2026_paper.html)  
 **领域**: 强化学习 / 视频预训练  

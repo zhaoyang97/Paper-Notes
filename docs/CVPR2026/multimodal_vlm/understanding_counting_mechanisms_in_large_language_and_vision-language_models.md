@@ -13,8 +13,12 @@ tags:
   - "内部计数器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Counting Mechanisms in Large Language and Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_counting_mechanisms_in_large_language_and_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17699](https://arxiv.org/abs/2511.17699)  
 **代码**: https://github.com/sharif-ml-lab/counting-mechanisms (有)  

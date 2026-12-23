@@ -13,8 +13,12 @@ tags:
   - "相机轨迹优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniBench: Infinite Benchmarking for Visual Spatial Reasoning with Customizable Scene Complexity
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/](https://papernotes.org/CVPR2026/vlm_reasoning/infinibench_infinite_benchmarking_for_visual_spatial_reasoning_with_customizable/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InfiniBench_Infinite_Benchmarking_for_Visual_Spatial_Reasoning_with_Customizable_Scene_CVPR_2026_paper.html)  
 **代码**: https://github.com/pittisl/infinibench （数据集 https://huggingface.co/datasets/Haoming645/infinibench ）  

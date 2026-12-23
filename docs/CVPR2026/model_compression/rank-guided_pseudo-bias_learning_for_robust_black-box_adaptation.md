@@ -13,8 +13,12 @@ tags:
   - "自适应间隔"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank-Guided Pseudo-Bias Learning for Robust Black-Box Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/](https://papernotes.org/CVPR2026/model_compression/rank-guided_pseudo-bias_learning_for_robust_black-box_adaptation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dwivedi_Rank-Guided_Pseudo-Bias_Learning_for_Robust_Black-Box_Adaptation_CVPR_2026_paper.html)  
 **代码**: 无  

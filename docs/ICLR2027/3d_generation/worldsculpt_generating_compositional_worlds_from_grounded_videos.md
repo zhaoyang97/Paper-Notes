@@ -13,8 +13,12 @@ tags:
   - "3DGS 转网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldSculpt: Generating Compositional Worlds from Grounded Videos
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/](https://papernotes.org/ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.05416](https://arxiv.org/abs/2609.05416)  
 **OpenReview**: [https://openreview.net/forum?id=OU5l8NvsOq](https://openreview.net/forum?id=OU5l8NvsOq)  

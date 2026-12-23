@@ -13,8 +13,12 @@ tags:
   - "稳定训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OlmoEarth: Stable Latent Image Modeling for Multimodal Earth Observation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/](https://papernotes.org/CVPR2026/remote_sensing/olmoearth_stable_latent_image_modeling_for_multimodal_earth_observation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_OlmoEarth_Stable_Latent_Image_Modeling_for_Multimodal_Earth_Observation_CVPR_2026_paper.html)  
 **代码**: https://github.com/allenai/olmoearth_pretrain  

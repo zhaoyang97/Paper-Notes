@@ -13,8 +13,12 @@ tags:
   - "特征提取器评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Generation Diversity Issues and How to Tame Them
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/](https://papernotes.org/CVPR2025/image_generation/image_generation_diversity_issues_and_how_to_tame_them/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16171](https://arxiv.org/abs/2411.16171)  
 **代码**: [https://github.com/MischaD/beyondfid](https://github.com/MischaD/beyondfid)  

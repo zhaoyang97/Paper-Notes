@@ -14,8 +14,12 @@ tags:
   - "探索-利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOLvE: Evaluating and Optimizing LLMs For In-Context Exploration
 
+**网页版**: [https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/](https://papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/)  
 **会议**: ICML2025  
 **arXiv**: [2410.06238](https://arxiv.org/abs/2410.06238)  
 **代码**: [allenanie/EVOLvE](https://github.com/allenanie/EVOLvE)  

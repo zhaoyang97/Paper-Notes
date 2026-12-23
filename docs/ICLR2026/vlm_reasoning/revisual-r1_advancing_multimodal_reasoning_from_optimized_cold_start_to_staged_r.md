@@ -13,8 +13,12 @@ tags:
   - "课程式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVisual-R1: Advancing Multimodal Reasoning from Optimized Cold Start to Staged Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/](https://papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NTo6f6GENJ](https://openreview.net/forum?id=NTo6f6GENJ)  
 **代码**: https://github.com/CSfufu/Revisual-R1  

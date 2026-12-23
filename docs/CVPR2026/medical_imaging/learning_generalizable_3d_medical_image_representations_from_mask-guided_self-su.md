@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Generalizable 3D Medical Image Representations from Mask-Guided Self-Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/](https://papernotes.org/CVPR2026/medical_imaging/learning_generalizable_3d_medical_image_representations_from_mask-guided_self-su/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13660](https://arxiv.org/abs/2603.13660)  
 **代码**: 有（论文中提到 Code is available）  

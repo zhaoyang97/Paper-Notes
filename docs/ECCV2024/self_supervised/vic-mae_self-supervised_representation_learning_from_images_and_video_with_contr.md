@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViC-MAE: Self-Supervised Representation Learning from Images and Video with Contrastive Masked Autoencoders
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/](https://papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)  
 **会议**: ECCV 2024  
 **arXiv**: [2303.12001](https://arxiv.org/abs/2303.12001)  
 **代码**: [https://github.com/jeffhernandez1995/ViC-MAE](https://github.com/jeffhernandez1995/ViC-MAE)  

@@ -13,8 +13,12 @@ tags:
   - "无3D监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2D-LFM: Lifting Foundation Model without 3D Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/](https://papernotes.org/CVPR2026/3d_understanding/2d-lfm_lifting_foundation_model_without_3d_supervision/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dabhi_2D-LFM_Lifting_Foundation_Model_without_3D_Supervision_CVPR_2026_paper.html)  
 **代码**: [2dlfm.github.io](https://2dlfm.github.io)  

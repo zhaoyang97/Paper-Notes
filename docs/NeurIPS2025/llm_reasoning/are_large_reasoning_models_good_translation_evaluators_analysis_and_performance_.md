@@ -13,8 +13,12 @@ tags:
   - "ThinMQM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Large Reasoning Models Good Translation Evaluators? Analysis and Performance Boost
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/](https://papernotes.org/NeurIPS2025/llm_reasoning/are_large_reasoning_models_good_translation_evaluators_analysis_and_performance_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20780](https://arxiv.org/abs/2510.20780)  
 **代码**: [https://github.com/ThinMQM](https://github.com/ThinMQM)  

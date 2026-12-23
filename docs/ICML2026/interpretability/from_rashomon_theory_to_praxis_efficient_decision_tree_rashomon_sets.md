@@ -13,8 +13,12 @@ tags:
   - "分支定界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Rashomon Theory to PRAXIS: Efficient Decision Tree Rashomon Sets
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/](https://papernotes.org/ICML2026/interpretability/from_rashomon_theory_to_praxis_efficient_decision_tree_rashomon_sets/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00202](https://arxiv.org/abs/2606.00202)  
 **代码**: https://github.com/zakk-h/PRAXIS  

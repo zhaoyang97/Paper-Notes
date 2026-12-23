@@ -13,8 +13,12 @@ tags:
   - "感知质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Ground Truth: Enhanced Supervision for Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/beyond_the_ground_truth_enhanced_supervision_for_image_restoration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03932](https://arxiv.org/abs/2512.03932)  
 **代码**: [项目页](https://hij1112.github.io/beyond-the-ground-truth/)  

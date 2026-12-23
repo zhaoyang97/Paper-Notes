@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTR-DuplexBench: Towards a Comprehensive Evaluation of Multi-Round Conversations for Full-Duplex Speech Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/](https://papernotes.org/ACL2026/audio_speech/mtr-duplexbench_towards_a_comprehensive_evaluation_of_multi-round_conversations_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.10262](https://arxiv.org/abs/2511.10262)  
 **代码**: [https://github.com/ZhangHe0918/MTR-DuplexBench](https://github.com/ZhangHe0918/MTR-DuplexBench)  

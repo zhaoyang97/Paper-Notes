@@ -13,8 +13,12 @@ tags:
   - "步数调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/](https://papernotes.org/ICLR2027/physics/backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04624](https://arxiv.org/abs/2610.04624)  
 **OpenReview**: [https://openreview.net/forum?id=L6tx0YqWOk](https://openreview.net/forum?id=L6tx0YqWOk)  

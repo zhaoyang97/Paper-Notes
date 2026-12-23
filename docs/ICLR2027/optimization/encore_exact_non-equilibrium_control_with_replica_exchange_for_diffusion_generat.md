@@ -13,8 +13,12 @@ tags:
   - "Doob 变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/](https://papernotes.org/ICLR2027/optimization/encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02538](https://arxiv.org/abs/2610.02538)  
 **OpenReview**: [https://openreview.net/forum?id=VfF8pxLQ8f](https://openreview.net/forum?id=VfF8pxLQ8f)  

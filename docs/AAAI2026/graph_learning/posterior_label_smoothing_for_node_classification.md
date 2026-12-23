@@ -13,8 +13,12 @@ tags:
   - "伪标签迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Posterior Label Smoothing for Node Classification
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/](https://papernotes.org/AAAI2026/graph_learning/posterior_label_smoothing_for_node_classification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2406.00410](https://arxiv.org/abs/2406.00410)  
 **代码**: [https://github.com/ml-postech/PosteL](https://github.com/ml-postech/PosteL)  

@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Trajectory Generation for Whole-Body Mobile Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/](https://papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_Scalable_Trajectory_Generation_for_Whole-Body_Mobile_Manipulation_CVPR_2026_paper.html)  
 **代码**: https://automoma.pages.dev/ （项目页）  

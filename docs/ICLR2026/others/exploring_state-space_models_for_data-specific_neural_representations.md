@@ -13,8 +13,12 @@ tags:
   - "拉普拉斯金字塔"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring State-Space Models for Data-Specific Neural Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/](https://papernotes.org/ICLR2026/others/exploring_state-space_models_for_data-specific_neural_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=R5xBLfD9Dv](https://openreview.net/forum?id=R5xBLfD9Dv)  
 **代码**: 待确认  

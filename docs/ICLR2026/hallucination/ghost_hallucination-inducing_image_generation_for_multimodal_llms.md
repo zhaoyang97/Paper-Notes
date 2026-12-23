@@ -14,8 +14,12 @@ tags:
   - "transferability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Hallucination-Inducing Image Generation for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/](https://papernotes.org/ICLR2026/hallucination/ghost_hallucination-inducing_image_generation_for_multimodal_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=f4TACE7HhU](https://openreview.net/forum?id=f4TACE7HhU)  
 **代码**: [https://github.com/sudoparsa/GHOST](https://github.com/sudoparsa/GHOST)  

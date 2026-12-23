@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabFlash: Efficient Table Understanding with Progressive Question Conditioning and Token Focusing
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/](https://papernotes.org/AAAI2026/multimodal_vlm/tabflash_efficient_table_understanding_with_progressive_question_conditioning_an/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13283](https://arxiv.org/abs/2511.13283)  
 **代码**: [github](https://github.com/mlvlab/TabFlash)  

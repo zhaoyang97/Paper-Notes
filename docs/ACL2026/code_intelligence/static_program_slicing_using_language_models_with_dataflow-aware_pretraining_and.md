@@ -13,8 +13,12 @@ tags:
   - "静态分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Static Program Slicing Using Language Models With Dataflow-Aware Pretraining and Constrained Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/](https://papernotes.org/ACL2026/code_intelligence/static_program_slicing_using_language_models_with_dataflow-aware_pretraining_and/)  
 **会议**: ACL2026  
 **arXiv**: [2604.26961](https://arxiv.org/abs/2604.26961)  
 **代码**: https://anonymous.4open.science/r/staticsliceT5-4E22  

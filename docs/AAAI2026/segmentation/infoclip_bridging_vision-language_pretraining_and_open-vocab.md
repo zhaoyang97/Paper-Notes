@@ -13,8 +13,12 @@ tags:
   - "模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoCLIP: Bridging Vision-Language Pretraining and Open-Vocabulary Semantic Segmentation via Information-Theoretic Alignment Transfer
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/](https://papernotes.org/AAAI2026/segmentation/infoclip_bridging_vision-language_pretraining_and_open-vocab/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15967](https://arxiv.org/abs/2511.15967)  
 **代码**: [https://muyaoyuan.github.io/InfoCLIP-Page](https://muyaoyuan.github.io/InfoCLIP-Page)  

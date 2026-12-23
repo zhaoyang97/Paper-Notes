@@ -13,8 +13,12 @@ tags:
   - "VQA基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same or Not? Enhancing Visual Perception in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/same_or_not_enhancing_visual_perception_in_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Marsili_Same_or_Not_Enhancing_Visual_Perception_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://glab-caltech.github.io/twin/ （项目主页，承诺开源数据/代码/模型）  

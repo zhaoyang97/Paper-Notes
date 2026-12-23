@@ -13,8 +13,12 @@ tags:
   - "本体推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Skill Grounding via Code Refactoring with Small Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/](https://papernotes.org/ICML2026/robotics/efficient_skill_grounding_via_code_refactoring_with_small_language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07999](https://arxiv.org/abs/2606.07999)  
 **代码**: 待确认  

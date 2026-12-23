@@ -13,8 +13,12 @@ tags:
   - "自动评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealMath: A Continuous Benchmark for Evaluating Language Models on Research-Level Mathematics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/](https://papernotes.org/NeurIPS2025/llm_reasoning/realmath_a_continuous_benchmark_for_evaluating_language_models_on_research-level/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12575](https://arxiv.org/abs/2505.12575)  
 **代码**: [GitHub](https://github.com/) / [HuggingFace](https://huggingface.co/)  

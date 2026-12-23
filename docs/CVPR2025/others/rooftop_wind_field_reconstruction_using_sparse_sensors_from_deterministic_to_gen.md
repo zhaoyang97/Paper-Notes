@@ -16,8 +16,12 @@ tags:
   - "QR decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rooftop Wind Field Reconstruction Using Sparse Sensors: From Deterministic to Generative Learning Methods
 
+**网页版**: [https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/](https://papernotes.org/CVPR2025/others/rooftop_wind_field_reconstruction_using_sparse_sensors_from_deterministic_to_gen/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13077](https://arxiv.org/abs/2603.13077)  
 **代码**: [GitHub](https://github.com/Yng314/windreconstruction)  

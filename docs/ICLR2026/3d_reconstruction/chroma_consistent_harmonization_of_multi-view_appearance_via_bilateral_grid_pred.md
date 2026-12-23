@@ -14,8 +14,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHROMA: Consistent Harmonization of Multi-View Appearance via Bilateral Grid Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/](https://papernotes.org/ICLR2026/3d_reconstruction/chroma_consistent_harmonization_of_multi-view_appearance_via_bilateral_grid_pred/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hgMsOJOm1c](https://openreview.net/forum?id=hgMsOJOm1c)  
 **代码**: 待确认  

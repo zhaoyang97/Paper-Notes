@@ -13,8 +13,12 @@ tags:
   - "JVP-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoFlow: Solution Flow Models for One-Step Generative Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/](https://papernotes.org/ICLR2026/image_restoration/soflow_solution_flow_models_for_one-step_generative_modeling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.15657](https://arxiv.org/abs/2512.15657)  
 **代码**: [https://github.com/zlab-princeton/SoFlow](https://github.com/zlab-princeton/SoFlow)  

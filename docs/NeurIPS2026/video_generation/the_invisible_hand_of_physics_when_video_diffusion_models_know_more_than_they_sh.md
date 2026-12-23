@@ -14,8 +14,12 @@ tags:
   - "世界模拟器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/](https://papernotes.org/NeurIPS2026/video_generation/the_invisible_hand_of_physics_when_video_diffusion_models_know_more_than_they_sh/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.05328](https://arxiv.org/abs/2606.05328)  
 **论文**: [https://arxiv.org/abs/2606.05328](https://arxiv.org/abs/2606.05328)  

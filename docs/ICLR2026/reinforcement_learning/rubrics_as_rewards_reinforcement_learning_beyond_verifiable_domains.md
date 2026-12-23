@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/](https://papernotes.org/ICLR2026/reinforcement_learning/rubrics_as_rewards_reinforcement_learning_beyond_verifiable_domains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1bTcrDmt4](https://openreview.net/forum?id=c1bTcrDmt4)  
 **代码**: 数据集已开源 https://huggingface.co/collections/ScaleAI/rar  

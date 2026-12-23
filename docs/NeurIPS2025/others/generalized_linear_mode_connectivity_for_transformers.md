@@ -13,8 +13,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Linear Mode Connectivity for Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/](https://papernotes.org/NeurIPS2025/others/generalized_linear_mode_connectivity_for_transformers/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.22712](https://arxiv.org/abs/2506.22712)  
 **代码**: 有（论文中提供链接）  

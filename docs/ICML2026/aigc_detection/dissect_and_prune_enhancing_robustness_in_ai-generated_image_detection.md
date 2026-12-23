@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dissect and Prune: Enhancing Robustness in AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/](https://papernotes.org/ICML2026/aigc_detection/dissect_and_prune_enhancing_robustness_in_ai-generated_image_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.10309](https://arxiv.org/abs/2606.10309)  
 **代码**: https://github.com/dahyedahye/dear  

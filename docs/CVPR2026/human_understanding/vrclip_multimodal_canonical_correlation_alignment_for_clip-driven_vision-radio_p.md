@@ -13,8 +13,12 @@ tags:
   - "自适应门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VRCLIP: Multimodal Canonical Correlation Alignment for CLIP-Driven Vision-Radio Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/](https://papernotes.org/CVPR2026/human_understanding/vrclip_multimodal_canonical_correlation_alignment_for_clip-driven_vision-radio_p/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_VRCLIP_Multimodal_Canonical_Correlation_Alignment_for_CLIP-Driven_Vision-Radio_Person_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 无（作者承诺开源 VRR 数据集）  

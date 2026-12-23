@@ -13,8 +13,12 @@ tags:
   - "外观建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sat2City: 3D City Generation from A Single Satellite Image with Cascaded Latent Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/](https://papernotes.org/ICCV2025/3d_generation/sat2city_3d_city_generation_from_a_single_satellite_image_with_cascaded_latent_d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04403](https://arxiv.org/abs/2507.04403)  
 **代码**: [ai4city-hkust/Sat2City](https://ai4city-hkust.github.io/Sat2City/)  

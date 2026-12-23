@@ -12,8 +12,12 @@ tags:
   - "VTAB-1k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dropout Mixture Low-Rank Adaptation for Visual Parameters-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/](https://papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 模型微调 / 参数高效微调  

@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexPT: Learning Flexible Point Transformers with FlexBuckets
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/](https://papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07476](https://arxiv.org/abs/2612.07476)  
 **代码**: [https://github.com/Ben-Lau1/FlexPT](https://github.com/Ben-Lau1/FlexPT)  

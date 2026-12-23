@@ -13,8 +13,12 @@ tags:
   - "工业部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGUS: Policy-Adaptive Ad Governance via Evolving Reinforcement with Adversarial Umpiring
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/](https://papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.02200](https://arxiv.org/abs/2605.02200)  
 **代码**: 无  

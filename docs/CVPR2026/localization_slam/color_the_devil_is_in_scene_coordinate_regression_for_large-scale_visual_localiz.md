@@ -13,8 +13,12 @@ tags:
   - "检索特征一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLoR: The Devil is in Scene Coordinate Regression for Large-Scale Visual Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/](https://papernotes.org/CVPR2026/localization_slam/color_the_devil_is_in_scene_coordinate_regression_for_large-scale_visual_localiz/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_CoLoR_The_Devil_is_in_Scene_Coordinate_Regression_for_Large-Scale_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

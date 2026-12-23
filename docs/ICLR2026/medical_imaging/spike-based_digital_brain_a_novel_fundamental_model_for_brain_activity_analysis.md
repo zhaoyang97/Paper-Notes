@@ -13,8 +13,12 @@ tags:
   - "有效连接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spike-based Digital Brain: A Novel Fundamental Model for Brain Activity Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/](https://papernotes.org/ICLR2026/medical_imaging/spike-based_digital_brain_a_novel_fundamental_model_for_brain_activity_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mkjcuo6PN4](https://openreview.net/forum?id=Mkjcuo6PN4)  
 **代码**: https://github.com/UAIBC-Brain/Spike-DB  

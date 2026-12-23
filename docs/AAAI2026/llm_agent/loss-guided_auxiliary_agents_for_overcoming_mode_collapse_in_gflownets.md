@@ -13,8 +13,12 @@ tags:
   - "多样性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loss-Guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/](https://papernotes.org/AAAI2026/llm_agent/loss-guided_auxiliary_agents_for_overcoming_mode_collapse_in_gflownets/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.15251](https://arxiv.org/abs/2505.15251)  
 **代码**: 有  

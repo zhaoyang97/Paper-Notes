@@ -13,8 +13,12 @@ tags:
   - "潜在重投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRP: Efficient Multi-View Inpainting with Latent Reprojection Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/](https://papernotes.org/CVPR2026/image_generation/larp_efficient_multi-view_inpainting_with_latent_reprojection_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_LaRP_Efficient_Multi-View_Inpainting_with_Latent_Reprojection_Priors_CVPR_2026_paper.html)  
 **代码**: 无  

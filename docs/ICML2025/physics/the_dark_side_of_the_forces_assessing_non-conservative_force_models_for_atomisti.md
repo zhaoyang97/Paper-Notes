@@ -13,8 +13,12 @@ tags:
   - "多时间步"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Dark Side of the Forces: Assessing Non-Conservative Force Models for Atomistic Machine Learning
 
+**网页版**: [https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/](https://papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2412.11569](https://arxiv.org/abs/2412.11569)  
 **代码**: [Zenodo](https://zenodo.org/records/14778891)  

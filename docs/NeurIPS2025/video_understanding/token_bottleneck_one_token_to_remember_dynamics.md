@@ -13,8 +13,12 @@ tags:
   - "连续场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Bottleneck: One Token to Remember Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/](https://papernotes.org/NeurIPS2025/video_understanding/token_bottleneck_one_token_to_remember_dynamics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06543](https://arxiv.org/abs/2507.06543)  
 **代码**: [GitHub](https://github.com/naver-ai/tobo)  

@@ -13,8 +13,12 @@ tags:
   - "动态批处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/](https://papernotes.org/ICML2025/multimodal_vlm/omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.20761](https://arxiv.org/abs/2407.20761)  
 **代码**: [github.com/ModelTC/OmniBal](https://github.com/ModelTC/OmniBal)  

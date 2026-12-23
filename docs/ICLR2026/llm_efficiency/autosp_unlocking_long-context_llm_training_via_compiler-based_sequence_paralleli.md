@@ -13,8 +13,12 @@ tags:
   - "DeepSpeed-Ulysses"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence Parallelism
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/](https://papernotes.org/ICLR2026/llm_efficiency/autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0fgsHvmBBI](https://openreview.net/forum?id=0fgsHvmBBI)  
 **代码**: 承诺开源（论文称代码与 benchmark 将公开，暂未给出链接），实现集成进 DeepSpeed 项目  

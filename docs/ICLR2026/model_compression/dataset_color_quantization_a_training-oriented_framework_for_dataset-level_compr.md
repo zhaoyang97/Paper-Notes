@@ -13,8 +13,12 @@ tags:
   - "纹理保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Color Quantization: A Training-Oriented Framework for Dataset-Level Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/](https://papernotes.org/ICLR2026/model_compression/dataset_color_quantization_a_training-oriented_framework_for_dataset-level_compr/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.20650](https://arxiv.org/abs/2602.20650)  
 **代码**: 无  

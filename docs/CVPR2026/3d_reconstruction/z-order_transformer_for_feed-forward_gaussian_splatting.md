@@ -13,8 +13,12 @@ tags:
   - "高斯压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Z-Order Transformer for Feed-Forward Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13465](https://arxiv.org/abs/2605.13465)  
 **代码**: 无  

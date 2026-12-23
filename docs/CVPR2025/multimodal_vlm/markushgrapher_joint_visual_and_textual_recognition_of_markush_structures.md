@@ -13,8 +13,12 @@ tags:
   - "文档分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarkushGrapher: Joint Visual and Textual Recognition of Markush Structures
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/](https://papernotes.org/CVPR2025/multimodal_vlm/markushgrapher_joint_visual_and_textual_recognition_of_markush_structures/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16096](https://arxiv.org/abs/2503.16096)  
 **代码**: 有 (即将公开)  

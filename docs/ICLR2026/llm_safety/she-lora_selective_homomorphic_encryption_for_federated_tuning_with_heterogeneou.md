@@ -13,8 +13,12 @@ tags:
   - "异构设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHE-LoRA: Selective Homomorphic Encryption for Federated Tuning with Heterogeneous LoRA
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/](https://papernotes.org/ICLR2026/llm_safety/she-lora_selective_homomorphic_encryption_for_federated_tuning_with_heterogeneou/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.21051](https://arxiv.org/abs/2505.21051)  
 **代码**: [GitHub](https://github.com/liyan2015/SHE-LoRA)  

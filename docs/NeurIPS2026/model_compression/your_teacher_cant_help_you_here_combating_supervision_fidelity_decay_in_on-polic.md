@@ -13,8 +13,12 @@ tags:
   - "树状注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Teacher Can’t Help You Here: Combating Supervision Fidelity Decay in On-Policy Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/](https://papernotes.org/NeurIPS2026/model_compression/your_teacher_cant_help_you_here_combating_supervision_fidelity_decay_in_on-polic/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30833](https://arxiv.org/abs/2605.30833)  
 **OpenReview**: [https://openreview.net/forum?id=FKhBVYNfpr](https://openreview.net/forum?id=FKhBVYNfpr)  

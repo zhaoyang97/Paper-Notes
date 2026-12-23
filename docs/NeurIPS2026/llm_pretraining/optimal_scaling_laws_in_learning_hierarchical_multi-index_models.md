@@ -13,8 +13,12 @@ tags:
   - "谱估计器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Scaling Laws in Learning Hierarchical Multi-Index Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/optimal_scaling_laws_in_learning_hierarchical_multi-index_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05846](https://arxiv.org/abs/2602.05846)  
 **OpenReview**: [https://openreview.net/forum?id=odXDV3exT8](https://openreview.net/forum?id=odXDV3exT8)  

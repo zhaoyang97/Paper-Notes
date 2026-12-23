@@ -13,8 +13,12 @@ tags:
   - "协变偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Koopman-Assisted Trajectory Synthesis: A Data Augmentation Framework for Offline Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/](https://papernotes.org/ICLR2026/reinforcement_learning/koopman-assisted_trajectory_synthesis_a_data_augmentation_framework_for_offline_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UAZCKdd4R7](https://openreview.net/forum?id=UAZCKdd4R7)  
 **代码**: 待发布  

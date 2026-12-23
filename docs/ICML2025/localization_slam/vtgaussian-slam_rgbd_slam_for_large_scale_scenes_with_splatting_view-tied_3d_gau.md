@@ -15,8 +15,12 @@ tags:
   - "场景重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTGaussian-SLAM: RGBD SLAM for Large Scale Scenes with Splatting View-Tied 3D Gaussians
 
+**网页版**: [https://papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/](https://papernotes.org/ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau/)  
 **会议**: ICML2025  
 **arXiv**: [2506.02741](https://arxiv.org/abs/2506.02741)  
 **代码**: [项目主页](https://machineperceptionlab.github.io/VTGaussian-SLAM-Project)  

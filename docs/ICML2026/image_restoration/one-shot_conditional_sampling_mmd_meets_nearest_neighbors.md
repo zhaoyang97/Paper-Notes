@@ -13,8 +13,12 @@ tags:
   - "核均值嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-shot Conditional Sampling: MMD meets Nearest Neighbors
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/](https://papernotes.org/ICML2026/image_restoration/one-shot_conditional_sampling_mmd_meets_nearest_neighbors/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.25507](https://arxiv.org/abs/2509.25507)  
 **代码**: https://github.com/anirbanc96/cgmmd (有)  

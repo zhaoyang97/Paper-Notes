@@ -13,8 +13,12 @@ tags:
   - "Nash均衡选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/](https://papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17697](https://arxiv.org/abs/2510.17697)  
 **代码**: [github.com/iamlilAJ/Pre-Strategy-Intervention](https://github.com/iamlilAJ/Pre-Strategy-Intervention)  

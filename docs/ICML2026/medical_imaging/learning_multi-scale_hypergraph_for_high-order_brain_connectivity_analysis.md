@@ -13,8 +13,12 @@ tags:
   - "多尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Multi-Scale Hypergraph for High-Order Brain Connectivity Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/](https://papernotes.org/ICML2026/medical_imaging/learning_multi-scale_hypergraph_for_high-order_brain_connectivity_analysis/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03310](https://arxiv.org/abs/2606.03310)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "坐标绑定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Features Are Created Equal: A Mechanistic Study of Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/](https://papernotes.org/NeurIPS2026/robotics/not_all_features_are_created_equal_a_mechanistic_study_of_vision_language_action/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19233](https://arxiv.org/abs/2603.19233)  
 **代码**: [https://github.com/CWRU-AISM/action-atlas](https://github.com/CWRU-AISM/action-atlas)  

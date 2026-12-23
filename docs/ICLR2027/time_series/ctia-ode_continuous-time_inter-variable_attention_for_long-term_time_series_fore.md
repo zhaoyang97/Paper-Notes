@@ -13,8 +13,12 @@ tags:
   - "鲁棒混合损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/](https://papernotes.org/ICLR2027/time_series/ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19831](https://arxiv.org/abs/2610.19831)  
 **OpenReview**: [https://openreview.net/forum?id=qhxK4rCa5z](https://openreview.net/forum?id=qhxK4rCa5z)  

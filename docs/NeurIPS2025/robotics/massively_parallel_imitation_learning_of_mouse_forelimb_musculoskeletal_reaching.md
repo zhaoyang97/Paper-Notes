@@ -15,8 +15,12 @@ tags:
   - "Takens theorem"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Parallel Imitation Learning of Mouse Forelimb Musculoskeletal Reaching Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/](https://papernotes.org/NeurIPS2025/robotics/massively_parallel_imitation_learning_of_mouse_forelimb_musculoskeletal_reaching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21848](https://arxiv.org/abs/2511.21848)  
 **代码**: [track-mjx](https://github.com/talmolab/track-mjx) + [stac-mjx](https://github.com/talmolab/stac-mjx)  

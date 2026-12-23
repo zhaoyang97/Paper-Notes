@@ -13,8 +13,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Ensemble for Sequential Decision-Making
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/](https://papernotes.org/ICLR2026/reinforcement_learning/bayesian_ensemble_for_sequential_decision-making/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=s2hxd8JghB](https://openreview.net/forum?id=s2hxd8JghB)  
 **代码**: 未公开  

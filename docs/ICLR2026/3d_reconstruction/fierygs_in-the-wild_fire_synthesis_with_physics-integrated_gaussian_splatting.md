@@ -13,8 +13,12 @@ tags:
   - "体渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FieryGS: In-the-Wild Fire Synthesis with Physics-Integrated Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/fierygs_in-the-wild_fire_synthesis_with_physics-integrated_gaussian_splatting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ziKFH7whvy](https://openreview.net/forum?id=ziKFH7whvy)  
 **论文**: [Project Page](https://pku-vcl-geometry.github.io/FieryGS/)  

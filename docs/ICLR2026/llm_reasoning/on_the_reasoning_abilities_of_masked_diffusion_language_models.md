@@ -13,8 +13,12 @@ tags:
   - "电路复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Reasoning Abilities of Masked Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BVnIsh4Nz1](https://openreview.net/forum?id=BVnIsh4Nz1)  
 **代码**: 待确认（纯理论论文，无代码）  

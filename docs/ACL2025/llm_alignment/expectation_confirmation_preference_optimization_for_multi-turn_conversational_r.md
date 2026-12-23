@@ -14,8 +14,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expectation Confirmation Preference Optimization for Multi-Turn Conversational Recommendation Agent
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/](https://papernotes.org/ACL2025/llm_alignment/expectation_confirmation_preference_optimization_for_multi-turn_conversational_r/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.14302](https://arxiv.org/abs/2506.14302)  
 **代码**: 无  

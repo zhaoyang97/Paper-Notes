@@ -13,8 +13,12 @@ tags:
   - "低秩模板"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sign Lock-In: Randomly Initialized Weight Signs Persist and Bottleneck Sub-Bit Model Compression
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/](https://papernotes.org/ICML2026/optimization/sign_lock-in_randomly_initialized_weight_signs_persist_and_bottleneck_sub-bit_mo/)  
 **会议**: ICML2026  
 **arXiv**: [2602.17063](https://arxiv.org/abs/2602.17063)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "概率匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fusion of Depth and Semantics for Probabilistic Floorplan Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/](https://papernotes.org/CVPR2026/localization_slam/fusion_of_depth_and_semantics_for_probabilistic_floorplan_localization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Fusion_of_Depth_and_Semantics_for_Probabilistic_Floorplan_Localization_CVPR_2026_paper.html)  
 **代码**: 未公开  

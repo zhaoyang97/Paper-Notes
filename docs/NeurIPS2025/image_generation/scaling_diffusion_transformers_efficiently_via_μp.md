@@ -13,8 +13,12 @@ tags:
   - "高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Diffusion Transformers Efficiently via μP
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/](https://papernotes.org/NeurIPS2025/image_generation/scaling_diffusion_transformers_efficiently_via_μp/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15270](https://arxiv.org/abs/2505.15270)  
 **代码**: [有](https://github.com/ML-GSAI/Scaling-Diffusion-Transformers-muP)  

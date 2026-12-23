@@ -13,8 +13,12 @@ tags:
   - "Privacy Budget Allocation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-GenG: Differentially Private Dataset Distillation Guided by DP-Generated Data
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/](https://papernotes.org/AAAI2026/model_compression/dp-geng_differentially_private_dataset_distillation_guided_by_dp-generated_data/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.09876](https://arxiv.org/abs/2511.09876)  
 **代码**: [shuoshiss/DP-GENG](https://github.com/shuoshiss/DP-GENG)  

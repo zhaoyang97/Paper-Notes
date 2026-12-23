@@ -13,8 +13,12 @@ tags:
   - "约束优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Network Slice Assignment via Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/](https://papernotes.org/NeurIPS2025/optimization/constrained_network_slice_assignment_via_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00040](https://arxiv.org/abs/2512.00040)  
 **代码**: 无  

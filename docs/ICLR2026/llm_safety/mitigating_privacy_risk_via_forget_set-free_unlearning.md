@@ -13,8 +13,12 @@ tags:
   - "RELOAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Privacy Risk via Forget Set-Free Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/](https://papernotes.org/ICLR2026/llm_safety/mitigating_privacy_risk_via_forget_set-free_unlearning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d3R0TF7w5f](https://openreview.net/forum?id=d3R0TF7w5f)  
 **代码**: 有（论文称项目页提供实现，缓存中未给出具体 URL）  

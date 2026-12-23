@@ -14,8 +14,12 @@ tags:
   - "拉格朗日松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Singleton-Optimized Conformal Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/](https://papernotes.org/ICLR2026/learning_theory/singleton-optimized_conformal_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mO3nEGibLA](https://openreview.net/forum?id=mO3nEGibLA)  
 **代码**: 有（论文 Reproducibility Statement 提供 GitHub 仓库）  

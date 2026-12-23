@@ -13,8 +13,12 @@ tags:
   - "神经天气模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability Calibration for Precipitation Nowcasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/](https://papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00594](https://arxiv.org/abs/2510.00594)  
 **代码**: 无  

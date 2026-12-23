@@ -13,8 +13,12 @@ tags:
   - "碰撞预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeDrive: Fine-Grained Safety Reasoning for End-to-End Driving in a Sparse World
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/](https://papernotes.org/CVPR2026/interpretability/safedrive_fine-grained_safety_reasoning_for_end-to-end_driving_in_a_sparse_world/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18887](https://arxiv.org/abs/2602.18887)  
 **代码**: 将公开  

@@ -12,8 +12,12 @@ tags:
   - "vision backbone"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAP: Unleashing Hybrid Mamba-Transformer Vision Backbone's Potential with Masked Autoregressive Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/](https://papernotes.org/CVPR2025/self_supervised/map_unleashing_hybrid_mamba-transformer_vision_backbones_potential_with_masked_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.00871](https://arxiv.org/abs/2410.00871)  
 **代码**: [yunzeliu/MAP](https://github.com/yunzeliu/MAP)  

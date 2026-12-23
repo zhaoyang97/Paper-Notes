@@ -14,8 +14,12 @@ tags:
   - "sociolinguistic equity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Caricatures: On the Representation of African American Language in Pretraining Corpora
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/](https://papernotes.org/ACL2025/llm_pretraining/data_caricatures_on_the_representation_of_african_american_language_in_pretraini/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10789](https://arxiv.org/abs/2503.10789)  
 **代码**: [NickDeas/DataCaricatures](https://github.com/NickDeas/DataCaricatures)  

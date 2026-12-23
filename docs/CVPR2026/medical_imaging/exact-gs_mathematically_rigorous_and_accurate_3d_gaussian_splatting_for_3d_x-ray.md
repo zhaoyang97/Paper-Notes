@@ -13,8 +13,12 @@ tags:
   - "仿射近似误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact-GS: Mathematically Rigorous and Accurate 3D Gaussian Splatting for 3D X-ray Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/](https://papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Exact-GS_Mathematically_Rigorous_and_Accurate_3D_Gaussian_Splatting_for_3D_CVPR_2026_paper.html)  
 **代码**: https://github.com/brucee1323/Exact-GS  

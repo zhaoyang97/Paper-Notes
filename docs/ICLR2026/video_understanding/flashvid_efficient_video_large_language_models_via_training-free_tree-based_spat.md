@@ -13,8 +13,12 @@ tags:
   - "免训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/](https://papernotes.org/ICLR2026/video_understanding/flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.08024](https://arxiv.org/abs/2602.08024)  
 **代码**: [https://github.com/Fanziyang-v/FlashVID](https://github.com/Fanziyang-v/FlashVID)  

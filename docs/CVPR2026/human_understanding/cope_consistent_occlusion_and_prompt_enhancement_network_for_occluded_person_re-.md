@@ -13,8 +13,12 @@ tags:
   - "检索重排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPE: Consistent Occlusion and Prompt Enhancement Network for Occluded Person Re-identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/](https://papernotes.org/CVPR2026/human_understanding/cope_consistent_occlusion_and_prompt_enhancement_network_for_occluded_person_re-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_COPE_Consistent_Occlusion_and_Prompt_Enhancement_Network_for_Occluded_Person_CVPR_2026_paper.html)  
 **代码**: https://github.com/Cecoming/COPE  

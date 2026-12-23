@@ -12,8 +12,12 @@ tags:
   - "跨模态评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iWorld-Bench: A Benchmark for Interactive World Models with a Unified Action Generation Framework
 
+**网页版**: [https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/](https://papernotes.org/ICML2026/others/iworld-bench_a_benchmark_for_interactive_world_models_with_a_unified_action_gene/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03941](https://arxiv.org/abs/2605.03941)  
 **代码**: iWorld-Bench.com（项目主页）  

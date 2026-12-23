@@ -15,8 +15,12 @@ tags:
   - "RoPE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/](https://papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13663](https://arxiv.org/abs/2412.13663)  
 **代码**: [AnswerDotAI/ModernBERT](https://github.com/AnswerDotAI/ModernBERT)  

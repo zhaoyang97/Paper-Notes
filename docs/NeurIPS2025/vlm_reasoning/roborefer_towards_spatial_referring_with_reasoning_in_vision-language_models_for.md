@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/](https://papernotes.org/NeurIPS2025/vlm_reasoning/roborefer_towards_spatial_referring_with_reasoning_in_vision-language_models_for/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04308](https://arxiv.org/abs/2506.04308)  
 **代码**: [zhoues.github.io/RoboRefer](https://zhoues.github.io/RoboRefer)  

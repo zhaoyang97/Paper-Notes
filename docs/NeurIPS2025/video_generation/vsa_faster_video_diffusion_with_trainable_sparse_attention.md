@@ -13,8 +13,12 @@ tags:
   - "硬件对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSA: Faster Video Diffusion with Trainable Sparse Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/](https://papernotes.org/NeurIPS2025/video_generation/vsa_faster_video_diffusion_with_trainable_sparse_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13389](https://arxiv.org/abs/2505.13389)  
 **代码**: [https://github.com/hao-ai-lab/FastVideo](https://github.com/hao-ai-lab/FastVideo)  

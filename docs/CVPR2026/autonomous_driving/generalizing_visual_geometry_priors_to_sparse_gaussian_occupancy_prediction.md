@@ -13,8 +13,12 @@ tags:
   - "流式更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Visual Geometry Priors to Sparse Gaussian Occupancy Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/](https://papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21552](https://arxiv.org/abs/2602.21552)  
 **代码**: [https://github.com/JuIvyy/GPOcc](https://github.com/JuIvyy/GPOcc)  

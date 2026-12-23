@@ -13,8 +13,12 @@ tags:
   - "robotic manipulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogVLA: Cognition-Aligned Vision-Language-Action Model via Instruction-Driven Routing & Sparsification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/](https://papernotes.org/NeurIPS2025/robotics/cogvla_cognition-aligned_vision-language-action_model_via_instruction-driven_rou/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.21046](https://arxiv.org/abs/2508.21046)  
 **代码**: [https://jiutian-vl.github.io/CogVLA-page](https://jiutian-vl.github.io/CogVLA-page)  

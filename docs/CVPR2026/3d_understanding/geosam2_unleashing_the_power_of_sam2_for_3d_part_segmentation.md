@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSAM2: Unleashing the Power of SAM2 for 3D Part Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/](https://papernotes.org/CVPR2026/3d_understanding/geosam2_unleashing_the_power_of_sam2_for_3d_part_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_GeoSAM2_Unleashing_the_Power_of_SAM2_for_3D_Part_Segmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  

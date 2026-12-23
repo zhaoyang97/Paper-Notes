@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEATrack: Simple, Efficient, and Adaptive Multimodal Tracker
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/](https://papernotes.org/CVPR2026/multimodal_vlm/seatrack_multimodal_tracker/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2604.12502](https://arxiv.org/abs/2604.12502)  
 **代码**: 有  

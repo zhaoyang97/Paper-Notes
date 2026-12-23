@@ -13,8 +13,12 @@ tags:
   - "LLaMA 预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Efficient Optimizer Design for LLM via Structured Fisher Approximation with a Low-Rank Extension
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/](https://papernotes.org/ICLR2026/optimization/towards_efficient_optimizer_design_for_llm_via_structured_fisher_approximation_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KUFZXdem5R](https://openreview.net/forum?id=KUFZXdem5R)  
 **代码**: 无  

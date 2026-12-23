@@ -13,8 +13,12 @@ tags:
   - "解剖引导初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Render-FM: Feedforward Model for Real-time Photorealistic Volumetric Rendering
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/](https://papernotes.org/ECCV2026/medical_imaging/render-fm_feedforward_model_for_real-time_photorealistic_volumetric_rendering/)  
 **会议**: ECCV 2026  
 **arXiv**: [2505.17338](https://arxiv.org/abs/2505.17338)  
 **代码**: 无  

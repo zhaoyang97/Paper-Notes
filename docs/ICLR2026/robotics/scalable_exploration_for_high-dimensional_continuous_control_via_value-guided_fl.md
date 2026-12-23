@@ -13,8 +13,12 @@ tags:
   - "actor-critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Exploration for High-Dimensional Continuous Control via Value-Guided Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/](https://papernotes.org/ICLR2026/robotics/scalable_exploration_for_high-dimensional_continuous_control_via_value-guided_fl/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19707](https://arxiv.org/abs/2601.19707)  
 **领域**: 强化学习/高维控制  

@@ -13,8 +13,12 @@ tags:
   - "有效Pareto前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling for Multi-Objective Linear Contextual Bandit
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_for_multi-objective_linear_contextual_bandit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00930](https://arxiv.org/abs/2512.00930)  
 **代码**: 无  

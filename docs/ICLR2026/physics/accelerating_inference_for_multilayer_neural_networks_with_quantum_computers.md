@@ -13,8 +13,12 @@ tags:
   - "复杂度证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Inference for Multilayer Neural Networks with Quantum Computers
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/](https://papernotes.org/ICLR2026/physics/accelerating_inference_for_multilayer_neural_networks_with_quantum_computers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QcRto0GjxC](https://openreview.net/forum?id=QcRto0GjxC)  
 **代码**: 待确认  

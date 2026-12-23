@@ -13,8 +13,12 @@ tags:
   - "Reason-3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Scene with Large Reasoning Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/](https://papernotes.org/AAAI2026/llm_reasoning/text-to-scene_with_large_reasoning_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.26091](https://arxiv.org/abs/2509.26091)  
 **代码**: 无  

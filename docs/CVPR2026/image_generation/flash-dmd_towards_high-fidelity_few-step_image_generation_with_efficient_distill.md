@@ -13,8 +13,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-DMD: Towards High-Fidelity Few-Step Image Generation with Efficient Distillation and Joint Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/](https://papernotes.org/CVPR2026/image_generation/flash-dmd_towards_high-fidelity_few-step_image_generation_with_efficient_distill/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Flash-DMD_Towards_High-Fidelity_Few-Step_Image_Generation_with_Efficient_Distillation_and_CVPR_2026_paper.html)  
 **代码**: 无（原文称"Codes are coming soon"）  

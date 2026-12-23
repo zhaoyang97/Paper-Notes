@@ -13,8 +13,12 @@ tags:
   - "防御评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARASITE: Conditional System Prompt Poisoning to Hijack LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/](https://papernotes.org/ACL2026/llm_safety/parasite_conditional_system_prompt_poisoning_to_hijack_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2505.16888](https://arxiv.org/abs/2505.16888)  
 **代码**: https://github.com/vietph34/PARASITE  

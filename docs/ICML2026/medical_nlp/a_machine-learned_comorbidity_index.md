@@ -13,8 +13,12 @@ tags:
   - "患者分层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Machine-Learned Comorbidity Index
 
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/](https://papernotes.org/ICML2026/medical_nlp/a_machine-learned_comorbidity_index/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17450](https://arxiv.org/abs/2606.17450)  
 **代码**: 未公开  

@@ -12,8 +12,12 @@ tags:
   - "NP完全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Hard is it to Explain Preferences Using Few Boolean Attributes?
 
+**网页版**: [https://papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/](https://papernotes.org/AAAI2026/others/how_hard_is_it_to_explain_preferences_using_few_boolean_attributes/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13445](https://arxiv.org/abs/2511.13445)  
 **代码**: 无  

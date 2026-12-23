@@ -13,8 +13,12 @@ tags:
   - "人物交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterDyn: Controllable Interactive Dynamics with Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/](https://papernotes.org/CVPR2025/video_generation/interdyn_controllable_interactive_dynamics_with_video_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11785](https://arxiv.org/abs/2412.11785)  
 **代码**: [https://interdyn.is.tue.mpg.de/](https://interdyn.is.tue.mpg.de/)  

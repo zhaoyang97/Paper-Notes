@@ -13,8 +13,12 @@ tags:
   - "人体运动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseShield: Neural Collision Fields for Human Self-Collision Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/](https://papernotes.org/ECCV2026/human_understanding/poseshield_neural_collision_fields_for_human_self-collision_resolution/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29686](https://arxiv.org/abs/2606.29686)  
 **代码**: 无  

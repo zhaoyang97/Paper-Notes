@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonic: Shifting Focus to Global Audio Perception in Portrait Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/](https://papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16331](https://arxiv.org/abs/2411.16331)  
 **代码**: [项目主页](https://jixiaozhong.github.io/Sonic/)  

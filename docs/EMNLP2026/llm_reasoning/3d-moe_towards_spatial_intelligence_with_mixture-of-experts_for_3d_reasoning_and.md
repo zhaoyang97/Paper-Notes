@@ -13,8 +13,12 @@ tags:
   - "整流流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-MoE: Towards Spatial Intelligence with Mixture-of-Experts for 3D Reasoning and Action Generation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/](https://papernotes.org/EMNLP2026/llm_reasoning/3d-moe_towards_spatial_intelligence_with_mixture-of-experts_for_3d_reasoning_and/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1301/)  
 **代码**: [https://github.com/yueen-ma/3D-MoE](https://github.com/yueen-ma/3D-MoE)  

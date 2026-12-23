@@ -13,8 +13,12 @@ tags:
   - "Flow-GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditScore: Unlocking Online RL for Image Editing via High-Fidelity Reward Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/](https://papernotes.org/ICLR2026/image_generation/editscore_unlocking_online_rl_for_image_editing_via_high-fidelity_reward_modelin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23909](https://arxiv.org/abs/2509.23909)  
 **代码**: [GitHub](https://github.com/VectorSpaceLab/EditScore)  

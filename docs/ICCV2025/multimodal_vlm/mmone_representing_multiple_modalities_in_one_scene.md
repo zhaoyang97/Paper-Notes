@@ -13,8 +13,12 @@ tags:
   - "热成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMOne: Representing Multiple Modalities in One Scene
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/](https://papernotes.org/ICCV2025/multimodal_vlm/mmone_representing_multiple_modalities_in_one_scene/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.11129](https://arxiv.org/abs/2507.11129)  
 **代码**: [MMOne](https://github.com/Neal2020GitHub/MMOne)  

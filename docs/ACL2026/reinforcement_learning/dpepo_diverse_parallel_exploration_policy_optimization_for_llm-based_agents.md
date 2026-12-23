@@ -13,8 +13,12 @@ tags:
   - "ScienceWorld"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPEPO: Diverse Parallel Exploration Policy Optimization for LLM-based Agents
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/](https://papernotes.org/ACL2026/reinforcement_learning/dpepo_diverse_parallel_exploration_policy_optimization_for_llm-based_agents/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24320](https://arxiv.org/abs/2604.24320)  
 **代码**: https://github.com/LePanda026/Code-for-DPEPO  

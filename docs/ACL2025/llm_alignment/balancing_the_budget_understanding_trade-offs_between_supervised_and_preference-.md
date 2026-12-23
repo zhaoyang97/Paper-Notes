@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing the Budget: Understanding Trade-offs Between Supervised and Preference-Based Finetuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/](https://papernotes.org/ACL2025/llm_alignment/balancing_the_budget_understanding_trade-offs_between_supervised_and_preference-/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11284](https://arxiv.org/abs/2502.11284)  
 **代码**: 无  

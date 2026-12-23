@@ -14,8 +14,12 @@ tags:
   - "LLM Evaluation Security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Your Model Ranking on Chatbot Arena by Vote Rigging
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/](https://papernotes.org/ICML2025/llm_safety/improving_your_model_ranking_on_chatbot_arena_by_vote_rigging/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.17858](https://arxiv.org/abs/2501.17858)  
 **领域**: ai_safety（LLM 评估安全 / 排行榜操纵）  

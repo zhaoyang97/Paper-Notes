@@ -13,8 +13,12 @@ tags:
   - "交通流建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # (U)NFV: (Un)supervised Neural Finite Volume Methods for Solving Hyperbolic PDEs
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/](https://papernotes.org/ICLR2026/physics/unfv_unsupervised_neural_finite_volume_methods_for_solving_hyperbolic_pdes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AhtDnPyfOE](https://openreview.net/forum?id=AhtDnPyfOE)  
 **代码**: https://nathanlichtle.com/research/nfv  

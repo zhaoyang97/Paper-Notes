@@ -13,8 +13,12 @@ tags:
   - "解码加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDecode: Accelerating LLM Decoding with Adaptive Layer Parallelism
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/](https://papernotes.org/ICML2025/llm_reasoning/adadecode_accelerating_llm_decoding_with_adaptive_layer_parallelism/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.03700](https://arxiv.org/abs/2506.03700)  
 **代码**: [https://github.com/weizhepei/AdaDecode](https://github.com/weizhepei/AdaDecode)  

@@ -13,8 +13,12 @@ tags:
   - "数据不平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MExD: An Expert-Infused Diffusion Model for Whole-Slide Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/](https://papernotes.org/CVPR2025/image_generation/mexd_an_expert-infused_diffusion_model_for_whole-slide_image_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12401](https://arxiv.org/abs/2503.12401)  
 **代码**: [https://github.com/JWZhao-uestc/MExD](https://github.com/JWZhao-uestc/MExD)  

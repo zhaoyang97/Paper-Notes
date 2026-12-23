@@ -13,8 +13,12 @@ tags:
   - "对抗检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting the Performance of Black-Box LLMs through Follow-Up Queries
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/](https://papernotes.org/NeurIPS2025/llm_evaluation/predicting_the_performance_of_black-box_llms_through_follow-up_queries/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.01558](https://arxiv.org/abs/2501.01558)  
 **代码**: 无  

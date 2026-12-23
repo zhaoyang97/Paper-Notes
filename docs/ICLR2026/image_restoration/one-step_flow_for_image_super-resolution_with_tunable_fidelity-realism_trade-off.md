@@ -13,8 +13,12 @@ tags:
   - "噪声增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Flow for Image Super-Resolution with Tunable Fidelity-Realism Trade-offs
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/](https://papernotes.org/ICLR2026/image_restoration/one-step_flow_for_image_super-resolution_with_tunable_fidelity-realism_trade-off/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5iaeagjfjK](https://openreview.net/forum?id=5iaeagjfjK)  
 **代码**: [https://github.com/yuanzhi-zhu/OFTSR](https://github.com/yuanzhi-zhu/OFTSR)  

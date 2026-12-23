@@ -13,8 +13,12 @@ tags:
   - "激活对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the (In-)Security of the Shuffling Defense in the Transformer Secure Inference
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/](https://papernotes.org/ACL2026/llm_safety/on_the_in-security_of_the_shuffling_defense_in_the_transformer_secure_inference/)  
 **会议**: ACL2026  
 **arXiv**: [2605.04901](https://arxiv.org/abs/2605.04901)  
 **代码**: 无公开代码  

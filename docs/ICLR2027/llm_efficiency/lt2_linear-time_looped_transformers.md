@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LT2: Linear-Time Looped Transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/](https://papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20670](https://arxiv.org/abs/2605.20670)  
 **代码**: [https://github.com/chili-lab/LT2](https://github.com/chili-lab/LT2)  

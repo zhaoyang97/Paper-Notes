@@ -13,8 +13,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/](https://papernotes.org/AAAI2026/interpretability/adaptive_evidential_learning_for_temporal-semantic_robustnes/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00953v1](https://arxiv.org/abs/2512.00953v1)  
 **代码**: [https://github.com/KaijingOfficial/DEMR](https://github.com/KaijingOfficial/DEMR)  

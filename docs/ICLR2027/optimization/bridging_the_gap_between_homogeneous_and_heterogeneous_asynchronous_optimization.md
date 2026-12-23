@@ -13,8 +13,12 @@ tags:
   - "局部 PŁ 条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/](https://papernotes.org/ICLR2027/optimization/bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.17483](https://arxiv.org/abs/2609.17483)  
 **OpenReview**: [https://openreview.net/forum?id=XsOXBiKamY](https://openreview.net/forum?id=XsOXBiKamY)  

@@ -14,8 +14,12 @@ tags:
   - "分类学开集识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/](https://papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=F1uJKsaf0M](https://openreview.net/forum?id=F1uJKsaf0M)  
 **代码**: [https://mcislab-manifold-learning.github.io/HypModalAlign/](https://mcislab-manifold-learning.github.io/HypModalAlign/)  

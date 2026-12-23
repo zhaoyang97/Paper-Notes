@@ -13,8 +13,12 @@ tags:
   - "基础模型迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DTeethSAM: Taming SAM2 for 3D Teeth Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/](https://papernotes.org/AAAI2026/medical_imaging/3dteethsam_taming_sam2_for_3d_teeth_segmentation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11557](https://arxiv.org/abs/2512.11557)  
 **代码**: [https://github.com/Crisitofy/3DTeethSAM](https://github.com/Crisitofy/3DTeethSAM)  

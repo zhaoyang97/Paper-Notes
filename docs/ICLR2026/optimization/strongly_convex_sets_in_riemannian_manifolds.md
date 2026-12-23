@@ -13,8 +13,12 @@ tags:
   - "线性收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strongly Convex Sets in Riemannian Manifolds
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/](https://papernotes.org/ICLR2026/optimization/strongly_convex_sets_in_riemannian_manifolds/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4sDszSYKP6](https://openreview.net/forum?id=4sDszSYKP6)  
 **领域**: 优化理论 / 黎曼优化  

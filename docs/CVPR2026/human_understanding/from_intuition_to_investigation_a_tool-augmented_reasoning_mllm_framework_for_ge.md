@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Intuition to Investigation: A Tool-Augmented Reasoning MLLM Framework for Generalizable Face Anti-Spoofing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/](https://papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01038](https://arxiv.org/abs/2603.01038)  
 **代码**: 无  

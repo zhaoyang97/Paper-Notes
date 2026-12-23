@@ -13,8 +13,12 @@ tags:
   - "模态变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyMatch: Supercharging Universal Multi-Modal Image Matching with Large-Scale Single-View Images
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/](https://papernotes.org/ECCV2026/localization_slam/anymatch_supercharging_universal_multi-modal_image_matching_with_large-scale_sin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31077](https://arxiv.org/abs/2606.31077)  
 **代码**: 无  

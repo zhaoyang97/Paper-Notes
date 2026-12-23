@@ -14,8 +14,12 @@ tags:
   - "any-process 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Powerful Ways to Generate: Autoregression, Diffusion, and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/](https://papernotes.org/ICLR2026/learning_theory/on_powerful_ways_to_generate_autoregression_diffusion_and_beyond/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PKidr9Ruli](https://openreview.net/forum?id=PKidr9Ruli)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "缺失模式泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/](https://papernotes.org/ICLR2026/time_series/t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.21043](https://arxiv.org/abs/2602.21043)  
 **代码**: [GitHub](https://github.com/Oppenheimerdinger/T1)  

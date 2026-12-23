@@ -13,8 +13,12 @@ tags:
   - "相关系数优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REAL：把回归感知奖励塞进 RL，让 LLM-as-a-Judge 学会"差一分也是差"
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/](https://papernotes.org/ICML2026/llm_evaluation/real_regression-aware_reinforcement_learning_for_llm-as-a-judge/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.17145](https://arxiv.org/abs/2603.17145)  
 **代码**: https://github.com/YasminZhang/REAL (有)  

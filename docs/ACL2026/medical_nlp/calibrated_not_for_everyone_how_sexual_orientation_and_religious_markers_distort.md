@@ -13,8 +13,12 @@ tags:
   - "交叉身份"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated? Not for Everyone: How Sexual Orientation and Religious Markers Distort LLM Accuracy and Confidence in Medical QA
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/](https://papernotes.org/ACL2026/medical_nlp/calibrated_not_for_everyone_how_sexual_orientation_and_religious_markers_distort/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17316](https://arxiv.org/abs/2604.17316)  
 **代码**: 无  

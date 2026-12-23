@@ -13,8 +13,12 @@ tags:
   - "捷径问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Flow Encoders
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/](https://papernotes.org/ICML2026/self_supervised/zero-flow_encoders/)  
 **会议**: ICML2026  
 **arXiv**: [2602.00797](https://arxiv.org/abs/2602.00797)  
 **代码**: https://github.com/probabilityFLOW/zfe  

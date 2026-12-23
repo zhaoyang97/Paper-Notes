@@ -13,8 +13,12 @@ tags:
   - "optimization theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/](https://papernotes.org/ICLR2026/llm_efficiency/fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.14208](https://arxiv.org/abs/2602.14208)  
 **代码**: 无  

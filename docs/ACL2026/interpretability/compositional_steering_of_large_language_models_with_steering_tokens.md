@@ -13,8 +13,12 @@ tags:
   - "零样本组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Steering of Large Language Models with Steering Tokens
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/](https://papernotes.org/ACL2026/interpretability/compositional_steering_of_large_language_models_with_steering_tokens/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05062](https://arxiv.org/abs/2601.05062)  
 **代码**: 无  

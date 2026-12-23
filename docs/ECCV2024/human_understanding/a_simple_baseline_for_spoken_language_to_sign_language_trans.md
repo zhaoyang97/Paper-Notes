@@ -13,8 +13,12 @@ tags:
   - "co-articulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Baseline for Spoken Language to Sign Language Translation with 3D Avatars
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.04730](https://arxiv.org/abs/2401.04730)  
 **代码**: [https://github.com/FangyunWei/SLRT](https://github.com/FangyunWei/SLRT)  

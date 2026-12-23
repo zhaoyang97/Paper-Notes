@@ -14,8 +14,12 @@ tags:
   - "ℓ∞/ℓp 回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Linear Regression with Block Lewis Weights
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/](https://papernotes.org/ICLR2026/optimization/distributionally_robust_linear_regression_with_block_lewis_weights/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0r1KU3dlps](https://openreview.net/forum?id=0r1KU3dlps)  
 **代码**: 论文附带 Jupyter notebook（合成实验）  

@@ -12,8 +12,12 @@ tags:
   - "渐近最优性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAD Neural Networks: Divergent Gradient Flows and Asymptotic Optimality via o-minimal Structures
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/](https://papernotes.org/NeurIPS2025/others/sad_neural_networks_divergent_gradient_flows_and_asymptotic_optimality_via_o-min/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09572](https://arxiv.org/abs/2505.09572)  
 **代码**: [GitHub](https://github.com/deeplearningmethods/sad)  

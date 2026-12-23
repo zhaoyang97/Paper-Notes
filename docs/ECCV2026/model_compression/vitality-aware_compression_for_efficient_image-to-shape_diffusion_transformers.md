@@ -13,8 +13,12 @@ tags:
   - "层重要性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vitality-Aware Compression for Efficient Image-to-Shape Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/](https://papernotes.org/ECCV2026/model_compression/vitality-aware_compression_for_efficient_image-to-shape_diffusion_transformers/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00382](https://arxiv.org/abs/2607.00382)  
 **代码**: 无  

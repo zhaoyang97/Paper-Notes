@@ -13,8 +13,12 @@ tags:
   - "Hardware-Aware"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2DMamba: Efficient State Space Model for Image Representation with Applications on Giga-Pixel Whole Slide Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/](https://papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00678](https://arxiv.org/abs/2412.00678)  
 **代码**: [https://github.com/AtlasAnalyticsLab/2DMamba](https://github.com/AtlasAnalyticsLab/2DMamba)  

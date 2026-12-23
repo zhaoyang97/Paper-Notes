@@ -13,8 +13,12 @@ tags:
   - "混合整数规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving the 2-norm k-hyperplane clustering problem via multi-norm formulations
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/](https://papernotes.org/ICLR2026/optimization/solving_the_2-norm_k-hyperplane_clustering_problem_via_multi-norm_formulations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VJAqqtVXfD](https://openreview.net/forum?id=VJAqqtVXfD)  
 **代码**: https://github.com/stefanoconiglio/khc-multinorm  

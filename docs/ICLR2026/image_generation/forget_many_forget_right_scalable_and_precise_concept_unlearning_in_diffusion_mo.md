@@ -13,8 +13,12 @@ tags:
   - "mutual information"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forget Many, Forget Right: Scalable and Precise Concept Unlearning in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/](https://papernotes.org/ICLR2026/image_generation/forget_many_forget_right_scalable_and_precise_concept_unlearning_in_diffusion_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zt7IPzsXrT](https://openreview.net/forum?id=zt7IPzsXrT)  
 **代码**: [https://github.com/kaiyuan02415/scapre](https://github.com/kaiyuan02415/scapre)  

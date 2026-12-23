@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-CECE: Visual Counterfactual Explanations via Conceptual Edits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/](https://papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16567](https://arxiv.org/abs/2509.16567)  
 **代码**: [项目页面](https://nickspanos55.github.io/vcece)  

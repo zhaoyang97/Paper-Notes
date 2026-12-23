@@ -13,8 +13,12 @@ tags:
   - "跳连融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CROWn: 抗混叠下采样与相位校准融合的统一 3D 医学分割框架
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/](https://papernotes.org/CVPR2026/medical_imaging/crown_a_unified_framework_for_anti-aliased_downsampling_and_phase-calibrated_fus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CROWn_A_Unified_Framework_for_Anti-Aliased_Downsampling_and_Phase-Calibrated_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/IMOP-lab/CROWn  

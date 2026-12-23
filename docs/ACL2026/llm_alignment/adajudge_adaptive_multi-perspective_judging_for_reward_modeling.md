@@ -13,8 +13,12 @@ tags:
   - "偏好学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaJudge: Adaptive Multi-Perspective Judging for Reward Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/](https://papernotes.org/ACL2026/llm_alignment/adajudge_adaptive_multi-perspective_judging_for_reward_modeling/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.08097](https://arxiv.org/abs/2601.08097)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "机器人运动规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Solving the Traveling Salesman Problem on Graphs of Convex Sets
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/](https://papernotes.org/AAAI2026/optimization/ghost_solving_the_traveling_salesman_problem_on_graphs_of_convex_sets/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06471](https://arxiv.org/abs/2511.06471)  
 **代码**: [https://github.com/reso1/ghost](https://github.com/reso1/ghost)  

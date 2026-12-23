@@ -13,8 +13,12 @@ tags:
   - "可解释建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence-Guided Symbolic Regression: Scientific Discovery via LLM-Driven Equation Search with Granular Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/](https://papernotes.org/ICML2026/computational_biology/influence-guided_symbolic_regression_scientific_discovery_via_llm-driven_equatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29184](https://arxiv.org/abs/2605.29184)  
 **代码**: https://github.com/DrShushen/IGSR (有)  

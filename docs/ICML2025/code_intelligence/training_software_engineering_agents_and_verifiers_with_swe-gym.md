@@ -13,8 +13,12 @@ tags:
   - "推理时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Software Engineering Agents and Verifiers with SWE-Gym
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/](https://papernotes.org/ICML2025/code_intelligence/training_software_engineering_agents_and_verifiers_with_swe-gym/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.21139](https://arxiv.org/abs/2412.21139)  
 **代码**: 有（公开发布 SWE-Gym 环境、模型和轨迹数据）  

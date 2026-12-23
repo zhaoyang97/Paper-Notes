@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrowseNet: Graph-Based Associative Memory for Contextual Information Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/browsenet_graph-based_associative_memory_for_contextual_information_retrieval/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2q5CugVPoK](https://openreview.net/forum?id=2q5CugVPoK)  
 **代码**: https://github.com/bisect-group/BrowseNet  

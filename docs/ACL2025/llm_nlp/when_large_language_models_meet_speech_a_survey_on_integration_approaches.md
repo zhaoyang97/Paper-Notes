@@ -14,8 +14,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Large Language Models Meet Speech: A Survey on Integration Approaches
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/](https://papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19548](https://arxiv.org/abs/2502.19548)  
 **代码**: 无（综述论文）  

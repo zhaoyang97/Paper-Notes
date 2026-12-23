@@ -12,8 +12,12 @@ tags:
   - "视觉 steering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse CLIP: Co-optimizing Interpretability and Performance in Contrastive Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/](https://papernotes.org/ICLR2026/interpretability/sparse_clip_co-optimizing_interpretability_and_performance_in_contrastive_learni/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DjefrO8TJr](https://openreview.net/forum?id=DjefrO8TJr)  
 **代码**: 无  

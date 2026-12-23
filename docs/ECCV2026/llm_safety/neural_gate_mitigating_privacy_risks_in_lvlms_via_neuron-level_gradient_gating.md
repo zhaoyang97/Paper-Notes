@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Gate: Mitigating Privacy Risks in LVLMs via Neuron-Level Gradient Gating
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/](https://papernotes.org/ECCV2026/llm_safety/neural_gate_mitigating_privacy_risks_in_lvlms_via_neuron-level_gradient_gating/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.12598](https://arxiv.org/abs/2603.12598)  
 **代码**: [https://github.com/Xiangkui-Cao/Neural-Gate](https://github.com/Xiangkui-Cao/Neural-Gate)  

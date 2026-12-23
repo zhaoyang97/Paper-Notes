@@ -13,8 +13,12 @@ tags:
   - "大规模数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Thousands of Human Annotators for Generalizable Text-to-Image Person Re-identification
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/](https://papernotes.org/CVPR2025/image_generation/modeling_thousands_of_human_annotators_for_generalizable_text-to-image_person_re/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09962](https://arxiv.org/abs/2503.09962)  
 **代码**: [https://github.com/sssaury/HAM](https://github.com/sssaury/HAM)  

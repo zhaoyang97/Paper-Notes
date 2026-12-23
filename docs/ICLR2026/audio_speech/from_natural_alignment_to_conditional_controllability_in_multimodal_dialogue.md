@@ -13,8 +13,12 @@ tags:
   - "MM-DIA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Natural Alignment to Conditional Controllability in Multimodal Dialogue
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/](https://papernotes.org/ICLR2026/audio_speech/from_natural_alignment_to_conditional_controllability_in_multimodal_dialogue/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fBagP6w6yE](https://openreview.net/forum?id=fBagP6w6yE)  
 **代码**: [https://github.com/jessyjinzy/MM-Dia](https://github.com/jessyjinzy/MM-Dia)  

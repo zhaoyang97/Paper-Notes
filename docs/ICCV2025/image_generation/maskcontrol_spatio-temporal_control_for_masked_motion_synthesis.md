@@ -13,8 +13,12 @@ tags:
   - "零样本目标控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskControl: Spatio-Temporal Control for Masked Motion Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/](https://papernotes.org/ICCV2025/image_generation/maskcontrol_spatio-temporal_control_for_masked_motion_synthesis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.10780](https://arxiv.org/abs/2410.10780)  
 **代码**: [项目主页](https://www.ekkasit.com/ControlMM-page/)  

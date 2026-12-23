@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeVLM: Active Vision via Internal Attention Control for Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/](https://papernotes.org/ICLR2027/vlm_reasoning/gazevlm_active_vision_via_internal_attention_control_for_multimodal_reasoning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.07817](https://arxiv.org/abs/2605.07817)  
 **OpenReview**: [https://openreview.net/forum?id=Mmqyvcl3j5](https://openreview.net/forum?id=Mmqyvcl3j5)  

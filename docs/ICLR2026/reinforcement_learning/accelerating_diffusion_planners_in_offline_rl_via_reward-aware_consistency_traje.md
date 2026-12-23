@@ -13,8 +13,12 @@ tags:
   - "单步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Diffusion Planners in Offline RL via Reward-Aware Consistency Trajectory Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/](https://papernotes.org/ICLR2026/reinforcement_learning/accelerating_diffusion_planners_in_offline_rl_via_reward-aware_consistency_traje/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hRuTBS07C7](https://openreview.net/forum?id=hRuTBS07C7)  
 **代码**: 待确认（论文承诺录用后开源）  

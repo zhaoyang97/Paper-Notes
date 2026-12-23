@@ -13,8 +13,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTrace: Reinforcement Learning-Guided Reconstruction Attacks on Machine Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/](https://papernotes.org/ICLR2026/llm_safety/retrace_reinforcement_learning-guided_reconstruction_attacks_on_machine_unlearni/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKi4Jeqqrb](https://openreview.net/forum?id=wKi4Jeqqrb)  
 **代码**: 待确认  

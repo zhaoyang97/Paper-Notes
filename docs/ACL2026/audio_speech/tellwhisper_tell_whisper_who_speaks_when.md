@@ -13,8 +13,12 @@ tags:
   - "Whisper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TellWhisper: Tell Whisper Who Speaks When
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/](https://papernotes.org/ACL2026/audio_speech/tellwhisper_tell_whisper_who_speaks_when/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03712](https://arxiv.org/abs/2601.03712)  
 **代码**: [项目主页](https://walker-hyf.github.io/TellWhisper)  

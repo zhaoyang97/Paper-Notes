@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPM: Class-Conditional Prompting Machine for Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05358](https://arxiv.org/abs/2407.05358)  
 **代码**: 无  

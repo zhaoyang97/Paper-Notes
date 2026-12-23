@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obscure but Effective: Classical Chinese Jailbreak Prompt Optimization via Bio-Inspired Search
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/](https://papernotes.org/ICLR2026/llm_alignment/obscure_but_effective_classical_chinese_jailbreak_prompt_optimization_via_bio-in/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22983](https://arxiv.org/abs/2602.22983)  
 **代码**: 无  

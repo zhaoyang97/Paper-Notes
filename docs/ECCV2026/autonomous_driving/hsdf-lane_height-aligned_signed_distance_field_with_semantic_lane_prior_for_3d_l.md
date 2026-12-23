@@ -13,8 +13,12 @@ tags:
   - "语义位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSDF-Lane: Height-Aligned Signed Distance Field with Semantic Lane Prior for 3D Lane Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/](https://papernotes.org/ECCV2026/autonomous_driving/hsdf-lane_height-aligned_signed_distance_field_with_semantic_lane_prior_for_3d_l/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31172](https://arxiv.org/abs/2606.31172)  
 **代码**: [https://github.com/JiyongBoo/HSDF-Lane](https://github.com/JiyongBoo/HSDF-Lane)  

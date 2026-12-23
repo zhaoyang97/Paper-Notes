@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/dataset_ownership_verification_for_pre-trained_masked_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Ownership Verification for Pre-trained Masked Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/dataset_ownership_verification_for_pre-trained_masked_models/](https://papernotes.org/ICCV2025/llm_pretraining/dataset_ownership_verification_for_pre-trained_masked_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12022](https://arxiv.org/abs/2507.12022)  
 **代码**: [github.com/xieyc99/DOV4MM](https://github.com/xieyc99/DOV4MM)  

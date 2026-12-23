@@ -13,8 +13,12 @@ tags:
   - "文本驱动动作控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/customx_unified_character_action_and_scene_customization_in_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CustomX: Unified Character, Action, and Scene Customization in Video World Models
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/customx_unified_character_action_and_scene_customization_in_video_world_models/](https://papernotes.org/ECCV2026/video_generation/customx_unified_character_action_and_scene_customization_in_video_world_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.17796](https://arxiv.org/abs/2512.17796)  
 **代码**: 待确认  

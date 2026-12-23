@@ -13,8 +13,12 @@ tags:
   - "神经形态计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Spatiotemporal Representations in Spiking Neural Networks via Parametric Invertible Transformation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/](https://papernotes.org/ICLR2026/image_restoration/advancing_spatiotemporal_representations_in_spiking_neural_networks_via_parametr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JwNXQzxll](https://openreview.net/forum?id=3JwNXQzxll)  
 **代码**: https://github.com/YinsongYan/ICLR26  

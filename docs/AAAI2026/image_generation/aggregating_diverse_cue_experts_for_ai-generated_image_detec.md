@@ -13,8 +13,12 @@ tags:
   - "CLIP微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aggregating Diverse Cue Experts for AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/](https://papernotes.org/AAAI2026/image_generation/aggregating_diverse_cue_experts_for_ai-generated_image_detec/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08790v1](https://arxiv.org/abs/2601.08790v1)  
 **代码**: 无  

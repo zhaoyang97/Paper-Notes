@@ -14,8 +14,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching LLMs to Abstain via Fine-Grained Semantic Confidence Reward
 
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/](https://papernotes.org/EMNLP2026/hallucination/teaching_llms_to_abstain_via_fine_grained_semantic_confidence_reward/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.243/)  
 **代码**: [https://github.com/Notbesidemoon/FiSCoRe](https://github.com/Notbesidemoon/FiSCoRe)  

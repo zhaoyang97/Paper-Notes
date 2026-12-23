@@ -13,8 +13,12 @@ tags:
   - "贝叶斯估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/](https://papernotes.org/ICML2026/autonomous_driving/mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11183](https://arxiv.org/abs/2602.11183)  
 **代码**: https://github.com/yinntag/Neuro-Kalman (有)  

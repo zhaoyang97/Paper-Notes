@@ -13,8 +13,12 @@ tags:
   - "异常值正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Miscalibration in Prompt Tuning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/](https://papernotes.org/ICML2025/multimodal_vlm/understanding_and_mitigating_miscalibration_in_prompt_tuning_for_vision-language/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.02681](https://arxiv.org/abs/2410.02681)  
 **代码**: [ml-stat-Sustech/Outlier-Calibration](https://github.com/ml-stat-Sustech/Outlier-Calibration)  

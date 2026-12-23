@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-guided Cross-composition Feature Disentanglement for Compositional Zero-shot Learning
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/](https://papernotes.org/ACL2025/model_compression/graph-guided_cross-composition_feature_disentanglement_for_compositional_zero-sh/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.09786](https://arxiv.org/abs/2408.09786)  
 **代码**: [有](https://github.com/zhurunkai/DCDA)  

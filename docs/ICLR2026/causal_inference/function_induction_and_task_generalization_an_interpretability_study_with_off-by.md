@@ -14,8 +14,12 @@ tags:
   - "path patching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/](https://papernotes.org/ICLR2026/causal_inference/function_induction_and_task_generalization_an_interpretability_study_with_off-by/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.09875](https://arxiv.org/abs/2507.09875)  
 **代码**: [INK-USC/function-induction](https://github.com/INK-USC/function-induction)  

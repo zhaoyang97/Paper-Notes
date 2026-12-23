@@ -13,8 +13,12 @@ tags:
   - "指令遵循"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style Amnesia: Investigating Speaking Style Degradation and Mitigation in Multi-Turn Spoken Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/](https://papernotes.org/ACL2026/audio_speech/style_amnesia_investigating_speaking_style_degradation_and_mitigation_in_multi-t/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.23578](https://arxiv.org/abs/2512.23578)  
 **代码**: [GitHub](https://github.com/YuXiangLin1234/SLM-Style-Amnesia)  

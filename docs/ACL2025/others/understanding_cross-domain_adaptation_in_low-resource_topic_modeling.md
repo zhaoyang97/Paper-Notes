@@ -12,8 +12,12 @@ tags:
   - "泛化上界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/](https://papernotes.org/ACL2025/others/understanding_cross-domain_adaptation_in_low-resource_topic_modeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07453](https://arxiv.org/abs/2506.07453)  
 **代码**: 无  

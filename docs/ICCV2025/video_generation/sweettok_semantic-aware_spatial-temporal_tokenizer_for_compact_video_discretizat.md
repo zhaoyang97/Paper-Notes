@@ -12,8 +12,12 @@ tags:
   - "语言码本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SweetTok: Semantic-Aware Spatial-Temporal Tokenizer for Compact Video Discretization
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/](https://papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10443](https://arxiv.org/abs/2412.10443)  
 **代码**: 无  

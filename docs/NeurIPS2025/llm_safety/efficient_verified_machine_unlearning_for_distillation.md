@@ -13,8 +13,12 @@ tags:
   - "ensemble learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Verified Machine Unlearning for Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/](https://papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.22539](https://arxiv.org/abs/2503.22539)  
 **代码**: 无  

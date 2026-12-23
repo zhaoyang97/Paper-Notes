@@ -13,8 +13,12 @@ tags:
   - "多实体增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Resolving Pitfalls of Knowledge-Based VQA Benchmarks: Auditing, Repairing, and Augmenting
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/](https://papernotes.org/ECCV2026/multimodal_vlm/identifying_and_resolving_pitfalls_of_knowledge-based_vqa_benchmarks_auditing_re/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00159](https://arxiv.org/abs/2607.00159)  
 **代码**: [GitHub](https://github.com/VAN-QIAN/ECCV26-ARA)  

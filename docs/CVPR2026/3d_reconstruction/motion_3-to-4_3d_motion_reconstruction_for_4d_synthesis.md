@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion 3-to-4: 3D Motion Reconstruction for 4D Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/motion_3-to-4_3d_motion_reconstruction_for_4d_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Motion_3-to-4_3D_Motion_Reconstruction_for_4D_Synthesis_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

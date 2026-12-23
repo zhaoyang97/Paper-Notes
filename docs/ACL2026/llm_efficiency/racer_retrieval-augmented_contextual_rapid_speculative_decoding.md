@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/racer_retrieval-augmented_contextual_rapid_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RACER: Retrieval-Augmented Contextual Rapid Speculative Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/racer_retrieval-augmented_contextual_rapid_speculative_decoding/](https://papernotes.org/ACL2026/llm_efficiency/racer_retrieval-augmented_contextual_rapid_speculative_decoding/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14885](https://arxiv.org/abs/2604.14885)  
 **代码**: [https://github.com/hkr04/RACER](https://github.com/hkr04/RACER)  

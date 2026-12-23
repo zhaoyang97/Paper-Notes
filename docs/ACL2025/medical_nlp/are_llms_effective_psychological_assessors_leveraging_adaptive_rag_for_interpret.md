@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are LLMs Effective Psychological Assessors? Leveraging Adaptive RAG for Interpretable Mental Health Screening through Psychometric Practice
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/](https://papernotes.org/ACL2025/medical_nlp/are_llms_effective_psychological_assessors_leveraging_adaptive_rag_for_interpret/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.00982](https://arxiv.org/abs/2501.00982)  
 **代码**: [https://github.com/Fede-stack/Adaptive-RAG-for-Psychological-Assessment](https://github.com/Fede-stack/Adaptive-RAG-for-Psychological-Assessment)  

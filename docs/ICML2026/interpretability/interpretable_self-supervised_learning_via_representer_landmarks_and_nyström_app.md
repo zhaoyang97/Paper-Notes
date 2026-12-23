@@ -12,8 +12,12 @@ tags:
   - "Nyström 近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Self-Supervised Learning via Representer Landmarks and Nyström Approximation
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/](https://papernotes.org/ICML2026/interpretability/interpretable_self-supervised_learning_via_representer_landmarks_and_nyström_app/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.24467](https://arxiv.org/abs/2509.24467)  
 **代码**: 待确认  

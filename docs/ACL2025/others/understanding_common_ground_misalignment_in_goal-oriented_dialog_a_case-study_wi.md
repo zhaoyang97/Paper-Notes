@@ -12,8 +12,12 @@ tags:
   - "LLM对话理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/understanding_common_ground_misalignment_in_goal-oriented_dialog_a_case-study_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Common Ground Misalignment in Goal-Oriented Dialog: A Case-Study with Ubuntu Chat Logs
 
+**网页版**: [https://papernotes.org/ACL2025/others/understanding_common_ground_misalignment_in_goal-oriented_dialog_a_case-study_wi/](https://papernotes.org/ACL2025/others/understanding_common_ground_misalignment_in_goal-oriented_dialog_a_case-study_wi/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.12370](https://arxiv.org/abs/2503.12370)  
 **代码**: 有 ([https://github.com/styx97/cg-misalignment](https://github.com/styx97/cg-misalignment))  

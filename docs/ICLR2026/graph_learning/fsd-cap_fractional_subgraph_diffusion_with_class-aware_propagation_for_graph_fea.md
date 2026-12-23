@@ -14,8 +14,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSD-CAP: Fractional Subgraph Diffusion with Class-Aware Propagation for Graph Feature Imputation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/](https://papernotes.org/ICLR2026/graph_learning/fsd-cap_fractional_subgraph_diffusion_with_class-aware_propagation_for_graph_fea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LAr64ymrMJ](https://openreview.net/forum?id=LAr64ymrMJ)  
 **代码**: [https://github.com/ssjcode/FSD-CAP](https://github.com/ssjcode/FSD-CAP)  

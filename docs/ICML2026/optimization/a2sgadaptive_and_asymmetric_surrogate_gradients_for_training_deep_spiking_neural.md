@@ -13,8 +13,12 @@ tags:
   - "时序梯度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A2SG: Adaptive and Asymmetric Surrogate Gradients for Training Deep Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/](https://papernotes.org/ICML2026/optimization/a2sgadaptive_and_asymmetric_surrogate_gradients_for_training_deep_spiking_neural/)  
 **会议**: ICML2026  
 **arXiv**: [2606.11236](https://arxiv.org/abs/2606.11236)  
 **代码**: https://github.com/KIST-NCL/A2SG.git  

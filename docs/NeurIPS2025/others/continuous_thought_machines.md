@@ -12,8 +12,12 @@ tags:
   - "生物启发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Thought Machines
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/](https://papernotes.org/NeurIPS2025/others/continuous_thought_machines/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.05522](https://arxiv.org/abs/2505.05522)  
 **代码**: [github.com/SakanaAI/ContinuousThoughtMachines](https://github.com/SakanaAI/ContinuousThoughtMachines)  

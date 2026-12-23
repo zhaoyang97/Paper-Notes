@@ -13,8 +13,12 @@ tags:
   - "一阶价格拍卖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Auction: Generative Auction towards LLM-Native Advertising
 
+**网页版**: [https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/](https://papernotes.org/NeurIPS2026/aigc_detection/llm-auction_generative_auction_towards_llm-native_advertising/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.10551](https://arxiv.org/abs/2512.10551)  
 **领域**: AIGC检测  

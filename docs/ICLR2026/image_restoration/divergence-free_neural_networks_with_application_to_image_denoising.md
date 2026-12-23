@@ -13,8 +13,12 @@ tags:
   - "反对称矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divergence-Free Neural Networks with Application to Image Denoising
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/](https://papernotes.org/ICLR2026/image_restoration/divergence-free_neural_networks_with_application_to_image_denoising/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a5lL1ygtkG](https://openreview.net/forum?id=a5lL1ygtkG)  
 **代码**: https://github.com/sherbret/divergence_free_nn  

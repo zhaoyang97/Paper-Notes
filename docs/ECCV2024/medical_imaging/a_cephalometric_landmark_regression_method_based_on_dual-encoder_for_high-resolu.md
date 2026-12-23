@@ -13,8 +13,12 @@ tags:
   - "高分辨率X光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cephalometric Landmark Regression Method Based on Dual-Encoder for High-Resolution X-Ray Image
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/](https://papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/huang229/D-CeLR](https://github.com/huang229/D-CeLR)  
 **领域**: 医学图像  

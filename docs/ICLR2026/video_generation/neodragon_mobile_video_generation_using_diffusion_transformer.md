@@ -15,8 +15,12 @@ tags:
   - "DMD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neodragon: Mobile Video Generation Using Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/](https://papernotes.org/ICLR2026/video_generation/neodragon_mobile_video_generation_using_diffusion_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XBzIhhwv8d](https://openreview.net/forum?id=XBzIhhwv8d)  
 **项目主页**: [https://qualcomm-ai-research.github.io/neodragon](https://qualcomm-ai-research.github.io/neodragon)  

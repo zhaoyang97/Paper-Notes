@@ -13,8 +13,12 @@ tags:
   - "Metric Design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Data Diversity for Instruction Tuning: A Systematic Analysis and A Reliable Metric
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/](https://papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17184](https://arxiv.org/abs/2502.17184)  
 **代码**: [https://github.com/UmeanNever/NovelSum](https://github.com/UmeanNever/NovelSum)  

@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing the Traces: Latent Temporal Signals for Efficient and Accurate Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/tracing_the_traces_latent_temporal_signals_for_efficient_and_accurate_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ytlj8Ckv9n](https://openreview.net/forum?id=Ytlj8Ckv9n)  
 **领域**: LLM推理  

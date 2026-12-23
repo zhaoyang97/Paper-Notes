@@ -13,8 +13,12 @@ tags:
   - "锚点选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Diversifying Sample Condensation for Efficient Model Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/disco_diversifying_sample_condensation_for_efficient_model_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SoOgBHa3dZ](https://openreview.net/forum?id=SoOgBHa3dZ)  
 **代码**: [DISCO Codebase（项目页提供）](https://openreview.net/forum?id=SoOgBHa3dZ)  

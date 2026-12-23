@@ -13,8 +13,12 @@ tags:
   - "纹理协调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CraftMesh: High-Fidelity Generative Mesh Manipulation via Poisson Seamless Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/](https://papernotes.org/CVPR2026/3d_generation/craftmesh_high-fidelity_generative_mesh_manipulation_via_poisson_seamless_fusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_CraftMesh_High-Fidelity_Generative_Mesh_Manipulation_via_Poisson_Seamless_Fusion_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jameshu.org/CraftMesh （未见开源代码）  

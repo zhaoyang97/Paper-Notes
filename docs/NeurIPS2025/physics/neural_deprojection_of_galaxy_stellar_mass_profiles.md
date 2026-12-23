@@ -13,8 +13,12 @@ tags:
   - "天文数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Deprojection of Galaxy Stellar Mass Profiles
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/](https://papernotes.org/NeurIPS2025/physics/neural_deprojection_of_galaxy_stellar_mass_profiles/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20746](https://arxiv.org/abs/2511.20746)  
 **代码**: 无  

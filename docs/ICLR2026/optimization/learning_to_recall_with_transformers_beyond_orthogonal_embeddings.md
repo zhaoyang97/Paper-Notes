@@ -13,8 +13,12 @@ tags:
   - "梯度下降分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Recall with Transformers Beyond Orthogonal Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/](https://papernotes.org/ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.15923](https://arxiv.org/abs/2603.15923)  
 **代码**: 无  

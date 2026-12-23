@@ -13,8 +13,12 @@ tags:
   - "印度语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SN-WER: Script-Normalized WER for Multi-Script Indic ASR Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/](https://papernotes.org/ACL2026/audio_speech/sn-wer_script-normalized_wer_for_multi-script_indic_asr_evaluation/)  
 **会议**: ACL2026  
 **arXiv**: [2606.02548](https://arxiv.org/abs/2606.02548)  
 **代码**: 待确认  

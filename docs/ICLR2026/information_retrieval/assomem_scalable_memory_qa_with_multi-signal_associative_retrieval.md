@@ -13,8 +13,12 @@ tags:
   - "互信息融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssoMem: Scalable Memory QA with Multi-Signal Associative Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/assomem_scalable_memory_qa_with_multi-signal_associative_retrieval/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZCjWUBwCwE](https://openreview.net/forum?id=ZCjWUBwCwE)  
 **代码**: 待确认  

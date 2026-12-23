@@ -13,8 +13,12 @@ tags:
   - "去污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLU-CF: A Contamination-free Multi-task Language Understanding Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/mmlu-cf_a_contamination-free_multi-task_language_understanding_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15194](https://arxiv.org/abs/2412.15194)  
 **代码**: 无（测试集闭源，验证集公开）  

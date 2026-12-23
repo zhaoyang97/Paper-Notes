@@ -13,8 +13,12 @@ tags:
   - "主题驱动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefAny3D: 3D Asset-Referenced Diffusion Models for Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/](https://papernotes.org/ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22094](https://arxiv.org/abs/2601.22094)  
 **代码**: [https://judgementh.github.io/RefAny3D](https://judgementh.github.io/RefAny3D)  

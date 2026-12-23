@@ -8,8 +8,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: Benchmarking the Metaphysical Reasoning Abilities of Language Models with a Multi-task Evaluation Dataset
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/](https://papernotes.org/ACL2025/llm_evaluation/mars_benchmarking_the_metaphysical_reasoning_abilities_of_language_models_with_a/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.02106](https://arxiv.org/abs/2406.02106)  
 **代码**: [GitHub](https://github.com/HKUST-KnowComp/MARS)  

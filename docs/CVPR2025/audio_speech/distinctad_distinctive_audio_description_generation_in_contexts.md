@@ -13,8 +13,12 @@ tags:
   - "accessibility"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DistinctAD: Distinctive Audio Description Generation in Contexts
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/](https://papernotes.org/CVPR2025/audio_speech/distinctad_distinctive_audio_description_generation_in_contexts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18180](https://arxiv.org/abs/2411.18180)  
 **代码**: 无  

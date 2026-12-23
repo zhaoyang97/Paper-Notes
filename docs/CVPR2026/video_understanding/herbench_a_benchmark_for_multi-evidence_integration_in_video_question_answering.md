@@ -13,8 +13,12 @@ tags:
   - "时间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HERBench: A Benchmark for Multi-Evidence Integration in Video Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/](https://papernotes.org/CVPR2026/video_understanding/herbench_a_benchmark_for_multi-evidence_integration_in_video_question_answering/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.14870](https://arxiv.org/abs/2512.14870)  
 **代码**: 无  

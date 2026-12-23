@@ -13,8 +13,12 @@ tags:
   - "GenBlemish-27K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Retoucher for Text-To-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/](https://papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.02046](https://arxiv.org/abs/2601.02046)  
 **代码**: 无  

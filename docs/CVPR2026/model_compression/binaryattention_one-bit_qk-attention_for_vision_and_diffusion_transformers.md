@@ -11,8 +11,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BinaryAttention: One-Bit QK-Attention for Vision and Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/](https://papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09582](https://arxiv.org/abs/2603.09582)  
 **代码**: [EdwardChasel/BinaryAttention](https://github.com/EdwardChasel/BinaryAttention)  

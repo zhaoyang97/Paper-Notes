@@ -13,8 +13,12 @@ tags:
   - "跨模态嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any Information Is Just Worth One Single Screenshot: Unifying Search With Visualized Information Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/](https://papernotes.org/ACL2025/information_retrieval/any_information_is_just_worth_one_single_screenshot_unifying_search_with_visuali/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11431](https://arxiv.org/abs/2502.11431)  
 **领域**: 多模态VLM / 信息检索  

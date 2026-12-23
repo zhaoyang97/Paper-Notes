@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Reinforcement Fine-Tuning Preserves Prior Knowledge Better: A Data Perspective
+
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/](https://papernotes.org/ICLR2026/multimodal_vlm/why_reinforcement_fine-tuning_enables_mllms_preserve_prior_knowledge_better_a_da/)  
 
 ## 元信息
 - **会议**: ICLR 2026

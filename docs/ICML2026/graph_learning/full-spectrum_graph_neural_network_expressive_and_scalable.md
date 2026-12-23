@@ -13,8 +13,12 @@ tags:
   - "Kronecker 积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Spectrum Graph Neural Network: Expressive and Scalable
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/](https://papernotes.org/ICML2026/graph_learning/full-spectrum_graph_neural_network_expressive_and_scalable/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05759](https://arxiv.org/abs/2605.05759)  
 **代码**: 无  

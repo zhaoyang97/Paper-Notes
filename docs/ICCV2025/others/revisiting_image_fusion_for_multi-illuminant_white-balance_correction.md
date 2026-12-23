@@ -12,8 +12,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Image Fusion for Multi-Illuminant White-Balance Correction
 
+**网页版**: [https://papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/](https://papernotes.org/ICCV2025/others/revisiting_image_fusion_for_multi-illuminant_white-balance_correction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14774](https://arxiv.org/abs/2503.14774)  
 **代码**: 无  

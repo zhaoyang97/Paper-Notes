@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inside-Out: Measuring Generalization in Vision Transformers Through Inner Workings
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/](https://papernotes.org/CVPR2026/interpretability/inside-out_measuring_generalization_in_vision_transformers_through_inner_working/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08192](https://arxiv.org/abs/2604.08192)  
 **代码**: [GitHub](https://github.com/deep-real/GenCircuit)  

@@ -13,8 +13,12 @@ tags:
   - "人脸拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShowMak3r++: Compositional Entertainment Video Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/](https://papernotes.org/CVPR2025/human_understanding/showmak3r_compositional_tv_show_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.19584](https://arxiv.org/abs/2504.19584)  
 **代码**: [https://nstar1125.github.io/showmak3r/](https://nstar1125.github.io/showmak3r/) (项目页)  

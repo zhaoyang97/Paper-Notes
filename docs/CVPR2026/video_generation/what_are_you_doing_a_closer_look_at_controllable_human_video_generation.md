@@ -13,8 +13,12 @@ tags:
   - "姿态遵循"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Are You Doing? A Closer Look at Controllable Human Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/](https://papernotes.org/CVPR2026/video_generation/what_are_you_doing_a_closer_look_at_controllable_human_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bugliarello_What_Are_You_Doing_A_Closer_Look_at_Controllable_Human_CVPR_2026_paper.html)  
 **代码**: https://github.com/google-deepmind/wyd-benchmark  

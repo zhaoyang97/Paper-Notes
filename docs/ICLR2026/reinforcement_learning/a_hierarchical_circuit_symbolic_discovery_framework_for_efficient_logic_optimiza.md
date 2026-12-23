@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hierarchical Circuit Symbolic Discovery Framework for Efficient Logic Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/](https://papernotes.org/ICLR2026/reinforcement_learning/a_hierarchical_circuit_symbolic_discovery_framework_for_efficient_logic_optimiza/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YaXSEbRrHP](https://openreview.net/forum?id=YaXSEbRrHP)  
 **代码**: https://github.com/MIRALab-USTC/HIS  

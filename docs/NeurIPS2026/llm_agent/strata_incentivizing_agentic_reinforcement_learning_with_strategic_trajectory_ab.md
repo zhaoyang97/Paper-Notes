@@ -13,8 +13,12 @@ tags:
   - "自评批判奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/](https://papernotes.org/NeurIPS2026/llm_agent/strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06642](https://arxiv.org/abs/2605.06642)  
 **OpenReview**: [https://openreview.net/forum?id=Tyr5VMW1pW](https://openreview.net/forum?id=Tyr5VMW1pW)  

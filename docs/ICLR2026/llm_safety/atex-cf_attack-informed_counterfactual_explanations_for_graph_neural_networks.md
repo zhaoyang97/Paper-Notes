@@ -13,8 +13,12 @@ tags:
   - "图结构扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATEX-CF: Attack-Informed Counterfactual Explanations for Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/](https://papernotes.org/ICLR2026/llm_safety/atex-cf_attack-informed_counterfactual_explanations_for_graph_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06240](https://arxiv.org/abs/2602.06240)  
 **代码**: [https://github.com/zhangyuo/ATEX_CF](https://github.com/zhangyuo/ATEX_CF)  

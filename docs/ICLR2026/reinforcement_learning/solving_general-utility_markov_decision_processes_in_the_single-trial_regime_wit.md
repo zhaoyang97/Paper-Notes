@@ -9,8 +9,12 @@ tags:
   - "通用效用 MDP / 单试评估 / 占用 MDP / 在线规划 / 蒙特卡洛树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving General-Utility Markov Decision Processes in the Single-Trial Regime with Online Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/](https://papernotes.org/ICLR2026/reinforcement_learning/solving_general-utility_markov_decision_processes_in_the_single-trial_regime_wit/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2XSP20jV0T](https://openreview.net/forum?id=2XSP20jV0T)  
 **领域**: 强化学习 / 序贯决策理论  

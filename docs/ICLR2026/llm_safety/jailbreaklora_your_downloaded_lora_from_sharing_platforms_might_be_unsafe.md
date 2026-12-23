@@ -13,8 +13,12 @@ tags:
   - "推理时幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JailbreakLoRA: Your Downloaded LoRA from Sharing Platforms might be Unsafe
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/](https://papernotes.org/ICLR2026/llm_safety/jailbreaklora_your_downloaded_lora_from_sharing_platforms_might_be_unsafe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4YgvVRoSnF](https://openreview.net/forum?id=4YgvVRoSnF)  
 **代码**: [https://github.com/tmlr-group/JailbreakLoRA](https://github.com/tmlr-group/JailbreakLoRA)  

@@ -13,8 +13,12 @@ tags:
   - "纹理网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncHuman: Synchronizing 2D and 3D Generative Models for Single-View Human Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/](https://papernotes.org/NeurIPS2025/human_understanding/synchuman_synchronizing_2d_and_3d_generative_models_for_single-view_human_recons/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07723](https://arxiv.org/abs/2510.07723)  
 **代码**: [GitHub](https://xishuxishu.github.io/SyncHuman.github.io)  

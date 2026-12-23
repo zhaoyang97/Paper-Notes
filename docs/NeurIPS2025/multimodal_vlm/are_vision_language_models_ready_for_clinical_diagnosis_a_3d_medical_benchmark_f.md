@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Vision Language Models Ready for Clinical Diagnosis? A 3D Medical Benchmark for Tumor-centric Visual Question Answering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/](https://papernotes.org/NeurIPS2025/multimodal_vlm/are_vision_language_models_ready_for_clinical_diagnosis_a_3d_medical_benchmark_f/)  
 **会议**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2505.18915](https://arxiv.org/abs/2505.18915)  
 **代码**: [GitHub](https://github.com/Schuture/DeepTumorVQA)  

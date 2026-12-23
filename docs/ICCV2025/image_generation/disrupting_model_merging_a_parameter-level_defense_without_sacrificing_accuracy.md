@@ -13,8 +13,12 @@ tags:
   - "功能等价变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disrupting Model Merging: A Parameter-Level Defense Without Sacrificing Accuracy
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/](https://papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07661](https://arxiv.org/abs/2503.07661)  
 **代码**: 无  

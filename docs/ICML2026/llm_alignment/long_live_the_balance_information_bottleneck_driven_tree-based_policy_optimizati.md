@@ -13,8 +13,12 @@ tags:
   - "步级优势"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Live The Balance: Information Bottleneck Driven Tree-based Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/](https://papernotes.org/ICML2026/llm_alignment/long_live_the_balance_information_bottleneck_driven_tree-based_policy_optimizati/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28109](https://arxiv.org/abs/2605.28109)  
 **代码**: https://github.com/ (论文称已开源, 仓库地址未在正文给出)  

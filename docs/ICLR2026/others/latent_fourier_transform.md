@@ -13,8 +13,12 @@ tags:
   - "controllable generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/latent_fourier_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Fourier Transform
 
+**网页版**: [https://papernotes.org/ICLR2026/others/latent_fourier_transform/](https://papernotes.org/ICLR2026/others/latent_fourier_transform/)  
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=ogMxCjdCCq](https://openreview.net/forum?id=ogMxCjdCCq)  
 **代码**: 有  

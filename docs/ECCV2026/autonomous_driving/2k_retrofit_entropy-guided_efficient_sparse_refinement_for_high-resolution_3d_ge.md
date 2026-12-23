@@ -13,8 +13,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2K Retrofit: Entropy-Guided Efficient Sparse Refinement for High-Resolution 3D Geometry Prediction
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/](https://papernotes.org/ECCV2026/autonomous_driving/2k_retrofit_entropy-guided_efficient_sparse_refinement_for_high-resolution_3d_ge/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.19964](https://arxiv.org/abs/2603.19964)  
 **代码**: 无（论文承诺接收后开源）  

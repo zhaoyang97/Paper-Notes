@@ -13,8 +13,12 @@ tags:
   - "弱监督定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Self-Critiquing Mechanisms for Region-Guided Chest X-Ray Report Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/](https://papernotes.org/ICLR2026/medical_imaging/learning_self-critiquing_mechanisms_for_region-guided_chest_x-ray_report_generat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6sOSwgCmpH](https://openreview.net/forum?id=6sOSwgCmpH)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Twisted Sequential Monte Carlo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Language Model Reasoning with Structured Multi-Level Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/](https://papernotes.org/ICLR2026/llm_reasoning/enhancing_language_model_reasoning_with_structured_multi-level_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PlkzZhqBCd](https://openreview.net/forum?id=PlkzZhqBCd)  
 **代码**: [https://github.com/xiongsiheng/MLR](https://github.com/xiongsiheng/MLR)  

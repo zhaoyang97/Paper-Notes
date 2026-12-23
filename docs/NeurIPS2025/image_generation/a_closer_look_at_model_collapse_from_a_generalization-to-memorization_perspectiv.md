@@ -14,8 +14,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Closer Look at Model Collapse: From a Generalization-to-Memorization Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/](https://papernotes.org/NeurIPS2025/image_generation/a_closer_look_at_model_collapse_from_a_generalization-to-memorization_perspectiv/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.16499](https://arxiv.org/abs/2509.16499)  
 **代码**: 无  

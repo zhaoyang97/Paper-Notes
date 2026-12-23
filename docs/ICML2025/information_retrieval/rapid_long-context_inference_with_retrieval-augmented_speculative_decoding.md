@@ -13,8 +13,12 @@ tags:
   - "KV Cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPID: Long-Context Inference with Retrieval-Augmented Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/](https://papernotes.org/ICML2025/information_retrieval/rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2502.20330](https://arxiv.org/abs/2502.20330)  
 **代码**: [https://github.com/NUS-TRAIL/RAPID](https://github.com/NUS-TRAIL/RAPID)  

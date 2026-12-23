@@ -13,8 +13,12 @@ tags:
   - "DenseLayout benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstanceAssemble: Layout-Aware Image Generation via Instance Assembling Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/](https://papernotes.org/NeurIPS2025/image_generation/instanceassemble_layoutaware_image_generation_via_instance_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16691](https://arxiv.org/abs/2509.16691)  
 **代码**: [https://github.com/FireRedTeam/InstanceAssemble](https://github.com/FireRedTeam/InstanceAssemble)  

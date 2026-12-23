@@ -13,8 +13,12 @@ tags:
   - "Jacobian 影响力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Quantifying Long-Range Interactions in Graph Machine Learning: A Large Graph Dataset and a Measurement
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/](https://papernotes.org/ICLR2026/graph_learning/towards_quantifying_long-range_interactions_in_graph_machine_learning_a_large_gr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fylMiUmg39](https://openreview.net/forum?id=fylMiUmg39)  
 **代码**: https://github.com/LeonResearch/City-Networks (有)  

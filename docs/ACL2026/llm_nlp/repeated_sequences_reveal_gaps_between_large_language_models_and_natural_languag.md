@@ -13,8 +13,12 @@ tags:
   - "熵增长分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repeated Sequences Reveal Gaps between Large Language Models and Natural Language
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/](https://papernotes.org/ACL2026/llm_nlp/repeated_sequences_reveal_gaps_between_large_language_models_and_natural_languag/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.24850](https://arxiv.org/abs/2605.24850)  
 **代码**: 无  

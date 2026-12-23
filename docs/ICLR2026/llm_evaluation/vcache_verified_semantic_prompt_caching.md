@@ -13,8 +13,12 @@ tags:
   - "Per-Embedding Threshold"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # vCache: Verified Semantic Prompt Caching
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/](https://papernotes.org/ICLR2026/llm_evaluation/vcache_verified_semantic_prompt_caching/)  
 **会议**: ICLR2026  
 **arXiv**: [2502.03771](https://arxiv.org/abs/2502.03771)  
 **代码**: [GitHub](https://github.com/vcache-project/vCache) | [Benchmarks](https://huggingface.co/vCache)  

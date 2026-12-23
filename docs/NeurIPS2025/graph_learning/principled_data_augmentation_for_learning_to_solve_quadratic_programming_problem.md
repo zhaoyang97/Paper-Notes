@@ -14,8 +14,12 @@ tags:
   - "KKT条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Data Augmentation for Learning to Solve Quadratic Programming Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/](https://papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.01728](https://arxiv.org/abs/2506.01728)  
 **作者**: Chendi Qian, Christopher Morris (RWTH Aachen University)  

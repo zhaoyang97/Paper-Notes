@@ -13,8 +13,12 @@ tags:
   - "意图推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/](https://papernotes.org/ACL2025/video_understanding/a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 视频理解  

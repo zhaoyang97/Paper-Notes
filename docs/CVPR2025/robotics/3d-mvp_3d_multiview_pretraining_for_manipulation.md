@@ -13,8 +13,12 @@ tags:
   - "Objaverse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-MVP: 3D Multiview Pretraining for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/](https://papernotes.org/CVPR2025/robotics/3d-mvp_3d_multiview_pretraining_for_manipulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.18158](https://arxiv.org/abs/2406.18158)  
 **代码**: [https://jasonqsy.github.io/3DMVP](https://jasonqsy.github.io/3DMVP)  

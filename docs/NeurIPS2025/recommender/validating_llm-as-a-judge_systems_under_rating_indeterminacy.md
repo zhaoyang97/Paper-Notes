@@ -13,8 +13,12 @@ tags:
   - "强制选择偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Validating LLM-as-a-Judge Systems under Rating Indeterminacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/](https://papernotes.org/NeurIPS2025/recommender/validating_llm-as-a-judge_systems_under_rating_indeterminacy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.05965](https://arxiv.org/abs/2503.05965)  
 **代码**: 无  

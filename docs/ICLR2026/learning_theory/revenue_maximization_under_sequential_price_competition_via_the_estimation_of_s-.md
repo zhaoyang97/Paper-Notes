@@ -15,8 +15,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revenue Maximization under Sequential Price Competition via the Estimation of s-Concave Demand Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/](https://papernotes.org/ICLR2026/learning_theory/revenue_maximization_under_sequential_price_competition_via_the_estimation_of_s-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrdXjkCWze](https://openreview.net/forum?id=rrdXjkCWze)  
 **领域**: 学习理论 / 动态定价 / 在线学习  

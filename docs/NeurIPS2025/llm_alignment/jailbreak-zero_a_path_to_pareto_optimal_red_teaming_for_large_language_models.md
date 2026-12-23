@@ -14,8 +14,12 @@ tags:
   - "automated red teaming"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreak-Zero: A Path to Pareto Optimal Red Teaming for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/](https://papernotes.org/NeurIPS2025/llm_alignment/jailbreak-zero_a_path_to_pareto_optimal_red_teaming_for_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.03265](https://arxiv.org/abs/2601.03265)  
 **代码**: 未公开  

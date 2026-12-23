@@ -13,8 +13,12 @@ tags:
   - "Reward Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moment- and Power-Spectrum-Based Gaussianity Regularization for Text-to-Image Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/](https://papernotes.org/NeurIPS2025/image_generation/moment-_and_power-spectrum-based_gaussianity_regularization_for_text-to-image_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07027](https://arxiv.org/abs/2509.07027)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "对齐验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/](https://papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20744](https://arxiv.org/abs/2605.20744)  
 **代码**: [https://github.com/MajoRoth/hack-verifiable-environments/](https://github.com/MajoRoth/hack-verifiable-environments/)  

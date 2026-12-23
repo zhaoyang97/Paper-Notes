@@ -13,8 +13,12 @@ tags:
   - "反事实推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing and Enhancing the Causal Reasoning Abilities of Language Models via Faithful Textual Interpretation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/](https://papernotes.org/ACL2025/llm_nlp/assessing_and_enhancing_the_causal_reasoning_abilities_of_language_models_via_fai/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

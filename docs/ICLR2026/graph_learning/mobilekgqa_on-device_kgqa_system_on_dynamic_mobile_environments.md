@@ -13,8 +13,12 @@ tags:
   - "标注自动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileKGQA: On-Device KGQA System on Dynamic Mobile Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/](https://papernotes.org/ICLR2026/graph_learning/mobilekgqa_on-device_kgqa_system_on_dynamic_mobile_environments/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SjLo76SpoW](https://openreview.net/forum?id=SjLo76SpoW)  
 **代码**: [https://github.com/jyahn215/mobileKGQA](https://github.com/jyahn215/mobileKGQA)  

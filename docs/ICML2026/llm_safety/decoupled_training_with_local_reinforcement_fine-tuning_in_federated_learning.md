@@ -13,8 +13,12 @@ tags:
   - "解耦训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Training with Local Reinforcement Fine-Tuning in Federated Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/](https://papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27900](https://arxiv.org/abs/2605.27900)  
 **代码**: 待确认  

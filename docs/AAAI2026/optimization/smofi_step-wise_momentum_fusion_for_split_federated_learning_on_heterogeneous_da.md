@@ -13,8 +13,12 @@ tags:
   - "收敛加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoFi: Step-wise Momentum Fusion for Split Federated Learning on Heterogeneous Data
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/](https://papernotes.org/AAAI2026/optimization/smofi_step-wise_momentum_fusion_for_split_federated_learning_on_heterogeneous_da/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09828](https://arxiv.org/abs/2511.09828)  
 **代码**: 无  

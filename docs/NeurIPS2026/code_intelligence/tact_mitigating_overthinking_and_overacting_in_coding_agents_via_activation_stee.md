@@ -13,8 +13,12 @@ tags:
   - "软件工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/](https://papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05980](https://arxiv.org/abs/2605.05980)  
 **OpenReview**: [https://openreview.net/forum?id=hjaYclWRk0](https://openreview.net/forum?id=hjaYclWRk0)  

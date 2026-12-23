@@ -13,8 +13,12 @@ tags:
   - "语义保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What Matters: Empowering CLIP with Patch Generation-to-Selection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/](https://papernotes.org/CVPR2025/llm_pretraining/seeing_what_matters_empowering_clip_with_patch_generation-to-selection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17080](https://arxiv.org/abs/2503.17080)  
 **代码**: [GitHub](https://github.com/NUST-Machine-Intelligence-Laboratory/CLIP-PGS)  

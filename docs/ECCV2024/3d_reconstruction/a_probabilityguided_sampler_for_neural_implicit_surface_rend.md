@@ -13,8 +13,12 @@ tags:
   - "表面重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Probability-guided Sampler for Neural Implicit Surface Rendering
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/](https://papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)  
 **会议**: ECCV 2024  
 **arXiv**: [2506.08619](https://arxiv.org/abs/2506.08619)  
 **代码**: 无公开代码  

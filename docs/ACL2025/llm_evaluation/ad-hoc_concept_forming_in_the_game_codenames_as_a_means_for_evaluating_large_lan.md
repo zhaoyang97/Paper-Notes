@@ -13,8 +13,12 @@ tags:
   - "合作博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ad-hoc Concept Forming in the Game Codenames as a Means for Evaluating Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/](https://papernotes.org/ACL2025/llm_evaluation/ad-hoc_concept_forming_in_the_game_codenames_as_a_means_for_evaluating_large_lan/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11707](https://arxiv.org/abs/2502.11707)  
 **代码**: [GitHub](https://github.com/clembench/clembench) (codenames目录)  

@@ -13,8 +13,12 @@ tags:
   - "frequency-based masking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-centric Token Compression in Large Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/](https://papernotes.org/NeurIPS2025/model_compression/vision-centric_token_compression_in_large_language_model/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.00791](https://arxiv.org/abs/2502.00791)  
 **代码**: [https://github.com/CSU-JPG/VIST](https://github.com/CSU-JPG/VIST)  

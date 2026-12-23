@@ -13,8 +13,12 @@ tags:
   - "渐进式编解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synonymous Variational Inference for Perceptual Image Compression
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/](https://papernotes.org/ICML2025/optimization/synonymous_variational_inference_for_perceptual_image_compression/)  
 **会议**: ICML2025  
 **arXiv**: [2505.22438](https://arxiv.org/abs/2505.22438)  
 **代码**: 待确认  

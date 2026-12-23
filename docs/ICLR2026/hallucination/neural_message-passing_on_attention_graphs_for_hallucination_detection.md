@@ -13,8 +13,12 @@ tags:
   - "computational traces"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Message-Passing on Attention Graphs for Hallucination Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/](https://papernotes.org/ICLR2026/hallucination/neural_message-passing_on_attention_graphs_for_hallucination_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4twbqwV4br](https://openreview.net/forum?id=4twbqwV4br)  
 **代码**: [https://github.com/Noired/charm](https://github.com/Noired/charm)  

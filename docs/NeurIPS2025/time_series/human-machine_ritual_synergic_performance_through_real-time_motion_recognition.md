@@ -13,8 +13,12 @@ tags:
   - "舞蹈-音乐协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Machine Ritual: Synergic Performance through Real-Time Motion Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/](https://papernotes.org/NeurIPS2025/time_series/human-machine_ritual_synergic_performance_through_real-time_motion_recognition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02351](https://arxiv.org/abs/2511.02351)  
 **代码**: 无  

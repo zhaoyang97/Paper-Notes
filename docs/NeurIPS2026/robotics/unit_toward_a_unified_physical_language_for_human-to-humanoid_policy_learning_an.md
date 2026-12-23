@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/](https://papernotes.org/NeurIPS2026/robotics/unit_toward_a_unified_physical_language_for_human-to-humanoid_policy_learning_an/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.19734](https://arxiv.org/abs/2604.19734)  
 **论文**: [https://arxiv.org/abs/2604.19734](https://arxiv.org/abs/2604.19734)  

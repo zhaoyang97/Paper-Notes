@@ -12,8 +12,12 @@ tags:
   - "组合证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Bounds for Neural Networks via the Braid Arrangement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/](https://papernotes.org/NeurIPS2025/others/depth-bounds_for_neural_networks_via_the_braid_arrangement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09324](https://arxiv.org/abs/2502.09324)  
 **代码**: 无  

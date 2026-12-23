@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/](https://papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.11143](https://arxiv.org/abs/2508.11143)  
 **代码**: [https://github.com/flyfaerss/ac3](https://github.com/flyfaerss/ac3)  

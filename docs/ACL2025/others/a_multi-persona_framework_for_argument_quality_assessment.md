@@ -12,8 +12,12 @@ tags:
   - "人物画像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Persona Framework for Argument Quality Assessment
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/](https://papernotes.org/ACL2025/others/a_multi-persona_framework_for_argument_quality_assessment/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  

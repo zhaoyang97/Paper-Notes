@@ -14,8 +14,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mingle: Mixture of Null-Space Gated Low-Rank Experts for Test-Time Continual Model Merging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/](https://papernotes.org/NeurIPS2025/model_compression/mingle_mixture_of_null-space_gated_low-rank_experts_for_test-time_continual_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11883](https://arxiv.org/abs/2505.11883)  
 **作者**: Zihuan Qiu, Yi Xu, Chiyuan He, Fanman Meng, Linfeng Xu, Qingbo Wu, Hongliang Li (UESTC, DUT)

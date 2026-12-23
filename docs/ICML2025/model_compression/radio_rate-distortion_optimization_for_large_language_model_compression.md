@@ -13,8 +13,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADIO: Rate-Distortion Optimization for Large Language Model Compression
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/](https://papernotes.org/ICML2025/model_compression/radio_rate-distortion_optimization_for_large_language_model_compression/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.03031](https://arxiv.org/abs/2505.03031)  
 **代码**: 无公开代码  

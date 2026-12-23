@@ -13,8 +13,12 @@ tags:
   - "代理辅助估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/celeus_certifiable_and_efficient_llm_evaluation_via_e-processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Celeus: Certifiable and Efficient LLM Evaluation via e-Processes
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/celeus_certifiable_and_efficient_llm_evaluation_via_e-processes/](https://papernotes.org/NeurIPS2026/llm_nlp/celeus_certifiable_and_efficient_llm_evaluation_via_e-processes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.20820](https://arxiv.org/abs/2606.20820)  
 **代码**: [https://github.com/zyecs/celeus](https://github.com/zyecs/celeus)  

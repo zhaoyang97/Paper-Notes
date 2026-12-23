@@ -14,8 +14,12 @@ tags:
   - "Triton Kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel-Aware Mixed-Precision Quantization for Efficient Long-Context Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/](https://papernotes.org/ICLR2026/model_compression/channel-aware_mixed-precision_quantization_for_efficient_long-context_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yjr2jX41qO](https://openreview.net/forum?id=yjr2jX41qO)  
 **代码**: [https://github.com/cxiliao/ChanMix](https://github.com/cxiliao/ChanMix)  

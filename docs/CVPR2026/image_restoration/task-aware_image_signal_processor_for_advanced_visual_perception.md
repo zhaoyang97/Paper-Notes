@@ -13,8 +13,12 @@ tags:
   - "目标检测与分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Image Signal Processor for Advanced Visual Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/](https://papernotes.org/CVPR2026/image_restoration/task-aware_image_signal_processor_for_advanced_visual_perception/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Task-Aware_Image_Signal_Processor_for_Advanced_Visual_Perception_CVPR_2026_paper.html)  
 **代码**: https://github.com/CVL-UESTC/TA-ISP  

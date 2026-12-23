@@ -13,8 +13,12 @@ tags:
   - "GQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws Meet Model Architecture: Toward Inference-Efficient LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_laws_meet_model_architecture_toward_inference-efficient_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0TmVqOpBbK](https://openreview.net/forum?id=0TmVqOpBbK)  
 **代码**: 无  

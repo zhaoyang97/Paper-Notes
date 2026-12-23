@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFlow: A Unified Pixel Flow Tokenizer for Visual Understanding and Generation
+
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/](https://papernotes.org/ICLR2026/model_compression/uniflow_a_unified_pixel_flow_tokenizer_for_visual_understanding_and_generation/)  
 
 ## 元信息
 - **会议**: ICLR 2026

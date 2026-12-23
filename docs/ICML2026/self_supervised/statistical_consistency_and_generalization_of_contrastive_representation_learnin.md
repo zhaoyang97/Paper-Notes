@@ -13,8 +13,12 @@ tags:
   - "负样本数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Consistency and Generalization of Contrastive Representation Learning
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/](https://papernotes.org/ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02116](https://arxiv.org/abs/2605.02116)  
 **代码**: 无  

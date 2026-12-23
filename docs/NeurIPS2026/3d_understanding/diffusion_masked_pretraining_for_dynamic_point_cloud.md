@@ -12,8 +12,12 @@ tags:
 - 时空表示学习
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Masked Pretraining for Dynamic Point Cloud
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/](https://papernotes.org/NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03639](https://arxiv.org/abs/2605.03639)  
 **OpenReview**: [https://openreview.net/forum?id=xFR59J1lic](https://openreview.net/forum?id=xFR59J1lic)  

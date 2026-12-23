@@ -13,8 +13,12 @@ tags:
   - "video representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Sinkhorn-Guided Masked Video Modeling
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/](https://papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15447](https://arxiv.org/abs/2407.15447)  
 **代码**: [https://quva-lab.github.io/SIGMA](https://quva-lab.github.io/SIGMA)  

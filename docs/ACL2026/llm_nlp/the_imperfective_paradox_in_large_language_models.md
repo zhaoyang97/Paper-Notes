@@ -13,8 +13,12 @@ tags:
   - "ImperfectiveNLI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Imperfective Paradox in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/the_imperfective_paradox_in_large_language_models/)  
 **会议**: ACL2026  
 **arXiv**: [2601.09373](https://arxiv.org/abs/2601.09373)  
 **代码**: https://github.com/boleima/ImperfectiveParadox  

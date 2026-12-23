@@ -13,8 +13,12 @@ tags:
   - "区域专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveGesture: Streamable Co-Speech Gesture Generation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/](https://papernotes.org/CVPR2026/human_understanding/livegesture_streamable_co-speech_gesture_generation_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saleem_LiveGesture_Streamable_Co-Speech_Gesture_Generation_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 m-usamasaleem.github.io）  

@@ -13,8 +13,12 @@ tags:
   - "模型偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Divergent Representations between Text-to-Image Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/](https://papernotes.org/ICCV2025/image_generation/discovering_divergent_representations_between_text-to-image_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.08940](https://arxiv.org/abs/2509.08940)  
 **代码**: [https://github.com/adobe-research/CompCon](https://github.com/adobe-research/CompCon)  

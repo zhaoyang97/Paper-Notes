@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sequential Tools: A Unified VLM Agent System for Photographic Post-Processing via Dynamic Multi-Expert Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Beyond_Sequential_Tools_A_Unified_VLM_Agent_System_for_Photographic_CVPR_2026_paper.html)  
 **代码**: 无  

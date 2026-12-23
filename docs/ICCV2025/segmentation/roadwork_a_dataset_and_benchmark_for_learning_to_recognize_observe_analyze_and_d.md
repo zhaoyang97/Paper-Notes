@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROADWork: A Dataset and Benchmark for Learning to Recognize, Observe, Analyze and Drive Through Work Zones
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/](https://papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.07661](https://arxiv.org/abs/2406.07661)  
 **代码**: [https://www.cs.cmu.edu/~roadwork/](https://www.cs.cmu.edu/~roadwork/)  

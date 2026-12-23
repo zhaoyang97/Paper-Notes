@@ -13,8 +13,12 @@ tags:
   - "神经坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Batch Pruning by Activation Stability
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/](https://papernotes.org/ICLR2026/model_compression/batch_pruning_by_activation_stability/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TUADW7db5n](https://openreview.net/forum?id=TUADW7db5n)  
 **代码**: https://github.com/mustakinalam/Batch-Pruning-by-Activation-Stability  

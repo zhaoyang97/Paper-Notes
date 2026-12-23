@@ -13,8 +13,12 @@ tags:
   - "形式语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Decoding of Diffusion LLMs with Context-Free Grammars
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/](https://papernotes.org/ICLR2026/llm_nlp/constrained_decoding_of_diffusion_llms_with_context-free_grammars/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Sph4KyeYO](https://openreview.net/forum?id=7Sph4KyeYO)  
 **代码**: https://github.com/eth-sri/constrained-diffusion  

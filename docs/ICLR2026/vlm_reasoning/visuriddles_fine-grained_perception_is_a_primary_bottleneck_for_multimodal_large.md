@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisuRiddles: Fine-Grained Perception is a Primary Bottleneck for Multimodal Large Language Models in Abstract Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/](https://papernotes.org/ICLR2026/vlm_reasoning/visuriddles_fine-grained_perception_is_a_primary_bottleneck_for_multimodal_large/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fGRwRnDVMX](https://openreview.net/forum?id=fGRwRnDVMX)  
 **代码**: https://github.com/yh-hust/VisuRiddles (有)  

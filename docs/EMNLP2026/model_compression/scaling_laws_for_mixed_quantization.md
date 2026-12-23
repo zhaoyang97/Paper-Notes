@@ -13,8 +13,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws for Mixed Quantization
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/](https://papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.142/)  
 **领域**: 模型压缩  

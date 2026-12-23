@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Love Me, Love My Label: Rethinking the Role of Labels in Prompt Retrieval for Visual In-Context Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/](https://papernotes.org/CVPR2026/multimodal_vlm/love_me_love_my_label_rethinking_the_role_of_labels_in_prompt_retrieval_for_visu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03657](https://arxiv.org/abs/2604.03657)  
 **代码**: [https://github.com/luotc-why/CVPR26-LaPR](https://github.com/luotc-why/CVPR26-LaPR)  

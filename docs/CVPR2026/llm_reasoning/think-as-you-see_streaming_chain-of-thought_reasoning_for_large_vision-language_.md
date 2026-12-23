@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/](https://papernotes.org/CVPR2026/llm_reasoning/think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Think-as-You-See_Streaming_Chain-of-Thought_Reasoning_for_Large_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认（原文称已开源，未给出明确仓库地址）  

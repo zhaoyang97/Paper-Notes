@@ -13,8 +13,12 @@ tags:
   - "自适应停止"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Unsupervised Ensemble Outlier Model Selection–Extended Version
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/](https://papernotes.org/ICML2026/optimization/automatic_unsupervised_ensemble_outlier_model_selection--extended_version/)  
 **会议**: ICML2026  
 **arXiv**: [2605.16567](https://arxiv.org/abs/2605.16567)  
 **代码**: 待确认  

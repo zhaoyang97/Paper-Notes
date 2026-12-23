@@ -13,8 +13,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/](https://papernotes.org/ICLR2026/optimization/sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IjL1xEoxXi](https://openreview.net/forum?id=IjL1xEoxXi)  
 **论文**: [OpenReview](https://openreview.net/forum?id=IjL1xEoxXi)  

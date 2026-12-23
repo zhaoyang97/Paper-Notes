@@ -13,8 +13,12 @@ tags:
   - "嵌入式语音 QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedMosaic: A Challenging Large Scale Benchmark of Diverse Medical Audio
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/](https://papernotes.org/ICML2026/llm_safety/medmosaic_a_challenging_large_scale_benchmark_of_diverse_medical_audio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00969](https://arxiv.org/abs/2605.00969)  
 **代码**: 样本数据 https://shorturl.at/Lyp33  

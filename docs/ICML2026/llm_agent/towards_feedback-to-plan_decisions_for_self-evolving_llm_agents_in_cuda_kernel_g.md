@@ -13,8 +13,12 @@ tags:
   - "Banzhaf value"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Feedback-to-Plan Decisions for Self-Evolving LLM Agents in CUDA Kernel Generation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/](https://papernotes.org/ICML2026/llm_agent/towards_feedback-to-plan_decisions_for_self-evolving_llm_agents_in_cuda_kernel_g/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26720](https://arxiv.org/abs/2605.26720)  
 **代码**: https://github.com/yuxuan-z19/cudanalyst (有)  

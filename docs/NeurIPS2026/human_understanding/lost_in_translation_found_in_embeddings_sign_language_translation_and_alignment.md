@@ -13,8 +13,12 @@ tags:
   - "跨语言泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation, Found in Embeddings: Sign Language Translation and Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/](https://papernotes.org/NeurIPS2026/human_understanding/lost_in_translation_found_in_embeddings_sign_language_translation_and_alignment/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.08040](https://arxiv.org/abs/2512.08040)  
 **代码**: [https://www.robots.ox.ac.uk/~vgg/research/litfie/](https://www.robots.ox.ac.uk/~vgg/research/litfie/)  

@@ -13,8 +13,12 @@ tags:
   - "标签校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/synfer_towards_boosting_facial_expression_recognition_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynFER: Towards Boosting Facial Expression Recognition with Synthetic Data
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/synfer_towards_boosting_facial_expression_recognition_with_synthetic_data/](https://papernotes.org/ICCV2025/human_understanding/synfer_towards_boosting_facial_expression_recognition_with_synthetic_data/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.09865](https://arxiv.org/abs/2410.09865)  
 **代码**: [有](https://github.com/)  

@@ -13,8 +13,12 @@ tags:
   - "因果影响"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFEval: Benchmarking Reasoning Faithfulness under Counterfactual Reasoning Intervention in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/](https://papernotes.org/ICLR2026/llm_reasoning/rfeval_benchmarking_reasoning_faithfulness_under_counterfactual_reasoning_interv/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17053](https://arxiv.org/abs/2602.17053)  
 **代码**: [https://github.com/AIDASLab/RFEval](https://github.com/AIDASLab/RFEval)  

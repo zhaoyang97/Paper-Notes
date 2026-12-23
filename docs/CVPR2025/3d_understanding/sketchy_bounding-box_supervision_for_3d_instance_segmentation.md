@@ -13,8 +13,12 @@ tags:
   - "点云理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketchy Bounding-Box Supervision for 3D Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/](https://papernotes.org/CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.16399](https://arxiv.org/abs/2505.16399)  
 **代码**: [https://github.com/dengq7/Sketchy-3DIS](https://github.com/dengq7/Sketchy-3DIS)  

@@ -13,8 +13,12 @@ tags:
   - "RGB-D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 6DOPE-GS: Online 6D Object Pose Estimation using Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/](https://papernotes.org/ICCV2025/autonomous_driving/6dopegs_online_6d_object_pose_estimation_using_gaussian_spla/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01543](https://arxiv.org/abs/2412.01543)  
 **代码**: 无公开代码  

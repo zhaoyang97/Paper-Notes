@@ -13,8 +13,12 @@ tags:
   - "极小极大遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/](https://papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05659](https://arxiv.org/abs/2610.05659)  
 **OpenReview**: [https://openreview.net/forum?id=dxNgY9vhAt](https://openreview.net/forum?id=dxNgY9vhAt)  

@@ -13,8 +13,12 @@ tags:
   - "in-the-wild corpora"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Overlaps in Benchmarks through Perplexity in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/](https://papernotes.org/ICLR2026/llm_evaluation/mapping_overlaps_in_benchmarks_through_perplexity_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QD0cuAmi9z](https://openreview.net/forum?id=QD0cuAmi9z)  
 **代码**: 已开源（论文中提供 GitHub 链接）  

@@ -13,8 +13,12 @@ tags:
   - "相机位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE-4D: Endoscopic 4D Geometry Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/](https://papernotes.org/ICLR2027/medical_imaging/scope-4d_endoscopic_4d_geometry_foundation_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02343](https://arxiv.org/abs/2610.02343)  
 **OpenReview**: [https://openreview.net/forum?id=Y0HJnuGgus](https://openreview.net/forum?id=Y0HJnuGgus)  

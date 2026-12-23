@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-Sets: Hessian-Guided Discovery of Set-Level Feature Interactions in Image Classifiers
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/](https://papernotes.org/CVPR2026/interpretability/h-sets_hessian-guided_discovery_of_set-level_feature_interactions_in_image_class/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22045](https://arxiv.org/abs/2604.22045)  
 **代码**: https://github.com/ayushimehrotra/H-Sets (有)  

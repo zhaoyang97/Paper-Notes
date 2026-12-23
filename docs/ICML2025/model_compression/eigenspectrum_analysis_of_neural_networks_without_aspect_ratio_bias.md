@@ -13,8 +13,12 @@ tags:
   - "层级超参数分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/](https://papernotes.org/ICML2025/model_compression/eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06280](https://arxiv.org/abs/2506.06280)  
 **代码**: [GitHub - FARMS](https://github.com/HUST-AI-HYZ/FARMS)  

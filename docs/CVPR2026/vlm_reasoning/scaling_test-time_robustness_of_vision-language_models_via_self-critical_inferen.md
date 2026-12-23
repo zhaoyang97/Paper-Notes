@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Test-Time Robustness of Vision-Language Models via Self-Critical Inference Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/](https://papernotes.org/CVPR2026/vlm_reasoning/scaling_test-time_robustness_of_vision-language_models_via_self-critical_inferen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07659](https://arxiv.org/abs/2603.07659)  
 **代码**: [https://github.com/KaihuaTang/Self-Critical-Inference-Framework](https://github.com/KaihuaTang/Self-Critical-Inference-Framework)  

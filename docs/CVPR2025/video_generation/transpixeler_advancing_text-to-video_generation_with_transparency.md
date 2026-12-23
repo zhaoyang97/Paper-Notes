@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPixeler: Advancing Text-to-Video Generation with Transparency
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/](https://papernotes.org/CVPR2025/video_generation/transpixeler_advancing_text-to-video_generation_with_transparency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.03006](https://arxiv.org/abs/2501.03006)  
 **代码**: [https://wileewang.github.io/TransPixeler/](https://wileewang.github.io/TransPixeler/)  

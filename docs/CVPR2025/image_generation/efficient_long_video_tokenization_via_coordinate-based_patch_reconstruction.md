@@ -14,8 +14,12 @@ tags:
   - "扩散生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Long Video Tokenization via Coordinate-based Patch Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/](https://papernotes.org/CVPR2025/image_generation/efficient_long_video_tokenization_via_coordinate-based_patch_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14762](https://arxiv.org/abs/2411.14762)  
 **代码**: [https://huiwon-jang.github.io/coordtok](https://huiwon-jang.github.io/coordtok)  

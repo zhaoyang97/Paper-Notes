@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoLess: Label-Based Pre-Computation for Memory-Efficient Heterogeneous Graph Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/](https://papernotes.org/AAAI2026/graph_learning/echoless_label-based_pre-computation_for_memory-efficient_heterogeneous_graph_le/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11081](https://arxiv.org/abs/2511.11081)  
 **代码**: [有](https://github.com/CrawlScript/Echoless-LP)  

@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterAgent: Physics-based Multi-agent Command Execution via Diffusion on Interaction Graphs
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/](https://papernotes.org/CVPR2026/human_understanding/interagent_physics-based_multi-agent_command_execution_via_diffusion_on_interaction_graphs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_InterAgent_Physics-based_Multi-agent_Command_Execution_via_Diffusion_on_Interaction_Graphs_CVPR_2026_paper.html)  
 **代码**: 项目页 https://binlee26.github.io/InterAgent-Page （未明确开源代码）  

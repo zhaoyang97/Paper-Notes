@@ -13,8 +13,12 @@ tags:
   - "Cross-Category Correspondence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal 3D Shape Matching via Coarse-to-Fine Language Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/](https://papernotes.org/CVPR2026/segmentation/universal_3d_shape_matching_via_coarse-to-fine_language_guidance/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19112](https://arxiv.org/abs/2602.19112)  
 **代码**: 无  

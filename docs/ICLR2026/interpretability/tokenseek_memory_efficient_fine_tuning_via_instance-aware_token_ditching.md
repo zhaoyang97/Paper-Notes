@@ -13,8 +13,12 @@ tags:
   - "PEFT兼容"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/](https://papernotes.org/ICLR2026/interpretability/tokenseek_memory_efficient_fine_tuning_via_instance-aware_token_ditching/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19739](https://arxiv.org/abs/2601.19739)  
 **代码**: [https://runjia.tech/iclr_tokenseek（项目主页）](https://runjia.tech/iclr_tokenseek（项目主页）)  

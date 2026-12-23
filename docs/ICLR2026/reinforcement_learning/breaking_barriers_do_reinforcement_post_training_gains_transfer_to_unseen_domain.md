@@ -14,8 +14,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/](https://papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.19733](https://arxiv.org/abs/2506.19733)  
 **代码**: 待确认  

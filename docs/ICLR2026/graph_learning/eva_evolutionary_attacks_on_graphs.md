@@ -15,8 +15,12 @@ tags:
   - "鲁棒性证书"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvA: Evolutionary Attacks on Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/](https://papernotes.org/ICLR2026/graph_learning/eva_evolutionary_attacks_on_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EzXzGRngYb](https://openreview.net/forum?id=EzXzGRngYb)  
 **代码**: [github.com/UoC-tail/EvA](https://github.com/UoC-tail/EvA)  

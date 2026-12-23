@@ -13,8 +13,12 @@ tags:
   - "NIAH 评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoChat-Flash: Hierarchical Compression for Long-Context Video Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/](https://papernotes.org/ICLR2026/multimodal_vlm/videochat-flash_hierarchical_compression_for_long-context_video_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MUjdNcfNPv](https://openreview.net/forum?id=MUjdNcfNPv)  
 **代码**: https://github.com/OpenGVLab/VideoChat-Flash (有)  

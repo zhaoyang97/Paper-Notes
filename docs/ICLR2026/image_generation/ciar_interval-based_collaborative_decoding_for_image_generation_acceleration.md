@@ -13,8 +13,12 @@ tags:
   - "概率区间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CIAR: Interval-based Collaborative Decoding for Image Generation Acceleration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/](https://papernotes.org/ICLR2026/image_generation/ciar_interval-based_collaborative_decoding_for_image_generation_acceleration/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YzZ4pSAwZy](https://openreview.net/forum?id=YzZ4pSAwZy)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "语言条件操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Vision-Language-Action Co-Learning with Semantic-Physical Alignment for Behavioral Cloning
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/](https://papernotes.org/AAAI2026/robotics/continuous_vision-language-action_co-learning_with_semantic-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14396](https://arxiv.org/abs/2511.14396)  
 **代码**: 无（未公开）  

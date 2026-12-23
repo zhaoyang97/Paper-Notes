@@ -13,8 +13,12 @@ tags:
   - "延迟优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stitch: Simultaneous Thinking and Talking with Chunked Reasoning for Spoken Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/](https://papernotes.org/ICLR2026/audio_speech/stitch_simultaneous_thinking_and_talking_with_chunked_reasoning_for_spoken_langu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.15375](https://arxiv.org/abs/2507.15375)  
 **代码**: [https://d223302.github.io/STITCH](https://d223302.github.io/STITCH)  

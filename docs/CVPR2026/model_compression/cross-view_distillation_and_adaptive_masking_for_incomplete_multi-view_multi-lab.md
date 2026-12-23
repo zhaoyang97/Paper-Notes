@@ -13,8 +13,12 @@ tags:
   - "自适应掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-View Distillation and Adaptive Masking for Incomplete Multi-View Multi-Label Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/](https://papernotes.org/CVPR2026/model_compression/cross-view_distillation_and_adaptive_masking_for_incomplete_multi-view_multi-lab/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Cross-View_Distillation_and_Adaptive_Masking_for_Incomplete_Multi-View_Multi-Label_Classification_CVPR_2026_paper.html)  
 **代码**: 未公开  

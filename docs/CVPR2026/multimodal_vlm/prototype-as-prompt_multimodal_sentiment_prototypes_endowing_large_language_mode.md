@@ -13,8 +13,12 @@ tags:
   - "冻结大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-as-Prompt: Multimodal Sentiment Prototypes Endowing Large Language Models the Capability to Perform Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/](https://papernotes.org/CVPR2026/multimodal_vlm/prototype-as-prompt_multimodal_sentiment_prototypes_endowing_large_language_mode/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Prototype-as-Prompt_Multimodal_Sentiment_Prototypes_Endowing_Large_Language_Models_the_Capability_CVPR_2026_paper.html)  
 **代码**: 待确认  

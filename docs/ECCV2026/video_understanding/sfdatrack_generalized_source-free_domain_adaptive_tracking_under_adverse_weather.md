@@ -13,8 +13,12 @@ tags:
   - "原型投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/sfdatrack_generalized_source-free_domain_adaptive_tracking_under_adverse_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFDATrack: Generalized Source-Free Domain Adaptive Tracking Under Adverse Weather Conditions
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/sfdatrack_generalized_source-free_domain_adaptive_tracking_under_adverse_weather/](https://papernotes.org/ECCV2026/video_understanding/sfdatrack_generalized_source-free_domain_adaptive_tracking_under_adverse_weather/)  
 **会议**: ECCV2026  
 **arXiv**: [2607.00369](https://arxiv.org/abs/2607.00369)  
 **代码**: [https://github.com/watcherBR0/sfdatrack](https://github.com/watcherBR0/sfdatrack)  

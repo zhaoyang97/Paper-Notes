@@ -13,8 +13,12 @@ tags:
   - "Regret Bounds"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Efficient Distributionally Robust Multi-Agent Reinforcement Learning via Online Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/](https://papernotes.org/ICLR2026/llm_safety/sample-efficient_distributionally_robust_multi-agent_reinforcement_learning_via_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.02948](https://arxiv.org/abs/2508.02948)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "LLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Editing LLMs Inject Harm?
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/](https://papernotes.org/AAAI2026/llm_safety/can_editing_llms_inject_harm/)  
 **会议**: AAAI2026  
 **arXiv**: [2407.20224](https://arxiv.org/abs/2407.20224)  
 **代码**: [llm-editing/editing-attack](https://github.com/llm-editing/editing-attack)  

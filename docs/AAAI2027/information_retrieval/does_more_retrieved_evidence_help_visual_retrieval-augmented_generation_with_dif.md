@@ -12,8 +12,12 @@ tags:
   - "来源一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does More Retrieved Evidence Help Visual Retrieval-Augmented Generation with Diffusion Language Models?
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/](https://papernotes.org/AAAI2027/information_retrieval/does_more_retrieved_evidence_help_visual_retrieval-augmented_generation_with_dif/)  
 **会议**: AAAI 2027（主技术赛道录用为作者自报，未独立核实）  
 **arXiv**: [2608.07006](https://arxiv.org/abs/2608.07006)  
 **代码**: [https://github.com/wjkuser/ECF](https://github.com/wjkuser/ECF)  

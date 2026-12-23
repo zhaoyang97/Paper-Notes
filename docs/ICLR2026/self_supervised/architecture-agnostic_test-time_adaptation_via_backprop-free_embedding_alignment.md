@@ -13,8 +13,12 @@ tags:
   - "边缘设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Architecture-Agnostic Test-Time Adaptation via Backprop-Free Embedding Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/](https://papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7kLNGaAHaw](https://openreview.net/forum?id=7kLNGaAHaw)  
 **代码**: https://github.com/TheMaXiao/PEA_TTA  

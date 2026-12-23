@@ -12,8 +12,12 @@ tags:
   - "特征发散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Training Dynamics of Image Restoration Transformers: A Revisit to Layer Normalization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/](https://papernotes.org/ICLR2026/image_restoration/analyzing_the_training_dynamics_of_image_restoration_transformers_a_revisit_to_l/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SbLj5hJXh6](https://openreview.net/forum?id=SbLj5hJXh6)  
 **代码**: https://github.com/2minkyulee/i-LN  

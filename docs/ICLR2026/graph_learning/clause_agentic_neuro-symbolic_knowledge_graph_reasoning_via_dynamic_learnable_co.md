@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/](https://papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=97Qk741ih6](https://openreview.net/forum?id=97Qk741ih6)
 **代码**: 待确认  

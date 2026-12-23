@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPQuant: Efficient and Private Model Training via Dynamic Quantization Scheduling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/](https://papernotes.org/ICLR2026/llm_safety/dpquant_efficient_and_private_model_training_via_dynamic_quantization_scheduling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=neaxYXGYd5](https://openreview.net/forum?id=neaxYXGYd5)  
 **代码**: 待确认  

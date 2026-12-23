@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PADD: Path-Aligned Decompression Distillation for Non-Router Teacher to Guide MoE Student Learning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/](https://papernotes.org/ICML2026/model_compression/padd_path-aligned_decompression_distillation_for_non-router_teacher_to_guide_moe/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.10369](https://arxiv.org/abs/2606.10369)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "MIPS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching with Semidiscrete Couplings
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/](https://papernotes.org/ICLR2026/image_generation/flow_matching_with_semidiscrete_couplings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4EGjzT6w80](https://openreview.net/forum?id=4EGjzT6w80)  
 **代码**: [OTT-JAX (ott-jax/ott)](https://github.com/ott-jax/ott)  

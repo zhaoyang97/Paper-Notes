@@ -12,8 +12,12 @@ tags:
   - "无超参"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Not Hyperparameter-Friendly Optimisation? A Monotonic Adaptive Norm Rescaling Approach For Long-Tailed Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/](https://papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Why_Not_Hyperparameter-Friendly_Optimisation_A_Monotonic_Adaptive_Norm_Rescaling_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zhangshuojackpot/SAMN  

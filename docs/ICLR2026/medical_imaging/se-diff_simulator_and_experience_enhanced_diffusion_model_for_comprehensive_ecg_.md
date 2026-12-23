@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SE-Diff: Simulator and Experience Enhanced Diffusion Model for Comprehensive ECG Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/](https://papernotes.org/ICLR2026/medical_imaging/se-diff_simulator_and_experience_enhanced_diffusion_model_for_comprehensive_ecg_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=95ZV35sBDm](https://openreview.net/forum?id=95ZV35sBDm)  
 **代码**: https://github.com/ignite-abd/SE-Diff  

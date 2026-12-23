@@ -12,8 +12,12 @@ tags:
   - "FMCW 雷达"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar-APLANC: Unsupervised Radar-based Heartbeat Sensing via Augmented Pseudo-Label and Noise Contrast
 
+**网页版**: [https://papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/](https://papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08071](https://arxiv.org/abs/2511.08071)  
 **代码**: [https://github.com/RadarHRSensing/Radar-APLANC](https://github.com/RadarHRSensing/Radar-APLANC)  

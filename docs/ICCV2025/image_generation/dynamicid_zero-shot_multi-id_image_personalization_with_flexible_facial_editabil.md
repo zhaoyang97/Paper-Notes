@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicID: Zero-Shot Multi-ID Image Personalization with Flexible Facial Editability
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/](https://papernotes.org/ICCV2025/image_generation/dynamicid_zero-shot_multi-id_image_personalization_with_flexible_facial_editabil/)  
 
 ## 基本信息
 

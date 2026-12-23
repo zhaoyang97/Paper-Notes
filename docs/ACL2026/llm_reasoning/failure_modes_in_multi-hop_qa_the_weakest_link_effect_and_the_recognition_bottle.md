@@ -13,8 +13,12 @@ tags:
   - "System-2推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Modes in Multi-Hop QA: The Weakest Link Effect and the Recognition Bottleneck
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/](https://papernotes.org/ACL2026/llm_reasoning/failure_modes_in_multi-hop_qa_the_weakest_link_effect_and_the_recognition_bottle/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12499](https://arxiv.org/abs/2601.12499)  
 **代码**: [GitHub](https://github.com/cambridgeltl/weakest-link-effect)  

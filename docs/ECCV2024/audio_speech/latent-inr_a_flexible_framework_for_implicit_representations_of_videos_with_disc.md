@@ -13,8 +13,12 @@ tags:
   - "CLIP Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/](https://papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)  
 **会议**: ECCV2024  
 **arXiv**: [2408.02672](https://arxiv.org/abs/2408.02672)  
 **代码**: 待确认  

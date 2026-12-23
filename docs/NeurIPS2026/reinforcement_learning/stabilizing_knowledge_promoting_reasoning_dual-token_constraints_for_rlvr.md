@@ -13,8 +13,12 @@ tags:
   - "知识保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Knowledge, Promoting Reasoning: Dual-Token Constraints for RLVR
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.15778](https://arxiv.org/abs/2507.15778)  
 **领域**: reinforcement_learning  

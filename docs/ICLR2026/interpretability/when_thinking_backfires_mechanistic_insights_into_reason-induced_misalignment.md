@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Thinking Backfires: Mechanistic Insights into Reasoning-Induced Misalignment
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/](https://papernotes.org/ICLR2026/interpretability/when_thinking_backfires_mechanistic_insights_into_reason-induced_misalignment/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/seacowx/When-Thinking-Backfires  
 **领域**: 可解释性 / AI 安全 / LLM 推理  

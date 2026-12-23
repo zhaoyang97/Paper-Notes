@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/](https://papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2505.24688](https://arxiv.org/abs/2505.24688)  
 **代码**: [alickzhu/Soft-Reasoning](https://github.com/alickzhu/Soft-Reasoning)  

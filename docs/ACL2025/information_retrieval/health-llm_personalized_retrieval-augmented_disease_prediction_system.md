@@ -13,8 +13,12 @@ tags:
   - "个性化健康管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/health-llm_personalized_retrieval-augmented_disease_prediction_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Health-LLM: Personalized Retrieval-Augmented Disease Prediction System
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/health-llm_personalized_retrieval-augmented_disease_prediction_system/](https://papernotes.org/ACL2025/information_retrieval/health-llm_personalized_retrieval-augmented_disease_prediction_system/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.00746](https://arxiv.org/abs/2402.00746)  
 **代码**: 无  

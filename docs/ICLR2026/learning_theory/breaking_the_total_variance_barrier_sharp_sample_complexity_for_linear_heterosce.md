@@ -14,8 +14,12 @@ tags:
   - "G-optimal design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Total Variance Barrier: Sharp Sample Complexity for Linear Heteroscedastic Bandits with Fixed Action Set
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/](https://papernotes.org/ICLR2026/learning_theory/breaking_the_total_variance_barrier_sharp_sample_complexity_for_linear_heterosce/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IkPJocP3ju](https://openreview.net/forum?id=IkPJocP3ju)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "涌现角色"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoSpark: Endogenous Interactive Agent Societies for Unified Long-Horizon Narrative Evolution
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/](https://papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12776](https://arxiv.org/abs/2604.12776)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "安全过滤绕过"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden Dangers of Compositional Generation: Diagnosing Semantic Safety Failures in Text-to-Image Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/](https://papernotes.org/CVPR2026/llm_safety/hidden_dangers_of_compositional_generation_diagnosing_semantic_safety_failures_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hidden_Dangers_of_Compositional_Generation_Diagnosing_Semantic_Safety_Failures_in_CVPR_2026_paper.html)  
 **代码**: 待确认  

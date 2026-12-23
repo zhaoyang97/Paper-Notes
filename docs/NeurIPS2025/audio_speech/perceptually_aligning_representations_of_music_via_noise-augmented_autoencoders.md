@@ -13,8 +13,12 @@ tags:
   - "EEG预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perceptually Aligning Representations of Music via Noise-Augmented Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/](https://papernotes.org/NeurIPS2025/audio_speech/perceptually_aligning_representations_of_music_via_noise-augmented_autoencoders/)  
 **会议**: NeurIPS 2025 (AI for Music Workshop)  
 **arXiv**: [2511.05350](https://arxiv.org/abs/2511.05350)  
 **代码**: [https://github.com/CPJKU/pa-audioic](https://github.com/CPJKU/pa-audioic)  

@@ -13,8 +13,12 @@ tags:
   - "负学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASS3D: Language-Assisted Semi-Supervised 3D Semantic Segmentation with Progressive Unreliable Data Exploitation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 3D视觉 / 语义分割  

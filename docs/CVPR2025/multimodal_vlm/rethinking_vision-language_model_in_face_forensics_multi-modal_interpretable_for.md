@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Vision-Language Model in Face Forensics: Multi-Modal Interpretable Forged Face Detector
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/](https://papernotes.org/CVPR2025/multimodal_vlm/rethinking_vision-language_model_in_face_forensics_multi-modal_interpretable_for/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20188](https://arxiv.org/abs/2503.20188)  
 **代码**: 有（论文提供链接）  

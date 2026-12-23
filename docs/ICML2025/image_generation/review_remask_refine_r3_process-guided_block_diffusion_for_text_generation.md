@@ -14,8 +14,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Review, Remask, Refine (R3): Process-Guided Block Diffusion for Text Generation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/](https://papernotes.org/ICML2025/image_generation/review_remask_refine_r3_process-guided_block_diffusion_for_text_generation/)  
 **会议**: ICML2025 (MOSS Workshop)  
 **arXiv**: [2507.08018](https://arxiv.org/abs/2507.08018)  
 **作者**: Nikita Mounier, Parsa Ideahpour (University of Pennsylvania)

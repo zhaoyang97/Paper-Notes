@@ -13,8 +13,12 @@ tags:
   - "对抗适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Infighting in the Dark: Multi-Label Backdoor Attack in Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/](https://papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.19601](https://arxiv.org/abs/2409.19601)  
 **代码**: 论文中提及已开源  

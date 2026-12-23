@@ -13,8 +13,12 @@ tags:
   - "SGD Convergence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Coresets via Posterior Sampling: Aligning Induced and Full Loss Landscapes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/](https://papernotes.org/NeurIPS2025/optimization/stable_coresets_via_posterior_sampling_aligning_induced_and_full_loss_landscapes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17399](https://arxiv.org/abs/2511.17399)  
 **代码**: [https://github.com/changwk1001/stable-coreset.git](https://github.com/changwk1001/stable-coreset.git)  

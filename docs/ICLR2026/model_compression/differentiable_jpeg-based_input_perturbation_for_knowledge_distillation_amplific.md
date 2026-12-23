@@ -14,8 +14,12 @@ tags:
   - "交替优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable JPEG-based Input Perturbation for Knowledge Distillation Amplification via Conditional Mutual Information Maximization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/](https://papernotes.org/ICLR2026/model_compression/differentiable_jpeg-based_input_perturbation_for_knowledge_distillation_amplific/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZKYPoPn0fP](https://openreview.net/forum?id=ZKYPoPn0fP)  
 **代码**: 待确认  

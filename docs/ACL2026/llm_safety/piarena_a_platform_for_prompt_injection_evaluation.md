@@ -12,8 +12,12 @@ tags:
   - "基准统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIArena: A Platform for Prompt Injection Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/](https://papernotes.org/ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08499](https://arxiv.org/abs/2604.08499)  
 **代码**: [https://github.com/sleeepeer/PIArena](https://github.com/sleeepeer/PIArena)  

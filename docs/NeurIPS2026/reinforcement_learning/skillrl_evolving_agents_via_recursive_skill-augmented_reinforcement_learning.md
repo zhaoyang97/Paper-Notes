@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillRL: Evolving Agents via Recursive Skill-Augmented Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/skillrl_evolving_agents_via_recursive_skill-augmented_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08234](https://arxiv.org/abs/2602.08234)  
 **OpenReview**: [https://openreview.net/forum?id=1BZdDrOyJH](https://openreview.net/forum?id=1BZdDrOyJH)  

@@ -13,8 +13,12 @@ tags:
   - "超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIR-DIFF: Sparse Image Sets Restoration with Multi-View Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/sir-diff_sparse_image_sets_restoration_with_multi-view_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14463](https://arxiv.org/abs/2503.14463)  
 **代码**: [项目页面](https://myc634.github.io/sirdiff/)  

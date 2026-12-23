@@ -13,8 +13,12 @@ tags:
   - "medical image classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIIM: Graph-based Learning of Inter- and Intra-view Dependencies for Multi-view Medical Image Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/](https://papernotes.org/CVPR2025/medical_imaging/giim_graph-based_learning_of_inter-_and_intra-view_dependencies_for_multi-view_m/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09446](https://arxiv.org/abs/2603.09446)  
 **代码**: 待确认  

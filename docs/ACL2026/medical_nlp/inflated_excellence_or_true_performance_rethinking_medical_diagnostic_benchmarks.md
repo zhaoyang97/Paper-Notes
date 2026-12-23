@@ -13,8 +13,12 @@ tags:
   - "LLM可信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/inflated_excellence_or_true_performance_rethinking_medical_diagnostic_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inflated Excellence or True Performance? Rethinking Medical Diagnostic Benchmarks with Dynamic Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/inflated_excellence_or_true_performance_rethinking_medical_diagnostic_benchmarks/](https://papernotes.org/ACL2026/medical_nlp/inflated_excellence_or_true_performance_rethinking_medical_diagnostic_benchmarks/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.09275](https://arxiv.org/abs/2510.09275)  
 **代码**: [官方开源](https://arxiv.org/abs/2510.09275)  

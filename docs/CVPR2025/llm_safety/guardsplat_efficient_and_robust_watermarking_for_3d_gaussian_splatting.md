@@ -14,8 +14,12 @@ tags:
   - "anti-distortion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19895](https://arxiv.org/abs/2411.19895)  
 **代码**: [GitHub](https://github.com/NarcissusEx/GuardSplat)  

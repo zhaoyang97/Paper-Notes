@@ -12,8 +12,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/ordshap_feature_position_importance_for_sequential_black-box_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrdShap: Feature Position Importance for Sequential Black-Box Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/ordshap_feature_position_importance_for_sequential_black-box_models/](https://papernotes.org/NeurIPS2025/interpretability/ordshap_feature_position_importance_for_sequential_black-box_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11855](https://arxiv.org/abs/2507.11855)  
 **代码**: 暂无  

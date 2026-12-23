@@ -13,8 +13,12 @@ tags:
   - "安全性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowGuard: Knowledge-Driven Abstention for Multi-Round Clinical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/](https://papernotes.org/ICLR2026/medical_nlp/knowguard_knowledge-driven_abstention_for_multi-round_clinical_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gQRefH8upx](https://openreview.net/forum?id=gQRefH8upx)  
 **代码**: https://github.com/IcecreamArtist/KnowGuard  

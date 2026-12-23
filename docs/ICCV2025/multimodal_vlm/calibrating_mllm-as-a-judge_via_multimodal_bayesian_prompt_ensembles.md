@@ -13,8 +13,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrating MLLM-as-a-Judge via Multimodal Bayesian Prompt Ensembles
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/](https://papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.08777](https://arxiv.org/abs/2509.08777)  
 **代码**: 无  

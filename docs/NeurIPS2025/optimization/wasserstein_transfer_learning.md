@@ -13,8 +13,12 @@ tags:
   - "分布数据分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wasserstein Transfer Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/](https://papernotes.org/NeurIPS2025/optimization/wasserstein_transfer_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17404](https://arxiv.org/abs/2505.17404)  
 **代码**: [GitHub](https://github.com/h7nian/WaTL)  

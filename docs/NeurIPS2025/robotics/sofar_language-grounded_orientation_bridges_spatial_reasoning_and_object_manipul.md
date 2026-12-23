@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoFar: Language-Grounded Orientation Bridges Spatial Reasoning and Object Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/](https://papernotes.org/NeurIPS2025/robotics/sofar_language-grounded_orientation_bridges_spatial_reasoning_and_object_manipul/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.13143](https://arxiv.org/abs/2502.13143)  
 **作者**: Zekun Qi, Wenyao Zhang, Yufei Ding, Runpei Dong 等 (清华大学, 上海交大, Galbot, 北京大学, UIUC, 上海科技大学)

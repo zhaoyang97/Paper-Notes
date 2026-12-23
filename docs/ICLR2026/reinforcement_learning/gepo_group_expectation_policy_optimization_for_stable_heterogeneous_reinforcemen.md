@@ -13,8 +13,12 @@ tags:
   - "策略陈旧性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEPO: Group Expectation Policy Optimization for Stable Heterogeneous Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/gepo_group_expectation_policy_optimization_for_stable_heterogeneous_reinforcemen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=movNwgQtDt](https://openreview.net/forum?id=movNwgQtDt)  
 **代码**: [https://github.com/HanlardResearch/Hetero-RL](https://github.com/HanlardResearch/Hetero-RL)  

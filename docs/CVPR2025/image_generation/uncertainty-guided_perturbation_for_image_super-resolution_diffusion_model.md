@@ -13,8 +13,12 @@ tags:
   - "区域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-guided Perturbation for Image Super-Resolution Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/uncertainty-guided_perturbation_for_image_super-resolution_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18512](https://arxiv.org/abs/2503.18512)  
 **代码**: [https://github.com/LabShuHangGU/UPSR](https://github.com/LabShuHangGU/UPSR)  

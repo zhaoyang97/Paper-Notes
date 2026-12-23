@@ -13,8 +13,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexFlyWheel: A Scalable Self-Improving Data Generation Framework for Dexterous Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/](https://papernotes.org/NeurIPS2025/robotics/dexflywheel_a_scalable_and_self-improving_data_generation_framework_for_dexterou/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.23829](https://arxiv.org/abs/2509.23829)  
 **代码**: [项目页面](https://DexFlyWheel.github.io)  

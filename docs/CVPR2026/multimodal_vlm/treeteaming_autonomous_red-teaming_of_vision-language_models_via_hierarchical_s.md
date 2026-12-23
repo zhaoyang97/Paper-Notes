@@ -13,8 +13,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeTeaming: Autonomous Red-Teaming of Vision-Language Models via Hierarchical Strategy Exploration
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/](https://papernotes.org/CVPR2026/multimodal_vlm/treeteaming_autonomous_red-teaming_of_vision-language_models_via_hierarchical_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22882](https://arxiv.org/abs/2603.22882)  
 **代码**: [https://github.com/ChunXiaostudy/TreeTeaming](https://github.com/ChunXiaostudy/TreeTeaming)  

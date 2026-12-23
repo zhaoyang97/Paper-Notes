@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Driven Anomaly Detection and Localization with Image-Level Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/](https://papernotes.org/CVPR2026/object_detection/reasoning-driven_anomaly_detection_and_localization_with_image-level_supervision/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27179](https://arxiv.org/abs/2603.27179)  
 **代码**: [GitHub](https://github.com/YizhouJin313/ReADL)  

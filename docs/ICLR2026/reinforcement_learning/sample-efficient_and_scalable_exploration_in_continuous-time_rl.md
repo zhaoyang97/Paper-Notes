@@ -7,7 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-efficient and Scalable Exploration in Continuous-Time RL
+
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/sample-efficient_and_scalable_exploration_in_continuous-time_rl/)  
 
 ## 元信息
 - **会议**: ICLR 2026

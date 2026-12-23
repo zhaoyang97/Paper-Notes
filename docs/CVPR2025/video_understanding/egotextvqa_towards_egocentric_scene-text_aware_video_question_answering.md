@@ -13,8 +13,12 @@ tags:
   - "自中心视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoTextVQA: Towards Egocentric Scene-Text Aware Video Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/](https://papernotes.org/CVPR2025/video_understanding/egotextvqa_towards_egocentric_scene-text_aware_video_question_answering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07411](https://arxiv.org/abs/2502.07411)  
 **代码**: [https://github.com/zhousheng97/EgoTextVQA](https://github.com/zhousheng97/EgoTextVQA)  

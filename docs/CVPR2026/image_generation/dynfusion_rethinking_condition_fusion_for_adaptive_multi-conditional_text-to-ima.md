@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynFusion: Rethinking Condition Fusion for Adaptive Multi-Conditional Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/](https://papernotes.org/CVPR2026/image_generation/dynfusion_rethinking_condition_fusion_for_adaptive_multi-conditional_text-to-ima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_DynFusion_Rethinking_Condition_Fusion_for_Adaptive_Multi-Conditional_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  

@@ -12,8 +12,12 @@ tags:
   - "可操控性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafetyAnalyst: Interpretable, Transparent, and Steerable Safety Moderation for AI Behavior
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/](https://papernotes.org/ICML2025/interpretability/safetyanalyst_interpretable_transparent_and_steerable_safety_moderation_for_ai_b/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.16665](https://arxiv.org/abs/2410.16665)  
 **代码**: [https://jl3676.github.io/SafetyAnalyst/](https://jl3676.github.io/SafetyAnalyst/)  

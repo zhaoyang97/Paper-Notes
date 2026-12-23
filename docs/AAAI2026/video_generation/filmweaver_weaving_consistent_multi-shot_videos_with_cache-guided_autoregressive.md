@@ -13,8 +13,12 @@ tags:
   - "长视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/](https://papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11274](https://arxiv.org/abs/2512.11274)  
 **代码**: [项目页](https://filmweaver.github.io)  

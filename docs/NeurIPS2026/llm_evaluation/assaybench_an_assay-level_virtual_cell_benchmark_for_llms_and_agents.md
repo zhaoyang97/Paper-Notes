@@ -13,8 +13,12 @@ tags:
   - "前沿大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssayBench: An Assay-Level Virtual Cell Benchmark for LLMs and Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/](https://papernotes.org/NeurIPS2026/llm_evaluation/assaybench_an_assay-level_virtual_cell_benchmark_for_llms_and_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10876](https://arxiv.org/abs/2605.10876)  
 **代码**: [https://github.com/Genentech/AssayBench](https://github.com/Genentech/AssayBench)  

@@ -14,8 +14,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridNorm: Towards Stable and Efficient Transformer Training via Hybrid Normalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/](https://papernotes.org/NeurIPS2025/llm_evaluation/hybridnorm_towards_stable_and_efficient_transformer_training_via_hybrid_normaliz/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04598](https://arxiv.org/abs/2503.04598)  
 **代码**: [https://github.com/BryceZhuo/HybridNorm](https://github.com/BryceZhuo/HybridNorm)  

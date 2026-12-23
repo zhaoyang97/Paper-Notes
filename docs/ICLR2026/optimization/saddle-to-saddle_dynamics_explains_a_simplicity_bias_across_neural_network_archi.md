@@ -13,8 +13,12 @@ tags:
   - "梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/](https://papernotes.org/ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.20607](https://arxiv.org/abs/2512.20607)  
 **代码**: 无  

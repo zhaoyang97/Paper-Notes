@@ -13,8 +13,12 @@ tags:
   - "逻辑惰性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Awareness before Action: Mitigating Logical Inertia via Proactive Cognitive Awareness
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/](https://papernotes.org/ACL2026/llm_reasoning/self-awareness_before_action_mitigating_logical_inertia_via_proactive_cognitive_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20413](https://arxiv.org/abs/2604.20413)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "类不平衡去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Selection to Scheduling: Federated Geometry-Aware Correction Makes Exemplar Replay Work Better under Continual Dynamic Heterogeneity
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/](https://papernotes.org/CVPR2026/optimization/from_selection_to_scheduling_federated_geometry-aware_correction_makes_exemplar_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_From_Selection_to_Scheduling_Federated_Geometry-Aware_Correction_Makes_Exemplar_Replay_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "帧质量采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Narrowing the Unknown: Interactive Text-to-Video Retrieval via Uncertainty Minimization
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/](https://papernotes.org/ICCV2025/video_generation/quantifying_and_narrowing_the_unknown_interactive_text-to-video_retrieval_via_un/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15504](https://arxiv.org/abs/2507.15504)  
 **代码**: [GitHub](https://github.com/bingqingzhang/umivr)  

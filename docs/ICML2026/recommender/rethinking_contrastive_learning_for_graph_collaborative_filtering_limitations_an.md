@@ -13,8 +13,12 @@ tags:
   - "类型感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/](https://papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24015](https://arxiv.org/abs/2605.24015)  
 **代码**: https://github.com/geon0325/NT-SSM  

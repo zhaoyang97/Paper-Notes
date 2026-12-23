@@ -13,8 +13,12 @@ tags:
   - "多层级知识解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All-day Multi-scenes Lifelong Vision-and-Language Navigation with Tucker Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/](https://papernotes.org/ICLR2026/robotics/all-day_multi-scenes_lifelong_vision-and-language_navigation_with_tucker_adaptat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.14276](https://arxiv.org/abs/2603.14276)  
 **代码**: [https://ganvin-li.github.io/AlldayWalker/](https://ganvin-li.github.io/AlldayWalker/)  

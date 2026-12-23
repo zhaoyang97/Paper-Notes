@@ -13,8 +13,12 @@ tags:
   - "个性化文本到图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/directional_textual_inversion_for_personalized_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional Textual Inversion for Personalized Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/directional_textual_inversion_for_personalized_text-to-image_generation/](https://papernotes.org/ICLR2026/image_generation/directional_textual_inversion_for_personalized_text-to-image_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.13672](https://arxiv.org/abs/2512.13672)  
 **代码**: [https://github.com/kunheek/dti](https://github.com/kunheek/dti)  

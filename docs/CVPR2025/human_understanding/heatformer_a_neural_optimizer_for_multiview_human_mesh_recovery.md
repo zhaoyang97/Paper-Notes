@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeatFormer: A Neural Optimizer for Multiview Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/](https://papernotes.org/CVPR2025/human_understanding/heatformer_a_neural_optimizer_for_multiview_human_mesh_recovery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04456](https://arxiv.org/abs/2412.04456)  
 **代码**: [https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/](https://vision.ist.i.kyoto-u.ac.jp/research/heatformer/) (项目页面)  

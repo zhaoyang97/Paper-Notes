@@ -13,8 +13,12 @@ tags:
   - "human-in-the-loop"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACT as Human: Multimodal Large Language Model Data Annotation with Critical Thinking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/](https://papernotes.org/NeurIPS2025/vlm_reasoning/act_as_human_multimodal_large_language_model_data_annotation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09833](https://arxiv.org/abs/2511.09833)  
 **代码**: 无  

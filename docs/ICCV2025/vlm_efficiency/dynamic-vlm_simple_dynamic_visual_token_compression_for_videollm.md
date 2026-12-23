@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/](https://papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09530](https://arxiv.org/abs/2412.09530)  
 **代码**: 无  

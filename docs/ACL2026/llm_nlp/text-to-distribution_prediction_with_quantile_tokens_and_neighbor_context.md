@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Distribution Prediction with Quantile Tokens and Neighbor Context
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/](https://papernotes.org/ACL2026/llm_nlp/text-to-distribution_prediction_with_quantile_tokens_and_neighbor_context/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20216](https://arxiv.org/abs/2604.20216)  
 **代码**: [github.com/yilunzhu/text2distribution](https://github.com/yilunzhu/text2distribution)  

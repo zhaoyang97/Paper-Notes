@@ -13,8 +13,12 @@ tags:
   - "遥感基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest
 
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/](https://papernotes.org/ICLR2027/remote_sensing/eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15397](https://arxiv.org/abs/2605.15397)  
 **OpenReview**: [https://openreview.net/forum?id=5PY8CijJHO](https://openreview.net/forum?id=5PY8CijJHO)  

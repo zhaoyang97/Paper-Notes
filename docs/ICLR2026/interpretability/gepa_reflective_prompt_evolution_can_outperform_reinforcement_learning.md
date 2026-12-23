@@ -13,8 +13,12 @@ tags:
   - "GRPO替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/](https://papernotes.org/ICLR2026/interpretability/gepa_reflective_prompt_evolution_can_outperform_reinforcement_learning/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2507.19457](https://arxiv.org/abs/2507.19457)  
 **代码**: [https://github.com/gepa-ai/gepa](https://github.com/gepa-ai/gepa)  

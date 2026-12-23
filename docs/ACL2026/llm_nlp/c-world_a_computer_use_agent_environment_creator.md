@@ -13,8 +13,12 @@ tags:
   - "评测+训练数据引擎"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C-World: A Computer Use Agent Environment Creator
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/](https://papernotes.org/ACL2026/llm_nlp/c-world_a_computer_use_agent_environment_creator/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.06328](https://arxiv.org/abs/2601.06328)  
 **代码**: https://ziqiao-git.github.io/C-World/ (有)  

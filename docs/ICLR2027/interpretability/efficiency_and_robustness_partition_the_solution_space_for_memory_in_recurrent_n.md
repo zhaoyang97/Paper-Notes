@@ -14,8 +14,12 @@ tags:
   - "失配编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiency and robustness partition the solution space for memory in recurrent networks
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/](https://papernotes.org/ICLR2027/interpretability/efficiency_and_robustness_partition_the_solution_space_for_memory_in_recurrent_n/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04697](https://arxiv.org/abs/2610.04697)  
 **OpenReview**: [https://openreview.net/forum?id=M9cjZO1K9C](https://openreview.net/forum?id=M9cjZO1K9C)  

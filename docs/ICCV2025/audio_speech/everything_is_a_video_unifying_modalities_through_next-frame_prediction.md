@@ -13,8 +13,12 @@ tags:
   - "模态统一表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Everything is a Video: Unifying Modalities through Next-Frame Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/](https://papernotes.org/ICCV2025/audio_speech/everything_is_a_video_unifying_modalities_through_next-frame_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.10503](https://arxiv.org/abs/2411.10503)  
 **代码**: 无  

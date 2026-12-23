@@ -13,8 +13,12 @@ tags:
   - "CuTeDSL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CODA: Rewriting Transformer Blocks as GEMM-Epilogue Programs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/](https://papernotes.org/NeurIPS2026/model_compression/coda_rewriting_transformer_blocks_as_gemm_epilogue_programs/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19269](https://arxiv.org/abs/2605.19269)  
 **代码**: [https://github.com/HanGuo97/coda-kernels](https://github.com/HanGuo97/coda-kernels)  

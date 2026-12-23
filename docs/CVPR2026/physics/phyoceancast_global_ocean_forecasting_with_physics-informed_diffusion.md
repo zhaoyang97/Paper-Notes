@@ -13,8 +13,12 @@ tags:
   - "对流-扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyOceanCast: Global Ocean Forecasting with Physics-Informed Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/](https://papernotes.org/CVPR2026/physics/phyoceancast_global_ocean_forecasting_with_physics-informed_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_PhyOceanCast_Global_Ocean_Forecasting_with_Physics-Informed_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  

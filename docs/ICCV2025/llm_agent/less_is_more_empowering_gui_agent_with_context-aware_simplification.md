@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Empowering GUI Agent with Context-Aware Simplification
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/](https://papernotes.org/ICCV2025/llm_agent/less_is_more_empowering_gui_agent_with_context-aware_simplification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03730](https://arxiv.org/abs/2507.03730)  
 **代码**: [github.com/JiuTian-VL/SimpAgent](https://github.com/JiuTian-VL/SimpAgent)  

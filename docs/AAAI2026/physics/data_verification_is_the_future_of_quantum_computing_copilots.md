@@ -13,8 +13,12 @@ tags:
   - "验证优先架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Verification is the Future of Quantum Computing Copilots
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/](https://papernotes.org/AAAI2026/physics/data_verification_is_the_future_of_quantum_computing_copilots/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.04072](https://arxiv.org/abs/2602.04072)  
 **代码**: 无  

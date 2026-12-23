@@ -13,8 +13,12 @@ tags:
   - "收敛加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Compact Spaces with Approximately Normalized Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/](https://papernotes.org/NeurIPS2025/llm_pretraining/learning_in_compact_spaces_with_approximately_normalized_transformer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22014](https://arxiv.org/abs/2505.22014)  
 **代码**: [github.com/automl/anGPT](https://github.com/automl/anGPT)  

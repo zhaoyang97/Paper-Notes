@@ -13,8 +13,12 @@ tags:
   - "跨生成器泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/](https://papernotes.org/CVPR2026/llm_safety/x-avdt_audio-visual_cross-attention_for_robust_deepfake_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_X-AVDT_Audio-Visual_Cross-Attention_for_Robust_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认（原文称 "Code is available at X-AVDT"）  

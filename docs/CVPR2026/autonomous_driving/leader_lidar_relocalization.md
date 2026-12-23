@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEADER: Learning Reliable Local-to-Global Correspondences for LiDAR Relocalization
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/](https://papernotes.org/CVPR2026/autonomous_driving/leader_lidar_relocalization/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.11355](https://arxiv.org/abs/2604.11355)  
 **代码**: [https://github.com/JiansW/LEADER](https://github.com/JiansW/LEADER)  

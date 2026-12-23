@@ -13,8 +13,12 @@ tags:
   - "图扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoinnCARE: Hyperbolic Multi-Modal Learning for Enzyme Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/](https://papernotes.org/ICLR2026/computational_biology/poinncare_hyperbolic_multi-modal_learning_for_enzyme_classification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dGxAYNK6JU](https://openreview.net/forum?id=dGxAYNK6JU)  
 **代码**: https://github.com/kkkkk001/PoinnCARE  

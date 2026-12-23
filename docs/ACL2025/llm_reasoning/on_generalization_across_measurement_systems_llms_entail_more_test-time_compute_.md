@@ -13,8 +13,12 @@ tags:
   - "跨文化NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Generalization across Measurement Systems: LLMs Entail More Test-Time Compute for Underrepresented Cultures
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/](https://papernotes.org/ACL2025/llm_reasoning/on_generalization_across_measurement_systems_llms_entail_more_test-time_compute_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02591](https://arxiv.org/abs/2506.02591)  
 **代码**: [GitHub](https://github.com/MinhDucBui/MeasurementSystemBias)  

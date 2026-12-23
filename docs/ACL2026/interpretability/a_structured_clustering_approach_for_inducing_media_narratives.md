@@ -13,8 +13,12 @@ tags:
   - "框架理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Structured Clustering Approach for Inducing Media Narratives
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/](https://papernotes.org/ACL2026/interpretability/a_structured_clustering_approach_for_inducing_media_narratives/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10368](https://arxiv.org/abs/2604.10368)  
 **代码**: 有（论文提及）  

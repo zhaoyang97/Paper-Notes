@@ -13,8 +13,12 @@ tags:
   - "显著性引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WarpI2I: Image Warping for Image-to-Image Translation
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/](https://papernotes.org/ECCV2026/autonomous_driving/warpi2i_image_warping_for_image-to-image_translation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31018](https://arxiv.org/abs/2606.31018)  
 **代码**: [https://shenzheng2000.github.io/WarpI2I.github.io/](https://shenzheng2000.github.io/WarpI2I.github.io/) (项目页，代码待确认)  

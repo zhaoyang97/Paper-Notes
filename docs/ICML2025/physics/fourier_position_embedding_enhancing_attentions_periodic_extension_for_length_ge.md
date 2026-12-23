@@ -13,8 +13,12 @@ tags:
   - "频谱分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fourier Position Embedding: Enhancing Attention's Periodic Extension for Length Generalization
 
+**网页版**: [https://papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/](https://papernotes.org/ICML2025/physics/fourier_position_embedding_enhancing_attentions_periodic_extension_for_length_ge/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.17739](https://arxiv.org/abs/2412.17739)  
 **代码**: [GitHub](https://github.com/TsinghuaC3I/Fourier-Position-Embedding)  

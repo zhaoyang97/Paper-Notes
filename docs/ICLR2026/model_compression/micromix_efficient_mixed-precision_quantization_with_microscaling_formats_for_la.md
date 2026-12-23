@@ -13,8 +13,12 @@ tags:
   - "算子-算法协同设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroMix: Efficient Mixed-Precision Quantization with Microscaling Formats for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/](https://papernotes.org/ICLR2026/model_compression/micromix_efficient_mixed-precision_quantization_with_microscaling_formats_for_la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P5OKoZdwlB](https://openreview.net/forum?id=P5OKoZdwlB)  
 **代码**: [https://github.com/lwy2020/MicroMix](https://github.com/lwy2020/MicroMix)  

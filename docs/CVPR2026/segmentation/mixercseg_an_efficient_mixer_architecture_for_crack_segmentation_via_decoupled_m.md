@@ -13,8 +13,12 @@ tags:
   - "轻量高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/](https://papernotes.org/CVPR2026/segmentation/mixercseg_an_efficient_mixer_architecture_for_crack_segmentation_via_decoupled_m/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01361](https://arxiv.org/abs/2603.01361)  
 **代码**: [GitHub](https://github.com/spiderforest/MixerCSeg)  

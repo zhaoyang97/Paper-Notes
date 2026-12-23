@@ -13,8 +13,12 @@ tags:
   - "医学图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangDAug: Langevin Data Augmentation for Multi-Source Domain Generalization in Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/](https://papernotes.org/ICML2025/medical_imaging/langdaug_langevin_data_augmentation_for_multi-source_domain_generalization_in_me/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.19659](https://arxiv.org/abs/2505.19659)  
 **代码**: [https://github.com/backpropagator/LangDAug](https://github.com/backpropagator/LangDAug)  

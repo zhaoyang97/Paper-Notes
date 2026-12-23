@@ -14,8 +14,12 @@ tags:
   - "补偿执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongHorizonUI: A Unified Framework for Robust Long-Horizon Task Automation of GUI Agent
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/](https://papernotes.org/ICLR2026/llm_agent/longhorizonui_a_unified_framework_for_robust_long-horizon_task_automation_of_gui/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BK7Mk5d4WE](https://openreview.net/forum?id=BK7Mk5d4WE)  
 **代码**: [https://kane2kang.github.io/LongHorizonUI/](https://kane2kang.github.io/LongHorizonUI/)  

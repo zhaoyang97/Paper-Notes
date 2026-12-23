@@ -12,8 +12,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Deflection and Hallucination in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/](https://papernotes.org/ACL2026/hallucination/benchmarking_deflection_and_hallucination_in_large_vision-language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12033](https://arxiv.org/abs/2604.12033)  
 **代码**: 有（发表后公开）  

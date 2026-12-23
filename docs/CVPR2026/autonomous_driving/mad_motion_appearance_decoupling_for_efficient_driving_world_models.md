@@ -13,8 +13,12 @@ tags:
   - "姿态视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAD: Motion Appearance Decoupling for Efficient Driving World Models
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/](https://papernotes.org/CVPR2026/autonomous_driving/mad_motion_appearance_decoupling_for_efficient_driving_world_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rahimi_MAD_Motion_Appearance_Decoupling_for_efficient_Driving_World_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vita-epfl.github.io/MAD-World-Model/  

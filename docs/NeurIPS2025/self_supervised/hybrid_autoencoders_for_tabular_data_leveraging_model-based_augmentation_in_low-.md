@@ -12,8 +12,12 @@ tags:
   - "低标签学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Autoencoders for Tabular Data: Leveraging Model-Based Augmentation in Low-Label Settings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/](https://papernotes.org/NeurIPS2025/self_supervised/hybrid_autoencoders_for_tabular_data_leveraging_model-based_augmentation_in_low-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06961](https://arxiv.org/abs/2511.06961)  
 **代码**: 无  

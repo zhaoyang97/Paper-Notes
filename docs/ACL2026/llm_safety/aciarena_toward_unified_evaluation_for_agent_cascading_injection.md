@@ -13,8 +13,12 @@ tags:
   - "ACI-Sentinel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACIArena: Toward Unified Evaluation for Agent Cascading Injection
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/](https://papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07775](https://arxiv.org/abs/2604.07775)  
 **代码**: https://github.com/Greysahy/aciarena  

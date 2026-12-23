@@ -12,8 +12,12 @@ tags:
   - "提示词注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_safety/flowsteer_prompt-only_workflow_steering_exposes_planning-time_vulnerabilities_in/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **领域**: 安全  

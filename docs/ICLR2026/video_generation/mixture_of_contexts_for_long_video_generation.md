@@ -14,8 +14,12 @@ tags:
   - "MoC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Contexts for Long Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/](https://papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/)  
 **会议**: ICLR 2026  
 **代码**: [https://primecai.github.io/moc/](https://primecai.github.io/moc/)  
 **领域**: 视频生成 / 长视频 / 稀疏注意力  

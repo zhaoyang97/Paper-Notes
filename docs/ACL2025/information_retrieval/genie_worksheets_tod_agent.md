@@ -13,8 +13,12 @@ tags:
   - "对话状态管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable and Reliable Knowledge-Intensive Task-Oriented Conversational Agents with Declarative Genie Worksheets
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/](https://papernotes.org/ACL2025/information_retrieval/genie_worksheets_tod_agent/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.05674](https://arxiv.org/abs/2407.05674)  
 **代码**: [https://github.com/stanford-oval/genie-worksheets](https://github.com/stanford-oval/genie-worksheets)  

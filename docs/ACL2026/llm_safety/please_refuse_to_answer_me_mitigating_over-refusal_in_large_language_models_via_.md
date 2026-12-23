@@ -13,8 +13,12 @@ tags:
   - "自适应解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Please Refuse to Answer Me: Mitigating Over-Refusal in LLMs via Adaptive Contrastive Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/](https://papernotes.org/ACL2026/llm_safety/please_refuse_to_answer_me_mitigating_over-refusal_in_large_language_models_via_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17132](https://arxiv.org/abs/2604.17132)  
 **代码**: [GitHub](https://github.com/OutdoorManofML/AdaCD)  

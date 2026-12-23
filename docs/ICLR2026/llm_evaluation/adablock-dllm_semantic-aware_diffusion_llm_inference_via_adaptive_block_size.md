@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaBlock-dLLM: Semantic-Aware Diffusion LLM Inference via Adaptive Block Size
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/](https://papernotes.org/ICLR2026/llm_evaluation/adablock-dllm_semantic-aware_diffusion_llm_inference_via_adaptive_block_size/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26432](https://arxiv.org/abs/2509.26432)  
 **代码**: [https://github.com/lgxi24/AdaBlock-dLLM](https://github.com/lgxi24/AdaBlock-dLLM)  

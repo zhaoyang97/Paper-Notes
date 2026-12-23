@@ -13,8 +13,12 @@ tags:
   - "解耦评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni IIE Bench: Benchmarking the Practical Capabilities of Image Editing Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/](https://papernotes.org/CVPR2026/image_generation/omni_iie_bench_benchmarking_the_practical_capabilities_of_image_editing_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Omni_IIE_Bench_Benchmarking_the_Practical_Capabilities_of_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/Young-2000/OmniIIEBench  

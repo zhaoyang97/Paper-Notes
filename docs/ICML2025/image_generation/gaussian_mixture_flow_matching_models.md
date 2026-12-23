@@ -13,8 +13,12 @@ tags:
   - "CFG 过饱和修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Mixture Flow Matching Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/](https://papernotes.org/ICML2025/image_generation/gaussian_mixture_flow_matching_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.05304](https://arxiv.org/abs/2504.05304)  
 **代码**: [https://github.com/Hschen1995/GMFlow](https://github.com/Hschen1995/GMFlow)  

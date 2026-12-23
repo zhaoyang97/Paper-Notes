@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCULPT: Systematic Tuning of Long Prompts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/](https://papernotes.org/ACL2025/llm_nlp/sculpt_systematic_tuning_of_long_prompts/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.20788](https://arxiv.org/abs/2410.20788)  
 **代码**: 无  

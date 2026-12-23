@@ -13,8 +13,12 @@ tags:
   - "平滑加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CTC-DRO: Robust Optimization for Reducing Language Disparities in Speech Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/](https://papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt40xuRBA9](https://openreview.net/forum?id=yt40xuRBA9)  
 **代码**: https://github.com/Bartelds/ctc-dro  

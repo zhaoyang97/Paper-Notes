@@ -13,8 +13,12 @@ tags:
   - "可微分几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry in Style: 3D Stylization via Surface Normal Deformation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/](https://papernotes.org/CVPR2025/3d_generation/geometry_in_style_3d_stylization_via_surface_normal_deformation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23241](https://arxiv.org/abs/2503.23241)  
 **代码**: [https://threedle.github.io/geometry-in-style](https://threedle.github.io/geometry-in-style)  

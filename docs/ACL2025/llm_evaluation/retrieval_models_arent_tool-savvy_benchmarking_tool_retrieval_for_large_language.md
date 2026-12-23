@@ -7,7 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models
+
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/](https://papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/)  
 
 ## 论文信息
 

@@ -14,8 +14,12 @@ tags:
   - "步长无调参"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DADA: Dual Averaging with Distance Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/](https://papernotes.org/ICLR2026/optimization/dada_dual_averaging_with_distance_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t4WNcclzLE](https://openreview.net/forum?id=t4WNcclzLE)  
 **代码**: 待确认  

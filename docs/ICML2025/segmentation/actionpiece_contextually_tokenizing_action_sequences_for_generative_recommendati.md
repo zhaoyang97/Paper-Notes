@@ -7,7 +7,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation
+
+**网页版**: [https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/](https://papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_for_generative_recommendati/)  
 
 ## 一句话总结
 

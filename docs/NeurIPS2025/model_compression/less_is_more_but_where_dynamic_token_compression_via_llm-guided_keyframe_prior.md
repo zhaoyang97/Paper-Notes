@@ -13,8 +13,12 @@ tags:
   - "keyframe-selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More but Where: Dynamic Token Compression via LLM-Guided Keyframe Prior
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/](https://papernotes.org/NeurIPS2025/model_compression/less_is_more_but_where_dynamic_token_compression_via_llm-guided_keyframe_prior/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.06866](https://arxiv.org/abs/2512.06866)  
 **代码**: 无  

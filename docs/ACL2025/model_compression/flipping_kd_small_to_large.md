@@ -13,8 +13,12 @@ tags:
   - "representation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flipping Knowledge Distillation: Leveraging Small Models' Expertise to Enhance LLMs in Text Matching
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/](https://papernotes.org/ACL2025/model_compression/flipping_kd_small_to_large/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.05617](https://arxiv.org/abs/2507.05617)  
 **代码**: 无  

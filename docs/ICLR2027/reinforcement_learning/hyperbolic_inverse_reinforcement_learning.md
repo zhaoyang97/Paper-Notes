@@ -13,8 +13,12 @@ tags:
   - "联合特征编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Inverse Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/hyperbolic_inverse_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.42104](https://arxiv.org/abs/2610.42104)  
 **OpenReview**: [https://openreview.net/forum?id=V7TOJEo6ZT](https://openreview.net/forum?id=V7TOJEo6ZT)  

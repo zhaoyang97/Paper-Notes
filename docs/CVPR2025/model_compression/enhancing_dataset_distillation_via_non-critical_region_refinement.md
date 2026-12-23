@@ -13,8 +13,12 @@ tags:
   - "距离表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Dataset Distillation via Non-Critical Region Refinement
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/](https://papernotes.org/CVPR2025/model_compression/enhancing_dataset_distillation_via_non-critical_region_refinement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18267](https://arxiv.org/abs/2503.18267)  
 **代码**: [https://github.com/tmtuan1307/NRR-DD](https://github.com/tmtuan1307/NRR-DD)  

@@ -14,8 +14,12 @@ tags:
   - "self-distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/](https://papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07062](https://arxiv.org/abs/2511.07062)  
 **代码**: 待确认  

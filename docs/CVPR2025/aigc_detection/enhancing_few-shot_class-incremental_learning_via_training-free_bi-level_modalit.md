@@ -14,8 +14,12 @@ tags:
   - "视觉原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Few-Shot Class-Incremental Learning via Training-Free Bi-Level Modality Calibration
 
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/](https://papernotes.org/CVPR2025/aigc_detection/enhancing_few-shot_class-incremental_learning_via_training-free_bi-level_modalit/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/yychen016/BiMC](https://github.com/yychen016/BiMC)  
 **领域**: 小样本增量学习 / 视觉语言模型  

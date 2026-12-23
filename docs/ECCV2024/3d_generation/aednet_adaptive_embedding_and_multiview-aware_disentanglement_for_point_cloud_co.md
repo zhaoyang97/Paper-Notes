@@ -13,8 +13,12 @@ tags:
   - "几何理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AEDNet: Adaptive Embedding and Multiview-Aware Disentanglement for Point Cloud Completion
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/](https://papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 3D生成与编辑  

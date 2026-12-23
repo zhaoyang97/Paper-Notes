@@ -13,8 +13,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTS-VAR: A Test-Time Scaling Framework for Visual Auto-Regressive Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/](https://papernotes.org/NeurIPS2025/llm_reasoning/tts-var_a_test-time_scaling_framework_for_visual_auto-regressive_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.18537](https://arxiv.org/abs/2507.18537)  
 **代码**: [GitHub](https://github.com/ali-vilab/TTS-VAR)  

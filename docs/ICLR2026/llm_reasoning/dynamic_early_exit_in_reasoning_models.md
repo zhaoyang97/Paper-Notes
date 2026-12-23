@@ -14,8 +14,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Early Exit in Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/dynamic_early_exit_in_reasoning_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [https://openreview.net/forum?id=NpU7ZXafRi](https://openreview.net/forum?id=NpU7ZXafRi)  
 **代码**: [https://github.com/iie-ycx/DEER](https://github.com/iie-ycx/DEER)  

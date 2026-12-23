@@ -13,8 +13,12 @@ tags:
   - "inference acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchy Decoding: A Training-free Parallel Decoding Strategy for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/](https://papernotes.org/ICLR2026/llm_efficiency/hierarchy_decoding_a_training-free_parallel_decoding_strategy_for_diffusion_larg/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZsIQUjQtdW](https://openreview.net/forum?id=ZsIQUjQtdW)  
 **代码**: [https://github.com/inclusionAI/dInfer](https://github.com/inclusionAI/dInfer)  

@@ -13,8 +13,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Robustness of Verbal Confidence of LLMs in Adversarial Attacks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_robustness_of_verbal_confidence_of_llms_in_adversarial_attacks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06489](https://arxiv.org/abs/2507.06489)  
 **代码**: 无  

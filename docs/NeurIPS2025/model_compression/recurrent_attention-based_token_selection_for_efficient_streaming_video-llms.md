@@ -13,8 +13,12 @@ tags:
   - "Video-LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Attention-based Token Selection for Efficient Streaming Video-LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/](https://papernotes.org/NeurIPS2025/model_compression/recurrent_attention-based_token_selection_for_efficient_streaming_video-llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17364](https://arxiv.org/abs/2510.17364)  
 **代码**: 暂无  

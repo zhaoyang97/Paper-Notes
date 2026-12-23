@@ -13,8 +13,12 @@ tags:
   - "视觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart Parsing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_self-refine_a_pixel-guided_paradigm_for_accurate_chart_parsing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RI0oNr1b0y](https://openreview.net/forum?id=RI0oNr1b0y)  
 **代码**: https://github.com/InternLM/VSR  

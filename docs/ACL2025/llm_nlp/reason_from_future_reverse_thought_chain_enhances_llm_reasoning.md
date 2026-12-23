@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason from Future: Reverse Thought Chain Enhances LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/](https://papernotes.org/ACL2025/llm_nlp/reason_from_future_reverse_thought_chain_enhances_llm_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03673](https://arxiv.org/abs/2506.03673)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "稳定性-可塑性平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BECAME: BayEsian Continual Learning with Adaptive Model MErging
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/](https://papernotes.org/ICML2025/model_compression/became_bayesian_continual_learning_with_adaptive_model_merging/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.02666](https://arxiv.org/abs/2504.02666)  
 **代码**: [https://github.com/limei0818/BECAME](https://github.com/limei0818/BECAME)  

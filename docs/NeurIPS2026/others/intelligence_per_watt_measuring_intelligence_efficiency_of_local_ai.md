@@ -12,8 +12,12 @@ tags:
   - "边缘推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intelligence per Watt: Measuring Intelligence Efficiency of Local AI
 
+**网页版**: [https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/](https://papernotes.org/NeurIPS2026/others/intelligence_per_watt_measuring_intelligence_efficiency_of_local_ai/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.07885](https://arxiv.org/abs/2511.07885)  
 **领域**: 其他  

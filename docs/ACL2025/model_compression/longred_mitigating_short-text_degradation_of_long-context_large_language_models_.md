@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/](https://papernotes.org/ACL2025/model_compression/longred_mitigating_short-text_degradation_of_long-context_large_language_models_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.07365](https://arxiv.org/abs/2502.07365)  
 **代码**: [https://github.com/RUCAIBox/LongReD](https://github.com/RUCAIBox/LongReD)  

@@ -13,8 +13,12 @@ tags:
   - "信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GCAL: Adapting Graph Models to Evolving Domain Shifts
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/](https://papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.16860](https://arxiv.org/abs/2505.16860)  
 **代码**: [https://github.com/joe817/GCAL](https://github.com/joe817/GCAL)  

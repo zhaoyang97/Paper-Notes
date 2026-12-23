@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACTG-ARL: Differentially Private Conditional Text Generation with RL-Boosted Control
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/](https://papernotes.org/ICML2026/llm_safety/actg-arl_differentially_private_conditional_text_generation_with_rl-boosted_cont/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.18232](https://arxiv.org/abs/2510.18232)  
 **代码**: https://github.com/actg-arl/ACTG-ARL  

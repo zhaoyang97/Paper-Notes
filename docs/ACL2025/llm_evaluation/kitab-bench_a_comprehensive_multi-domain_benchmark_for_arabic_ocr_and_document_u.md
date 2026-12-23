@@ -13,8 +13,12 @@ tags:
   - "多领域评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/](https://papernotes.org/ACL2025/llm_evaluation/kitab-bench_a_comprehensive_multi-domain_benchmark_for_arabic_ocr_and_document_u/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14949](https://arxiv.org/abs/2502.14949)  
 **代码**: [有](https://mbzuai-oryx.github.io/KITAB-Bench/)  

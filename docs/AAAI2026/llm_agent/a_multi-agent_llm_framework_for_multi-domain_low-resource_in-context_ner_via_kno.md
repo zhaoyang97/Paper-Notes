@@ -15,8 +15,12 @@ tags:
   - "反思纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KDR-Agent: A Multi-Agent LLM Framework for Multi-Domain Low-Resource In-Context NER via Knowledge Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/](https://papernotes.org/AAAI2026/llm_agent/a_multi-agent_llm_framework_for_multi-domain_low-resource_in-context_ner_via_kno/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19083](https://arxiv.org/abs/2511.19083)  
 **代码**: [GitHub](https://github.com/MWXGOD/KDR-Agent)  

@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The False Promise of Zero-Shot Super-Resolution in Machine-Learned Operators
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/](https://papernotes.org/ICLR2026/physics/the_false_promise_of_zero-shot_super-resolution_in_machine-learned_operators/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hkF7ZM7fEp](https://openreview.net/forum?id=hkF7ZM7fEp)  
 **代码**: https://github.com/msakarvadia/operator_aliasing  

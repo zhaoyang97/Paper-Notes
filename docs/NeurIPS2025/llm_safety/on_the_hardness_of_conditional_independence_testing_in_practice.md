@@ -15,8 +15,12 @@ tags:
   - "因果发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Hardness of Conditional Independence Testing In Practice
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/](https://papernotes.org/NeurIPS2025/llm_safety/on_the_hardness_of_conditional_independence_testing_in_practice/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.14000](https://arxiv.org/abs/2512.14000)  
 **作者**: Zheng He (UBC), Roman Pogodin (McGill/Mila), Yazhe Li (Microsoft AI), Namrata Deka (CMU), Arthur Gretton (UCL Gatsby), Danica J. Sutherland (UBC/Amii)  

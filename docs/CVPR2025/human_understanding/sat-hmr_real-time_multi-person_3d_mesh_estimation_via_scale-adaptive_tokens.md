@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAT-HMR: Real-Time Multi-Person 3D Mesh Estimation via Scale-Adaptive Tokens
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/](https://papernotes.org/CVPR2025/human_understanding/sat-hmr_real-time_multi-person_3d_mesh_estimation_via_scale-adaptive_tokens/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19824](https://arxiv.org/abs/2411.19824)  
 **代码**: [项目主页](https://ChiSu001.github.io/SAT-HMR/)  

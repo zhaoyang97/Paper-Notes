@@ -14,8 +14,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Deep Learning via Implicit Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/](https://papernotes.org/ICLR2026/learning_theory/variational_deep_learning_via_implicit_regularization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WsN88Ns0i6](https://openreview.net/forum?id=WsN88Ns0i6)  
 **代码**: https://github.com/inferno-ml/inferno  

@@ -13,8 +13,12 @@ tags:
   - "多模态对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextualized Visual Personalization in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/contextualized_visual_personalization_in_vision-language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2602.03454](https://arxiv.org/abs/2602.03454)  
 **代码**: https://oyt9306.github.io/covip.github.io/ (项目主页)  

@@ -12,8 +12,12 @@ tags:
   - "特征图评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNN as Linear Transformer: A Closer Investigation into Representational Potentials of Visual Mamba Models
 
+**网页版**: [https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/](https://papernotes.org/CVPR2026/others/rnn_as_linear_transformer_a_closer_investigation_into_representational_potential/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RNN_as_Linear_Transformer_A_Closer_Investigation_into_Representational_Potentials_CVPR_2026_paper.html)  
 **代码**: https://github.com/yangtiming/Dino-Mamba  

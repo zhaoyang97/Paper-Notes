@@ -13,8 +13,12 @@ tags:
   - "遥感表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Representations of Satellite Images From Metadata Supervision
 
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/](https://papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)  
 **会议**: ECCV 2024  
 **论文**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3849_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/preligens-lab/satmip)  

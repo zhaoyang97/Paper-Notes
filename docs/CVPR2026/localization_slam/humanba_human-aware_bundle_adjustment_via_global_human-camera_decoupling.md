@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanBA: Human-Aware Bundle Adjustment via Global Human-Camera Decoupling
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/](https://papernotes.org/CVPR2026/localization_slam/humanba_human-aware_bundle_adjustment_via_global_human-camera_decoupling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_HumanBA_Human-Aware_Bundle_Adjustment_via_Global_Human-Camera_Decoupling_CVPR_2026_paper.html)  
 **代码**: https://github.com/MartaYang/HumanBA  

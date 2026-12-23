@@ -13,8 +13,12 @@ tags:
   - "CEM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent World Models Should Plan with Distances Along the Latent Manifold
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/](https://papernotes.org/ICLR2027/reinforcement_learning/latent_world_models_should_plan_with_distances_along_the_latent_manifold/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.25013](https://arxiv.org/abs/2610.25013)  
 **OpenReview**: [https://openreview.net/forum?id=7Hj6NN2ymu](https://openreview.net/forum?id=7Hj6NN2ymu)  

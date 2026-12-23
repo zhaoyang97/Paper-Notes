@@ -13,8 +13,12 @@ tags:
   - "光度立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Field-Based 3D Surface Reconstruction of Microstructures from Multi-Detector Signals in Scanning Electron Microscopy
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_field-based_3d_surface_reconstruction_of_microstructures_from_multi-detec/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.04728](https://arxiv.org/abs/2508.04728)  
 **代码**: [https://github.com/zju3dv/NFH-SEM](https://github.com/zju3dv/NFH-SEM)  

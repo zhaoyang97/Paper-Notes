@@ -13,8 +13,12 @@ tags:
   - "3D场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Semantic Scene Completion via Masked Recurrent Networks
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/](https://papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17661](https://arxiv.org/abs/2507.17661)  
 **代码**: [alanWXZ/MonoMRN](https://github.com/alanWXZ/MonoMRN)  

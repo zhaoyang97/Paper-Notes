@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Space-Time Video Super-Resolution with 3D Fourier Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/](https://papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bLmImy7g1w](https://openreview.net/forum?id=bLmImy7g1w)  
 **代码**: 项目页 https://v3vsr.github.io  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_videos_multimodal_tool-augmented_reinforcement_learning_for_long_v/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Thinking_With_Videos_Multimodal_Tool-Augmented_Reinforcement_Learning_for_Long_Video_CVPR_2026_paper.html)  
 **代码**: 项目页（论文称 "Code is available at the project page"，未给出具体 URL ⚠️）  

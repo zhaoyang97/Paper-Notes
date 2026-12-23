@@ -13,8 +13,12 @@ tags:
   - "分类器自由引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAODiff: Human-Aware One-Step Diffusion via Dual-Prompt Guidance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/](https://papernotes.org/NeurIPS2025/segmentation/haodiff_human-aware_one-step_diffusion_via_dual-prompt_guidance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19742](https://arxiv.org/abs/2505.19742)  
 **代码**: [有](https://github.com/gobunu/HAODiff)  

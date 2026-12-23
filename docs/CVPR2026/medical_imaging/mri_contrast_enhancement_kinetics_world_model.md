@@ -14,8 +14,12 @@ tags:
   - "DCE-MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRI Contrast Enhancement Kinetics World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/](https://papernotes.org/CVPR2026/medical_imaging/mri_contrast_enhancement_kinetics_world_model/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19285](https://arxiv.org/abs/2602.19285)  
 **代码**: [GitHub](https://github.com/DD0922/MRI-Contrast-Enhancement-Kinetics-World-Model)  

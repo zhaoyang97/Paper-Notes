@@ -13,8 +13,12 @@ tags:
   - "自回归/非自回归模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Segment for Vehicle Routing Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/](https://papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pN261iTKvr](https://openreview.net/forum?id=pN261iTKvr)  
 **代码**: 待确认  

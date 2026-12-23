@@ -13,8 +13,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGION: Learning to Ground and Explain for Synthetic Image Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/](https://papernotes.org/ICCV2025/segmentation/legion_learning_to_ground_and_explain_for_synthetic_image_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.15264](https://arxiv.org/abs/2503.15264)  
 **代码**: [opendatalab.github.io/LEGION](https://opendatalab.github.io/LEGION)  

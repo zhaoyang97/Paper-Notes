@@ -13,8 +13,12 @@ tags:
   - "场景建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneGenAgent: Precise Industrial Scene Generation with Coding Agent
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/](https://papernotes.org/ACL2025/code_intelligence/scenegenagent_precise_industrial_scene_generation_with_coding_agent/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.21909](https://arxiv.org/abs/2410.21909)  
 **代码**: [https://github.com/THUDM/SceneGenAgent](https://github.com/THUDM/SceneGenAgent)  

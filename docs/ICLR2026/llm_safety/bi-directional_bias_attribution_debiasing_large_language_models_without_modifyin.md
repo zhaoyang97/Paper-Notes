@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-directional Bias Attribution: Debiasing Large Language Models without Modifying Prompts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/](https://papernotes.org/ICLR2026/llm_safety/bi-directional_bias_attribution_debiasing_large_language_models_without_modifyin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mUTN9VIaSy](https://openreview.net/forum?id=mUTN9VIaSy)  
 **代码**: https://github.com/XMUDeepLIT/Bi-directional-Bias-Attribution  

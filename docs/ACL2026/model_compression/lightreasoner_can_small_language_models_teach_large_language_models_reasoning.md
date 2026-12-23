@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightReasoner: Can Small Language Models Teach Large Language Models Reasoning?
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/](https://papernotes.org/ACL2026/model_compression/lightreasoner_can_small_language_models_teach_large_language_models_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.07962](https://arxiv.org/abs/2510.07962)  
 **代码**: https://github.com/HKUDS/LightReasoner  

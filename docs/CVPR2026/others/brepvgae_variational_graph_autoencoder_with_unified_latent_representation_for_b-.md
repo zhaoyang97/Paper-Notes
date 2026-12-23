@@ -12,8 +12,12 @@ tags:
   - "CAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrepVGAE: Variational Graph Autoencoder with Unified Latent Representation for B-rep
 
+**网页版**: [https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/](https://papernotes.org/CVPR2026/others/brepvgae_variational_graph_autoencoder_with_unified_latent_representation_for_b-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_BrepVGAE_Variational_Graph_Autoencoder_with_Unified_Latent_Representation_for_B-rep_CVPR_2026_paper.html)  
 **代码**: 无  

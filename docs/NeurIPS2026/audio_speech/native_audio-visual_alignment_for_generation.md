@@ -13,8 +13,12 @@ tags:
   - "分类器无关引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native Audio-Visual Alignment for Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/](https://papernotes.org/NeurIPS2026/audio_speech/native_audio-visual_alignment_for_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30073](https://arxiv.org/abs/2605.30073)  
 **OpenReview**: [https://openreview.net/forum?id=teLwLWInBc](https://openreview.net/forum?id=teLwLWInBc)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAP: Targeted Redirecting of Agentic Preferences
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/](https://papernotes.org/NeurIPS2025/llm_safety/trap_targeted_redirecting_of_agentic_preferences/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23518](https://arxiv.org/abs/2505.23518)  
 **代码**: [https://github.com/uiuc-focal-lab/TRAP](https://github.com/uiuc-focal-lab/TRAP)  

@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards General Visual-Linguistic Face Forgery Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/](https://papernotes.org/CVPR2025/llm_safety/towards_general_visual-linguistic_face_forgery_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2307.16545](https://arxiv.org/abs/2307.16545)  
 **代码**: 无  

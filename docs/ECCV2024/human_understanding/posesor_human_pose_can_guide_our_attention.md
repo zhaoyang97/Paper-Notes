@@ -13,8 +13,12 @@ tags:
   - "姿态感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseSOR: Human Pose Can Guide Our Attention
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/guanhuankang/ECCV24PoseSOR](https://github.com/guanhuankang/ECCV24PoseSOR)  
 **领域**: 人体理解 / 显著性检测  

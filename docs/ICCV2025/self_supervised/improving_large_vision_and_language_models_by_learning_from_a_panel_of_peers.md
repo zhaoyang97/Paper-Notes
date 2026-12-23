@@ -13,8 +13,12 @@ tags:
   - "奖励建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Large Vision and Language Models by Learning from a Panel of Peers
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/](https://papernotes.org/ICCV2025/self_supervised/improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/)  
 **会议**: ICCV2025  
 **arXiv**: [2509.01610](https://arxiv.org/abs/2509.01610)  
 **代码**: -  

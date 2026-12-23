@@ -13,8 +13,12 @@ tags:
   - "DiffuAgent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Bitter Lesson of Diffusion Language Models for Agentic Workflows: A Comprehensive Reality Check
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/](https://papernotes.org/ACL2026/llm_agent/the_bitter_lesson_of_diffusion_language_models_for_agentic_workflows_a_comprehen/)  
 **会议**: ACL2026  
 **arXiv**: [2601.12979](https://arxiv.org/abs/2601.12979)  
 **代码**: 无  

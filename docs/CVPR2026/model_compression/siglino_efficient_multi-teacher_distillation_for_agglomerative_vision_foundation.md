@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/](https://papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 sofianchay.github.io/amoe（释放 OpenLVD200M 数据集 + 5 个蒸馏 checkpoint）  

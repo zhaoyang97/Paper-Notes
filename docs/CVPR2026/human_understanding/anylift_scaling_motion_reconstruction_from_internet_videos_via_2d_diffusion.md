@@ -13,8 +13,12 @@ tags:
   - "多视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyLift: Scaling Motion Reconstruction from Internet Videos via 2D Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/](https://papernotes.org/CVPR2026/human_understanding/anylift_scaling_motion_reconstruction_from_internet_videos_via_2d_diffusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17818](https://arxiv.org/abs/2604.17818)  
 **代码**: 项目页有视频结果（论文未给出明确仓库链接）  

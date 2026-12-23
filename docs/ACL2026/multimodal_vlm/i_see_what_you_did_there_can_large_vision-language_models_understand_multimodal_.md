@@ -13,8 +13,12 @@ tags:
   - "Pun-CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "I See What You Did There": Can Large Vision-Language Models Understand Multimodal Puns?
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/](https://papernotes.org/ACL2026/multimodal_vlm/i_see_what_you_did_there_can_large_vision-language_models_understand_multimodal_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05930](https://arxiv.org/abs/2604.05930)  
 **代码**: 待确认（论文未明确给出）  

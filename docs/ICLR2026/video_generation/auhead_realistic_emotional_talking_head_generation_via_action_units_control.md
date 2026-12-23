@@ -13,8 +13,12 @@ tags:
   - "可控扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AUHead: Realistic Emotional Talking Head Generation via Action Units Control
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/](https://papernotes.org/ICLR2026/video_generation/auhead_realistic_emotional_talking_head_generation_via_action_units_control/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dmzlAUkulz](https://openreview.net/forum?id=dmzlAUkulz)  
 **代码**: https://github.com/laura990501/AUHead_ICLR  

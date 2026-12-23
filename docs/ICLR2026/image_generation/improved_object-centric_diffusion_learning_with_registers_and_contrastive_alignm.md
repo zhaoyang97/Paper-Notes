@@ -13,8 +13,12 @@ tags:
   - "组合式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Object-Centric Diffusion Learning with Registers and Contrastive Alignment (CODA)
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/](https://papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.01224](https://arxiv.org/abs/2601.01224)  
 **代码**: [GitHub](https://github.com/sony/coda)  

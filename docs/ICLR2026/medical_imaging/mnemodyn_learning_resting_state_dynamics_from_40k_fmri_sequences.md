@@ -15,8 +15,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MnemoDyn: Learning Resting State Dynamics from 40K fMRI Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/](https://papernotes.org/ICLR2026/medical_imaging/mnemodyn_learning_resting_state_dynamics_from_40k_fmri_sequences/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zexMILcQOV](https://openreview.net/forum?id=zexMILcQOV)  
 **代码**: [https://github.com/vsingh-group/mnemodyn](https://github.com/vsingh-group/mnemodyn)  

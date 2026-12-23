@@ -13,8 +13,12 @@ tags:
   - "音色一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/](https://papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03632](https://arxiv.org/abs/2601.03632)  
 **代码**: https://cucl-2.github.io/Restyle-TTS  

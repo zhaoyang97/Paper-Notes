@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linking Process to Outcome: Conditional Reward Modeling for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/linking_process_to_outcome_conditional_reward_modeling_for_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4DJoBOQNd0](https://openreview.net/forum?id=4DJoBOQNd0)  
 **代码**: [https://foundation-model-research.github.io/CRM](https://foundation-model-research.github.io/CRM)  

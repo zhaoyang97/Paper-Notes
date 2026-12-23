@@ -13,8 +13,12 @@ tags:
   - "专家自标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyMerge: From Non-Interference to Synergistic Merging via Single-Layer Adaptation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/](https://papernotes.org/ICML2026/optimization/symerge_from_non-interference_to_synergistic_merging_via_single-layer_adaptation/)  
 **会议**: ICML 2026  
 **arXiv**: [2412.19098](https://arxiv.org/abs/2412.19098)  
 **代码**: https://aim-skku.github.io/SyMerge (有)  

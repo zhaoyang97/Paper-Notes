@@ -12,8 +12,12 @@ tags:
   - "递归场景状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/](https://papernotes.org/AAAI2027/3d_reconstruction/robust3r_feed-forward_3d_reconstruction_from_unreliable_multimodal_data/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.06591](https://arxiv.org/abs/2612.06591)  
 **论文**: [https://arxiv.org/abs/2612.06591](https://arxiv.org/abs/2612.06591)  

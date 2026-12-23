@@ -13,8 +13,12 @@ tags:
   - "少样本分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Show and Segment: Universal Medical Image Segmentation via In-Context Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/](https://papernotes.org/CVPR2025/medical_imaging/show_and_segment_universal_medical_image_segmentation_via_in-context_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19359](https://arxiv.org/abs/2503.19359)  
 **代码**: 无  

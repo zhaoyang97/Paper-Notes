@@ -13,8 +13,12 @@ tags:
   - "全局上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagine Before Concentration: Diffusion-Guided Registers Enhance Partially Relevant Video Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/](https://papernotes.org/CVPR2026/image_generation/imagine_before_concentration_diffusion-guided_registers_enhance_partially_releva/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03653](https://arxiv.org/abs/2604.03653)  
 **代码**: [https://github.com/lijun2005/CVPR26-DreamPRVR](https://github.com/lijun2005/CVPR26-DreamPRVR)  

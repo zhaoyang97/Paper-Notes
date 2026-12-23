@@ -13,8 +13,12 @@ tags:
   - "上下文分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffDecompose: Layer-Wise Decomposition of Alpha-Composited Images via Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/](https://papernotes.org/CVPR2026/image_restoration/diffdecompose_layer-wise_decomposition_of_alpha-composited_images_via_diffusion_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DiffDecompose_Layer-Wise_Decomposition_of_Alpha-Composited_Images_via_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wangzt1121/DiffDecompose  

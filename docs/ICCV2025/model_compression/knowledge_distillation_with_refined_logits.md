@@ -12,8 +12,12 @@ tags:
   - "教师纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation with Refined Logits
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/](https://papernotes.org/ICCV2025/model_compression/knowledge_distillation_with_refined_logits/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.07703](https://arxiv.org/abs/2408.07703)  
 **代码**: [https://github.com/zju-SWJ/RLD](https://github.com/zju-SWJ/RLD)  

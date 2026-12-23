@@ -13,8 +13,12 @@ tags:
   - "Multi-Teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many Eyes, One Mind: Temporal Multi-Perspective and Progressive Distillation for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/](https://papernotes.org/ICLR2026/model_compression/many_eyes_one_mind_temporal_multi-perspective_and_progressive_distillation_for_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NbdEDRRsCI](https://openreview.net/forum?id=NbdEDRRsCI)  
 **代码**: [https://github.com/KaiSUN1/MEOM](https://github.com/KaiSUN1/MEOM)  

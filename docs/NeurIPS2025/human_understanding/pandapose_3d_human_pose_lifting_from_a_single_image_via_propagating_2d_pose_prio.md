@@ -13,8 +13,12 @@ tags:
   - "姿态提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PandaPose: 3D Human Pose Lifting from a Single Image via Propagating 2D Pose Prior to 3D Anchor Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/](https://papernotes.org/NeurIPS2025/human_understanding/pandapose_3d_human_pose_lifting_from_a_single_image_via_propagating_2d_pose_prio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.01095](https://arxiv.org/abs/2602.01095)  
 **代码**: 无  

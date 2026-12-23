@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The CoT Encyclopedia：分析、预测并控制推理模型的思考方式
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/](https://papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ugZKZ8vufv](https://openreview.net/forum?id=ugZKZ8vufv)  
 **领域**: LLM推理  

@@ -13,8 +13,12 @@ tags:
   - "embodied AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGL-Nav: Incremental 3D Gaussian Localization for Image-goal Navigation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/](https://papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00823](https://arxiv.org/abs/2508.00823)  
 **代码**: [项目页面](https://gwxuan.github.io/IGL-Nav/)  

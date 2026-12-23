@@ -13,8 +13,12 @@ tags:
   - "主动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLTHF: Targeted Human Feedback for LLM Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/](https://papernotes.org/ICML2025/recommender/rlthf_targeted_human_feedback_for_llm_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.13417](https://arxiv.org/abs/2502.13417)  
 **代码**: 无  

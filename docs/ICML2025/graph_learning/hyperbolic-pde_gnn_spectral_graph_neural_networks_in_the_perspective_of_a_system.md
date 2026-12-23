@@ -13,8 +13,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic-PDE GNN: Spectral Graph Neural Networks in the Perspective of A System of Hyperbolic Partial Differential Equations
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/](https://papernotes.org/ICML2025/graph_learning/hyperbolic-pde_gnn_spectral_graph_neural_networks_in_the_perspective_of_a_system/)  
 **会议**: ICML2025  
 **arXiv**: [2505.23014](https://arxiv.org/abs/2505.23014)  
 **代码**: [GitHub](https://github.com/YueAWu/Hyperbolic-GNN)  

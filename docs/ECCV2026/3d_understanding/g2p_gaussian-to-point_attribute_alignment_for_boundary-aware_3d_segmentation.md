@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2P: Gaussian-to-Point Attribute Alignment for Boundary-Aware 3D Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/g2p_gaussian-to-point_attribute_alignment_for_boundary-aware_3d_segmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2601.03510](https://arxiv.org/abs/2601.03510)  
 **代码**: 待确认（项目页：[https://hojunking.github.io/webpages/G2P/](https://hojunking.github.io/webpages/G2P/)）  

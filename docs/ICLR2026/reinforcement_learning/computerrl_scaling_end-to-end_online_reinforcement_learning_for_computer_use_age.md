@@ -13,8 +13,12 @@ tags:
   - "step-level GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/](https://papernotes.org/ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oEVfNf0w4B](https://openreview.net/forum?id=oEVfNf0w4B)  
 **代码**: https://github.com/THUDM/ComputerRL  

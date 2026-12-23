@@ -13,8 +13,12 @@ tags:
   - "多页文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocVLM: Make Your VLM an Efficient Reader
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/](https://papernotes.org/CVPR2025/multimodal_vlm/docvlm_make_your_vlm_an_efficient_reader/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08746](https://arxiv.org/abs/2412.08746)  
 **代码**: 无  

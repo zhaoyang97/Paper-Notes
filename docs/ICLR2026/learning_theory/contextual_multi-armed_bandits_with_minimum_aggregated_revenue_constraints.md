@@ -14,8 +14,12 @@ tags:
   - "线性规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Multi-Armed Bandits with Minimum Aggregated Revenue Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/](https://papernotes.org/ICLR2026/learning_theory/contextual_multi-armed_bandits_with_minimum_aggregated_revenue_constraints/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qbhPULMkuQ](https://openreview.net/forum?id=qbhPULMkuQ)  
 **代码**: 未公开  

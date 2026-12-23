@@ -13,8 +13,12 @@ tags:
   - "线性模态连通性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Not Merge My Model! Safeguarding Open-Source LLMs Against Unauthorized Model Merging
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/](https://papernotes.org/AAAI2026/model_compression/do_not_merge_my_model_safeguarding_open-source_llms_against_unauthorized_model_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10712](https://arxiv.org/abs/2511.10712)  
 **代码**: 无  

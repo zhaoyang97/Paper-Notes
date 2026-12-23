@@ -13,8 +13,12 @@ tags:
   - "聚类表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Model Routing for Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/universal_model_routing_for_efficient_llm_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ka82fvJ5f1](https://openreview.net/forum?id=ka82fvJ5f1)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "4D高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking-Guided 4D Generation: Foundation-Tracker Motion Priors for 3D Model Animation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/](https://papernotes.org/CVPR2026/3d_generation/tracking-guided_4d_generation_foundation-tracker_motion_priors_for_3d_model_anim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Tracking-Guided_4D_Generation_Foundation-Tracker_Motion_Priors_for_3D_Model_Animation_CVPR_2026_paper.html)  
 **领域**: 3D生成与编辑  

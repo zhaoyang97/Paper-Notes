@@ -13,8 +13,12 @@ tags:
   - "解耦预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Robot Learning via Separate Forward and Inverse Dynamics Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/](https://papernotes.org/ICLR2026/robotics/disentangled_robot_learning_via_separate_forward_and_inverse_dynamics_pretrainin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DdrsHWobR1](https://openreview.net/forum?id=DdrsHWobR1)  
 **代码**: 有（论文页给出 GitHub 链接，待确认具体仓库）  

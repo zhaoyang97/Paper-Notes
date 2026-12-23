@@ -13,8 +13,12 @@ tags:
   - "next-scale prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HACK: Head-Aware KV Cache Compression for Efficient Visual Autoregressive Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/](https://papernotes.org/AAAI2026/image_generation/head-aware_kv_cache_compression_for_efficient_visual_autoreg/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.09261](https://arxiv.org/abs/2504.09261)  
 **代码**: [https://github.com/Zr2223/HACK](https://github.com/Zr2223/HACK)  

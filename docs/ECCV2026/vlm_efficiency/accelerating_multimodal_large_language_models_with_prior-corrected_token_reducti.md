@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Multimodal Large Language Models with Prior-Corrected Token Reduction
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/](https://papernotes.org/ECCV2026/vlm_efficiency/accelerating_multimodal_large_language_models_with_prior-corrected_token_reducti/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24156](https://arxiv.org/abs/2606.24156)  
 **代码**: [https://github.com/CodeChildCZJ/PriorTR](https://github.com/CodeChildCZJ/PriorTR) (有)  

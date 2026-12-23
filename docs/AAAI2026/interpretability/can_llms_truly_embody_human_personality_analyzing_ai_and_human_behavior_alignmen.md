@@ -13,8 +13,12 @@ tags:
   - "社会仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Truly Embody Human Personality? Analyzing AI and Human Behavior Alignment in Dispute Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/](https://papernotes.org/AAAI2026/interpretability/can_llms_truly_embody_human_personality_analyzing_ai_and_human_behavior_alignmen/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.07414](https://arxiv.org/abs/2602.07414)  
 **代码**: [有](https://github.com/DSincerity/Personality-LLM-BehavAlign-Dispute)  

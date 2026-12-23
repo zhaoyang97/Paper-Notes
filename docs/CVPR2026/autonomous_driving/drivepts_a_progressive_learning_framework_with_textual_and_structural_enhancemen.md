@@ -13,8 +13,12 @@ tags:
   - "频域结构损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivePTS: A Progressive Learning Framework with Textual and Structural Enhancement for Driving Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/](https://papernotes.org/CVPR2026/autonomous_driving/drivepts_a_progressive_learning_framework_with_textual_and_structural_enhancemen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DrivePTS_A_Progressive_Learning_Framework_with_Textual_and_Structural_Enhancement_CVPR_2026_paper.html)  
 **代码**: 无  

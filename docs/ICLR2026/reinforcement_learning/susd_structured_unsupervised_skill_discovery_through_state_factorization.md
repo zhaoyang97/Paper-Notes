@@ -13,8 +13,12 @@ tags:
   - "层次强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUSD: Structured Unsupervised Skill Discovery through State Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/](https://papernotes.org/ICLR2026/reinforcement_learning/susd_structured_unsupervised_skill_discovery_through_state_factorization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01619](https://arxiv.org/abs/2602.01619)  
 **代码**: [https://github.com/hadi-hosseini/SUSD](https://github.com/hadi-hosseini/SUSD)  

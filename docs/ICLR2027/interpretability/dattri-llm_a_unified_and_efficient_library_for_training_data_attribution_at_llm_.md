@@ -13,8 +13,12 @@ tags:
   - "在线数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/](https://papernotes.org/ICLR2027/interpretability/dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38767](https://arxiv.org/abs/2609.38767)  
 **OpenReview**: [https://openreview.net/forum?id=ZNW5wy0IXR](https://openreview.net/forum?id=ZNW5wy0IXR)  

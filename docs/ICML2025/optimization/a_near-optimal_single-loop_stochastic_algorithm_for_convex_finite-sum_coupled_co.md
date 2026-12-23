@@ -13,8 +13,12 @@ tags:
   - "primal-dual"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-Optimal Single-Loop Stochastic Algorithm for Convex Finite-Sum Coupled Compositional Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/](https://papernotes.org/ICML2025/optimization/a_near-optimal_single-loop_stochastic_algorithm_for_convex_finite-sum_coupled_co/)  
 **会议**: ICML 2025  
 **arXiv**: [2312.02277](https://arxiv.org/abs/2312.02277)  
 **代码**: 无  

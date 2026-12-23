@@ -13,8 +13,12 @@ tags:
   - "CoT 不忠实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thought Branches: Interpreting LLM Reasoning Requires Resampling
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/](https://papernotes.org/ICLR2026/interpretability/thought_branches_interpreting_llm_reasoning_requires_resampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bVsAuIOvJ5](https://openreview.net/forum?id=bVsAuIOvJ5)  
 **代码**: https://github.com/interp-reasoning/thought-branches  

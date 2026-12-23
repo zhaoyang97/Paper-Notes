@@ -13,8 +13,12 @@ tags:
   - "循环一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Any-Point Tracking by Contrastive Random Walks
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/](https://papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.16288](https://arxiv.org/abs/2409.16288)  
 **代码**: [https://ayshrv.com/gmrw](https://ayshrv.com/gmrw)  

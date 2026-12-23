@@ -13,8 +13,12 @@ tags:
   - "canonical link"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/](https://papernotes.org/ICML2026/causal_inference/tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03332](https://arxiv.org/abs/2606.03332)  
 **代码**: 待确认（论文署名 "tailored-psr"，未明确给出仓库 URL）  

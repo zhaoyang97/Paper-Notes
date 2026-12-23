@@ -12,8 +12,12 @@ tags:
   - "多光谱图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCPNet: Unsupervised Cross-modal Homography Estimation via Intra-modal Self-supervised Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08148](https://arxiv.org/abs/2407.08148)  
 **代码**: [https://github.com/RM-Zhang/SCPNet](https://github.com/RM-Zhang/SCPNet)  

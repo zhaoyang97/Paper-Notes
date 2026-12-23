@@ -13,8 +13,12 @@ tags:
   - "单图生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SonoWorld: From One Image to a 3D Audio-Visual Scene
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/](https://papernotes.org/CVPR2026/audio_speech/sonoworld_from_one_image_to_a_3d_audio-visual_scene/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28757](https://arxiv.org/abs/2603.28757)  
 **代码**: [https://humathe.github.io/sonoworld/](https://humathe.github.io/sonoworld/)  

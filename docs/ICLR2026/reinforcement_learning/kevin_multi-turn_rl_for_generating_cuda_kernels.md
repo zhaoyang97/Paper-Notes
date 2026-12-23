@@ -14,8 +14,12 @@ tags:
   - "奖励攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kevin: Multi-Turn RL for Generating CUDA Kernels
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/](https://papernotes.org/ICLR2026/reinforcement_learning/kevin_multi-turn_rl_for_generating_cuda_kernels/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xu1XwVZtDi](https://openreview.net/forum?id=xu1XwVZtDi)  
 **代码**: 待确认  

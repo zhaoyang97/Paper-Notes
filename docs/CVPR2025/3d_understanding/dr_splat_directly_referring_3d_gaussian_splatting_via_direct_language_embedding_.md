@@ -15,8 +15,12 @@ tags:
   - "3D定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Splat: Directly Referring 3D Gaussian Splatting via Direct Language Embedding Registration
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/](https://papernotes.org/CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.16652](https://arxiv.org/abs/2502.16652)  
 **代码**: [https://drsplat.github.io/](https://drsplat.github.io/)  

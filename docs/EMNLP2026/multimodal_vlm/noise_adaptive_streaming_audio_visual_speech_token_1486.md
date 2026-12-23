@@ -13,8 +13,12 @@ tags:
   - "Moshi"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/](https://papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1486/)  
 **代码**: [https://github.com/bellagodiva/av-ste.git](https://github.com/bellagodiva/av-ste.git)  

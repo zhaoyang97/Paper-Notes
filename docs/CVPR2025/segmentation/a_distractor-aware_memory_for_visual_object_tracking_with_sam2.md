@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Distractor-Aware Memory for Visual Object Tracking with SAM2
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/](https://papernotes.org/CVPR2025/segmentation/a_distractor-aware_memory_for_visual_object_tracking_with_sam2/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17576](https://arxiv.org/abs/2411.17576)  
 **代码**: [https://github.com/jovanavidenovic/DAM4SAM](https://github.com/jovanavidenovic/DAM4SAM)  

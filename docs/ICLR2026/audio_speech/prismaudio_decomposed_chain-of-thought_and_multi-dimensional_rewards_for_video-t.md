@@ -13,8 +13,12 @@ tags:
   - "流匹配扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrismAudio: Decomposed Chain-of-Thought and Multi-dimensional Rewards for Video-to-Audio Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/](https://papernotes.org/ICLR2026/audio_speech/prismaudio_decomposed_chain-of-thought_and_multi-dimensional_rewards_for_video-t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cIfDKEbAky](https://openreview.net/forum?id=cIfDKEbAky)  
 **代码**: 项目页 https://PrismAudio.github.io （代码待确认）  

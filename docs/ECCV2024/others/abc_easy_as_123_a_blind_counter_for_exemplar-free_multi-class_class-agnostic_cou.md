@@ -12,8 +12,12 @@ tags:
   - "Hungarian matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABC Easy as 123: A Blind Counter for Exemplar-Free Multi-Class Class-Agnostic Counting
 
+**网页版**: [https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)  
 **会议**: ECCV 2024  
 **arXiv**: [2309.04820](https://arxiv.org/abs/2309.04820)  
 **代码**: [https://ABC123.active.vision](https://ABC123.active.vision)  

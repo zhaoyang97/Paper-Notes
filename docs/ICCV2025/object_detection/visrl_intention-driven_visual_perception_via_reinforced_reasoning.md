@@ -13,8 +13,12 @@ tags:
   - "大多模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisRL: Intention-Driven Visual Perception via Reinforced Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/](https://papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07523](https://arxiv.org/abs/2503.07523)  
 **代码**: [https://github.com/zhangquanchen/VisRL](https://github.com/zhangquanchen/VisRL)  

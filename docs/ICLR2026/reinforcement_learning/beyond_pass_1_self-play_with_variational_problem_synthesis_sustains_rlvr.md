@@ -13,8 +13,12 @@ tags:
   - "Pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wjf3OMJxpn](https://openreview.net/forum?id=Wjf3OMJxpn)  
 **代码**: https://github.com/MasterVito/SvS  

@@ -13,8 +13,12 @@ tags:
   - "无穷臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Robust: Task Sampling with Posterior and Diversity Synergies for Adaptive Decision-Makers in Randomized Environments
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/](https://papernotes.org/ICML2025/reinforcement_learning/fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/)  
 **会议**: ICML2025  
 **arXiv**: [2504.19139](https://arxiv.org/abs/2504.19139)  
 **代码**: [项目页面](https://thu-rllab.github.io/PDTS_project_page)  

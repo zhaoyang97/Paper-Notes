@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doc-PP: Document Policy Preservation Benchmark for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/doc-pp_document_policy_preservation_benchmark_for_large_vision-language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.03926](https://arxiv.org/abs/2601.03926)  
 **代码**: [项目页面](https://hwanchang00.github.io/docpp_project_page)  

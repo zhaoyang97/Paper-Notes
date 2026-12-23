@@ -12,8 +12,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrepLLM: Enabling Large Language Models to Understand Boundary Representations
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/](https://papernotes.org/ECCV2026/3d_understanding/brepllm_enabling_large_language_models_to_understand_boundary_representations/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.16413](https://arxiv.org/abs/2512.16413)  
 **项目页**: [https://user-deng.github.io/BrepLLM/](https://user-deng.github.io/BrepLLM/)  

@@ -13,8 +13,12 @@ tags:
   - "跨站点泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolySkill: Learning Generalizable Skills through Polymorphic Abstraction for Continual Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/](https://papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KdEsujyiSV](https://openreview.net/forum?id=KdEsujyiSV)  
 **代码**: https://github.com/simonucl/PolySkill  

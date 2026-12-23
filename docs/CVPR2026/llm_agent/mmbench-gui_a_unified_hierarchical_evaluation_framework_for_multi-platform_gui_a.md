@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBench-GUI: A Unified Hierarchical Evaluation Framework for Multi-Platform GUI Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/](https://papernotes.org/CVPR2026/llm_agent/mmbench-gui_a_unified_hierarchical_evaluation_framework_for_multi-platform_gui_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MMBench-GUI_A_Unified_Hierarchical_Evaluation_Framework_for_Multi-Platform_GUI_Agents_CVPR_2026_paper.html)  
 **代码**: https://github.com/opencompass/MMBench-GUI  

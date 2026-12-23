@@ -13,8 +13,12 @@ tags:
   - "压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two is Better than One: Efficient Ensemble Defense for Robust and Compact Models
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/](https://papernotes.org/CVPR2025/human_understanding/two_is_better_than_one_efficient_ensemble_defense_for_robust_and_compact_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04747](https://arxiv.org/abs/2504.04747)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric-Mean Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/geometric-mean_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nCEs0tSwc2](https://openreview.net/forum?id=nCEs0tSwc2)  
 **代码**: https://github.com/callsys/GMPO  

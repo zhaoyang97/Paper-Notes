@@ -13,8 +13,12 @@ tags:
   - "视频扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BulletTime: Decoupled Control of Time and Camera Pose for Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/](https://papernotes.org/CVPR2026/video_generation/bullettime_decoupled_control_of_time_and_camera_pose_for_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_BulletTime_Decoupled_Control_of_Time_and_Camera_Pose_for_Video_CVPR_2026_paper.html)  
 **代码**: https://19reborn.github.io/Bullet4D/ （项目页，代码/数据/模型作者承诺开源，暂未释出）  

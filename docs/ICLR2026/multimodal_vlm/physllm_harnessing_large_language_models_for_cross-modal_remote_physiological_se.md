@@ -13,8 +13,12 @@ tags:
   - "心率估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysLLM: Harnessing Large Language Models for Cross-Modal Remote Physiological Sensing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/](https://papernotes.org/ICLR2026/multimodal_vlm/physllm_harnessing_large_language_models_for_cross-modal_remote_physiological_se/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aR43t8OEeW](https://openreview.net/forum?id=aR43t8OEeW)  
 **代码**: 待确认  

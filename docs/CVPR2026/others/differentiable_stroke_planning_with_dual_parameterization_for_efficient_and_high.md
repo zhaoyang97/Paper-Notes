@@ -12,8 +12,12 @@ tags:
   - "非真实感渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Stroke Planning with Dual Parameterization for Efficient and High-Fidelity Painting Creation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/](https://papernotes.org/CVPR2026/others/differentiable_stroke_planning_with_dual_parameterization_for_efficient_and_high/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Differentiable_Stroke_Planning_with_Dual_Parameterization_for_Efficient_and_High-Fidelity_CVPR_2026_paper.html)  
 **代码**: 无  

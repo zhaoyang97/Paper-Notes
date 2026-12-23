@@ -13,8 +13,12 @@ tags:
   - "诊断性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Generation of Inference Making Questions for Reading Comprehension Assessments
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/](https://papernotes.org/ACL2025/llm_nlp/automatic_generation_of_inference_making_questions_for_reading_comprehension_ass/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08260](https://arxiv.org/abs/2506.08260)  
 **代码**: [https://github.com/maafiah/InferenceQuestionsAQG](https://github.com/maafiah/InferenceQuestionsAQG)  

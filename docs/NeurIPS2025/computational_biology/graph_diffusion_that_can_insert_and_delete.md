@@ -13,8 +13,12 @@ tags:
   - "分子优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Diffusion that can Insert and Delete
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/](https://papernotes.org/NeurIPS2025/computational_biology/graph_diffusion_that_can_insert_and_delete/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15725](https://arxiv.org/abs/2506.15725)  
 **代码**: 无  

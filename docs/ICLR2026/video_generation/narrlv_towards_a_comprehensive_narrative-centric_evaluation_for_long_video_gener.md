@@ -13,8 +13,12 @@ tags:
   - "MLLM 问答评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NarrLV: Towards a Comprehensive Narrative-Centric Evaluation for Long Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/](https://papernotes.org/ICLR2026/video_generation/narrlv_towards_a_comprehensive_narrative-centric_evaluation_for_long_video_gener/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qh3CQBTB1g](https://openreview.net/forum?id=Qh3CQBTB1g)  
 **项目主页**: [https://amap-ml.github.io/NarrLV-Website/](https://amap-ml.github.io/NarrLV-Website/)  

@@ -13,8 +13,12 @@ tags:
   - "模型审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/](https://papernotes.org/ICLR2027/llm_alignment/post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.26358](https://arxiv.org/abs/2607.26358)  
 **领域**: LLM对齐  

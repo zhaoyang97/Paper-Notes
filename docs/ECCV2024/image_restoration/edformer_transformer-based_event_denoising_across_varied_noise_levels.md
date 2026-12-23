@@ -13,8 +13,12 @@ tags:
   - "真实世界数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDformer: Transformer-Based Event Denoising Across Varied Noise Levels
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/](https://papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 图像复原  

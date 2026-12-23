@@ -13,8 +13,12 @@ tags:
   - "双记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/](https://papernotes.org/AAAI2027/robotics/pass-critic_a_phase-semantic_critic_with_online-to-offline_memory_for_deployed_v/)  
 **会议**: AAAI 2027（录用仅据作者在预印本中的声明）  
 **arXiv**: [2612.05317](https://arxiv.org/abs/2612.05317)  
 **代码**: [https://github.com/dreamkeeperhu/Pass-Critic](https://github.com/dreamkeeperhu/Pass-Critic)  

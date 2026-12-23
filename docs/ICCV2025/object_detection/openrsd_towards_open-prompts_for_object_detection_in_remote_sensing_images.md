@@ -13,8 +13,12 @@ tags:
   - "自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenRSD: Towards Open-prompts for Object Detection in Remote Sensing Images
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/](https://papernotes.org/ICCV2025/object_detection/openrsd_towards_open-prompts_for_object_detection_in_remote_sensing_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06146](https://arxiv.org/abs/2503.06146)  
 **代码**: 无（论文称将发布）  

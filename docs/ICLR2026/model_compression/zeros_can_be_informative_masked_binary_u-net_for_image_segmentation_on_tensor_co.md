@@ -13,8 +13,12 @@ tags:
   - "实时分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeros Can Be Informative: Masked Binary U-Net for Image Segmentation on Tensor Cores
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/](https://papernotes.org/ICLR2026/model_compression/zeros_can_be_informative_masked_binary_u-net_for_image_segmentation_on_tensor_co/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=zeros-can-be-informative)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/ChunshuWu/MBU-Net  

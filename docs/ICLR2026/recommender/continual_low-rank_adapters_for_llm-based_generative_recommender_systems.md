@@ -13,8 +13,12 @@ tags:
   - "稳定性-可塑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Low-Rank Adapters for LLM-based Generative Recommender Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/](https://papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DBCNTM7mot](https://openreview.net/forum?id=DBCNTM7mot)  
 **代码**: https://github.com/hsyoo32/peso  

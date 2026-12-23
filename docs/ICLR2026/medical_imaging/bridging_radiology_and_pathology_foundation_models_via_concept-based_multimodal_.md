@@ -14,8 +14,12 @@ tags:
   - "生存分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Radiology and Pathology Foundation Models via Concept-Based Multimodal Co-Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/](https://papernotes.org/ICLR2026/medical_imaging/bridging_radiology_and_pathology_foundation_models_via_concept-based_multimodal_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oxgcPoDkNv](https://openreview.net/forum?id=oxgcPoDkNv)  
 **代码**: [https://github.com/HKU-MedAI/CTF](https://github.com/HKU-MedAI/CTF)  

@@ -13,8 +13,12 @@ tags:
   - "确认偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dialectic-Med: Mitigating Diagnostic Hallucinations via Counterfactual Adversarial Multi-Agent Debate
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/](https://papernotes.org/ACL2026/hallucination/dialectic-med_mitigating_diagnostic_hallucinations_via_counterfactual_adversaria/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11258](https://arxiv.org/abs/2604.11258)  
 **代码**: 无  

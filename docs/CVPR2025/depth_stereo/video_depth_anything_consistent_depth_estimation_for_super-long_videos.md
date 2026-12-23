@@ -13,8 +13,12 @@ tags:
   - "关键帧策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Depth Anything: Consistent Depth Estimation for Super-Long Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/](https://papernotes.org/CVPR2025/depth_stereo/video_depth_anything_consistent_depth_estimation_for_super-long_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.12375](https://arxiv.org/abs/2501.12375)  
 **代码**: [项目页面](https://videodepthanything.github.io)  

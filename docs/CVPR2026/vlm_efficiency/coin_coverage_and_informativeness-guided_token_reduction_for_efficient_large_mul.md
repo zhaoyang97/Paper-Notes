@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIn: Coverage and Informativeness-Guided Token Reduction for Efficient Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/](https://papernotes.org/CVPR2026/vlm_efficiency/coin_coverage_and_informativeness-guided_token_reduction_for_efficient_large_mul/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_CoIn_Coverage_and_Informativeness-Guided_Token_Reduction_for_Efficient_Large_Multimodal_CVPR_2026_paper.html)  
 **代码**: 暂未公开  

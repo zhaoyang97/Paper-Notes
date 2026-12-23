@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSeg: An Information-Theoretic Segment-Wise Explainer for Time-Series Predictions
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/](https://papernotes.org/ICLR2026/interpretability/timeseg_an_information-theoretic_segment-wise_explainer_for_time-series_predicti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alt9mSWULk](https://openreview.net/forum?id=alt9mSWULk)  
 **代码**: 有（论文 footnote 提供，仓库地址见原文）  

@@ -13,8 +13,12 @@ tags:
   - "医学数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multivariate Gaussian Representation Learning for Medical Action Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/](https://papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10060](https://arxiv.org/abs/2511.10060)  
 **代码**: [https://github.com/HaoxianLiu/GaussMedAct](https://github.com/HaoxianLiu/GaussMedAct)  

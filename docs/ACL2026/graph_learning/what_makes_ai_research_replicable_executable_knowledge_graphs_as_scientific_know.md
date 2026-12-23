@@ -13,8 +13,12 @@ tags:
   - "PaperBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/](https://papernotes.org/ACL2026/graph_learning/what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/)  
 **会议**: ACL2026  
 **arXiv**: [2510.17795](https://arxiv.org/abs/2510.17795)  
 **代码**: https://github.com/zjunlp/xKG  

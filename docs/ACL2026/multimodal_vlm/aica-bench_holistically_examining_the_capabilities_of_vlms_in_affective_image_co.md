@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AICA-Bench: Holistically Examining the Capabilities of VLMs in Affective Image Content Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/](https://papernotes.org/ACL2026/multimodal_vlm/aica-bench_holistically_examining_the_capabilities_of_vlms_in_affective_image_co/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05900](https://arxiv.org/abs/2604.05900)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "动态知识注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Import What You Need: Learning When and How to Augment Domain Knowledge in Clinical LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/](https://papernotes.org/EMNLP2026/medical_nlp/import_what_you_need_learning_when_and_how_to_augment_domain_knowledge_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1022/)  
 **代码**: [https://github.com/ChenC2002/ReTA/](https://github.com/ChenC2002/ReTA/)  

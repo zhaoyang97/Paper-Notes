@@ -13,8 +13,12 @@ tags:
   - "视频-机器人联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/](https://papernotes.org/CVPR2026/robotics/como_learning_continuous_latent_motion_from_internet_videos_for_scalable_robot_l/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.17006](https://arxiv.org/abs/2505.17006)  
 **代码**: [github.com/MCG-NJU/CoMo](https://github.com/MCG-NJU/CoMo)  

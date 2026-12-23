@@ -13,8 +13,12 @@ tags:
   - "Black-Box Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Aware Prompt Optimization for Aligning Black-Box Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/](https://papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.10030](https://arxiv.org/abs/2508.10030)  
 **代码**: [https://iapo-aaai25.github.io/](https://iapo-aaai25.github.io/)  

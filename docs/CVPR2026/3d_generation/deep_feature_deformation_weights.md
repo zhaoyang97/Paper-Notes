@@ -13,8 +13,12 @@ tags:
   - "视觉对称性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Feature Deformation Weights
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/](https://papernotes.org/CVPR2026/3d_generation/deep_feature_deformation_weights/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Deep_Feature_Deformation_Weights_CVPR_2026_paper.html)  
 **代码**: https://threedle.github.io/dfd （项目页）  

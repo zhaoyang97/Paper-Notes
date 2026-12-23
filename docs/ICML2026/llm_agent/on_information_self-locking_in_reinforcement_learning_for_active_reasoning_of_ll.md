@@ -13,8 +13,12 @@ tags:
   - "advantage reweighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Information Self-Locking in Reinforcement Learning for Active Reasoning of LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/](https://papernotes.org/ICML2026/llm_agent/on_information_self-locking_in_reinforcement_learning_for_active_reasoning_of_ll/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.12109](https://arxiv.org/abs/2603.12109)  
 **代码**: https://github.com/unimpor/T3 (有)  

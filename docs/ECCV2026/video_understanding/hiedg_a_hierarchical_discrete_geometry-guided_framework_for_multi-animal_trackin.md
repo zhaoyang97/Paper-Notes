@@ -13,8 +13,12 @@ tags:
   - "身份关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HieDG: A Hierarchical Discrete Geometry-Guided Framework for Multi-Animal Tracking
 
+**网页版**: [https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/](https://papernotes.org/ECCV2026/video_understanding/hiedg_a_hierarchical_discrete_geometry-guided_framework_for_multi-animal_trackin/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00494](https://arxiv.org/abs/2607.00494)  
 **代码**: 无  

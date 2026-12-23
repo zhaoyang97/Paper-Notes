@@ -13,8 +13,12 @@ tags:
   - "方差优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVODiff: Entropy-aware Variance Optimized Diffusion Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/](https://papernotes.org/NeurIPS2025/image_generation/evodiff_entropy-aware_variance_optimized_diffusion_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26096](https://arxiv.org/abs/2509.26096)  
 **代码**: [ShiguiLi/EVODiff](https://github.com/ShiguiLi/EVODiff)  

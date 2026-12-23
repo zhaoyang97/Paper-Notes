@@ -13,8 +13,12 @@ tags:
   - "闭环感知控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive 3D Perception for Small Aerial Targets Under Sparse Sampling via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/](https://papernotes.org/CVPR2026/localization_slam/adaptive_3d_perception_for_small_aerial_targets_under_sparse_sampling_via_reinfo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Adaptive_3D_Perception_for_Small_Aerial_Targets_Under_Sparse_Sampling_CVPR_2026_paper.html)  
 **代码**: 待确认  

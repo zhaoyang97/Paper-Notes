@@ -14,8 +14,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/](https://papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YR3CNvFfCr](https://openreview.net/forum?id=YR3CNvFfCr)  
 **代码**: 开源（论文声明 open-source codebase，链接待确认）  

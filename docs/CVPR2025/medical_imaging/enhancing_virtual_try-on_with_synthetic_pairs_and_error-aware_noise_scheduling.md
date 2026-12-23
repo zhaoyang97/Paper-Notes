@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Virtual Try-On with Synthetic Pairs and Error-Aware Noise Scheduling
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/](https://papernotes.org/CVPR2025/medical_imaging/enhancing_virtual_try-on_with_synthetic_pairs_and_error-aware_noise_scheduling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.04666](https://arxiv.org/abs/2501.04666)  
 **代码**: 有（论文中提到 code available）  

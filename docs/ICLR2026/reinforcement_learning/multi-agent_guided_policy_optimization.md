@@ -14,8 +14,12 @@ tags:
   - "策略镜像下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Guided Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OT8beoc0W0](https://openreview.net/forum?id=OT8beoc0W0)  
 **代码**: 基于 JAX MARL 库 Mava 实现（论文未公开独立仓库）  

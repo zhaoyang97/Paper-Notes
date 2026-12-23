@@ -13,8 +13,12 @@ tags:
   - "Gibbs equilibrium"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometric Mechanics of Contrastive Representation Learning: Alignment Potentials, Entropic Dispersion, and Cross-modal Divergence
 
+**网页版**: [https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/](https://papernotes.org/ICML2026/social_computing/the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.19597](https://arxiv.org/abs/2601.19597)  
 **代码**: 无  

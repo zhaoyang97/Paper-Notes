@@ -13,8 +13,12 @@ tags:
   - "WSD schedule"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Scaling Laws in Kernel Regression: Loss Dynamics and Learning Rate Schedules
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/](https://papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.19189](https://arxiv.org/abs/2509.19189)  
 **代码**: 无  

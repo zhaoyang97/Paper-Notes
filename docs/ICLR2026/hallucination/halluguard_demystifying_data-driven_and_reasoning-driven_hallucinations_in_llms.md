@@ -12,8 +12,12 @@ tags:
   - "推理驱动幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluGuard: Demystifying Data-Driven and Reasoning-Driven Hallucinations in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/](https://papernotes.org/ICLR2026/hallucination/halluguard_demystifying_data-driven_and_reasoning-driven_hallucinations_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZURs3YZclt](https://openreview.net/forum?id=ZURs3YZclt)  
 **代码**: 已开源（HalluGuard，论文中给出链接）  

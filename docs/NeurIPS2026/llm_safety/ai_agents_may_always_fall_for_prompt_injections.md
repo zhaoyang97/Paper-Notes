@@ -13,8 +13,12 @@ tags:
   - "攻防对抗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Agents May Always Fall for Prompt Injections
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/](https://papernotes.org/NeurIPS2026/llm_safety/ai_agents_may_always_fall_for_prompt_injections/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17634](https://arxiv.org/abs/2605.17634)  
 **论文**: [https://arxiv.org/abs/2605.17634](https://arxiv.org/abs/2605.17634)  

@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Modality Gap Aligns Group-Wise Semantics
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/](https://papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/)  
 **会议**: ICLR2026  
 **arXiv**: [2601.18525](https://arxiv.org/abs/2601.18525)  
 **代码**: [https://github.com/ispamm/ModGap](https://github.com/ispamm/ModGap)  

@@ -17,8 +17,12 @@ tags:
   - "非渐近分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Asymptotic Analysis of (Sticky) Track-and-Stop
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/](https://papernotes.org/ICLR2026/learning_theory/non-asymptotic_analysis_of_sticky_track-and-stop/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vebqP5aioj](https://openreview.net/forum?id=vebqP5aioj)  
 **代码**: 待确认  

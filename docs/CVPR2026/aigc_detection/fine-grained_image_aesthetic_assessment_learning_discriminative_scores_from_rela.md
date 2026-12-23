@@ -13,8 +13,12 @@ tags:
   - "FGAesthetics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/](https://papernotes.org/CVPR2026/aigc_detection/fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03907](https://arxiv.org/abs/2603.03907)  
 **代码**: [项目页面](https://yzc-ippl.github.io/FG-IAA/)  

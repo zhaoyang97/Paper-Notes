@@ -13,8 +13,12 @@ tags:
   - "偏好数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Music Arena: Live Evaluation for Text-to-Music
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/](https://papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.20900](https://arxiv.org/abs/2507.20900)  
 **代码**: [有](https://github.com/gclef-cmu/music-arena)  

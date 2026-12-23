@@ -13,8 +13,12 @@ tags:
   - "掩码学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Attribution to Action: Jointly ALIGNing Predictions and Explanations
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/](https://papernotes.org/AAAI2026/segmentation/from_attribution_to_action_jointly_aligning_predictions_and_explanations/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06944](https://arxiv.org/abs/2511.06944)  
 **代码**: 无  

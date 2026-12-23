@@ -13,8 +13,12 @@ tags:
   - "财报电话会议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeFine: Decision-Making with Analogical Reasoning over Factor Profiles
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/](https://papernotes.org/ACL2025/llm_reasoning/define_decision-making_with_analogical_reasoning_over_factor_profiles/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.01772](https://arxiv.org/abs/2410.01772)  
 **代码**: 待确认  

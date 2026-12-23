@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Sparse Sensor Fusion for Long Range Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/](https://papernotes.org/ICCV2025/autonomous_driving/self-supervised_sparse_sensor_fusion_for_long_range_perception/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.13995](https://arxiv.org/abs/2508.13995)  
 **代码**: [https://light.princeton.edu/LRS4Fusion](https://light.princeton.edu/LRS4Fusion)  

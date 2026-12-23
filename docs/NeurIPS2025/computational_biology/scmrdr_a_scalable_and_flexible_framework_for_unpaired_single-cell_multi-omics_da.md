@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scMRDR: A Scalable and Flexible Framework for Unpaired Single-Cell Multi-Omics Data Integration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/](https://papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24987](https://arxiv.org/abs/2510.24987)  
 **代码**: [有](https://github.com/sjl-sjtu/scMRDR)  

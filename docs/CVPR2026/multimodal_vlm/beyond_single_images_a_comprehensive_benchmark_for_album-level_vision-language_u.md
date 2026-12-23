@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Images: A Comprehensive Benchmark for Album-Level Vision-Language Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_single_images_a_comprehensive_benchmark_for_album-level_vision-language_u/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Beyond_Single_Images_A_Comprehensive_Benchmark_for_Album-Level_Vision-Language_Understanding_CVPR_2026_paper.html)  
 **代码**: https://byu-vision.github.io/albumbench/ (项目页)  

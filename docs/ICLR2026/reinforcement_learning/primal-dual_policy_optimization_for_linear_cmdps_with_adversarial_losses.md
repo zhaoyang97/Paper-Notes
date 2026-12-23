@@ -13,8 +13,12 @@ tags:
   - "覆盖数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Primal-Dual Policy Optimization for Linear CMDPs with Adversarial Losses
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/](https://papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=baP3Dw7bWO](https://openreview.net/forum?id=baP3Dw7bWO)  
 **代码**: 未公开  

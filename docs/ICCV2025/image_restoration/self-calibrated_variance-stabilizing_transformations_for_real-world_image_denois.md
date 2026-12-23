@@ -13,8 +13,12 @@ tags:
   - "样条建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Calibrated Variance-Stabilizing Transformations for Real-World Image Denoising
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/](https://papernotes.org/ICCV2025/image_restoration/self-calibrated_variance-stabilizing_transformations_for_real-world_image_denois/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.17399](https://arxiv.org/abs/2407.17399)  
 **代码**: [GitHub](https://github.com/sherbret/Noise2VST)  

@@ -13,8 +13,12 @@ tags:
   - "点云补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaS-Comp: Zero-shot 3D Completion with Latent-Spatial Consistency
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/](https://papernotes.org/CVPR2026/3d_reconstruction/las-comp_zero-shot_3d_completion_with_latent-spatial_consistency/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18735](https://arxiv.org/abs/2602.18735)  
 **代码**: [https://github.com/wylyan/LaS-Comp](https://github.com/wylyan/LaS-Comp)  

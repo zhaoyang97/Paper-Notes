@@ -13,8 +13,12 @@ tags:
   - "渲染载体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/](https://papernotes.org/ICLR2027/image_generation/weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.05171](https://arxiv.org/abs/2609.05171)  
 **OpenReview**: [https://openreview.net/forum?id=m3CQsWsbtX](https://openreview.net/forum?id=m3CQsWsbtX)  

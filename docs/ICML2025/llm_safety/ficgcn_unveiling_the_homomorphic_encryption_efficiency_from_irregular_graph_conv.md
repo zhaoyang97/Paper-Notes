@@ -13,8 +13,12 @@ tags:
   - "隐私保护推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/](https://papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.10399](https://arxiv.org/abs/2506.10399)  
 **代码**: 无  

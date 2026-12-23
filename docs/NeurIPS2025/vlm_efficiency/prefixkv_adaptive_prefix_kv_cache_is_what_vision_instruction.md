@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/](https://papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.03409](https://arxiv.org/abs/2412.03409)  
 **代码**: [https://github.com/THU-MIG/PrefixKV](https://github.com/THU-MIG/PrefixKV)  

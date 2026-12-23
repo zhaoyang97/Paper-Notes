@@ -13,8 +13,12 @@ tags:
   - "序列定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnLoc: Leveraging Depth Uncertainties for Floorplan Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/](https://papernotes.org/ICLR2026/localization_slam/unloc_leveraging_depth_uncertainties_for_floorplan_localization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TNfjckDeh4](https://openreview.net/forum?id=TNfjckDeh4)  
 **代码**: https://github.com/matthias-wueest/UnLoc  

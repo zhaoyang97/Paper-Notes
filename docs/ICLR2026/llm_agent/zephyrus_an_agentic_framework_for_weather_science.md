@@ -13,8 +13,12 @@ tags:
   - "WeatherBench 2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zephyrus: An Agentic Framework for Weather Science
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/](https://papernotes.org/ICLR2026/llm_agent/zephyrus_an_agentic_framework_for_weather_science/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aVeaNahsID](https://openreview.net/forum?id=aVeaNahsID)  
 **代码**: https://github.com/Rose-STL-Lab/Zephyrus  

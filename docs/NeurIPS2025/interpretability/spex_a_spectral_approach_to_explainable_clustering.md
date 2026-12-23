@@ -13,8 +13,12 @@ tags:
   - "Cheeger不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpEx: A Spectral Approach to Explainable Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/](https://papernotes.org/NeurIPS2025/interpretability/spex_a_spectral_approach_to_explainable_clustering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00885](https://arxiv.org/abs/2511.00885)  
 **代码**: [GitHub](https://github.com/talargv/SpEx)  

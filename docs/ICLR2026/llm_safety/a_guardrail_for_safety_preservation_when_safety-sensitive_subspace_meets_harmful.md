@@ -13,8 +13,12 @@ tags:
   - "零空间投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Guardrail for Safety Preservation: When Safety-Sensitive Subspace Meets Harmful-Resistant Null-Space
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/](https://papernotes.org/ICLR2026/llm_safety/a_guardrail_for_safety_preservation_when_safety-sensitive_subspace_meets_harmful/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=887vde4ZAW](https://openreview.net/forum?id=887vde4ZAW)  
 **代码**: 待确认  

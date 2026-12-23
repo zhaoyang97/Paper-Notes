@@ -13,8 +13,12 @@ tags:
   - "关联记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Fidelity and Diversity in Diffusion Models via Symmetric Attention Decomposition: Hopfield Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/](https://papernotes.org/ICML2026/image_generation/balancing_fidelity_and_diversity_in_diffusion_models_via_symmetric_attention_dec/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27476](https://arxiv.org/abs/2605.27476)  
 **代码**: https://github.com (有)  

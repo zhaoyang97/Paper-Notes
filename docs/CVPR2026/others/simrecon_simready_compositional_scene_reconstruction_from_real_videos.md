@@ -12,8 +12,12 @@ tags:
   - "物理组装"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimRecon: SimReady Compositional Scene Reconstruction from Real Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/](https://papernotes.org/CVPR2026/others/simrecon_simready_compositional_scene_reconstruction_from_real_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02133](https://arxiv.org/abs/2603.02133)  
 **代码**: [https://xiac20.github.io/SimRecon/](https://xiac20.github.io/SimRecon/)  

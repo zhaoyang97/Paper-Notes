@@ -13,8 +13,12 @@ tags:
   - "LLM 量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Qronos: Correcting the Past by Shaping the Future... in Post-Training Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/](https://papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7axclBCYul](https://openreview.net/forum?id=7axclBCYul)  
 **代码**: 待确认  

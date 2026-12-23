@@ -13,8 +13,12 @@ tags:
   - "MLLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/dicobench_benchmarking_multi-image_fine-grained_perception_via_differential_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCoBench: Benchmarking Multi-Image Fine-Grained Perception via Differential and Commonality Visual Cues
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/dicobench_benchmarking_multi-image_fine-grained_perception_via_differential_and_/](https://papernotes.org/ECCV2026/multimodal_vlm/dicobench_benchmarking_multi-image_fine-grained_perception_via_differential_and_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26602](https://arxiv.org/abs/2606.26602)  
 **代码**: 无  

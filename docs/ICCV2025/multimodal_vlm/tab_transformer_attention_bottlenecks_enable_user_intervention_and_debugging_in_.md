@@ -13,8 +13,12 @@ tags:
   - "debugging"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAB: Transformer Attention Bottlenecks enable User Intervention and Debugging in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/](https://papernotes.org/ICCV2025/multimodal_vlm/tab_transformer_attention_bottlenecks_enable_user_intervention_and_debugging_in_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.18675](https://arxiv.org/abs/2412.18675)  
 **代码**: [GitHub](https://github.com/visual-xai-for-vlm/TAB)  

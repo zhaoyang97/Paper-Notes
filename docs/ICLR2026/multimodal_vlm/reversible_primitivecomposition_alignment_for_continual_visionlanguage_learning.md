@@ -13,8 +13,12 @@ tags:
   - "谱稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reversible Primitive–Composition Alignment for Continual Vision–Language Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/reversible_primitivecomposition_alignment_for_continual_visionlanguage_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eiTy6AYeQi](https://openreview.net/forum?id=eiTy6AYeQi)  
 **领域**: 多模态VLM / 持续学习  

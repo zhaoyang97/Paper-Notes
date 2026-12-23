@@ -13,8 +13,12 @@ tags:
   - "多轮推理检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/](https://papernotes.org/NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13137](https://arxiv.org/abs/2605.13137)  
 **OpenReview**: [https://openreview.net/forum?id=5RERl0ybCa](https://openreview.net/forum?id=5RERl0ybCa)  

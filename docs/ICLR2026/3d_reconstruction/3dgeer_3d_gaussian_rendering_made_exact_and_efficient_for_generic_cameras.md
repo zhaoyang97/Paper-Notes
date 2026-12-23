@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGEER: 3D Gaussian Rendering Made Exact and Efficient for Generic Cameras
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/](https://papernotes.org/ICLR2026/3d_reconstruction/3dgeer_3d_gaussian_rendering_made_exact_and_efficient_for_generic_cameras/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.24053](https://arxiv.org/abs/2505.24053)  
 **代码**: [https://zixunh.github.io/3d-geer](https://zixunh.github.io/3d-geer)  

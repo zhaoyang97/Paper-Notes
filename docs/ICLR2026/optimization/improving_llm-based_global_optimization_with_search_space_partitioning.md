@@ -14,8 +14,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving LLM-based Global Optimization with Search Space Partitioning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/](https://papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y6nhcCdQYd](https://openreview.net/forum?id=y6nhcCdQYd)  
 **代码**: [https://github.com/arberzela/mohollm](https://github.com/arberzela/mohollm)  

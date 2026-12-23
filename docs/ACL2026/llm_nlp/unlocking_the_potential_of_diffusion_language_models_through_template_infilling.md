@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Potential of Diffusion Language Models through Template Infilling
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/](https://papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/)  
 **会议**: ACL2026  
 **arXiv**: [2510.13870](https://arxiv.org/abs/2510.13870)  
 **代码**: 无  

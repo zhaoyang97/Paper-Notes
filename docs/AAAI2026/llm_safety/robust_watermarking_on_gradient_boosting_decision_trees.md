@@ -7,8 +7,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Watermarking on Gradient Boosting Decision Trees
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/](https://papernotes.org/AAAI2026/llm_safety/robust_watermarking_on_gradient_boosting_decision_trees/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.09822](https://arxiv.org/abs/2511.09822)
 - **代码**: [jc4303/gbdt_watermarking](https://github.com/jc4303/gbdt_watermarking)

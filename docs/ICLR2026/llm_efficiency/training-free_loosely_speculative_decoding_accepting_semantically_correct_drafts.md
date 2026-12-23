@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Loosely Speculative Decoding: Accepting Semantically Correct Drafts Beyond Exact Match
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/](https://papernotes.org/ICLR2026/llm_efficiency/training-free_loosely_speculative_decoding_accepting_semantically_correct_drafts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JjoTg34YiU](https://openreview.net/forum?id=JjoTg34YiU)  
 **代码**: https://github.com/AMD-AGI/FLy  

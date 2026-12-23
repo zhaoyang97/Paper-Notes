@@ -13,8 +13,12 @@ tags:
   - "神经科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet Canonical Coherence for Nonstationary Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/](https://papernotes.org/NeurIPS2025/time_series/wavelet_canonical_coherence_for_nonstationary_signals/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.14253](https://arxiv.org/abs/2505.14253)  
 **代码**: [有](https://github.com/mhaibo/WaveCanCoh)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/what_if_understanding_motion_through_sparse_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What If: Understanding Motion Through Sparse Interactions
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/what_if_understanding_motion_through_sparse_interactions/](https://papernotes.org/ICCV2025/segmentation/what_if_understanding_motion_through_sparse_interactions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.12777](https://arxiv.org/abs/2510.12777)  
 **代码**: [compvis.github.io/flow-poke-transformer](https://compvis.github.io/flow-poke-transformer)  

@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/](https://papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XD43lfRCg6](https://openreview.net/forum?id=XD43lfRCg6)  
 **代码**: https://github.com/mgiant/Qwen2.5ViT-AIGVDetection  

@@ -13,8 +13,12 @@ tags:
   - "MCQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsolvable Problem Detection: Evaluating Trustworthiness of Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/](https://papernotes.org/ACL2025/multimodal_vlm/unsolvable_problem_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2403.20331](https://arxiv.org/abs/2403.20331)  
 **代码**: [https://github.com/AtsuMiyai/UPD](https://github.com/AtsuMiyai/UPD)  

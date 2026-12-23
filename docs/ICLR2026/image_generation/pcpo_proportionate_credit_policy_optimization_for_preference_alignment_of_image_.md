@@ -13,8 +13,12 @@ tags:
   - "模型坍塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCPO: Proportionate Credit Policy Optimization for Preference Alignment of Image Generation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/](https://papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alY08iknli](https://openreview.net/forum?id=alY08iknli)  
 **代码**: https://github.com/jaylee2000/pcpo/  

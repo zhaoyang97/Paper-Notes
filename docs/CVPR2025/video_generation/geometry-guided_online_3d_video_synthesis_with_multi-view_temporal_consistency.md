@@ -13,8 +13,12 @@ tags:
   - "TSDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-guided Online 3D Video Synthesis with Multi-View Temporal Consistency
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/](https://papernotes.org/CVPR2025/video_generation/geometry-guided_online_3d_video_synthesis_with_multi-view_temporal_consistency/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.18932](https://arxiv.org/abs/2505.18932)  
 **代码**: 无  

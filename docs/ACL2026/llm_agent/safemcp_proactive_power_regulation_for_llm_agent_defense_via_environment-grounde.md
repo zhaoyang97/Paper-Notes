@@ -14,8 +14,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMCP: Proactive Power Regulation for LLM Agent Defense via Environment-Grounded Look-Ahead Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/](https://papernotes.org/ACL2026/llm_agent/safemcp_proactive_power_regulation_for_llm_agent_defense_via_environment-grounde/)  
 **会议**: ACL2026  
 **arXiv**: [2606.01991](https://arxiv.org/abs/2606.01991)  
 **代码**: https://github.com/wlc2424762917/SafeMCP  

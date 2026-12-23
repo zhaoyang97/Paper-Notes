@@ -13,8 +13,12 @@ tags:
   - "肢体抖动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonisotropic Gaussian Diffusion for Realistic 3D Human Motion Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/](https://papernotes.org/CVPR2025/image_generation/nonisotropic_gaussian_diffusion_for_realistic_3d_human_motion_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06035](https://arxiv.org/abs/2501.06035)  
 **代码**: 项目页面  

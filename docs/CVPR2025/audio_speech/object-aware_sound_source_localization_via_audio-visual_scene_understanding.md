@@ -12,8 +12,12 @@ tags:
   - "Wasserstein 区域分离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-aware Sound Source Localization via Audio-Visual Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/](https://papernotes.org/CVPR2025/audio_speech/object-aware_sound_source_localization_via_audio-visual_scene_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.18557](https://arxiv.org/abs/2506.18557)  
 **代码**: [https://github.com/VisualAIKHU/OA-SSL](https://github.com/VisualAIKHU/OA-SSL)  

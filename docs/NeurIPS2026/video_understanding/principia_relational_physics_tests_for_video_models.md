@@ -12,8 +12,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principia: Relational Physics Tests for Video Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/](https://papernotes.org/NeurIPS2026/video_understanding/principia_relational_physics_tests_for_video_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.04200](https://arxiv.org/abs/2609.04200)  
 **OpenReview**: [https://openreview.net/forum?id=OeH6Ijqffz](https://openreview.net/forum?id=OeH6Ijqffz)  

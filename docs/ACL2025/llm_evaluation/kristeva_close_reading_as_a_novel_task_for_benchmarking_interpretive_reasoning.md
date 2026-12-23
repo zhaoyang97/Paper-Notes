@@ -13,8 +13,12 @@ tags:
   - "比喻语言理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KRISTEVA: Close Reading as a Novel Task for Benchmarking Interpretive Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/](https://papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.09825](https://arxiv.org/abs/2505.09825)  
 **代码**: 无  

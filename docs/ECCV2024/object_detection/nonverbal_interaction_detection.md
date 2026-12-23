@@ -13,8 +13,12 @@ tags:
   - "高阶关系建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonverbal Interaction Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08133](https://arxiv.org/abs/2407.08133)  
 **代码**: [有](https://github.com/weijianan1/NVI)  

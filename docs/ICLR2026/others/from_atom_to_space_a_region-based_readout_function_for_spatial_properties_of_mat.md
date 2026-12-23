@@ -14,8 +14,12 @@ tags:
   - "归纳偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From atom to space：面向材料空间性质的区域化读出函数 SpatialRead
 
+**网页版**: [https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/](https://papernotes.org/ICLR2026/others/from_atom_to_space_a_region-based_readout_function_for_spatial_properties_of_mat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2oYZJ7Exo](https://openreview.net/forum?id=v2oYZJ7Exo)  
 **代码**: [https://github.com/nankusa/SpatialRead](https://github.com/nankusa/SpatialRead)  

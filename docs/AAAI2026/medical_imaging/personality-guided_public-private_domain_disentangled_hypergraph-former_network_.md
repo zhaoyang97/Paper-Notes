@@ -13,8 +13,12 @@ tags:
   - "领域解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/](https://papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12460](https://arxiv.org/abs/2511.12460)  
 **代码**: [https://github.com/hacilab/P3HF](https://github.com/hacilab/P3HF)  

@@ -13,8 +13,12 @@ tags:
   - "慢思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProxyThinker: Test-Time Guidance Through Small Visual Reasoners
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/](https://papernotes.org/ICLR2026/vlm_reasoning/proxythinker_test-time_guidance_through_small_visual_reasoners/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dt6fnFypEn](https://openreview.net/forum?id=dt6fnFypEn)  
 **代码**: https://github.com/MrZilinXiao/ProxyThinker  

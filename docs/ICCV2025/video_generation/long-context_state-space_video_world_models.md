@@ -14,8 +14,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context State-Space Video World Models
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/](https://papernotes.org/ICCV2025/video_generation/long-context_state-space_video_world_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.20171](https://arxiv.org/abs/2505.20171)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "立体内窥镜"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Surgical Robotic Manipulation with 3D Spatial Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/](https://papernotes.org/CVPR2026/robotics/learning_surgical_robotic_manipulation_with_3d_spatial_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_Learning_Surgical_Robotic_Manipulation_with_3D_Spatial_Priors_CVPR_2026_paper.html)  
 **代码**: 待开源（作者声明 dataset 与 code 将公开）  

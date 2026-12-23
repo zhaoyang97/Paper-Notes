@@ -13,8 +13,12 @@ tags:
   - "optimal transport"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LS-Merge: Merging Language Models in Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/](https://papernotes.org/ICLR2026/model_compression/ls-merge_merging_language_models_in_latent_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VSDV0SWwOC](https://openreview.net/forum?id=VSDV0SWwOC)  
 **代码**: 待确认  

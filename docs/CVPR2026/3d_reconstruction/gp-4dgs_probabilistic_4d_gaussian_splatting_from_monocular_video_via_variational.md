@@ -13,8 +13,12 @@ tags:
   - "动态场景重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GP-4DGS: Probabilistic 4D Gaussian Splatting from Monocular Video via Variational Gaussian Processes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/](https://papernotes.org/CVPR2026/3d_reconstruction/gp-4dgs_probabilistic_4d_gaussian_splatting_from_monocular_video_via_variational/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02915](https://arxiv.org/abs/2604.02915)  
 **代码**: 无  

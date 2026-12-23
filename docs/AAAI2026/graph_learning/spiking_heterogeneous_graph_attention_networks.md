@@ -13,8 +13,12 @@ tags:
   - "能效计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Heterogeneous Graph Attention Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/](https://papernotes.org/AAAI2026/graph_learning/spiking_heterogeneous_graph_attention_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.02401](https://arxiv.org/abs/2601.02401)  
 **代码**: [https://github.com/QianPeng369/SpikingHAN](https://github.com/QianPeng369/SpikingHAN)  

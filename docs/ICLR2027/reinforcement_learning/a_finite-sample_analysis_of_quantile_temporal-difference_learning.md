@@ -13,8 +13,12 @@ tags:
   - "末次迭代收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Finite-Sample Analysis of Quantile Temporal-Difference Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/a_finite-sample_analysis_of_quantile_temporal-difference_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.27313](https://arxiv.org/abs/2608.27313)  
 **OpenReview**: [https://openreview.net/forum?id=jHeJyv15lH](https://openreview.net/forum?id=jHeJyv15lH)  

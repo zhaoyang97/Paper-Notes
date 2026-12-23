@@ -13,8 +13,12 @@ tags:
   - "连接器语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrickNet: Graph-Backed Generative Brick Assembly
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/](https://papernotes.org/CVPR2026/3d_generation/bricknet_graph-backed_generative_brick_assembly/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22984](https://arxiv.org/abs/2604.22984)  
 **代码**: https://kulits.github.io/BrickNet (项目主页，数据集与模型公开)  

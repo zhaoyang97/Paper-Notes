@@ -13,8 +13,12 @@ tags:
   - "Held-out Data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Identifiers for Privacy and Data Audits in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/natural_identifiers_for_privacy_and_data_audits_in_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=doaAUf9Pi7](https://openreview.net/forum?id=doaAUf9Pi7)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "梯度健康度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InTrain: Intrinsic Trainability for Zero-Cost Neural Architecture Search
 
+**网页版**: [https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/](https://papernotes.org/CVPR2026/others/intrain_intrinsic_trainability_for_zero-cost_neural_architecture_search/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_InTrain_Intrinsic_Trainability_for_Zero-Cost_Neural_Architecture_Search_CVPR_2026_paper.html)  
 **代码**: 无  

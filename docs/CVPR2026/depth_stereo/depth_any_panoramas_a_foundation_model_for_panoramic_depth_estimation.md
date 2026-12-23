@@ -13,8 +13,12 @@ tags:
   - "等矩形畸变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_Depth_Any_Panoramas_A_Foundation_Model_for_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: https://insta360-researchteam.github.io/DAP_website/ (项目页)  

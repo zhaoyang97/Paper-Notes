@@ -13,8 +13,12 @@ tags:
   - "激活图拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics of the Transformer Residual Stream: Coupling Spectral Geometry to Network Topology
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/](https://papernotes.org/NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14258](https://arxiv.org/abs/2605.14258)  
 **领域**: 可解释性  

@@ -14,8 +14,12 @@ tags:
   - "Muon 优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and Why SignSGD Outperforms SGD: A Theoretical Study Based on $\ell_1$-norm Lower Bounds
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/](https://papernotes.org/NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06615](https://arxiv.org/abs/2605.06615)  
 **OpenReview**: [https://openreview.net/forum?id=Up1I1hhYE6](https://openreview.net/forum?id=Up1I1hhYE6)  

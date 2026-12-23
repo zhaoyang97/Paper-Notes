@@ -13,8 +13,12 @@ tags:
   - "lexicographic minimax"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/](https://papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.00090](https://arxiv.org/abs/2511.00090)  
 **代码**: [GitHub](https://github.com/UnicomAI/LeMiCa)  

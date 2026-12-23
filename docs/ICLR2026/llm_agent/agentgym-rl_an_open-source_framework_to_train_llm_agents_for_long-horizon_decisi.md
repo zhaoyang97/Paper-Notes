@@ -12,8 +12,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentGym-RL: An Open-Source Framework to Train LLM Agents for Long-Horizon Decision Making via Multi-Turn RL
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/](https://papernotes.org/ICLR2026/llm_agent/agentgym-rl_an_open-source_framework_to_train_llm_agents_for_long-horizon_decisi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ZgCCDwcGwn](https://openreview.net/forum?id=ZgCCDwcGwn)  
 **代码**: https://github.com/WooooDyy/AgentGym-RL  

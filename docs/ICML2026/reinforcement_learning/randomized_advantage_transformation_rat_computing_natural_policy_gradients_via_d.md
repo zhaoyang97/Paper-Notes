@@ -13,8 +13,12 @@ tags:
   - "on-policy RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomized Advantage Transformation (RAT): Computing Natural Policy Gradients via Direct Backpropagation
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/](https://papernotes.org/ICML2026/reinforcement_learning/randomized_advantage_transformation_rat_computing_natural_policy_gradients_via_d/)  
 **会议**: ICML2026  
 **arXiv**: [2605.18591](https://arxiv.org/abs/2605.18591)  
 **代码**: https://github.com/agent-lab/ICML2026-RAT  

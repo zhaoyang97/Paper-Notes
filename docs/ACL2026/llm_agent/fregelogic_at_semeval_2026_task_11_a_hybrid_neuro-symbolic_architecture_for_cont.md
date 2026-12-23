@@ -13,8 +13,12 @@ tags:
   - "Z3求解器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FregeLogic at SemEval 2026 Task 11: A Hybrid Neuro-Symbolic Architecture for Content-Robust Syllogistic Validity Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/](https://papernotes.org/ACL2026/llm_agent/fregelogic_at_semeval_2026_task_11_a_hybrid_neuro-symbolic_architecture_for_cont/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18328](https://arxiv.org/abs/2604.18328)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "医学知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medical Interpretability and Knowledge Maps of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/](https://papernotes.org/ICLR2026/interpretability/medical_interpretability_and_knowledge_maps_of_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BhqFWlYKUi](https://openreview.net/forum?id=BhqFWlYKUi)  
 **代码**: [https://github.com/TheLumos/medical-interpretability-llms](https://github.com/TheLumos/medical-interpretability-llms)  

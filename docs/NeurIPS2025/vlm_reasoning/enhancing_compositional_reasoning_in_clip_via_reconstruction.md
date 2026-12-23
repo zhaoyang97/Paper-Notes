@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # READ: Enhancing Compositional Reasoning in CLIP via Reconstruction and Alignment of Text Descriptions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/](https://papernotes.org/NeurIPS2025/vlm_reasoning/enhancing_compositional_reasoning_in_clip_via_reconstruction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16540](https://arxiv.org/abs/2510.16540)  
 **代码**: 有  

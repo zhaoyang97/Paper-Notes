@@ -13,8 +13,12 @@ tags:
   - "像素级编辑策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithFusion: Harmonizing Reconstruction and Generation via Pixel-wise Information Gain
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/](https://papernotes.org/CVPR2026/image_generation/faithfusion_harmonizing_reconstruction_and_generation_via_pixel-wise_information/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FaithFusion_Harmonizing_Reconstruction_and_Generation_via_Pixel-wise_Information_Gain_CVPR_2026_paper.html)  
 **代码**: 待发布（原文称 "code will be released soon"）  

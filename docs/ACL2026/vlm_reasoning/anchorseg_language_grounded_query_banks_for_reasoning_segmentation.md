@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorSeg: Language Grounded Query Banks for Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/](https://papernotes.org/ACL2026/vlm_reasoning/anchorseg_language_grounded_query_banks_for_reasoning_segmentation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18562](https://arxiv.org/abs/2604.18562)  
 **代码**: [https://github.com/rui-qian/AnchorSeg](https://github.com/rui-qian/AnchorSeg)  

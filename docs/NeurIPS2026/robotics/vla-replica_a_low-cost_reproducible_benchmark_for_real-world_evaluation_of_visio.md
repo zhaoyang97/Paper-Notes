@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-REPLICA: A Low-Cost, Reproducible Benchmark for Real-World Evaluation of Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/](https://papernotes.org/NeurIPS2026/robotics/vla-replica_a_low-cost_reproducible_benchmark_for_real-world_evaluation_of_visio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20774](https://arxiv.org/abs/2605.20774)  
 **OpenReview**: [https://openreview.net/forum?id=61KKW28Kgg](https://openreview.net/forum?id=61KKW28Kgg)  

@@ -13,8 +13,12 @@ tags:
   - "行独立网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Scalable Linear Assignment Problem Optimization via Neural Dual Warm-Starts
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/](https://papernotes.org/ICML2026/optimization/learning-augmented_scalable_linear_assignment_problem_optimization_via_neural_du/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09382](https://arxiv.org/abs/2605.09382)  
 **代码**: 无  

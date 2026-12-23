@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReaGEN: Adaptive Generation of Structured Chains-of-Thought for Efficient Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/](https://papernotes.org/CVPR2026/vlm_reasoning/reagen_adaptive_generation_of_structured_chains-of-thought_for_efficient_multimo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_ReaGEN_Adaptive_Generation_of_Structured_Chains-of-Thought_for_Efficient_Multimodal_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/AISmartPerception/ReaGEN  

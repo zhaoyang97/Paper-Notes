@@ -14,8 +14,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/](https://papernotes.org/ICLR2026/vlm_reasoning/framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nsNpsCpVG1](https://openreview.net/forum?id=nsNpsCpVG1)  
 **代码**: [https://github.com/lcqysl/FrameThinker](https://github.com/lcqysl/FrameThinker)  

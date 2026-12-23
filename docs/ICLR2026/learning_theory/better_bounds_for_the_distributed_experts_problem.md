@@ -13,8 +13,12 @@ tags:
   - "几何均值估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Bounds for the Distributed Experts Problem
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/](https://papernotes.org/ICLR2026/learning_theory/better_bounds_for_the_distributed_experts_problem/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6oiqYdYFn8](https://openreview.net/forum?id=6oiqYdYFn8)  
 **代码**: https://github.com/samsonzhou/distributed-experts  

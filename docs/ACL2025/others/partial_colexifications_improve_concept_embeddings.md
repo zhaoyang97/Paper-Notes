@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Colexifications Improve Concept Embeddings
 
+- **网页版**: [https://papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/](https://papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/)
 - **会议**: ACL 2025
 - **arXiv**: [2502.09743](https://arxiv.org/abs/2502.09743)
 - **代码**: [GitHub](https://github.com/calc-project/concept-embeddings)

@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What are the Essential Factors in Crafting Effective Long Context Multi-Hop Instruction Datasets? Insights and Best Practices
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/](https://papernotes.org/ACL2025/llm_efficiency/what_are_the_essential_factors_in_crafting_effective_long_context_multi-hop_inst/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.01893](https://arxiv.org/abs/2409.01893)  
 **代码**: [WowCZ/LongMIT](https://github.com/WowCZ/LongMIT)  

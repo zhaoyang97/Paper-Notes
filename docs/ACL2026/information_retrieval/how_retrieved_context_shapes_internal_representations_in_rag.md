@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Retrieved Context Shapes Internal Representations in RAG
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/](https://papernotes.org/ACL2026/information_retrieval/how_retrieved_context_shapes_internal_representations_in_rag/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.20091](https://arxiv.org/abs/2602.20091)  
 **代码**: 无  

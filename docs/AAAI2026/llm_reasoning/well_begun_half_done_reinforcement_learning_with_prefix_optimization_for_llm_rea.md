@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/](https://papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15274](https://arxiv.org/abs/2512.15274)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "动态网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\ell_1$ Latent Distance Based Continuous-Time Graph Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/](https://papernotes.org/ICLR2026/graph_learning/ell_1_latent_distance_based_continuous-time_graph_representation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pW1Kg9CYyw](https://openreview.net/forum?id=pW1Kg9CYyw)  
 **代码**: [laizhr/L1LD-CTGR](https://github.com/laizhr/L1LD-CTGR)  

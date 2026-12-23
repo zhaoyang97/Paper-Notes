@@ -13,8 +13,12 @@ tags:
   - "训练推理不匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/](https://papernotes.org/NeurIPS2026/llm_nlp/gdsd_reinforcement_learning_as_guided_denoiser_self-distillation_for_diffusion_l/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29398](https://arxiv.org/abs/2605.29398)  
 **OpenReview**: [https://openreview.net/forum?id=WxO85pTOHz](https://openreview.net/forum?id=WxO85pTOHz)  

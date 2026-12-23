@@ -14,8 +14,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Branching Policies: Leveraging the Sequential Nature of Branch-and-Bound Tree
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/](https://papernotes.org/ICLR2026/optimization/towards_better_branching_policies_leveraging_the_sequential_nature_of_branch-and/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iQKzHeLDrN](https://openreview.net/forum?id=iQKzHeLDrN)  
 **代码**: https://github.com/doctor-watson626/Mamba-Branching/  

@@ -12,8 +12,12 @@ tags:
   - "图稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Spectral Sparsification via Uniform Edge Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/](https://papernotes.org/NeurIPS2025/others/structure-aware_spectral_sparsification_via_uniform_edge_sampling/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.12669](https://arxiv.org/abs/2510.12669)  
 **代码**: 无  

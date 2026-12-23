@@ -13,8 +13,12 @@ tags:
   - "混合架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioArc: Discovering Optimal Neural Architectures for Biological Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/](https://papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.00283](https://arxiv.org/abs/2512.00283)  
 **代码**: 无  

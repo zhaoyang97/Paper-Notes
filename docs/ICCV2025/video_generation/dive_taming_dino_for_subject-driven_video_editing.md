@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVE: Taming DINO for Subject-Driven Video Editing
+
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/](https://papernotes.org/ICCV2025/video_generation/dive_taming_dino_for_subject-driven_video_editing/)  
 
 ## 基本信息
 - **会议**: ICCV 2025

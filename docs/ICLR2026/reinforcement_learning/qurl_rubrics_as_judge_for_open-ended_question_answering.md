@@ -13,8 +13,12 @@ tags:
   - "奖励建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuRL: Rubrics As Judge For Open-Ended Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/](https://papernotes.org/ICLR2026/reinforcement_learning/qurl_rubrics_as_judge_for_open-ended_question_answering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DrhWTuhtYq](https://openreview.net/forum?id=DrhWTuhtYq)  
 **代码**: 待确认  

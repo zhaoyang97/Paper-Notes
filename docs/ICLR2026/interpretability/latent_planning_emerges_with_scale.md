@@ -14,8 +14,12 @@ tags:
   - "AI 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Planning Emerges with Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/](https://papernotes.org/ICLR2026/interpretability/latent_planning_emerges_with_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H0B7pDTT0M](https://openreview.net/forum?id=H0B7pDTT0M)  
 **代码**: [https://github.com/hannamw/model-planning-public](https://github.com/hannamw/model-planning-public)  

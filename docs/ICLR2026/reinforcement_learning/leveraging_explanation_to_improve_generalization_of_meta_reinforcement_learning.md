@@ -15,8 +15,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Explanation to Improve Generalization of Meta Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Rg8PBd9Ow2](https://openreview.net/forum?id=Rg8PBd9Ow2)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training Distillation for Large Language Models: A Design Space Exploration
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/](https://papernotes.org/ACL2025/model_compression/pre-training_distillation_for_large_language_models_a_design_space_exploration/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16215](https://arxiv.org/abs/2410.16215)  
 **代码**: —  

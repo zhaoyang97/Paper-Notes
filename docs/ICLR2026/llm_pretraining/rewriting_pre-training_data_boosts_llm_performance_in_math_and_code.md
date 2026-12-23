@@ -13,8 +13,12 @@ tags:
   - "transform-and-retain"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewriting Pre-training Data Boosts LLM Performance in Math and Code
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/](https://papernotes.org/ICLR2026/llm_pretraining/rewriting_pre-training_data_boosts_llm_performance_in_math_and_code/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=45btPYgSSX](https://openreview.net/forum?id=45btPYgSSX)  
 **代码**: https://github.com/rioyokotalab/swallow-code-math  

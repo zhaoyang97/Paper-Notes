@@ -13,8 +13,12 @@ tags:
   - "preference optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Growing Through Experience: Scaling Episodic Grounding in Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/](https://papernotes.org/ACL2025/llm_nlp/episodic_grounding_experience/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01312](https://arxiv.org/abs/2506.01312)  
 **代码**: 无  

@@ -16,8 +16,12 @@ tags:
   - "FLAME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUAVA: Generalizable Upper Body 3D Gaussian Avatar
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/](https://papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.03351](https://arxiv.org/abs/2505.03351)  
 **代码**: 无（见项目页面）  

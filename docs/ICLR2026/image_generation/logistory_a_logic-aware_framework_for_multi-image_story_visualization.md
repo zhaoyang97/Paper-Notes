@@ -13,8 +13,12 @@ tags:
   - "多图序列生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogiStory: A Logic-Aware Framework for Multi-Image Story Visualization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/](https://papernotes.org/ICLR2026/image_generation/logistory_a_logic-aware_framework_for_multi-image_story_visualization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OG1JMhoBKU](https://openreview.net/forum?id=OG1JMhoBKU)  
 **代码**: 待确认  

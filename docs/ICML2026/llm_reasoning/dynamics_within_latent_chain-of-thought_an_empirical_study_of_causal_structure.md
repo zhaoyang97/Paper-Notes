@@ -14,8 +14,12 @@ tags:
   - "CODI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics Within Latent Chain-of-Thought: An Empirical Study of Causal Structure
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/](https://papernotes.org/ICML2026/llm_reasoning/dynamics_within_latent_chain-of-thought_an_empirical_study_of_causal_structure/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08783](https://arxiv.org/abs/2602.08783)  
 **代码**: https://github.com/J1mL1/causal-latent-cot  

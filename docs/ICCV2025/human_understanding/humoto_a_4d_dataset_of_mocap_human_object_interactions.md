@@ -13,8 +13,12 @@ tags:
   - "LLM脚本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUMOTO: A 4D Dataset of Mocap Human Object Interactions
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/](https://papernotes.org/ICCV2025/human_understanding/humoto_a_4d_dataset_of_mocap_human_object_interactions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.10414](https://arxiv.org/abs/2504.10414)  
 **代码**: [https://jiaxin-lu.github.io/humoto/](https://jiaxin-lu.github.io/humoto/)  

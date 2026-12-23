@@ -13,8 +13,12 @@ tags:
   - "sampling efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Rollout Allocation for Online RL with Verifiable Rewards (VIP)
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/](https://papernotes.org/ICLR2026/optimization/adaptive_rollout_allocation_for_online_reinforcement_learning_with_verifiable_re/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01601](https://arxiv.org/abs/2602.01601)  
 **代码**: [https://github.com/HieuNT91/VIP](https://github.com/HieuNT91/VIP)  

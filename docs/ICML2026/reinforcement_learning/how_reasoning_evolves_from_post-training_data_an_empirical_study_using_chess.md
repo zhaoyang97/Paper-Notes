@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Reasoning Evolves from Post-Training Data: An Empirical Study Using Chess
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/](https://papernotes.org/ICML2026/reinforcement_learning/how_reasoning_evolves_from_post-training_data_an_empirical_study_using_chess/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.05134](https://arxiv.org/abs/2604.05134)  
 **代码**: https://github.com/(lang-chess) (有)  

@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaReBench: A Fine-grained Benchmark for Video Captioning and Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/](https://papernotes.org/ICLR2026/video_understanding/carebench_a_fine-grained_benchmark_for_video_captioning_and_retrieval/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OZtGhb9x7C](https://openreview.net/forum?id=OZtGhb9x7C)  
 **代码**: https://carebench.github.io （项目主页）  

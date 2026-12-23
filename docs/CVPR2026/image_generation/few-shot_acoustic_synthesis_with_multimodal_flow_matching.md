@@ -14,8 +14,12 @@ tags:
   - "联合嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-shot Acoustic Synthesis with Multimodal Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/](https://papernotes.org/CVPR2026/image_generation/few-shot_acoustic_synthesis_with_multimodal_flow_matching/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.19176](https://arxiv.org/abs/2603.19176)  
 **代码**: [项目主页](https://amandinebtto.github.io/FLAC/)  

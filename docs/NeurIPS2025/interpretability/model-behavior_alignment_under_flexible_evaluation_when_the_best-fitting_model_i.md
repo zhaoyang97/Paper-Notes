@@ -13,8 +13,12 @@ tags:
   - "THINGS数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Behavior Alignment under Flexible Evaluation: When the Best-Fitting Model Isn't the Right One
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/](https://papernotes.org/NeurIPS2025/interpretability/model-behavior_alignment_under_flexible_evaluation_when_the_best-fitting_model_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23321](https://arxiv.org/abs/2510.23321)  
 **代码**: [GitHub](https://github.com/brainsandmachines/oddoneout_model_recovery)  

@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanoidArena: Benchmarking Egocentric Hierarchical Whole-Body Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/](https://papernotes.org/NeurIPS2026/robotics/humanoidarena_benchmarking_egocentric_hierarchical_whole_body_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.17833](https://arxiv.org/abs/2606.17833)  
 **代码**: [https://humanoidarena.github.io](https://humanoidarena.github.io)  

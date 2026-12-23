@@ -13,8 +13,12 @@ tags:
   - "LLM内部表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A is for Absorption: Studying Feature Splitting and Absorption in Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/](https://papernotes.org/NeurIPS2025/interpretability/a_is_for_absorption_studying_feature_splitting_and_absorption_in_sparse_autoenco/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2409.14507](https://arxiv.org/abs/2409.14507)  
 **代码**: [https://github.com/lasr-spelling/sae-spelling](https://github.com/lasr-spelling/sae-spelling)  

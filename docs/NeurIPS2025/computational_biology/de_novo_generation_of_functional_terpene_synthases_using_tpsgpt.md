@@ -13,8 +13,12 @@ tags:
   - "湿实验验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De novo generation of functional terpene synthases using TpsGPT
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/](https://papernotes.org/NeurIPS2025/computational_biology/de_novo_generation_of_functional_terpene_synthases_using_tpsgpt/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.08772](https://arxiv.org/abs/2512.08772)  
 **代码**: [https://github.com/colorfulcereal/TpsGPT](https://github.com/colorfulcereal/TpsGPT)  

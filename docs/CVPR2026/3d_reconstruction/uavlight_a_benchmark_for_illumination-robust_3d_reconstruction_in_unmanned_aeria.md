@@ -13,8 +13,12 @@ tags:
   - "逆渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAVLight: A Benchmark for Illumination-Robust 3D Reconstruction in Unmanned Aerial Vehicle (UAV) Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/](https://papernotes.org/CVPR2026/3d_reconstruction/uavlight_a_benchmark_for_illumination-robust_3d_reconstruction_in_unmanned_aeria/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html)  
 **代码**: 项目页 https://uavlight.github.io/ （数据集 / benchmark）  

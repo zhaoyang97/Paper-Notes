@@ -13,8 +13,12 @@ tags:
   - "多阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/](https://papernotes.org/CVPR2026/multimodal_vlm/proxy3d_efficient_3d_representations_for_vision-language_models_via_semantic_clu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.08064](https://arxiv.org/abs/2605.08064)  
 **代码**: https://wzzheng.net/Proxy3D (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "KV缓存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative Decoding Makes Visual Auto-Regressive Modeling Efficient
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/](https://papernotes.org/CVPR2025/image_generation/collaborative_decoding_makes_visual_auto-regressive_modeling_efficient/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17787](https://arxiv.org/abs/2411.17787)  
 **代码**: [https://github.com/czg1225/CoDe](https://github.com/czg1225/CoDe)  

@@ -13,8 +13,12 @@ tags:
   - "2D旋转位置嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rotary Position Embedding for Vision Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.13298](https://arxiv.org/abs/2403.13298)  
 **作者**: Byeongho Heo, Song Park, Dongyoon Han, Sangdoo Yun (NAVER AI Lab)  

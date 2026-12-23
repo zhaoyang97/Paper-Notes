@@ -13,8 +13,12 @@ tags:
   - "机器人实时控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/](https://papernotes.org/NeurIPS2026/robotics/realtime-vla_flash_speculative_inference_framework_for_diffusion-based_vlas/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13778](https://arxiv.org/abs/2605.13778)  
 **论文**: [https://arxiv.org/abs/2605.13778](https://arxiv.org/abs/2605.13778)  

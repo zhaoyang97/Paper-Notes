@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SKEL-CF: Coarse-to-Fine Biomechanical Skeleton and Surface Mesh Recovery
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/](https://papernotes.org/ECCV2026/human_understanding/skel-cf_coarse-to-fine_biomechanical_skeleton_and_surface_mesh_recovery/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.20157](https://arxiv.org/abs/2511.20157)  
 **项目页**: https://pokerman8.github.io/SKEL-CF/  

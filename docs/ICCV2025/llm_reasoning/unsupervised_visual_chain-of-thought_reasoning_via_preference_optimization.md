@@ -13,8 +13,12 @@ tags:
   - "Bounding Box"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/](https://papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.18397](https://arxiv.org/abs/2504.18397)  
 **代码**: [https://github.com/kesenzhao/UV-CoT](https://github.com/kesenzhao/UV-CoT)  

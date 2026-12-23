@@ -14,8 +14,12 @@ tags:
   - "SSIM 质量控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompBench: Benchmarking Complex Instruction-guided Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/](https://papernotes.org/CVPR2026/image_generation/compbench_benchmarking_complex_instruction-guided_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_CompBench_Benchmarking_Complex_Instruction-guided_Image_Editing_CVPR_2026_paper.html)  
 **项目主页**: https://comp-bench.github.io/  

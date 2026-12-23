@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Adaptive Sampling for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/region-adaptive_sampling_for_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Region-Adaptive_Sampling_for_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 无  

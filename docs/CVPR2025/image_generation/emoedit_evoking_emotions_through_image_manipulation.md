@@ -13,8 +13,12 @@ tags:
   - "视觉情感分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoEdit: Evoking Emotions through Image Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/](https://papernotes.org/CVPR2025/image_generation/emoedit_evoking_emotions_through_image_manipulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.12661](https://arxiv.org/abs/2405.12661)  
 **代码**: 无  

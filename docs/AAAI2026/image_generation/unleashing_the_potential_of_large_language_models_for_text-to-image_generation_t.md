@@ -13,8 +13,12 @@ tags:
   - "全局一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Potential of Large Language Models for Text-to-Image Generation through Autoregressive Representation Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/](https://papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2503.07334](https://arxiv.org/abs/2503.07334)  
 **代码**: [https://github.com/HKU-HealthAI/ARRA](https://github.com/HKU-HealthAI/ARRA)  

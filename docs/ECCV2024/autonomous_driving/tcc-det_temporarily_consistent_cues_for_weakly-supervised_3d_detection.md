@@ -13,8 +13,12 @@ tags:
   - "LiDAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TCC-Det: Temporarily Consistent Cues for Weakly-Supervised 3D Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/](https://papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)  
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3732_ECCV_2024_paper.php)
 **代码**: [GitHub](https://github.com/jskvrna/TCC-Det)  

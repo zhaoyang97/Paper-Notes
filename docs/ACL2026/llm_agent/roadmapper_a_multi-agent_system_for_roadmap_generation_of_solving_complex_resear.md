@@ -12,8 +12,12 @@ tags:
   - "RoadMap基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadMapper: A Multi-Agent System for Roadmap Generation of Solving Complex Research Problems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/](https://papernotes.org/ACL2026/llm_agent/roadmapper_a_multi-agent_system_for_roadmap_generation_of_solving_complex_resear/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.27616](https://arxiv.org/abs/2604.27616)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/RoadMapper  

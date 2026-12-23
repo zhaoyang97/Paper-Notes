@@ -13,8 +13,12 @@ tags:
   - "表征几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Dimensionality of Neural Representations from Finite Samples
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/](https://papernotes.org/ICLR2026/interpretability/estimating_dimensionality_of_neural_representations_from_finite_samples/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iM4o9a83F7](https://openreview.net/forum?id=iM4o9a83F7)  
 **代码**: [github.com/badooki/dimensionality](https://github.com/badooki/dimensionality)  

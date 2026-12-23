@@ -13,8 +13,12 @@ tags:
   - "3D运动合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/](https://papernotes.org/AAAI2026/llm_efficiency/intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13488](https://arxiv.org/abs/2511.13488)  
 **代码**: [GitHub](https://github.com/Lighten001/InterMoE)  

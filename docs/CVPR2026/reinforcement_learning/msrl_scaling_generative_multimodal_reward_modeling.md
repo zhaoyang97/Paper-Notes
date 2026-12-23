@@ -12,8 +12,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSRL: Scaling Generative Multimodal Reward Modeling via Multi-Stage Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/](https://papernotes.org/CVPR2026/reinforcement_learning/msrl_scaling_generative_multimodal_reward_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25108](https://arxiv.org/abs/2603.25108)  
 **代码**: [GitHub](https://github.com/wangclnlp/MSRL)  

@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogDriver: Integrating Cognitive Inertia for Temporally Coherent Planning in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/](https://papernotes.org/CVPR2026/autonomous_driving/cogdriver_integrating_cognitive_inertia_for_temporally_coherent_planning_in_auto/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CogDriver_Integrating_Cognitive_Inertia_for_Temporally_Coherent_Planning_in_Autonomous_CVPR_2026_paper.html)  
 **代码**: 无（论文给出 Project link "CogDriver"，未公开具体仓库 URL，⚠️ 以原文为准）  

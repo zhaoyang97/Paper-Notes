@@ -13,8 +13,12 @@ tags:
   - "概率重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AS-Bridge: A Bidirectional Generative Framework Bridging Next-Generation Astronomical Surveys
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/](https://papernotes.org/CVPR2025/image_generation/as-bridge_a_bidirectional_generative_framework_bridging_next-generation_astronom/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11928](https://arxiv.org/abs/2603.11928)  
 **代码**: [https://github.com/ZHANG7DC/AS-Bridge](https://github.com/ZHANG7DC/AS-Bridge)  

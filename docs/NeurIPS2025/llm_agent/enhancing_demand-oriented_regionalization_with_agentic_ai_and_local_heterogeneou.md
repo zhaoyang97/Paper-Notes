@@ -14,8 +14,12 @@ tags:
   - "灾害适应规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Demand-Oriented Regionalization with Agentic AI and Local Heterogeneous Data for Adaptation Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/](https://papernotes.org/NeurIPS2025/llm_agent/enhancing_demand-oriented_regionalization_with_agentic_ai_and_local_heterogeneou/)  
 **会议**: NeurIPS 2025 (UrbanAI Workshop)  
 **arXiv**: [2511.10857](https://arxiv.org/abs/2511.10857)  
 **代码**: 待确认  

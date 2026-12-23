@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniMem: Scalable and Adaptive Memory Retrieval for Long Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/omnimem_scalable_and_adaptive_memory_retrieval_for_long_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30519](https://arxiv.org/abs/2605.30519)  
 **论文**: [https://arxiv.org/abs/2605.30519](https://arxiv.org/abs/2605.30519)  

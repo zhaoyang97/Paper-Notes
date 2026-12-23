@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RPBG: Towards Robust Neural Point-based Graphics in the Wild
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.05663](https://arxiv.org/abs/2405.05663)  
 **代码**: [https://github.com/QT-Zhu/RPBG](https://github.com/QT-Zhu/RPBG)  

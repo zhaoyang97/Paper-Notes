@@ -13,8 +13,12 @@ tags:
   - "预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Budget Allocation for Efficient Scaling Law Estimation via Surrogate-Guided Pruning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/](https://papernotes.org/ICML2026/model_compression/active_budget_allocation_for_efficient_scaling_law_estimation_via_surrogate-guid/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17234](https://arxiv.org/abs/2605.17234)  
 **代码**: 无明确仓库（论文称将公开代码）  

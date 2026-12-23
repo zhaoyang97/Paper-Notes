@@ -13,8 +13,12 @@ tags:
   - "野外适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-Specific Test-Time Training for Speech Editing in the Wild
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/](https://papernotes.org/NeurIPS2025/audio_speech/instance-specific_test-time_training_for_speech_editing_in_the_wild/)  
 **会议**: NeurIPS 2025 (Workshop on GenProCC)  
 **arXiv**: [2506.13295](https://arxiv.org/abs/2506.13295)  
 **代码**: 待确认  

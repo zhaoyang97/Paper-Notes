@@ -13,8 +13,12 @@ tags:
   - "高效预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Token is Worth over 1,000 Tokens: Efficient Knowledge Distillation through Low-Rank Clone
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/](https://papernotes.org/NeurIPS2025/model_compression/a_token_is_worth_over_1000_tokens_efficient_knowledge_distillation_through_low-r/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.12781](https://arxiv.org/abs/2505.12781)  
 **代码**: GitHub + HuggingFace (论文中提及)  

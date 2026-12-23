@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-A-Video: Prompt Your Video Diffusion Model via Preference-Aligned LLM
+
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/](https://papernotes.org/ICCV2025/video_generation/prompt-a-video_prompt_your_video_diffusion_model_via_preference-aligned_llm/)  
 
 ## 元信息
 - **会议**: ICCV 2025

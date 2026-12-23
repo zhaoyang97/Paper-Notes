@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modern Methods in Associative Memory
 
+**网页版**: [https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/](https://papernotes.org/ICML2025/others/modern_methods_in_associative_memory/)  
 **会议**: ICML2025  
 **arXiv**: [2507.06211](https://arxiv.org/abs/2507.06211)  
 **代码**: [教程网站](https://tutorial.amemory.net)  

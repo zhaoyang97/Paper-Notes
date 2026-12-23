@@ -13,8 +13,12 @@ tags:
   - "自动驾驶安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Splatting Driven Multi-View Robust Physical Adversarial Camouflage Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/](https://papernotes.org/ICCV2025/autonomous_driving/3d_gaussian_splatting_driven_multiview_robust_physical_adver/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01367](https://arxiv.org/abs/2507.01367)  
 **代码**: [https://github.com/TRLou/PGA](https://github.com/TRLou/PGA)  

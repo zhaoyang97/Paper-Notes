@@ -12,8 +12,12 @@ tags:
   - "微调策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/](https://papernotes.org/ACL2025/others/a_practical_approach_for_building_production-grade_conversational_agents_with_wo/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23006](https://arxiv.org/abs/2505.23006)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "注意力对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-R1: Enforcing Interpretable and Faithful Vision-language Reasoning via Saliency-map Alignment Reward
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/](https://papernotes.org/CVPR2026/object_detection/saliency-r1_enforcing_interpretable_and_faithful_vision-language_reasoning_via_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04500](https://arxiv.org/abs/2604.04500)  
 **代码**: [https://github.com/peterant330/Saliency_R1](https://github.com/peterant330/Saliency_R1)  

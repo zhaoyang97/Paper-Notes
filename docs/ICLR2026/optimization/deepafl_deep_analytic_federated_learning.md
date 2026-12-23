@@ -13,8 +13,12 @@ tags:
   - "数据异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepAFL: Deep Analytic Federated Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/](https://papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00579](https://arxiv.org/abs/2603.00579)  
 **代码**: [github.com/tangent-heng/DeepAFL](https://github.com/tangent-heng/DeepAFL)  

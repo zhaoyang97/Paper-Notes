@@ -14,8 +14,12 @@ tags:
   - "Private Evolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POPri: Private Federated Learning using Preference-Optimized Synthetic Data
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/](https://papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/)  
 **会议**: ICML2025  
 **arXiv**: [2504.16438](https://arxiv.org/abs/2504.16438)  
 **代码**: [meiyuw/POPri](https://github.com/meiyuw/POPri)  

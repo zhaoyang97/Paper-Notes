@@ -14,8 +14,12 @@ tags:
   - "掩码预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViT-Linearizer: Distilling Quadratic Knowledge into Linear-Time Vision Models
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/](https://papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/)  
 **会议**: ICCV 2025  
 **代码**: 未公开  
 **领域**: 模型压缩  

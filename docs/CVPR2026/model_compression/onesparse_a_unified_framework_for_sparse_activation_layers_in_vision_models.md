@@ -13,8 +13,12 @@ tags:
   - "视觉骨干网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneSparse: A Unified Framework for Sparse Activation Layers in Vision Models
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/](https://papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_OneSparse_A_Unified_Framework_for_Sparse_Activation_Layers_in_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/Adlith/OneSparse  

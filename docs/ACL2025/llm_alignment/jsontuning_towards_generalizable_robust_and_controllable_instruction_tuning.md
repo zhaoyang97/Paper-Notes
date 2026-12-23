@@ -13,8 +13,12 @@ tags:
   - "controllability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JsonTuning: Towards Generalizable, Robust, and Controllable Instruction Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/](https://papernotes.org/ACL2025/llm_alignment/jsontuning_towards_generalizable_robust_and_controllable_instruction_tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2310.02953](https://arxiv.org/abs/2310.02953)  
 **代码**: [https://github.com/gao-xiao-bai/JsonTuning](https://github.com/gao-xiao-bai/JsonTuning)  

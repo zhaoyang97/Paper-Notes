@@ -13,8 +13,12 @@ tags:
   - "运动扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RigMo: Unifying Rig and Motion Learning for Generative Animation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/](https://papernotes.org/CVPR2026/3d_generation/rigmo_unifying_rig_and_motion_learning_for_generative_animation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RigMo_Unifying_Rig_and_Motion_Learning_for_Generative_Animation_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 RigMoPage.github.io）  

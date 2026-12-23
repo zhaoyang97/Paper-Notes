@@ -14,8 +14,12 @@ tags:
   - "交替优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuCLIP: Efficient Large-Scale CLIP Training with Neural Normalizer Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/](https://papernotes.org/ICLR2026/optimization/neuclip_efficient_large-scale_clip_training_with_neural_normalizer_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WoMMSVZHfP](https://openreview.net/forum?id=WoMMSVZHfP)  
 **代码**: [https://github.com/Optimization-AI/NeuCLIP](https://github.com/Optimization-AI/NeuCLIP)  

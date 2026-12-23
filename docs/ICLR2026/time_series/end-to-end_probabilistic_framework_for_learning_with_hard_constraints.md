@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Probabilistic Framework for Learning with Hard Constraints
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/](https://papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RPowYXiRmW](https://openreview.net/forum?id=RPowYXiRmW)  
 **代码**: [amazon-science/probharde2e](https://github.com/amazon-science/probharde2e)  

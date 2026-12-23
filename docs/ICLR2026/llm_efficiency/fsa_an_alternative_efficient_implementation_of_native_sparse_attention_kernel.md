@@ -14,8 +14,12 @@ tags:
   - "循环重排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSA: An Alternative Efficient Implementation of Native Sparse Attention Kernel
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/](https://papernotes.org/ICLR2026/llm_efficiency/fsa_an_alternative_efficient_implementation_of_native_sparse_attention_kernel/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5mdo1hWrs](https://openreview.net/forum?id=c5mdo1hWrs)  
 **代码**: [https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention](https://github.com/Relaxed-System-Lab/Flash-Sparse-Attention)  

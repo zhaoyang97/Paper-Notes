@@ -13,8 +13,12 @@ tags:
   - "接触先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RHINO: Reconstructing Human Interactions with Novel Objects from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/](https://papernotes.org/CVPR2026/human_understanding/rhino_reconstructing_human_interactions_with_novel_objects_from_monocular_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.17014](https://arxiv.org/abs/2605.17014)  
 **代码**: https://lxxue.github.io/RHINO (有)  

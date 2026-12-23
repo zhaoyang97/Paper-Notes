@@ -13,8 +13,12 @@ tags:
   - "Consistency Verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeSTR: A Neuro-Symbolic Abductive Framework for Temporal Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/](https://papernotes.org/AAAI2026/llm_reasoning/nestr_a_neuro-symbolic_abductive_framework_for_temporal_reasoning_in_large_langu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.07218](https://arxiv.org/abs/2512.07218)  
 **代码**: [https://github.com/fungloeng/NeSTR.git](https://github.com/fungloeng/NeSTR.git)  

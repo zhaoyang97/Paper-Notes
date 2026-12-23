@@ -13,8 +13,12 @@ tags:
   - "Molecular Dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action-Minimization Meets Generative Modeling: Efficient Transition Path Sampling with the Onsager-Machlup Functional
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/](https://papernotes.org/ICML2025/image_generation/action-minimization_meets_generative_modeling_efficient_transition_path_sampling/)  
 **会议**: ICML2025  
 **arXiv**: [2504.18506](https://arxiv.org/abs/2504.18506)  
 **代码**: [https://github.com/ASK-Berkeley/OM-TPS](https://github.com/ASK-Berkeley/OM-TPS)  

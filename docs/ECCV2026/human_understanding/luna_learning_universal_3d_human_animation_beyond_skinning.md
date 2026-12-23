@@ -13,8 +13,12 @@ tags:
   - "跨身份泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/luna_learning_universal_3d_human_animation_beyond_skinning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUNA: Learning Universal 3D Human Animation Beyond Skinning
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/luna_learning_universal_3d_human_animation_beyond_skinning/](https://papernotes.org/ECCV2026/human_understanding/luna_learning_universal_3d_human_animation_beyond_skinning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31981](https://arxiv.org/abs/2606.31981)  
 **代码**: 无  

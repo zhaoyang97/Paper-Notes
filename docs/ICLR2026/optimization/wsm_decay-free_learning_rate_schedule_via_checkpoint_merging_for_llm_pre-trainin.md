@@ -13,8 +13,12 @@ tags:
   - "预训练退火"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WSM: Decay-free Learning Rate Schedule via Checkpoint Merging for LLM Pre-training
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/](https://papernotes.org/ICLR2026/optimization/wsm_decay-free_learning_rate_schedule_via_checkpoint_merging_for_llm_pre-trainin/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（ICLR 2026 录用，缓存无 arXiv 号，⚠️ 链接以原文为准）  
 **代码**: 无（论文未公开）  

@@ -13,8 +13,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Signatures in Human-LLM Interactions and User Modeling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/](https://papernotes.org/ICLR2027/llm_evaluation/dataset_signatures_in_human-llm_interactions_and_user_modeling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05534](https://arxiv.org/abs/2610.05534)  
 **OpenReview**: [https://openreview.net/forum?id=CqNmaUE2kf](https://openreview.net/forum?id=CqNmaUE2kf)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CarFormer: Self-Driving with Learned Object-Centric Representations
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.15843](https://arxiv.org/abs/2407.15843)  
 **代码**: [https://kuis-ai.github.io/CarFormer/](https://kuis-ai.github.io/CarFormer/)  

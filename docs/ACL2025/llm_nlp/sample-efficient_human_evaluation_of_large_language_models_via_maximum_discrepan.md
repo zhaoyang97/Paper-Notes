@@ -13,8 +13,12 @@ tags:
   - "Elo评级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample-Efficient Human Evaluation of Large Language Models via Maximum Discrepancy Competition
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/](https://papernotes.org/ACL2025/llm_nlp/sample-efficient_human_evaluation_of_large_language_models_via_maximum_discrepan/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.08008](https://arxiv.org/abs/2404.08008)  
 **代码**: [https://github.com/weiji-Feng/MAD-Eval](https://github.com/weiji-Feng/MAD-Eval)  

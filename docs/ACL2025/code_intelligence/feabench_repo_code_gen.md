@@ -13,8 +13,12 @@ tags:
   - "增量开发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/](https://papernotes.org/ACL2025/code_intelligence/feabench_repo_code_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.06680](https://arxiv.org/abs/2503.06680)  
 **代码**: [https://github.com/microsoft/FEA-Bench](https://github.com/microsoft/FEA-Bench)  

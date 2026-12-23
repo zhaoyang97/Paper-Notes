@@ -15,8 +15,12 @@ tags:
   - "neurodegeneration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing the Weakest Links: Modernizing SIENA with Targeted Deep Learning Integration
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/](https://papernotes.org/CVPR2025/medical_imaging/reinforcing_the_weakest_links_modernizing_siena_with_targeted_deep_learning_inte/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12951](https://arxiv.org/abs/2603.12951)  
 **代码**: [GitHub](https://github.com/Raciti/Enhanced-SIENA)  

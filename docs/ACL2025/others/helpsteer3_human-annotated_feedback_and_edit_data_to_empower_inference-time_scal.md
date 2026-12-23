@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HelpSteer3: Human-Annotated Feedback and Edit Data to Empower Inference-Time Scaling
 
+**网页版**: [https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/](https://papernotes.org/ACL2025/others/helpsteer3_human-annotated_feedback_and_edit_data_to_empower_inference-time_scal/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04378](https://arxiv.org/abs/2503.04378)  
 **代码**: [有](https://huggingface.co/datasets/nvidia/HelpSteer3)  

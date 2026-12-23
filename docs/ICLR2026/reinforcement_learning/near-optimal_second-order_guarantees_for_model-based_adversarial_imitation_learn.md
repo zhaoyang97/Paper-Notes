@@ -13,8 +13,12 @@ tags:
   - "信息论下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/](https://papernotes.org/ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09487](https://arxiv.org/abs/2510.09487)  
 **代码**: 无  

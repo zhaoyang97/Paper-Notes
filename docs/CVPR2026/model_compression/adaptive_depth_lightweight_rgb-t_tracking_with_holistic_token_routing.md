@@ -13,8 +13,12 @@ tags:
   - "动态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Depth Lightweight RGB-T Tracking with Holistic Token Routing
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/](https://papernotes.org/CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Adaptive_Depth_Lightweight_RGB-T_Tracking_with_Holistic_Token_Routing_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Q-Former对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventDrive: Event Cameras for Vision-Language Driving Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/](https://papernotes.org/CVPR2026/autonomous_driving/eventdrive_event_cameras_for_vision-language_driving_intelligence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_EventDrive_Event_Cameras_for_Vision-Language_Driving_Intelligence_CVPR_2026_paper.html)  
 **代码**: 待确认  

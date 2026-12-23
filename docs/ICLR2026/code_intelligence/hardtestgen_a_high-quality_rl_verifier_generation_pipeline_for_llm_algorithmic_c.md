@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/](https://papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v3SzGCfAXN](https://openreview.net/forum?id=v3SzGCfAXN)  
 **代码**: [https://leililab.github.io/HardTests/](https://leililab.github.io/HardTests/)  

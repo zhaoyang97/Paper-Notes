@@ -12,8 +12,12 @@ tags:
   - "Hessian谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Muon Outperforms Adam: A Curvature Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/](https://papernotes.org/NeurIPS2026/optimization/why_muon_outperforms_adam_a_curvature_perspective/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.04662](https://arxiv.org/abs/2606.04662)  
 **OpenReview**: [https://openreview.net/forum?id=KWe4ab5CCr](https://openreview.net/forum?id=KWe4ab5CCr)  

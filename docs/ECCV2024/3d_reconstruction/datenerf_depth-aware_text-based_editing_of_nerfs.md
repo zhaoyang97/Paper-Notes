@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DATENeRF: Depth-Aware Text-based Editing of NeRFs
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.04526](https://arxiv.org/abs/2404.04526)  
 **代码**: [https://datenerf.github.io/DATENeRF/](https://datenerf.github.io/DATENeRF/) (项目页面)  

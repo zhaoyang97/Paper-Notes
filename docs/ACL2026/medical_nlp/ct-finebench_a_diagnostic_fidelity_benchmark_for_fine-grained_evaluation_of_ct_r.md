@@ -14,8 +14,12 @@ tags:
   - "Merlin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CT-FineBench: A Diagnostic Fidelity Benchmark for Fine-Grained Evaluation of CT Report Generation
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/](https://papernotes.org/ACL2026/medical_nlp/ct-finebench_a_diagnostic_fidelity_benchmark_for_fine-grained_evaluation_of_ct_r/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24001](https://arxiv.org/abs/2604.24001)  
 **代码**: 暂未公布  

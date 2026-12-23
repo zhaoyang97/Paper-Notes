@@ -13,8 +13,12 @@ tags:
   - "机制解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in the Prompt Order: Revealing the Limitations of Causal Attention in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/](https://papernotes.org/ACL2026/llm_nlp/lost_in_the_prompt_order_revealing_the_limitations_of_causal_attention_in_langua/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.14152](https://arxiv.org/abs/2601.14152)  
 **代码**: 无  

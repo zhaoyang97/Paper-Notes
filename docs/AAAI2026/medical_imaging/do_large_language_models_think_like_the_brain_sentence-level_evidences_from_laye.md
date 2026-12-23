@@ -13,8 +13,12 @@ tags:
   - "半球偏侧化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Think Like the Brain? Sentence-Level Evidences from Layer-Wise Embeddings and fMRI
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/](https://papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.22563](https://arxiv.org/abs/2505.22563)  
 **代码**: [https://github.com/Lucasuuu02/LLM4Brain](https://github.com/Lucasuuu02/LLM4Brain)  

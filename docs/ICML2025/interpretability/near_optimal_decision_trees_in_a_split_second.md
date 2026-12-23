@@ -14,8 +14,12 @@ tags:
   - "稀疏性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Near-Optimal Decision Trees in a SPLIT Second
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/](https://papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/)  
 **会议**: ICML2025 Oral  
 **arXiv**: [2502.15988](https://arxiv.org/abs/2502.15988)  
 **代码**: 待确认  

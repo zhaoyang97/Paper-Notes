@@ -13,8 +13,12 @@ tags:
   - "光照分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaterialRefGS: Reflective Gaussian Splatting with Multi-view Consistent Material Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/](https://papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11387](https://arxiv.org/abs/2510.11387)  
 **代码**: [项目页面](https://wen-yuan-zhang.github.io/MaterialRefGS)  

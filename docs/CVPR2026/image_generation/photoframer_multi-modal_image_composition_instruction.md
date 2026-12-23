@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhotoFramer: Multi-modal Image Composition Instruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/](https://papernotes.org/CVPR2026/image_generation/photoframer_multi-modal_image_composition_instruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.00993](https://arxiv.org/abs/2512.00993)  
 **代码**: https://zhiyuanyou.github.io/photoframer （项目主页）  

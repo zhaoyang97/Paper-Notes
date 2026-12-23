@@ -7,7 +7,12 @@ tags:
   - "医疗NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAxSS: Retrieval-Augmented Sparse Sampling for Explainable Variable-Length Medical Time Series Classification
+
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/](https://papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/)  
 
 ## 元信息
 - **会议**: NeurIPS 2025

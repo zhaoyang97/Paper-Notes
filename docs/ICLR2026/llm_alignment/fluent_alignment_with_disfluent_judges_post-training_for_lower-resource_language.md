@@ -15,8 +15,12 @@ tags:
   - "挪威语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fluent Alignment with Disfluent Judges: Post-training for Lower-Resource Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/](https://papernotes.org/ICLR2026/llm_alignment/fluent_alignment_with_disfluent_judges_post-training_for_lower-resource_language/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=htOZXpUPFZ](https://openreview.net/forum?id=htOZXpUPFZ)  
 **代码 / 数据**: [normistral-fluency-annotation 数据集](https://hf.co/datasets/ltg/normistral-fluency-annotation)  

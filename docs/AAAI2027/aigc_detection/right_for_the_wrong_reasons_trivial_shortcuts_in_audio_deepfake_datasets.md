@@ -13,8 +13,12 @@ tags:
   - "误报率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets
 
+**网页版**: [https://papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/](https://papernotes.org/AAAI2027/aigc_detection/right_for_the_wrong_reasons_trivial_shortcuts_in_audio_deepfake_datasets/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.07089](https://arxiv.org/abs/2612.07089)  
 **领域**: AIGC检测  

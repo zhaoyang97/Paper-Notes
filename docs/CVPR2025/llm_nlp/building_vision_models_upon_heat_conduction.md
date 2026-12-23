@@ -13,8 +13,12 @@ tags:
   - "vHeat"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Vision Models upon Heat Conduction
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/](https://papernotes.org/CVPR2025/llm_nlp/building_vision_models_upon_heat_conduction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.16555](https://arxiv.org/abs/2405.16555)  
 **代码**: [https://github.com/MzeroMiko/vHeat](https://github.com/MzeroMiko/vHeat)  

@@ -13,8 +13,12 @@ tags:
   - "过分割/欠分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOPS: Hierarchical Open-vocabulary Part Segmentation with Attention-Aware Filtering and Affinity-Guided Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/](https://papernotes.org/CVPR2026/segmentation/hops_hierarchical_open-vocabulary_part_segmentation_with_attention-aware_filteri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HOPS_Hierarchical_Open-vocabulary_Part_Segmentation_with_Attention-Aware_Filtering_and_Affinity-Guided_CVPR_2026_paper.html)  
 **代码**: https://github.com/TJU-IDVLab/HOPS  

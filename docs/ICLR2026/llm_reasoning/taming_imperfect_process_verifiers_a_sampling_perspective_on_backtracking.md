@@ -13,8 +13,12 @@ tags:
   - "误差放大"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Imperfect Process Verifiers: A Sampling Perspective on Backtracking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/](https://papernotes.org/ICLR2026/llm_reasoning/taming_imperfect_process_verifiers_a_sampling_perspective_on_backtracking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MFDkLbcydi](https://openreview.net/forum?id=MFDkLbcydi)  
 **代码**: 有（论文 supplementary material 附带）  

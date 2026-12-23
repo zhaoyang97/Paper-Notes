@@ -13,8 +13,12 @@ tags:
   - "slot 标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMAN-Bench: A Cross-System Benchmark for Mobile Agents under Single- and Multi-path, Ambiguous, and Noisy Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/](https://papernotes.org/ICLR2026/llm_agent/sman-bench_a_cross-system_benchmark_for_mobile_agents_under_single-_and_multi-pa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IWDpCaSF9Q](https://openreview.net/forum?id=IWDpCaSF9Q)  
 **代码**: https://github.com/gezelligheid0314/SMAN-Bench  

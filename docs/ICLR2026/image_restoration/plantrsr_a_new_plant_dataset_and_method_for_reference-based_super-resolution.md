@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlantRSR：面向参考引导超分辨率的新植物数据集与方法
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/](https://papernotes.org/ICLR2026/image_restoration/plantrsr_a_new_plant_dataset_and_method_for_reference-based_super-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=puJNiR7JhP](https://openreview.net/forum?id=puJNiR7JhP)  
 **代码**: https://github.com/edbca/PlantRSR  

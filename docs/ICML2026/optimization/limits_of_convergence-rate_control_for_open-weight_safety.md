@@ -13,8 +13,12 @@ tags:
   - "tamper resistance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limits of Convergence-Rate Control for Open-Weight Safety
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/](https://papernotes.org/ICML2026/optimization/limits_of_convergence-rate_control_for_open-weight_safety/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18868](https://arxiv.org/abs/2602.18868)  
 **代码**: 暂未公开  

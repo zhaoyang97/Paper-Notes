@@ -12,8 +12,12 @@ tags:
   - "问答系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Retrieval without Self-Knowledge? Bringing Uncertainty Back Home
 
+**网页版**: [https://papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/](https://papernotes.org/ACL2025/others/adaptive_retrieval_without_self-knowledge_bringing_uncertainty_back_home/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.12835](https://arxiv.org/abs/2501.12835)  
 **代码**: [https://github.com/s-nlp/AdaRAGUE](https://github.com/s-nlp/AdaRAGUE)  

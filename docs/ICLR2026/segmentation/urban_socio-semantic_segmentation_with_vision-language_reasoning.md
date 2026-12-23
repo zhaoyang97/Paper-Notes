@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Urban Socio-Semantic Segmentation with Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/](https://papernotes.org/ICLR2026/segmentation/urban_socio-semantic_segmentation_with_vision-language_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sVN9K0BLQj](https://openreview.net/forum?id=sVN9K0BLQj)  
 **代码**: https://github.com/AMAP-ML/SocioReasoner  

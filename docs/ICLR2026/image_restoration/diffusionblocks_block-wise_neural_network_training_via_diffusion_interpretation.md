@@ -13,8 +13,12 @@ tags:
   - "residual networks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionBlocks: Block-wise Neural Network Training via Diffusion Interpretation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/](https://papernotes.org/ICLR2026/image_restoration/diffusionblocks_block-wise_neural_network_training_via_diffusion_interpretation/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.14202](https://arxiv.org/abs/2506.14202)  
 **代码**: [SakanaAI/DiffusionBlocks](https://github.com/SakanaAI/DiffusionBlocks)  

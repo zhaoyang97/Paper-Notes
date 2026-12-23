@@ -13,8 +13,12 @@ tags:
   - "高维数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ab Initio Nonparametric Variable Selection for Scalable Symbolic Regression with Large p
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/](https://papernotes.org/ICML2025/interpretability/ab_initio_nonparametric_variable_selection_for_scalable_symbolic_regression_with/)  
 **会议**: ICML2025  
 **arXiv**: [2410.13681](https://arxiv.org/abs/2410.13681)  
 **代码**: [GitHub - PAN_SR](https://github.com/mattsheng/PAN_SR)  

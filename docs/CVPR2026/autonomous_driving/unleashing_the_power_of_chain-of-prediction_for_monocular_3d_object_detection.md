@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Power of Chain-of-Prediction for Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Unleashing_the_Power_of_Chain-of-Prediction_for_Monocular_3D_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/alanzhangcs/MonoCoP  

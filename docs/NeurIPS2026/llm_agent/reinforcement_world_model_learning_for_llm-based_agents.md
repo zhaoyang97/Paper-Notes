@@ -13,8 +13,12 @@ tags:
   - "模拟到真实对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement World Model Learning for LLM-based Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/](https://papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05842](https://arxiv.org/abs/2602.05842)  
 **OpenReview**: [https://openreview.net/forum?id=VUh75nf7CQ](https://openreview.net/forum?id=VUh75nf7CQ)  

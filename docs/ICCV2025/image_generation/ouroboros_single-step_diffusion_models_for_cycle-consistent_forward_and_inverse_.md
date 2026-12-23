@@ -13,8 +13,12 @@ tags:
   - "内在图像分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ouroboros: Single-step Diffusion Models for Cycle-consistent Forward and Inverse Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/](https://papernotes.org/ICCV2025/image_generation/ouroboros_single-step_diffusion_models_for_cycle-consistent_forward_and_inverse_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14461](https://arxiv.org/abs/2508.14461)  
 **代码**: [https://siwensun.github.io/ouroboros-project/](https://siwensun.github.io/ouroboros-project/)  

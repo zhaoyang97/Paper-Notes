@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE 后验采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion Samplers and Bridges: Off-Policy Algorithms and Applications in Latent Spaces
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/](https://papernotes.org/ICML2026/image_generation/discrete_diffusion_samplers_and_bridges_off-policy_algorithms_and_applications_i/)  
 **会议**: ICML2026  
 **arXiv**: [2602.05961](https://arxiv.org/abs/2602.05961)  
 **代码**: https://github.com/mmacosha/offpolicy-discrete-diffusion-samplers-and-bridges  

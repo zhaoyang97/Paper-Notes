@@ -13,8 +13,12 @@ tags:
   - "Sinkhorn归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PermLLM: Learnable Channel Permutation for N:M Sparse Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/](https://papernotes.org/NeurIPS2025/model_compression/permllm_learnable_channel_permutation_for_nm_sparse_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10136](https://arxiv.org/abs/2510.10136)  
 **代码**: [GitHub](https://github.com/lanchengzou/PermLLM)  

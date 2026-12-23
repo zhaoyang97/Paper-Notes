@@ -13,8 +13,12 @@ tags:
   - "分布校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Modalities via Progressive Re-alignment for Multimodal Test-Time Adaptation (BriMPR)
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/](https://papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.22862](https://arxiv.org/abs/2511.22862)  
 **代码**: [https://github.com/Luchicken/BriMPR](https://github.com/Luchicken/BriMPR)  

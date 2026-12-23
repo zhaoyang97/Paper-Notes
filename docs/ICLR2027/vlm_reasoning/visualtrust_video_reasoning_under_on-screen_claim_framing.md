@@ -13,8 +13,12 @@ tags:
   - "免训练智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualTrust: Video Reasoning under On-Screen Claim Framing
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/](https://papernotes.org/ICLR2027/vlm_reasoning/visualtrust_video_reasoning_under_on-screen_claim_framing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21159](https://arxiv.org/abs/2610.21159)  
 **OpenReview**: [https://openreview.net/forum?id=eHZTS0CUu4](https://openreview.net/forum?id=eHZTS0CUu4)  

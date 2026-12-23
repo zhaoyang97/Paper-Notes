@@ -13,8 +13,12 @@ tags:
   - "资源分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributive Fairness in Large Language Models: Evaluating Alignment with Human Values
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/](https://papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00313](https://arxiv.org/abs/2502.00313)  
 **代码**: [github.com/SamarthKhanna/Distributive-Fairness-LLMs](https://github.com/SamarthKhanna/Distributive-Fairness-LLMs)  

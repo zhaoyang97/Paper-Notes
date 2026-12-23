@@ -13,8 +13,12 @@ tags:
   - "属性测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SolidCoder: Bridging the Mental-Reality Gap in LLM Code Generation through Concrete Execution
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/](https://papernotes.org/ACL2026/code_intelligence/solidcoder_bridging_the_mental-reality_gap_in_llm_code_generation_through_concre/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19825](https://arxiv.org/abs/2604.19825)  
 **代码**: [https://github.com/10kH/SolidCoder](https://github.com/10kH/SolidCoder)  

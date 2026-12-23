@@ -13,8 +13,12 @@ tags:
   - "缺失模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiscale Structure-Guided Latent Diffusion for Multimodal MRI Translation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/](https://papernotes.org/CVPR2025/medical_imaging/multiscale_structure-guided_latent_diffusion_for_multimodal_mri_translation/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12581](https://arxiv.org/abs/2603.12581)  
 **代码**: [GitHub](https://github.com/ziyi-start/MSG-LDM)  

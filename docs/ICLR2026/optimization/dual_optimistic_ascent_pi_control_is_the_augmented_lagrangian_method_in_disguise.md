@@ -13,8 +13,12 @@ tags:
   - "非凸min-max"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Optimistic Ascent (PI Control) is the Augmented Lagrangian Method in Disguise
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/](https://papernotes.org/ICLR2026/optimization/dual_optimistic_ascent_pi_control_is_the_augmented_lagrangian_method_in_disguise/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22500](https://arxiv.org/abs/2509.22500)
 

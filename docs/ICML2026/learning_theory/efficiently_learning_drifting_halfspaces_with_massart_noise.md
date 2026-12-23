@@ -13,8 +13,12 @@ tags:
   - "低次多项式下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Learning Drifting Halfspaces with Massart Noise
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/](https://papernotes.org/ICML2026/learning_theory/efficiently_learning_drifting_halfspaces_with_massart_noise/)  
 **会议**: ICML2026  
 **arXiv**: [2606.11149](https://arxiv.org/abs/2606.11149)  
 **代码**: 无（纯理论文）  

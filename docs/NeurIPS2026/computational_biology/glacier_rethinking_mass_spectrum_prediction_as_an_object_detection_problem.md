@@ -13,8 +13,12 @@ tags:
   - "分子碎片生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLACIER: Rethinking Mass Spectrum Prediction as an Object Detection Problem
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/](https://papernotes.org/NeurIPS2026/computational_biology/glacier_rethinking_mass_spectrum_prediction_as_an_object_detection_problem/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.29161](https://arxiv.org/abs/2606.29161)  
 **代码**: [https://github.com/coleygroup/ms-pred](https://github.com/coleygroup/ms-pred)  

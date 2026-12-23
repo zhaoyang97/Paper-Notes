@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tune-Your-Style: Intensity-Tunable 3D Style Transfer with Gaussian Splatting
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/](https://papernotes.org/ICCV2025/3d_generation/tune-your-style_intensity-tunable_3d_style_transfer_with_gaussian_splatting/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

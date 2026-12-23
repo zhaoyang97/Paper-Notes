@@ -13,8 +13,12 @@ tags:
   - "线性表示假说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/mapping_semantic_syntactic_relationships_with_geometric_rotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Semantic & Syntactic Relationships with Geometric Rotation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/mapping_semantic_syntactic_relationships_with_geometric_rotation/](https://papernotes.org/ICLR2026/information_retrieval/mapping_semantic_syntactic_relationships_with_geometric_rotation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09790](https://arxiv.org/abs/2510.09790)  
 **代码**: [https://github.com/fuelix/RISE-steering](https://github.com/fuelix/RISE-steering)  

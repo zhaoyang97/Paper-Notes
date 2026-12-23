@@ -12,8 +12,12 @@ tags:
   - "滚动快门"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Linear N-Point Solver for Structure and Motion from Asynchronous Tracks
 
+**网页版**: [https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/](https://papernotes.org/ICCV2025/others/a_linear_n-point_solver_for_structure_and_motion_from_asynchronous_tracks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22733](https://arxiv.org/abs/2507.22733)  
 **代码**: [GitHub](https://github.com/suhang99/AsyncTrack-Motion-Solver)  

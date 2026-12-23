@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URDF-Anything+: End-to-End Generation for Simulation-Ready Articulated Assets
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/](https://papernotes.org/NeurIPS2026/robotics/urdf-anything_end-to-end_generation_for_simulation-ready_articulated_assets/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14010](https://arxiv.org/abs/2603.14010)  
 **OpenReview**: [https://openreview.net/forum?id=kuegPlpgT1](https://openreview.net/forum?id=kuegPlpgT1)  

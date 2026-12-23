@@ -13,8 +13,12 @@ tags:
   - "统一建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Point Tracking and Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/](https://papernotes.org/CVPR2026/video_understanding/generative_point_tracking_and_forecasting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Generative_Point_Tracking_and_Forecasting_CVPR_2026_paper.html)  
 **代码**: 无  

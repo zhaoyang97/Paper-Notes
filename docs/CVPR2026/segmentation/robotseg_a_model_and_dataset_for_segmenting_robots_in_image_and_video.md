@@ -13,8 +13,12 @@ tags:
   - "标签高效学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobotSeg: A Model and Dataset for Segmenting Robots in Image and Video
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/](https://papernotes.org/CVPR2026/segmentation/robotseg_a_model_and_dataset_for_segmenting_robots_in_image_and_video/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22950](https://arxiv.org/abs/2511.22950)  
 **代码**: [https://github.com/showlab/RobotSeg](https://github.com/showlab/RobotSeg)  

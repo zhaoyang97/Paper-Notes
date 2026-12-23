@@ -13,8 +13,12 @@ tags:
   - "尺度归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-DC: Highly Robust Depth Completion with Multiresolution Depth Integration
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/](https://papernotes.org/ICCV2025/depth_stereo/omni-dc_highly_robust_depth_completion_with_multiresolution_depth_integration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.19278](https://arxiv.org/abs/2411.19278)  
 **代码**: [GitHub](https://github.com/princeton-vl/OMNI-DC)  

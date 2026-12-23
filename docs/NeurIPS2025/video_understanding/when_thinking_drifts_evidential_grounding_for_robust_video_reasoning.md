@@ -13,8 +13,12 @@ tags:
   - "视觉证据奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Thinking Drifts: Evidential Grounding for Robust Video Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/](https://papernotes.org/NeurIPS2025/video_understanding/when_thinking_drifts_evidential_grounding_for_robust_video_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06077](https://arxiv.org/abs/2510.06077)  
 **代码**: 暂无  

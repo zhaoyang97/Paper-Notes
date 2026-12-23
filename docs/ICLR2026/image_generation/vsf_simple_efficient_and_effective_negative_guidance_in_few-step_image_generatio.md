@@ -13,8 +13,12 @@ tags:
   - "MMDiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSF: Simple, Efficient, and Effective Negative Guidance in Few-Step Image Generation Models By Value Sign Flip
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/](https://papernotes.org/ICLR2026/image_generation/vsf_simple_efficient_and_effective_negative_guidance_in_few-step_image_generatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W2NINfoVtN](https://openreview.net/forum?id=W2NINfoVtN)  
 **代码**: https://github.com/weathon/VSF  

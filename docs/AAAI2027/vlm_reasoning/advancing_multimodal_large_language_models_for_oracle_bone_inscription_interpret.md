@@ -13,8 +13,12 @@ tags:
   - "视觉锚定思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Multimodal Large Language Models for Oracle Bone Inscription Interpretation via Grounded Chain-of-Thought
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/](https://papernotes.org/AAAI2027/vlm_reasoning/advancing_multimodal_large_language_models_for_oracle_bone_inscription_interpret/)  
 **会议**: AAAI 2027（录用据作者声明）  
 **arXiv**: [2612.07018](https://arxiv.org/abs/2612.07018)  
 **代码**: [https://github.com/OBI-Future/OBI-GCoT](https://github.com/OBI-Future/OBI-GCoT)  

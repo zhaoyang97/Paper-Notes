@@ -13,8 +13,12 @@ tags:
   - "权重衰减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superposition Yields Robust Neural Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/](https://papernotes.org/NeurIPS2025/interpretability/superposition_yields_robust_neural_scaling/)  
 **会议**: NeurIPS 2025 Best Paper  
 **arXiv**: [2505.10465](https://arxiv.org/abs/2505.10465)  
 **代码**: [GitHub](https://github.com/liuyz0/SuperpositionScaling)  

@@ -12,8 +12,12 @@ tags:
   - "最优预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forest vs Tree: The (N, K) Trade-off in Reproducible ML Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/](https://papernotes.org/AAAI2026/others/forest_vs_tree_the_n_k_trade-off_in_reproducible_ml_evaluation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.03663](https://arxiv.org/abs/2508.03663)  
 **代码**: 无  

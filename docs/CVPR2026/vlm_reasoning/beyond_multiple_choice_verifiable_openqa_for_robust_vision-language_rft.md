@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Multiple Choice: Verifiable OpenQA for Robust Vision-Language RFT
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_multiple_choice_verifiable_openqa_for_robust_vision-language_rft/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Beyond_Multiple_Choice_Verifiable_OpenQA_for_Robust_Vision-Language_RFT_CVPR_2026_paper.html)  
 **代码**: [项目页 flageval-baai.github.io/ReVeL](https://flageval-baai.github.io/ReVeL/)（承诺公开代码与数据）  

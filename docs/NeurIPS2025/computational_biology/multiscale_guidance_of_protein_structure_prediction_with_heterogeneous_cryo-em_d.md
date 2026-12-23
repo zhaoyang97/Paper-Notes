@@ -13,8 +13,12 @@ tags:
   - "Boltz-1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multiscale Guidance of Protein Structure Prediction with Heterogeneous Cryo-EM Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/](https://papernotes.org/NeurIPS2025/computational_biology/multiscale_guidance_of_protein_structure_prediction_with_heterogeneous_cryo-em_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04490](https://arxiv.org/abs/2506.04490)  
 **代码**: [GitHub](https://github.com/ml-struct-bio/cryoboltz)  

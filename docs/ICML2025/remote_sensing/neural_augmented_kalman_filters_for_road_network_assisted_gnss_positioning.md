@@ -13,8 +13,12 @@ tags:
   - "urban localization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Augmented Kalman Filters for Road Network Assisted GNSS Positioning
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/](https://papernotes.org/ICML2025/remote_sensing/neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.00654](https://arxiv.org/abs/2507.00654)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicMirror: ID-Preserved Video Generation in Video Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/](https://papernotes.org/ICCV2025/video_generation/magicmirror_id-preserved_video_generation_in_video_diffusion_transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.03931](https://arxiv.org/abs/2501.03931)  
 **代码**: [https://github.com/dvlab-research/MagicMirror/](https://github.com/dvlab-research/MagicMirror/)  

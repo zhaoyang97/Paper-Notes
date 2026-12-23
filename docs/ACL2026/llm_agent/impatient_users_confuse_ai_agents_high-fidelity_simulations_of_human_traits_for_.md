@@ -13,8 +13,12 @@ tags:
   - "τ-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Impatient Users Confuse AI Agents: High-fidelity Simulations of Human Traits for Testing Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/](https://papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/)  
 **会议**: ACL 2026 (Oral)  
 **arXiv**: [2510.04491](https://arxiv.org/abs/2510.04491)  
 **代码**: https://github.com/collinear-ai/tau-trait  

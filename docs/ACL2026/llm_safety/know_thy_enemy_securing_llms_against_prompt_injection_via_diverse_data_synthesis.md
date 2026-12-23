@@ -13,8 +13,12 @@ tags:
   - "安全微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know Thy Enemy: Securing LLMs Against Prompt Injection via Diverse Data Synthesis and Instruction-Level Chain-of-Thought Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/](https://papernotes.org/ACL2026/llm_safety/know_thy_enemy_securing_llms_against_prompt_injection_via_diverse_data_synthesis/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.04666](https://arxiv.org/abs/2601.04666)  
 **代码**: [GitHub](https://anonymous.4open.science/r/InstruCoT-LLM-045F)  

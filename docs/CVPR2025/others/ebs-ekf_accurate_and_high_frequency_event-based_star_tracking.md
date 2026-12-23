@@ -12,8 +12,12 @@ tags:
   - "姿态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EBS-EKF: Accurate and High Frequency Event-based Star Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/](https://papernotes.org/CVPR2025/others/ebs-ekf_accurate_and_high_frequency_event-based_star_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20101](https://arxiv.org/abs/2503.20101)  
 **代码**: 有（开源代码和数据集）  

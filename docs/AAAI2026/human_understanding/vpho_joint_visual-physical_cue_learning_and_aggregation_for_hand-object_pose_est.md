@@ -13,8 +13,12 @@ tags:
   - "候选姿态聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPHO: Joint Visual-Physical Cue Learning and Aggregation for Hand-Object Pose Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/](https://papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12030](https://arxiv.org/abs/2511.12030)  
 **代码**: [github.com/zhoujun-7/VPHO](https://github.com/zhoujun-7/VPHO)  

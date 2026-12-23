@@ -13,8 +13,12 @@ tags:
   - "数据异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Visual Representation with Textual Semantics: Textual Semantics-Powered Prototypes for Heterogeneous Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/](https://papernotes.org/CVPR2026/optimization/enhancing_visual_representation_with_textual_semantics_textual_semantics_powered_p/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2503.13543](https://arxiv.org/abs/2503.13543)  
 **代码**: [GitHub](https://github.com/XinghaoWu/FedTSP)  

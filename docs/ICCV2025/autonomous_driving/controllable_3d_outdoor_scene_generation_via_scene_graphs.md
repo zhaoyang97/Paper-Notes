@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable 3D Outdoor Scene Generation via Scene Graphs
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/](https://papernotes.org/ICCV2025/autonomous_driving/controllable_3d_outdoor_scene_generation_via_scene_graphs/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07152](https://arxiv.org/abs/2503.07152)  
 **代码**: 无  

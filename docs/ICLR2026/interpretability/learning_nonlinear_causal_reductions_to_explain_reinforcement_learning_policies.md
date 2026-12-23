@@ -13,8 +13,12 @@ tags:
   - "非线性 TCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Nonlinear Causal Reductions to Explain Reinforcement Learning Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/](https://papernotes.org/ICLR2026/interpretability/learning_nonlinear_causal_reductions_to_explain_reinforcement_learning_policies/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/akekic/targeted-causal-reduction.git](https://github.com/akekic/targeted-causal-reduction.git)  
 **领域**: 可解释性 / 因果推理 / 强化学习  

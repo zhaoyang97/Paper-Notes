@@ -14,8 +14,12 @@ tags:
   - "vCache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/](https://papernotes.org/ICML2026/segmentation/mvr-cache_optimizing_semantic_caching_via_multi-vector_retrieval_and_learned_pro/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24914](https://arxiv.org/abs/2605.24914)  
 **代码**: https://github.com/PKU-SDS-lab/MVR-Cache (有)  

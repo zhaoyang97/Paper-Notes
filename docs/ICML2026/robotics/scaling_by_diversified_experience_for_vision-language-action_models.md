@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling by Diversified Experience for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/](https://papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09009](https://arxiv.org/abs/2606.09009)  
 **代码**: 开源（项目页发布预训练数据集 + 全流程代码）  

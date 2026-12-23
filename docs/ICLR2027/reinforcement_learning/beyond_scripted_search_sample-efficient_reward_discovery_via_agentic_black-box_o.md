@@ -13,8 +13,12 @@ tags:
   - "大语言模型智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_scripted_search_sample-efficient_reward_discovery_via_agentic_black-box_o/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32394](https://arxiv.org/abs/2609.32394)  
 **OpenReview**: [https://openreview.net/forum?id=JZSS6Stlhv](https://openreview.net/forum?id=JZSS6Stlhv)  

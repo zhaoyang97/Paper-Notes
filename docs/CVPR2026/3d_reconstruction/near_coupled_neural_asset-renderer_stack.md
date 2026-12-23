@@ -13,8 +13,12 @@ tags:
   - "资产-渲染器联合设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeAR: Coupled Neural Asset–Renderer Stack
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/](https://papernotes.org/CVPR2026/3d_reconstruction/near_coupled_neural_asset-renderer_stack/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18600](https://arxiv.org/abs/2511.18600)  
 **代码**: [https://near-project.github.io/](https://near-project.github.io/) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "跨图像关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM2-Bench: A Closer Look at How Well VLMs Implicitly Link Explicit Matching Visual Cues
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/](https://papernotes.org/ACL2025/multimodal_vlm/vlm2-bench_a_closer_look_at_how_well_vlms_implicitly_link_explicit_matching_visu/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12084](https://arxiv.org/abs/2502.12084)  
 **代码**: [VLM2-Bench项目页](https://vlm2-bench.github.io/)  

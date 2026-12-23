@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Provable Energy-Guided Test-Time Defense Boosting Adversarial Robustness of Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/](https://papernotes.org/CVPR2026/llm_safety/a_provable_energy-guided_test-time_defense_boosting_adversarial_robustness_of_la/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mirza_A_Provable_Energy-Guided_Test-Time_Defense_Boosting_Adversarial_Robustness_of_Large_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code is available on GitHub"，仓库地址以原文为准）  

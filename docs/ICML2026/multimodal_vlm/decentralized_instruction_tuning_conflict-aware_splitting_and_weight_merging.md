@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Instruction Tuning: Conflict-Aware Splitting and Weight Merging
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/](https://papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/)  
 **会议**: ICML2026  
 **arXiv**: [2606.01717](https://arxiv.org/abs/2606.01717)  
 **代码**: https://github.com/naver-ai/merit  

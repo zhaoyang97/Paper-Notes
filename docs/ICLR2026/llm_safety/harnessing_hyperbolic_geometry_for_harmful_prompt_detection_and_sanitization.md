@@ -14,8 +14,12 @@ tags:
   - "Lorentz 模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Hyperbolic Geometry for Harmful Prompt Detection and Sanitization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/](https://papernotes.org/ICLR2026/llm_safety/harnessing_hyperbolic_geometry_for_harmful_prompt_detection_and_sanitization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G8HnUTlMpt](https://openreview.net/forum?id=G8HnUTlMpt)  
 **代码**: [github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization](https://github.com/HyPE-VLM/Hyperbolic-Prompt-Detection-and-Sanitization)  

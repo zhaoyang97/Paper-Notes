@@ -13,8 +13,12 @@ tags:
   - "对抗环境合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPC: Training-Free Text-to-SQL Candidate Selection via Dual-Paradigm Consistency
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/](https://papernotes.org/ACL2026/code_intelligence/dpc_training-free_text-to-sql_candidate_selection_via_dual-paradigm_consistency/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15163](https://arxiv.org/abs/2604.15163)  
 **代码**: [GitHub](https://github.com/HKUSTDial/DPC)  

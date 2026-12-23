@@ -13,8 +13,12 @@ tags:
   - "多检测器路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Your Forensic Detector Know How Well It Performs on Distorted Samples
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/](https://papernotes.org/ICLR2026/aigc_detection/enabling_your_forensic_detector_know_how_well_it_performs_on_distorted_samples/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jz5SA2KoFt](https://openreview.net/forum?id=Jz5SA2KoFt)  
 **代码**: 待确认  

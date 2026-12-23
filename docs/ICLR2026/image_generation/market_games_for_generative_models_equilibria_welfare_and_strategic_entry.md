@@ -13,8 +13,12 @@ tags:
   - "策略性进入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Market Games for Generative Models: Equilibria, Welfare, and Strategic Entry
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/](https://papernotes.org/ICLR2026/image_generation/market_games_for_generative_models_equilibria_welfare_and_strategic_entry/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17787](https://arxiv.org/abs/2602.17787)  
 **代码**: [GitHub](https://github.com/osu-srml/Generative_Competition)  

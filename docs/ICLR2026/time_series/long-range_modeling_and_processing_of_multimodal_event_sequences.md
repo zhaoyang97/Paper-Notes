@@ -13,8 +13,12 @@ tags:
   - "Qwen2.5-VL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-range Modeling and Processing of Multimodal Event Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/](https://papernotes.org/ICLR2026/time_series/long-range_modeling_and_processing_of_multimodal_event_sequences/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Krxt7wCnig](https://openreview.net/forum?id=Krxt7wCnig)  
 **代码**: [https://github.com/JichuLi/MM-TPP](https://github.com/JichuLi/MM-TPP)  

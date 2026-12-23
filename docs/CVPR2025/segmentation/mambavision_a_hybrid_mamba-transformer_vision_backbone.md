@@ -13,8 +13,12 @@ tags:
   - "视觉骨干"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVision: A Hybrid Mamba-Transformer Vision Backbone
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/](https://papernotes.org/CVPR2025/segmentation/mambavision_a_hybrid_mamba-transformer_vision_backbone/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.08083](https://arxiv.org/abs/2407.08083)  
 **代码**: [https://github.com/NVlabs/MambaVision](https://github.com/NVlabs/MambaVision)  

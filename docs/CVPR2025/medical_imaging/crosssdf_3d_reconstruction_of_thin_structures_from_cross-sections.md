@@ -13,8 +13,12 @@ tags:
   - "hash encoding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossSDF: 3D Reconstruction of Thin Structures From Cross-Sections
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/](https://papernotes.org/CVPR2025/medical_imaging/crosssdf_3d_reconstruction_of_thin_structures_from_cross-sections/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04120](https://arxiv.org/abs/2412.04120)  
 **代码**: [项目页面](https://iamsalvatore.io/cross_sdf)  

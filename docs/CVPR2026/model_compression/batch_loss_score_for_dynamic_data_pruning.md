@@ -13,8 +13,12 @@ tags:
   - "sample importance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Batch Loss Score for Dynamic Data Pruning
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/](https://papernotes.org/CVPR2026/model_compression/batch_loss_score_for_dynamic_data_pruning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04681](https://arxiv.org/abs/2604.04681)  
 **代码**: [https://github.com/mrazhou/BLS](https://github.com/mrazhou/BLS)  

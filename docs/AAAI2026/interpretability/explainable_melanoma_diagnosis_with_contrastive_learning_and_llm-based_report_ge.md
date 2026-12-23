@@ -13,8 +13,12 @@ tags:
   - "报告生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Melanoma Diagnosis with Contrastive Learning and LLM-based Report Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/](https://papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.06105](https://arxiv.org/abs/2512.06105)  
 **代码**: [https://eattt-wen.github.io/CEFM/](https://eattt-wen.github.io/CEFM/)  

@@ -13,8 +13,12 @@ tags:
   - "对齐理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Modeling of Latent Agentic Substructures in Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/](https://papernotes.org/ICML2026/llm_agent/probabilistic_modeling_of_latent_agentic_substructures_in_deep_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.06701](https://arxiv.org/abs/2509.06701)  
 **代码**: 无（理论论文）  

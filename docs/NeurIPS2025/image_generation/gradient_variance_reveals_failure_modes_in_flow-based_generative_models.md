@@ -14,8 +14,12 @@ tags:
   - "Conditional Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Variance Reveals Failure Modes in Flow-Based Generative Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/gradient_variance_reveals_failure_modes_in_flow-based_generative_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18118](https://arxiv.org/abs/2510.18118)  
 **代码**: 无  

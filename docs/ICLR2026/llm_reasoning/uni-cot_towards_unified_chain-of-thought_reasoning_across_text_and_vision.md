@@ -13,8 +13,12 @@ tags:
   - "统一生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-CoT: Towards Unified Chain-of-Thought Reasoning Across Text and Vision
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/](https://papernotes.org/ICLR2026/llm_reasoning/uni-cot_towards_unified_chain-of-thought_reasoning_across_text_and_vision/)  
 **会议**: ICLR2026  
 **arXiv**: [2508.05606](https://arxiv.org/abs/2508.05606)  
 **代码**: [https://github.com/Fr0zenCrane/UniCoT](https://github.com/Fr0zenCrane/UniCoT)  

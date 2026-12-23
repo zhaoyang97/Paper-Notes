@@ -13,8 +13,12 @@ tags:
   - "大语言模型评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SessionIntentBench: A Multi-Task Inter-Session Intention-Shift Modeling Benchmark
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/](https://papernotes.org/ACL2026/llm_evaluation/sessionintentbench_a_multi-task_inter-session_intention-shift_modeling_benchmark/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.20185](https://arxiv.org/abs/2507.20185)  
 **代码**: 无  

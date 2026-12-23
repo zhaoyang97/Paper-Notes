@@ -13,8 +13,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Robots Should Say "I Don't Know": Benchmarking Abstention in Embodied Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/](https://papernotes.org/CVPR2026/robotics/when_robots_should_say_i_dont_know_benchmarking_abstention_in_embodied_question_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_When_Robots_Should_Say_I_Dont_Know_Benchmarking_Abstention_in_CVPR_2026_paper.html)  
 **代码**: https://abstaineqa.github.io/ （项目页）  

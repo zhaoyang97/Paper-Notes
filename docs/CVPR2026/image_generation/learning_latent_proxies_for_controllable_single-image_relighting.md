@@ -13,8 +13,12 @@ tags:
   - "光照感知掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Latent Proxies for Controllable Single-Image Relighting
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/](https://papernotes.org/CVPR2026/image_generation/learning_latent_proxies_for_controllable_single-image_relighting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15555](https://arxiv.org/abs/2603.15555)  
 **代码**: 无  

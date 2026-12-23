@@ -14,8 +14,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-ThinkAct: Efficient Vision-Language-Action Reasoning via Verbalizable Latent Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/](https://papernotes.org/CVPR2026/robotics/fast-thinkact_efficient_vision-language-action_reasoning_via_verbalizable_latent/)  
 **会议**: CVPR2026  
 **arXiv**: [2601.09708](https://arxiv.org/abs/2601.09708)  
 **代码**: [项目主页](https://jasper0314-huang.github.io/fast-thinkact/)  

@@ -13,8 +13,12 @@ tags:
   - "界面理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards GUI Agents: Vision-Language Diffusion Models for GUI Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/](https://papernotes.org/CVPR2026/llm_agent/towards_gui_agents_vision-language_diffusion_models_for_gui_grounding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26211](https://arxiv.org/abs/2603.26211)  
 **代码**: 无  

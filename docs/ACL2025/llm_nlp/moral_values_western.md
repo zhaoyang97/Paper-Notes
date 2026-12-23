@@ -13,8 +13,12 @@ tags:
   - "全局道德网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/moral_values_western/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Moral Values in Western English-speaking Societies and LLMs with Word Associations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/moral_values_western/](https://papernotes.org/ACL2025/llm_nlp/moral_values_western/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19674](https://arxiv.org/abs/2505.19674)  
 **代码**: [https://github.com/ChunhuaLiu596/Word_Association_Generation](https://github.com/ChunhuaLiu596/Word_Association_Generation)  

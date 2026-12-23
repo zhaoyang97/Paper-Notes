@@ -13,8 +13,12 @@ tags:
   - "仿真资产"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ART: Articulated Reconstruction Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/art_articulated_reconstruction_transformer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ART_Articulated_Reconstruction_Transformer_CVPR_2026_paper.html)  
 **代码**: [项目主页](https://kyleleey.github.io/ART/)（未见开源代码）  

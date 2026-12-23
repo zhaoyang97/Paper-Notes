@@ -12,8 +12,12 @@ tags:
   - "平坦极小值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharpness-Aware Minimization with Z-Score Gradient Filtering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/](https://papernotes.org/NeurIPS2025/others/sharpness-aware_minimization_with_z-score_gradient_filtering/)  
 **会议**: NeurIPS 2025 (OPT Workshop)  
 **arXiv**: [2505.02369](https://arxiv.org/abs/2505.02369)  
 **代码**: [有](https://github.com/YUNBLAK/Sharpness-Aware-Minimization-with-Z-Score-Gradient-Filtering)  

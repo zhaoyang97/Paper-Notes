@@ -13,8 +13,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where and How to Perturb: On the Design of Perturbation Guidance in Diffusion and Flow Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/](https://papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10978](https://arxiv.org/abs/2506.10978)  
 **代码**: [项目页面](https://cvlab-kaist.github.io/HeadHunter/)  

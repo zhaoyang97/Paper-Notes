@@ -14,8 +14,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Quality Assessment for Embodied AI
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/](https://papernotes.org/ICLR2026/robotics/image_quality_assessment_for_embodied_ai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=azj53PLJRL](https://openreview.net/forum?id=azj53PLJRL)  
 **代码**: [https://github.com/aiben-ch/EmbodiedIQA](https://github.com/aiben-ch/EmbodiedIQA)  

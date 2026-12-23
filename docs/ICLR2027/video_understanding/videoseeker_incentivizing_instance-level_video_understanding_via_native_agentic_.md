@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoSeeker: Incentivizing Instance-level Video Understanding via Native Agentic Tool Invocation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/](https://papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.16079](https://arxiv.org/abs/2605.16079)  
 **OpenReview**: [https://openreview.net/forum?id=Xe8kWl4hQD](https://openreview.net/forum?id=Xe8kWl4hQD)  

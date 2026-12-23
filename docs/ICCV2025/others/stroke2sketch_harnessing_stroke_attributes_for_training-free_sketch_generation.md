@@ -12,8 +12,12 @@ tags:
   - "跨图像注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/stroke2sketch_harnessing_stroke_attributes_for_training-free_sketch_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stroke2Sketch: Harnessing Stroke Attributes for Training-Free Sketch Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/others/stroke2sketch_harnessing_stroke_attributes_for_training-free_sketch_generation/](https://papernotes.org/ICCV2025/others/stroke2sketch_harnessing_stroke_attributes_for_training-free_sketch_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.16319](https://arxiv.org/abs/2510.16319)  
 **代码**: [https://github.com/rane7/Stroke2Sketch](https://github.com/rane7/Stroke2Sketch)  

@@ -13,8 +13,12 @@ tags:
   - "VAE 潜空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Local Rules Create Global Order: Self-Organized Representation Learning for Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/](https://papernotes.org/CVPR2026/image_generation/when_local_rules_create_global_order_self-organized_representation_learning_for_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lian_When_Local_Rules_Create_Global_Order_Self-Organized_Representation_Learning_for_CVPR_2026_paper.html)  
 **代码**: 待确认  

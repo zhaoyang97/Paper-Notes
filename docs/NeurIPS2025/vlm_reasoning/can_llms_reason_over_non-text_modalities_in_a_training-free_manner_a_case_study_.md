@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Reason Over Non-Text Modalities in a Training-Free Manner? A Case Study with In-Context Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/](https://papernotes.org/NeurIPS2025/vlm_reasoning/can_llms_reason_over_non-text_modalities_in_a_training-free_manner_a_case_study_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17552](https://arxiv.org/abs/2509.17552)  
 **代码**: [GitHub](https://github.com/ztlmememe/LLMxFM_ICRL)  

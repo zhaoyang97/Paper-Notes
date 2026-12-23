@@ -13,8 +13,12 @@ tags:
   - "鲁棒估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboReg: TurboClique for Robust and Efficient Point Cloud Registration
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/](https://papernotes.org/ICCV2025/localization_slam/turboreg_turboclique_for_robust_and_efficient_point_cloud_registration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01439](https://arxiv.org/abs/2507.01439)  
 **代码**: [GitHub](https://github.com/ShaochengYan/TurboReg)  

@@ -13,8 +13,12 @@ tags:
   - "安全关键专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeMoE: Safe Fine-Tuning for MoE LLMs by Aligning Harmful Input Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/](https://papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W1x9AzkSnU](https://openreview.net/forum?id=W1x9AzkSnU)  
 **代码**: https://github.com/jaehanwork/SafeMoE  

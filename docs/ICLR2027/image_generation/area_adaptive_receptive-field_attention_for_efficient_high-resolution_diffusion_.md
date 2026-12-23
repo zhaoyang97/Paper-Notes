@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/](https://papernotes.org/ICLR2027/image_generation/area_adaptive_receptive-field_attention_for_efficient_high-resolution_diffusion_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17227](https://arxiv.org/abs/2610.17227)  
 **OpenReview**: [https://openreview.net/forum?id=Jn2Vq1iyPC](https://openreview.net/forum?id=Jn2Vq1iyPC)  

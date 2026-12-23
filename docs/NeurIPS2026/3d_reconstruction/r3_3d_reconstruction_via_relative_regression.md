@@ -13,8 +13,12 @@ tags:
   - "解耦置信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $R^3$: 3D Reconstruction via Relative Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/](https://papernotes.org/NeurIPS2026/3d_reconstruction/r3_3d_reconstruction_via_relative_regression/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26519](https://arxiv.org/abs/2605.26519)  
 **论文**: [https://arxiv.org/abs/2605.26519](https://arxiv.org/abs/2605.26519)  

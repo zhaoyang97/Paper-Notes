@@ -13,8 +13,12 @@ tags:
   - "内存高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Zeroth-Order Optimizer for Fine-Tuning LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/](https://papernotes.org/ICML2026/optimization/learning_a_zeroth-order_optimizer_for_fine-tuning_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.00419](https://arxiv.org/abs/2510.00419)  
 **代码**: https://github.com/ASTRAL-Group/ZO_Fine_tuner (有)  

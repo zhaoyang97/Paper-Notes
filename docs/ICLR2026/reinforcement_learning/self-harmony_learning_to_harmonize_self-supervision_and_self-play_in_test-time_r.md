@@ -13,8 +13,12 @@ tags:
   - "LLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/self-harmony_learning_to_harmonize_self-supervision_and_self-play_in_test-time_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Harmony: Learning to Harmonize Self-Supervision and Self-Play in Test-Time Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/self-harmony_learning_to_harmonize_self-supervision_and_self-play_in_test-time_r/](https://papernotes.org/ICLR2026/reinforcement_learning/self-harmony_learning_to_harmonize_self-supervision_and_self-play_in_test-time_r/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.01191](https://arxiv.org/abs/2511.01191)  
 **代码**: [Self-Harmony](https://github.com/) (论文中标注公开可用)  

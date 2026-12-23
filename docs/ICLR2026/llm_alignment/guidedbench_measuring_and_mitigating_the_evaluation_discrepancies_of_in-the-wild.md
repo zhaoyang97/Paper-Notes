@@ -13,8 +13,12 @@ tags:
   - "attack success rate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuidedBench: Measuring and Mitigating the Evaluation Discrepancies of In-the-wild LLM Jailbreak Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/](https://papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZVg8y3ibyM](https://openreview.net/forum?id=ZVg8y3ibyM)  
 **代码**: [https://github.com/SproutNan/AI-Safety_Benchmark](https://github.com/SproutNan/AI-Safety_Benchmark)  

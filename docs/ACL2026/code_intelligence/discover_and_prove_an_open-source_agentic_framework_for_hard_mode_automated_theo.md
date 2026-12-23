@@ -13,8 +13,12 @@ tags:
   - "形式化验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discover and Prove: An Open-source Agentic Framework for Hard Mode Automated Theorem Proving in Lean 4
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/](https://papernotes.org/ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15839](https://arxiv.org/abs/2604.15839)  
 **代码**: [GitHub](https://github.com/liuchengwucn/discover-and-prove)  

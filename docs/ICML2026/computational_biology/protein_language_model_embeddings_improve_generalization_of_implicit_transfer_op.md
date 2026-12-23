@@ -13,8 +13,12 @@ tags:
   - "跨系统泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Language Model Embeddings Improve Generalization of Implicit Transfer Operators
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/](https://papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11216](https://arxiv.org/abs/2602.11216)  
 **代码**: https://github.com/PanosAntoniadis/platito (有)  

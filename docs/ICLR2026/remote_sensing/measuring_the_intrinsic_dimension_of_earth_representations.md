@@ -13,8 +13,12 @@ tags:
   - "无监督评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring the Intrinsic Dimension of Earth Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/](https://papernotes.org/ICLR2026/remote_sensing/measuring_the_intrinsic_dimension_of_earth_representations/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.02101](https://arxiv.org/abs/2511.02101)  
 **代码**: [GitHub](https://github.com/arjunarao619/GeoINRID)  

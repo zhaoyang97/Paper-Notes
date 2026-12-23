@@ -13,8 +13,12 @@ tags:
   - "图像美学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Do Vision-Language Models Encode for Personalized Image Aesthetics Assessment?
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/](https://papernotes.org/ACL2026/multimodal_vlm/what_do_vision-language_models_encode_for_personalized_image_aesthetics_assessme/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11374](https://arxiv.org/abs/2604.11374)  
 **代码**: [https://github.com/ynklab/vlm-latent-piaa](https://github.com/ynklab/vlm-latent-piaa)  

@@ -13,8 +13,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ani3DHuman: Photorealistic 3D Human Animation with Self-guided Stochastic Sampling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/](https://papernotes.org/CVPR2026/image_generation/ani3dhuman_photorealistic_3d_human_animation_with_self-guided_stochastic_samplin/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19089](https://arxiv.org/abs/2602.19089)  
 **代码**: [qiisun/ani3dhuman](https://github.com/qiisun/ani3dhuman)  

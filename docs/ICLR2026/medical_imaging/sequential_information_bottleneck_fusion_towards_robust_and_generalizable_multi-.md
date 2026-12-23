@@ -13,8 +13,12 @@ tags:
   - "多模态MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Information Bottleneck Fusion: Towards Robust and Generalizable Multi-Modal Brain Tumor Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/](https://papernotes.org/ICLR2026/medical_imaging/sequential_information_bottleneck_fusion_towards_robust_and_generalizable_multi-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tmV2sOZ8TV](https://openreview.net/forum?id=tmV2sOZ8TV)  
 **代码**: 无  

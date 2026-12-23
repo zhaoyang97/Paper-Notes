@@ -12,8 +12,12 @@ tags:
   - "multi-task unification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualCloze: A Universal Image Generation Framework via Visual In-Context Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/](https://papernotes.org/ICCV2025/image_generation/visualcloze_a_universal_image_generation_framework_via_visual_in-context_learnin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07960](https://arxiv.org/abs/2504.07960)  
 **代码**: [https://visualcloze.github.io/](https://visualcloze.github.io/)  

@@ -14,8 +14,12 @@ tags:
   - "即插即用框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Multi-Scale Molecular Conformer Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/](https://papernotes.org/ICLR2026/computational_biology/hierarchical_multi-scale_molecular_conformer_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uYlNjHC7ag](https://openreview.net/forum?id=uYlNjHC7ag)  
 **代码**: [https://github.com/Taserita/MSGEN-Full](https://github.com/Taserita/MSGEN-Full)  

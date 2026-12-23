@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mario: Multimodal Graph Reasoning with Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/](https://papernotes.org/CVPR2026/graph_learning/mario_multimodal_graph_reasoning_with_large_language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05181](https://arxiv.org/abs/2603.05181)  
 **代码**: 即将公开  

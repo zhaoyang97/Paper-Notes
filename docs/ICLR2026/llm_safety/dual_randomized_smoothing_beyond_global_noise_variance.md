@@ -13,8 +13,12 @@ tags:
   - "专家路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Randomized Smoothing: Beyond Global Noise Variance
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/](https://papernotes.org/ICLR2026/llm_safety/dual_randomized_smoothing_beyond_global_noise_variance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=syvfsHSqm2](https://openreview.net/forum?id=syvfsHSqm2)  
 **代码**: https://github.com/eth-sri/Dual-Randomized-Smoothing  

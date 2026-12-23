@@ -13,8 +13,12 @@ tags:
   - "域随机化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust 3D Shape Reconstruction in Zero-Shot from a Single Image in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/](https://papernotes.org/CVPR2025/segmentation/robust_3d_shape_reconstruction_in_zero-shot_from_a_single_image_in_the_wild/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.14539](https://arxiv.org/abs/2403.14539)  
 **代码**: [https://ZeroShape-W.github.io](https://ZeroShape-W.github.io)  

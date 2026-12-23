@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FRET: Feature Redundancy Elimination for Test Time Adaptation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/](https://papernotes.org/ICCV2025/llm_safety/fret_feature_redundancy_elimination_for_test_time_adaptation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.10641](https://arxiv.org/abs/2505.10641)  
 **代码**: [GitHub](https://anonymous.4open.science/r/fret-21BD)  

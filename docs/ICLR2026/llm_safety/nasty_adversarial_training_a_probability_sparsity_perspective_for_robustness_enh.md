@@ -14,8 +14,12 @@ tags:
   - "类间间隔"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nasty Adversarial Training: A Probability Sparsity Perspective for Robustness Enhancement
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/](https://papernotes.org/ICLR2026/llm_safety/nasty_adversarial_training_a_probability_sparsity_perspective_for_robustness_enh/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eCXpA14KHd](https://openreview.net/forum?id=eCXpA14KHd)  
 **代码**: 待确认  

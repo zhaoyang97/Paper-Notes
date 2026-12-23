@@ -13,8 +13,12 @@ tags:
   - "边缘智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Continual Learning with Metaplastic Binary Bayesian Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/](https://papernotes.org/ICML2026/llm_safety/active_continual_learning_with_metaplastic_binary_bayesian_neural_networks/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30198](https://arxiv.org/abs/2605.30198)  
 **代码**: https://github.com/kellian-cottart/active-continual-learning-bayesianbinn  

@@ -13,8 +13,12 @@ tags:
   - "VLM 融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Road Less Seen: Segment Exploration for Weakly Supervised Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/](https://papernotes.org/CVPR2026/video_understanding/the_road_less_seen_segment_exploration_for_weakly_supervised_video_anomaly_detec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Acharya_The_Road_Less_Seen_Segment_Exploration_for_Weakly_Supervised_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  

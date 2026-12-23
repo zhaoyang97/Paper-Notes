@@ -13,8 +13,12 @@ tags:
   - "pretraining vs finetuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/](https://papernotes.org/ICLR2026/multilingual_mt/atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.22037](https://arxiv.org/abs/2510.22037)  
 **代码**: 未开源  

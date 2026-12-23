@@ -13,8 +13,12 @@ tags:
   - "LLM生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anonpsy: A Graph-Based Framework for Structure-Preserving De-identification of Psychiatric Narratives
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/](https://papernotes.org/ACL2026/medical_nlp/anonpsy_a_graph-based_framework_for_structure-preserving_de-identification_of_ps/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.13503](https://arxiv.org/abs/2601.13503)  
 **代码**: 无  

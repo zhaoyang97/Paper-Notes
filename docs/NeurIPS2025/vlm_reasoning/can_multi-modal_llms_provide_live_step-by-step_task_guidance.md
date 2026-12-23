@@ -13,8 +13,12 @@ tags:
   - "步骤引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Multi-Modal LLMs Provide Live Step-by-Step Task Guidance?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/](https://papernotes.org/NeurIPS2025/vlm_reasoning/can_multi-modal_llms_provide_live_step-by-step_task_guidance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21998](https://arxiv.org/abs/2511.21998)  
 **代码**: [GitHub](https://github.com/qualcomm-ai-research/livemamba)  

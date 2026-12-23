@@ -13,8 +13,12 @@ tags:
   - "迭代 DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalDrill: Diagnosis-Driven Synthesis for Legal Reasoning in Small Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/](https://papernotes.org/ACL2026/llm_reasoning/legaldrill_diagnosis-driven_synthesis_for_legal_reasoning_in_small_language_mode/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23809](https://arxiv.org/abs/2604.23809)  
 **代码**: 待确认  

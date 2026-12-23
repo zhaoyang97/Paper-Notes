@@ -13,8 +13,12 @@ tags:
   - "全局最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Relaxation for Robust Vanishing Point Estimation in Manhattan World
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/](https://papernotes.org/CVPR2025/optimization/convex_relaxation_for_robust_vanishing_point_estimation_in_manhattan_world/)  
 **会议**: CVPR 2025 (Best Paper Award Candidate & Oral)  
 **arXiv**: [2505.04788](https://arxiv.org/abs/2505.04788)  
 **代码**: [https://github.com/WU-CVGL/GlobustVP](https://github.com/WU-CVGL/GlobustVP)  

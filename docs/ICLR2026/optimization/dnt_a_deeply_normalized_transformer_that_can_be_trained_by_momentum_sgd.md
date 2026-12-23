@@ -13,8 +13,12 @@ tags:
   - "Jacobian 分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNT: a Deeply Normalized Transformer that can be trained by Momentum SGD
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/](https://papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=62pn18XmAg](https://openreview.net/forum?id=62pn18XmAg)  
 **代码**: 待确认  

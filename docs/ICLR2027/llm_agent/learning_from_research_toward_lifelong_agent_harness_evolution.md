@@ -13,8 +13,12 @@ tags:
   - "终身演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Research: Toward Lifelong Agent Harness Evolution
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/](https://papernotes.org/ICLR2027/llm_agent/learning_from_research_toward_lifelong_agent_harness_evolution/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40169](https://arxiv.org/abs/2609.40169)  
 **OpenReview**: [https://openreview.net/forum?id=2OlT5tjxRq](https://openreview.net/forum?id=2OlT5tjxRq)  

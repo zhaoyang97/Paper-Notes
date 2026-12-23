@@ -13,8 +13,12 @@ tags:
   - "指令跟随"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2S-Arena: Evaluating Paralinguistic Instruction Following in Speech-to-Speech Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/](https://papernotes.org/ACL2026/audio_speech/s2s-arena_evaluating_paralinguistic_instruction_following_in_speech-to-speech_mo/)  
 **会议**: ACL2026  
 **arXiv**: [2503.05085](https://arxiv.org/abs/2503.05085)  
 **代码**: https://github.com/FreedomIntelligence/S2S-Arena  

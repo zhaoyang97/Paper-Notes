@@ -7,8 +7,12 @@ tags: [cad-generation, image-to-3d, latent-diffusion, dpo, 3d-reconstruction]
 arxiv: "2504.04753"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADCrafter: Generating Computer-Aided Design Models from Unconstrained Images
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/](https://papernotes.org/CVPR2025/3d_generation/cadcrafter_generating_computer-aided_design_models_from_unconstrained_images/)  
 **作者**: Cheng Chen, Xiaohui Zeng, Yuwei Li, Hippolyte Music, Tobias Ritschel, Sanja Fidler, Florian Shkurti  
 **机构**: NTU / A*STAR / UT Austin  
 **会议**: CVPR 2025  

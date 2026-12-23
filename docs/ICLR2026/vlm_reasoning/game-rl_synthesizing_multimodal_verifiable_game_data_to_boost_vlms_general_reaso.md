@@ -14,8 +14,12 @@ tags:
   - "泛化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/](https://papernotes.org/ICLR2026/vlm_reasoning/game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/tongjingqi/Game-RL](https://github.com/tongjingqi/Game-RL)  
 **领域**: 多模态视觉语言模型 / 强化学习 / 推理数据合成  

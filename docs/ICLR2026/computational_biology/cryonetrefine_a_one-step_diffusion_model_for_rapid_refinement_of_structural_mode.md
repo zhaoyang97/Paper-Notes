@@ -14,8 +14,12 @@ tags:
   - "蛋白质结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CryoNet.Refine: A One-step Diffusion Model for Rapid Refinement of Structural Models with Cryo-EM Density Map Restraints
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/](https://papernotes.org/ICLR2026/computational_biology/cryonetrefine_a_one-step_diffusion_model_for_rapid_refinement_of_structural_mode/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22263](https://arxiv.org/abs/2602.22263)  
 **代码**: [GitHub](https://github.com/kuixu/cryonet.refine)  

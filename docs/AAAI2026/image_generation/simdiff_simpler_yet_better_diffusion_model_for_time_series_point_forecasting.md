@@ -14,8 +14,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimDiff: Simpler Yet Better Diffusion Model for Time Series Point Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/](https://papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19256](https://arxiv.org/abs/2511.19256)  
 **代码**: [有](https://github.com/Dear-Sloth/SimDiff)  

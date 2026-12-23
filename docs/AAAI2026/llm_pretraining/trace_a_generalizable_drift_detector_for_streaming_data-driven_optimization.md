@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: A Generalizable Drift Detector for Streaming Data-Driven Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/](https://papernotes.org/AAAI2026/llm_pretraining/trace_a_generalizable_drift_detector_for_streaming_data-driven_optimization/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.07082](https://arxiv.org/abs/2512.07082)  
 **代码**: [https://github.com/YTALIEN/TRACE](https://github.com/YTALIEN/TRACE)  

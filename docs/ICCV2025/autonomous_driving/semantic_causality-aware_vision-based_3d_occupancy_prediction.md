@@ -14,8 +14,12 @@ tags:
   - "Camera Robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Causality-Aware Vision-Based 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.08388](https://arxiv.org/abs/2509.08388)  
 **代码**: [github.com/cdb342/CausalOcc](https://github.com/cdb342/CausalOcc)  

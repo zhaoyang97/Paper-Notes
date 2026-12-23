@@ -14,8 +14,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/](https://papernotes.org/NeurIPS2026/llm_agent/oases_outcome_aligned_search_evaluation_co_training_for_agentic_search/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03675](https://arxiv.org/abs/2604.03675)  
 **OpenReview**: [https://openreview.net/forum?id=2604.03675](https://openreview.net/forum?id=2604.03675)  

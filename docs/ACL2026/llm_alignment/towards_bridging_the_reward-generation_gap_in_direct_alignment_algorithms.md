@@ -13,8 +13,12 @@ tags:
   - "DPO/SimPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Bridging the Reward-Generation Gap in Direct Alignment Algorithms
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/](https://papernotes.org/ACL2026/llm_alignment/towards_bridging_the_reward-generation_gap_in_direct_alignment_algorithms/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.09457](https://arxiv.org/abs/2506.09457)  
 **代码**: [GitHub](https://github.com/sustech-nlp/POET)  

@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DESIGN: Encrypted GNN Inference via Server-Side Input Graph Pruning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/](https://papernotes.org/NeurIPS2025/llm_safety/design_encrypted_gnn_inference_via_server-side_input_graph_pruning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05649](https://arxiv.org/abs/2507.05649)  
 **代码**: [https://github.com/LabRAI/DESIGN](https://github.com/LabRAI/DESIGN)  

@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # d-TreeRPO: Towards More Reliable Policy Optimization for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/](https://papernotes.org/ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.09675](https://arxiv.org/abs/2512.09675)  
 **代码**: https://github.com/THU-BPM/d-TreeRPO （有）  

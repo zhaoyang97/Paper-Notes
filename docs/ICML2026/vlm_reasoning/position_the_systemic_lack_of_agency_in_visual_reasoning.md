@@ -13,8 +13,12 @@ tags:
   - "注意力隧道"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The Systemic Lack of Agency in Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/position_the_systemic_lack_of_agency_in_visual_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14795](https://arxiv.org/abs/2606.14795)  
 **代码**: [项目主页](https://haoychen.github.io/Implicit-Reasoning/)  

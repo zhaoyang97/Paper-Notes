@@ -12,8 +12,12 @@ tags:
   - "minimum spanning tree"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Break the Tie: Learning Cluster-Customized Category Relationships for Categorical Data Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/](https://papernotes.org/AAAI2026/others/break_the_tie_learning_cluster-customized_category_relationships_for_categorical/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09049](https://arxiv.org/abs/2511.09049)  
 **代码**: [GitHub - ZHAO-Mingjie/SCOF](https://github.com/ZHAO-Mingjie/SCOF)  

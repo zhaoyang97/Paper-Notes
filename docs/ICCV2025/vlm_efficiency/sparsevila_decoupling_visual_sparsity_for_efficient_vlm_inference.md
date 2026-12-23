@@ -14,8 +14,12 @@ tags:
   - "Prefill-Decode"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/](https://papernotes.org/ICCV2025/vlm_efficiency/sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.17777](https://arxiv.org/abs/2510.17777)  
 **代码**: 未开源（基于TinyChat + AWQ推理框架）  

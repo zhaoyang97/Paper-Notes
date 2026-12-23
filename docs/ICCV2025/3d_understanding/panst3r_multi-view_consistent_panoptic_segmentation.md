@@ -13,8 +13,12 @@ tags:
   - "Mask Prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanSt3R: Multi-view Consistent Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/](https://papernotes.org/ICCV2025/3d_understanding/panst3r_multi-view_consistent_panoptic_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21348](https://arxiv.org/abs/2506.21348)  
 **代码**: 有 (NAVER LABS Europe)  

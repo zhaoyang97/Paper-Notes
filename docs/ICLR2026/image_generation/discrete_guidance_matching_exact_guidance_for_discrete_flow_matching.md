@@ -14,8 +14,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Guidance Matching: Exact Guidance for Discrete Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/](https://papernotes.org/ICLR2026/image_generation/discrete_guidance_matching_exact_guidance_for_discrete_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N1RYhOg6ib](https://openreview.net/forum?id=N1RYhOg6ib)  
 **代码**: [https://github.com/WanZhengyan/Discrete-Guidance-Matching](https://github.com/WanZhengyan/Discrete-Guidance-Matching)  

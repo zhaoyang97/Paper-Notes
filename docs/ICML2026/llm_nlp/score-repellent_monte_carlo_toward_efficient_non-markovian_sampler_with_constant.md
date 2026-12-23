@@ -13,8 +13,12 @@ tags:
   - "随机近似 CLT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Repellent Monte Carlo: Toward Efficient Non-Markovian Sampler with Constant Memory in General State Spaces
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/](https://papernotes.org/ICML2026/llm_nlp/score-repellent_monte_carlo_toward_efficient_non-markovian_sampler_with_constant/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2604.22948](https://arxiv.org/abs/2604.22948)  
 **代码**: 待确认  

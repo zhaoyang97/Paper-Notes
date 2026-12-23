@@ -13,8 +13,12 @@ tags:
   - "MCP 即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMS: Adaptive Red-Teaming Agent against Multimodal Models with Plug-and-Play Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/](https://papernotes.org/ICLR2026/llm_safety/arms_adaptive_red-teaming_agent_against_multimodal_models_with_plug-and-play_att/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wQ4OykcxaV](https://openreview.net/forum?id=wQ4OykcxaV)  
 **代码**: 待确认（作者承诺开源到 GitHub + HuggingFace）  

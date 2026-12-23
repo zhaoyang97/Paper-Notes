@@ -13,8 +13,12 @@ tags:
   - "谱滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Precise Can Be More Reliable: A Systematic Evaluation of Quantization's Impact on VLMs Beyond Accuracy
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/](https://papernotes.org/ICML2026/vlm_efficiency/less_precise_can_be_more_reliable_a_systematic_evaluation_of_quantizations_impac/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.21173](https://arxiv.org/abs/2509.21173)  
 **代码**: 无  

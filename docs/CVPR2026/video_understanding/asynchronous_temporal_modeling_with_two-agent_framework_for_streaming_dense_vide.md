@@ -13,8 +13,12 @@ tags:
   - "Silence Token"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Temporal Modeling with Two-Agent Framework for Streaming Dense Video Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/](https://papernotes.org/CVPR2026/video_understanding/asynchronous_temporal_modeling_with_two-agent_framework_for_streaming_dense_vide/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Asynchronous_Temporal_Modeling_with_Two-Agent_Framework_for_Streaming_Dense_Video_CVPR_2026_paper.html)  
 **代码**: 待确认  

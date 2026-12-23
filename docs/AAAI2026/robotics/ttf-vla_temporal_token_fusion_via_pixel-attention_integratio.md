@@ -13,8 +13,12 @@ tags:
   - "关键帧机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTF-VLA: Temporal Token Fusion via Pixel-Attention Integration for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/](https://papernotes.org/AAAI2026/robotics/ttf-vla_temporal_token_fusion_via_pixel-attention_integratio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.19257](https://arxiv.org/abs/2508.19257)  
 **代码**: [https://github.com/PKU-XLab/TTF-VLA](https://github.com/PKU-XLab/TTF-VLA)  

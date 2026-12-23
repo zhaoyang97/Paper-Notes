@@ -13,8 +13,12 @@ tags:
   - "蛋白质/分子设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRIDE: Post-Training LLMs to Reason and Refine Bio-Sequences via Edit Trajectories
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/](https://papernotes.org/ICML2026/computational_biology/stride_post-training_llms_to_reason_and_refine_bio-sequences_via_edit_trajectori/)  
 **会议**: ICML2026  
 **arXiv**: [2603.03573](https://arxiv.org/abs/2603.03573)  
 **代码**: https://github.com/daiheng-zhang/STRIDE  

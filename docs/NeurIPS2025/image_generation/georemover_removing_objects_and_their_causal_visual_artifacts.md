@@ -14,8 +14,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRemover: Removing Objects and Their Causal Visual Artifacts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/](https://papernotes.org/NeurIPS2025/image_generation/georemover_removing_objects_and_their_causal_visual_artifacts/)  
 **会议**: NeurIPS2025 Spotlight  
 **arXiv**: [2509.18538](https://arxiv.org/abs/2509.18538)  
 **代码**: [项目页面](https://buxiangzhiren.github.io/GeoRemover)  

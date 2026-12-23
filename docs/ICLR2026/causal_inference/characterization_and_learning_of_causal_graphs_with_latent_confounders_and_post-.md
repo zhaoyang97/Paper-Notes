@@ -13,8 +13,12 @@ tags:
   - "F-PAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/](https://papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qclNnbjxNJ](https://openreview.net/forum?id=qclNnbjxNJ)  
 **代码**: https://github.com/GongxuLuo/F-FCI  

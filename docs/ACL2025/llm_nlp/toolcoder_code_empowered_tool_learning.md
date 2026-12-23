@@ -13,8 +13,12 @@ tags:
   - "错误反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolCoder: A Systematic Code-Empowered Tool Learning Framework for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/](https://papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11404](https://arxiv.org/abs/2502.11404)  
 **代码**: 有（论文中提到，具体链接见原文）  

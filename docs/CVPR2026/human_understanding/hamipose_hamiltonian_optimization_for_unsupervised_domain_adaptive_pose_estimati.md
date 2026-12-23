@@ -13,8 +13,12 @@ tags:
   - "辛积分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HamiPose: Hamiltonian Optimization for Unsupervised Domain Adaptive Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/](https://papernotes.org/CVPR2026/human_understanding/hamipose_hamiltonian_optimization_for_unsupervised_domain_adaptive_pose_estimati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_HamiPose_Hamiltonian_Optimization_for_Unsupervised_Domain_Adaptive_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  

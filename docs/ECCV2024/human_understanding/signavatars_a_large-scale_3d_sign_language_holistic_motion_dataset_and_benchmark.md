@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/](https://papernotes.org/ECCV2024/human_understanding/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.20436](https://arxiv.org/abs/2310.20436)  
 **代码**: [项目主页](https://signavatars.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constitutional Classifiers: Defending Against Universal Jailbreaks Across Thousands of Hours of Red Teaming
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/](https://papernotes.org/ACL2025/llm_alignment/constitutional_classifiers_defending_against_universal_jailbreaks_across_thousan/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.18837](https://arxiv.org/abs/2501.18837)  
 **代码**: 无  

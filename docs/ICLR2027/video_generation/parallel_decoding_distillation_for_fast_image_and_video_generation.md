@@ -13,8 +13,12 @@ tags:
   - "无数据蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Decoding Distillation for Fast Image and Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/](https://papernotes.org/ICLR2027/video_generation/parallel_decoding_distillation_for_fast_image_and_video_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.26004](https://arxiv.org/abs/2607.26004)  
 **OpenReview**: [https://openreview.net/forum?id=mkncGn42Ir](https://openreview.net/forum?id=mkncGn42Ir)  

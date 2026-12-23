@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InSight-o3: Empowering Multimodal Foundation Models with Generalized Visual Search
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/](https://papernotes.org/ICLR2026/multimodal_vlm/insight-o3_empowering_multimodal_foundation_models_with_generalized_visual_searc/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vlraTIgUD3](https://openreview.net/forum?id=vlraTIgUD3)  
 **代码**: https://github.com/m-Just/InSight-o3  

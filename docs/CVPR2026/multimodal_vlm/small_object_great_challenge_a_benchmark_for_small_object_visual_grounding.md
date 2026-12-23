@@ -13,8 +13,12 @@ tags:
   - "MLLM 自动标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Object, Great Challenge: A Benchmark for Small Object Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Small_Object_Great_Challenge_A_Benchmark_for_Small_Object_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/lemonskyer/sovg  

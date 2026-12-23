@@ -8,8 +8,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLATverse: A Large-scale Real-world Object Dataset with Precise Lighting Control
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/](https://papernotes.org/CVPR2026/3d_reconstruction/olatverse_a_large-scale_real-world_object_dataset_with_precise_lighting_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_OLATverse_A_Large-scale_Real-world_Object_Dataset_with_Precise_Lighting_Control_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

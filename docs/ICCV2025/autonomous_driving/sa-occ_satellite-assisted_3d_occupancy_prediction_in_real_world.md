@@ -12,8 +12,12 @@ tags:
   - "多传感器融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SA-Occ: Satellite-Assisted 3D Occupancy Prediction in Real World
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/](https://papernotes.org/ICCV2025/autonomous_driving/sa-occ_satellite-assisted_3d_occupancy_prediction_in_real_world/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16399](https://arxiv.org/abs/2503.16399)  
 **代码**: [https://github.com/chenchen235/SA-Occ](https://github.com/chenchen235/SA-Occ)  

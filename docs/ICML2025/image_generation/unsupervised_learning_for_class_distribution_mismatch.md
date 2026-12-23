@@ -13,8 +13,12 @@ tags:
   - "开集识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Learning for Class Distribution Mismatch (UCDM)
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/](https://papernotes.org/ICML2025/image_generation/unsupervised_learning_for_class_distribution_mismatch/)  
 **会议**: ICML2025  
 **arXiv**: [2505.06948](https://arxiv.org/abs/2505.06948)  
 **代码**: 待确认  

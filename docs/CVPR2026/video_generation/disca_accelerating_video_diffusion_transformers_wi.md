@@ -13,8 +13,12 @@ tags:
   - "HunyuanVideo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCa: Accelerating Video Diffusion Transformers with Distillation-Compatible Learnable Feature Caching
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/](https://papernotes.org/CVPR2026/video_generation/disca_accelerating_video_diffusion_transformers_wi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.05449](https://arxiv.org/abs/2602.05449)  
 **代码**: 即将公开  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Principle-Driven Adaptive Policy for Group Cognitive Stimulation Dialogue for Elderly with Cognitive Impairment
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/](https://papernotes.org/AAAI2026/medical_nlp/a_principle-driven_adaptive_policy_for_group_cognitive_stimu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.10034](https://arxiv.org/abs/2603.10034)  
 **代码**: 无  

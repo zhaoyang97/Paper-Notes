@@ -13,8 +13,12 @@ tags:
   - "几何原语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composing Linear Layers from Irreducibles
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/](https://papernotes.org/NeurIPS2025/llm_nlp/composing_linear_layers_from_irreducibles/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11688](https://arxiv.org/abs/2507.11688)  
 **代码**: 待确认  

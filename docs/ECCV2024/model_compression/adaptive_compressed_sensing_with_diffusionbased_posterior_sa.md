@@ -13,8 +13,12 @@ tags:
   - "主动测量获取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08256](https://arxiv.org/abs/2407.08256)  
 **代码**: [https://github.com/noamelata/AdaSense](https://github.com/noamelata/AdaSense)  

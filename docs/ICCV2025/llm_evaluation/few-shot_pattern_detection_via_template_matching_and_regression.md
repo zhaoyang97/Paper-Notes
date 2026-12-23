@@ -13,8 +13,12 @@ tags:
   - "anchor-free detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Pattern Detection via Template Matching and Regression
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/](https://papernotes.org/ICCV2025/llm_evaluation/few-shot_pattern_detection_via_template_matching_and_regression/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.17636](https://arxiv.org/abs/2508.17636)  
 **代码**: [https://cvlab.postech.ac.kr/research/TMR](https://cvlab.postech.ac.kr/research/TMR)  

@@ -13,8 +13,12 @@ tags:
   - "通道混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Scalpel: Amplifying Adjacent Action Discrepancy via Frequency-Selective Filtering for Skeleton-Based Action Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/](https://papernotes.org/CVPR2026/video_understanding/spectral_scalpel_amplifying_adjacent_action_discrepancy_via_frequency-selective_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Spectral_Scalpel_Amplifying_Adjacent_Action_Discrepancy_via_Frequency-Selective_Filtering_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/HaoyuJi/SpecScalpel  

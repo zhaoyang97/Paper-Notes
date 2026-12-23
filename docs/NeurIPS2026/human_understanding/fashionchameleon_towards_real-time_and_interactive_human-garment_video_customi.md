@@ -13,8 +13,12 @@ tags:
   - "模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FashionChameleon: Towards Real-Time and Interactive Human-Garment Video Customization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/](https://papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15824](https://arxiv.org/abs/2605.15824)  
 **领域**: 人体理解与动作捕捉  

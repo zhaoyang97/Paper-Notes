@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Conditioning for Diffusion Model Compression with Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/](https://papernotes.org/CVPR2025/image_generation/random_conditioning_for_diffusion_model_compression_with_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02011](https://arxiv.org/abs/2504.02011)  
 **代码**: [https://dohyun-as.github.io/Random-Conditioning](https://dohyun-as.github.io/Random-Conditioning)  

@@ -13,8 +13,12 @@ tags:
   - "无目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRO: Robust and Efficient Neuro-Symbolic Reasoning with Verification for Referring Expression Comprehension
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/](https://papernotes.org/CVPR2026/interpretability/viro_robust_and_efficient_neuro-symbolic_reasoning_with_verification_for_referri/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.12781](https://arxiv.org/abs/2601.12781)  
 **代码**: [https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification](https://github.com/ml-postech/VIRO-neuro-symbolic-reasoning-with-verification)  

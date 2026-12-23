@@ -14,8 +14,12 @@ tags:
   - "概念抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRISP: Persistent Concept Unlearning via Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/](https://papernotes.org/ACL2026/llm_safety/crisp_persistent_concept_unlearning_via_sparse_autoencoders/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.13650](https://arxiv.org/abs/2508.13650)  
 **代码**: https://github.com/technion-cs-nlp/CRISP  

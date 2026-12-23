@@ -12,8 +12,12 @@ tags:
   - "自动摄像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Switch-a-View: View Selection Learned from Unlabeled In-the-wild Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/](https://papernotes.org/ICCV2025/others/switch-a-view_view_selection_learned_from_unlabeled_in-the-wild_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.18386](https://arxiv.org/abs/2412.18386)  
 **代码**: [项目页面](https://vision.cs.utexas.edu/projects/switch_a_view/)  

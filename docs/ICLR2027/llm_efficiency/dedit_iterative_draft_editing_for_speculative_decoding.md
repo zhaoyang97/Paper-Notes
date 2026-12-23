@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEdit: Iterative Draft Editing for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/](https://papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38510](https://arxiv.org/abs/2609.38510)  
 **OpenReview**: [https://openreview.net/forum?id=eC6P6sHuT2](https://openreview.net/forum?id=eC6P6sHuT2)  

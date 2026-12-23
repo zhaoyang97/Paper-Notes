@@ -13,8 +13,12 @@ tags:
   - "low-rank optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GORP: Continual Gradient Low-Rank Projection Fine-Tuning for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/](https://papernotes.org/ACL2025/llm_nlp/gorp_continual_gradient_projection/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.02503](https://arxiv.org/abs/2507.02503)  
 **代码**: [https://github.com/Wcxwcxw/GORP](https://github.com/Wcxwcxw/GORP)  

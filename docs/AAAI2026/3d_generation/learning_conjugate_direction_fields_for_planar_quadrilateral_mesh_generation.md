@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Conjugate Direction Fields for Planar Quadrilateral Mesh Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/](https://papernotes.org/AAAI2026/3d_generation/learning_conjugate_direction_fields_for_planar_quadrilateral_mesh_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11865](https://arxiv.org/abs/2511.11865)  
 **代码**: [https://github.com/jiongtj/Learning-CDF](https://github.com/jiongtj/Learning-CDF)  

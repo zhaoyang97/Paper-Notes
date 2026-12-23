@@ -13,8 +13,12 @@ tags:
   - "线性系统求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved ℓp Regression via Iteratively Reweighted Least Squares
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/](https://papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l5zZ2EEijD](https://openreview.net/forum?id=l5zZ2EEijD)  
 **代码**: 复用 https://github.com/fast-algos/pIRLS （实验基于此实现搭建）  

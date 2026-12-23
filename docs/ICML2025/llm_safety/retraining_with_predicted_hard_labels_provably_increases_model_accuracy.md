@@ -7,7 +7,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accuracy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retraining with Predicted Hard Labels Provably Increases Model Accuracy
+
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accuracy/](https://papernotes.org/ICML2025/llm_safety/retraining_with_predicted_hard_labels_provably_increases_model_accuracy/)  
 
 ## 一句话总结
 

@@ -13,8 +13,12 @@ tags:
   - "AR交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-Aware Urban Design: A Human-AI Recommendation Framework Using Co-Occurrence Embeddings and Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/](https://papernotes.org/NeurIPS2025/multimodal_vlm/scene-aware_urban_design_a_human-ai_recommendation_framework_using_co-occurrence/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06201](https://arxiv.org/abs/2511.06201)  
 **代码**: 无  

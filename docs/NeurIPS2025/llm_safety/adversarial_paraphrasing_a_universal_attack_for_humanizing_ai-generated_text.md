@@ -13,8 +13,12 @@ tags:
   - "可控文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Paraphrasing: A Universal Attack for Humanizing AI-Generated Text
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/](https://papernotes.org/NeurIPS2025/llm_safety/adversarial_paraphrasing_a_universal_attack_for_humanizing_ai-generated_text/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07001](https://arxiv.org/abs/2506.07001)  
 **代码**: [chengez/Adversarial-Paraphrasing](https://github.com/chengez/Adversarial-Paraphrasing)  

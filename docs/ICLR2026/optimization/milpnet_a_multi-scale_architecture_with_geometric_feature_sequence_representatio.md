@@ -15,8 +15,12 @@ tags:
   - "可行性预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILPnet: A Multi-Scale Architecture with Geometric Feature Sequence Representations for Advancing MILP Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/](https://papernotes.org/ICLR2026/optimization/milpnet_a_multi-scale_architecture_with_geometric_feature_sequence_representatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pkwq3F7gUp](https://openreview.net/forum?id=pkwq3F7gUp)  
 **代码**: [https://github.com/ijklkjhggfajhhjkj/Seq_MILP](https://github.com/ijklkjhggfajhhjkj/Seq_MILP)  

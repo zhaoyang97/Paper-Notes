@@ -12,8 +12,12 @@ tags:
   - "AI民主化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # If Open Source Is to Win, It Must Go Public
 
+**网页版**: [https://papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/](https://papernotes.org/ICML2025/others/if_open_source_is_to_win_it_must_go_public/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.09296](https://arxiv.org/abs/2507.09296)  
 **代码**: 无  

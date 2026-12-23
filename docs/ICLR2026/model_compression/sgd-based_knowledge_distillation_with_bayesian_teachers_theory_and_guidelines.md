@@ -13,8 +13,12 @@ tags:
   - "贝叶斯深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD-Based Knowledge Distillation with Bayesian Teachers: Theory and Guidelines
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/](https://papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YZGBnZbMYN](https://openreview.net/forum?id=YZGBnZbMYN)  
 **领域**: 模型压缩 / 知识蒸馏理论  

@@ -13,8 +13,12 @@ tags:
   - "自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 500xCompressor: Generalized Prompt Compression for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/](https://papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.03094](https://arxiv.org/abs/2408.03094)  
 **代码**: [https://github.com/ZongqianLi/500xCompressor](https://github.com/ZongqianLi/500xCompressor)  

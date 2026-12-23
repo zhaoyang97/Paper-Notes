@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TADFormer: Task-Adaptive Dynamic Transformer for Efficient Multi-Task Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/](https://papernotes.org/CVPR2025/model_compression/tadformer_task-adaptive_dynamic_transformer_for_efficient_multi-task_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.04293](https://arxiv.org/abs/2501.04293)  
 **代码**: 无  

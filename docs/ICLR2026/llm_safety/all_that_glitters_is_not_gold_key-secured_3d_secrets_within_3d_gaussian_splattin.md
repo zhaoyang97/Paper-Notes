@@ -13,8 +13,12 @@ tags:
   - "多秘密隐藏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All That Glitters Is Not Gold: Key-Secured 3D Secrets within 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/](https://papernotes.org/ICLR2026/llm_safety/all_that_glitters_is_not_gold_key-secured_3d_secrets_within_3d_gaussian_splattin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CcxIDaTfLB](https://openreview.net/forum?id=CcxIDaTfLB)  
 **代码**: https://github.com/RY-Paper/KeySS  

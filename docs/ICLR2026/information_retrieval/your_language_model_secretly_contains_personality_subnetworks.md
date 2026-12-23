@@ -7,7 +7,12 @@ tags:
   - "信息检索/RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Language Model Secretly Contains Personality Subnetworks
+
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/](https://papernotes.org/ICLR2026/information_retrieval/your_language_model_secretly_contains_personality_subnetworks/)  
 
 ## 基本信息
 

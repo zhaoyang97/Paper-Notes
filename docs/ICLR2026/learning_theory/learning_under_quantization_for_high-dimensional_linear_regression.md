@@ -15,8 +15,12 @@ tags:
   - "乘性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning under Quantization for High-Dimensional Linear Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/](https://papernotes.org/ICLR2026/learning_theory/learning_under_quantization_for_high-dimensional_linear_regression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUjUReZoYR](https://openreview.net/forum?id=eUjUReZoYR)  
 **代码**: 待确认  

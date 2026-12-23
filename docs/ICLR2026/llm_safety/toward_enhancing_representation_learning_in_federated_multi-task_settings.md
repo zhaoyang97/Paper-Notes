@@ -13,8 +13,12 @@ tags:
   - "互信息最大化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Enhancing Representation Learning in Federated Multi-Task Settings
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/](https://papernotes.org/ICLR2026/llm_safety/toward_enhancing_representation_learning_in_federated_multi-task_settings/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01626](https://arxiv.org/abs/2602.01626)  
 **代码**: 有（补充材料提供）  

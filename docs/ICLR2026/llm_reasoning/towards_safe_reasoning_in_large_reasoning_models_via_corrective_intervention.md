@@ -13,8 +13,12 @@ tags:
   - "合规线索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Safe Reasoning in Large Reasoning Models via Corrective Intervention
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/](https://papernotes.org/ICLR2026/llm_reasoning/towards_safe_reasoning_in_large_reasoning_models_via_corrective_intervention/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24393](https://arxiv.org/abs/2509.24393)  
 **代码**: 待确认  

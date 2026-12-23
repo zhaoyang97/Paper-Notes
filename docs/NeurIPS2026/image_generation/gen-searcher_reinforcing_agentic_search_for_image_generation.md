@@ -13,8 +13,12 @@ tags:
   - "知识密集型生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen-Searcher: Reinforcing Agentic Search for Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/](https://papernotes.org/NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28767](https://arxiv.org/abs/2603.28767)  
 **论文**: [https://arxiv.org/abs/2603.28767](https://arxiv.org/abs/2603.28767) [https://openreview.net/forum?id=M0ZcmOLHIp](https://openreview.net/forum?id=M0ZcmOLHIp)  

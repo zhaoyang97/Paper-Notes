@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARM-FM: Automated Reward Machines via Foundation Models for Compositional Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/](https://papernotes.org/ICLR2026/reinforcement_learning/arm-fm_automated_reward_machines_via_foundation_models_for_compositional_reinfor/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.14176](https://arxiv.org/abs/2510.14176)  
 **代码**: 见论文  

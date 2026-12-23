@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Tracking Improves World Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/](https://papernotes.org/NeurIPS2026/robotics/point_tracking_improves_world_action_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23856](https://arxiv.org/abs/2605.23856)  
 **OpenReview**: [https://openreview.net/forum?id=sVFAjZ4nrj](https://openreview.net/forum?id=sVFAjZ4nrj)  

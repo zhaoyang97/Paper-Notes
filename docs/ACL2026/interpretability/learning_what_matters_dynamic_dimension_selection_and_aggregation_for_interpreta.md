@@ -12,8 +12,12 @@ tags:
   - "DPO 对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters: Dynamic Dimension Selection and Aggregation for Interpretable Vision-Language Reward Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/](https://papernotes.org/ACL2026/interpretability/learning_what_matters_dynamic_dimension_selection_and_aggregation_for_interpreta/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05445](https://arxiv.org/abs/2604.05445)  
 **代码**: 待确认  

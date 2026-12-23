@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Long-Tailed Online Anomaly Detection through Class-Agnostic Concepts
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/](https://papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.16946](https://arxiv.org/abs/2507.16946)  
 **代码**: [https://doi.org/10.5281/zenodo.16283852](https://doi.org/10.5281/zenodo.16283852) (benchmark)  

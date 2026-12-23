@@ -13,8 +13,12 @@ tags:
   - "归因偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Veracity Bias and Beyond: Uncovering LLMs' Hidden Beliefs in Problem-Solving Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/](https://papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16128](https://arxiv.org/abs/2505.16128)  
 **代码**: 无  

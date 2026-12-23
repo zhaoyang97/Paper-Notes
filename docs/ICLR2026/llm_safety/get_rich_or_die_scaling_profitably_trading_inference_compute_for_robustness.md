@@ -14,8 +14,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/](https://papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PLZx2hpauY](https://openreview.net/forum?id=PLZx2hpauY)  
 **代码**: 待确认  

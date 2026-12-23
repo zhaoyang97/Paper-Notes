@@ -13,8 +13,12 @@ tags:
   - "能效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DSMT: A Hybrid Spiking Mamba-Transformer for Point Cloud Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/3dsmt_a_hybrid_spiking_mamba-transformer_for_point_cloud_analysis/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KkoS6y0pHP](https://openreview.net/forum?id=KkoS6y0pHP)  
 **代码**: 待确认（原文称已开源）  

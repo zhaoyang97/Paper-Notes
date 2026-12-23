@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAAS: LLM Agentic System Architecture Search with GRPO
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/](https://papernotes.org/CVPR2026/llm_agent/raas_llm_agentic_system_architecture_search_with_grpo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_RAAS_LLM_Agentic_System_Architecture_Search_with_GRPO_CVPR_2026_paper.html)  
 **代码**: https://github.com/ridlog/raas  

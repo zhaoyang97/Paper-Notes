@@ -13,8 +13,12 @@ tags:
   - "pragmaticality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Death of the Novel(ty): Beyond n-Gram Novelty as a Metric for Textual Creativity
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/](https://papernotes.org/ICLR2026/aigc_detection/death_of_the_novelty_beyond_n-gram_novelty_as_a_metric_for_textual_creativity/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22641](https://arxiv.org/abs/2509.22641)  
 **代码**: [github.com/asaakyan/ngram-creativity](https://github.com/asaakyan/ngram-creativity)  

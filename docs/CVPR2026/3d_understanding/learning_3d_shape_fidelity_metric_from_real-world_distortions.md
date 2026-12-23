@@ -13,8 +13,12 @@ tags:
   - "人类标注数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Shape Fidelity Metric from Real-world Distortions
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/](https://papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Learning_3D_Shape_Fidelity_Metric_from_Real-world_Distortions_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinPrim: Linear Primitives for Differentiable Volumetric Rendering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/](https://papernotes.org/NeurIPS2025/3d_reconstruction/linprim_linear_primitives_for_differentiable_volumetric_rendering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.16312](https://arxiv.org/abs/2501.16312)  
 **代码**: [GitHub](https://nicolasvonluetzow.github.io/LinPrim/)  

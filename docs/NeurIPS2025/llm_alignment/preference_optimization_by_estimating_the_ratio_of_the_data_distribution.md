@@ -13,8 +13,12 @@ tags:
   - "alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Optimization by Estimating the Ratio of the Data Distribution
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/](https://papernotes.org/NeurIPS2025/llm_alignment/preference_optimization_by_estimating_the_ratio_of_the_data_distribution/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19601](https://arxiv.org/abs/2505.19601)  
 **代码**: [GitHub](https://github.com/aailab-kaist/BPO)  

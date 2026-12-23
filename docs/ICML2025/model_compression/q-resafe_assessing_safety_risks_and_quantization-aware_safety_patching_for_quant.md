@@ -13,8 +13,12 @@ tags:
   - "LLM量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-resafe: Assessing Safety Risks and Quantization-aware Safety Patching for Quantized Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/](https://papernotes.org/ICML2025/model_compression/q-resafe_assessing_safety_risks_and_quantization-aware_safety_patching_for_quant/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.20251](https://arxiv.org/abs/2506.20251)  
 **代码**: [有](https://github.com/Thecommonirin/Qresafe)  

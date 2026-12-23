@@ -13,8 +13,12 @@ tags:
   - "市场拓扑基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/](https://papernotes.org/NeurIPS2026/llm_agent/from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06008](https://arxiv.org/abs/2602.06008)  
 **代码**: [https://github.com/SAIL-Research-Lab/AgenticPay](https://github.com/SAIL-Research-Lab/AgenticPay)  

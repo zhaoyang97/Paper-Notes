@@ -13,8 +13,12 @@ tags:
   - "稀疏性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/](https://papernotes.org/NeurIPS2025/time_series/less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23195](https://arxiv.org/abs/2505.23195)  
 **代码**: [有](https://github.com/SJTU-DMTai/Prune-then-Finetune)  

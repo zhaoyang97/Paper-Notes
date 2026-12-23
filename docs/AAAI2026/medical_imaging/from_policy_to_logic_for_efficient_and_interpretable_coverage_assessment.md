@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Policy to Logic for Efficient and Interpretable Coverage Assessment
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/](https://papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.01266](https://arxiv.org/abs/2601.01266)  
 **代码**: 无  

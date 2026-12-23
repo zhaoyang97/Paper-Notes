@@ -13,8 +13,12 @@ tags:
   - "像素空间生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Interpolants via Conditional Dependent Coupling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/](https://papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.23122](https://arxiv.org/abs/2509.23122)  
 **领域**: 图像生成  

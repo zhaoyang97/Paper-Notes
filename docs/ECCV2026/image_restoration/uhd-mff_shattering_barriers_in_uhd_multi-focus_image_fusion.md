@@ -13,8 +13,12 @@ tags:
   - "移动端部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/uhd-mff_shattering_barriers_in_uhd_multi-focus_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UHD-MFF: Shattering Barriers in Multi-Focus Ultra-High-Definition Image Fusion via Learnable Lookup Tables
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/uhd-mff_shattering_barriers_in_uhd_multi-focus_image_fusion/](https://papernotes.org/ECCV2026/image_restoration/uhd-mff_shattering_barriers_in_uhd_multi-focus_image_fusion/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31242](https://arxiv.org/abs/2606.31242)  
 **代码**: [https://github.com/zyb5/UHD-MFF](https://github.com/zyb5/UHD-MFF)  

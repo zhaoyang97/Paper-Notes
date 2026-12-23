@@ -13,8 +13,12 @@ tags:
   - "legal summarization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing BiGRU with a KAN Block for Legal Document Classification and Summarization
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/](https://papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/)  
 **会议**: ACL2026  
 **arXiv**: [2606.00116](https://arxiv.org/abs/2606.00116)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "高密度区域"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Conformal Prediction with Optimized Coverage Allocation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/](https://papernotes.org/NeurIPS2026/learning_theory/generative_conformal_prediction_with_optimized_coverage_allocation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.13735](https://arxiv.org/abs/2410.13735)  
 **领域**: 学习理论 / Learning Theory  

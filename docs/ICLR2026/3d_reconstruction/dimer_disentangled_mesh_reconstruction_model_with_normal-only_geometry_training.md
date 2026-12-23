@@ -13,8 +13,12 @@ tags:
   - "3D 监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiMeR: Disentangled Mesh Reconstruction Model with Normal-only Geometry Training
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/](https://papernotes.org/ICLR2026/3d_reconstruction/dimer_disentangled_mesh_reconstruction_model_with_normal-only_geometry_training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fK2pCgoavb](https://openreview.net/forum?id=fK2pCgoavb)  
 **代码**: 有（项目页公开，论文标注 Project Page）  

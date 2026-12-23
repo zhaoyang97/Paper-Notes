@@ -13,8 +13,12 @@ tags:
   - "隐式贝叶斯推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSL-Topic: Improving Topic Modeling by Distilling Soft Labels from Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/](https://papernotes.org/ICML2026/model_compression/dsl-topic_improving_topic_modeling_by_distilling_soft_labelsfrom_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.17907](https://arxiv.org/abs/2602.17907)  
 **代码**: https://github.com/raymondzmc/dsl-topic-models (有)  

@@ -13,8 +13,12 @@ tags:
   - "多模态指令"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/](https://papernotes.org/NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.14699](https://arxiv.org/abs/2606.14699)  
 **论文**: [https://arxiv.org/abs/2606.14699](https://arxiv.org/abs/2606.14699)  

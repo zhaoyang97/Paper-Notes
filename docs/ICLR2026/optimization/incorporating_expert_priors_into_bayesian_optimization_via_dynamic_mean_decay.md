@@ -14,8 +14,12 @@ tags:
   - "Robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incorporating Expert Priors into Bayesian Optimization via Dynamic Mean Decay
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/](https://papernotes.org/ICLR2026/optimization/incorporating_expert_priors_into_bayesian_optimization_via_dynamic_mean_decay/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/quchongqi/DynMeanBO](https://github.com/quchongqi/DynMeanBO)  
 **领域**: 贝叶斯优化 / 黑盒优化 / 概率方法  

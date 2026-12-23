@@ -13,8 +13,12 @@ tags:
   - "非IID数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedAWA: Adaptive Optimization of Aggregation Weights in Federated Learning Using Client Vectors
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/](https://papernotes.org/CVPR2025/llm_safety/fedawa_adaptive_optimization_of_aggregation_weights_in_federated_learning_using_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15842](https://arxiv.org/abs/2503.15842)  
 **代码**: [https://github.com/ChanglongShi/FedAWA](https://github.com/ChanglongShi/FedAWA)  

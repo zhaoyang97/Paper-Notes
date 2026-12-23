@@ -13,8 +13,12 @@ tags:
   - "knowledge preservation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Regularized Sequential Model Editing on Hyperspheres
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/](https://papernotes.org/ICLR2026/llm_safety/energy-regularized_sequential_model_editing_on_hyperspheres/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01172](https://arxiv.org/abs/2510.01172)  
 **代码**: [GitHub](https://github.com/) (论文提供链接)  

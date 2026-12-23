@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Noisy Preferences: A Semi-Supervised Learning Approach to Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/](https://papernotes.org/ICLR2026/llm_alignment/learning_from_noisy_preferences_a_semi-supervised_learning_approach_to_direct_pr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRc04jyoAk](https://openreview.net/forum?id=rRc04jyoAk)  
 **代码**: https://github.com/L-CodingSpace/semi-dpo  

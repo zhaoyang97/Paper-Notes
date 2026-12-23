@@ -13,8 +13,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASCIIEval: Benchmarking Models' Visual Perception in Text Strings via ASCII Art
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/](https://papernotes.org/ICLR2026/multimodal_vlm/asciieval_benchmarking_models_visual_perception_in_text_strings_via_ascii_art/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qg7zOTPtg6](https://openreview.net/forum?id=qg7zOTPtg6)  
 **代码**: [https://github.com/JiaQiSJTU/VisionInText](https://github.com/JiaQiSJTU/VisionInText)  

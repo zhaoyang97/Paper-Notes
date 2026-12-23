@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CE-GPPO: Coordinating Entropy via Gradient-Preserving Clipping Policy Optimization in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/](https://papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.20712](https://arxiv.org/abs/2509.20712)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "谱分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Spectral-Grassmann Wasserstein metric for operator representations of dynamical systems
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/](https://papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B02EqvyiF3](https://openreview.net/forum?id=B02EqvyiF3)  
 **代码**: 暂未发现公开代码  

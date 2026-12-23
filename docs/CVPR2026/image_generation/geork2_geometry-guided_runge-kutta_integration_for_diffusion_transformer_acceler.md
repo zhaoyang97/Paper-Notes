@@ -13,8 +13,12 @@ tags:
   - "免训练采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRK2: Geometry-Guided Runge-Kutta Integration for Diffusion Transformer Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/](https://papernotes.org/CVPR2026/image_generation/geork2_geometry-guided_runge-kutta_integration_for_diffusion_transformer_acceler/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_GeoRK2_Geometry-Guided_Runge-Kutta_Integration_for_Diffusion_Transformer_Acceleration_CVPR_2026_paper.html)  
 **代码**: 无  

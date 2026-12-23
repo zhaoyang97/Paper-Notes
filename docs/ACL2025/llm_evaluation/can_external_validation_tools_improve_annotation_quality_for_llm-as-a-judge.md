@@ -14,8 +14,12 @@ tags:
   - "agentic evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/](https://papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.17015](https://arxiv.org/abs/2507.17015)  
 **代码**: [GitHub](https://github.com/apple/ml-agent-evaluator)  

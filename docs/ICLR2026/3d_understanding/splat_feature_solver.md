@@ -13,8 +13,12 @@ tags:
   - "Tikhonov正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat Feature Solver
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/](https://papernotes.org/ICLR2026/3d_understanding/splat_feature_solver/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.12216](https://arxiv.org/abs/2508.12216)  
 **代码**: 有 (GitHub)  

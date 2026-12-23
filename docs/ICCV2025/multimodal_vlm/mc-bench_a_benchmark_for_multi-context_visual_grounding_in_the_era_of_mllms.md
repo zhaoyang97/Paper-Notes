@@ -13,8 +13,12 @@ tags:
   - "跨图理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MC-Bench: A Benchmark for Multi-Context Visual Grounding in the Era of MLLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/](https://papernotes.org/ICCV2025/multimodal_vlm/mc-bench_a_benchmark_for_multi-context_visual_grounding_in_the_era_of_mllms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.12332](https://arxiv.org/abs/2410.12332)  
 **代码**: [github.com/xuyunqiu/MC-Bench](https://github.com/xuyunqiu/MC-Bench)  

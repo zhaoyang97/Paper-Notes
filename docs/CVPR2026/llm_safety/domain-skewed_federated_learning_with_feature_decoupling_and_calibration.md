@@ -13,8 +13,12 @@ tags:
   - "表征校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Skewed Federated Learning with Feature Decoupling and Calibration
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/](https://papernotes.org/CVPR2026/llm_safety/domain-skewed_federated_learning_with_feature_decoupling_and_calibration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14238](https://arxiv.org/abs/2603.14238)  
 **代码**: [GitHub](https://github.com/mala-lab/F2DC)  

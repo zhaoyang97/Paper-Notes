@@ -13,8 +13,12 @@ tags:
   - "reason-then-restore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UARE: A Unified Vision-Language Model for Image Quality Assessment, Restoration, and Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/](https://papernotes.org/CVPR2026/multimodal_vlm/uare_a_unified_vision-language_model_for_image_quality_assessment_restoration_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UARE_A_Unified_Vision-Language_Model_for_Image_Quality_Assessment_Restoration_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  

@@ -7,7 +7,12 @@ tags:
   - "目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Sensor Object Anomaly Detection: Unifying Appearance, Geometry, and Internal Properties
+
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/](https://papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/)  
 
 ## 一句话总结
 

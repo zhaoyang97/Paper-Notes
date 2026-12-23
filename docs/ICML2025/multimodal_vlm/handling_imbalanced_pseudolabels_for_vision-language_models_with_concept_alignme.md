@@ -14,8 +14,12 @@ tags:
   - "无监督/半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Handling Imbalanced Pseudolabels for Vision-Language Models with Concept Alignment and Confusion-Aware Calibrated Margin
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/](https://papernotes.org/ICML2025/multimodal_vlm/handling_imbalanced_pseudolabels_for_vision-language_models_with_concept_alignme/)  
 **会议**: ICML2025  
 **arXiv**: [2505.02056](https://arxiv.org/abs/2505.02056)  
 **代码**: [GitHub](https://anonymous.4open.science/r/CAP-C642/)  

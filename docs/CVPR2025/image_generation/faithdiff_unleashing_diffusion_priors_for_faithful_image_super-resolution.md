@@ -13,8 +13,12 @@ tags:
   - "faithful restoration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithDiff: Unleashing Diffusion Priors for Faithful Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/](https://papernotes.org/CVPR2025/image_generation/faithdiff_unleashing_diffusion_priors_for_faithful_image_super-resolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18824](https://arxiv.org/abs/2411.18824)  
 **代码**: [https://jychen9811.github.io/FaithDiff_page/](https://jychen9811.github.io/FaithDiff_page/)  

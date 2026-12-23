@@ -13,8 +13,12 @@ tags:
   - "计算最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws and Symmetry, Evidence from Neural Force Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/](https://papernotes.org/ICLR2026/physics/scaling_laws_and_symmetry_evidence_from_neural_force_fields/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyjaVda7t2](https://openreview.net/forum?id=qyjaVda7t2)  
 **代码**: https://github.com/nnkhang19/scaling-laws-and-symmetry  

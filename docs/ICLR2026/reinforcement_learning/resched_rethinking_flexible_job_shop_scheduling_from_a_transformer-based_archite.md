@@ -13,8 +13,12 @@ tags:
   - "RoPE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCHED: Rethinking Flexible Job Shop Scheduling from a Transformer-based Architecture with Simplified States
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/](https://papernotes.org/ICLR2026/reinforcement_learning/resched_rethinking_flexible_job_shop_scheduling_from_a_transformer-based_archite/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s5pWbwf2tk](https://openreview.net/forum?id=s5pWbwf2tk)  
 **代码**: https://github.com/XiangjieXiao/ReSched  

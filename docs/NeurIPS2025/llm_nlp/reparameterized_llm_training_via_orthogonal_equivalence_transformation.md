@@ -13,8 +13,12 @@ tags:
   - "efficient training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reparameterized LLM Training via Orthogonal Equivalence Transformation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/](https://papernotes.org/NeurIPS2025/llm_nlp/reparameterized_llm_training_via_orthogonal_equivalence_transformation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08001](https://arxiv.org/abs/2506.08001)  
 **代码**: [spherelab.ai/poet](https://spherelab.ai/poet)  

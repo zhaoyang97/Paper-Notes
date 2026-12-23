@@ -13,8 +13,12 @@ tags:
   - "能效AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Meets Attention: Efficient Remote Sensing Image Super-Resolution with Attention Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/](https://papernotes.org/NeurIPS2025/image_restoration/spiking_meets_attention_efficient_remote_sensing_image_super-resolution_with_att/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2503.04223](https://arxiv.org/abs/2503.04223)  
 **代码**: [https://github.com/XY-boy/SpikeSR](https://github.com/XY-boy/SpikeSR)  

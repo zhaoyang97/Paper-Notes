@@ -13,8 +13,12 @@ tags:
   - "分层专家轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManiSoft: Towards Vision-Language Manipulation for Soft Continuum Robotics
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/](https://papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18617](https://arxiv.org/abs/2605.18617)  
 **代码**: https://buaa-colalab.github.io/ManiSoft （项目页）  

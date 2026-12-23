@@ -13,8 +13,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextPecker: Rewarding Structural Anomaly Quantification for Enhancing Visual Text Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/](https://papernotes.org/CVPR2026/image_generation/textpecker_rewarding_structural_anomaly_quantification_for_enhancing_visual_text/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20903](https://arxiv.org/abs/2602.20903)  
 **代码**: [GitHub](https://github.com/CIawevy/TextPecker)  

@@ -13,8 +13,12 @@ tags:
   - "分类路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rank, Chunk, and Expand: Lineage-Oriented Reasoning for Taxonomy Expansion
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/](https://papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.13282](https://arxiv.org/abs/2505.13282)  
 **代码**: [有](https://github.com/sahilmishra0012/LOREx)  

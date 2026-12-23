@@ -13,8 +13,12 @@ tags:
   - "背包问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SummDiff: Generative Modeling of Video Summarization with Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/](https://papernotes.org/ICCV2025/image_generation/summdiff_generative_modeling_of_video_summarization_with_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.08458](https://arxiv.org/abs/2510.08458)  
 **领域**: 图像生成  

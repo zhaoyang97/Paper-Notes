@@ -13,8 +13,12 @@ tags:
   - "时序稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGA: Real Time Ray Traced Gaussian Shadow Casting for 3DGS Avatar-Scene Interaction
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/](https://papernotes.org/ECCV2026/3d_reconstruction/raga_real_time_ray_traced_gaussian_shadow_casting_for_3dgs_avatar-scene_interact/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29329](https://arxiv.org/abs/2606.29329)  
 **代码**: 无  

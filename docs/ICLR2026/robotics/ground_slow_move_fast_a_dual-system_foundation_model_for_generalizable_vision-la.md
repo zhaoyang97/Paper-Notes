@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground Slow, Move Fast: A Dual-System Foundation Model for Generalizable Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/](https://papernotes.org/ICLR2026/robotics/ground_slow_move_fast_a_dual-system_foundation_model_for_generalizable_vision-la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GK4rznYwhn](https://openreview.net/forum?id=GK4rznYwhn)  
 **代码**: [InternNav (InternVLA-N1)](https://github.com/InternRobotics/InternNav)  

@@ -14,8 +14,12 @@ tags:
   - "imaging systems"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Physics-Informed Blur Learning Framework for Imaging Systems
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/](https://papernotes.org/CVPR2025/image_restoration/a_physics-informed_blur_learning_framework_for_imaging_systems/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.11382](https://arxiv.org/abs/2502.11382)  
 **代码**: 已公开  

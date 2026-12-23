@@ -15,8 +15,12 @@ tags:
   - "表达力分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoBrain: Dynamic Multi-Channel EEG Graph Modeling for Time-Evolving Brain Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/](https://papernotes.org/NeurIPS2025/medical_imaging/evobrain_dynamic_multi-channel_eeg_graph_modeling_for_time-evolving_brain_networ/)  
 **会议**: NeurIPS2025 Spotlight  
 **arXiv**: [2509.15857](https://arxiv.org/abs/2509.15857)  
 **代码**: [GitHub](https://github.com/Kotoge/EvoBrain)  

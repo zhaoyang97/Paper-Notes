@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVeal: 通过可靠自验证实现自进化的代码智能体
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/](https://papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q56ZI1Co43](https://openreview.net/forum?id=q56ZI1Co43)  
 **代码**: https://ReVeal.github.io/  

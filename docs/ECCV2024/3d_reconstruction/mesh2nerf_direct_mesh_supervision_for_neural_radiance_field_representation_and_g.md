@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh2NeRF: Direct Mesh Supervision for Neural Radiance Field Representation and Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19319](https://arxiv.org/abs/2403.19319)  
 **代码**: 无  

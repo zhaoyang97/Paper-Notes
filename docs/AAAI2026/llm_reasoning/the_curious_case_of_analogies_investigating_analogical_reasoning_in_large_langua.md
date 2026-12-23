@@ -13,8 +13,12 @@ tags:
   - "注意力干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of Analogies: Investigating Analogical Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/](https://papernotes.org/AAAI2026/llm_reasoning/the_curious_case_of_analogies_investigating_analogical_reasoning_in_large_langua/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20344](https://arxiv.org/abs/2511.20344)  
 **代码**: [dmis-lab/analogical-reasoning](https://github.com/dmis-lab/analogical-reasoning)  

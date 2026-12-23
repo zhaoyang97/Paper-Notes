@@ -13,8 +13,12 @@ tags:
   - "计算神经科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multifidelity Simulation-based Inference for Computationally Expensive Simulators
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/](https://papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bj0dcKp9t6](https://openreview.net/forum?id=bj0dcKp9t6)  
 **代码**: 待确认  

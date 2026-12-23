@@ -13,8 +13,12 @@ tags:
   - "英语主导性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does Mixing Help? Analyzing Query Embedding Interpolation in Multilingual Dense Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/](https://papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/)  
 **会议**: ACL2026  
 **arXiv**: [2606.13537](https://arxiv.org/abs/2606.13537)  
 **代码**: https://github.com/tongyao-zhu/query-embedding-mix  

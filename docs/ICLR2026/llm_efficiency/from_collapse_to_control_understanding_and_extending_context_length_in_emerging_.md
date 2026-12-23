@@ -13,8 +13,12 @@ tags:
   - "训练免费推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Collapse to Control: Understanding and Extending Context Length in Emerging Hybrid Models via Universal Position Interpolation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/](https://papernotes.org/ICLR2026/llm_efficiency/from_collapse_to_control_understanding_and_extending_context_length_in_emerging_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MjmORKLHUI](https://openreview.net/forum?id=MjmORKLHUI)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "持续进化策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Long-Horizon Learning for Learned Optimization
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/](https://papernotes.org/ICLR2027/optimization/efficient_long-horizon_learning_for_learned_optimization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.06772](https://arxiv.org/abs/2607.06772)  
 **OpenReview**: [https://openreview.net/forum?id=xLkfjG1wVy](https://openreview.net/forum?id=xLkfjG1wVy)  

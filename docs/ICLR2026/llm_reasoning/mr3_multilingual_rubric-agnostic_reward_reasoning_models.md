@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mR3: Multilingual Rubric-Agnostic Reward Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01146](https://arxiv.org/abs/2510.01146)  
 **代码**: [github.com/rubricreward/mr3](https://github.com/rubricreward/mr3)  

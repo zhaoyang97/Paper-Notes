@@ -13,8 +13,12 @@ tags:
   - "向量量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLC: Communication-Efficient Collaborative Perception with LiDAR Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/](https://papernotes.org/CVPR2026/autonomous_driving/colc_communication-efficient_collaborative_perception_with_lidar_completion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00682](https://arxiv.org/abs/2603.00682)  
 **代码**: 无  

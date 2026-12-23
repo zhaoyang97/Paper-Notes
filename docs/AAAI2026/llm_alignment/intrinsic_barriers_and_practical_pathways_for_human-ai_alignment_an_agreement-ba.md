@@ -13,8 +13,12 @@ tags:
   - "reward hacking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Barriers and Practical Pathways for Human-AI Alignment: An Agreement-Based Complexity Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/](https://papernotes.org/AAAI2026/llm_alignment/intrinsic_barriers_and_practical_pathways_for_human-ai_alignment_an_agreement-ba/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2502.05934](https://arxiv.org/abs/2502.05934)  
 **代码**: 无  

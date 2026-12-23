@@ -13,8 +13,12 @@ tags:
   - "推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Did Apple Fall: Evaluating Curiosity in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/](https://papernotes.org/ACL2026/llm_nlp/why_did_apple_fall_evaluating_curiosity_in_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.20635](https://arxiv.org/abs/2510.20635)  
 **代码**: [https://github.com/Yukijudaii1352/CuriosityEval](https://github.com/Yukijudaii1352/CuriosityEval)  

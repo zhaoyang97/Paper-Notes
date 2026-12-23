@@ -13,8 +13,12 @@ tags:
   - "LLM效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/](https://papernotes.org/ACL2026/llm_agent/mata_multi-agent_framework_for_reliable_and_flexible_table_question_answering/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.09642](https://arxiv.org/abs/2602.09642)  
 **代码**: [GitHub](https://github.com/AIDASLab/MATA)  

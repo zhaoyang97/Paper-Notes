@@ -13,8 +13,12 @@ tags:
   - "regret 界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combinatorial Bandit Bayesian Optimization for Tensor Outputs
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/](https://papernotes.org/ICLR2026/optimization/combinatorial_bandit_bayesian_optimization_for_tensor_outputs/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BgX4s1d2d0](https://openreview.net/forum?id=BgX4s1d2d0)  
 **代码**: 待确认  

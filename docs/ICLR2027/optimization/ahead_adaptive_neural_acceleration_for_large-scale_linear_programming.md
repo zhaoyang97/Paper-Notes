@@ -13,8 +13,12 @@ tags:
   - "端到端神经加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/](https://papernotes.org/ICLR2027/optimization/ahead_adaptive_neural_acceleration_for_large-scale_linear_programming/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.36321](https://arxiv.org/abs/2610.36321)  
 **OpenReview**: [https://openreview.net/forum?id=hRi4lYK2Y7](https://openreview.net/forum?id=hRi4lYK2Y7)  

@@ -14,8 +14,12 @@ tags:
   - "高维统计依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMMI: Flow Matching Mutual Information Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/](https://papernotes.org/NeurIPS2026/self_supervised/fmmi_flow_matching_mutual_information_estimation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.08552](https://arxiv.org/abs/2511.08552)  
 **代码**: [https://github.com/pytorch-fmmi](https://github.com/pytorch-fmmi)  

@@ -13,8 +13,12 @@ tags:
   - "字典序比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-driven Reinforcement Learning in Continuous Control
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/](https://papernotes.org/AAAI2026/robotics/test-driven_reinforcement_learning_in_continuous_control/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.07904](https://arxiv.org/abs/2511.07904)  
 **代码**: [https://github.com/KezhiAdore/TdRL](https://github.com/KezhiAdore/TdRL)  

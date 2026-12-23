@@ -13,8 +13,12 @@ tags:
   - "SAM2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/](https://papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03137](https://arxiv.org/abs/2602.03137)  
 **代码**: [https://intellindust-ai-lab.github.io/projects/FSOD-VFM](https://intellindust-ai-lab.github.io/projects/FSOD-VFM)  

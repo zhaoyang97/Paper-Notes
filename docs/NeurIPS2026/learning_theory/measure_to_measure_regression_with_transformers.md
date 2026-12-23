@@ -13,8 +13,12 @@ tags:
   - "单细胞摄动响应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # measure-to-measure regression with transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/](https://papernotes.org/NeurIPS2026/learning_theory/measure_to_measure_regression_with_transformers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.28075](https://arxiv.org/abs/2605.28075)  
 **领域**: 学习理论  

@@ -14,8 +14,12 @@ tags:
   - "数据合成管线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/](https://papernotes.org/CVPR2026/video_generation/diffusionharmonizer_bridging_neural_reconstruction_and_photorealistic_simulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_DiffusionHarmonizer_Bridging_Neural_Reconstruction_and_Photorealistic_Simulation_with_Online_Diffusion_CVPR_2026_paper.html)  
 **代码**: 未公开  

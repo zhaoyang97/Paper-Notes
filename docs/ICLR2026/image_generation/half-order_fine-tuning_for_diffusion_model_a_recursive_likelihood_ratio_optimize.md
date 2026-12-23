@@ -13,8 +13,12 @@ tags:
   - "无偏低方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/](https://papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AZ6lqcvHLX](https://openreview.net/forum?id=AZ6lqcvHLX)  
 **代码**: [https://github.com/RTkenny/RLR-Optimizer](https://github.com/RTkenny/RLR-Optimizer)  

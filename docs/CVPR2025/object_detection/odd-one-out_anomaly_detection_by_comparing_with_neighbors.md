@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Odd-One-Out: Anomaly Detection by Comparing with Neighbors
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/](https://papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.20099](https://arxiv.org/abs/2406.20099)  
 **代码**: [https://github.com/VICO-UoE/OddOneOutAD](https://github.com/VICO-UoE/OddOneOutAD)  

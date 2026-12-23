@@ -15,8 +15,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/](https://papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PDNpRLxDlI](https://openreview.net/forum?id=PDNpRLxDlI)  
 **代码**: [https://github.com/csr16/IProX](https://github.com/csr16/IProX)  

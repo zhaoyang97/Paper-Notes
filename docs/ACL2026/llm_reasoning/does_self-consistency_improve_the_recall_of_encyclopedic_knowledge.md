@@ -13,8 +13,12 @@ tags:
   - "Symbolic Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Self-Consistency Improve the Recall of Encyclopedic Knowledge?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/](https://papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19395](https://arxiv.org/abs/2604.19395)  
 **代码**: 暂无（论文未释出）  

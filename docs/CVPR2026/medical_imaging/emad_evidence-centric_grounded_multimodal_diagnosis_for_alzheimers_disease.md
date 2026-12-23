@@ -13,8 +13,12 @@ tags:
   - "3D 脑部分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMAD: Evidence-Centric Grounded Multimodal Diagnosis for Alzheimer's Disease
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/](https://papernotes.org/CVPR2026/medical_imaging/emad_evidence-centric_grounded_multimodal_diagnosis_for_alzheimers_disease/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19178](https://arxiv.org/abs/2602.19178)  
 **代码**: 即将开源（含 grounding annotations）  

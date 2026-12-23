@@ -13,8 +13,12 @@ tags:
   - "Video-LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Response-G1: Explicit Scene Graph Modeling for Proactive Streaming Video Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/](https://papernotes.org/ACL2026/multimodal_vlm/response-g1_explicit_scene_graph_modeling_for_proactive_streaming_video_understa/)  
 **会议**: ACL2026  
 **arXiv**: [2605.07575](https://arxiv.org/abs/2605.07575)  
 **代码**: https://github.com/kadmkbl/Response-G1  

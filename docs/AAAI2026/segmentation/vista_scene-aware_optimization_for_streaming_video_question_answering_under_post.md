@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vista: Scene-Aware Optimization for Streaming Video Question Answering Under Post-Hoc Queries
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/](https://papernotes.org/AAAI2026/segmentation/vista_scene-aware_optimization_for_streaming_video_question_answering_under_post/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.08448](https://arxiv.org/abs/2602.08448)  
 **代码**: 无  

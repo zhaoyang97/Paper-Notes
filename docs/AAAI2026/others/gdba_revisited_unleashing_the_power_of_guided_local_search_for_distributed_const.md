@@ -12,8 +12,12 @@ tags:
   - "局部最优逃逸"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDBA Revisited: Unleashing the Power of Guided Local Search for Distributed Constraint Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/](https://papernotes.org/AAAI2026/others/gdba_revisited_unleashing_the_power_of_guided_local_search_for_distributed_const/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.06899](https://arxiv.org/abs/2508.06899)  
 **代码**: [GitHub](https://github.com/ycdeng-ntu/DGLS)  

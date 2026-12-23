@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRanker: Distance-Aware Ranking for Worldwide Image Geolocalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/](https://papernotes.org/NeurIPS2025/multimodal_vlm/georanker_distance-aware_ranking_for_worldwide_image_geolocalization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13731](https://arxiv.org/abs/2505.13731)  
 **代码**: [有](https://github.com/Applied-Machine-Learning-Lab/GeoRanker)  

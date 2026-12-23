@@ -13,8 +13,12 @@ tags:
   - "MLP decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Interpretability Without Sacrifice: Faithful Dense Layer Decomposition with Mixture of Decoders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/](https://papernotes.org/NeurIPS2025/interpretability/towards_interpretability_without_sacrifice_faithful_dense_layer_decomposition_wi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21364](https://arxiv.org/abs/2505.21364)  
 **代码**: [GitHub](https://github.com/james-oldfield/MxD/)  

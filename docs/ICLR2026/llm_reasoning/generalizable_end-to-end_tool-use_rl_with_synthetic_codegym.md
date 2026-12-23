@@ -13,8 +13,12 @@ tags:
   - "code-based training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable End-to-End Tool-Use RL with Synthetic CodeGym
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/](https://papernotes.org/ICLR2026/llm_reasoning/generalizable_end-to-end_tool-use_rl_with_synthetic_codegym/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.17325](https://arxiv.org/abs/2509.17325)  
 **代码**: [StigLidu/CodeGym](https://github.com/StigLidu/CodeGym)  

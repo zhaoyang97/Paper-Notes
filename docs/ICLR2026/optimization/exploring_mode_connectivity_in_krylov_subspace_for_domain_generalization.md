@@ -14,8 +14,12 @@ tags:
   - "billiard dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Mode Connectivity in Krylov Subspace for Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/](https://papernotes.org/ICLR2026/optimization/exploring_mode_connectivity_in_krylov_subspace_for_domain_generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fpH2GYXJwD](https://openreview.net/forum?id=fpH2GYXJwD)  
 **代码**: 待确认  

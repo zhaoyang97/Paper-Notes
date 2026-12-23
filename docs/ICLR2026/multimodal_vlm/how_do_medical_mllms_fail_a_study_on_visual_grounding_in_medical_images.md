@@ -13,8 +13,12 @@ tags:
   - "推理时修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Medical MLLMs Fail? A Study on Visual Grounding in Medical Images
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/](https://papernotes.org/ICLR2026/multimodal_vlm/how_do_medical_mllms_fail_a_study_on_visual_grounding_in_medical_images/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.14323](https://arxiv.org/abs/2603.14323)  
 **代码**: [项目页面](https://guimeng-leo-liu.github.io/Medical-MLLMs-Fail/)  

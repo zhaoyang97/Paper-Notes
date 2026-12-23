@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Refined Generalization Analysis for Extreme Multi-class Supervised Contrastive Representation Learning
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/](https://papernotes.org/ICML2026/self_supervised/a_refined_generalization_analysis_for_extreme_multi-class_supervised_contrastive/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07596](https://arxiv.org/abs/2605.07596)  
 **代码**: 无  

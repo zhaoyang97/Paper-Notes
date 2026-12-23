@@ -13,8 +13,12 @@ tags:
   - "分子模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/grand_canonical_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grand Canonical Generators
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/grand_canonical_generators/](https://papernotes.org/ICLR2027/physics/grand_canonical_generators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00683](https://arxiv.org/abs/2610.00683)  
 **OpenReview**: [https://openreview.net/forum?id=1rjUGTgKvy](https://openreview.net/forum?id=1rjUGTgKvy)  

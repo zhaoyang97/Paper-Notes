@@ -12,8 +12,12 @@ tags:
   - "因果推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Model Performance in the Presence of an Intervention
 
+**网页版**: [https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/](https://papernotes.org/AAAI2026/others/measuring_model_performance_in_the_presence_of_an_intervention/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05805](https://arxiv.org/abs/2511.05805)  
 **代码**: [GitHub](https://github.com/MLD3/NPW)  

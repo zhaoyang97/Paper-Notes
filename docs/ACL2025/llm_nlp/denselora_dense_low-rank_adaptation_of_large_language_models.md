@@ -13,8 +13,12 @@ tags:
   - "参数冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseLoRA: Dense Low-Rank Adaptation of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/denselora_dense_low-rank_adaptation_of_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23808](https://arxiv.org/abs/2505.23808)  
 **代码**: [https://github.com/mulin-ahu/DenseLoRA](https://github.com/mulin-ahu/DenseLoRA)  

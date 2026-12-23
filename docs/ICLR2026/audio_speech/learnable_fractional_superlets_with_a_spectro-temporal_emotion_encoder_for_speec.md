@@ -13,8 +13,12 @@ tags:
   - "phase congruency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Fractional Superlets with a Spectro-Temporal Emotion Encoder for Speech Emotion Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/](https://papernotes.org/ICLR2026/audio_speech/learnable_fractional_superlets_with_a_spectro-temporal_emotion_encoder_for_speec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uZGEEL20mU](https://openreview.net/forum?id=uZGEEL20mU)  
 **代码**: [https://github.com/alaaNfissi/LFST-for-SER](https://github.com/alaaNfissi/LFST-for-SER)  

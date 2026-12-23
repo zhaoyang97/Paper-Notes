@@ -13,8 +13,12 @@ tags:
   - "相机与物体运动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Video Motion Editing with 3D Point Tracks
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/](https://papernotes.org/CVPR2026/video_generation/generative_video_motion_editing_with_3d_point_tracks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Generative_Video_Motion_Editing_with_3D_Point_Tracks_CVPR_2026_paper.html)  
 **代码**: https://edit-by-track.github.io （项目页）  

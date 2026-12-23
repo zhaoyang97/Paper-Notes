@@ -13,8 +13,12 @@ tags:
   - "视觉分词器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Latent Distribution Perspective on Evaluating and Improving Latent Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/](https://papernotes.org/ICLR2027/image_generation/a_latent_distribution_perspective_on_evaluating_and_improving_latent_generative_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24088](https://arxiv.org/abs/2609.24088)  
 **领域**: 图像生成  

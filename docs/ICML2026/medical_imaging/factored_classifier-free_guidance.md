@@ -13,8 +13,12 @@ tags:
   - "DDIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factored Classifier-Free Guidance
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/](https://papernotes.org/ICML2026/medical_imaging/factored_classifier-free_guidance/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.14399](https://arxiv.org/abs/2506.14399)  
 **代码**: 无公开链接  

@@ -13,8 +13,12 @@ tags:
   - "纯卷积架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PFGNet: A Fully Convolutional Frequency-Guided Peripheral Gating Network for Efficient Spatiotemporal Predictive Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/](https://papernotes.org/CVPR2026/time_series/pfgnet_a_fully_convolutional_frequency-guided_peripheral_gating_network_for_effi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20537](https://arxiv.org/abs/2602.20537)  
 **代码**: [fhjdqaq/PFGNet](https://github.com/fhjdqaq/PFGNet)  

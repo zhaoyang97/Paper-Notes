@@ -13,8 +13,12 @@ tags:
   - "meta learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Fast and Meta Knowledge Learners for Continual Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/principled_fast_and_meta_knowledge_learners_for_continual_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00903](https://arxiv.org/abs/2603.00903)  
 **代码**: [GitHub](https://github.com/datake/FAME)  

@@ -13,8 +13,12 @@ tags:
   - "多粒度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POGA: Paraphrased and Oppositional Graph Alignment for Fine-Grained Cross-Modal Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/](https://papernotes.org/CVPR2026/multimodal_vlm/poga_paraphrased_and_oppositional_graph_alignment_for_fine-grained_cross-modal_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_POGA_Paraphrased_and_Oppositional_Graph_Alignment_for_Fine-Grained_Cross-Modal_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  

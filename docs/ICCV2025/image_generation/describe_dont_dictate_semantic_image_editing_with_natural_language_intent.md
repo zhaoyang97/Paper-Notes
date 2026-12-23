@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Describe, Don't Dictate: Semantic Image Editing with Natural Language Intent
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/](https://papernotes.org/ICCV2025/image_generation/describe_dont_dictate_semantic_image_editing_with_natural_language_intent/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.20505](https://arxiv.org/abs/2508.20505)  
 **代码**: 无  

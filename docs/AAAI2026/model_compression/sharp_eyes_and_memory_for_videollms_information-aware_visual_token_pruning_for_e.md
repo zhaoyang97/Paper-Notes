@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Eyes and Memory for VideoLLMs: Information-Aware Visual Token Pruning for Efficient and Reliable VideoLLM Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/](https://papernotes.org/AAAI2026/model_compression/sharp_eyes_and_memory_for_videollms_information-aware_visual_token_pruning_for_e/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08003](https://arxiv.org/abs/2511.08003)  
 **代码**: 无  

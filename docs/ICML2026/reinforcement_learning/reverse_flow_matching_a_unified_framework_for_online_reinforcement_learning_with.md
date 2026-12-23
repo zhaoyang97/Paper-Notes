@@ -13,8 +13,12 @@ tags:
   - "控制变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/](https://papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.08136](https://arxiv.org/abs/2601.08136)  
 **代码**: 见论文（附录 E 提供伪代码）  

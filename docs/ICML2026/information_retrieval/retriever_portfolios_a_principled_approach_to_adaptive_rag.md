@@ -13,8 +13,12 @@ tags:
   - "best-of-k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retriever Portfolios: A Principled Approach to Adaptive RAG
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/](https://papernotes.org/ICML2026/information_retrieval/retriever_portfolios_a_principled_approach_to_adaptive_rag/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31176](https://arxiv.org/abs/2605.31176)  
 **代码**: 无  

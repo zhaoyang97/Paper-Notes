@@ -13,8 +13,12 @@ tags:
   - "importance ratio"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep SPI: Safe Policy Improvement via World Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/](https://papernotes.org/ICLR2026/reinforcement_learning/deep_spi_safe_policy_improvement_via_world_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.12312](https://arxiv.org/abs/2510.12312)  
 **领域**: 强化学习 / 安全策略改进 / 世界模型  

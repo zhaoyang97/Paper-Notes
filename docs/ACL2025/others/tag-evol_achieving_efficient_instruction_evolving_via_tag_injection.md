@@ -12,8 +12,12 @@ tags:
   - "Evol-Instruct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tag-Evol: Achieving Efficient Instruction Evolving via Tag Injection
 
+**网页版**: [https://papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/](https://papernotes.org/ACL2025/others/tag-evol_achieving_efficient_instruction_evolving_via_tag_injection/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24165](https://arxiv.org/abs/2505.24165)  
 **代码**: 有 ([https://github.com/fghccv/TagEvol](https://github.com/fghccv/TagEvol))  

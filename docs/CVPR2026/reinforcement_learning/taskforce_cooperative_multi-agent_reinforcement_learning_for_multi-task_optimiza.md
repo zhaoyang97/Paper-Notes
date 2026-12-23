@@ -13,8 +13,12 @@ tags:
   - "混合奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskForce: Cooperative Multi-agent Reinforcement Learning for Multi-task Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/](https://papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_TaskForce_Cooperative_Multi-agent_Reinforcement_Learning_for_Multi-task_Optimization_CVPR_2026_paper.html)  
 **代码**: 无  

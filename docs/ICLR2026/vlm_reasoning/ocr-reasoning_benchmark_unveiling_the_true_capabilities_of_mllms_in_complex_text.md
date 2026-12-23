@@ -13,8 +13,12 @@ tags:
   - "基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/](https://papernotes.org/ICLR2026/vlm_reasoning/ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aH7eyx64pC](https://openreview.net/forum?id=aH7eyx64pC)  
 **代码**: https://github.com/SCUT-DLVCLab/OCR-Reasoning  

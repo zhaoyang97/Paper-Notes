@@ -13,8 +13,12 @@ tags:
   - "超梯度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Regret Guarantees for Online Zeroth- and First-Order Bilevel Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/](https://papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01126](https://arxiv.org/abs/2511.01126)  
 **代码**: 无  

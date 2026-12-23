@@ -12,8 +12,12 @@ tags:
   - "适应度函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/runtime_analysis_of_evolutionary_nas_for_multiclass_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Runtime Analysis of Evolutionary NAS for Multiclass Classification
 
+**网页版**: [https://papernotes.org/ICML2025/others/runtime_analysis_of_evolutionary_nas_for_multiclass_classification/](https://papernotes.org/ICML2025/others/runtime_analysis_of_evolutionary_nas_for_multiclass_classification/)  
 **会议**: ICML2025  
 **arXiv**: [2506.06019](https://arxiv.org/abs/2506.06019)  
 **代码**: 无  

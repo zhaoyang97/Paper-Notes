@@ -12,8 +12,12 @@ tags:
   - "无超参"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Incomplete Multi-View Clustering via Janus-Faced Affinity Learning with Topology Harmonization
 
+**网页版**: [https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/](https://papernotes.org/CVPR2026/others/plug-and-play_incomplete_multi-view_clustering_via_janus-faced_affinity_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Plug-and-Play_Incomplete_Multi-View_Clustering_via_Janus-Faced_Affinity_Learning_with_Topology_CVPR_2026_paper.html)  
 **代码**: 无  

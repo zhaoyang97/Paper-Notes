@@ -13,8 +13,12 @@ tags:
   - "知识冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing the Unseen: The Hidden Influence of Intrinsic Knowledge in Long-Context Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/](https://papernotes.org/AAAI2026/llm_efficiency/harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.08202](https://arxiv.org/abs/2504.08202)  
 **代码**: [GitHub](https://github.com/FYYFU/Hybrid-NIAH)  

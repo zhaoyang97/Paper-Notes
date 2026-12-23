@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Best-of-N Selection for Large Language Models via Self-Certainty
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/](https://papernotes.org/NeurIPS2025/llm_reasoning/scalable_best-of-n_selection_for_large_language_models_via_self-certainty/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18581](https://arxiv.org/abs/2502.18581)  
 **代码**: [GitHub](https://github.com/backprop07/Self-Certainty)  

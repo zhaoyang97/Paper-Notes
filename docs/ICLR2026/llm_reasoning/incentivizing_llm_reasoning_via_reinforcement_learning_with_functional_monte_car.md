@@ -13,8 +13,12 @@ tags:
   - "learn-to-reason"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing LLM Reasoning via Reinforcement Learning with Functional Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/](https://papernotes.org/ICLR2026/llm_reasoning/incentivizing_llm_reasoning_via_reinforcement_learning_with_functional_monte_car/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lHbhzxiVI9](https://openreview.net/forum?id=lHbhzxiVI9)  
 **代码**: [https://github.com/sastpg/RFTT](https://github.com/sastpg/RFTT)  

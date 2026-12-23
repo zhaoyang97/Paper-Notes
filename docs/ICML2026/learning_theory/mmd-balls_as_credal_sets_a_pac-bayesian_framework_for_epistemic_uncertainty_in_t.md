@@ -13,8 +13,12 @@ tags:
   - "认知不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/](https://papernotes.org/ICML2026/learning_theory/mmd-balls_as_credal_sets_a_pac-bayesian_framework_for_epistemic_uncertainty_in_t/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21783](https://arxiv.org/abs/2605.21783)  
 **代码**: 论文未公开  

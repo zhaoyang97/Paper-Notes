@@ -13,8 +13,12 @@ tags:
   - "虚拟视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Geometry-Appearance Consistency Optimization for Sparse-View Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_geometry-appearance_consistency_optimization_for_sparse-view_gaussian_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_Intrinsic_Geometry-Appearance_Consistency_Optimization_for_Sparse-View_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: [项目页 ICO-GS](https://KaiqiangXiong.github.io/ICO-GS/)  

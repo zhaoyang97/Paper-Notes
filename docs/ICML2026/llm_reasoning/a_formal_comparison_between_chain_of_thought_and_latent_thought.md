@@ -13,8 +13,12 @@ tags:
   - "并行计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Formal Comparison Between Chain of Thought and Latent Thought
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/](https://papernotes.org/ICML2026/llm_reasoning/a_formal_comparison_between_chain_of_thought_and_latent_thought/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.25239](https://arxiv.org/abs/2509.25239)  
 **代码**: https://github.com/kevin671/cot-vs-loop  

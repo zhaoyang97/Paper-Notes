@@ -13,8 +13,12 @@ tags:
   - "BF16"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defeating the Training-Inference Mismatch via FP16
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/](https://papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
 **会议**: ICLR 2027  
 **arXiv**: [2510.26788](https://arxiv.org/abs/2510.26788)  
 **OpenReview**: [https://openreview.net/forum?id=VCa6ExL3Zg](https://openreview.net/forum?id=VCa6ExL3Zg)  

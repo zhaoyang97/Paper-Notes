@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUST: Modality-Specific Representation-Aware Transformer for Diffusion-Enhanced Survival Prediction with Missing Modality
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/](https://papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26071](https://arxiv.org/abs/2603.26071)  
 **代码**: [项目主页](https://kylekwkim.github.io/MUST/)  

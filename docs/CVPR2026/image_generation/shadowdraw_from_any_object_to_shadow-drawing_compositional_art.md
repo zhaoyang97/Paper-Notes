@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShadowDraw: From Any Object to Shadow-Drawing Compositional Art
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/](https://papernotes.org/CVPR2026/image_generation/shadowdraw_from_any_object_to_shadow-drawing_compositional_art/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_ShadowDraw_From_Any_Object_to_Shadow-Drawing_Compositional_Art_CVPR_2026_paper.html)  
 **代码**: 无（仅有 project page）  

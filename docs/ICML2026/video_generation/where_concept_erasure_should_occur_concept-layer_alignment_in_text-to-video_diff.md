@@ -13,8 +13,12 @@ tags:
   - "安全生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Concept Erasure Should Occur: Concept-Layer Alignment in Text-to-Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/](https://papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25941](https://arxiv.org/abs/2605.25941)  
 **代码**: 无公开代码  

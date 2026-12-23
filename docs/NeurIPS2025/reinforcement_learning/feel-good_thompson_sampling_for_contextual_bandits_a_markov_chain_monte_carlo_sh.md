@@ -13,8 +13,12 @@ tags:
   - "后验采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feel-Good Thompson Sampling for Contextual Bandits: a Markov Chain Monte Carlo Showdown
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/](https://papernotes.org/NeurIPS2025/reinforcement_learning/feel-good_thompson_sampling_for_contextual_bandits_a_markov_chain_monte_carlo_sh/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.15290](https://arxiv.org/abs/2507.15290)  
 **代码**: [GitHub](https://github.com/SarahLiaw/ctx-bandits-mcmc-showdown)  

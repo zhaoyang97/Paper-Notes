@@ -13,8 +13,12 @@ tags:
   - "自我改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First SFT, Second RL, Third UPT: Continual Improving Multi-Modal LLM Reasoning via Unsupervised Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/](https://papernotes.org/NeurIPS2025/llm_reasoning/first_sft_second_rl_third_upt_continual_improving_multi-modal_llm_reasoning_via_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22453](https://arxiv.org/abs/2505.22453)  
 **代码**: [https://github.com/waltonfuture/MM-UPT](https://github.com/waltonfuture/MM-UPT)  

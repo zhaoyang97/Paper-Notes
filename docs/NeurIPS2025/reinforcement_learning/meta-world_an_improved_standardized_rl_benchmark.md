@@ -13,8 +13,12 @@ tags:
   - "可复现性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-World+: An Improved, Standardized, RL Benchmark
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/](https://papernotes.org/NeurIPS2025/reinforcement_learning/meta-world_an_improved_standardized_rl_benchmark/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11289](https://arxiv.org/abs/2505.11289)  
 **代码**: [GitHub](https://github.com/Farama-Foundation/Metaworld/)  

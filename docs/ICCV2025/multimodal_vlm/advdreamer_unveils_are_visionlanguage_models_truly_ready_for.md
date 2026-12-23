@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvDreamer Unveils: Are Vision-Language Models Truly Ready for Real-World 3D Variations?
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/](https://papernotes.org/ICCV2025/multimodal_vlm/advdreamer_unveils_are_visionlanguage_models_truly_ready_for/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.03002](https://arxiv.org/abs/2412.03002)  
 **代码**: 无公开（含MM3DTBench基准）  

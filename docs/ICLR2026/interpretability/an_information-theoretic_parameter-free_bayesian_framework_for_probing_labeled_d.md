@@ -13,8 +13,12 @@ tags:
   - "注意力分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Parameter-Free Bayesian Framework for Probing Labeled Dependency Trees from Attention Score
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/](https://papernotes.org/ICLR2026/interpretability/an_information-theoretic_parameter-free_bayesian_framework_for_probing_labeled_d/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=q7raIuTQDK](https://openreview.net/forum?id=q7raIuTQDK)  
 **代码**: https://github.com/ChristLBUPT/IPBP  

@@ -13,8 +13,12 @@ tags:
   - "随机微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/](https://papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.27885](https://arxiv.org/abs/2608.27885)  
 **代码**: [https://github.com/gabeguo/bit_diffusion](https://github.com/gabeguo/bit_diffusion)  

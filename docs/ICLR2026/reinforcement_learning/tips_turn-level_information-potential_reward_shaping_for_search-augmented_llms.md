@@ -12,8 +12,12 @@ tags:
   - "工具使用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIPS: Turn-Level Information-Potential Reward Shaping for Search-Augmented LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/tips_turn-level_information-potential_reward_shaping_for_search-augmented_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eBMOr6a84z](https://openreview.net/forum?id=eBMOr6a84z)  
 **代码**: https://github.com/ucsd-wang-lab-lm/tips  

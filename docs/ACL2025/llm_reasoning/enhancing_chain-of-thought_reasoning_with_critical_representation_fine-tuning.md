@@ -13,8 +13,12 @@ tags:
   - "关键表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Chain-of-Thought Reasoning with Critical Representation Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/](https://papernotes.org/ACL2025/llm_reasoning/enhancing_chain-of-thought_reasoning_with_critical_representation_fine-tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.10085](https://arxiv.org/abs/2507.10085)  
 **代码**: 无  

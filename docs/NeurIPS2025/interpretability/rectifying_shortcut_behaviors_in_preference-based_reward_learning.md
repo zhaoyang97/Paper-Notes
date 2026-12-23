@@ -13,8 +13,12 @@ tags:
   - "preference alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying Shortcut Behaviors in Preference-based Reward Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/](https://papernotes.org/NeurIPS2025/interpretability/rectifying_shortcut_behaviors_in_preference-based_reward_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19050](https://arxiv.org/abs/2510.19050)  
 **代码**: 待确认  

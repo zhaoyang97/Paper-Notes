@@ -12,8 +12,12 @@ tags:
   - "词义扩展/缩小"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Lexical Semantic Shift via Unbalanced Optimal Transport
 
+**网页版**: [https://papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/](https://papernotes.org/ACL2025/others/quantifying_lexical_semantic_shift_via_unbalanced_optimal_transport/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12569](https://arxiv.org/abs/2412.12569)  
 **代码**: [GitHub](https://github.com/ryo-lyo/Semantic-Shift-via-UOT)  

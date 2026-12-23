@@ -13,8 +13,12 @@ tags:
   - "频率偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoNE: Precise Single-Token Number Embeddings via Fourier Features
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/](https://papernotes.org/ICLR2026/llm_pretraining/fone_precise_single-token_number_embeddings_via_fourier_features/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g0vtWmwDDh](https://openreview.net/forum?id=g0vtWmwDDh)  
 **领域**: LLM预训练 / 数字表征 / Tokenization  

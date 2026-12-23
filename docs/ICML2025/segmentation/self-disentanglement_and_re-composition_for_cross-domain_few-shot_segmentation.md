@@ -13,8 +13,12 @@ tags:
   - "自适应融合权重"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Disentanglement and Re-Composition for Cross-Domain Few-Shot Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/](https://papernotes.org/ICML2025/segmentation/self-disentanglement_and_re-composition_for_cross-domain_few-shot_segmentation/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.02677](https://arxiv.org/abs/2506.02677)  
 **代码**: 无  

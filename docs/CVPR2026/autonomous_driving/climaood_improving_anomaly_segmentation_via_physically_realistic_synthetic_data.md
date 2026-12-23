@@ -14,8 +14,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClimaOoD: Improving Anomaly Segmentation via Physically Realistic Synthetic Data
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/](https://papernotes.org/CVPR2026/autonomous_driving/climaood_improving_anomaly_segmentation_via_physically_realistic_synthetic_data/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02686](https://arxiv.org/abs/2512.02686)  
 **代码**: 暂无  

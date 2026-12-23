@@ -12,8 +12,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: Advancing Language Model Reasoning through Reinforcement Learning and Inference Scaling
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/](https://papernotes.org/ICML2025/reinforcement_learning/t1_advancing_language_model_reasoning_through_reinforcement_learning_and_inferen/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.11651](https://arxiv.org/abs/2501.11651)  
 **代码**: [https://github.com/THUDM/T1](https://github.com/THUDM/T1)  

@@ -14,8 +14,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/](https://papernotes.org/ICLR2026/llm_alignment/keep_the_best_forget_the_rest_reliable_alignment_with_order-aware_preference_opt/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LrHfYPFTtg](https://openreview.net/forum?id=LrHfYPFTtg)  
 **代码**: [https://github.com/pxyWaterMoon/rappo](https://github.com/pxyWaterMoon/rappo)  

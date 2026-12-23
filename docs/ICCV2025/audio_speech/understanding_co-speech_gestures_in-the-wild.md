@@ -13,8 +13,12 @@ tags:
   - "活跃说话人检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Co-speech Gestures in-the-wild
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/](https://papernotes.org/ICCV2025/audio_speech/understanding_co-speech_gestures_in-the-wild/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.22668](https://arxiv.org/abs/2503.22668)  
 **代码**: [项目主页](https://www.robots.ox.ac.uk/~vgg/research/jegal)  

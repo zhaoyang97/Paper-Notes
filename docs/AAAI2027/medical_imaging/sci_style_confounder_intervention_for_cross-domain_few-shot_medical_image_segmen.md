@@ -12,8 +12,12 @@ tags:
   - "原型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCI: Style Confounder Intervention for Cross-Domain Few-Shot Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/](https://papernotes.org/AAAI2027/medical_imaging/sci_style_confounder_intervention_for_cross-domain_few-shot_medical_image_segmen/)  
 **会议**: AAAI 2027（作者自报，未独立核实）  
 **arXiv**: [2612.07234](https://arxiv.org/abs/2612.07234)  
 **领域**: 医学图像  

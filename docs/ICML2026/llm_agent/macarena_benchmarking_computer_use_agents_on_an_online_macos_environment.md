@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacArena: Benchmarking Computer Use Agents on an Online macOS Environment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/](https://papernotes.org/ICML2026/llm_agent/macarena_benchmarking_computer_use_agents_on_an_online_macos_environment/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06560](https://arxiv.org/abs/2606.06560)  
 **代码**: https://github.com/MacPaw/MacArena  

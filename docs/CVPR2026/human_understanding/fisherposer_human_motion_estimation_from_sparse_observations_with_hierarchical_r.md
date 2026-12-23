@@ -13,8 +13,12 @@ tags:
   - "运动链层级解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FisherPoser: Human Motion Estimation from Sparse Observations with Hierarchical Region-Wise Fisher-Matrix Uncertainty Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/](https://papernotes.org/CVPR2026/human_understanding/fisherposer_human_motion_estimation_from_sparse_observations_with_hierarchical_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_FisherPoser_Human_Motion_Estimation_from_Sparse_Observations_with_Hierarchical_Region-Wise_CVPR_2026_paper.html)  
 **代码**: 无  

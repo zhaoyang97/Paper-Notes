@@ -13,8 +13,12 @@ tags:
   - "策略对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating, Synthesizing, and Enhancing for Customer Support Conversation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/](https://papernotes.org/AAAI2026/llm_reasoning/evaluating_synthesizing_and_enhancing_for_customer_support_conversation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04423](https://arxiv.org/abs/2508.04423)  
 **代码**: [https://github.com/aliyun/qwen-dianjin](https://github.com/aliyun/qwen-dianjin)  

@@ -13,8 +13,12 @@ tags:
   - "注意力表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing LLMs for Multilingual Discourse Generalization Through a Unified Label Set
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/](https://papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/)  
 **会议**: ACL2025  
 **arXiv**: [2503.10515](https://arxiv.org/abs/2503.10515)  
 **代码**: [mainlp/discourse_probes](https://github.com/mainlp/discourse_probes)  

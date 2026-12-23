@@ -13,8 +13,12 @@ tags:
   - "推理时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleCap: Scalable Image Captioning via Dual-Modality Debiasing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/](https://papernotes.org/ICLR2026/multimodal_vlm/scalecap_scalable_image_captioning_via_dual-modality_debiasing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3tUSHgohi5](https://openreview.net/forum?id=3tUSHgohi5)  
 **代码**: https://github.com/Cooperx521/ScaleCap  

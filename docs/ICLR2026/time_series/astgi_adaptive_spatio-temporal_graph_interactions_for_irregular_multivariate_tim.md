@@ -13,8 +13,12 @@ tags:
   - "查询点预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/](https://papernotes.org/ICLR2026/time_series/astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Wg9Rx5rjgo](https://openreview.net/forum?id=Wg9Rx5rjgo)  
 **代码**: https://github.com/decisionintelligence/ASTGI  

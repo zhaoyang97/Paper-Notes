@@ -13,8 +13,12 @@ tags:
   - "混合采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicID: Hybrid Preference Optimization for ID-Consistent and Dynamic-Preserved Video Customization
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/](https://papernotes.org/ICCV2025/llm_alignment/magicid_hybrid_preference_optimization_for_id-consistent_and_dynamic-preserved_v/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12689](https://arxiv.org/abs/2503.12689)  
 **代码**: [echopluto.github.io/MagicID-project](https://echopluto.github.io/MagicID-project/)  

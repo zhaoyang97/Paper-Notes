@@ -12,8 +12,12 @@ tags:
   - "收敛复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-infinite Nonconvex Constrained Min-Max Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/](https://papernotes.org/NeurIPS2025/others/semi-infinite_nonconvex_constrained_min-max_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12007](https://arxiv.org/abs/2510.12007)  
 **代码**: 暂无  

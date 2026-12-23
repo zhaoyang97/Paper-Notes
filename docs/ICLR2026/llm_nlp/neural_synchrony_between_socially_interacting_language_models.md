@@ -14,8 +14,12 @@ tags:
   - "可预测性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Synchrony Between Socially Interacting Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/](https://papernotes.org/ICLR2026/llm_nlp/neural_synchrony_between_socially_interacting_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17815](https://arxiv.org/abs/2602.17815)  
 **代码**: [zzn-nzz/LM_neural_synchrony](https://github.com/zzn-nzz/LM_neural_synchrony)  

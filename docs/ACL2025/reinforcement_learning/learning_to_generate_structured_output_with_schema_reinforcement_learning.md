@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Structured Output with Schema Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/](https://papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18878](https://arxiv.org/abs/2502.18878)  
 **代码**: [https://github.com/thunlp/SchemaReinforcementLearning](https://github.com/thunlp/SchemaReinforcementLearning)  

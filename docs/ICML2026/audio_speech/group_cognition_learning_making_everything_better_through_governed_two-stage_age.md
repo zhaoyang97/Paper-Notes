@@ -13,8 +13,12 @@ tags:
   - "路由审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Cognition Learning: Making Everything Better Through Governed Two-Stage Agents Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/](https://papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00370](https://arxiv.org/abs/2605.00370)  
 **代码**: 无  

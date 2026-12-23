@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dyslexify: A Mechanistic Defense Against Typographic Attacks in CLIP
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/](https://papernotes.org/ICLR2026/interpretability/dyslexify_a_mechanistic_defense_against_typographic_attacks_in_clip/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UI7mbsIZeN](https://openreview.net/forum?id=UI7mbsIZeN)  
 **代码**: https://github.com/lowlorenz/dyslexify  

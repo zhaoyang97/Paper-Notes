@@ -13,8 +13,12 @@ tags:
   - "隐式空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S$^2$-MLLM: Boosting Spatial Reasoning Capability of MLLMs for 3D Visual Grounding with Structural Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/](https://papernotes.org/CVPR2026/3d_understanding/s2-mllm_boosting_spatial_reasoning_capability_of_mllms_for_3d_visual_grounding_w/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_S2-MLLM_Boosting_Spatial_Reasoning_Capability_of_MLLMs_for_3D_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/IRMVLab/S2-MLLM.git  

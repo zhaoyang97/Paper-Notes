@@ -13,8 +13,12 @@ tags:
   - "即插即用适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tea-Adapter: Teacher Adapter for Efficient Conditional Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/](https://papernotes.org/CVPR2026/video_generation/tea-adapter_teacher_adapter_for_efficient_conditional_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Tea-Adapter_Teacher_Adapter_for_Efficient_Conditional_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/](https://papernotes.org/ICLR2026/vlm_efficiency/mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.20707](https://arxiv.org/abs/2510.20707)  
 **代码**: [GitHub](https://github.com/xuyang-liu16/MixKV)  

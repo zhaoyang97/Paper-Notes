@@ -13,8 +13,12 @@ tags:
   - "Lesson Learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARS: Modular Agent with Reflective Search for Automated AI Research
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/](https://papernotes.org/ICML2026/code_intelligence/mars_modular_agent_with_reflective_search_for_automated_ai_research/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02660](https://arxiv.org/abs/2602.02660)  
 **代码**: https://github.com/jfc43/MARS (有)  

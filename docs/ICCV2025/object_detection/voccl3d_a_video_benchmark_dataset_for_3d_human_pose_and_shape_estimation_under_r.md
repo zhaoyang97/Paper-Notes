@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOccl3D: A Video Benchmark Dataset for 3D Human Pose and Shape Estimation under Real Occlusions
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/](https://papernotes.org/ICCV2025/object_detection/voccl3d_a_video_benchmark_dataset_for_3d_human_pose_and_shape_estimation_under_r/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06757](https://arxiv.org/abs/2508.06757)  
 **代码**: [https://yashgarg98.github.io/VOccl3D-dataset/](https://yashgarg98.github.io/VOccl3D-dataset/)  

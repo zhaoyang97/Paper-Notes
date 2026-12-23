@@ -13,8 +13,12 @@ tags:
   - "结构化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generation of Maximal Snake Polyominoes Using a Deep Neural Network
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/](https://papernotes.org/CVPR2025/image_generation/generation_of_maximal_snake_polyominoes_using_a_deep_neural_network/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12400](https://arxiv.org/abs/2603.12400)  
 **代码**: 无  

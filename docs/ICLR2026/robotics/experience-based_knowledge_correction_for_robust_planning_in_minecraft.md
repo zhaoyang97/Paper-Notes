@@ -13,8 +13,12 @@ tags:
   - "self-correction failure"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Experience-based Knowledge Correction for Robust Planning in Minecraft
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/](https://papernotes.org/ICLR2026/robotics/experience-based_knowledge_correction_for_robust_planning_in_minecraft/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.24157](https://arxiv.org/abs/2505.24157)  
 **代码**: 无  

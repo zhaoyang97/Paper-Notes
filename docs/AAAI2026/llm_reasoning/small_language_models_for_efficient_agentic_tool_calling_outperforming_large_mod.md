@@ -13,8 +13,12 @@ tags:
   - "ToolBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Language Models for Efficient Agentic Tool Calling: Outperforming Large Models with Targeted Fine-tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/](https://papernotes.org/AAAI2026/llm_reasoning/small_language_models_for_efficient_agentic_tool_calling_outperforming_large_mod/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15943](https://arxiv.org/abs/2512.15943)  
 **代码**: 无  

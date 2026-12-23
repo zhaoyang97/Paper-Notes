@@ -13,8 +13,12 @@ tags:
   - "组合推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisRes Bench: On Evaluating the Visual Reasoning Capabilities of VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/](https://papernotes.org/CVPR2026/vlm_reasoning/visres_bench_on_evaluating_the_visual_reasoning_capabilities_of_vlms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tortei_VisRes_Bench_On_Evaluating_the_Visual_Reasoning_Capabilities_of_VLMs_CVPR_2026_paper.html)  
 **代码**: https://visres-bench.github.io （项目页，有）  

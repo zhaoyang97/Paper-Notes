@@ -13,8 +13,12 @@ tags:
   - "动力系统分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Monotonicity: Revisiting Factorization Principles in Multi-Agent Q-Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_monotonicity_revisiting_factorization_principles_in_multi-agent_q-learnin/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.09792](https://arxiv.org/abs/2511.09792)  
 **代码**: 无  

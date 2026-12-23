@@ -13,8 +13,12 @@ tags:
   - "3D视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartNeXt: A Next-Generation Dataset for Fine-Grained and Hierarchical 3D Part Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/](https://papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20155](https://arxiv.org/abs/2510.20155)  
 **代码**: [GitHub](https://authoritywang.github.io/partnext)  

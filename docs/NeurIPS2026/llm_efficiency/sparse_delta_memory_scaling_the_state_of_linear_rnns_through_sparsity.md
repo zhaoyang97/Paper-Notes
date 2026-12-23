@@ -12,8 +12,12 @@ tags:
   - "线性注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Delta Memory: Scaling the State of Linear RNNs through Sparsity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/](https://papernotes.org/NeurIPS2026/llm_efficiency/sparse_delta_memory_scaling_the_state_of_linear_rnns_through_sparsity/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.07386](https://arxiv.org/abs/2607.07386)  
 **论文**: [https://arxiv.org/abs/2607.07386](https://arxiv.org/abs/2607.07386)  

@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/](https://papernotes.org/CVPR2026/object_detection/bridge_basis-driven_causal_inference_marries_vfms_for_domain_generalization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26820](https://arxiv.org/abs/2604.26820)  
 **代码**: https://mingbohong.github.io/Bridge/ (项目主页)  

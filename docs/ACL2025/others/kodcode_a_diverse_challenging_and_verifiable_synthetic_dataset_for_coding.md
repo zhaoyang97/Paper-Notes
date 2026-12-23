@@ -12,8 +12,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/kodcode_a_diverse_challenging_and_verifiable_synthetic_dataset_for_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KodCode: A Diverse, Challenging, and Verifiable Synthetic Dataset for Coding
 
+**网页版**: [https://papernotes.org/ACL2025/others/kodcode_a_diverse_challenging_and_verifiable_synthetic_dataset_for_coding/](https://papernotes.org/ACL2025/others/kodcode_a_diverse_challenging_and_verifiable_synthetic_dataset_for_coding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.02951](https://arxiv.org/abs/2503.02951)  
 **代码**: [有](https://kodcode-ai.github.io) / [模型](https://huggingface.co/KodCode)  

@@ -13,8 +13,12 @@ tags:
   - "伪观测生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deceptive-NeRF/3DGS: Diffusion-Generated Pseudo-observations for High-Quality Sparse-View Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
 **会议**: ECCV2024  
 **arXiv**: [2305.15171](https://arxiv.org/abs/2305.15171)  
 **代码**: [https://xinhangliu.com/deceptive-nerf-3dgs](https://xinhangliu.com/deceptive-nerf-3dgs)  

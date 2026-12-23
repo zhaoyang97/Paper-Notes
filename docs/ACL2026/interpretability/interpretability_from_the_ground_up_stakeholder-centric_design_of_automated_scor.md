@@ -13,8 +13,12 @@ tags:
   - "利益相关者设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability from the Ground Up
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/](https://papernotes.org/ACL2026/interpretability/interpretability_from_the_ground_up_stakeholder-centric_design_of_automated_scor/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.17069](https://arxiv.org/abs/2511.17069)  
 **代码**: [GitHub](https://github.com/yunsungkim0908/analyticscore)  

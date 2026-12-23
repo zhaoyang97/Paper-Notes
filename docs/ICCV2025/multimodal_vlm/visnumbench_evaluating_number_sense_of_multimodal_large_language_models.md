@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisNumBench: Evaluating Number Sense of Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/](https://papernotes.org/ICCV2025/multimodal_vlm/visnumbench_evaluating_number_sense_of_multimodal_large_language_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14939](https://arxiv.org/abs/2503.14939)  
 **代码**: [https://wwwtttjjj.github.io/VisNumBench/](https://wwwtttjjj.github.io/VisNumBench/)  

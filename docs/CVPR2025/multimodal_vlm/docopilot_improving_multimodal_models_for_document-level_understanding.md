@@ -13,8 +13,12 @@ tags:
   - "多页推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DocoPilot: Improving Multimodal Models for Document-Level Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/](https://papernotes.org/CVPR2025/multimodal_vlm/docopilot_improving_multimodal_models_for_document-level_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.14675](https://arxiv.org/abs/2507.14675)  
 **代码**: [https://github.com/OpenGVLab/Docopilot](https://github.com/OpenGVLab/Docopilot)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsID-Gen: View-Consistent and Identity-Preserving Image-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/](https://papernotes.org/CVPR2026/video_generation/consid-gen_view-consistent_and_identity-preserving_image-to-video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ConsID-Gen_View-Consistent_and_Identity-Preserving_Image-to-Video_Generation_CVPR_2026_paper.html)  
 **代码**: https://myangwu.github.io/ConsID-Gen （项目页）  

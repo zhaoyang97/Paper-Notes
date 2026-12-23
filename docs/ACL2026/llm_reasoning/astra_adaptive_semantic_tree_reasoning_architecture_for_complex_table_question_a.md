@@ -13,8 +13,12 @@ tags:
   - "结构化检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASTRA: Adaptive Semantic Tree Reasoning Architecture for Complex Table Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/](https://papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/)  
 **会议**: ACL2026  
 **arXiv**: [2604.08999](https://arxiv.org/abs/2604.08999)  
 **代码**: https://github.com/zjukg/ASTRA  

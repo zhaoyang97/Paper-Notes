@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Redundancy Principles for MLLMs Benchmarks
+
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/](https://papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/)  
 
 | 属性 | 内容 |
 |------|------|

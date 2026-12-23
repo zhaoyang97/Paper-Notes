@@ -13,8 +13,12 @@ tags:
   - "权重空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Subspaces are Not Linearly Distinct: A Fine-Tuning Case Study
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/](https://papernotes.org/ICLR2026/llm_alignment/safety_subspaces_are_not_linearly_distinct_a_fine-tuning_case_study/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.14185](https://arxiv.org/abs/2505.14185)  
 **代码**: [GitHub](https://github.com/CERT-Lab/safety-subspaces)  

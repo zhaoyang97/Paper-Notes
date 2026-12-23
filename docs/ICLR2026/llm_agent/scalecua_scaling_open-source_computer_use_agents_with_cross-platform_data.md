@@ -13,8 +13,12 @@ tags:
   - "数据规模化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/](https://papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yBFUqdJFZn](https://openreview.net/forum?id=yBFUqdJFZn)  
 **代码**: https://github.com/OpenGVLab/ScaleCUA  

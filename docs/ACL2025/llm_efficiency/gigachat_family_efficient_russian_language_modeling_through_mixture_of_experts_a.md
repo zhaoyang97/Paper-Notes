@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GigaChat Family: Efficient Russian Language Modeling Through Mixture of Experts Architecture
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/](https://papernotes.org/ACL2025/llm_efficiency/gigachat_family_efficient_russian_language_modeling_through_mixture_of_experts_a/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09440](https://arxiv.org/abs/2506.09440)  
 **代码**: [https://huggingface.co/ai-sage](https://huggingface.co/ai-sage) (有，开源模型)  

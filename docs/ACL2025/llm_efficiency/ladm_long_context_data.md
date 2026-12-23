@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LADM: Long-context Training Data Selection with Attention-based Dependency Measurement for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/](https://papernotes.org/ACL2025/llm_efficiency/ladm_long_context_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.02502](https://arxiv.org/abs/2503.02502)  
 **代码**: [ZNLP/LADM](https://github.com/ZNLP/LADM)  

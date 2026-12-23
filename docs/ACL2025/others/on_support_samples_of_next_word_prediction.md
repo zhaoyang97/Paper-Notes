@@ -12,8 +12,12 @@ tags:
   - "下一词预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Support Samples of Next Word Prediction
 
+**网页版**: [https://papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/](https://papernotes.org/ACL2025/others/on_support_samples_of_next_word_prediction/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04047](https://arxiv.org/abs/2506.04047)  
 **代码**: [github](https://github.com/liyuqian44/On-Support-Samples-of-Next-Word-Prediction)  

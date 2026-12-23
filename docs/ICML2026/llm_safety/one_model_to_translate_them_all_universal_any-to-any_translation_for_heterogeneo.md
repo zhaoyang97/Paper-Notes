@@ -13,8 +13,12 @@ tags:
   - "参数级 MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Model to Translate Them All: Universal Any-to-Any Translation for Heterogeneous Collaborative Perception
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/](https://papernotes.org/ICML2026/llm_safety/one_model_to_translate_them_all_universal_any-to-any_translation_for_heterogeneo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17907](https://arxiv.org/abs/2605.17907)  
 **代码**: https://github.com/CheeryLeeyy/UniTrans (有)  

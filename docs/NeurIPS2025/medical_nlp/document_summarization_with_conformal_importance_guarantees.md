@@ -13,8 +13,12 @@ tags:
   - "分布无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Document Summarization with Conformal Importance Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/](https://papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20461](https://arxiv.org/abs/2509.20461)  
 **代码**: [https://github.com/layer6ai-labs/conformal-importance-summarization](https://github.com/layer6ai-labs/conformal-importance-summarization)  

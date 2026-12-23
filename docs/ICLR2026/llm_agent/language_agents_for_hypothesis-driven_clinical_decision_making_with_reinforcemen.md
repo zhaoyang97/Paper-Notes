@@ -14,8 +14,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Agents for Hypothesis-driven Clinical Decision Making with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/](https://papernotes.org/ICLR2026/llm_agent/language_agents_for_hypothesis-driven_clinical_decision_making_with_reinforcemen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7vHUQCMAzG](https://openreview.net/forum?id=7vHUQCMAzG)  
 **代码**: [https://github.com/dharouni/LA-CDM](https://github.com/dharouni/LA-CDM)  

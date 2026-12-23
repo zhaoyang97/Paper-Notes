@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffBED: Scaling Bayesian Experimental Design to High-Dimensions
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/](https://papernotes.org/ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pNO7VqKAcY](https://openreview.net/forum?id=pNO7VqKAcY)  
 **代码**: 待确认  

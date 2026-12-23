@@ -13,8 +13,12 @@ tags:
   - "引导反向传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatureFool: Zero-Query Fooling of Video Models via Feature Map
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/](https://papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_FeatureFool_Zero-Query_Fooling_of_Video_Models_via_Feature_Map_CVPR_2026_paper.html)  
 **代码**: 未公开  

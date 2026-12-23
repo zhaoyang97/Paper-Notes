@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Channel Normalization for Time Series Channel Identification
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/](https://papernotes.org/ICML2025/time_series/channel_normalization_for_time_series_channel_identification/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.00432](https://arxiv.org/abs/2506.00432)  
 **代码**: [https://github.com/seunghan96/CN](https://github.com/seunghan96/CN)  

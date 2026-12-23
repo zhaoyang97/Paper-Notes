@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixFlow Training: Alleviating Exposure Bias with Slowed Interpolation Mixture
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/](https://papernotes.org/CVPR2026/image_generation/mixflow_training_alleviating_exposure_bias_with_slowed_interpolation_mixture/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MixFlow_Training_Alleviating_Exposure_Bias_with_Slowed_Interpolation_Mixture_CVPR_2026_paper.html)  
 **代码**: 项目页 https://mixflowgen.github.io/  

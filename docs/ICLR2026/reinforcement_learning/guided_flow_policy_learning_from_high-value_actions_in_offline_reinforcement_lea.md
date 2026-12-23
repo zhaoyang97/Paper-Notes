@@ -14,8 +14,12 @@ tags:
   - "价值感知正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Flow Policy: Learning from High-Value Actions in Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/](https://papernotes.org/ICLR2026/reinforcement_learning/guided_flow_policy_learning_from_high-value_actions_in_offline_reinforcement_lea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EBjy1rmpv0](https://openreview.net/forum?id=EBjy1rmpv0)  
 **代码**: [simple-robotics.github.io/publications/guided-flow-policy](https://simple-robotics.github.io/publications/guided-flow-policy)（JAX 实现，rebuttal 后发布）  

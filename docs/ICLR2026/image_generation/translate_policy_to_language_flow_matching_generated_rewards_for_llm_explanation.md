@@ -13,8 +13,12 @@ tags:
   - "LLM可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translate Policy to Language: Flow Matching Generated Rewards for LLM Explanations
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/](https://papernotes.org/ICLR2026/image_generation/translate_policy_to_language_flow_matching_generated_rewards_for_llm_explanation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.12530](https://arxiv.org/abs/2502.12530)  
 **代码**: 无  

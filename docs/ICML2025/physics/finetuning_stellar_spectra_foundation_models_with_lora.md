@@ -13,8 +13,12 @@ tags:
   - "小样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finetuning Stellar Spectra Foundation Models with LoRA
 
+**网页版**: [https://papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/](https://papernotes.org/ICML2025/physics/finetuning_stellar_spectra_foundation_models_with_lora/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.20972](https://arxiv.org/abs/2507.20972)  
 **代码**: 无  

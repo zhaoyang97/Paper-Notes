@@ -13,8 +13,12 @@ tags:
   - "多模态条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyI2V: Animating Any Conditional Image with Motion Control
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/](https://papernotes.org/ICCV2025/video_generation/anyi2v_animating_any_conditional_image_with_motion_control/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.02857](https://arxiv.org/abs/2507.02857)  
 **代码**: [https://henghuiding.com/AnyI2V/](https://henghuiding.com/AnyI2V/) (有项目页面)  

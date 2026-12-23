@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compression as Adaptation: Implicit Visual Representation with Diffusion Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/](https://papernotes.org/ICML2026/image_generation/compression_as_adaptation_implicit_visual_representation_with_diffusion_foundati/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.07615](https://arxiv.org/abs/2603.07615)  
 **代码**: 有 (官方)  

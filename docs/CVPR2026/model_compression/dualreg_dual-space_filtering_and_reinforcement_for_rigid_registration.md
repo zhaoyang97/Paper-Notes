@@ -13,8 +13,12 @@ tags:
   - "几何代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualReg: Dual-Space Filtering and Reinforcement for Rigid Registration
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/](https://papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.17034](https://arxiv.org/abs/2508.17034)  
 **代码**: [https://ustc3dv.github.io/DualReg/](https://ustc3dv.github.io/DualReg/) (有项目页)  

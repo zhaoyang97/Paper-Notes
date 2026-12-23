@@ -13,8 +13,12 @@ tags:
   - "视点选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/](https://papernotes.org/CVPR2026/robotics/magician_efficient_long-term_planning_with_imagined_gaussians_for_active_mapping/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22650](https://arxiv.org/abs/2603.22650)  
 **代码**: [https://shiyao-li.github.io/magician/](https://shiyao-li.github.io/magician/)  

@@ -13,8 +13,12 @@ tags:
   - "creative workflow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffBMP: Differentiable Rendering with Bitmap Primitives
 
+**网页版**: [https://papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/](https://papernotes.org/CVPR2026/others/diffbmp_differentiable_rendering_with_bitmap_primitives/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22625](https://arxiv.org/abs/2602.22625)  
 **代码**: [diffbmp.com](https://diffbmp.com)  

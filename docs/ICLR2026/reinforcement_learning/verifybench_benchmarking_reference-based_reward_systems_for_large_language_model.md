@@ -13,8 +13,12 @@ tags:
   - "reinforcement-learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/](https://papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.15801](https://arxiv.org/abs/2505.15801)  
 **代码**: [GitHub](https://github.com/ZJU-REAL/VerifyBench)  

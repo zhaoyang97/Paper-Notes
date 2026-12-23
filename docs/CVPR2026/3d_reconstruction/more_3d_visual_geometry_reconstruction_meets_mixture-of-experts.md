@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRE: 3D Visual Geometry Reconstruction Meets Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/](https://papernotes.org/CVPR2026/3d_reconstruction/more_3d_visual_geometry_reconstruction_meets_mixture-of-experts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_MoRE_3D_Visual_Geometry_Reconstruction_Meets_Mixture-of-Experts_CVPR_2026_paper.html)  
 **代码**: 项目页 https://g-1nonly.github.io/MoRE_Website/ （代码待确认）  

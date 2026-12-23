@@ -14,8 +14,12 @@ tags:
   - "Mutual Information"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Entropy Search over Descent Sequences for Bayesian Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/](https://papernotes.org/ICLR2026/optimization/local_entropy_search_over_descent_sequences_for_bayesian_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPxmLZmFa7](https://openreview.net/forum?id=cPxmLZmFa7)  
 **代码**: [https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search](https://github.com/Data-Science-in-Mechanical-Engineering/local-entropy-search)  

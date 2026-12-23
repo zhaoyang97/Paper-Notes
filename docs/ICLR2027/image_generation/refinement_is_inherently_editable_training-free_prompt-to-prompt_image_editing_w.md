@@ -13,8 +13,12 @@ tags:
   - "掩码稳定化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/](https://papernotes.org/ICLR2027/image_generation/refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.20633](https://arxiv.org/abs/2609.20633)  
 **代码**: [https://github.com/mura1n/RefineEdit](https://github.com/mura1n/RefineEdit)  

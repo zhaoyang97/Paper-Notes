@@ -13,8 +13,12 @@ tags:
   - "能量守恒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hamiltonian Neural PDE Solvers through Functional Approximation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/](https://papernotes.org/NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13275](https://arxiv.org/abs/2505.13275)  
 **代码**: [GitHub](https://github.com/anthonyzhou-1/hamiltonian_pdes)  

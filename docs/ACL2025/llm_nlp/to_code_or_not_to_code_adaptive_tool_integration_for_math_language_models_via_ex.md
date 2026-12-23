@@ -14,8 +14,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Code or not to Code? Adaptive Tool Integration for Math Language Models via Expectation-Maximization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/](https://papernotes.org/ACL2025/llm_nlp/to_code_or_not_to_code_adaptive_tool_integration_for_math_language_models_via_ex/)  
 **会议**: ACL2025  
 **arXiv**: [2502.00691](https://arxiv.org/abs/2502.00691)  
 **代码**: [HaozheH3/AutoCode](https://github.com/HaozheH3/AutoCode)  

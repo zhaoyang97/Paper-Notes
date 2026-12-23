@@ -12,8 +12,12 @@ tags:
   - "推理基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMixer: Checkpoint Artifacts as Automatic Data Mixers
 
+**网页版**: [https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/](https://papernotes.org/ACL2025/others/automixer_checkpoint_artifacts_as_automatic_data_mixers/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21910](https://arxiv.org/abs/2506.21910)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Dictionary Decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DictPFL: Efficient and Private Federated Learning on Encrypted Gradients
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/](https://papernotes.org/NeurIPS2025/llm_safety/dictpfl_efficient_and_private_federated_learning_on_encrypted_gradients/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21086](https://arxiv.org/abs/2510.21086)  
 **代码**: [UCF-ML-Research/DictPFL](https://github.com/UCF-ML-Research/DictPFL)  

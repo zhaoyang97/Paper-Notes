@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Generic Event Boundary Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/](https://papernotes.org/ICCV2025/segmentation/online_generic_event_boundary_detection/)  
 **会议**: ICCV2025  
 **arXiv**: [2510.06855](https://arxiv.org/abs/2510.06855)  
 **代码**: 待确认  

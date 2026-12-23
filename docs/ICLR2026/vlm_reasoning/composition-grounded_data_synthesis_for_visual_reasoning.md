@@ -15,8 +15,12 @@ tags:
   - "过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition-Grounded Data Synthesis for Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/composition-grounded_data_synthesis_for_visual_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FnF3UjiN11](https://openreview.net/forum?id=FnF3UjiN11)  
 **代码**: [https://cogsynthesis.github.io](https://cogsynthesis.github.io)  

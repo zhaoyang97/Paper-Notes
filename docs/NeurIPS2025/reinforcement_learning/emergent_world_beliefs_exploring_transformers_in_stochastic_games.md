@@ -15,8 +15,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent World Beliefs: Exploring Transformers in Stochastic Games
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/](https://papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.23722](https://arxiv.org/abs/2512.23722)  
 **代码**: [GitHub](https://anonymous.4open.science/r/poker-interp-4653/)  

@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIHA: Autonomous Fine-grained Hallucination Evaluation in Vision-Language Models with Davidson Scene Graphs
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/](https://papernotes.org/ACL2025/hallucination/fiha_autonomous_hallucination_evaluation_in_vision-language_models_with_davidson/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.13612](https://arxiv.org/abs/2409.13612)  
 **代码**: [https://github.com/confidentzzzs/FIHA](https://github.com/confidentzzzs/FIHA)  

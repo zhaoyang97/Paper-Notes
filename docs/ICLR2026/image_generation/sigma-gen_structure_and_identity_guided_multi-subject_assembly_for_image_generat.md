@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA-GEN: Structure and Identity Guided Multi-Subject Assembly for Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/](https://papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x2DWTywZ1i](https://openreview.net/forum?id=x2DWTywZ1i)  
 **代码**: https://oindrilasaha.github.io/SIGMA-Gen/ (有)  

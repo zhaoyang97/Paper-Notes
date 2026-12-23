@@ -13,8 +13,12 @@ tags:
   - "结构幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # <SOG$_k$>: One LLM Token for Explicit Graph Structural Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/](https://papernotes.org/ICLR2026/graph_learning/sog_k_one_llm_token_for_explicit_graph_structural_understanding/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eXidGkRUFt](https://openreview.net/forum?id=eXidGkRUFt)  
 **代码**: https://github.com/Jingyao-Wu/SOG  

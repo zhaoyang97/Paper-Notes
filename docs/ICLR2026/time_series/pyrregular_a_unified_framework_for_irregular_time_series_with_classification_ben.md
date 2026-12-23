@@ -13,8 +13,12 @@ tags:
   - "数据互操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # pyrregular: A Unified Framework for Irregular Time Series, with Classification Benchmarks
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/](https://papernotes.org/ICLR2026/time_series/pyrregular_a_unified_framework_for_irregular_time_series_with_classification_ben/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qetBM8nLkf](https://openreview.net/forum?id=qetBM8nLkf)  
 **代码**: https://github.com/fspinna/pyrregular  

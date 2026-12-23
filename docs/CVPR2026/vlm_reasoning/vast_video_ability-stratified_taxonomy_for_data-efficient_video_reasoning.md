@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAST: Video Ability-Stratified Taxonomy for Data-Efficient Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/vast_video_ability-stratified_taxonomy_for_data-efficient_video_reasoning/)  
 **会议**: CVPR 2026  
 **代码**: [zhongan-wang.github.io/VAST](https://zhongan-wang.github.io/VAST)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VAST_Video_Ability-Stratified_Taxonomy_for_Data-Efficient_Video_Reasoning_CVPR_2026_paper.html)  

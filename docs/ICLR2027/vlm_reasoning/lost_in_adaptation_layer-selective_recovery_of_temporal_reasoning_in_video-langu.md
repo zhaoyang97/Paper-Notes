@@ -13,8 +13,12 @@ tags:
   - "CMA-ES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/](https://papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.11399](https://arxiv.org/abs/2604.11399)  
 **OpenReview**: [https://openreview.net/forum?id=xjhDSxr3GE](https://openreview.net/forum?id=xjhDSxr3GE)  

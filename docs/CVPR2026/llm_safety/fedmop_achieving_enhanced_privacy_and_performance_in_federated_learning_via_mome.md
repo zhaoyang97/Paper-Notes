@@ -13,8 +13,12 @@ tags:
   - "隐私-性能权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/](https://papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/zyl123456aB/FedMOP  

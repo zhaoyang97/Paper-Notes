@@ -13,8 +13,12 @@ tags:
   - "重建评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Based Neural Inverse Rendering for Reflectance-Aware Non-Line-of-Sight Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/](https://papernotes.org/AAAI2027/3d_reconstruction/physically_based_neural_inverse_rendering_for_reflectance-aware_non-line-of-sigh/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2612.03146](https://arxiv.org/abs/2612.03146)  
 **领域**: 重建与渲染  

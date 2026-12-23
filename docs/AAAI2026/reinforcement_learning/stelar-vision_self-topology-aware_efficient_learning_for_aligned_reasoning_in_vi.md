@@ -12,8 +12,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STELAR-Vision: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/](https://papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08688](https://arxiv.org/abs/2508.08688)  
 **代码**: [stellar-neuron.github.io/stelar-vision](https://stellar-neuron.github.io/stelar-vision/)  

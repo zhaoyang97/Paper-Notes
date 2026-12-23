@@ -13,8 +13,12 @@ tags:
   - "超球面几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAY: Conditional Visual Similarity Modulation in Vision-Language Embedding Space
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/](https://papernotes.org/CVPR2026/time_series/clay_conditional_visual_similarity/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.11539](https://arxiv.org/abs/2604.11539)  
 **代码**: 无  

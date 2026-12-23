@@ -12,8 +12,12 @@ tags:
   - "Token Mixer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convolutional Neural Networks Driven by Content Similarity
 
+**网页版**: [https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/](https://papernotes.org/CVPR2026/others/convolutional_neural_networks_driven_by_content_similarity/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_Convolutional_Neural_Networks_Driven_by_Content_Similarity_CVPR_2026_paper.html)  
 **代码**: https://github.com/essenceoftheworld/ego  

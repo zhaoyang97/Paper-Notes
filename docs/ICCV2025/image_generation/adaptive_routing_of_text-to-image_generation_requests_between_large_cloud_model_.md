@@ -13,8 +13,12 @@ tags:
   - "多指标质量评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Routing of Text-to-Image Generation Requests Between Large Cloud Models and Small Edge Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/](https://papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 图像生成  

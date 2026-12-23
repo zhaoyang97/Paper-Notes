@@ -13,8 +13,12 @@ tags:
   - "胸部X光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Contrastive Learning with Multi-view Longitudinal Data for Chest X-ray Report Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/](https://papernotes.org/CVPR2025/medical_imaging/enhanced_contrastive_learning_with_multi-view_longitudinal_data_for_chest_x-ray_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20056](https://arxiv.org/abs/2502.20056)  
 **代码**: [https://github.com/mk-runner/MLRG](https://github.com/mk-runner/MLRG)  

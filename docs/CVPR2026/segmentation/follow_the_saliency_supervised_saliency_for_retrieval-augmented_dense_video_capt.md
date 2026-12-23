@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow the Saliency: Supervised Saliency for Retrieval-augmented Dense Video Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/](https://papernotes.org/CVPR2026/segmentation/follow_the_saliency_supervised_saliency_for_retrieval-augmented_dense_video_capt/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11460](https://arxiv.org/abs/2603.11460)  
 **代码**: [GitHub](https://github.com/ermitaju1/STaRC)  

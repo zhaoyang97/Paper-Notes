@@ -14,8 +14,12 @@ tags:
   - "symmetry rejection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP-SfM: Monocular Surface Priors for Robust Structure-from-Motion
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/](https://papernotes.org/CVPR2025/localization_slam/mp-sfm_monocular_surface_priors_for_robust_structure-from-motion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.20040](https://arxiv.org/abs/2504.20040)  
 **代码**: [github.com/cvg/mpsfm](https://github.com/cvg/mpsfm)  

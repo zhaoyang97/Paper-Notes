@@ -13,8 +13,12 @@ tags:
   - "DDPG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRAIN-Lite: Federated Reinforcement Algorithms for Improving Idealised Numerical Weather and Climate Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/](https://papernotes.org/NeurIPS2025/reinforcement_learning/fedrain-lite_federated_reinforcement_algorithms_for_improving_idealised_numerica/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.14315](https://arxiv.org/abs/2508.14315)  
 **代码**: [GitHub](https://github.com/p3jitnath/climate-rl-fedrl)  

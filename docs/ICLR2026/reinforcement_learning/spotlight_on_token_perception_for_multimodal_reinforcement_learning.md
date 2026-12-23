@@ -13,8 +13,12 @@ tags:
   - "策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spotlight on Token Perception for Multimodal Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/spotlight_on_token_perception_for_multimodal_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09285](https://arxiv.org/abs/2510.09285)  
 **代码**: [https://github.com/huaixuheqing/VPPO-RL](https://github.com/huaixuheqing/VPPO-RL)  

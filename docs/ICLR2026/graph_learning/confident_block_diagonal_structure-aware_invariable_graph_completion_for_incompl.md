@@ -13,8 +13,12 @@ tags:
   - "张量低秩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident Block Diagonal Structure-Aware Invariable Graph Completion for Incomplete Multi-view Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/](https://papernotes.org/ICLR2026/graph_learning/confident_block_diagonal_structure-aware_invariable_graph_completion_for_incompl/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YS8zgtES48](https://openreview.net/forum?id=YS8zgtES48)  
 **代码**: 待确认  

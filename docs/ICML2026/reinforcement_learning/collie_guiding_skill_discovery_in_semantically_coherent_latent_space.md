@@ -13,8 +13,12 @@ tags:
   - "人在回路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLLIE: Guiding Skill Discovery in Semantically Coherent Latent Space
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/](https://papernotes.org/ICML2026/reinforcement_learning/collie_guiding_skill_discovery_in_semantically_coherent_latent_space/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00950](https://arxiv.org/abs/2606.00950)  
 **代码**: https://github.com/iiiiii11/COLLIE  

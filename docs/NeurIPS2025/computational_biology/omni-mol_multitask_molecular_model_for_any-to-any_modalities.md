@@ -13,8 +13,12 @@ tags:
   - "统一指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Mol: Multitask Molecular Model for Any-to-Any Modalities
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/](https://papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2502.01074](https://arxiv.org/abs/2502.01074)  
 **作者**: Chengxin Hu, Hao Li, Yihe Yuan, Zezheng Song, Chenyang Zhao, Haixin Wang (NUS, UMD, UCLA)

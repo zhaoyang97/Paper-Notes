@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FADE: Frequency-Aware Diffusion Model Factorization for Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/](https://papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.05934](https://arxiv.org/abs/2506.05934)  
 **代码**: [https://github.com/EternalEvan/FADE](https://github.com/EternalEvan/FADE)  

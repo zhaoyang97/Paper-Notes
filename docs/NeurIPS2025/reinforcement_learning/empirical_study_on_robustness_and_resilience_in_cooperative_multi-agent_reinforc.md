@@ -13,8 +13,12 @@ tags:
   - "cooperative MARL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empirical Study on Robustness and Resilience in Cooperative Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/](https://papernotes.org/NeurIPS2025/reinforcement_learning/empirical_study_on_robustness_and_resilience_in_cooperative_multi-agent_reinforc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11824](https://arxiv.org/abs/2510.11824)  
 **代码**: [github.com/BUAA-TrustworthyMARL/adv_marl_benchmark](https://github.com/BUAA-TrustworthyMARL/adv_marl_benchmark)  

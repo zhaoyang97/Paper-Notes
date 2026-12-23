@@ -13,8 +13,12 @@ tags:
   - "Token 预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/](https://papernotes.org/ICLR2027/learning_theory/quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.35715](https://arxiv.org/abs/2610.35715)  
 **OpenReview**: [https://openreview.net/forum?id=qtothsftO6](https://openreview.net/forum?id=qtothsftO6)  

@@ -13,8 +13,12 @@ tags:
   - "synthetic data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenLight: Precise Lighting Control in Images using Attribute Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/](https://papernotes.org/CVPR2026/image_generation/tokenlight_precise_lighting_control_in_images_using_attribute_tokens/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15310](https://arxiv.org/abs/2604.15310)  
 **代码**: [vrroom.github.io/tokenlight/](https://vrroom.github.io/tokenlight/)  

@@ -13,8 +13,12 @@ tags:
   - "计算非对称采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-SR: Pseudo-Single-Step Video Super-Resolution via Speculative Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/](https://papernotes.org/CVPR2026/vlm_efficiency/ps-sr_pseudo-single-step_video_super-resolution_via_speculative_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_PS-SR_Pseudo-Single-Step_Video_Super-Resolution_via_Speculative_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://waq2001.github.io/PS-SR-page/）  

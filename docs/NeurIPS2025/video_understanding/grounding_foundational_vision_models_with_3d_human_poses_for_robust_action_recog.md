@@ -14,8 +14,12 @@ tags:
   - "CoMotion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding Foundational Vision Models with 3D Human Poses for Robust Action Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/](https://papernotes.org/NeurIPS2025/video_understanding/grounding_foundational_vision_models_with_3d_human_poses_for_robust_action_recog/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.05622](https://arxiv.org/abs/2511.05622)  
 **代码**: [nbabey20/groundactrec](https://github.com/nbabey20/groundactrec)  

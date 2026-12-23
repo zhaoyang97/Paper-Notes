@@ -12,8 +12,12 @@ tags:
   - "毫米波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radio Frequency Ray Tracing with Neural Object Representation for Enhanced RF Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/](https://papernotes.org/CVPR2025/others/radio_frequency_ray_tracing_with_neural_object_representation_for_enhanced_rf_mo/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18635](https://arxiv.org/abs/2411.18635)  
 **代码**: 无  

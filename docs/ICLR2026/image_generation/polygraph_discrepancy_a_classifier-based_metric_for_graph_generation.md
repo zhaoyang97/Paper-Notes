@@ -13,8 +13,12 @@ tags:
   - "TabPFN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyGraph Discrepancy: a classifier-based metric for graph generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/](https://papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06122](https://arxiv.org/abs/2510.06122)  
 **代码**: PolyGraph 开源库（文中提及，将公开发布）  

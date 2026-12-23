@@ -13,8 +13,12 @@ tags:
   - "低秩适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLoRA: Task-aware Low Rank Adaptation of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/](https://papernotes.org/ACL2026/model_compression/tlora_task-aware_low_rank_adaptation_of_large_language_models/)  
 **会议**: ACL2026  
 **arXiv**: [2604.18124](https://arxiv.org/abs/2604.18124)  
 **代码**: https://github.com/Rambo-Yi/TLora/tree/main  

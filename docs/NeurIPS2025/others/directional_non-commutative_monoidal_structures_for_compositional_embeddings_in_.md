@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional Non-Commutative Monoidal Structures for Compositional Embeddings in Machine Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/](https://papernotes.org/NeurIPS2025/others/directional_non-commutative_monoidal_structures_for_compositional_embeddings_in_/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2505.15507](https://arxiv.org/abs/2505.15507)  
 **代码**: 无（纯理论工作）  

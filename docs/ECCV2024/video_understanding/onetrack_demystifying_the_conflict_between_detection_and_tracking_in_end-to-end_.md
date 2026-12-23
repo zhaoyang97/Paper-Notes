@@ -13,8 +13,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneTrack: Demystifying the Conflict Between Detection and Tracking in End-to-End 3D Trackers
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 3D目标跟踪  

@@ -13,8 +13,12 @@ tags:
   - "Collaborative Optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Paradigm Collaborative Adversarial Attack Against Multi-Modal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/](https://papernotes.org/CVPR2026/llm_safety/multi-paradigm_collaborative_adversarial_attack_against_multi-modal_large_langua/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04846](https://arxiv.org/abs/2603.04846)  
 **代码**: [LiYuanBoJNU/MPCAttack](https://github.com/LiYuanBoJNU/MPCAttack)  

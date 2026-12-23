@@ -12,8 +12,12 @@ tags:
   - "ImageNet-C"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private and Stable Test-Time Adaptation with Differential Privacy
 
+**网页版**: [https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/](https://papernotes.org/ICML2026/others/private_and_stable_test-time_adaptation_with_differential_privacy/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01908](https://arxiv.org/abs/2606.01908)  
 **代码**: 暂无  

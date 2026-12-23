@@ -13,8 +13,12 @@ tags:
   - "logistic 回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ascent Fails to Forget
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/](https://papernotes.org/NeurIPS2025/object_detection/ascent_fails_to_forget/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26427](https://arxiv.org/abs/2509.26427)  
 **代码**: 无  

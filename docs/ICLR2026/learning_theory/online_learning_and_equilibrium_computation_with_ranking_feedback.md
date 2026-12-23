@@ -14,8 +14,12 @@ tags:
   - "Plackett-Luce 模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Learning and Equilibrium Computation with Ranking Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/](https://papernotes.org/ICLR2026/learning_theory/online_learning_and_equilibrium_computation_with_ranking_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lg6H2oJPky](https://openreview.net/forum?id=lg6H2oJPky)  
 **代码**: 待确认  

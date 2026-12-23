@@ -13,8 +13,12 @@ tags:
   - "计算高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/](https://papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_VibeToken_Scaling_1D_Image_Tokenizers_and_Autoregressive_Models_for_Dynamic_CVPR_2026_paper.html)  
 **代码**: https://github.com/SonyResearch/VibeToken  

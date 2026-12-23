@@ -13,8 +13,12 @@ tags:
   - "表格深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature-aware Modulation for Learning from Temporal Tabular Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/](https://papernotes.org/NeurIPS2025/physics/feature-aware_modulation_for_learning_from_temporal_tabular_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03678](https://arxiv.org/abs/2512.03678)  
 **代码**: [https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation](https://github.com/LAMDA-Tabular/Tabular-Temporal-Modulation)  

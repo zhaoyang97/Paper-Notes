@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Adversarial Transferability with Local Perturbation Augmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/](https://papernotes.org/CVPR2026/llm_safety/improving_adversarial_transferability_with_local_perturbation_augmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Improving_Adversarial_Transferability_with_Local_Perturbation_Augmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  

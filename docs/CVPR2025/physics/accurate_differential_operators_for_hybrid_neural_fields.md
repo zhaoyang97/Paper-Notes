@@ -13,8 +13,12 @@ tags:
   - "SDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accurate Differential Operators for Hybrid Neural Fields
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/](https://papernotes.org/CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields/)  
 **会议**: CVPR 2025  
 **arXiv**: [2312.05984](https://arxiv.org/abs/2312.05984)  
 **代码**: [https://justachetan.github.io/hnf-derivatives/](https://justachetan.github.io/hnf-derivatives/)  

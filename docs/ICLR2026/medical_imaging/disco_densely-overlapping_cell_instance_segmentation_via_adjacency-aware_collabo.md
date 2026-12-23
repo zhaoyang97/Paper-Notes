@@ -13,8 +13,12 @@ tags:
   - "病理图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Densely-overlapping Cell Instance Segmentation via Adjacency-aware Collaborative Coloring
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/](https://papernotes.org/ICLR2026/medical_imaging/disco_densely-overlapping_cell_instance_segmentation_via_adjacency-aware_collabo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05420](https://arxiv.org/abs/2602.05420)  
 **代码**: [https://github.com/SR0920/Disco](https://github.com/SR0920/Disco)  

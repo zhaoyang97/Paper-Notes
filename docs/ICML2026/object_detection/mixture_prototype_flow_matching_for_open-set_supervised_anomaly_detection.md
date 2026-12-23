@@ -13,8 +13,12 @@ tags:
   - "OSAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture Prototype Flow Matching for Open-Set Supervised Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/](https://papernotes.org/ICML2026/object_detection/mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02438](https://arxiv.org/abs/2605.02438)  
 **代码**: https://github.com/fuyunwang/MPFM-OSAD  

@@ -14,8 +14,12 @@ tags:
   - "轨迹平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow of Reasoning: Training LLMs for Divergent Reasoning with Minimal Examples
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/](https://papernotes.org/ICML2025/robotics/flow_of_reasoning_training_llms_for_divergent_reasoning_with_minimal_examples/)  
 **会议**: ICML2025  
 **arXiv**: [2406.05673](https://arxiv.org/abs/2406.05673)  
 **代码**: [Yu-Fangxu/FoR](https://github.com/Yu-Fangxu/FoR)  

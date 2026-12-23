@@ -14,8 +14,12 @@ tags:
   - "demonstration misalignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APC-RL: Exceeding Data-Driven Behavior Priors with Adaptive Policy Composition
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/](https://papernotes.org/ICLR2026/reinforcement_learning/apc-rl_exceeding_data-driven_behavior_priors_with_adaptive_policy_composition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gcnhcCQCv8](https://openreview.net/forum?id=gcnhcCQCv8)  
 **代码**: 待确认  

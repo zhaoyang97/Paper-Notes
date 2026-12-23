@@ -13,8 +13,12 @@ tags:
   - "稀疏3D卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\alpha$Matte4K & $\mu$Matting: Dataset and Model for Ultra-Micro Precision Alpha Video Matting
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/](https://papernotes.org/CVPR2026/video_understanding/alphamatte4k_mumatting_dataset_and_model_for_ultra-micro_precision_alpha_video_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_alphaMatte4K__muMatting_Dataset_and_Model_for_Ultra-Micro_Precision_Alpha_CVPR_2026_paper.html)  
 **代码**: https://github.com/kadatec/mu-Matting  

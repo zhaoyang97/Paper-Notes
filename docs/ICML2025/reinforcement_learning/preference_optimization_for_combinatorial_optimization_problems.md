@@ -13,8 +13,12 @@ tags:
   - "局部搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Optimization for Combinatorial Optimization Problems
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/](https://papernotes.org/ICML2025/reinforcement_learning/preference_optimization_for_combinatorial_optimization_problems/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.08735](https://arxiv.org/abs/2505.08735)  
 **代码**: 无  

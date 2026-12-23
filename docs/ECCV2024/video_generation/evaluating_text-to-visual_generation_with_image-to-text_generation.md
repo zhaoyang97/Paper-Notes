@@ -13,8 +13,12 @@ tags:
   - "GenAI-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Text-to-Visual Generation with Image-to-Text Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/](https://papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.01291](https://arxiv.org/abs/2404.01291)  
 **代码**: 有 (开源数据、模型和代码)  

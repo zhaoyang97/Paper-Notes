@@ -12,8 +12,12 @@ tags:
   - "有向图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/online_sparsification_of_bipartite-like_clusters_in_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Sparsification of Bipartite-Like Clusters in Graphs
 
+**网页版**: [https://papernotes.org/ICML2025/others/online_sparsification_of_bipartite-like_clusters_in_graphs/](https://papernotes.org/ICML2025/others/online_sparsification_of_bipartite-like_clusters_in_graphs/)  
 **会议**: ICML 2025  
 **arXiv**: [2508.05437](https://arxiv.org/abs/2508.05437)  
 **代码**: [GitHub](https://github.com/suranjande4/Online-Sparsification-of-Bipartite-Like-Clusters-in-Graphs)  

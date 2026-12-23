@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/](https://papernotes.org/ICLR2027/vlm_efficiency/visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07987](https://arxiv.org/abs/2610.07987)  
 **OpenReview**: [https://openreview.net/forum?id=fWZhqCfsio](https://openreview.net/forum?id=fWZhqCfsio)  

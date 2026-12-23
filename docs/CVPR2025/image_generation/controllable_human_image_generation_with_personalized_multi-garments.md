@@ -13,8 +13,12 @@ tags:
   - "虚拟试穿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BootComp: Controllable Human Image Generation with Personalized Multi-Garments
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/](https://papernotes.org/CVPR2025/image_generation/controllable_human_image_generation_with_personalized_multi-garments/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16801](https://arxiv.org/abs/2411.16801)  
 **代码**: [https://omnious.github.io/BootComp](https://omnious.github.io/BootComp)  

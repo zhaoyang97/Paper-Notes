@@ -13,8 +13,12 @@ tags:
   - "时序基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSAQA: Time Series Analysis Question And Answering Benchmark
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/](https://papernotes.org/ACL2026/time_series/tsaqa_time_series_analysis_question_and_answering_benchmark/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.23204](https://arxiv.org/abs/2601.23204)  
 **代码**: https://huggingface.co/datasets/TSAQA/TSAQA-Benchmark （数据集）  

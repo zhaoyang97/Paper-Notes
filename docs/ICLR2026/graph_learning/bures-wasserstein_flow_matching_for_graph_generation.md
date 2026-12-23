@@ -13,8 +13,12 @@ tags:
   - "马尔可夫随机场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bures-Wasserstein Flow Matching for Graph Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/](https://papernotes.org/ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5Bl5qf3fON](https://openreview.net/forum?id=5Bl5qf3fON)  
 **代码**: 待确认  

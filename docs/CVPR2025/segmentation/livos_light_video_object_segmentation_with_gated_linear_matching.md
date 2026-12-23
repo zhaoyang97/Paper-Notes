@@ -13,8 +13,12 @@ tags:
   - "4096p inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiVOS: Light Video Object Segmentation with Gated Linear Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/](https://papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.02818](https://arxiv.org/abs/2411.02818)  
 **代码**: [uncbiag/LiVOS](https://github.com/uncbiag/LiVOS)  

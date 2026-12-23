@@ -14,8 +14,12 @@ tags:
   - "错误分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ref-Long: Benchmarking the Long-Context Referencing Capability of Long-Context Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/](https://papernotes.org/ACL2025/llm_efficiency/ref-long_benchmarking_the_long-context_referencing_capability_of_long-context_la/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.09506](https://arxiv.org/abs/2507.09506)  
 **代码**: [github.com/wujunjie1998/Ref-Long](https://github.com/wujunjie1998/Ref-Long)  

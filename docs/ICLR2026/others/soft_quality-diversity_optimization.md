@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Quality-Diversity Optimization
+
+**网页版**: [https://papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/](https://papernotes.org/ICLR2026/others/soft_quality-diversity_optimization/)  
 
 ## 元信息
 - **会议**: ICLR 2026

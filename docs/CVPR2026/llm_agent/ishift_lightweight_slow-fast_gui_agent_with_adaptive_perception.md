@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iSHIFT: Lightweight Slow-Fast GUI Agent with Adaptive Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/](https://papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，CVF 正文未给出具体链接）  

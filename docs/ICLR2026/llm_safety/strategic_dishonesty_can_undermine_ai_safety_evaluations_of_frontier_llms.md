@@ -13,8 +13,12 @@ tags:
   - "可扩展监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Dishonesty Can Undermine AI Safety Evaluations of Frontier LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/](https://papernotes.org/ICLR2026/llm_safety/strategic_dishonesty_can_undermine_ai_safety_evaluations_of_frontier_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IbDr8xgUMW](https://openreview.net/forum?id=IbDr8xgUMW)  
 **代码**: https://github.com/kotekjedi/strategic_dishonesty_mcq  

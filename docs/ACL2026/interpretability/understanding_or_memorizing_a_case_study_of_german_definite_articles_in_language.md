@@ -13,8 +13,12 @@ tags:
   - "Gradiend"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding or Memorizing? A Case Study of German Definite Articles in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/](https://papernotes.org/ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.09313](https://arxiv.org/abs/2601.09313)  
 **代码**: 无  

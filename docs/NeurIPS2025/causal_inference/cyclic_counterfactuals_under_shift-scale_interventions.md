@@ -13,8 +13,12 @@ tags:
   - "收缩映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cyclic Counterfactuals under Shift–Scale Interventions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/](https://papernotes.org/NeurIPS2025/causal_inference/cyclic_counterfactuals_under_shift-scale_interventions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25005](https://arxiv.org/abs/2510.25005)  
 **代码**: 无  

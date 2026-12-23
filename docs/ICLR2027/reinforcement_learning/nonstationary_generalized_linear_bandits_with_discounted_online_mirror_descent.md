@@ -13,8 +13,12 @@ tags:
   - "常数时间更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/](https://papernotes.org/ICLR2027/reinforcement_learning/nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.25590](https://arxiv.org/abs/2605.25590)  
 **OpenReview**: [https://openreview.net/forum?id=qw8TdVXsvc](https://openreview.net/forum?id=qw8TdVXsvc)  

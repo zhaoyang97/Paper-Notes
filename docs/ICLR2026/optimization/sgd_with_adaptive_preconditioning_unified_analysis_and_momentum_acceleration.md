@@ -13,8 +13,12 @@ tags:
   - "统一收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGD with Adaptive Preconditioning: Unified Analysis and Momentum Acceleration
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/](https://papernotes.org/ICLR2026/optimization/sgd_with_adaptive_preconditioning_unified_analysis_and_momentum_acceleration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XhXMzPJJ7J](https://openreview.net/forum?id=XhXMzPJJ7J)  
 **领域**: 优化理论 / 自适应梯度方法  

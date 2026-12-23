@@ -14,8 +14,12 @@ tags:
   - "可微剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Size
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/](https://papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00693](https://arxiv.org/abs/2602.00693)  
 **代码**: 无  

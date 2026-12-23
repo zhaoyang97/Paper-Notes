@@ -13,8 +13,12 @@ tags:
   - "人物交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLAVIDAL: A Large Language Vision Model for Daily Activities of Living
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/](https://papernotes.org/CVPR2025/video_understanding/llavidal_a_large_language_vision_model_for_daily_activities_of_living/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.09390](https://arxiv.org/abs/2406.09390)  
 **代码**: [https://adl-x.github.io/](https://adl-x.github.io/)  

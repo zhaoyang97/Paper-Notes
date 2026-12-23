@@ -13,8 +13,12 @@ tags:
   - "REINFORCE++"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMAS: Co-Evolving Multi-Agent Systems via Interaction Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/](https://papernotes.org/ICLR2026/llm_agent/comas_co-evolving_multi-agent_systems_via_interaction_rewards/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ihwAzktmWc](https://openreview.net/forum?id=ihwAzktmWc)  
 **代码**: https://github.com/xxyQwQ/CoMAS  

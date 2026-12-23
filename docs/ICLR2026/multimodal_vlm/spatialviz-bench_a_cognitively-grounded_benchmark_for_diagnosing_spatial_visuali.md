@@ -13,8 +13,12 @@ tags:
   - "错误诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialViz-Bench：一个认知科学驱动、用于诊断 MLLM 空间可视化能力的基准
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/](https://papernotes.org/ICLR2026/multimodal_vlm/spatialviz-bench_a_cognitively-grounded_benchmark_for_diagnosing_spatial_visuali/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OqZ7bm28Xx](https://openreview.net/forum?id=OqZ7bm28Xx)  
 **代码**: https://github.com/wangst0181/SpatialViz-Bench  

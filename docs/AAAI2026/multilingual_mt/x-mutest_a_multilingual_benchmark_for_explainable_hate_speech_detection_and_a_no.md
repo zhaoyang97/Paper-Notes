@@ -13,8 +13,12 @@ tags:
   - "人工标注理据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/](https://papernotes.org/AAAI2026/multilingual_mt/x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.03194](https://arxiv.org/abs/2601.03194)  
 **代码**: [https://github.com/ziarehman30/X-MuTeST](https://github.com/ziarehman30/X-MuTeST)  

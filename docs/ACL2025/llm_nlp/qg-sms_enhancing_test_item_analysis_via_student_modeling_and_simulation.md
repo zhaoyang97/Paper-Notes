@@ -13,8 +13,12 @@ tags:
   - "题目难度与区分度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QG-SMS: Enhancing Test Item Analysis via Student Modeling and Simulation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/](https://papernotes.org/ACL2025/llm_nlp/qg-sms_enhancing_test_item_analysis_via_student_modeling_and_simulation/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.05888](https://arxiv.org/abs/2503.05888)  
 **代码**: [有](https://github.com/bnguyen5/qg-sms)  

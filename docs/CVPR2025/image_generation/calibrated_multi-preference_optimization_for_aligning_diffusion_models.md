@@ -13,8 +13,12 @@ tags:
   - "win-rate校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated Multi-Preference Optimization for Aligning Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/calibrated_multi-preference_optimization_for_aligning_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.02588](https://arxiv.org/abs/2502.02588)  
 **代码**: [https://kyungmnlee.github.io/capo.github.io/](https://kyungmnlee.github.io/capo.github.io/)  

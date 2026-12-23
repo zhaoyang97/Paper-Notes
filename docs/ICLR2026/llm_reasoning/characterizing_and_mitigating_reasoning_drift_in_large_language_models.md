@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing and Mitigating Reasoning Drift in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/characterizing_and_mitigating_reasoning_drift_in_large_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OphrMOQCCY](https://openreview.net/forum?id=OphrMOQCCY)  
 **代码**: 待确认  

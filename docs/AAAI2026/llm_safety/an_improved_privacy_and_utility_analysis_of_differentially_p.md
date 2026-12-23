@@ -13,8 +13,12 @@ tags:
   - "隐私效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Improved Privacy and Utility Analysis of Differentially Private SGD with Bounded Domain and Smooth Losses
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/](https://papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.17772v4](https://arxiv.org/abs/2502.17772v4)  
 **代码**: [https://github.com/HauLiang/DPSGD-DC](https://github.com/HauLiang/DPSGD-DC)  

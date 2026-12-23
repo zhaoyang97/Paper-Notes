@@ -13,8 +13,12 @@ tags:
   - "注意力控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoDirector: Precise Video Editing via Text-to-Video Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/](https://papernotes.org/CVPR2025/video_generation/videodirector_precise_video_editing_via_text-to-video_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17592](https://arxiv.org/abs/2411.17592)  
 **代码**: [https://VideoDirector.com](https://VideoDirector.com)  

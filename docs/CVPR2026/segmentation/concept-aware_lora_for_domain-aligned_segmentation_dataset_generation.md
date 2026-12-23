@@ -13,8 +13,12 @@ tags:
   - "城市场景分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware LoRA for Domain-Aligned Segmentation Dataset Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/](https://papernotes.org/CVPR2026/segmentation/concept-aware_lora_for_domain-aligned_segmentation_dataset_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Concept-Aware_LoRA_for_Domain-Aligned_Segmentation_Dataset_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

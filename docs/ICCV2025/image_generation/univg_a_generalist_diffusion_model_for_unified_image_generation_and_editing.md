@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVG: A Generalist Diffusion Model for Unified Image Generation and Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/](https://papernotes.org/ICCV2025/image_generation/univg_a_generalist_diffusion_model_for_unified_image_generation_and_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12652](https://arxiv.org/abs/2503.12652)  
 **代码**: 无  

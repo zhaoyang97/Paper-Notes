@@ -13,8 +13,12 @@ tags:
   - "视觉接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepEyes: Incentivizing "Thinking with Images" via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/](https://papernotes.org/ICLR2026/vlm_reasoning/deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUyMXkI958](https://openreview.net/forum?id=xUyMXkI958)  
 **代码**: https://github.com/Visual-Agent/DeepEyes  

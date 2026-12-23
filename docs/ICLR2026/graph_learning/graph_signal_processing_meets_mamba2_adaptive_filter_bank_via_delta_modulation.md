@@ -14,8 +14,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Signal Processing Meets Mamba2: Adaptive Filter Bank via Delta Modulation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/](https://papernotes.org/ICLR2026/graph_learning/graph_signal_processing_meets_mamba2_adaptive_filter_bank_via_delta_modulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w0XhHcXfKv](https://openreview.net/forum?id=w0XhHcXfKv)  
 **代码**: 待确认  

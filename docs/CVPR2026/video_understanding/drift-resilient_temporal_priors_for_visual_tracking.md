@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drift-Resilient Temporal Priors for Visual Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/drift-resilient_temporal_priors_for_visual_tracking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02654](https://arxiv.org/abs/2604.02654)  
 **代码**: [GitHub](https://github.com/NorahGreen/DTPTrack)  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQ-LLaVA: Self-Questioning for Large Vision-Language Assistant
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11299](https://arxiv.org/abs/2403.11299)  
 **代码**: [https://github.com/heliossun/SQ-LLaVA](https://github.com/heliossun/SQ-LLaVA)  

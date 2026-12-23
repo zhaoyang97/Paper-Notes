@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Rise of Parameter Specialization for Knowledge Storage in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/](https://papernotes.org/NeurIPS2025/llm_nlp/the_rise_of_parameter_specialization_for_knowledge_storage_in_large_language_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17260](https://arxiv.org/abs/2505.17260)  
 **代码**: 未公开  

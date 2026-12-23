@@ -13,8 +13,12 @@ tags:
   - "actor-critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Intractable Multimodal Policies with Reparameterization and Diversity Regularization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_intractable_multimodal_policies_with_reparameterization_and_diversity_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01374](https://arxiv.org/abs/2511.01374)  
 **代码**: [GitHub](https://github.com/PneuC/DrAC)  

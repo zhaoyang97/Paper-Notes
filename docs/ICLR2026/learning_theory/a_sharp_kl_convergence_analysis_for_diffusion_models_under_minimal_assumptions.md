@@ -14,8 +14,12 @@ tags:
   - "离散化误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Sharp KL Convergence Analysis for Diffusion Models under Minimal Assumptions
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/](https://papernotes.org/ICLR2026/learning_theory/a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c8Ft3246KD](https://openreview.net/forum?id=c8Ft3246KD)  
 **代码**: 无  

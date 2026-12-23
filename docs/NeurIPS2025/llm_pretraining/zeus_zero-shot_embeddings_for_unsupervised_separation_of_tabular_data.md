@@ -13,8 +13,12 @@ tags:
   - "Prior-data Fitted Networks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/zeus_zero-shot_embeddings_for_unsupervised_separation_of_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZEUS: Zero-shot Embeddings for Unsupervised Separation of Tabular Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/zeus_zero-shot_embeddings_for_unsupervised_separation_of_tabular_data/](https://papernotes.org/NeurIPS2025/llm_pretraining/zeus_zero-shot_embeddings_for_unsupervised_separation_of_tabular_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10704](https://arxiv.org/abs/2505.10704)  
 **代码**: [GitHub](https://github.com/gmum/zeus)  

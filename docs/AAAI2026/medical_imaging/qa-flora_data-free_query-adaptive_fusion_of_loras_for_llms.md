@@ -13,8 +13,12 @@ tags:
   - "多领域适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # qa-FLoRA: Data-free Query-Adaptive Fusion of LoRAs for LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/](https://papernotes.org/AAAI2026/medical_imaging/qa-flora_data-free_query-adaptive_fusion_of_loras_for_llms/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11366](https://arxiv.org/abs/2512.11366)  
 **代码**: 无  

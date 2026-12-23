@@ -13,8 +13,12 @@ tags:
   - "MLLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/](https://papernotes.org/ICML2025/multimodal_vlm/sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/)  
 **会议**: ICML2025 Oral Spotlight  
 **arXiv**: [2406.19593](https://arxiv.org/abs/2406.19593)  
 **代码**: [GitHub](https://github.com/UKPLab/SK-VQA) / [HuggingFace](https://huggingface.co/datasets/skvqa/SK-VQA)  

@@ -13,8 +13,12 @@ tags:
   - "生成式 embedding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMIR: A Benchmark Dataset for Reasoning-Intensive Multimodal Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/](https://papernotes.org/CVPR2026/vlm_reasoning/rmir_a_benchmark_dataset_for_reasoning-intensive_multimodal_image_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_RMIR_A_Benchmark_Dataset_for_Reasoning-Intensive_Multimodal_Image_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/amazon-science/rmir  

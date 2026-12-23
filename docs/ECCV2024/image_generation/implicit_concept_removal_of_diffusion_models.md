@@ -13,8 +13,12 @@ tags:
   - "负提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Concept Removal of Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.05873](https://arxiv.org/abs/2310.05873)  
 **代码**: [https://kaichen1998.github.io/projects/geom-erasing/](https://kaichen1998.github.io/projects/geom-erasing/)  

@@ -13,8 +13,12 @@ tags:
   - "time-travel sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NatADiff: Adversarial Boundary Guidance for Natural Adversarial Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/](https://papernotes.org/ICLR2026/llm_safety/natadiff_adversarial_boundary_guidance_for_natural_adversarial_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uWvLZqxjmx](https://openreview.net/forum?id=uWvLZqxjmx)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "FID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neon: Negative Extrapolation From Self-Training Improves Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/](https://papernotes.org/ICLR2026/image_generation/neon_negative_extrapolation_image_generation/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.03597](https://arxiv.org/abs/2510.03597)  
 **代码**: [github.com/VITA-Group/Neon](https://github.com/VITA-Group/Neon)  

@@ -13,8 +13,12 @@ tags:
   - "视觉条件偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADAPT: Attention Dynamics Alignment with Preference Tuning for Faithful MLLMs
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/](https://papernotes.org/ECCV2026/multimodal_vlm/adapt_attention_dynamics_alignment_with_preference_tuning_for_faithful_mllms/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31054](https://arxiv.org/abs/2606.31054)  
 **代码**: [https://github.com/yao-ustc/ADAPT](https://github.com/yao-ustc/ADAPT) (有)  

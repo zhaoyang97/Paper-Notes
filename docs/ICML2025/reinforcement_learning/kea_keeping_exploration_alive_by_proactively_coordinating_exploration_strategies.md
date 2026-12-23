@@ -14,8 +14,12 @@ tags:
   - "NovelD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KEA: Keeping Exploration Alive by Proactively Coordinating Exploration Strategies
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/](https://papernotes.org/ICML2025/reinforcement_learning/kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/)  
 **会议**: ICML2025  
 **arXiv**: [2503.18234](https://arxiv.org/abs/2503.18234)  
 **代码**: 待确认  

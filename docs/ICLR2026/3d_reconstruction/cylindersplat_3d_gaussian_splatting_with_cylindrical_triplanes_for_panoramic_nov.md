@@ -13,8 +13,12 @@ tags:
   - "遮挡补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CylinderSplat: 3D Gaussian Splatting with Cylindrical Triplanes for Panoramic Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/](https://papernotes.org/ICLR2026/3d_reconstruction/cylindersplat_3d_gaussian_splatting_with_cylindrical_triplanes_for_panoramic_nov/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lEzkct87Uy](https://openreview.net/forum?id=lEzkct87Uy)  
 **代码**: https://github.com/wangqww/CylinderSplat  

@@ -12,8 +12,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMVIP: A Visible-infrared Paired Dataset for Multi-weather Marine Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/](https://papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_MMVIP_A_Visible-infrared_Paired_Dataset_for_Multi-weather_Marine_Vision_CVPR_2026_paper.html)  
 **代码**: https://github.com/yyppptjr/MMVIP  

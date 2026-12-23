@@ -7,8 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/towards_a_rigorous_understanding_of_the_population_dynamics_of_the_nsga-iii_tigh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Rigorous Understanding of the Population Dynamics of the NSGA-III: Tight Runtime Bounds
 
+- **网页版**: [https://papernotes.org/AAAI2026/others/towards_a_rigorous_understanding_of_the_population_dynamics_of_the_nsga-iii_tigh/](https://papernotes.org/AAAI2026/others/towards_a_rigorous_understanding_of_the_population_dynamics_of_the_nsga-iii_tigh/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.07125](https://arxiv.org/abs/2511.07125)
 - **代码**: 无（纯理论工作）

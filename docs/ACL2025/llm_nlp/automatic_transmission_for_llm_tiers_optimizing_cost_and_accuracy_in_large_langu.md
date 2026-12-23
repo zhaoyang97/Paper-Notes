@@ -14,8 +14,12 @@ tags:
   - "无训练路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-AT: Automatic Transmission for LLM Tiers Optimizing Cost and Accuracy
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/](https://papernotes.org/ACL2025/llm_nlp/automatic_transmission_for_llm_tiers_optimizing_cost_and_accuracy_in_large_langu/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20921](https://arxiv.org/abs/2505.20921)  
 **代码**: [GitHub](https://github.com/hyudsl/LLM-AT)  

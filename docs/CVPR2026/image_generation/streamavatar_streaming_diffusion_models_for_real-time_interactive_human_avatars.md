@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamAvatar: Streaming Diffusion Models for Real-Time Interactive Human Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/](https://papernotes.org/CVPR2026/image_generation/streamavatar_streaming_diffusion_models_for_real-time_interactive_human_avatars/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.22065](https://arxiv.org/abs/2512.22065)  
 **代码**: [https://streamavatar.github.io](https://streamavatar.github.io)  

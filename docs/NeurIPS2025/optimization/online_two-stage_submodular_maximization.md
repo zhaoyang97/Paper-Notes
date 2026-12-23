@@ -13,8 +13,12 @@ tags:
   - "matroid constraints"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Two-Stage Submodular Maximization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/](https://papernotes.org/NeurIPS2025/optimization/online_two-stage_submodular_maximization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19480](https://arxiv.org/abs/2510.19480)  
 **代码**: [GitHub](https://github.com/jasonNikolaou/online-two-stage-sub-max)  

@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free Motion Factorization for Compositional Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/](https://papernotes.org/CVPR2026/image_generation/training-free_motion_factorization_for_compositional_video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09104](https://arxiv.org/abs/2603.09104)  
 **代码**: 待发布  

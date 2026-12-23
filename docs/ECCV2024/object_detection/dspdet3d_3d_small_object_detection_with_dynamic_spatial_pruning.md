@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSPDet3D: 3D Small Object Detection with Dynamic Spatial Pruning
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)  
 **会议**: ECCV2024  
 **arXiv**: [2305.03716](https://arxiv.org/abs/2305.03716)  
 **代码**: [https://github.com/xuxw98/DSPDet3D](https://github.com/xuxw98/DSPDet3D)  

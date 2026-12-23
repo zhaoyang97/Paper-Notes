@@ -14,8 +14,12 @@ tags:
   - "难度悬崖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Gym: Reasoning Environments for Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reasoning_gym_reasoning_environments_for_reinforcement_learning_with_verifiable_/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24760](https://arxiv.org/abs/2505.24760)  
 **代码**: [GitHub](https://github.com/open-thought/reasoning-gym/)  

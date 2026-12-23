@@ -13,8 +13,12 @@ tags:
   - "反事实解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Energy-Based Models via Adversarial Training: Unifying Discrimination and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/](https://papernotes.org/ICLR2026/image_generation/scalable_energy-based_models_via_adversarial_training_unifying_discrimination_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I9iai932rK](https://openreview.net/forum?id=I9iai932rK)  
 **代码**: https://github.com/xuwangyin/DAT (有)  

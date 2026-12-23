@@ -13,8 +13,12 @@ tags:
   - "漫反射散射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically-Guided Optical Inversion Enable Non-Contact Side-Channel Attack on Isolated Screens
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/](https://papernotes.org/ICLR2026/llm_safety/physically-guided_optical_inversion_enable_non-contact_side-channel_attack_on_is/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=evepIXBxL8](https://openreview.net/forum?id=evepIXBxL8)  
 **代码**: 待确认  

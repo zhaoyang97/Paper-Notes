@@ -13,8 +13,12 @@ tags:
   - "误差累积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Error Propagation and Model Collapse in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/](https://papernotes.org/ICML2026/image_generation/quantifying_error_propagation_and_model_collapse_in_diffusion_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.16601](https://arxiv.org/abs/2602.16601)  
 **代码**: 无  

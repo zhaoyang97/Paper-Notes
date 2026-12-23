@@ -13,8 +13,12 @@ tags:
   - "证据驱动政策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeurIPS Should Lead Scientific Consensus on AI Policy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/](https://papernotes.org/NeurIPS2025/recommender/neurips_should_lead_scientific_consensus_on_ai_policy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00075](https://arxiv.org/abs/2510.00075)  
 **代码**: 无（立场论文）  

@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2A-Feedback: Improving Basic Capabilities of Text-to-Audio Generation via Fine-grained AI Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/](https://papernotes.org/ACL2025/audio_speech/t2a_feedback_audio_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10561](https://arxiv.org/abs/2505.10561)  
 **代码**: [https://T2Afeedback.github.io](https://T2Afeedback.github.io)  

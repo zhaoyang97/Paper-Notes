@@ -12,8 +12,12 @@ tags:
   - "域感知引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Structure-Semantic Evolution Trajectories for Graph Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/](https://papernotes.org/ICLR2026/others/learning_structure-semantic_evolution_trajectories_for_graph_domain_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10506](https://arxiv.org/abs/2602.10506)  
 **代码**: [DiffGDA](https://github.com/chenwei23/DiffGDA)  

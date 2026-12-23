@@ -13,8 +13,12 @@ tags:
   - "结构性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroupToM-Bench: Benchmarking Group Theory of Mind and Nonlinear Social Emergence in MLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/](https://papernotes.org/ACL2026/multimodal_vlm/grouptom-bench_benchmarking_group_theory_of_mind_and_nonlinear_social_emergence_/)  
 **会议**: ACL2026  
 **arXiv**: [2606.04184](https://arxiv.org/abs/2606.04184)  
 **代码**: 未在缓存中找到  

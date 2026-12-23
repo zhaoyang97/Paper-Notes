@@ -13,8 +13,12 @@ tags:
   - "动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Sensitive Agent Compositions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/](https://papernotes.org/ICLR2026/llm_safety/risk-sensitive_agent_compositions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.04632](https://arxiv.org/abs/2506.04632)  
 **代码**: 无  

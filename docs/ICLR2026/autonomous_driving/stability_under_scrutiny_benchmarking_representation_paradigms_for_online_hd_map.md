@@ -13,8 +13,12 @@ tags:
   - "表征范式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability under Scrutiny: Benchmarking Representation Paradigms for Online HD Map Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/](https://papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mxz5RqhCMe](https://openreview.net/forum?id=mxz5RqhCMe)  
 **代码**: https://stablehdmap.github.io/ (有)  

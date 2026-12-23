@@ -12,8 +12,12 @@ tags:
   - "双重隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized and Personalized Federated Learning with Black-Box Foundation Models via Orthogonal Transformations
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/](https://papernotes.org/CVPR2026/optimization/generalized_and_personalized_federated_learning_with_black-box_foundation_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kong_Generalized_and_Personalized_Federated_Learning_with_Black-Box_Foundation_Models_via_CVPR_2026_paper.html)  
 **代码**: 未公开  

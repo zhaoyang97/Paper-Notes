@@ -13,8 +13,12 @@ tags:
   - "混杂偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Analysis of Causal Effect Estimation Using Outcome Invariant Data Augmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/](https://papernotes.org/NeurIPS2025/causal_inference/an_analysis_of_causal_effect_estimation_using_outcome_invariant_data_augmentatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25128](https://arxiv.org/abs/2510.25128)  
 **代码**: [GitHub](https://github.com/uzairakbar/causal-data-augmentation)  

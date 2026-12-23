@@ -14,8 +14,12 @@ tags:
   - "equation-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Consistent Diffusion for Efficient Fluid Super-Resolution via Multiscale Residual Correction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/](https://papernotes.org/CVPR2026/image_generation/physics-consistent_diffusion_for_efficient_fluid_super-resolution_via_multiscale/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.00149](https://arxiv.org/abs/2603.00149)  
 **代码**: [lizhihao2022/ReMD](https://github.com/lizhihao2022/ReMD)  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard vs. Noise: Resolving Hard-Noisy Sample Confusion in Recommender Systems via Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/](https://papernotes.org/AAAI2026/recommender/hard_vs_noise_resolving_hard-noisy_sample_confusion_in_recommender_systems_via_l/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07295](https://arxiv.org/abs/2511.07295)  
 **代码**: [GitHub](https://github.com/TianRui-Song717/LLMHNI)  

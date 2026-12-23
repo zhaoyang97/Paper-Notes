@@ -13,8 +13,12 @@ tags:
   - "robotics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/](https://papernotes.org/ICLR2026/vlm_reasoning/lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.11662](https://arxiv.org/abs/2507.11662)  
 **代码**: [项目主页](https://github.com/GT-RIPL/SGV)  

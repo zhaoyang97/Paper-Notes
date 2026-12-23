@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaMam: Style-aware State Space Model for Arbitrary Image Style Transfer
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/](https://papernotes.org/CVPR2025/image_generation/samam_style-aware_state_space_model_for_arbitrary_image_style_transfer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15934](https://arxiv.org/abs/2503.15934)  
 **代码**: 无  

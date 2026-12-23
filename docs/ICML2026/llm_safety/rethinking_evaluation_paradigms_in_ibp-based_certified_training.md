@@ -13,8 +13,12 @@ tags:
   - "鲁棒-精度 trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Evaluation Paradigms in IBP-based Certified Training
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/](https://papernotes.org/ICML2026/llm_safety/rethinking_evaluation_paradigms_in_ibp-based_certified_training/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02134](https://arxiv.org/abs/2606.02134)  
 **代码**: https://github.com/ada-research/CTRAIN  

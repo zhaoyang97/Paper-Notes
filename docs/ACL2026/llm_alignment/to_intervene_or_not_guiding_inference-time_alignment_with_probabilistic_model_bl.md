@@ -13,8 +13,12 @@ tags:
   - "引导模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Intervene or Not: Guiding Inference-time Alignment with Probabilistic Model Blending
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/](https://papernotes.org/ACL2026/llm_alignment/to_intervene_or_not_guiding_inference-time_alignment_with_probabilistic_model_bl/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.11201](https://arxiv.org/abs/2606.11201)  
 **代码**: https://github.com/DecayingSeart/BlendIn  

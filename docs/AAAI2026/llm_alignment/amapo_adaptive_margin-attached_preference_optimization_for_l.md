@@ -12,8 +12,12 @@ tags:
   - "梯度动态分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMaPO: Adaptive Margin-attached Preference Optimization for Language Model Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/](https://papernotes.org/AAAI2026/llm_alignment/amapo_adaptive_margin-attached_preference_optimization_for_l/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09385v2](https://arxiv.org/abs/2511.09385v2)  
 **代码**: 无  

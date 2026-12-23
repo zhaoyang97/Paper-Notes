@@ -14,8 +14,12 @@ tags:
   - "天气预报"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothness Errors in Dynamics Models and How to Avoid Them
 
+**网页版**: [https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/](https://papernotes.org/ICML2026/physics/smoothness_errors_in_dynamics_models_and_how_to_avoid_them/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05352](https://arxiv.org/abs/2602.05352)  
 **代码**: 有（论文末尾提供）  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Convex Splatting: Radiance Field Rendering with 3D Smooth Convexes
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/](https://papernotes.org/CVPR2025/3d_reconstruction/3d_convex_splatting_radiance_field_rendering_with_3d_smooth_convexes/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2411.14974](https://arxiv.org/abs/2411.14974)  
 **代码**: [https://convexsplatting.github.io/](https://convexsplatting.github.io/)  

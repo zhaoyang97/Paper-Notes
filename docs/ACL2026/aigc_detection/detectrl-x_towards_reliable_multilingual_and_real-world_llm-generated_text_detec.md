@@ -13,8 +13,12 @@ tags:
   - "DetectRL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/](https://papernotes.org/ACL2026/aigc_detection/detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/)  
 **会议**: ACL2026  
 **arXiv**: [2605.15518](https://arxiv.org/abs/2605.15518)  
 **代码**: https://github.com/AIDC-AI/Marco-LLM/tree/main/DetectRL-X  

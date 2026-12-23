@@ -14,8 +14,12 @@ tags:
   - "视网膜血管"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuTri: Multi-view Tri-alignment for OCT to OCTA 3D Image Translation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/](https://papernotes.org/CVPR2025/model_compression/mutri_multi-view_tri-alignment_for_oct_to_octa_3d_image_translation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01428](https://arxiv.org/abs/2504.01428)  
 **代码**: [https://github.com/xmed-lab/MuTri](https://github.com/xmed-lab/MuTri)  

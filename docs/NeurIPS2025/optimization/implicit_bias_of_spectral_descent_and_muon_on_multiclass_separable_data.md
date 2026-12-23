@@ -14,8 +14,12 @@ tags:
   - "Schatten norm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias of Spectral Descent and Muon on Multiclass Separable Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/](https://papernotes.org/NeurIPS2025/optimization/implicit_bias_of_spectral_descent_and_muon_on_multiclass_separable_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.04664](https://arxiv.org/abs/2502.04664)  
 **代码**: 无  

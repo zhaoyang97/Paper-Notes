@@ -15,8 +15,12 @@ tags:
   - "等参数对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness of Mixtures of Experts to Feature Noise
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/](https://papernotes.org/ICML2026/learning_theory/robustness_of_mixtures_of_experts_to_feature_noise/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.14792](https://arxiv.org/abs/2601.14792)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuantSparse: Comprehensively Compressing Video Diffusion Transformer with Model Quantization and Attention Sparsification
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/](https://papernotes.org/ICLR2026/video_generation/quantsparse_comprehensively_compressing_video_diffusion_transformer_with_model_q/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23681](https://arxiv.org/abs/2509.23681)  
 **代码**: [GitHub](https://github.com/wlfeng0509/QuantSparse)  

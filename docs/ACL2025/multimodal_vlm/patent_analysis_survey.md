@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on Patent Analysis: From NLP to Multimodal AI
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/](https://papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.08668](https://arxiv.org/abs/2404.08668)  
 **代码**: [GitHub](https://github.com/AI4Patents-survey)  

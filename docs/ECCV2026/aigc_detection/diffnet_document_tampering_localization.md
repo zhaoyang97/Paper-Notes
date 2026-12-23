@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Document Tampering Localization with Multi-Level Discrepancy Features and Unified DCT-Quantization Embedding
 
+**网页版**: [https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/](https://papernotes.org/ECCV2026/aigc_detection/diffnet_document_tampering_localization/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22285](https://arxiv.org/abs/2606.22285)  
 **代码**: 有 ([https://github.com/Mohamed-Dhouib/DiffNet](https://github.com/Mohamed-Dhouib/DiffNet))  

@@ -13,8 +13,12 @@ tags:
   - "程序化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/](https://papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03863](https://arxiv.org/abs/2510.03863)  
 **代码**: 无  

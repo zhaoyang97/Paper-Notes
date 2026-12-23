@@ -13,8 +13,12 @@ tags:
   - "样本选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters: Prioritized Concept Learning via Relative Error-driven Sample Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_what_matters_prioritized_concept_learning_via_relative_error-driven_sam/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.01085](https://arxiv.org/abs/2506.01085)  
 **代码**: [https://mylittlechange.github.io/PROGRESS_web/](https://mylittlechange.github.io/PROGRESS_web/)  

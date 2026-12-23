@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation-Based Exploration for Language Models: From Test-Time to Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/](https://papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S4PCF1YxoR](https://openreview.net/forum?id=S4PCF1YxoR)  
 **代码**: https://rep-exp.github.io  

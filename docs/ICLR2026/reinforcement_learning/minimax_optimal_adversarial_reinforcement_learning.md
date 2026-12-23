@@ -14,8 +14,12 @@ tags:
   - "次线性 regret"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax Optimal Adversarial Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/minimax_optimal_adversarial_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QEcSLhfOoQ](https://openreview.net/forum?id=QEcSLhfOoQ)  
 **代码**: 未提供（理论论文）  

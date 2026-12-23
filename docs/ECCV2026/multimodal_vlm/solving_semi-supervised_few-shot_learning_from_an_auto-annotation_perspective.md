@@ -13,8 +13,12 @@ tags:
   - "开放数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Semi-Supervised Few-Shot Learning from an Auto-Annotation Perspective
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/](https://papernotes.org/ECCV2026/multimodal_vlm/solving_semi-supervised_few-shot_learning_from_an_auto-annotation_perspective/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.10244](https://arxiv.org/abs/2512.10244)  
 **代码**: [https://github.com/tian1327/SWIFT](https://github.com/tian1327/SWIFT)  

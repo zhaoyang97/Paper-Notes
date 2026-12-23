@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Models for Clinical Records at Health System Scale
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/](https://papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/)  
 **会议**: ICML2025  
 **arXiv**: [2507.00574](https://arxiv.org/abs/2507.00574)  
 **作者**: Haresh Rengaraj Rajamohan, Xiang Gao, Weicheng Zhu, Shih-Lun Huang, Long Chen, Kyunghyun Cho, Cem M. Deniz, Narges Razavian (NYU Langone Health / NYU)  

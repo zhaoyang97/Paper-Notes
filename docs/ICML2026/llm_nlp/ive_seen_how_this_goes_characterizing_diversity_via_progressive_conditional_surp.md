@@ -13,8 +13,12 @@ tags:
   - "RLHF 评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "I've Seen How This Goes"：用渐进条件惊奇度刻画 LLM 与人类写作的多样性
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/](https://papernotes.org/ICML2026/llm_nlp/ive_seen_how_this_goes_characterizing_diversity_via_progressive_conditional_surp/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01811](https://arxiv.org/abs/2606.01811)  
 **代码**: https://github.com/AMindToThink/icl-diversity (有)  

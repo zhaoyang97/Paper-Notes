@@ -13,8 +13,12 @@ tags:
   - "迭代掩码实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Social Biases in Masked Language Models by Proxy of Prediction Quality
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/](https://papernotes.org/ACL2025/social_computing/measuring_social_biases_in_masked_language_models_by_proxy_of_prediction_quality/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.13954](https://arxiv.org/abs/2402.13954)  
 **代码**: 无（提供了开源 Python 包用于偏见计算）  

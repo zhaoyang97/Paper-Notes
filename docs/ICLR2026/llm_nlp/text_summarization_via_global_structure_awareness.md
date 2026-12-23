@@ -13,8 +13,12 @@ tags:
   - "无监督抽取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text Summarization via Global Structure Awareness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/](https://papernotes.org/ICLR2026/llm_nlp/text_summarization_via_global_structure_awareness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uNaXiGL5uo](https://openreview.net/forum?id=uNaXiGL5uo)  
 **代码**: 无  

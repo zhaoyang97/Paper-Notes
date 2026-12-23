@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/](https://papernotes.org/ICCV2025/audio_speech/zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06273](https://arxiv.org/abs/2503.06273)  
 **代码**: 有（论文中提到 code and models are available online）  

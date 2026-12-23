@@ -13,8 +13,12 @@ tags:
   - "All-Sample Learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Many-Shot In-Context Learning for Long-Context Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/](https://papernotes.org/ACL2025/llm_efficiency/on_many-shot_in-context_learning_for_long-context_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.07130](https://arxiv.org/abs/2411.07130)  
 **代码**: [https://github.com/launchnlp/ManyICLBench](https://github.com/launchnlp/ManyICLBench)  

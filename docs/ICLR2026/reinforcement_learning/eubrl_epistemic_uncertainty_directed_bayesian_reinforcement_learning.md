@@ -14,8 +14,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EUBRL: Epistemic Uncertainty Directed Bayesian Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/eubrl_epistemic_uncertainty_directed_bayesian_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KASqlcI6Nm](https://openreview.net/forum?id=KASqlcI6Nm)  
 **代码**: 待确认  

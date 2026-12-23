@@ -13,8 +13,12 @@ tags:
   - "FLAME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FATE: Full-head Gaussian Avatar with Textural Editing from Monocular Video
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/](https://papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15604](https://arxiv.org/abs/2411.15604)  
 **代码**: 有（项目主页）  

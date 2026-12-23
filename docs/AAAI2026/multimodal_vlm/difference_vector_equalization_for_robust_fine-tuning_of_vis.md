@@ -13,8 +13,12 @@ tags:
   - "零样本性能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difference Vector Equalization for Robust Fine-tuning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/](https://papernotes.org/AAAI2026/multimodal_vlm/difference_vector_equalization_for_robust_fine-tuning_of_vis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09973](https://arxiv.org/abs/2511.09973)  
 **代码**: 无公开代码  

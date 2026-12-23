@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Grounded Report Generation for 3D Medical Imaging: A Fine-Grained Dataset and Graph-Enhanced Framework
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/](https://papernotes.org/ACL2026/medical_nlp/region-grounded_report_generation_for_3d_medical_imaging_a_fine-grained_dataset_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18145](https://arxiv.org/abs/2604.18145)  
 **代码**: 有（GitHub，论文接收后公开）  

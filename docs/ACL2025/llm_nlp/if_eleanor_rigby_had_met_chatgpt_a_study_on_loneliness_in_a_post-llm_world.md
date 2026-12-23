@@ -14,8 +14,12 @@ tags:
   - "social impact"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # If Eleanor Rigby Had Met ChatGPT: A Study on Loneliness in a Post-LLM World
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/](https://papernotes.org/ACL2025/llm_nlp/if_eleanor_rigby_had_met_chatgpt_a_study_on_loneliness_in_a_post-llm_world/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.01617](https://arxiv.org/abs/2412.01617)  
 **代码**: [GitHub](https://github.com/adewynter/EleanorRigby)  

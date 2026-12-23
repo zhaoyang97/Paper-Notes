@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Losses Reweighting: Empowering Multi-Task Learning via the Generalization Perspective
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/](https://papernotes.org/ICCV2025/robotics/beyond_losses_reweighting_empowering_multi-task_learning_via_the_generalization_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2211.13723](https://arxiv.org/abs/2211.13723)  
 **代码**: 无  

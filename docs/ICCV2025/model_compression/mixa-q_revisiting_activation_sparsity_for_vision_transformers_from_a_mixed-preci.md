@@ -12,8 +12,12 @@ tags:
   - "Efficient Inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixA-Q: Revisiting Activation Sparsity for Vision Transformers from a Mixed-Precision Quantization Perspective
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/](https://papernotes.org/ICCV2025/model_compression/mixa-q_revisiting_activation_sparsity_for_vision_transformers_from_a_mixed-preci/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19131](https://arxiv.org/abs/2507.19131)  
 **代码**: 无  

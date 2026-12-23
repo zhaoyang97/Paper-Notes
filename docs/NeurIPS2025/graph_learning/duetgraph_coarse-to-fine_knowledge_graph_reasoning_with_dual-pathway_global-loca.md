@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuetGraph: Coarse-to-Fine Knowledge Graph Reasoning with Dual-Pathway Global-Local Fusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/](https://papernotes.org/NeurIPS2025/graph_learning/duetgraph_coarse-to-fine_knowledge_graph_reasoning_with_dual-pathway_global-loca/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11229](https://arxiv.org/abs/2507.11229)  
 **代码**: [https://github.com/USTC-DataDarknessLab/DuetGraph](https://github.com/USTC-DataDarknessLab/DuetGraph)  

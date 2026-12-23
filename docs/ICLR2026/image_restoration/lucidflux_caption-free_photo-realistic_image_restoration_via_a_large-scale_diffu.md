@@ -12,8 +12,12 @@ tags:
   - "数据筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LucidFlux: Caption-Free Photo-Realistic Image Restoration via a Large-Scale Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/](https://papernotes.org/ICLR2026/image_restoration/lucidflux_caption-free_photo-realistic_image_restoration_via_a_large-scale_diffu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qrCAGOE483](https://openreview.net/forum?id=qrCAGOE483)  
 **代码**: https://github.com/W2GenAI-Lab/LucidFlux  

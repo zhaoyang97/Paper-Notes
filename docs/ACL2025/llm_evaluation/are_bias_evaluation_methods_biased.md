@@ -13,8 +13,12 @@ tags:
   - "元评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Bias Evaluation Methods Biased?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/](https://papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.17111](https://arxiv.org/abs/2506.17111)  
 **代码**: 无  

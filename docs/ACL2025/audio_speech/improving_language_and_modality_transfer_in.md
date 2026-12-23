@@ -13,8 +13,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Language and Modality Transfer in Translation by Character-level Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/](https://papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24561](https://arxiv.org/abs/2505.24561)  
 **代码**: 无  

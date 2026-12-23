@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFeed: Retrieval Feedback-Guided Dataset Construction for Style-Aware Query Rewriting
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/](https://papernotes.org/AAAI2026/information_retrieval/refeed_retrieval_feedback-guided_dataset_construction_for_style-aware_query_rewr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01417](https://arxiv.org/abs/2603.01417)  
 **代码**: 无  

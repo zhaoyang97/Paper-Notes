@@ -13,8 +13,12 @@ tags:
   - "注意力稀疏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spark Transformer: Reactivating Sparsity in FFN and Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/](https://papernotes.org/NeurIPS2025/model_compression/spark_transformer_reactivating_sparsity_in_ffn_and_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06644](https://arxiv.org/abs/2506.06644)  
 **代码**: 无（Google 内部项目，使用 Gemma-2 和 gemma.cpp）  

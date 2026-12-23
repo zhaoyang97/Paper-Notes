@@ -13,8 +13,12 @@ tags:
   - "表情驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvatarArtist: Open-Domain 4D Avatarization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/](https://papernotes.org/CVPR2025/image_generation/avatarartist_open-domain_4d_avatarization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19906](https://arxiv.org/abs/2503.19906)  
 **代码**: [https://kumapowerliu.github.io/AvatarArtist](https://kumapowerliu.github.io/AvatarArtist) （代码/数据/模型即将公开）  

@@ -13,8 +13,12 @@ tags:
   - "深脑刺激"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring brain plasticity rule under long-term stimulation with structured recurrent dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/](https://papernotes.org/ICLR2026/time_series/inferring_brain_plasticity_rule_under_long-term_stimulation_with_structured_recu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kc5jbYHedw](https://openreview.net/forum?id=kc5jbYHedw)  
 **代码**: https://github.com/ncclab-sustech/STEER.git  

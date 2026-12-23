@@ -13,8 +13,12 @@ tags:
   - "医学多模态预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/](https://papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_InvCoSS_Inversion-driven_Continual_Self-supervised_Learning_in_Medical_Multi-modal_Image_Pre-training_CVPR_2026_paper.html)  
 **代码**: https://zihaoluoh.github.io/InvCoSS （项目页）  

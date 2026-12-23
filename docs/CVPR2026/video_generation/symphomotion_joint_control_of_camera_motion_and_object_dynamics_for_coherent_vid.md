@@ -13,8 +13,12 @@ tags:
   - "运动解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SymphoMotion: Joint Control of Camera Motion and Object Dynamics for Coherent Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/](https://papernotes.org/CVPR2026/video_generation/symphomotion_joint_control_of_camera_motion_and_object_dynamics_for_coherent_vid/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03723](https://arxiv.org/abs/2604.03723)  
 **代码**: [项目主页](https://grenoble-zhang.github.io/SymphoMotion/)  

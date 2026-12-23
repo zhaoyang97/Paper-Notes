@@ -12,8 +12,12 @@ tags:
   - "正例-未标注学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization
 
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/](https://papernotes.org/AAAI2027/computational_biology/novarank_a_cross-attention_model_for_zero-shot_disease-gene_prioritization/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.06905](https://arxiv.org/abs/2612.06905)  
 **领域**: 计算生物  

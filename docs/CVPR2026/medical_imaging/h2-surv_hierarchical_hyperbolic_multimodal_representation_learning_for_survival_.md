@@ -13,8 +13,12 @@ tags:
   - "序数对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H2-Surv: Hierarchical Hyperbolic Multimodal Representation Learning for Survival Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/](https://papernotes.org/CVPR2026/medical_imaging/h2-surv_hierarchical_hyperbolic_multimodal_representation_learning_for_survival_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_H2-Surv_Hierarchical_Hyperbolic_Multimodal_Representation_Learning_for_Survival_Prediction_CVPR_2026_paper.html)  
 **代码**: 暂未开源（原文称接收后发布）  

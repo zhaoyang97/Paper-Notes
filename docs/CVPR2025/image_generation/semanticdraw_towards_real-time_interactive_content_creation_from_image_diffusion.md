@@ -13,8 +13,12 @@ tags:
   - "交互式内容创作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemanticDraw: Towards Real-Time Interactive Content Creation from Image Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/](https://papernotes.org/CVPR2025/image_generation/semanticdraw_towards_real-time_interactive_content_creation_from_image_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.09055](https://arxiv.org/abs/2403.09055)  
 **代码**: [https://github.com/ironjr/semantic-draw](https://github.com/ironjr/semantic-draw)  

@@ -13,8 +13,12 @@ tags:
   - "data scarcity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triplets Better Than Pairs: Towards Stable and Effective Self-Play Fine-Tuning for LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/](https://papernotes.org/NeurIPS2025/llm_nlp/triplets_better_than_pairs_towards_stable_and_effective_self-play_fine-tuning_fo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.08198](https://arxiv.org/abs/2601.08198)  
 **代码**: 待确认  

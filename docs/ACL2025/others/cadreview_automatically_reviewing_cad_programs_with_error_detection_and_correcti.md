@@ -12,8 +12,12 @@ tags:
   - "几何组件识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADReview: Automatically Reviewing CAD Programs with Error Detection and Correction
 
+**网页版**: [https://papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/](https://papernotes.org/ACL2025/others/cadreview_automatically_reviewing_cad_programs_with_error_detection_and_correcti/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22304](https://arxiv.org/abs/2505.22304)  
 **代码**: [有](https://cgl-pro.github.io/cadreview)  

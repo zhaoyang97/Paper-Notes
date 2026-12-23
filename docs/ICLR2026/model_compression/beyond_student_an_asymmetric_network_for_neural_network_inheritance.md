@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Student: An Asymmetric Network for Neural Network Inheritance
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/](https://papernotes.org/ICLR2026/model_compression/beyond_student_an_asymmetric_network_for_neural_network_inheritance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mp67iSM7qn](https://openreview.net/forum?id=mp67iSM7qn)  
 **代码**: [https://github.com/zyy-2001/InherNet-Demo](https://github.com/zyy-2001/InherNet-Demo)  

@@ -12,8 +12,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting ResNet-based CLIP via Neuron-Attention Decomposition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/](https://papernotes.org/NeurIPS2025/segmentation/interpreting_resnet-based_clip_via_neuron-attention_decomposition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19943](https://arxiv.org/abs/2509.19943)  
 **代码**: 无  

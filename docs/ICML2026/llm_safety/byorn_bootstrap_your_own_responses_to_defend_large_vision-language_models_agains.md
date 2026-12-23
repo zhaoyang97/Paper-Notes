@@ -13,8 +13,12 @@ tags:
   - "数据投毒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BYORn: Bootstrap Your Own Responses to Defend Large Vision-Language Models Against Backdoor Attacks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/](https://papernotes.org/ICML2026/llm_safety/byorn_bootstrap_your_own_responses_to_defend_large_vision-language_models_agains/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02947](https://arxiv.org/abs/2606.02947)  
 **代码**: https://github.com/ivansabolic/BYORn  

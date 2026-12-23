@@ -13,8 +13,12 @@ tags:
   - "MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparative Evaluation of Traditional Methods and Deep Learning for Brain Glioma Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/](https://papernotes.org/CVPR2025/segmentation/comparative_evaluation_of_traditional_methods_and_deep_learning_for_brain_glioma/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.04796](https://arxiv.org/abs/2603.04796)  
 **代码**: 无  

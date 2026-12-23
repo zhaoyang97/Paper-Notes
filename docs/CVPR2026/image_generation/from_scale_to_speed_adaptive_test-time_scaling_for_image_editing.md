@@ -13,8 +13,12 @@ tags:
   - "早停剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Scale to Speed: Adaptive Test-Time Scaling for Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/](https://papernotes.org/CVPR2026/image_generation/from_scale_to_speed_adaptive_test-time_scaling_for_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_From_Scale_to_Speed_Adaptive_Test-Time_Scaling_for_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认  

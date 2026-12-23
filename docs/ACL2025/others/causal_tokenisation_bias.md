@@ -14,8 +14,12 @@ tags:
   - "language model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/causal_tokenisation_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Estimation of Tokenisation Bias
 
+**网页版**: [https://papernotes.org/ACL2025/others/causal_tokenisation_bias/](https://papernotes.org/ACL2025/others/causal_tokenisation_bias/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03149](https://arxiv.org/abs/2506.03149)  
 **代码**: [GitHub](https://github.com/pietrolesci/tokenisation-bias)  

@@ -14,8 +14,12 @@ tags:
   - "土地覆盖分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Multiple Input Modalities Can Improve Data-Efficiency and O.O.D. Generalization for ML with Satellite Imagery
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/](https://papernotes.org/ICML2025/segmentation/using_multiple_input_modalities_can_improve_data-efficiency_and_ood_generalizati/)  
 **会议**: ICML 2025 (TerraBytes Workshop)
 
 **arXiv**: [2507.13385](https://arxiv.org/abs/2507.13385)

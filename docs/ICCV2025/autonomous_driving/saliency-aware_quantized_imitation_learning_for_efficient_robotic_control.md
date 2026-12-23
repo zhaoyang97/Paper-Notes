@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-Aware Quantized Imitation Learning for Efficient Robotic Control
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/](https://papernotes.org/ICCV2025/autonomous_driving/saliency-aware_quantized_imitation_learning_for_efficient_robotic_control/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.15304](https://arxiv.org/abs/2505.15304)  
 **代码**: 无  

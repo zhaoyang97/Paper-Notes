@@ -14,8 +14,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long Chain-of-Thought Reasoning Across Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/](https://papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2kKXbsRhYI](https://openreview.net/forum?id=2kKXbsRhYI)  
 **代码**: [https://github.com/Berkeley-NLP/Multilingual-Long-CoT](https://github.com/Berkeley-NLP/Multilingual-Long-CoT)  

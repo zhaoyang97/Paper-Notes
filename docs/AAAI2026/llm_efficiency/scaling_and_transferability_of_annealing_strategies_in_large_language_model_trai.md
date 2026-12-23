@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling and Transferability of Annealing Strategies in Large Language Model Training
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/](https://papernotes.org/AAAI2026/llm_efficiency/scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13705](https://arxiv.org/abs/2512.13705)  
 **代码**: [GitHub](https://github.com/xmed-lab/fm-annealing)  

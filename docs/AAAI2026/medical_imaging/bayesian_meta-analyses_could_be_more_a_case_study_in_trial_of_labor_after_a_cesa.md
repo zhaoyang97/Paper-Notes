@@ -14,8 +14,12 @@ tags:
   - "hierarchical Bayesian model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Meta-Analyses Could Be More: A Case Study in Trial of Labor After a Cesarean-section Outcomes and Complications
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/](https://papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.10089](https://arxiv.org/abs/2601.10089)  
 **代码**: 未开源  

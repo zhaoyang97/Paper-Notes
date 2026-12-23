@@ -12,8 +12,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the 4D World through Point Trajectory Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/](https://papernotes.org/ICLR2027/video_generation/learning_the_4d_world_through_point_trajectory_forecasting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.28594](https://arxiv.org/abs/2610.28594)  
 **OpenReview**: [https://openreview.net/forum?id=bzRZfhhWFl](https://openreview.net/forum?id=bzRZfhhWFl)  

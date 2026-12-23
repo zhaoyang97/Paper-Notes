@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGDD: Trajectory Guided Dataset Distillation with Balanced Distribution
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/](https://papernotes.org/AAAI2026/model_compression/tgdd_trajectory_guided_dataset_distillation_with_balanced_distribution/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.02469](https://arxiv.org/abs/2512.02469)  
 **代码**: [github.com/FlyFinley/TGDD](https://github.com/FlyFinley/TGDD)  

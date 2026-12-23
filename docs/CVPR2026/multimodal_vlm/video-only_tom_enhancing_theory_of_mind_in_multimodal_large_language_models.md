@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Only ToM: Enhancing Theory of Mind in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/video-only_tom_enhancing_theory_of_mind_in_multimodal_large_language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24484](https://arxiv.org/abs/2603.24484)  
 **代码**: 无（项目页面: [https://founce.github.io/VisionToM](https://founce.github.io/VisionToM)）  

@@ -13,8 +13,12 @@ tags:
   - "KnownPatch"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding New-Knowledge-Induced Factual Hallucinations in LLMs: Analysis and Interpretation
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/](https://papernotes.org/ACL2026/hallucination/understanding_new-knowledge-induced_factual_hallucinations_in_llms_analysis_and_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2511.02626](https://arxiv.org/abs/2511.02626)  
 **代码**: 无  

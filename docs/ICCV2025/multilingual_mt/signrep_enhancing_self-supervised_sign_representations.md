@@ -14,8 +14,12 @@ tags:
   - "字典检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignRep: Enhancing Self-Supervised Sign Representations
 
+**网页版**: [https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/](https://papernotes.org/ICCV2025/multilingual_mt/signrep_enhancing_self-supervised_sign_representations/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08529](https://arxiv.org/abs/2503.08529)  
 **领域**: Sign Language Understanding / Self-Supervised Learning  

@@ -13,8 +13,12 @@ tags:
   - "跨具身"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WestWorld: 知识编码的可扩展轨迹世界模型
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/](https://papernotes.org/ICML2026/robotics/westworld_a_knowledge-encoded_scalable_trajectory_world_model_for_diverse_roboti/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2603.14392](https://arxiv.org/abs/2603.14392)  
 **代码**: https://github.com/511205787/WestWorld  

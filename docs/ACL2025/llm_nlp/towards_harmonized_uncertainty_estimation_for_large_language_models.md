@@ -12,8 +12,12 @@ tags:
   - "轻量级校正器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Harmonized Uncertainty Estimation for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/towards_harmonized_uncertainty_estimation_for_large_language_models/)  
 **会议**: ACL2025  
 **arXiv**: [2505.19073](https://arxiv.org/abs/2505.19073)  
 **代码**: [O-L1RU1/Corrector4UE](https://github.com/O-L1RU1/Corrector4UE)  

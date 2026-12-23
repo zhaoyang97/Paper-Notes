@@ -13,8 +13,12 @@ tags:
   - "多实例匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Aligning Vision Foundation Models to Image Feature Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/](https://papernotes.org/ICCV2025/image_generation/mind_the_gap_aligning_vision_foundation_models_to_image_feature_matching/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10318](https://arxiv.org/abs/2507.10318)  
 **代码**: 无  

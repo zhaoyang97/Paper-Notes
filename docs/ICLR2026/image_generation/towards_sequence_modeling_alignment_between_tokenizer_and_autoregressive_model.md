@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Sequence Modeling Alignment Between Tokenizer and Autoregressive Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/](https://papernotes.org/ICLR2026/image_generation/towards_sequence_modeling_alignment_between_tokenizer_and_autoregressive_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GT3obnZ5Fk](https://openreview.net/forum?id=GT3obnZ5Fk)  
 **代码**: https://github.com/ (有，论文中标注 AliTok 仓库)  

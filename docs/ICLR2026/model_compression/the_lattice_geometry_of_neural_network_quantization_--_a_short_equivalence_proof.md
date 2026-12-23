@@ -14,8 +14,12 @@ tags:
   - "等价性证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lattice Geometry of Neural Network Quantization -- A Short Equivalence Proof of GPTQ and Babai's Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/](https://papernotes.org/ICLR2026/model_compression/the_lattice_geometry_of_neural_network_quantization_--_a_short_equivalence_proof/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.01077](https://arxiv.org/abs/2508.01077)  
 **代码**: 未公开  

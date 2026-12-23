@@ -14,8 +14,12 @@ tags:
   - "混合架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChainGPT: Dual-Reasoning Model with Recurrent Depth and Multi-Rank State Updates
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/](https://papernotes.org/ICLR2026/llm_reasoning/chaingpt_dual-reasoning_model_with_recurrent_depth_and_multi-rank_state_updates/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdZbxizwGK](https://openreview.net/forum?id=kdZbxizwGK)  
 **代码**: 待确认  

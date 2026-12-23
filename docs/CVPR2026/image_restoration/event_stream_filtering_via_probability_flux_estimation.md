@@ -13,8 +13,12 @@ tags:
   - "实时滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Stream Filtering via Probability Flux Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/](https://papernotes.org/CVPR2026/image_restoration/event_stream_filtering_via_probability_flux_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Event_Stream_Filtering_via_Probability_Flux_Estimation_CVPR_2026_paper.html)  
 **代码**: 未找到开源链接  

@@ -13,8 +13,12 @@ tags:
   - "functional MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainRiem: Riemannian Prototype Learning for Source-Free Cross-Site Brain Network Diagnosis
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/](https://papernotes.org/ECCV2026/medical_imaging/brainriem_riemannian_prototype_learning_for_source-free_cross-site_brain_network/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29200](https://arxiv.org/abs/2606.29200)  
 **代码**: 待确认  

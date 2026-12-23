@@ -14,8 +14,12 @@ tags:
   - "version control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DitHub: A Modular Framework for Incremental Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/](https://papernotes.org/NeurIPS2025/object_detection/dithub_a_modular_framework_for_incremental_openvocabulary_ob/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09271](https://arxiv.org/abs/2503.09271)  
 **代码**: [https://aimagelab.github.io/DitHub/](https://aimagelab.github.io/DitHub/)  

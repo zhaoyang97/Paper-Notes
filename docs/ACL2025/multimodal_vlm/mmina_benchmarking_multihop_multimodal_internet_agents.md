@@ -13,8 +13,12 @@ tags:
   - "记忆增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMINA: Benchmarking Multihop Multimodal Internet Agents
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/](https://papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.09992](https://arxiv.org/abs/2404.09992)  
 **作者**: Shulin Tian, Ziniu Zhang, Liangyu Chen, Ziwei Liu (NTU S-Lab)  

@@ -11,8 +11,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Alignment without Functional Equivalence: A Layer-wise Analysis of the Speech–Text Modality Gap
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/](https://papernotes.org/NeurIPS2026/interpretability/geometric_alignment_without_functional_equivalence_a_layer_wise_analysis_of_the/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.01502](https://arxiv.org/abs/2603.01502)  
 **代码**: [https://github.com/mhhsu/speech-llm-modality-gap](https://github.com/mhhsu/speech-llm-modality-gap)  

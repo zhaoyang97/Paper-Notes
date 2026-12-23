@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/](https://papernotes.org/ICLR2027/reinforcement_learning/when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.19425](https://arxiv.org/abs/2605.19425)  
 **OpenReview**: [https://openreview.net/forum?id=KuoHhKvV9P](https://openreview.net/forum?id=KuoHhKvV9P)  

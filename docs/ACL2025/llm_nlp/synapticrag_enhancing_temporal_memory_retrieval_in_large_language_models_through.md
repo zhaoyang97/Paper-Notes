@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynapticRAG: Enhancing Temporal Memory Retrieval in Large Language Models through Synaptic Mechanisms
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/](https://papernotes.org/ACL2025/llm_nlp/synapticrag_enhancing_temporal_memory_retrieval_in_large_language_models_through/)  
 **会议**: ACL2025  
 **arXiv**: [2410.13553](https://arxiv.org/abs/2410.13553)  
 **代码**: [tamoharu/SynapticRAG-Benchmark](https://github.com/tamoharu/SynapticRAG-Benchmark)  

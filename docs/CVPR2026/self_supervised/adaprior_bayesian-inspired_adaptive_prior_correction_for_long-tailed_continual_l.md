@@ -13,8 +13,12 @@ tags:
   - "模型诱导先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaPrior: Bayesian-Inspired Adaptive Prior Correction for Long-Tailed Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/](https://papernotes.org/CVPR2026/self_supervised/adaprior_bayesian-inspired_adaptive_prior_correction_for_long-tailed_continual_l/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhat_AdaPrior_Bayesian-Inspired_Adaptive_Prior_Correction_for_Long-Tailed_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/Opencoder053/AdaPrior  

@@ -14,8 +14,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/](https://papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.02557](https://arxiv.org/abs/2603.02557)  
 **代码**: [github.com/greatest-gourmet/CAPT](https://github.com/greatest-gourmet/CAPT)  

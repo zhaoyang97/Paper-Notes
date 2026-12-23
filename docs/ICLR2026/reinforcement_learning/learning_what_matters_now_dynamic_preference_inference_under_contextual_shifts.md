@@ -14,8 +14,12 @@ tags:
   - "Envelope 算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Matters Now: Dynamic Preference Inference under Contextual Shifts
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qRbCkTk9ZR](https://openreview.net/forum?id=qRbCkTk9ZR)  
 **代码**: [https://github.com/XianweiC/DPI](https://github.com/XianweiC/DPI)  

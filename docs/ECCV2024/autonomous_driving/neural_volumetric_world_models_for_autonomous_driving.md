@@ -12,8 +12,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Volumetric World Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)  
 **会议**: ECCV 2024  
 **作者**: Zanming Huang, Jimuyang Zhang, Eshed Ohn-Bar
 **代码**: 无  

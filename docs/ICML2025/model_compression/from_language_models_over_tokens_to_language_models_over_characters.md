@@ -13,8 +13,12 @@ tags:
   - "束搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Language Models over Tokens to Language Models over Characters
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/](https://papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.03719](https://arxiv.org/abs/2412.03719)  
 **代码**: [有](https://github.com/genlm/genlm-bytes)  

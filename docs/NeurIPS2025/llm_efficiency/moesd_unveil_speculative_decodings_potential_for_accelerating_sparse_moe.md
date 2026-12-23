@@ -13,8 +13,12 @@ tags:
   - "性能建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoESD: Unveil Speculative Decoding's Potential for Accelerating Sparse MoE
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/](https://papernotes.org/NeurIPS2025/llm_efficiency/moesd_unveil_speculative_decodings_potential_for_accelerating_sparse_moe/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.19645](https://arxiv.org/abs/2505.19645)  
 **代码**: 无  

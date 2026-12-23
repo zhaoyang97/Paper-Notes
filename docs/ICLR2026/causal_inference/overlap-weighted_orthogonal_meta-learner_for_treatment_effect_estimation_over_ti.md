@@ -13,8 +13,12 @@ tags:
   - "时变混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overlap-Weighted Orthogonal Meta-Learner for Treatment Effect Estimation over Time
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/](https://papernotes.org/ICLR2026/causal_inference/overlap-weighted_orthogonal_meta-learner_for_treatment_effect_estimation_over_ti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0Xi3WDwd5w](https://openreview.net/forum?id=0Xi3WDwd5w)  
 **代码**: https://github.com/konstantinhess/wo_learner_timeseries  

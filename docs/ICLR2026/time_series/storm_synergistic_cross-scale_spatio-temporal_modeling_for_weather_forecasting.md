@@ -13,8 +13,12 @@ tags:
   - "长期滚动预报"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STORM: Synergistic Cross-Scale Spatio-Temporal Modeling for Weather Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/](https://papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLF6XDnscF](https://openreview.net/forum?id=JLF6XDnscF)  
 **代码**: https://github.com/h505023992/STORM  

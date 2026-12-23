@@ -14,8 +14,12 @@ tags:
   - "ScanNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Programs to Poses: Factored Real-World Scene Generation via Learned Program Libraries
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/](https://papernotes.org/NeurIPS2025/3d_generation/from_programs_to_poses_factored_real-world_scene_generation_via_learned_program_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10292](https://arxiv.org/abs/2510.10292)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "可解释 Deepfake"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Visual Anomaly Detection and Reasoning in AI-Generated Images
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/](https://papernotes.org/ICLR2026/aigc_detection/semantic_visual_anomaly_detection_and_reasoning_in_ai-generated_images/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0iN4UKZwgn](https://openreview.net/forum?id=0iN4UKZwgn)  
 **代码**: https://github.com/chuangchuangtan/Semantic-Visual-Anomaly-Detection-and-Reasoning  

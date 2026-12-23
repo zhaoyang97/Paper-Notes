@@ -13,8 +13,12 @@ tags:
   - "DFT 加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELECTRA: A Cartesian Network for 3D Charge Density Prediction with Floating Orbitals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/](https://papernotes.org/NeurIPS2025/computational_biology/electra_a_cartesian_network_for_3d_charge_density_prediction_with_floating_orbit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.08305](https://arxiv.org/abs/2503.08305)  
 **代码**: 未明确提供  

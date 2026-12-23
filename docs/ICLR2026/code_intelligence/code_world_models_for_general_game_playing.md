@@ -13,8 +13,12 @@ tags:
   - "程序合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code World Models for General Game Playing
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/](https://papernotes.org/ICLR2026/code_intelligence/code_world_models_for_general_game_playing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1UoB7IWiku](https://openreview.net/forum?id=1UoB7IWiku)  
 **代码**: 无（实验基于 OpenSpiel）  

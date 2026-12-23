@@ -12,8 +12,12 @@ tags:
   - "越狱攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR-Teaming: A Strategy-Response Multiplex Network Approach to Automated LLM Red Teaming
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/](https://papernotes.org/ACL2026/llm_safety/star-teaming_a_strategy-response_multiplex_network_approach_to_automated_llm_red/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18976](https://arxiv.org/abs/2604.18976)  
 **代码**: [https://github.com/selectstar-ai/STAR-Teaming-paper](https://github.com/selectstar-ai/STAR-Teaming-paper)  

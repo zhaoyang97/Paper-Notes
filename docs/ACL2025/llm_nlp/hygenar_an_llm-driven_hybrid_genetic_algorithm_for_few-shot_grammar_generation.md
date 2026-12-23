@@ -13,8 +13,12 @@ tags:
   - "Context-Free Grammar"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyGenar: An LLM-Driven Hybrid Genetic Algorithm for Few-Shot Grammar Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/](https://papernotes.org/ACL2025/llm_nlp/hygenar_an_llm-driven_hybrid_genetic_algorithm_for_few-shot_grammar_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16978](https://arxiv.org/abs/2505.16978)  
 **代码**: [https://github.com/RutaTang/HyGenar](https://github.com/RutaTang/HyGenar)  

@@ -12,8 +12,12 @@ tags:
   - "OSS-Fuzz"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/cybergym-e2e_scalable_real-world_benchmark_for_ai_agents_end-to-end_cybersecurit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities
 
+**网页版**: [https://papernotes.org/ICML2026/others/cybergym-e2e_scalable_real-world_benchmark_for_ai_agents_end-to-end_cybersecurit/](https://papernotes.org/ICML2026/others/cybergym-e2e_scalable_real-world_benchmark_for_ai_agents_end-to-end_cybersecurit/)  
 **会议**: ICML2026  
 **arXiv**: [2606.04460](https://arxiv.org/abs/2606.04460)  
 **代码**: 论文未在正文给出公开仓库链接  

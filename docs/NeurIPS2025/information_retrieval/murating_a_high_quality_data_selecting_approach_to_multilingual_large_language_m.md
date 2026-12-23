@@ -13,8 +13,12 @@ tags:
   - "跨语言对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuRating: A High Quality Data Selecting Approach to Multilingual Large Language Model Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/](https://papernotes.org/NeurIPS2025/information_retrieval/murating_a_high_quality_data_selecting_approach_to_multilingual_large_language_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01785](https://arxiv.org/abs/2507.01785)  
 **代码**: [https://github.com/aialt/MuRater](https://github.com/aialt/MuRater)  

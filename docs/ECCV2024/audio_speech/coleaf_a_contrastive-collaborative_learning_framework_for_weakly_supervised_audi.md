@@ -13,8 +13,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)  
 **会议**: ECCV2024  
 **arXiv**: [2405.10690](https://arxiv.org/abs/2405.10690)  
 **代码**: [GitHub](https://github.com/faeghehsardari/coleaf)  

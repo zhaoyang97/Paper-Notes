@@ -13,8 +13,12 @@ tags:
   - "生物基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Biological Reasoning Models Use Their Biological Inputs?
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/](https://papernotes.org/ICLR2027/computational_biology/when_do_biological_reasoning_models_use_their_biological_inputs/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00898](https://arxiv.org/abs/2610.00898)  
 **OpenReview**: [https://openreview.net/forum?id=41sUHtGTDc](https://openreview.net/forum?id=41sUHtGTDc)  

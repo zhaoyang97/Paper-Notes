@@ -13,8 +13,12 @@ tags:
   - "物理守恒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strictly Constrained Generative Modeling via Split Augmented Langevin Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/](https://papernotes.org/ICLR2026/image_generation/strictly_constrained_generative_modeling_via_split_augmented_langevin_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aDJcWNmfce](https://openreview.net/forum?id=aDJcWNmfce)  
 **代码**: 待确认  

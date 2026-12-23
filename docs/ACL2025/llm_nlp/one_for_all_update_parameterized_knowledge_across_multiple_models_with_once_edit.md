@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One for All: Update Parameterized Knowledge Across Multiple Models with Once Edit
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/](https://papernotes.org/ACL2025/llm_nlp/one_for_all_update_parameterized_knowledge_across_multiple_models_with_once_edit/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00817](https://arxiv.org/abs/2506.00817)  
 **代码**: 有（即将公开）  

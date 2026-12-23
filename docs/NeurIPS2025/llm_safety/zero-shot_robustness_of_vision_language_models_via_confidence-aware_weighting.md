@@ -13,8 +13,12 @@ tags:
   - "置信度加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Robustness of Vision Language Models Via Confidence-Aware Weighting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/](https://papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02913](https://arxiv.org/abs/2510.02913)  
 **代码**: 暂无  

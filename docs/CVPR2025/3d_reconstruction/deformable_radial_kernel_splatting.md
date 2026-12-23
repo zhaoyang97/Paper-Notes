@@ -13,8 +13,12 @@ tags:
   - "光栅化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deformable Radial Kernel Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/deformable_radial_kernel_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11752](https://arxiv.org/abs/2412.11752)  
 **代码**: [https://yihua7.github.io/DRK-web/](https://yihua7.github.io/DRK-web/)  

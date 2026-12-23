@@ -13,8 +13,12 @@ tags:
   - "ROUGE vs GPT Score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartDiff: A Large-Scale Benchmark for Comprehending Pairs of Charts
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/](https://papernotes.org/ACL2026/multimodal_vlm/chartdiff_a_large-scale_benchmark_for_comprehending_pairs_of_charts/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.28902](https://arxiv.org/abs/2603.28902)  
 **代码**: https://ckchaos.github.io/ChartDiff  

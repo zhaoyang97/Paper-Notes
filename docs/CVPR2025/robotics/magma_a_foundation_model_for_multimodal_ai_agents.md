@@ -13,8 +13,12 @@ tags:
   - "空间智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magma: A Foundation Model for Multimodal AI Agents
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/](https://papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.13130](https://arxiv.org/abs/2502.13130)  
 **代码**: [https://microsoft.github.io/Magma](https://microsoft.github.io/Magma) (开源)  

@@ -13,8 +13,12 @@ tags:
   - "多尺度交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSI2P: A Hierarchical Focus–Sweep Registration Network with Dynamically Allocated Depth
 
+**网页版**: [https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/](https://papernotes.org/ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07607](https://arxiv.org/abs/2605.07607)  
 **代码**: 无  

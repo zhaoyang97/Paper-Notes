@@ -14,8 +14,12 @@ tags:
   - "OOD可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Softmax is not Enough (for Adaptive Conformal Classification)
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/](https://papernotes.org/ICLR2026/learning_theory/softmax_is_not_enough_for_adaptive_conformal_classification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCwTMRtASZ](https://openreview.net/forum?id=zCwTMRtASZ)  
 **代码**: https://github.com/navidattar/Energy-Based-Conformal-Classification  

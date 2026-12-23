@@ -15,8 +15,12 @@ tags:
   - "自注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Temporal Causality for Interpretable Multivariate Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/](https://papernotes.org/NeurIPS2025/object_detection/structured_temporal_causality_for_interpretable_multivariate_time_series_anomaly/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16511](https://arxiv.org/abs/2510.16511)  
 **作者**: Dongchan Cho, Jiho Han, Keumyeong Kang, Minsang Kim, Honggyu Ryu, Namsoon Jung (SimPlatform Co. Ltd.)  

@@ -13,8 +13,12 @@ tags:
   - "Camera Image"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boost 3D Reconstruction using Diffusion-based Monocular Camera Calibration
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/](https://papernotes.org/ICCV2025/localization_slam/boost_3d_reconstruction_using_diffusion-based_monocular_camera_calibration/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17240](https://arxiv.org/abs/2411.17240)  
 **代码**: [https://github.com/JunyuanDeng/DM-Calib](https://github.com/JunyuanDeng/DM-Calib)  

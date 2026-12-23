@@ -13,8 +13,12 @@ tags:
   - "本体感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Grounded 3D Generative Reconstruction under Hand Occlusion using Proprioception and Multi-Contact Touch
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/](https://papernotes.org/ECCV2026/3d_reconstruction/physically_grounded_3d_generative_reconstruction_under_hand_occlusion_using_prop/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.09100](https://arxiv.org/abs/2604.09100)  
 **代码**: [https://github.com/hsp-iit/physical-generative-reconstruction](https://github.com/hsp-iit/physical-generative-reconstruction)  

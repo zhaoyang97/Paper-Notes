@@ -13,8 +13,12 @@ tags:
   - "事实准确性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Removal of Hallucination on Hallucination: Debate-Augmented RAG
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/](https://papernotes.org/ACL2025/hallucination/removal_of_hallucination_on_hallucination_debate-augmented_rag/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18581](https://arxiv.org/abs/2505.18581)  
 **代码**: [GitHub](https://github.com/Huenao/Debate-Augmented-RAG)  

@@ -13,8 +13,12 @@ tags:
   - "Wasserstein 距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relationship Alignment for View-aware Multi-view Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/](https://papernotes.org/ICLR2026/self_supervised/relationship_alignment_for_view-aware_multi-view_clustering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uRA9cT4MK6](https://openreview.net/forum?id=uRA9cT4MK6)  
 **代码**: https://github.com/chenzhe207/RAV  

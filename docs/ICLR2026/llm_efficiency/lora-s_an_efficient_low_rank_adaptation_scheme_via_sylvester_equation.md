@@ -14,8 +14,12 @@ tags:
   - "变换不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-S: An Efficient Low Rank Adaptation scheme via Sylvester equation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/](https://papernotes.org/ICLR2026/llm_efficiency/lora-s_an_efficient_low_rank_adaptation_scheme_via_sylvester_equation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Guo2XGgxZA](https://openreview.net/forum?id=Guo2XGgxZA)  
 **代码**: [https://gitee.com/sanjin998/lora_s](https://gitee.com/sanjin998/lora_s)  

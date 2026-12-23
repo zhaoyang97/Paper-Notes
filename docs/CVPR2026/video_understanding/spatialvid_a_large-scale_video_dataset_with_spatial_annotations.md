@@ -13,8 +13,12 @@ tags:
   - "可控视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialVID: A Large-Scale Video Dataset with Spatial Annotations
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/](https://papernotes.org/CVPR2026/video_understanding/spatialvid_a_large-scale_video_dataset_with_spatial_annotations/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SpatialVID_A_Large-Scale_Video_Dataset_with_Spatial_Annotations_CVPR_2026_paper.html)  
 **代码**: https://nju3dv.github.io/projects/SpatialVID/ （项目页）  

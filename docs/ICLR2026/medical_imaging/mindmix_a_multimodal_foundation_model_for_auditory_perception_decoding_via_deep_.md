@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindMix: A Multimodal Foundation Model for Auditory Perception Decoding via Deep Neural-Acoustic Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/](https://papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1ifQzlETeG](https://openreview.net/forum?id=1ifQzlETeG)  
 **代码**: https://github.com/CookieMikeLiu/MindMix  

@@ -15,8 +15,12 @@ tags:
   - "文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LESA: Learnable Stage-Aware Predictors for Diffusion Model Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/](https://papernotes.org/CVPR2026/image_generation/lesa_learnable_stage-aware_predictors_for_diffusion_model_acceleration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20497](https://arxiv.org/abs/2602.20497)  
 **领域**: 图像生成 / 扩散模型加速  

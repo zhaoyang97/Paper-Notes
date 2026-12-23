@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithfulness vs. Safety: Evaluating LLM Behavior Under Counterfactual Medical Evidence
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/](https://papernotes.org/ACL2026/medical_nlp/faithfulness_vs_safety_evaluating_llm_behavior_under_counterfactual_medical_evid/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.11886](https://arxiv.org/abs/2601.11886)  
 **代码**: [GitHub](https://github.com/KaijieMo-kj/Counterfactual-Medical-Evidence)  

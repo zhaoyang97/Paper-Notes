@@ -14,8 +14,12 @@ tags:
   - "Common Crawl"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Bitter Lesson for Data Filtering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/](https://papernotes.org/NeurIPS2026/llm_pretraining/a_bitter_lesson_for_data_filtering/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19407](https://arxiv.org/abs/2605.19407)  
 **OpenReview**: [https://openreview.net/forum?id=1bGfOCtPWO](https://openreview.net/forum?id=1bGfOCtPWO)  

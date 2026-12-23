@@ -13,8 +13,12 @@ tags:
   - "模块化框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Hands in 3D Whole-Body Pose Estimation with Conditional Hands Modulator
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/](https://papernotes.org/CVPR2026/human_understanding/enhancing_hands_in_3d_whole-body_pose_estimation_with_conditional_hands_modulato/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14726](https://arxiv.org/abs/2603.14726)  
 **代码**: [有](https://mks0601.github.io/Hand4Whole-plus-plus)  

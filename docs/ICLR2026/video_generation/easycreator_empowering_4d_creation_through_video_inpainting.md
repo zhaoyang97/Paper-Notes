@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyCreator: Empowering 4D Creation through Video Inpainting
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/](https://papernotes.org/ICLR2026/video_generation/easycreator_empowering_4d_creation_through_video_inpainting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mU8Ubd8aNK](https://openreview.net/forum?id=mU8Ubd8aNK)  
 **代码**: 待确认  

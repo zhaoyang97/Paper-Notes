@@ -13,8 +13,12 @@ tags:
   - "零样本预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kairos: Toward Adaptive and Parameter-Efficient Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/](https://papernotes.org/NeurIPS2026/time_series/kairos_toward_adaptive_and_parameter_efficient_time_series_foundation_models/)  
 **会议**: NeurIPS2026（任务清单归属；本文依据 arXiv v4）  
 **arXiv**: [2509.25826](https://arxiv.org/abs/2509.25826)  
 **论文**: [项目页](https://foundation-model-research.github.io/Kairos)  

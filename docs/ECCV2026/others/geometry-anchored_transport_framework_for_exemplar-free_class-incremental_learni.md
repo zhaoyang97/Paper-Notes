@@ -12,8 +12,12 @@ tags:
   - "表示漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Anchored Transport Framework for Exemplar-Free Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/](https://papernotes.org/ECCV2026/others/geometry-anchored_transport_framework_for_exemplar-free_class-incremental_learni/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25347](https://arxiv.org/abs/2606.25347)  
 **代码**: [https://github.com/HXuSz11/GATF_ECCV2026](https://github.com/HXuSz11/GATF_ECCV2026)  

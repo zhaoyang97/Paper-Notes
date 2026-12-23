@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoStyle: Emotion-Driven Image Stylization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/](https://papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_EmoStyle_Emotion-Driven_Image_Stylization_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vcc.tech/research/2026/EmoStyle （未见公开仓库）  

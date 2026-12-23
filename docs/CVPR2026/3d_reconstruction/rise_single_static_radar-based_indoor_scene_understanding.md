@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE: Single Static Radar-based Indoor Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/](https://papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_RISE_Single_Static_Radar-based_Indoor_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: https://rise-cvpr.github.io  

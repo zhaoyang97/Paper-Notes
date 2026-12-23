@@ -14,8 +14,12 @@ tags:
   - "多队列图灵机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Turing Machine Simulation with Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/](https://papernotes.org/ICLR2026/learning_theory/efficient_turing_machine_simulation_with_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bxVuILo1xx](https://openreview.net/forum?id=bxVuILo1xx)  
 **代码**: 无（纯理论论文）  

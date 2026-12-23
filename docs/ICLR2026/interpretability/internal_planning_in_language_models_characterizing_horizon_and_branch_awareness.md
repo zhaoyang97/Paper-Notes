@@ -13,8 +13,12 @@ tags:
   - "分支意识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Planning in Language Models: Characterizing Horizon and Branch Awareness
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/](https://papernotes.org/ICLR2026/interpretability/internal_planning_in_language_models_characterizing_horizon_and_branch_awareness/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25260](https://arxiv.org/abs/2509.25260)  
 **代码**: 有（附补充材料）  

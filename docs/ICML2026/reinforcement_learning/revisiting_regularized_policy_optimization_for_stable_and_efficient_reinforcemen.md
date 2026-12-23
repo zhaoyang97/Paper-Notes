@@ -13,8 +13,12 @@ tags:
   - "无搜索AlphaZero"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Regularized Policy Optimization for Stable and Efficient Reinforcement Learning in Two-Player Games
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/](https://papernotes.org/ICML2026/reinforcement_learning/revisiting_regularized_policy_optimization_for_stable_and_efficient_reinforcemen/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10894](https://arxiv.org/abs/2602.10894)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "无分类器引导替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MGAudio: Model-Guided Dual-Role Alignment for High-Fidelity Open-Domain Video-to-Audio Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/](https://papernotes.org/NeurIPS2025/audio_speech/model-guided_dual-role_alignment_for_high-fidelity_open-domain_video-to-audio_ge/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24103](https://arxiv.org/abs/2510.24103)  
 **代码**: [GitHub](https://github.com/pantheon5100/mgaudio)  

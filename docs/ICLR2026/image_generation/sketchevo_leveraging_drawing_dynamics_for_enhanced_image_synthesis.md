@@ -13,8 +13,12 @@ tags:
   - "回滚机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchEvo：用绘画动态过程提升草图引导图像生成
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/sketchevo_leveraging_drawing_dynamics_for_enhanced_image_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tsfxd4jDwJ](https://openreview.net/forum?id=Tsfxd4jDwJ)  
 **代码**: GitHub page (论文称将公开)  

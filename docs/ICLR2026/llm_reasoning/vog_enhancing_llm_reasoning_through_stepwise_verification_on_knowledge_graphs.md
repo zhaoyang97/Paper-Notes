@@ -13,8 +13,12 @@ tags:
   - "自适应修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoG: Enhancing LLM Reasoning through Stepwise Verification on Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/](https://papernotes.org/ICLR2026/llm_reasoning/vog_enhancing_llm_reasoning_through_stepwise_verification_on_knowledge_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0RdAmwfVku](https://openreview.net/forum?id=0RdAmwfVku)  
 **代码**: https://github.com/WenxinAZhao/VoG  

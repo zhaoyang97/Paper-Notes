@@ -7,7 +7,12 @@ tags:
   - "多语言/翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiLiC-Eval: Benchmarking Multilingual LLMs for China's Minority Languages
+
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/](https://papernotes.org/ACL2025/multilingual_mt/milic-eval_benchmarking_multilingual_llms_for_chinas_minority_languages/)  
 
 ## 论文信息
 

@@ -13,8 +13,12 @@ tags:
   - "自洽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^3$L: Reasoning 3D Layouts from Relative Spatial Relations
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/](https://papernotes.org/ICML2026/vlm_reasoning/r3l_reasoning_3d_layouts_from_relative_spatial_relations/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06758](https://arxiv.org/abs/2605.06758)  
 **代码**: 有（github.com/Neal2020GitHub/R3L）  

@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masking Meets Supervision: A Strong Learning Alliance
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/](https://papernotes.org/CVPR2025/model_compression/masking_meets_supervision_a_strong_learning_alliance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2306.11339](https://arxiv.org/abs/2306.11339)  
 **代码**: [https://github.com/naver-ai/augsub](https://github.com/naver-ai/augsub)  

@@ -13,8 +13,12 @@ tags:
   - "KV缓存压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Twilight: Adaptive Attention Sparsity with Hierarchical Top-p Pruning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/](https://papernotes.org/NeurIPS2025/model_compression/twilight_adaptive_attention_sparsity_with_hierarchical_top-p_pruning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2502.02770](https://arxiv.org/abs/2502.02770)  
 **代码**: [https://github.com/tsinghua-ideal/Twilight](https://github.com/tsinghua-ideal/Twilight)  

@@ -13,8 +13,12 @@ tags:
   - "长期对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Memory Capability in Continuous Lifelog Scenario
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/](https://papernotes.org/ACL2026/llm_evaluation/evaluating_memory_capability_in_continuous_lifelog_scenario/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11182](https://arxiv.org/abs/2604.11182)  
 **代码**: [https://github.com/RayNeo-AI-2025/LifeDialBench](https://github.com/RayNeo-AI-2025/LifeDialBench)  

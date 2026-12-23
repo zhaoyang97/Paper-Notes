@@ -13,8 +13,12 @@ tags:
   - "主动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Learning with Low-Rank Structure for Data Selection
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/](https://papernotes.org/ICML2026/learning_theory/active_learning_with_low-rank_structure_for_data_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.16045](https://arxiv.org/abs/2606.16045)  
 **代码**: 未发布  

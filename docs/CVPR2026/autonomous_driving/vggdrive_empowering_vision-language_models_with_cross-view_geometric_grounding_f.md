@@ -12,8 +12,12 @@ tags:
   - "跨视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/](https://papernotes.org/CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20794](https://arxiv.org/abs/2602.20794)  
 **代码**: [https://github.com/WJ-CV/VGGDrive](https://github.com/WJ-CV/VGGDrive)  

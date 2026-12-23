@@ -13,8 +13,12 @@ tags:
   - "分布匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameterization-Based Dataset Distillation of 3D Point Clouds through Learnable Shape Morphing
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/](https://papernotes.org/ICLR2026/model_compression/parameterization-based_dataset_distillation_of_3d_point_clouds_through_learnable/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qe7dKZOtWM](https://openreview.net/forum?id=Qe7dKZOtWM)  
 **代码**: https://github.com/yimjae0/3DDP  

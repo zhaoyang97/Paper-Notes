@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskHand: Generative Masked Modeling for Robust Hand Mesh Reconstruction in the Wild
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/](https://papernotes.org/ICCV2025/human_understanding/maskhand_generative_masked_modeling_for_robust_hand_mesh_reconstruction_in_the_w/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.13393](https://arxiv.org/abs/2412.13393)  
 **代码**: [github.com/m-usamasaleem/MaskHand](https://m-usamasaleem.github.io/publication/MaskHand/MaskHand.html)  

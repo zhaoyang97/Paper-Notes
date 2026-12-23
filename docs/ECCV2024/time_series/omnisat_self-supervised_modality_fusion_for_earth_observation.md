@@ -13,8 +13,12 @@ tags:
   - "PASTIS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSat: Self-Supervised Modality Fusion for Earth Observation
 
+**网页版**: [https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.08351](https://arxiv.org/abs/2404.08351)  
 **代码**: [GitHub](https://github.com/gastruc/OmniSat)  

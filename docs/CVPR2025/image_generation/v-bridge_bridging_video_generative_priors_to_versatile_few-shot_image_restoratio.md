@@ -13,8 +13,12 @@ tags:
   - "all-in-one restoration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-Bridge: Bridging Video Generative Priors to Versatile Few-shot Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/](https://papernotes.org/CVPR2025/image_generation/v-bridge_bridging_video_generative_priors_to_versatile_few-shot_image_restoratio/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13089](https://arxiv.org/abs/2603.13089)  
 **代码**: [V-Bridge](https://github.com/Shenghe-Zheng/V-Bridge) (开源项目)  

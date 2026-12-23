@@ -13,8 +13,12 @@ tags:
   - "可泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoxDreamer: Dreaming Box Corners for Generalizable Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/](https://papernotes.org/ICCV2025/localization_slam/boxdreamer_dreaming_box_corners_for_generalizable_object_pose_estimation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07955](https://arxiv.org/abs/2504.07955)  
 **代码**: [https://zju3dv.github.io/boxdreamer](https://zju3dv.github.io/boxdreamer)  

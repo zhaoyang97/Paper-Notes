@@ -13,8 +13,12 @@ tags:
   - "光学模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Neural Networks for Interferometer Simulations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/](https://papernotes.org/NeurIPS2025/graph_learning/graph_neural_networks_for_interferometer_simulations/)  
 **会议**: NeurIPS 2025 (AI for Science Workshop)  
 **arXiv**: [2512.16051](https://arxiv.org/abs/2512.16051)  
 **代码**: [LIGO GitLab](https://git.ligo.org/uc_riverside/gnn-ifosim)  

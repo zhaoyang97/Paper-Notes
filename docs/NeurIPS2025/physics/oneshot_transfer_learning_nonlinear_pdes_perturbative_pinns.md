@@ -13,8 +13,12 @@ tags:
   - "闭式求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Shot Transfer Learning for Nonlinear PDEs with Perturbative PINNs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/](https://papernotes.org/NeurIPS2025/physics/oneshot_transfer_learning_nonlinear_pdes_perturbative_pinns/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11137](https://arxiv.org/abs/2511.11137)  
 **代码**: 无  

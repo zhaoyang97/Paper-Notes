@@ -13,8 +13,12 @@ tags:
   - "交通布局"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Diffusion Sparks Adaptive Scene Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/](https://papernotes.org/ICCV2025/autonomous_driving/decoupled_diffusion_sparks_adaptive_scene_generation/)  
 **会议**: ICCV2025  
 **arXiv**: [2504.10485](https://arxiv.org/abs/2504.10485)  
 **代码**: [opendrivelab.com/Nexus](https://opendrivelab.com/Nexus)  

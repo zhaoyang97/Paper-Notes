@@ -13,8 +13,12 @@ tags:
   - "对象中心学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sounding that Object: Interactive Object-Aware Image to Audio Generation
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/](https://papernotes.org/ICML2025/audio_speech/sounding_that_object_interactive_object-aware_image_to_audio_generation/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.04214](https://arxiv.org/abs/2506.04214)  
 **代码**: [项目主页](https://tinglok.netlify.app/files/avobject/)  

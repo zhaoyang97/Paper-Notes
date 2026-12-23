@@ -12,8 +12,12 @@ tags:
 - 自适应预测参数
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Diffusion Model Predictions Through Dimensionality
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/](https://papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21419](https://arxiv.org/abs/2601.21419)  
 **OpenReview**: [https://openreview.net/forum?id=NAHtkZBZqR](https://openreview.net/forum?id=NAHtkZBZqR)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/](https://papernotes.org/CVPR2026/llm_safety/no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_No_Way_To_Steal_My_Face_Proactive_Defense_Against_Identity-Preserving_CVPR_2026_paper.html)  
 **领域**: 安全  

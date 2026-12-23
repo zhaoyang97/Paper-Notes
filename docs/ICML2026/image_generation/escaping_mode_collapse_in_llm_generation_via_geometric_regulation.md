@@ -13,8 +13,12 @@ tags:
   - "低秩阻尼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Mode Collapse in LLM Generation via Geometric Regulation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/](https://papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00435](https://arxiv.org/abs/2605.00435)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "游戏玩家预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency Matters: When Time Series Foundation Models Fail Under Spectral Shift
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/](https://papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05619](https://arxiv.org/abs/2511.05619)  
 **代码**: 无  

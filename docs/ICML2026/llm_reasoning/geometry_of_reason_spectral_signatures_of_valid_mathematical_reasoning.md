@@ -13,8 +13,12 @@ tags:
   - "归纳头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry of Reason: Spectral Signatures of Valid Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2601.00791](https://arxiv.org/abs/2601.00791)  
 **代码**: https://github.com/vcnoel/geometry-of-reason  

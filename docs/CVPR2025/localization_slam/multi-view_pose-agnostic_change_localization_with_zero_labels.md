@@ -7,7 +7,12 @@ tags:
   - "几何匹配与定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-View Pose-Agnostic Change Localization with Zero Labels
+
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/](https://papernotes.org/CVPR2025/localization_slam/multi-view_pose-agnostic_change_localization_with_zero_labels/)  
 
 ## 一句话总结
 

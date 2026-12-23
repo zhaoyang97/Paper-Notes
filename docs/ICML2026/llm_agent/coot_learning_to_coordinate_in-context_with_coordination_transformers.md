@@ -13,8 +13,12 @@ tags:
   - "零样本协调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoOT: Learning to Coordinate In-Context with Coordination Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/](https://papernotes.org/ICML2026/llm_agent/coot_learning_to_coordinate_in-context_with_coordination_transformers/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.23549](https://arxiv.org/abs/2506.23549)  
 **代码**: https://coot-project.github.io/coot/ (有 demo)  

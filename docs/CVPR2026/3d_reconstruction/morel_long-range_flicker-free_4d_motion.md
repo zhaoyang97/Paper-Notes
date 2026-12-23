@@ -13,8 +13,12 @@ tags:
   - "锚点表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRel: Long-Range Flicker-Free 4D Motion Modeling via Anchor Relay-based Bidirectional Blending with Hierarchical Densification
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/](https://papernotes.org/CVPR2026/3d_reconstruction/morel_long-range_flicker-free_4d_motion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwak_MoRel_Long-Range_Flicker-Free_4D_Motion_Modeling_via_Anchor_Relay-based_Bidirectioanl_CVPR_2026_paper.html)  
 **代码**: https://cmlab-korea.github.io/MoRel/ (项目页)  

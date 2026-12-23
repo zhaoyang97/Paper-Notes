@@ -12,8 +12,12 @@ tags:
   - "自适应匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/](https://papernotes.org/NeurIPS2025/video_generation/safesora_safe_texttovideo_generation_via_graphical_watermark/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12667](https://arxiv.org/abs/2505.12667)  
 **代码**: [https://github.com/Sugewud/Safe-Sora](https://github.com/Sugewud/Safe-Sora)  

@@ -13,8 +13,12 @@ tags:
   - "神经解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Natural, More Real: Object-aware Gaussian Splatting for 3D Visual Decoding from Human Brain
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/](https://papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_More_Natural_More_Real_Object-aware_Gaussian_Splatting_for_3D_Visual_CVPR_2026_paper.html)  
 **代码**: 待确认  

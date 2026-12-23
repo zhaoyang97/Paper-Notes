@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Redundant Queries in DETR-Based 3D Detection: Unnecessary and Prunable
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/](https://papernotes.org/AAAI2026/autonomous_driving/redundant_queries_in_detr-based_3d_detection_methods_unnecessary_and_prunable/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.02054](https://arxiv.org/abs/2412.02054)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "token级加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised Fine-Tuning and Reinforcement Learning via Dynamic Weighting
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/](https://papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dCm9bBrk5d](https://openreview.net/forum?id=dCm9bBrk5d)  
 **代码**: 有（论文声明已开源实现）  

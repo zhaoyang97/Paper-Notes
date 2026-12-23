@@ -13,8 +13,12 @@ tags:
   - "轨迹拉直"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignFlow: Improving Flow-based Generative Models with Semi-Discrete Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/](https://papernotes.org/ICLR2026/image_generation/alignflow_improving_flow-based_generative_models_with_semi-discrete_optimal_tran/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nTCF3QNsIN](https://openreview.net/forum?id=nTCF3QNsIN)  
 **代码**: https://github.com/konglk1203/AlignFlow  

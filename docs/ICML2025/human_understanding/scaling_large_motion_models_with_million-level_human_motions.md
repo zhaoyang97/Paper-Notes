@@ -8,8 +8,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Large Motion Models with Million-Level Human Motions
 
+**网页版**: [https://papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/](https://papernotes.org/ICML2025/human_understanding/scaling_large_motion_models_with_million-level_human_motions/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.03311](https://arxiv.org/abs/2410.03311)  
 **领域**: 人体理解  

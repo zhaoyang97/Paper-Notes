@@ -13,8 +13,12 @@ tags:
   - "RAFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEA-Flow3D: Simplified, Efficient, and Accurate Scene Flow via Spatial Vector Sampling and Multi-scale Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/](https://papernotes.org/CVPR2026/others/sea-flow3d_simplified_efficient_and_accurate_scene_flow_via_spatial_vector_sampl/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ling_SEA-Flow3D_Simplified_Efficient_and_Accurate_Scene_Flow_via_Spatial_Vector_CVPR_2026_paper.html)  
 **代码**: https://github.com/HanLingsgjk/SEAFLOW3D  

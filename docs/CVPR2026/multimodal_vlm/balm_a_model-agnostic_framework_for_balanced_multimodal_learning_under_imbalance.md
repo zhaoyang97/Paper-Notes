@@ -13,8 +13,12 @@ tags:
   - "Feature Calibration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BALM: A Model-Agnostic Framework for Balanced Multimodal Learning under Imbalanced Missing Rates
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/](https://papernotes.org/CVPR2026/multimodal_vlm/balm_a_model-agnostic_framework_for_balanced_multimodal_learning_under_imbalance/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19718](https://arxiv.org/abs/2603.19718)  
 **代码**: [https://github.com/np4s/BALM_CVPR2026.git](https://github.com/np4s/BALM_CVPR2026.git)  

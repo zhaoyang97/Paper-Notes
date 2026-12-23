@@ -14,8 +14,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating SAE Interpretability Without Generating Explanations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/](https://papernotes.org/ICLR2026/interpretability/evaluating_sae_interpretability_without_generating_explanations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHhMs642rR](https://openreview.net/forum?id=kHhMs642rR)  
 **代码**: 待确认  

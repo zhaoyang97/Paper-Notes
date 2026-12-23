@@ -13,8 +13,12 @@ tags:
   - "锚点查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-Supervised Panoptic Segmentation via Estimating Pseudo Labels from Learnable Distance
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 分割 / 弱监督学习  

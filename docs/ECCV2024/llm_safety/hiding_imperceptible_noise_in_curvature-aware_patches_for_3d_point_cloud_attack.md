@@ -13,8 +13,12 @@ tags:
   - "几何不可感知性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hiding Imperceptible Noise in Curvature-Aware Patches for 3D Point Cloud Attack
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/](https://papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 安全  

@@ -13,8 +13,12 @@ tags:
   - "大场景渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon-GS: Unified 3D Gaussian Splatting for Large-Scale Aerial-to-Ground Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/](https://papernotes.org/CVPR2025/3d_reconstruction/horizon-gs_unified_3d_gaussian_splatting_for_large-scale_aerial-to-ground_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01745](https://arxiv.org/abs/2412.01745)  
 **代码**: [https://city-super.github.io/horizon-gs/](https://city-super.github.io/horizon-gs/)  

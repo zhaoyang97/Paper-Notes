@@ -14,8 +14,12 @@ tags:
   - "optimal reasoning effort"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Thinking-Optimal Scaling of Test-Time Compute for LLM Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/](https://papernotes.org/NeurIPS2025/llm_reasoning/towards_thinking-optimal_scaling_of_test-time_compute_for_llm_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18080](https://arxiv.org/abs/2502.18080)  
 **代码**: [RUCBM/TOPS](https://github.com/RUCBM/TOPS)  

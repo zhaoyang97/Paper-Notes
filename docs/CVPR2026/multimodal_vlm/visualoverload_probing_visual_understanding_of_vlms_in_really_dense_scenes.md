@@ -13,8 +13,12 @@ tags:
   - "逻辑一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualOverload: Probing Visual Understanding of VLMs in Really Dense Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/](https://papernotes.org/CVPR2026/multimodal_vlm/visualoverload_probing_visual_understanding_of_vlms_in_really_dense_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.25339](https://arxiv.org/abs/2509.25339)  
 **代码**: https://paulgavrikov.github.io/visualoverload (评测服务器 + 私有真值)  

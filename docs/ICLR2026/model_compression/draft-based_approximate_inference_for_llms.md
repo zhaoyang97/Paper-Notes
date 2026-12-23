@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Draft-based Approximate Inference for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/](https://papernotes.org/ICLR2026/model_compression/draft-based_approximate_inference_for_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.08373](https://arxiv.org/abs/2506.08373)  
 **代码**: [GitHub](https://github.com/furiosa-ai/draft-based-approx-llm)  

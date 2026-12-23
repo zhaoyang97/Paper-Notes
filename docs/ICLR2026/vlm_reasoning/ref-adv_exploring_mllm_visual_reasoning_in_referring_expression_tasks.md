@@ -13,8 +13,12 @@ tags:
   - "Shortcut Suppression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/](https://papernotes.org/ICLR2026/vlm_reasoning/ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23898](https://arxiv.org/abs/2602.23898)  
 **代码**: [https://ref-adv.github.io/](https://ref-adv.github.io/)  

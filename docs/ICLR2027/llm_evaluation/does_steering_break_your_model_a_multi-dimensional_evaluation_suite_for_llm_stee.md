@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/](https://papernotes.org/ICLR2027/llm_evaluation/does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07722](https://arxiv.org/abs/2610.07722)  
 **OpenReview**: [https://openreview.net/forum?id=d57mTGAPPY](https://openreview.net/forum?id=d57mTGAPPY)  

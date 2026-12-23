@@ -13,8 +13,12 @@ tags:
   - "密度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2ICount: Enhancing Cross-modal Understanding for Zero-Shot Counting
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/](https://papernotes.org/CVPR2025/object_detection/t2icount_enhancing_cross-modal_understanding_for_zero-shot_counting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20625](https://arxiv.org/abs/2502.20625)  
 **代码**: [https://github.com/cha15yq/T2ICount](https://github.com/cha15yq/T2ICount)  

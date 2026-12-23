@@ -13,8 +13,12 @@ tags:
   - "表格数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Synthetic Data from Sliced Chebyshev Moments
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/](https://papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.42081](https://arxiv.org/abs/2610.42081)  
 **OpenReview**: [https://openreview.net/forum?id=abP8U1HyAH](https://openreview.net/forum?id=abP8U1HyAH)  

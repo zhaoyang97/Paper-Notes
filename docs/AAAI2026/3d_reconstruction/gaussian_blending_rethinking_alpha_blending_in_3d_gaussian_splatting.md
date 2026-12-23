@@ -13,8 +13,12 @@ tags:
   - "像素内空间分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Blending: Rethinking Alpha Blending in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/](https://papernotes.org/AAAI2026/3d_reconstruction/gaussian_blending_rethinking_alpha_blending_in_3d_gaussian_splatting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15102](https://arxiv.org/abs/2511.15102)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "自我验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Cognition Inspired RAG with Knowledge Graph for Complex Problem Solving
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/](https://papernotes.org/AAAI2026/graph_learning/human_cognition_inspired_rag_with_knowledge_graph_for_complex_problem_solving/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.06567](https://arxiv.org/abs/2503.06567)  
 **代码**: [https://github.com/cy623/RAG.git](https://github.com/cy623/RAG.git)  

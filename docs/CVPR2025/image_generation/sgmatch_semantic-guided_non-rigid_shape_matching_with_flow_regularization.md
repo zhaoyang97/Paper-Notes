@@ -13,8 +13,12 @@ tags:
   - "跨注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGMatch: Semantic-Guided Non-Rigid Shape Matching with Flow Regularization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/](https://papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12937](https://arxiv.org/abs/2603.12937)  
 **代码**: 无  

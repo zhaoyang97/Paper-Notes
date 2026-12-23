@@ -13,8 +13,12 @@ tags:
   - "视频扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HarmoVid: Relightful Video Portrait Harmonization
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/](https://papernotes.org/CVPR2026/video_generation/harmovid_relightful_video_portrait_harmonization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.28811](https://arxiv.org/abs/2605.28811)  
 **代码**: https://chedgekorea.github.io/HarmoVid (项目主页)  

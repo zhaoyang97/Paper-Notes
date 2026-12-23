@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAMM: Bidirectional Autoregressive Motion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19435](https://arxiv.org/abs/2403.19435)  
 **代码**: [https://exitudio.github.io/BAMM-page](https://exitudio.github.io/BAMM-page)  

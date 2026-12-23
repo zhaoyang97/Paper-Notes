@@ -13,8 +13,12 @@ tags:
   - "马尔可夫转移核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/](https://papernotes.org/ICLR2027/computational_biology/finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11318](https://arxiv.org/abs/2610.11318)  
 **OpenReview**: [https://openreview.net/forum?id=CvdXzwOP6G](https://openreview.net/forum?id=CvdXzwOP6G)  

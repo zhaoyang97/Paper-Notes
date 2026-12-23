@@ -13,8 +13,12 @@ tags:
   - "ViCLAS数据库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Binary Encoded Crime Linkage Analysis Using Siamese Network
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/](https://papernotes.org/AAAI2026/interpretability/enhancing_binary_encoded_crime_linkage_analysis_using_siamese_network/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07651](https://arxiv.org/abs/2511.07651)  
 **代码**: [https://github.com/AlberTgarY/CrimeLinkageSiamese](https://github.com/AlberTgarY/CrimeLinkageSiamese)  

@@ -13,8 +13,12 @@ tags:
   - "1-NFE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Mean Flows: On the Challenges of Fastforward Generative Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/](https://papernotes.org/CVPR2026/image_generation/improved_mean_flows_on_the_challenges_of_fastforward_generative_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Geng_Improved_Mean_Flows_On_the_Challenges_of_Fastforward_Generative_Models_CVPR_2026_paper.html)  
 **代码**: 复用原 MeanFlow 公开代码（论文未单列新仓库）  

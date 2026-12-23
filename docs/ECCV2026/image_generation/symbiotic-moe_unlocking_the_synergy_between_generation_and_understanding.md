@@ -13,8 +13,12 @@ tags:
   - "路由坍塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symbiotic-MoE: Unlocking the Synergy between Generation and Understanding
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/](https://papernotes.org/ECCV2026/image_generation/symbiotic-moe_unlocking_the_synergy_between_generation_and_understanding/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.07753](https://arxiv.org/abs/2604.07753)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "distribution robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Prototypical Ensembles Improve Robustness to Subpopulation Shift
 
+**网页版**: [https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/](https://papernotes.org/ICML2025/others/diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift/)  
 **会议**: ICML2025  
 **arXiv**: [2505.23027](https://arxiv.org/abs/2505.23027)  
 **代码**: [minhto2802/dpe4subpop](https://github.com/minhto2802/dpe4subpop)  

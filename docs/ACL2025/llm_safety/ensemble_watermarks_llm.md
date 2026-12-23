@@ -13,8 +13,12 @@ tags:
   - "acrostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ensemble Watermarks for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/](https://papernotes.org/ACL2025/llm_safety/ensemble_watermarks_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.19563](https://arxiv.org/abs/2411.19563)  
 **代码**: [GitHub](https://github.com/CommodoreEU/ensemble-watermark)  

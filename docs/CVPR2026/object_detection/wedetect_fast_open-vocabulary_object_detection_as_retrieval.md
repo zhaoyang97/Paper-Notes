@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeDetect: Fast Open-Vocabulary Object Detection as Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/](https://papernotes.org/CVPR2026/object_detection/wedetect_fast_open-vocabulary_object_detection_as_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_WeDetect_Fast_Open-Vocabulary_Object_Detection_as_Retrieval_CVPR_2026_paper.html)  
 **代码**: https://github.com/WeChatCV/WeDetect  

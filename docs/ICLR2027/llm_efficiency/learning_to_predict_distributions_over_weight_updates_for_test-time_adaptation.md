@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Predict Distributions over Weight Updates for Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/](https://papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01934](https://arxiv.org/abs/2610.01934)  
 **OpenReview**: [https://openreview.net/forum?id=JXYRjlh1Wh](https://openreview.net/forum?id=JXYRjlh1Wh)  

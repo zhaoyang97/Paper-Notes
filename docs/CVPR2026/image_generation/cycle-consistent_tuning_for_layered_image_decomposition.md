@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cycle-Consistent Tuning for Layered Image Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/](https://papernotes.org/CVPR2026/image_generation/cycle-consistent_tuning_for_layered_image_decomposition/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20989](https://arxiv.org/abs/2602.20989)  
 **代码**: 无（有项目主页）  

@@ -13,8 +13,12 @@ tags:
   - "表示变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CC-Tuning: A Cross-Lingual Connection Mechanism for Improving Joint Multilingual Supervised Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/](https://papernotes.org/ACL2025/multilingual_mt/cc-tuning_a_cross-lingual_connection_mechanism_for_improving_joint_multilingual_/)  
 **会议**: ACL 2025 Main Conference (Long Paper)  
 **arXiv**: [2506.00875](https://arxiv.org/abs/2506.00875)  
 **代码**: 无  

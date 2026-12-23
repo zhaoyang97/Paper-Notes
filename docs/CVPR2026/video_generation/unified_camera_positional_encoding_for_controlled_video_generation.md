@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Camera Positional Encoding for Controlled Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/](https://papernotes.org/CVPR2026/video_generation/unified_camera_positional_encoding_for_controlled_video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.07237](https://arxiv.org/abs/2512.07237)  
 **代码**: [https://github.com/chengzhag/UCPE](https://github.com/chengzhag/UCPE)  

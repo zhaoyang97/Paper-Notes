@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Do Transformers Learn Implicit Reasoning?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/](https://papernotes.org/NeurIPS2025/interpretability/how_do_transformers_learn_implicit_reasoning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23653](https://arxiv.org/abs/2505.23653)  
 **代码**: [GitHub](https://github.com/Jiaran-Ye/ImplicitReasoning)  

@@ -13,8 +13,12 @@ tags:
   - "语言类型学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Acquisition of Shared Grammatical Representations in Bilingual Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/](https://papernotes.org/ACL2025/llm_nlp/on_the_acquisition_of_shared_grammatical_representations_in_bilingual_language_m/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03962](https://arxiv.org/abs/2503.03962)  
 **代码**: 无  

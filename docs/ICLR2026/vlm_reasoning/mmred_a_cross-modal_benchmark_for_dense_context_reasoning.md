@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMReD: A Cross-Modal Benchmark for Dense Context Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/mmred_a_cross-modal_benchmark_for_dense_context_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H6fM44DOHP](https://openreview.net/forum?id=H6fM44DOHP)  
 **代码**: 待确认  

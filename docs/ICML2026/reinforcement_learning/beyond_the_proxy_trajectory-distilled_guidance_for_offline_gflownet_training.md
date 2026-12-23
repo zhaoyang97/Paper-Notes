@@ -13,8 +13,12 @@ tags:
   - "无代理奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Proxy: Trajectory-Distilled Guidance for Offline GFlowNet Training
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/](https://papernotes.org/ICML2026/reinforcement_learning/beyond_the_proxy_trajectory-distilled_guidance_for_offline_gflownet_training/)  
 **会议**: ICML2026  
 **arXiv**: [2505.20110](https://arxiv.org/abs/2505.20110)  
 **代码**: https://github.com/Chenruishuo/TD-GFN  

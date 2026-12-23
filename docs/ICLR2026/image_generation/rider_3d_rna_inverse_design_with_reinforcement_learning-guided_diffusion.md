@@ -13,8 +13,12 @@ tags:
   - "DDPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIDER: 3D RNA Inverse Design with Reinforcement Learning-Guided Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/](https://papernotes.org/ICLR2026/image_generation/rider_3d_rna_inverse_design_with_reinforcement_learning-guided_diffusion/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16548](https://arxiv.org/abs/2602.16548)  
 **代码**: —  

@@ -12,8 +12,12 @@ tags:
   - "稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merge Hijacking: Backdoor Attacks to Model Merging of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/](https://papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/)  
 **会议**: ACL 2025 (main)  
 **arXiv**: [2505.23561](https://arxiv.org/abs/2505.23561)  
 **代码**: 无  

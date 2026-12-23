@@ -14,8 +14,12 @@ tags:
   - "INR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KernelFusion: Zero-Shot Blind Super-Resolution via Patch Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/](https://papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wED9O48qmH](https://openreview.net/forum?id=wED9O48qmH)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "深度条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Using Diffusion Priors for Video Amodal Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/](https://papernotes.org/CVPR2025/segmentation/using_diffusion_priors_for_video_amodal_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04623](https://arxiv.org/abs/2412.04623)  
 **代码**: 无  

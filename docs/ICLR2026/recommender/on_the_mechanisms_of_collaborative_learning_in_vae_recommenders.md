@@ -13,8 +13,12 @@ tags:
   - "锚点正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Mechanisms of Collaborative Learning in VAE Recommenders
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/](https://papernotes.org/ICLR2026/recommender/on_the_mechanisms_of_collaborative_learning_in_vae_recommenders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uiTUuRbFsb](https://openreview.net/forum?id=uiTUuRbFsb)  
 **代码**: https://github.com/amazon-science/PIAVAE  

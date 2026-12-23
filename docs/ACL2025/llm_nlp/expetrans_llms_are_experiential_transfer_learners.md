@@ -13,8 +13,12 @@ tags:
   - "自主学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpeTrans: LLMs Are Experiential Transfer Learners
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/](https://papernotes.org/ACL2025/llm_nlp/expetrans_llms_are_experiential_transfer_learners/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23191](https://arxiv.org/abs/2505.23191)  
 **代码**: 无  

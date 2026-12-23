@@ -12,8 +12,12 @@ tags:
   - "自适应思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counterfactual VLA: Self-Reflective Vision-Language-Action Model with Adaptive Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/](https://papernotes.org/CVPR2026/autonomous_driving/counterfactual_vla_self-reflective_vision-language-action_model_with_adaptive_re/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Counterfactual_VLA_Self-Reflective_Vision-Language-Action_Model_with_Adaptive_Reasoning_CVPR_2026_paper.html)  
 **代码**: 无（NVIDIA 内部数据集，未开源）  

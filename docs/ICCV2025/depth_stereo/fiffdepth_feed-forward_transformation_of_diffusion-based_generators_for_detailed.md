@@ -13,8 +13,12 @@ tags:
   - "细节保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiffDepth: Feed-forward Transformation of Diffusion-Based Generators for Detailed Depth Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/](https://papernotes.org/ICCV2025/depth_stereo/fiffdepth_feed-forward_transformation_of_diffusion-based_generators_for_detailed/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00671](https://arxiv.org/abs/2412.00671)  
 **代码**: [项目主页](https://yunpeng1998.github.io/FiffDepth/)  

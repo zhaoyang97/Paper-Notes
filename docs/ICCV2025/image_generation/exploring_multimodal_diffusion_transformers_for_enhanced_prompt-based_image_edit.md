@@ -13,8 +13,12 @@ tags:
   - "Flux.1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Multimodal Diffusion Transformers for Enhanced Prompt-based Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/](https://papernotes.org/ICCV2025/image_generation/exploring_multimodal_diffusion_transformers_for_enhanced_prompt-based_image_edit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07519](https://arxiv.org/abs/2508.07519)  
 **代码**: 无  

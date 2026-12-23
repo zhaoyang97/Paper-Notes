@@ -13,8 +13,12 @@ tags:
   - "逆强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Distillation: A Temporal Difference Imitation Learning Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/](https://papernotes.org/AAAI2026/reinforcement_learning/language_model_distillation_a_temporal_difference_imitation_learning_perspective/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.20335](https://arxiv.org/abs/2505.20335)  
 **代码**: 无  

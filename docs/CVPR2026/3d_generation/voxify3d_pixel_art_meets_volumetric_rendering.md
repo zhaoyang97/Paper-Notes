@@ -13,8 +13,12 @@ tags:
   - "Gumbel-Softmax 离散量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Voxify3D: Pixel Art Meets Volumetric Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/](https://papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.07834](https://arxiv.org/abs/2512.07834)  
 **代码**: [项目主页](https://yichuanh.github.io/Voxify-3D/)  

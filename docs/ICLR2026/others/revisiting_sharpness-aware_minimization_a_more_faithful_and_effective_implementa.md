@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Sharpness-Aware Minimization: A More Faithful and Effective Implementation
+
+**网页版**: [https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/](https://papernotes.org/ICLR2026/others/revisiting_sharpness-aware_minimization_a_more_faithful_and_effective_implementa/)  
 
 ## 元信息
 - **会议**: ICLR 2026

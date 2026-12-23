@@ -12,8 +12,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far is Video Generation from World Model: A Physical Law Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/](https://papernotes.org/ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.02385](https://arxiv.org/abs/2411.02385)  
 **代码**: 无（项目页面：[phyworld.github.io](https://phyworld.github.io)）  

@@ -13,8 +13,12 @@ tags:
   - "资源理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Language Models' Evaluations of Games
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/](https://papernotes.org/ICLR2026/llm_evaluation/evaluating_language_models_evaluations_of_games/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kefUcn22mk](https://openreview.net/forum?id=kefUcn22mk)  
 **代码**: 待确认  

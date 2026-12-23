@@ -12,8 +12,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Redistribution via Gaussian Process Likelihood Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/](https://papernotes.org/AAAI2026/others/reward_redistribution_via_gaussian_process_likelihood_estimation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.17409](https://arxiv.org/abs/2503.17409)  
 **代码**: [GitHub](https://github.com/xiao-1120/AAAI-LRR)  

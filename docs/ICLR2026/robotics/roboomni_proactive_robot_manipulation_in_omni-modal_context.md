@@ -13,8 +13,12 @@ tags:
   - "人机确认"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboOmni: Proactive Robot Manipulation in Omni-modal Context
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/](https://papernotes.org/ICLR2026/robotics/roboomni_proactive_robot_manipulation_in_omni-modal_context/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OJh7oBCYhL](https://openreview.net/forum?id=OJh7oBCYhL)  
 **代码**: https://github.com/OpenMOSS/RoboOmni  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/](https://papernotes.org/ICLR2026/video_understanding/memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FtdbdoGbk3](https://openreview.net/forum?id=FtdbdoGbk3)  
 **代码**: 待确认  

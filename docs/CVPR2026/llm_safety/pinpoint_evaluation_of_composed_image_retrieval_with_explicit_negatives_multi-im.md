@@ -13,8 +13,12 @@ tags:
   - "语言鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PinPoint: Evaluation of Composed Image Retrieval with Explicit Negatives, Multi-Image Queries, and Paraphrase Testing
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/](https://papernotes.org/CVPR2026/llm_safety/pinpoint_evaluation_of_composed_image_retrieval_with_explicit_negatives_multi-im/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04598](https://arxiv.org/abs/2603.04598)  
 **代码**: 无（数据集和评测代码开源）  

@@ -13,8 +13,12 @@ tags:
   - "下游偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Are Bad Dice Players: LLMs Struggle to Generate Random Numbers from Statistical Distributions
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/](https://papernotes.org/ACL2026/llm_evaluation/large_language_models_are_bad_dice_players_llms_struggle_to_generate_random_numb/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05414](https://arxiv.org/abs/2601.05414)  
 **代码**: [GitHub](https://github.com/Mininda/LLM_Bad_Dice_Player)  

@@ -13,8 +13,12 @@ tags:
   - "图像复原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Adaptive Diffusion Sampling for Inverse Problems Without Task-Specific Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/](https://papernotes.org/ICLR2026/image_restoration/noise-adaptive_diffusion_sampling_for_inverse_problems_without_task-specific_tun/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Yfk4ex3Z1G](https://openreview.net/forum?id=Yfk4ex3Z1G)  
 **代码**: https://github.com/NA-HMC/NA-HMC  

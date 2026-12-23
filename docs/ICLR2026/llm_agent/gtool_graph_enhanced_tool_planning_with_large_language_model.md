@@ -12,8 +12,12 @@ tags:
   - "缺失依赖预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTool: Graph Enhanced Tool Planning with Large Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/](https://papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bn47cqGQ7l](https://openreview.net/forum?id=bn47cqGQ7l)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Lightroom"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RetouchIQ: MLLM Agents for Instruction-Based Image Retouching with Generalist Reward
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/](https://papernotes.org/CVPR2026/llm_agent/retouchiq_mllm_agents_for_instruction-based_image_retouching_with_generalist_rew/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RetouchIQ_MLLM_Agents_for_Instruction-Based_Image_Retouching_with_Generalist_Reward_CVPR_2026_paper.html)  
 **代码**: 未公开  

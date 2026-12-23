@@ -13,8 +13,12 @@ tags:
   - "长视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data and Training Recipes
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/](https://papernotes.org/CVPR2026/vlm_efficiency/minicpm-v_45_cooking_efficient_mllms_via_architecture_data_and_training_recipe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_MiniCPM-V_4.5_Cooking_Efficient_MLLMs_via_Architecture_Data_and_Training_CVPR_2026_paper.html)  
 **代码**: 有（MiniCPM-V Code and Model，官方开源）  

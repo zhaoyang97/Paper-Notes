@@ -13,8 +13,12 @@ tags:
   - "多视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RA-RRG: Multimodal Retrieval-Augmented Radiology Report Generation with Key Phrase Extraction
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/](https://papernotes.org/ACL2026/medical_nlp/ra-rrg_multimodal_retrieval-augmented_radiology_report_generation_with_key_phras/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2504.07415](https://arxiv.org/abs/2504.07415)  
 **代码**: [GitHub](https://github.com/deepnoid-ai/RA-RRG)  

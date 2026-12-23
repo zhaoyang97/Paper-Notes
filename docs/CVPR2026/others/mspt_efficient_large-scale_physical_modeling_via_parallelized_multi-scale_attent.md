@@ -12,8 +12,12 @@ tags:
   - "CFD 代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSPT: Efficient Large-Scale Physical Modeling via Parallelized Multi-Scale Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/](https://papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Curvo_MSPT_Efficient_Large-Scale_Physical_Modeling_via_Parallelized_Multi-Scale_Attention_CVPR_2026_paper.html)  
 **代码**: https://github.com/pedrocurvo/mspt （有）  

@@ -14,8 +14,12 @@ tags:
   - "证据追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIMSCheck: Leveraging LLMs for AI-Assisted Review of Modern Slavery Statements Across Jurisdictions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/](https://papernotes.org/ACL2025/llm_nlp/aimscheck_modern_slavery/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01671](https://arxiv.org/abs/2506.01671)  
 **领域**: LLM/NLP, 法律合规  

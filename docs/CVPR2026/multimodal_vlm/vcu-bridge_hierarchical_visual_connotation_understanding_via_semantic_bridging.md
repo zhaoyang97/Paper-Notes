@@ -13,8 +13,12 @@ tags:
   - "MLLM诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VCU-Bridge: Hierarchical Visual Connotation Understanding via Semantic Bridging
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/](https://papernotes.org/CVPR2026/multimodal_vlm/vcu-bridge_hierarchical_visual_connotation_understanding_via_semantic_bridging/)  
 **会议**: CVPR 2026  
 **代码**: [vcu-bridge.github.io](https://vcu-bridge.github.io)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_VCU-Bridge_Hierarchical_Visual_Connotation_Understanding_via_Semantic_Bridging_CVPR_2026_paper.html)  

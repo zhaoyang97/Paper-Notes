@@ -13,8 +13,12 @@ tags:
   - "人口公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goldilocks Test Sets for Face Verification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/](https://papernotes.org/CVPR2026/human_understanding/goldilocks_test_sets_for_face_verification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Goldilocks_Test_Sets_for_Face_Verification_CVPR_2026_paper.html)  
 **代码**: https://github.com/HaiyuWu/SOTA-FaceRecognition-Train-and-Test  

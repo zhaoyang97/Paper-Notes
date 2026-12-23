@@ -14,8 +14,12 @@ tags:
   - "置信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAlign: Leveraging Uncertainty Estimations for Factuality Alignment on Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/](https://papernotes.org/ACL2025/llm_safety/ualign_leveraging_uncertainty_estimations_for_factuality_alignment_on_large_lang/)  
 **会议**: ACL2025  
 **arXiv**: [2412.11803](https://arxiv.org/abs/2412.11803)  
 **代码**: [AmourWaltz/UAlign](https://github.com/AmourWaltz/UAlign)  

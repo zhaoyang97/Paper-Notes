@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Unified Representation of Invariant-Specific Features in Missing Modality Face Anti-Spoofing
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/](https://papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)  
 **会议**: ECCV 2024  
 **论文链接**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3248_ECCV_2024_paper.php)
 **代码**: 无  

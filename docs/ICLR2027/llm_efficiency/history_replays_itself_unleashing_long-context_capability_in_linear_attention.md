@@ -13,8 +13,12 @@ tags:
   - "证据重放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # History Replays Itself: Unleashing Long-Context Capability in Linear Attention
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/](https://papernotes.org/ICLR2027/llm_efficiency/history_replays_itself_unleashing_long-context_capability_in_linear_attention/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15715](https://arxiv.org/abs/2610.15715)  
 **OpenReview**: [https://openreview.net/forum?id=Q9UhSURI9U](https://openreview.net/forum?id=Q9UhSURI9U)  

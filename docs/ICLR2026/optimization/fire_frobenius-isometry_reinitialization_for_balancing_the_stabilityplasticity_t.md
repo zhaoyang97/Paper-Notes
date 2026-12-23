@@ -14,8 +14,12 @@ tags:
   - "continual learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIRE: Frobenius-Isometry Reinitialization for Balancing the Stability–Plasticity Tradeoff
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/](https://papernotes.org/ICLR2026/optimization/fire_frobenius-isometry_reinitialization_for_balancing_the_stabilityplasticity_t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CfZLxT3zIZ](https://openreview.net/forum?id=CfZLxT3zIZ)  
 **代码**: [https://isaac7778.github.io/fire/](https://isaac7778.github.io/fire/)  

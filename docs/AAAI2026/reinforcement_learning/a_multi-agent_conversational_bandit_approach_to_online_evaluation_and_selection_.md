@@ -13,8 +13,12 @@ tags:
   - "对话式选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Conversational Bandit Approach to Online Evaluation and Selection of User-Aligned LLM Responses
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/](https://papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2501.01849](https://arxiv.org/abs/2501.01849)  
 **代码**: [https://github.com/TarferSoul/MACO](https://github.com/TarferSoul/MACO)  

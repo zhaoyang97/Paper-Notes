@@ -13,8 +13,12 @@ tags:
   - "错误分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Evaluation of Infrared Small Target Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/](https://papernotes.org/NeurIPS2025/object_detection/rethinking_evaluation_of_infrared_small_target_detection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16888](https://arxiv.org/abs/2509.16888)  
 **代码**: [GitHub](https://github.com/lartpang/PyIRSTDMetrics)  

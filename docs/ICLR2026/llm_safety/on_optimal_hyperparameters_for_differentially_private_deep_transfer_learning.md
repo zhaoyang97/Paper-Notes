@@ -13,8 +13,12 @@ tags:
   - "超参数调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Optimal Hyperparameters for Differentially Private Deep Transfer Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/](https://papernotes.org/ICLR2026/llm_safety/on_optimal_hyperparameters_for_differentially_private_deep_transfer_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V3fEo612nE](https://openreview.net/forum?id=V3fEo612nE)  
 **代码**: 待确认  

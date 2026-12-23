@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReWeaver: Towards Simulation-Ready and Topology-Accurate Garment Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/reweaver_towards_simulation-ready_and_topology-accurate_garment_reconstruction/)  
 **会议**: CVPR2026  
 **arXiv**: [2601.16672](https://arxiv.org/abs/2601.16672)  
 **作者**: Ming Li, Hui Shan, Kai Zheng, Chentao Shen, Siyu Liu, Yanwei Fu, Zhen Chen, Xiangru Huang

@@ -13,8 +13,12 @@ tags:
   - "无分类器引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechOp: Inference-Time Task Composition for Generative Speech Processing
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/](https://papernotes.org/ICLR2026/audio_speech/speechop_inference-time_task_composition_for_generative_speech_processing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eLsEjjFODE](https://openreview.net/forum?id=eLsEjjFODE)  
 **项目页**: [https://justinlovelace.github.io/projects/speechop](https://justinlovelace.github.io/projects/speechop)  

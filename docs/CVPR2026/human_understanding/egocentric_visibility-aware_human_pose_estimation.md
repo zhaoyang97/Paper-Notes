@@ -13,8 +13,12 @@ tags:
   - "VR/AR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Egocentric Visibility-Aware Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/](https://papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Egocentric_Visibility-Aware_Human_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 未开源（无）  

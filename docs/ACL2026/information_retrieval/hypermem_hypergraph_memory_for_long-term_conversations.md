@@ -13,8 +13,12 @@ tags:
   - "LoCoMo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperMem: Hypergraph Memory for Long-Term Conversations
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/](https://papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.08256](https://arxiv.org/abs/2604.08256)  
 **代码**: 将开源（论文脚注声明 "source code is about to be released"）  

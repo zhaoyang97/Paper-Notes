@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalCLIP: Causally-Informed Feature Disentanglement and Filtering for Generalizable Detection of Generated Images
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/](https://papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13285](https://arxiv.org/abs/2512.13285)  
 **代码**: 无  

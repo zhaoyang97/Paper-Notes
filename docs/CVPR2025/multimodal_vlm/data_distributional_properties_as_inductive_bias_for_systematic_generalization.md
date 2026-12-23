@@ -13,8 +13,12 @@ tags:
   - "多模态MLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Distributional Properties as Inductive Bias for Systematic Generalization
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/](https://papernotes.org/CVPR2025/multimodal_vlm/data_distributional_properties_as_inductive_bias_for_systematic_generalization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20499](https://arxiv.org/abs/2502.20499)  
 **代码**: [https://github.com/fdelrio89/data-systematic](https://github.com/fdelrio89/data-systematic)  

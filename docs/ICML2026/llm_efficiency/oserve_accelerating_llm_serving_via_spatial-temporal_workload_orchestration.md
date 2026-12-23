@@ -13,8 +13,12 @@ tags:
   - "在线模型切换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OServe: Accelerating LLM Serving via Spatial-Temporal Workload Orchestration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/](https://papernotes.org/ICML2026/llm_efficiency/oserve_accelerating_llm_serving_via_spatial-temporal_workload_orchestration/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.12151](https://arxiv.org/abs/2602.12151)  
 **代码**: 无  

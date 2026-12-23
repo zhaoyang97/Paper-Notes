@@ -13,8 +13,12 @@ tags:
   - "解纠缠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-occurring Associated REtained concepts in Diffusion Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/](https://papernotes.org/ICLR2026/image_generation/co-occurring_associated_retained_concepts_in_diffusion_unlearning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ryc7jKP6H9](https://openreview.net/forum?id=Ryc7jKP6H9)  
 **代码**: https://github.com/damilab/CARE  

@@ -13,8 +13,12 @@ tags:
   - "宽深联合缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matryoshka Language Model Suites
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/](https://papernotes.org/ICLR2027/llm_pretraining/matryoshka_language_model_suites/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.09703](https://arxiv.org/abs/2608.09703)  
 **代码**: [https://huggingface.co/nthngdy/matryoshka-3B](https://huggingface.co/nthngdy/matryoshka-3B)  

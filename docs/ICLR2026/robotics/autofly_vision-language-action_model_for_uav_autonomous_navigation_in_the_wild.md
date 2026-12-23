@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoFly: Vision-Language-Action Model for UAV Autonomous Navigation in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/](https://papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09657](https://arxiv.org/abs/2602.09657)  
 **代码**: [https://xiaolousun.github.io/AutoFly](https://xiaolousun.github.io/AutoFly)  

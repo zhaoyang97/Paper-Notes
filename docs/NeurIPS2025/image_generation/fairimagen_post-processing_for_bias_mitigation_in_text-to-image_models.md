@@ -13,8 +13,12 @@ tags:
   - "文本到图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairImagen: Post-Processing for Bias Mitigation in Text-to-Image Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/](https://papernotes.org/NeurIPS2025/image_generation/fairimagen_post-processing_for_bias_mitigation_in_text-to-image_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21363](https://arxiv.org/abs/2510.21363)  
 **代码**: [fuzihaofzh/FairImagen](https://github.com/fuzihaofzh/FairImagen)  

@@ -13,8 +13,12 @@ tags:
   - "regression detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentEval: DAG-Structured Step-Level Evaluation for Agentic Workflows with Error Propagation Tracking
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/](https://papernotes.org/ACL2026/llm_evaluation/agenteval_dag-structured_step-level_evaluation_for_agentic_workflows_with_error_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23581](https://arxiv.org/abs/2604.23581)  
 **代码**: https://github.com/bettyguo/AgentEval (有)  

@@ -13,8 +13,12 @@ tags:
   - "LoRA专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIDO: 基于场景感知与重要性引导动态优化的可泛化 AI 生成图像检测
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/](https://papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.html)  
 **代码**: 无  

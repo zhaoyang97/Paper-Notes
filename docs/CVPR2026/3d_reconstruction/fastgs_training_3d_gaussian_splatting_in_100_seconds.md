@@ -13,8 +13,12 @@ tags:
   - "剪枝策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastGS: Training 3D Gaussian Splatting in 100 Seconds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/](https://papernotes.org/CVPR2026/3d_reconstruction/fastgs_training_3d_gaussian_splatting_in_100_seconds/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.04283](https://arxiv.org/abs/2511.04283)  
 **代码**: [fastgs.github.io](https://fastgs.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "帧级条件注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-InBetween: Generating Object State Transitions in Ego-Centric Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/](https://papernotes.org/CVPR2026/video_generation/ego-inbetween_generating_object_state_transitions_in_ego-centric_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Ego-InBetween_Generating_Object_State_Transitions_in_Ego-Centric_Videos_CVPR_2026_paper.html)  
 **代码**: 无  

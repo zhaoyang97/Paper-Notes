@@ -13,8 +13,12 @@ tags:
   - "后训练压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeSTD: LLM Compression via Learning-based Sparse Tensor Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/](https://papernotes.org/ICLR2026/model_compression/lestd_llm_compression_via_learning-based_sparse_tensor_decomposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0oHaazjMUX](https://openreview.net/forum?id=0oHaazjMUX)  
 **代码**: 待确认  

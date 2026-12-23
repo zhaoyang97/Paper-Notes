@@ -13,8 +13,12 @@ tags:
   - "距离防御绕过"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eliminate Distance Differences Induced by Backdoor Attacks: Layer-Selective Training and Clipping to Mask Backdoor Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/](https://papernotes.org/CVPR2026/llm_safety/eliminate_distance_differences_induced_by_backdoor_attacks_layer-selective_train/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Eliminate_Distance_Differences_Induced_by_Backdoor_Attacks_Layer-Selective_Training_and_CVPR_2026_paper.html)  
 **代码**: 未公开  

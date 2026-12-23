@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Interpretation of Training-Time Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/](https://papernotes.org/ICCV2025/interpretability/a_unified_interpretation_of_training-time_out-of-distribution_detection/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 可解释性  

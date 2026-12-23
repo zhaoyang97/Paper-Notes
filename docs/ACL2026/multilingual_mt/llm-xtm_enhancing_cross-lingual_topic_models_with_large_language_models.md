@@ -13,8 +13,12 @@ tags:
   - "QA 式文档对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-XTM: Enhancing Cross-Lingual Topic Models with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/](https://papernotes.org/ACL2026/multilingual_mt/llm-xtm_enhancing_cross-lingual_topic_models_with_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.03299](https://arxiv.org/abs/2605.03299)  
 **代码**: https://github.com/tienphat140205/LLM-XTM (有)  

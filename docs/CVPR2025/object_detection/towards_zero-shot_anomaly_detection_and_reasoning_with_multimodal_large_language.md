@@ -13,8 +13,12 @@ tags:
   - "工业检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Zero-Shot Anomaly Detection and Reasoning with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/](https://papernotes.org/CVPR2025/object_detection/towards_zero-shot_anomaly_detection_and_reasoning_with_multimodal_large_language/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07601](https://arxiv.org/abs/2502.07601)  
 **代码**: [https://xujiacong.github.io/Anomaly-OV/](https://xujiacong.github.io/Anomaly-OV/)  

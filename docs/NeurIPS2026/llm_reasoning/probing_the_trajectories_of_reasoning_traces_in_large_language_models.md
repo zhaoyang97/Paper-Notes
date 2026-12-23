@@ -13,8 +13,12 @@ tags:
   - "跨模型救援"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing the Trajectories of Reasoning Traces in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/probing_the_trajectories_of_reasoning_traces_in_large_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23163](https://arxiv.org/abs/2601.23163)  
 **OpenReview**: [https://openreview.net/forum?id=SqFPT2YE5W](https://openreview.net/forum?id=SqFPT2YE5W)  

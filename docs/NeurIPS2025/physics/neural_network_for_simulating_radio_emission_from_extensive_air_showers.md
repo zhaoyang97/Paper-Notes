@@ -13,8 +13,12 @@ tags:
   - "Xmax重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Network for Simulating Radio Emission from Extensive Air Showers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/](https://papernotes.org/NeurIPS2025/physics/neural_network_for_simulating_radio_emission_from_extensive_air_showers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.21407](https://arxiv.org/abs/2512.21407)  
 **代码**: [有](https://anonymous.4open.science/r/radio_nn-21BF/)  

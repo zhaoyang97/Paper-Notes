@@ -13,8 +13,12 @@ tags:
   - "disjunctive syllogism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RULEBREAKERS: Challenging LLMs at the Crossroads between Formal Logic and Human-like Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/](https://papernotes.org/ICML2025/llm_nlp/rulebreakers_challenging_llms_at_the_crossroads_between_formal_logic_and_human-l/)  
 **会议**: ICML 2025  
 **作者**: Jason Chan, Robert Gaizauskas, Zhixue Zhao (University of Sheffield)  
 **arXiv**: [2410.16502](https://arxiv.org/abs/2410.16502)  

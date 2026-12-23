@@ -13,8 +13,12 @@ tags:
   - "CLIP 蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReAlign: Generalizable Image Forgery Detection via Reasoning-Aligned Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/](https://papernotes.org/CVPR2026/vlm_reasoning/realign_generalizable_image_forgery_detection_via_reasoning-aligned_representati/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.16080](https://arxiv.org/abs/2605.16080)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "委托代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/](https://papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2505.21627](https://arxiv.org/abs/2505.21627)  
 **代码**: https://github.com/Human-Centric-Machine-Learning/token-pricing (有)  

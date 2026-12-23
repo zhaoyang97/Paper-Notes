@@ -13,8 +13,12 @@ tags:
   - "数据污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deprecating Benchmarks: Criteria and Framework
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/](https://papernotes.org/ICML2025/recommender/deprecating_benchmarks_criteria_and_framework/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.06434](https://arxiv.org/abs/2507.06434)  
 **代码**: 无  

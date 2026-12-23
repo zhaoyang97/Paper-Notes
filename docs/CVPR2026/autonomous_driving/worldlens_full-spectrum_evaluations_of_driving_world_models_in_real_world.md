@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/](https://papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.10958](https://arxiv.org/abs/2512.10958)  
 **代码**: https://github.com/worldbench/WorldLens (有)  

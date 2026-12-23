@@ -13,8 +13,12 @@ tags:
   - "PerfForge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/](https://papernotes.org/NeurIPS2025/aigc_detection/synthesizing_performance_constraints_for_evaluating_and_improving_code_efficienc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23471](https://arxiv.org/abs/2505.23471)  
 **代码**: [https://github.com/UChiSeclab/perfforge](https://github.com/UChiSeclab/perfforge)  

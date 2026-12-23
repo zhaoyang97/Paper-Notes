@@ -13,8 +13,12 @@ tags:
   - "零样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Graph Foundation Models: Learning Generalities Across Graphs via Task-Trees
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/](https://papernotes.org/ICML2025/graph_learning/towards_graph_foundation_models_learning_generalities_across_graphs_via_task-tre/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.16441](https://arxiv.org/abs/2412.16441)  
 **代码**: [GIT](https://github.com/Zehong-Wang/GIT)  

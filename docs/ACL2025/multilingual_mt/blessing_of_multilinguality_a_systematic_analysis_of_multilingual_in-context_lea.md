@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blessing of Multilinguality: A Systematic Analysis of Multilingual In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/](https://papernotes.org/ACL2025/multilingual_mt/blessing_of_multilinguality_a_systematic_analysis_of_multilingual_in-context_lea/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.11364](https://arxiv.org/abs/2502.11364)  
 **代码**: [GitHub](https://github.com/yileitu/multilingual_icl)  

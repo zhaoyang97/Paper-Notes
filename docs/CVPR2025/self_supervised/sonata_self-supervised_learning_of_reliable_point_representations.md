@@ -13,8 +13,12 @@ tags:
   - "语义表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonata: Self-Supervised Learning of Reliable Point Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/](https://papernotes.org/CVPR2025/self_supervised/sonata_self-supervised_learning_of_reliable_point_representations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16429](https://arxiv.org/abs/2503.16429)  
 **代码**: [GitHub](https://github.com/facebookresearch/sonata)  

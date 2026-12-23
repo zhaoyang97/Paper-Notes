@@ -13,8 +13,12 @@ tags:
   - "连续控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional-Clamp PPO
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/](https://papernotes.org/ICLR2027/reinforcement_learning/directional-clamp_ppo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2511.02577](https://arxiv.org/abs/2511.02577)  
 **OpenReview**: [https://openreview.net/forum?id=lH0M1pddPH](https://openreview.net/forum?id=lH0M1pddPH)  

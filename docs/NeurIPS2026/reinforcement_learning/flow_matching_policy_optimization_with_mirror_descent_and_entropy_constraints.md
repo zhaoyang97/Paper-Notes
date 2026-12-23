@@ -12,8 +12,12 @@ tags:
   - "熵约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching Policy Optimization with Mirror Descent and Entropy Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/](https://papernotes.org/NeurIPS2026/reinforcement_learning/flow_matching_policy_optimization_with_mirror_descent_and_entropy_constraints/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17685](https://arxiv.org/abs/2603.17685)  
 **OpenReview**: [https://openreview.net/forum?id=zxpb2T9sJT](https://openreview.net/forum?id=zxpb2T9sJT)  

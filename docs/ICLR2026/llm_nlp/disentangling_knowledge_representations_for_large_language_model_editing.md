@@ -12,8 +12,12 @@ tags:
   - "locate-then-edit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Knowledge Representations for Large Language Model Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/](https://papernotes.org/ICLR2026/llm_nlp/disentangling_knowledge_representations_for_large_language_model_editing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PmRBeF2umZ](https://openreview.net/forum?id=PmRBeF2umZ)  
 **代码**: 待确认  

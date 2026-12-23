@@ -13,8 +13,12 @@ tags:
   - "神经细胞自动机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intelligence from Learnable Novelty
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/](https://papernotes.org/ICLR2027/learning_theory/intelligence_from_learnable_novelty/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.18433](https://arxiv.org/abs/2607.18433)  
 **OpenReview**: [https://openreview.net/forum?id=gXNJmkvOLi](https://openreview.net/forum?id=gXNJmkvOLi)  

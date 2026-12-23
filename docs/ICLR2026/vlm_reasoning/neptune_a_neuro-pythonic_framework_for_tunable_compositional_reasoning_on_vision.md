@@ -15,8 +15,12 @@ tags:
   - "领域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NePTune: A Neuro-Pythonic Framework for Tunable Compositional Reasoning on Vision-Language
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/](https://papernotes.org/ICLR2026/vlm_reasoning/neptune_a_neuro-pythonic_framework_for_tunable_compositional_reasoning_on_vision/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8H0TkSusWI](https://openreview.net/forum?id=8H0TkSusWI)  
 **代码**: [https://github.com/HLR/NePTune](https://github.com/HLR/NePTune)  

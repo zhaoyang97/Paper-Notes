@@ -14,8 +14,12 @@ tags:
   - "robustness diagnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gauge-invariant Representation Holonomy
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/](https://papernotes.org/ICLR2026/interpretability/gauge-invariant_representation_holonomy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=czJqKToDGq](https://openreview.net/forum?id=czJqKToDGq)  
 **代码**: 待确认（作者承诺开源 code + seeded configs）  

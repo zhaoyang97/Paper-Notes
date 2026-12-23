@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERE: Similarity-based Expert Re-routing for Efficient Batch Decoding in MoE Models
+
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/](https://papernotes.org/ICLR2026/model_compression/sere_similarity-based_expert_re-routing_for_efficient_batch_decoding_in_moe_mode/)  
 
 ## 基本信息
 

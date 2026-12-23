@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Viewpoint Shows it Best? Language for Weakly Supervising View Selection in Multi-view Instructional Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/](https://papernotes.org/CVPR2025/others/which_viewpoint_shows_it_best_language_for_weakly_supervising_view_selection_in_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.08753](https://arxiv.org/abs/2411.08753)  
 **代码**: [https://vision.cs.utexas.edu/projects/which-view-shows-it-best](https://vision.cs.utexas.edu/projects/which-view-shows-it-best)  

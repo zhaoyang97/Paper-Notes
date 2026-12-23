@@ -12,8 +12,12 @@ tags:
   - "统一表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Dense Prediction of Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09344](https://arxiv.org/abs/2503.09344)  
 **代码**: 无  

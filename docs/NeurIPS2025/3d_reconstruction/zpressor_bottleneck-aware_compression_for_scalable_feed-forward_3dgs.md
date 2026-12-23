@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZPressor: Bottleneck-Aware Compression for Scalable Feed-Forward 3DGS
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/](https://papernotes.org/NeurIPS2025/3d_reconstruction/zpressor_bottleneck-aware_compression_for_scalable_feed-forward_3dgs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23734](https://arxiv.org/abs/2505.23734)  
 **代码**: [项目主页](https://lhmd.top/zpressor)  

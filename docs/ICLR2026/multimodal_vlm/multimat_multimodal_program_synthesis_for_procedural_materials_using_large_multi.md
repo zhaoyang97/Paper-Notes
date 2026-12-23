@@ -13,8 +13,12 @@ tags:
   - "Substance Designer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiMat: Multimodal Program Synthesis for Procedural Materials using Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/](https://papernotes.org/ICLR2026/multimodal_vlm/multimat_multimodal_program_synthesis_for_procedural_materials_using_large_multi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22151](https://arxiv.org/abs/2509.22151)  
 **代码**: 无  

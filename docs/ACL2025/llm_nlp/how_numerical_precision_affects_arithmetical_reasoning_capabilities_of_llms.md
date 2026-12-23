@@ -13,8 +13,12 @@ tags:
   - "量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Numerical Precision Affects Arithmetical Reasoning Capabilities of LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/](https://papernotes.org/ACL2025/llm_nlp/how_numerical_precision_affects_arithmetical_reasoning_capabilities_of_llms/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2410.13857](https://arxiv.org/abs/2410.13857)  
 **代码**: 无  

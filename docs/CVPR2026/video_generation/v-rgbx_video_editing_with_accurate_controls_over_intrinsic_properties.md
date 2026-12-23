@@ -13,8 +13,12 @@ tags:
   - "重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-RGBX: Video Editing with Accurate Controls over Intrinsic Properties
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/](https://papernotes.org/CVPR2026/video_generation/v-rgbx_video_editing_with_accurate_controls_over_intrinsic_properties/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_V-RGBX_Video_Editing_with_Accurate_Controls_over_Intrinsic_Properties_CVPR_2026_paper.html)  
 **代码**: 项目页 https://aleafy.github.io/vrgbx/ （未见开源代码）  

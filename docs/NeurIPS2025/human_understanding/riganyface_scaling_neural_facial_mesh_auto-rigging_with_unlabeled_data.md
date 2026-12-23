@@ -13,8 +13,12 @@ tags:
   - "2D监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RigAnyFace: Scaling Neural Facial Mesh Auto-Rigging with Unlabeled Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/](https://papernotes.org/NeurIPS2025/human_understanding/riganyface_scaling_neural_facial_mesh_auto-rigging_with_unlabeled_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18601](https://arxiv.org/abs/2511.18601)  
 **代码**: [GitHub](https://wenchao-m.github.io/RigAnyFace.github.io)  

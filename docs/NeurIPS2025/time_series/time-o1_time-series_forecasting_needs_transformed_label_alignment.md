@@ -12,8 +12,12 @@ tags:
   - "去相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-O1: Time-Series Forecasting Needs Transformed Label Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/](https://papernotes.org/NeurIPS2025/time_series/time-o1_time-series_forecasting_needs_transformed_label_alignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17847](https://arxiv.org/abs/2505.17847)  
 **代码**: [有](https://github.com/Master-PLC/Time-o1)  

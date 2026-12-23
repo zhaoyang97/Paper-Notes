@@ -13,8 +13,12 @@ tags:
   - "磁性预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust and Interpretable Adaptation of Equivariant Materials Foundation Models via Sparsity-promoting Fine-tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/](https://papernotes.org/ICLR2026/physics/robust_and_interpretable_adaptation_of_equivariant_materials_foundation_models_v/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=moBqB1CUym](https://openreview.net/forum?id=moBqB1CUym)  
 **代码**: 见补充材料（Supplementary Materials）  

@@ -14,8 +14,12 @@ tags:
   - "regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Retain Set Matters for LLM Unlearning? A Case Study on Entity Unlearning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/](https://papernotes.org/ACL2025/llm_safety/which_retain_set_matters_for_llm_unlearning_a_case_study_on_entity_unlearning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11441](https://arxiv.org/abs/2502.11441)  
 **代码**: 未公开  

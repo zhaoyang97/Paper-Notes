@@ -15,8 +15,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/seethrough3d_occlusion_aware_3d_control_in_text-to-image_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23359](https://arxiv.org/abs/2602.23359)  
 **代码**: [项目主页](https://seethrough3d.github.io)  

@@ -12,8 +12,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training the Untrainable: Introducing Inductive Bias via Representational Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/](https://papernotes.org/NeurIPS2025/others/training_the_untrainable_introducing_inductive_bias_via_representational_alignme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.20035](https://arxiv.org/abs/2410.20035)  
 **代码**: [GitHub](https://untrainable-networks.github.io)  

@@ -14,8 +14,12 @@ tags:
   - "robotic manipulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyScensis: Physics-Augmented LLM Agents for Complex Physical Scene Arrangement
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/](https://papernotes.org/ICLR2026/llm_agent/physcensis_physics-augmented_llm_agents_for_complex_physical_scene_arrangement/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.14968](https://arxiv.org/abs/2602.14968)  
 **代码**: [项目页面](https://physcensis.github.io)  

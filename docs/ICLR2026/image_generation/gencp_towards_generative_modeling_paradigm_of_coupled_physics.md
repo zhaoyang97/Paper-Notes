@@ -13,8 +13,12 @@ tags:
   - "decoupled training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCP: Towards Generative Modeling Paradigm of Coupled Physics
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/](https://papernotes.org/ICLR2026/image_generation/gencp_towards_generative_modeling_paradigm_of_coupled_physics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19541](https://arxiv.org/abs/2601.19541)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/GenCP)  

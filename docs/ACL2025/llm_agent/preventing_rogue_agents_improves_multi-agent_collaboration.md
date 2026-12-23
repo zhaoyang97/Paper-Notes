@@ -13,8 +13,12 @@ tags:
   - "WhoDunitEnv"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preventing Rogue Agents Improves Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/](https://papernotes.org/ACL2025/llm_agent/preventing_rogue_agents_improves_multi-agent_collaboration/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.05986](https://arxiv.org/abs/2502.05986)  
 **代码**: [有](https://github.com/Ohav/rogue-agents)  

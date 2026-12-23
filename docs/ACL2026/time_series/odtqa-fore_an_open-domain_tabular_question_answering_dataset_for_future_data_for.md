@@ -13,8 +13,12 @@ tags:
   - "real estate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/](https://papernotes.org/ACL2026/time_series/odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.02433](https://arxiv.org/abs/2606.02433)  
 **代码**: https://github.com/jensenw1/ODTQA-FoRe  

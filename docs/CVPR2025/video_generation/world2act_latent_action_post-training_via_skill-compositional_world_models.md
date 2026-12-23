@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World2Act: Latent Action Post-Training via Skill-Compositional World Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/](https://papernotes.org/CVPR2025/video_generation/world2act_latent_action_post-training_via_skill-compositional_world_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10422](https://arxiv.org/abs/2603.10422)  
 **代码**: [https://wm2act.github.io/](https://wm2act.github.io/)  

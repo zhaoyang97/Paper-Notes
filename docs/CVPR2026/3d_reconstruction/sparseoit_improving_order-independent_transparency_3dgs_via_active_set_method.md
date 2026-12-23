@@ -13,8 +13,12 @@ tags:
   - "稀疏优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseOIT: Improving Order-Independent Transparency 3DGS via Active Set Method
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/](https://papernotes.org/CVPR2026/3d_reconstruction/sparseoit_improving_order-independent_transparency_3dgs_via_active_set_method/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SparseOIT_Improving_Order-Independent_Transparency_3DGS_via_Active_Set_Method_CVPR_2026_paper.html)  
 **代码**: https://wentaoyang19.github.io/SparseOIT.github.io/ （项目主页）  

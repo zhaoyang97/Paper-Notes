@@ -13,8 +13,12 @@ tags:
   - "高帧率深度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 240FPS Stereo Vision from Monocular Mixed Spikes
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/](https://papernotes.org/CVPR2026/depth_stereo/240fps_stereo_vision_from_monocular_mixed_spikes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiaokaiti_240FPS_Stereo_Vision_from_Monocular_Mixed_Spikes_CVPR_2026_paper.html)  
 **代码**: https://github.com/yongqiye00/MonoSpikeStereo  

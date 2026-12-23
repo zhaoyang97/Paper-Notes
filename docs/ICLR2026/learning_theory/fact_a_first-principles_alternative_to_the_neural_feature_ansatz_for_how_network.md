@@ -14,8 +14,12 @@ tags:
   - "grokking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FACT: a first-principles alternative to the Neural Feature Ansatz for how networks learn representations
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/](https://papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j4964wtJMz](https://openreview.net/forum?id=j4964wtJMz)  
 **代码**: 待确认  

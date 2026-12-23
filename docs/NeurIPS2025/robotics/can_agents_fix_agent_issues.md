@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Agents Fix Agent Issues?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/](https://papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20749](https://arxiv.org/abs/2505.20749)  
 **代码**: [https://github.com/alfin06/AgentIssue-Bench](https://github.com/alfin06/AgentIssue-Bench)  

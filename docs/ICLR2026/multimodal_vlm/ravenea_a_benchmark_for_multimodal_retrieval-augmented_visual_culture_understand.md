@@ -13,8 +13,12 @@ tags:
   - "图像描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAVENEA: A Benchmark for Multimodal Retrieval-Augmented Visual Culture Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/](https://papernotes.org/ICLR2026/multimodal_vlm/ravenea_a_benchmark_for_multimodal_retrieval-augmented_visual_culture_understand/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.14462](https://arxiv.org/abs/2505.14462)  
 **代码**: [https://jiaangli.github.io/ravenea](https://jiaangli.github.io/ravenea)  

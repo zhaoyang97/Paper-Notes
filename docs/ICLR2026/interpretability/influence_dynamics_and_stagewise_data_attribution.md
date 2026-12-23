@@ -14,8 +14,12 @@ tags:
   - "相变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence Dynamics and Stagewise Data Attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/](https://papernotes.org/ICLR2026/interpretability/influence_dynamics_and_stagewise_data_attribution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8epkNiuAQC](https://openreview.net/forum?id=8epkNiuAQC)  
 **代码**: 待确认  

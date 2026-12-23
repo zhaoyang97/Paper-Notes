@@ -13,8 +13,12 @@ tags:
   - "子任务规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForeAct: Steering Your VLA with Efficient Visual Foresight Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/](https://papernotes.org/CVPR2026/robotics/foreact_steering_your_vla_with_efficient_visual_foresight_planning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_ForeAct_Steering_Your_VLA_with_Efficient_Visual_Foresight_Planning_CVPR_2026_paper.html)  
 **代码**: https://github.com/mit-han-lab/foreact  

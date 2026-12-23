@@ -13,8 +13,12 @@ tags:
   - "数据污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Leaderboard: Rethinking Medical Benchmarks for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/](https://papernotes.org/ACL2026/medical_nlp/beyond_the_leaderboard_rethinking_medical_benchmarks_for_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.04325](https://arxiv.org/abs/2508.04325)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "单样本适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACE: SPike-Aware Consistency Enhancement for Test-Time Adaptation in Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/](https://papernotes.org/NeurIPS2025/others/space_spike-aware_consistency_enhancement_for_test-time_adaptation_in_spiking_ne/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.02298](https://arxiv.org/abs/2504.02298)  
 **代码**: [GitHub](https://github.com/ethanxyluo/SPACE)  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparkle: A Robust and Versatile Representation for Point Cloud-based Human Motion Capture
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/](https://papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0blfYtdJES](https://openreview.net/forum?id=0blfYtdJES)  
 **代码**: 无  

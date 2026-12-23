@@ -13,8 +13,12 @@ tags:
   - "推理时控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Guided Adaptive Negative Prompting for Creative Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/](https://papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JzA6d2II4Q](https://openreview.net/forum?id=JzA6d2II4Q)  
 **代码**: 待发布  

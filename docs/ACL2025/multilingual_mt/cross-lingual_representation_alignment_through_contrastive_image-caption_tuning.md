@@ -13,8 +13,12 @@ tags:
   - "多语言表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Representation Alignment Through Contrastive Image-Caption Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/](https://papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.13628](https://arxiv.org/abs/2505.13628)  
 **代码**: 有 (github.com/nkrasner/cl-clip-align)  

@@ -13,8 +13,12 @@ tags:
   - "浅层安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/](https://papernotes.org/NeurIPS2026/llm_safety/steering_externalities_benign_activation_steering_unintentionally_increases_jail/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04896](https://arxiv.org/abs/2602.04896)  
 **OpenReview**: [https://openreview.net/forum?id=0NZZS2IYP6](https://openreview.net/forum?id=0NZZS2IYP6)  

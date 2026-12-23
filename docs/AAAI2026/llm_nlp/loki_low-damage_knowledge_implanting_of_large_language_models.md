@@ -13,8 +13,12 @@ tags:
   - "FFN知识存储"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoKI: Low-damage Knowledge Implanting of Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/loki_low-damage_knowledge_implanting_of_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.22120](https://arxiv.org/abs/2505.22120)  
 **代码**: [https://github.com/Nexround/LoKI](https://github.com/Nexround/LoKI)  

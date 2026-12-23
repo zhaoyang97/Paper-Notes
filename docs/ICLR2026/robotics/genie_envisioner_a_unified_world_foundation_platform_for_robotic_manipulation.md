@@ -14,8 +14,12 @@ tags:
   - "Cross-Embodiment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Genie Envisioner: A Unified World Foundation Platform for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/genie_envisioner_a_unified_world_foundation_platform_for_robotic_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fHLtSxDFKC](https://openreview.net/forum?id=fHLtSxDFKC)  
 **代码/主页**: [https://genie-envisioner.github.io](https://genie-envisioner.github.io)  

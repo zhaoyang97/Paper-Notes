@@ -15,8 +15,12 @@ tags:
   - "METIS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Graph Transformers Necessary? Efficient Long-Range Message Passing with Fractal Nodes in MPNNs
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/](https://papernotes.org/AAAI2026/graph_learning/are_graph_transformers_necessary_efficient_long-range_messag/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.13010](https://arxiv.org/abs/2511.13010)  
 **代码**: [https://github.com/jeongwhanchoi/MPNN-FN](https://github.com/jeongwhanchoi/MPNN-FN)  

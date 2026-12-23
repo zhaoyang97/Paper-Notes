@@ -13,8 +13,12 @@ tags:
   - "语义区分性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending One-Step Image Generation from Class Labels to Text via Discriminative Text Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/](https://papernotes.org/CVPR2026/image_generation/emf_meanflow_text_to_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.18168](https://arxiv.org/abs/2604.18168)  
 **代码**: [https://github.com/AMAP-ML/EMF](https://github.com/AMAP-ML/EMF)  

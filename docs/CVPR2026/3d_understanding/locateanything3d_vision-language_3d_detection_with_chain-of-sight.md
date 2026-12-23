@@ -13,8 +13,12 @@ tags:
   - "开放词表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocateAnything3D: Vision-Language 3D Detection with Chain-of-Sight
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/](https://papernotes.org/CVPR2026/3d_understanding/locateanything3d_vision-language_3d_detection_with_chain-of-sight/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Man_LocateAnything3D_Vision-Language_3D_Detection_with_Chain-of-Sight_CVPR_2026_paper.html)  
 **代码**: 无（⚠️ 论文正文未给出地址）  

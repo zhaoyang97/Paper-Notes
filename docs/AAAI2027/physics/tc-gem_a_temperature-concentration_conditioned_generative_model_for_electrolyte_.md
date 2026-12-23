@@ -13,8 +13,12 @@ tags:
   - "分子动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design
 
+**网页版**: [https://papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/](https://papernotes.org/AAAI2027/physics/tc-gem_a_temperature-concentration_conditioned_generative_model_for_electrolyte_/)  
 **会议**: AAAI 2027（录用为作者自报，未经独立核实）  
 **arXiv**: [2612.08840](https://arxiv.org/abs/2612.08840)  
 **代码**: [https://github.com/ScienceOne-AI/S1-Electrolyte](https://github.com/ScienceOne-AI/S1-Electrolyte)  

@@ -13,8 +13,12 @@ tags:
   - "电影级质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserving Source Video Realism: High-Fidelity Face Swapping for Cinematic Quality
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/](https://papernotes.org/CVPR2026/image_generation/preserving_source_video_realism_high-fidelity_face_swapping_for_cinematic_qualit/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.07951](https://arxiv.org/abs/2512.07951)  
 **代码**: [项目页面](https://aim-uofa.github.io/LivingSwap)  

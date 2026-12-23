@@ -13,8 +13,12 @@ tags:
   - "self-verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVISE: Learning to Refine at Test-Time via Intrinsic Self-Verification
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/](https://papernotes.org/ICML2025/reinforcement_learning/revise_learning_to_refine_at_test-time_via_intrinsic_self-verification/)  
 **会议**: ICML2025  
 **arXiv**: [2502.14565](https://arxiv.org/abs/2502.14565)  
 **代码**: [github.com/seunghyukoh/revise](https://github.com/seunghyukoh/revise)  

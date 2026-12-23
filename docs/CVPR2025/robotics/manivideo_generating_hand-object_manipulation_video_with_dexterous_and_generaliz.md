@@ -13,8 +13,12 @@ tags:
   - "Objaverse"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManiVideo: Generating Hand-Object Manipulation Video with Dexterous and Generalizable Grasping
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/](https://papernotes.org/CVPR2025/robotics/manivideo_generating_hand-object_manipulation_video_with_dexterous_and_generaliz/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16212](https://arxiv.org/abs/2412.16212)  
 **代码**: 待确认  

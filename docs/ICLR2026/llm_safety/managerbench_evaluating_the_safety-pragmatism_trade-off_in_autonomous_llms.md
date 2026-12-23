@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManagerBench: Evaluating the Safety-Pragmatism Trade-off in Autonomous LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/](https://papernotes.org/ICLR2026/llm_safety/managerbench_evaluating_the_safety-pragmatism_trade-off_in_autonomous_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KsmTaPygR9](https://openreview.net/forum?id=KsmTaPygR9)  
 **代码**: [https://technion-cs-nlp.github.io/ManagerBench-website/](https://technion-cs-nlp.github.io/ManagerBench-website/)  

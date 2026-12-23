@@ -13,8 +13,12 @@ tags:
   - "能力可迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron-Aware Data Selection in Instruction Tuning for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uq6UWRgzMr](https://openreview.net/forum?id=uq6UWRgzMr)  
 **代码**: 开源跨任务神经元特征库 + Alpaca-NAIT 数据集（论文承诺开源，链接待确认）  

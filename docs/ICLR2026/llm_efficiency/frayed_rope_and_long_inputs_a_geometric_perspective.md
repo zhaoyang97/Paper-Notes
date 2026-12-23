@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frayed RoPE and Long Inputs: A Geometric Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/](https://papernotes.org/ICLR2026/llm_efficiency/frayed_rope_and_long_inputs_a_geometric_perspective/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W8ZXfNaqku](https://openreview.net/forum?id=W8ZXfNaqku)  
 **领域**: LLM效率  

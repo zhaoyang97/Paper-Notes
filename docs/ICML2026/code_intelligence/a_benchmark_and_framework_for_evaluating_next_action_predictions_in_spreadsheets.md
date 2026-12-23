@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Benchmark and Framework for Evaluating Next Action Predictions in Spreadsheets
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/](https://papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13802](https://arxiv.org/abs/2606.13802)  
 **代码**: https://github.com/Tej-55/NAPE  

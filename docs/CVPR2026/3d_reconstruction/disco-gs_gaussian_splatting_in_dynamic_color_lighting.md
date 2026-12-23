@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disco-GS: Gaussian Splatting in Dynamic Color Lighting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/](https://papernotes.org/CVPR2026/3d_reconstruction/disco-gs_gaussian_splatting_in_dynamic_color_lighting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_Disco-GS_Gaussian_Splatting_in_Dynamic_Color_Lighting_CVPR_2026_paper.html)  
 **代码**: https://github.com/akumar005/Disco-GS  

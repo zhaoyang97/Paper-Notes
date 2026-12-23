@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebRPG: Automatic Web Rendering Parameters Generation for Visual Presentation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/](https://papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15502](https://arxiv.org/abs/2407.15502)  
 **领域**: 图像生成

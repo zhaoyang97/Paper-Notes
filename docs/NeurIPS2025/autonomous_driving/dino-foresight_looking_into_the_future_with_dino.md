@@ -14,8 +14,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DINO-Foresight: Looking into the Future with DINO
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/](https://papernotes.org/NeurIPS2025/autonomous_driving/dino-foresight_looking_into_the_future_with_dino/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.11673](https://arxiv.org/abs/2412.11673)  
 **主页**: [https://dino-foresight.github.io/](https://dino-foresight.github.io/)

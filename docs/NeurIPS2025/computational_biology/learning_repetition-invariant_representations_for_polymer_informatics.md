@@ -13,8 +13,12 @@ tags:
   - "分子表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Repetition-Invariant Representations for Polymer Informatics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/](https://papernotes.org/NeurIPS2025/computational_biology/learning_repetition-invariant_representations_for_polymer_informatics/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10726](https://arxiv.org/abs/2505.10726)  
 **代码**: 有  

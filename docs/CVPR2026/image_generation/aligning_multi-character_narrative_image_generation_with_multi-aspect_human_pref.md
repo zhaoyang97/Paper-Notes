@@ -13,8 +13,12 @@ tags:
   - "多角色个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Multi-Character Narrative Image Generation with Multi-Aspect Human Preferences
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/](https://papernotes.org/CVPR2026/image_generation/aligning_multi-character_narrative_image_generation_with_multi-aspect_human_pref/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Aligning_Multi-Character_Narrative_Image_Generation_with_Multi-Aspect_Human_Preferences_CVPR_2026_paper.html)  
 **代码**: 未公开  

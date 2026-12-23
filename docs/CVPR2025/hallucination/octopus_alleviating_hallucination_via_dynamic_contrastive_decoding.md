@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/](https://papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00361](https://arxiv.org/abs/2503.00361)  
 **代码**: [https://github.com/LijunZhang01/Octopus](https://github.com/LijunZhang01/Octopus)  

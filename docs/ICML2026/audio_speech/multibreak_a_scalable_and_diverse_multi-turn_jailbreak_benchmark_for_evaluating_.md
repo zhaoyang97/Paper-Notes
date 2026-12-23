@@ -13,8 +13,12 @@ tags:
   - "LLM 红队"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/](https://papernotes.org/ICML2026/audio_speech/multibreak_a_scalable_and_diverse_multi-turn_jailbreak_benchmark_for_evaluating_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01687](https://arxiv.org/abs/2605.01687)  
 **代码**: 无  

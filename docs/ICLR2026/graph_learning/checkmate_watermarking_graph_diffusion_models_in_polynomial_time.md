@@ -13,8 +13,12 @@ tags:
   - "棋盘随机矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CheckMate! Watermarking Graph Diffusion Models in Polynomial Time
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/](https://papernotes.org/ICLR2026/graph_learning/checkmate_watermarking_graph_diffusion_models_in_polynomial_time/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=92fliNrbxY](https://openreview.net/forum?id=92fliNrbxY)  
 **代码**: https://github.com/r-gheda/checkwate  

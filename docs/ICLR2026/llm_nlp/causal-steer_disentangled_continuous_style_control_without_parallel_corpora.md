@@ -14,8 +14,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Steer: Disentangled Continuous Style Control without Parallel Corpora
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/](https://papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yfiOYXvsX5](https://openreview.net/forum?id=yfiOYXvsX5)  
 **代码**: [https://github.com/APTX574/Causal-Steer](https://github.com/APTX574/Causal-Steer)  

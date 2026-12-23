@@ -13,8 +13,12 @@ tags:
   - "质量引导过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMSR@XLLM25: Less is More: Enhancing Structured Multi-Agent Reasoning via Quality-Guided Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/](https://papernotes.org/ACL2025/model_compression/llmsrxllm25_less_is_more_enhancing_structured_multi-agent_reasoning_via_quality-/)  
 **会议**: ACL 2025 (XLLM Workshop)  
 **arXiv**: [2504.16408](https://arxiv.org/abs/2504.16408)  
 **代码**: [GitHub](https://github.com/JhCircle/Less-is-More)  

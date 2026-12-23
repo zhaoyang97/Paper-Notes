@@ -13,8 +13,12 @@ tags:
   - "Offline DDQN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Hierarchical Dialogue Policy Learning for Legal Inquisitive Conversational Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/](https://papernotes.org/ACL2026/llm_nlp/dual_hierarchical_dialogue_policy_learning_for_legal_inquisitive_conversational_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14057](https://arxiv.org/abs/2605.14057)  
 **代码**: 论文脚注提到 Git repository，未给出公开链接  

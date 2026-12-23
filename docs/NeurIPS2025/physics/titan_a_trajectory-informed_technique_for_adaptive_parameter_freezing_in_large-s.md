@@ -13,8 +13,12 @@ tags:
   - "深度学习辅助量子计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TITAN: A Trajectory-Informed Technique for Adaptive Parameter Freezing in Large-Scale VQE
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/](https://papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15193](https://arxiv.org/abs/2509.15193)  
 **代码**: GitHub (开源)  

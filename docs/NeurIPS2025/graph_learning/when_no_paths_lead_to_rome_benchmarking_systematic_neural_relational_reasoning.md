@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When No Paths Lead to Rome: Benchmarking Systematic Neural Relational Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/](https://papernotes.org/NeurIPS2025/graph_learning/when_no_paths_lead_to_rome_benchmarking_systematic_neural_relational_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23532](https://arxiv.org/abs/2510.23532)  
 **代码**: [GitHub](https://github.com/axd353/WhenNoPathsLeadToRome/)  

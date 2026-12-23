@@ -13,8 +13,12 @@ tags:
   - "去中心化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesG: Bayesian Ego-Graph Inference for Networked Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/](https://papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16606](https://arxiv.org/abs/2509.16606)  
 **代码**: [https://github.com/Wei9711/BayesG](https://github.com/Wei9711/BayesG)  

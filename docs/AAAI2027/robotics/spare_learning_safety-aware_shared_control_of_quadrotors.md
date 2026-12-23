@@ -12,8 +12,12 @@ tags:
   - "残差学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARE: Learning Safety-Aware Shared Control of Quadrotors
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/](https://papernotes.org/AAAI2027/robotics/spare_learning_safety-aware_shared_control_of_quadrotors/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.11025](https://arxiv.org/abs/2612.11025)  
 **领域**: 机器人  

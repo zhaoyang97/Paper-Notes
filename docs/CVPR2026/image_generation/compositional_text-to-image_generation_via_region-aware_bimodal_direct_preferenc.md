@@ -13,8 +13,12 @@ tags:
   - "偏好数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Text-to-Image Generation Via Region-aware Bimodal Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/](https://papernotes.org/CVPR2026/image_generation/compositional_text-to-image_generation_via_region-aware_bimodal_direct_preferenc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Compositional_Text-to-Image_Generation_Via_Region-aware_Bimodal_Direct_Preference_Optimization_CVPR_2026_paper.html)  
 **代码**: https://github.com/anzeameol/BiDPO  

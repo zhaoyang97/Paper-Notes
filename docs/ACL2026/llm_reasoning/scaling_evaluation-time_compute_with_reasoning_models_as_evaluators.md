@@ -13,8 +13,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Evaluation-Time Compute with Reasoning Models as Evaluators
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/](https://papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2503.19877](https://arxiv.org/abs/2503.19877)  
 **代码**: 无（cache 未提供）  

@@ -12,8 +12,12 @@ tags:
   - "Fama-French 因子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NumLeak: Public Numeric Benchmarks as Latent Labels in Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/](https://papernotes.org/ICML2026/self_supervised/numleak_public_numeric_benchmarks_as_latent_labels_in_foundation_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30393](https://arxiv.org/abs/2605.30393)  
 **代码**: 待确认  

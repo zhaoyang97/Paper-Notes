@@ -13,8 +13,12 @@ tags:
   - "教育安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Answer Leakage Robustness of LLM Tutors against Adversarial Student Attacks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/](https://papernotes.org/ACL2026/llm_safety/evaluating_answer_leakage_robustness_of_llm_tutors_against_adversarial_student_a/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18660](https://arxiv.org/abs/2604.18660)  
 **代码**: 论文中提供（this link）  

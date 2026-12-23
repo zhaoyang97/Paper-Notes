@@ -13,8 +13,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nearly-Optimal Bandit Learning in Stackelberg Games with Side Information
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/](https://papernotes.org/ICLR2026/reinforcement_learning/nearly-optimal_bandit_learning_in_stackelberg_games_with_side_information/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.00204](https://arxiv.org/abs/2502.00204)  
 **代码**: 无  

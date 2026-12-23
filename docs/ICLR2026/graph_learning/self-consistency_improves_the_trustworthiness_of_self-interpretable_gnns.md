@@ -13,8 +13,12 @@ tags:
   - "微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency Improves the Trustworthiness of Self-Interpretable GNNs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/](https://papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hxGdAUn3sB](https://openreview.net/forum?id=hxGdAUn3sB)  
 **代码**: https://github.com/ICDM-UESTC/SelfConsistencyXGNN  

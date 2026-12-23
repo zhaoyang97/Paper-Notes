@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Aware Image Restoration with Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/](https://papernotes.org/ICLR2026/image_restoration/text-aware_image_restoration_with_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jt2c2H6auR](https://openreview.net/forum?id=jt2c2H6auR)  
 **代码**: 论文承诺公开 code / weights / dataset（截稿时未放出）  

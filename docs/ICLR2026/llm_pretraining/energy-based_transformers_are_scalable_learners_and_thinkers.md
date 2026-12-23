@@ -14,8 +14,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-Based Transformers are Scalable Learners and Thinkers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/](https://papernotes.org/ICLR2026/llm_pretraining/energy-based_transformers_are_scalable_learners_and_thinkers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZBj3Qp1bYg](https://openreview.net/forum?id=ZBj3Qp1bYg)  
 **代码**: [github.com/alexiglad/EBT](https://github.com/alexiglad/EBT)（项目页 energy-based-transformers.github.io）  

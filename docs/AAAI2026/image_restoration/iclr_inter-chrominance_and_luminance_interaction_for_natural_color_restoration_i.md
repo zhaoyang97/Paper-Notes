@@ -13,8 +13,12 @@ tags:
   - "注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICLR: Inter-Chrominance and Luminance Interaction for Natural Color Restoration in Low-Light Image Enhancement
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/](https://papernotes.org/AAAI2026/image_restoration/iclr_inter-chrominance_and_luminance_interaction_for_natural_color_restoration_i/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13607](https://arxiv.org/abs/2511.13607)  
 **代码**: 无  

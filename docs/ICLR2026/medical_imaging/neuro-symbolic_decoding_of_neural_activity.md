@@ -13,8 +13,12 @@ tags:
   - "视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-Symbolic Decoding of Neural Activity
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/](https://papernotes.org/ICLR2026/medical_imaging/neuro-symbolic_decoding_of_neural_activity/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03343](https://arxiv.org/abs/2603.03343)  
 **代码**: 无  

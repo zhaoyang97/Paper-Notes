@@ -12,8 +12,12 @@ tags:
   - "网页导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/contextual_experience_replay_for_self-improvement_of_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Experience Replay for Self-Improvement of Language Agents
 
+**网页版**: [https://papernotes.org/ACL2025/others/contextual_experience_replay_for_self-improvement_of_language_agents/](https://papernotes.org/ACL2025/others/contextual_experience_replay_for_self-improvement_of_language_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06698](https://arxiv.org/abs/2506.06698)  
 **代码**: 无  

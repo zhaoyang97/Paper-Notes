@@ -13,8 +13,12 @@ tags:
   - "jailbreak defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeAL: Decoding-time Alignment for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/](https://papernotes.org/ACL2025/llm_nlp/deal_decoding_time_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.06147](https://arxiv.org/abs/2402.06147)  
 **代码**: 无  

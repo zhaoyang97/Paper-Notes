@@ -14,8 +14,12 @@ tags:
   - "DROID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ctrl-World: A Controllable Generative World Model for Robot Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/](https://papernotes.org/ICLR2026/robotics/ctrl-world_a_controllable_generative_world_model_for_robot_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=748bHL2BAv](https://openreview.net/forum?id=748bHL2BAv)  
 **项目主页**: [https://ctrl-world.github.io](https://ctrl-world.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "行为正则 actor-critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Highly Expressive Policy Learning for Offline Reinforcement Learning via Bootstrapped Flow Q-Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/](https://papernotes.org/ICML2026/reinforcement_learning/fast_and_highly_expressive_policy_learning_for_offline_reinforcement_learning_vi/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10613](https://arxiv.org/abs/2606.10613)  
 **代码**: 待确认  

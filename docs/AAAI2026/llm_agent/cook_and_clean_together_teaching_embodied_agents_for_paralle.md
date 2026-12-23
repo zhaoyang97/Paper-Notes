@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cook and Clean Together: Teaching Embodied Agents for Parallel Task Execution
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/](https://papernotes.org/AAAI2026/llm_agent/cook_and_clean_together_teaching_embodied_agents_for_paralle/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2511.19430v1](https://arxiv.org/abs/2511.19430v1)  
 **代码**: [https://github.com/H-EmbodVis/GRANT](https://github.com/H-EmbodVis/GRANT)  

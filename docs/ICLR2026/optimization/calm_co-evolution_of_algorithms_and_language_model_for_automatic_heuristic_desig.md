@@ -13,8 +13,12 @@ tags:
   - "协同进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CALM: Co-evolution of Algorithms and Language Model for Automatic Heuristic Design
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/](https://papernotes.org/ICLR2026/optimization/calm_co-evolution_of_algorithms_and_language_model_for_automatic_heuristic_desig/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x6bG2Hoqdf](https://openreview.net/forum?id=x6bG2Hoqdf)  
 **代码**: https://github.com/whxru/CALM  

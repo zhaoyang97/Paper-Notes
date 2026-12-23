@@ -13,8 +13,12 @@ tags:
   - "图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Timestep Rescheduling in Diffusion Inversion
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/](https://papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15389](https://arxiv.org/abs/2606.15389)  
 **代码**: 待确认  

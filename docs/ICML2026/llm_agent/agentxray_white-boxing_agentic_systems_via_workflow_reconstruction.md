@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentXRay: White-Boxing Agentic Systems via Workflow Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/](https://papernotes.org/ICML2026/llm_agent/agentxray_white-boxing_agentic_systems_via_workflow_reconstruction/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.05353](https://arxiv.org/abs/2602.05353)  
 **代码**: 论文未明确标注（无明确链接）  

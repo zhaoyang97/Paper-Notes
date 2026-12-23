@@ -12,8 +12,12 @@ tags:
   - "多值决策图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/certified_branch-and-bound_maxsat_solving_extended_version/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Branch-and-Bound MaxSAT Solving (Extended Version)
 
+**网页版**: [https://papernotes.org/AAAI2026/others/certified_branch-and-bound_maxsat_solving_extended_version/](https://papernotes.org/AAAI2026/others/certified_branch-and-bound_maxsat_solving_extended_version/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10273](https://arxiv.org/abs/2511.10273)  
 **代码**: [Zenodo](https://zenodo.org/) (Vandesande et al., 2025)  

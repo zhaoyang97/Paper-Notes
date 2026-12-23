@@ -13,8 +13,12 @@ tags:
   - "推理链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active LLMs for Multi-hop Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/](https://papernotes.org/ACL2025/llm_nlp/active_llms_for_multi-hop_question_answering/)  
 **会议**: ACL 2025  
 **领域**: LLM 其他  
 **关键词**: 多跳问答、主动学习、大语言模型、检索增强、推理链

@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert Merging: Model Merging with Unsupervised Expert Alignment and Importance-Guided Layer Chunking
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/](https://papernotes.org/ICLR2026/model_compression/expert_merging_model_merging_with_unsupervised_expert_alignment_and_importance-g/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Awf3ebMpKw](https://openreview.net/forum?id=Awf3ebMpKw)  
 **代码**: [github.com/Littleor/ExpertMerging](https://github.com/Littleor/ExpertMerging)  

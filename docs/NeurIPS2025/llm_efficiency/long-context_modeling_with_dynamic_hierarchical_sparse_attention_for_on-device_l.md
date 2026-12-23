@@ -15,8 +15,12 @@ tags:
   - "boundary detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context Modeling with Dynamic Hierarchical Sparse Attention for On-Device LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/](https://papernotes.org/NeurIPS2025/llm_efficiency/long-context_modeling_with_dynamic_hierarchical_sparse_attention_for_on-device_l/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24606](https://arxiv.org/abs/2510.24606)  
 **代码**: [GitHub](https://github.com/xiongsiheng/DHSA)  

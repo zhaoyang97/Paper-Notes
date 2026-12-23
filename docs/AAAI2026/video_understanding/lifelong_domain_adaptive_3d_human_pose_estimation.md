@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifelong Domain Adaptive 3D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/](https://papernotes.org/AAAI2026/video_understanding/lifelong_domain_adaptive_3d_human_pose_estimation/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.23860](https://arxiv.org/abs/2512.23860)  
 **代码**: [davidpengucf/lifelongpose](https://github.com/davidpengucf/lifelongpose)  

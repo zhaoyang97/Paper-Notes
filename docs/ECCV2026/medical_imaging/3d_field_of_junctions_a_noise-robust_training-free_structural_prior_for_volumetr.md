@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Field of Junctions: A Noise-Robust, Training-Free Structural Prior for Volumetric Inverse Problems
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/](https://papernotes.org/ECCV2026/medical_imaging/3d_field_of_junctions_a_noise-robust_training-free_structural_prior_for_volumetr/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.02149](https://arxiv.org/abs/2603.02149)  
 **代码**: [https://github.com/voilalab/3D-Field-of-Junctions](https://github.com/voilalab/3D-Field-of-Junctions)  

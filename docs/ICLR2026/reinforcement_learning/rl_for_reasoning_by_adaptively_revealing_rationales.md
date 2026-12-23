@@ -13,8 +13,12 @@ tags:
   - "自适应回溯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL for Reasoning by Adaptively Revealing Rationales
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/](https://papernotes.org/ICLR2026/reinforcement_learning/rl_for_reasoning_by_adaptively_revealing_rationales/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wdbgTG5kib](https://openreview.net/forum?id=wdbgTG5kib)  
 **领域**: LLM推理 / 强化学习  

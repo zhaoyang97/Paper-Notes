@@ -14,8 +14,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strong Stochastic Flow Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/](https://papernotes.org/NeurIPS2026/image_generation/strong_stochastic_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01086](https://arxiv.org/abs/2606.01086)  
 **OpenReview**: [https://openreview.net/forum?id=ppj0Eq4Y6y](https://openreview.net/forum?id=ppj0Eq4Y6y)  

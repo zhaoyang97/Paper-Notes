@@ -13,8 +13,12 @@ tags:
   - "双分支"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Sacrifice Persistent-Robustness Adversarial Defense for Pre-Trained Encoders
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/](https://papernotes.org/ICLR2026/llm_safety/zero-sacrifice_persistent-robustness_adversarial_defense_for_pre-trained_encoder/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AYFUmgCpkB](https://openreview.net/forum?id=AYFUmgCpkB)  
 **代码**: https://github.com/Lawliet0o/ZePAD  

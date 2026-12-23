@@ -13,8 +13,12 @@ tags:
   - "AdamW替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Celo2: Towards Learned Optimization Free Lunch
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/](https://papernotes.org/ICLR2026/optimization/celo2_towards_learned_optimization_free_lunch/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19142](https://arxiv.org/abs/2602.19142)  
 **代码**: [https://github.com/amoudgl/celo2](https://github.com/amoudgl/celo2)  

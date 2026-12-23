@@ -13,8 +13,12 @@ tags:
   - "无人机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Labels, No Look-Ahead: Unsupervised Online Video Stabilization with Classical Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/](https://papernotes.org/CVPR2026/remote_sensing/no_labels_no_look-ahead_unsupervised_online_video_stabilization_with_classical_p/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23141](https://arxiv.org/abs/2602.23141)  
 **代码**: [GitHub](https://github.com/liutao23/LightStab.git)  

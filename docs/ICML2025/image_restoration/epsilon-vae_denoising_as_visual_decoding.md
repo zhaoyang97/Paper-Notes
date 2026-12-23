@@ -14,8 +14,12 @@ tags:
   - "迭代重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ε-VAE: Denoising as Visual Decoding
 
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/](https://papernotes.org/ICML2025/image_restoration/epsilon-vae_denoising_as_visual_decoding/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.04081](https://arxiv.org/abs/2410.04081)  
 **作者**: Long Zhao, Sanghyun Woo, Ziyu Wan, Yandong Li, Han Zhang, Boqing Gong, Hartwig Adam, Xuhui Jia, Ting Liu

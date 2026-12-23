@@ -13,8 +13,12 @@ tags:
   - "双域融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Demoiréing in RAW and sRGB Domains
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.09063](https://arxiv.org/abs/2312.09063)  
 **代码**: [https://github.com/rebeccaeexu/RRID](https://github.com/rebeccaeexu/RRID)  

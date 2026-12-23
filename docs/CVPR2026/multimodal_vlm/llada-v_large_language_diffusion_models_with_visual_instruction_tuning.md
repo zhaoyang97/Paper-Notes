@@ -13,8 +13,12 @@ tags:
   - "双向注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/](https://papernotes.org/CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_LLaDA-V_Large_Language_Diffusion_Models_with_Visual_Instruction_Tuning_CVPR_2026_paper.html)  
 **代码**: https://github.com/ML-GSAI/LLaDA-V  

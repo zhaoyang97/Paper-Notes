@@ -13,8 +13,12 @@ tags:
   - "训练集模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TPV: Parameter Perturbations Through the Lens of Test Prediction Variance
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/](https://papernotes.org/ICML2026/optimization/tpv_parameter_perturbations_through_the_lens_of_test_prediction_variance/)  
 **会议**: ICML2026  
 **arXiv**: [2512.11089](https://arxiv.org/abs/2512.11089)  
 **代码**: 论文文末标注 "Code Available Here"（具体仓库需查 arXiv 页面）  

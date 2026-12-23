@@ -13,8 +13,12 @@ tags:
   - "单步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashAudio: Rectified Flows for Fast and High-Fidelity Text-to-Audio Generation
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/](https://papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12266](https://arxiv.org/abs/2410.12266)  
 **代码**: [https://github.com/liuhuadai/FlashAudio](https://github.com/liuhuadai/FlashAudio)  

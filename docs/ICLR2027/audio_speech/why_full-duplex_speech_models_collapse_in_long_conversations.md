@@ -13,8 +13,12 @@ tags:
   - "重复惩罚"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Full-Duplex Speech Models Collapse in Long Conversations
 
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/](https://papernotes.org/ICLR2027/audio_speech/why_full-duplex_speech_models_collapse_in_long_conversations/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32349](https://arxiv.org/abs/2610.32349)  
 **OpenReview**: [https://openreview.net/forum?id=SbI8ap4e6o](https://openreview.net/forum?id=SbI8ap4e6o)  

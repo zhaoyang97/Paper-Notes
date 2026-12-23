@@ -13,8 +13,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Metric Representation Learning Strategy Based on Clustering for Fine-Grained Multimodal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-metric_representation_learning_strategy_based_on_clustering_for_fine-grain/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Multi-Metric_Representation_Learning_Strategy_Based_on_Clustering_for_Fine-Grained_Multimodal_CVPR_2026_paper.html)  
 **代码**: https://github.com/hurriedpi/MMRest  

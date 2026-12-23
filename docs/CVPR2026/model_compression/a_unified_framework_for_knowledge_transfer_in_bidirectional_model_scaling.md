@@ -12,8 +12,12 @@ tags:
   - "模型扩张"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Knowledge Transfer in Bidirectional Model Scaling
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/](https://papernotes.org/CVPR2026/model_compression/a_unified_framework_for_knowledge_transfer_in_bidirectional_model_scaling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_A_Unified_Framework_for_Knowledge_Transfer_in_Bidirectional_Model_Scaling_CVPR_2026_paper.html)  
 **代码**: 未公开（论文未提供）  

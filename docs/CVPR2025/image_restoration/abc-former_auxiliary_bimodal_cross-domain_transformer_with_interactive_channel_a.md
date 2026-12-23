@@ -13,8 +13,12 @@ tags:
   - "CIELab直方图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABC-Former: Auxiliary Bimodal Cross-domain Transformer with Interactive Channel Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/](https://papernotes.org/CVPR2025/image_restoration/abc-former_auxiliary_bimodal_cross-domain_transformer_with_interactive_channel_a/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/ytpeng-aimlab/ABC-Former](https://github.com/ytpeng-aimlab/ABC-Former)  
 **领域**: 图像恢复  

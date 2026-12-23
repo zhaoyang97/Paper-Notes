@@ -13,8 +13,12 @@ tags:
   - "Position Paper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Causal Machine Learning Requires Rigorous Synthetic Experiments for Broader Adoption
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/](https://papernotes.org/ICML2025/causal_inference/position_causal_machine_learning_requires_rigorous_synthetic_experiments_for_bro/)  
 **会议**: ICML2025  
 **arXiv**: [2508.08883](https://arxiv.org/abs/2508.08883)  
 **代码**: [GitHub](https://github.com/panispani/causalml-needs-synth-eval)  

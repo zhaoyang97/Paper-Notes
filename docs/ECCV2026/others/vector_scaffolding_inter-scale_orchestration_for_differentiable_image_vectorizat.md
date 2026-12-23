@@ -12,8 +12,12 @@ tags:
   - "图像矢量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vector Scaffolding: Inter-Scale Orchestration for Differentiable Image Vectorization
 
+**网页版**: [https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/](https://papernotes.org/ECCV2026/others/vector_scaffolding_inter-scale_orchestration_for_differentiable_image_vectorizat/)  
 **会议**: ECCV2026  
 **arXiv**: [2605.11913](https://arxiv.org/abs/2605.11913)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_the_illusion_when_positive_meets_negative_in_multimodal_decoding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06679](https://arxiv.org/abs/2605.06679)  
 **代码**: https://github.com/JiangYubo4399/PND (有)  

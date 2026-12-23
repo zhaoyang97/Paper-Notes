@@ -13,8 +13,12 @@ tags:
   - "egocentric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Utility of 3D Hand Poses for Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.09805](https://arxiv.org/abs/2403.09805)  
 **代码**: [https://github.com/s-shamil/HandFormer](https://github.com/s-shamil/HandFormer)  

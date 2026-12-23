@@ -13,8 +13,12 @@ tags:
   - "核方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Signature Kernel Computations for Long Time Series via Local Neumann Series Expansions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/](https://papernotes.org/NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.20392](https://arxiv.org/abs/2502.20392)  
 **代码**: [https://github.com/geekbeast/powersig](https://github.com/geekbeast/powersig)  

@@ -13,8 +13,12 @@ tags:
   - "密度-速度耦合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STDDN: 用流体连续性方程引导的人群仿真深度学习框架
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/](https://papernotes.org/ICLR2026/time_series/stddn_a_physics-guided_deep_learning_framework_for_crowd_simulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t21xf6rxqY](https://openreview.net/forum?id=t21xf6rxqY)  
 **代码**: 无  

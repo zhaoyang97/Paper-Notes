@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MammAlps: A Multi-view Video Behavior Monitoring Dataset of Wild Mammals in the Swiss Alps
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/](https://papernotes.org/CVPR2025/segmentation/mammalps_a_multi-view_video_behavior_monitoring_dataset_of_wild_mammals_in_the_s/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18223](https://arxiv.org/abs/2503.18223)  
 **代码**: [https://github.com/eceo-epfl/MammAlps](https://github.com/eceo-epfl/MammAlps)  

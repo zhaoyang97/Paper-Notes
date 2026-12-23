@@ -12,8 +12,12 @@ tags:
   - "轻量级分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Hallucinations in SpeechLLMs at Inference Time Using Attention Maps
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/](https://papernotes.org/ACL2026/hallucination/detecting_hallucinations_in_speechllms_at_inference_time_using_attention_maps/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19565](https://arxiv.org/abs/2604.19565)  
 **代码**: 无  

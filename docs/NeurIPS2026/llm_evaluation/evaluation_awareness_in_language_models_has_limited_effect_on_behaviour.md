@@ -14,8 +14,12 @@ tags:
   - "战术博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation Awareness in Language Models Has Limited Effect on Behaviour
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_awareness_in_language_models_has_limited_effect_on_behaviour/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05835](https://arxiv.org/abs/2605.05835)  
 **OpenReview**: [https://openreview.net/forum?id=xp2oWSnMPf](https://openreview.net/forum?id=xp2oWSnMPf)  

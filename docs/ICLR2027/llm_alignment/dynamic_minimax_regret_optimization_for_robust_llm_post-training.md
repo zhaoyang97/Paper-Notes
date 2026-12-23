@@ -13,8 +13,12 @@ tags:
   - "自适应数据采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Minimax Regret Optimization for Robust LLM Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/](https://papernotes.org/ICLR2027/llm_alignment/dynamic_minimax_regret_optimization_for_robust_llm_post-training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06329](https://arxiv.org/abs/2610.06329)  
 **OpenReview**: [https://openreview.net/forum?id=7T9SUoz1TF](https://openreview.net/forum?id=7T9SUoz1TF)  

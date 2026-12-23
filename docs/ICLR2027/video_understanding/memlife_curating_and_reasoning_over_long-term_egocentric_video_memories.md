@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/](https://papernotes.org/ICLR2027/video_understanding/memlife_curating_and_reasoning_over_long-term_egocentric_video_memories/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40195](https://arxiv.org/abs/2609.40195)  
 **OpenReview**: [https://openreview.net/forum?id=gxtzawi49a](https://openreview.net/forum?id=gxtzawi49a)  

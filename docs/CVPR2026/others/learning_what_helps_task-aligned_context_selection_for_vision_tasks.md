@@ -12,8 +12,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What Helps: Task-Aligned Context Selection for Vision Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/](https://papernotes.org/CVPR2026/others/learning_what_helps_task-aligned_context_selection_for_vision_tasks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Learning_What_Helps_Task-Aligned_Context_Selection_for_Vision_Tasks_CVPR_2026_paper.html)  
 **代码**: 待确认  

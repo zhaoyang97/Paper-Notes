@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/](https://papernotes.org/NeurIPS2026/llm_agent/model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14038](https://arxiv.org/abs/2605.14038)  
 **代码**: [https://github.com/chengez/Tool-Cognition-Action](https://github.com/chengez/Tool-Cognition-Action)  

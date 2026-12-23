@@ -13,8 +13,12 @@ tags:
   - "NER"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # taz2024full: Analysing German Newspapers for Gender Bias and Discrimination across Decades
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/](https://papernotes.org/ACL2025/social_computing/taz2024full_analysing_german_newspapers_for_gender_bias_and_discrimination_acros/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05388](https://arxiv.org/abs/2506.05388)  
 **代码**: [Ognatai/corpus_pipeline](https://github.com/Ognatai/corpus_pipeline)  

@@ -13,8 +13,12 @@ tags:
   - "UNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Domain Generalization in Self-Supervised Monocular Depth Estimation via Stabilized Adversarial Training
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2411.02149](https://arxiv.org/abs/2411.02149)  
 **代码**: 无  

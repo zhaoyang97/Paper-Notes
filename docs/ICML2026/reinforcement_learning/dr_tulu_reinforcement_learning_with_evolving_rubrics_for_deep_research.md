@@ -13,8 +13,12 @@ tags:
   - "RLVR 扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dr. Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/](https://papernotes.org/ICML2026/reinforcement_learning/dr_tulu_reinforcement_learning_with_evolving_rubrics_for_deep_research/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.19399](https://arxiv.org/abs/2511.19399)  
 **代码**: 有  

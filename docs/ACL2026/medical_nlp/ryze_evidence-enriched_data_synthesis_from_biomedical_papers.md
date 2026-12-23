@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ryze: Evidence-Enriched Data Synthesis from Biomedical Papers
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/](https://papernotes.org/ACL2026/medical_nlp/ryze_evidence-enriched_data_synthesis_from_biomedical_papers/)  
 **会议**: ACL2026  
 **arXiv**: [2606.00902](https://arxiv.org/abs/2606.00902)  
 **代码**: https://github.com/Chivier/Ryze  

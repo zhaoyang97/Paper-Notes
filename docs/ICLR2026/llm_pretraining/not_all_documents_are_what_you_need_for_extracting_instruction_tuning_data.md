@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Documents Are What You Need for Extracting Instruction Tuning Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/](https://papernotes.org/ICLR2026/llm_pretraining/not_all_documents_are_what_you_need_for_extracting_instruction_tuning_data/)  
 **会议**: ICLR 2026  
 **代码**: https://anonymous.4open.science/r/EQUAL-DD20  
 **领域**: LLM预训练 / 指令微调数据 / 数据选择  

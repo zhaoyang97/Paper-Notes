@@ -13,8 +13,12 @@ tags:
   - "Qwen2.5-VL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinQA: Visual Elements Interleaved Long-form Answer Generation for Real-World Multimodal Document QA
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/](https://papernotes.org/CVPR2026/multimodal_vlm/vinqa_visual_elements_interleaved_long-form_answer_generation_for_real-world_mul/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_VinQA_Visual_Elements_Interleaved_Long-form_Answer_Generation_for_Real-World_Multimodal_CVPR_2026_paper.html)  
 **关键词**: 多模态文档QA、视觉元素引用、长答案生成、多模态RAG、Qwen2.5-VL

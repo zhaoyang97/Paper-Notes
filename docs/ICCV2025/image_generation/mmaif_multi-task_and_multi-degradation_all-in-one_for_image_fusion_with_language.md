@@ -15,8 +15,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMAIF: Multi-task and Multi-degradation All-in-One for Image Fusion with Language Guidance
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/](https://papernotes.org/ICCV2025/image_generation/mmaif_multi-task_and_multi-degradation_all-in-one_for_image_fusion_with_language/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14944](https://arxiv.org/abs/2503.14944)  
 **代码**: [GitHub](https://github.com/294coder/MMAIF)  

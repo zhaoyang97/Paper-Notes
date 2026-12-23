@@ -13,8 +13,12 @@ tags:
   - "Fog of War"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveFact: A Dynamic, Time-Aware Benchmark for LLM-Driven Fake News Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/](https://papernotes.org/ACL2026/social_computing/livefact_a_dynamic_time-aware_benchmark_for_llm-driven_fake_news_detection/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.04815](https://arxiv.org/abs/2604.04815)  
 **代码**: https://github.com/bebxy/livefact  

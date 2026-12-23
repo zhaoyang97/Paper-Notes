@@ -13,8 +13,12 @@ tags:
   - "Laplace机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Rates for Private Adversarial Bandits
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/](https://papernotes.org/ICML2025/llm_safety/faster_rates_for_private_adversarial_bandits/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.21790](https://arxiv.org/abs/2505.21790)  
 **代码**: 无  

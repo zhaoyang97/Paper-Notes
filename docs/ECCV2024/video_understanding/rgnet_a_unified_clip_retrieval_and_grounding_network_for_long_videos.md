@@ -13,8 +13,12 @@ tags:
   - "moment localization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGNet: A Unified Clip Retrieval and Grounding Network for Long Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.06729](https://arxiv.org/abs/2312.06729)  
 **代码**: [https://github.com/Tanveer81/RGNet](https://github.com/Tanveer81/RGNet)  

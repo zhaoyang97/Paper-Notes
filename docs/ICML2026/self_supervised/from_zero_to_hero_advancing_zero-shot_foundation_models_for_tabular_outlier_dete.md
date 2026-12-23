@@ -13,8 +13,12 @@ tags:
   - "多臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/](https://papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03018](https://arxiv.org/abs/2602.03018)  
 **代码**: https://github.com/psorus/Outformer  

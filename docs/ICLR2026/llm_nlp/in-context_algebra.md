@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/in-context_algebra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Algebra
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/in-context_algebra/](https://papernotes.org/ICLR2026/llm_nlp/in-context_algebra/)  
 **会议**: ICLR2026  
 **arXiv**: [2512.16902](https://arxiv.org/abs/2512.16902)  
 **代码**: [algebra.baulab.info](https://algebra.baulab.info)  

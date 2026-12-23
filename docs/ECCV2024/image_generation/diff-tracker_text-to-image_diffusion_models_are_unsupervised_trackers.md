@@ -13,8 +13,12 @@ tags:
   - "在线更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-Tracker: Text-to-Image Diffusion Models are Unsupervised Trackers
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/](https://papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08394](https://arxiv.org/abs/2407.08394)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "视频推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISA: Reasoning Video Object Segmentation via Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/](https://papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11325](https://arxiv.org/abs/2407.11325)  
 **代码**: [https://github.com/cilinyan/VISA](https://github.com/cilinyan/VISA)  

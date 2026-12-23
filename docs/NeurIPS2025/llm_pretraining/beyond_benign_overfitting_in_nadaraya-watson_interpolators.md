@@ -14,8 +14,12 @@ tags:
   - "过拟合相变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Benign Overfitting in Nadaraya-Watson Interpolators
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/](https://papernotes.org/NeurIPS2025/llm_pretraining/beyond_benign_overfitting_in_nadaraya-watson_interpolators/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.07480](https://arxiv.org/abs/2502.07480)  
 **代码**: 无  

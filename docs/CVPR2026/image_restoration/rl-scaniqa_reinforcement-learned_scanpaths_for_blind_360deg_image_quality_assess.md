@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-ScanIQA: Reinforcement-Learned Scanpaths for Blind 360deg Image Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/](https://papernotes.org/CVPR2026/image_restoration/rl-scaniqa_reinforcement-learned_scanpaths_for_blind_360deg_image_quality_assess/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RL-ScanIQA_Reinforcement-Learned_Scanpaths_for_Blind_360deg_Image_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 无  

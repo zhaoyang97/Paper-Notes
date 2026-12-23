@@ -13,8 +13,12 @@ tags:
   - "指令跟随"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGUS: Defending Against Multimodal Indirect Prompt Injection via Steering Instruction-Following Behavior
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/](https://papernotes.org/CVPR2026/multimodal_vlm/argus_defending_against_multimodal_indirect_prompt_injection_via_steering_instru/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ARGUS_Defending_Against_Multimodal_Indirect_Prompt_Injection_via_Steering_Instruction-Following_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZeroNLP/ARGUS （有）  

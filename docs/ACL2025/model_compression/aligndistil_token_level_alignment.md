@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignDistil: Token-Level Language Model Alignment as Adaptive Policy Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/](https://papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.02832](https://arxiv.org/abs/2503.02832)  
 **代码**: 无  

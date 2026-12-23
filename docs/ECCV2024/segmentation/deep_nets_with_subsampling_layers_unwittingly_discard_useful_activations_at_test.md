@@ -12,8 +12,12 @@ tags:
   - "注意力聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Nets with Subsampling Layers Unwittingly Discard Useful Activations at Test-Time
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/](https://papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.01083](https://arxiv.org/abs/2410.01083)  
 **代码**: [https://github.com/ca-joe-yang/discard-in-subsampling](https://github.com/ca-joe-yang/discard-in-subsampling)  

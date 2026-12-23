@@ -13,8 +13,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Difference Learning for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/](https://papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15048](https://arxiv.org/abs/2606.15048)  
 **代码**: https://github.com/StephenYing/Temporal_Difference_Learning_for_Diffusion_Models  

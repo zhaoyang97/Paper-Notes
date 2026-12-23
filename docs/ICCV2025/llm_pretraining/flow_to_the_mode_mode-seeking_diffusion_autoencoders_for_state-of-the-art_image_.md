@@ -7,7 +7,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowMo: Flow to the Mode — Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization
+
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/](https://papernotes.org/ICCV2025/llm_pretraining/flow_to_the_mode_mode-seeking_diffusion_autoencoders_for_state-of-the-art_image_/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

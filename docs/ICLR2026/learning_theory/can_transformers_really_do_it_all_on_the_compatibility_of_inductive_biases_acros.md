@@ -14,8 +14,12 @@ tags:
   - "跨任务迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Transformers Really Do It All? On the Compatibility of Inductive Biases Across Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/](https://papernotes.org/ICLR2026/learning_theory/can_transformers_really_do_it_all_on_the_compatibility_of_inductive_biases_acros/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=B08MW8oDqN](https://openreview.net/forum?id=B08MW8oDqN)  
 **代码**: https://github.com/idiap/lm-afs  

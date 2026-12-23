@@ -13,8 +13,12 @@ tags:
   - "token级加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving LLM Safety Alignment with Dual-Objective Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/](https://papernotes.org/ICML2025/llm_safety/improving_llm_safety_alignment_with_dual-objective_optimization/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.03710](https://arxiv.org/abs/2503.03710)  
 **代码**: [https://github.com/wicai24/DOOR-Alignment](https://github.com/wicai24/DOOR-Alignment)  

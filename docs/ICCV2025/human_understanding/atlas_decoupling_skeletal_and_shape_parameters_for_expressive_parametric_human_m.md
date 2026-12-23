@@ -13,8 +13,12 @@ tags:
   - "Human Mesh"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Decoupling Skeletal and Shape Parameters for Expressive Parametric Human Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/](https://papernotes.org/ICCV2025/human_understanding/atlas_decoupling_skeletal_and_shape_parameters_for_expressive_parametric_human_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.15767](https://arxiv.org/abs/2508.15767)  
 **代码**: [https://jindapark.github.io/projects/atlas](https://jindapark.github.io/projects/atlas)  

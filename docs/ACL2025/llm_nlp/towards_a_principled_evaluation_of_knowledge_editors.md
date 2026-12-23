@@ -12,8 +12,12 @@ tags:
   - "编辑批量大小"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Principled Evaluation of Knowledge Editors
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/](https://papernotes.org/ACL2025/llm_nlp/towards_a_principled_evaluation_of_knowledge_editors/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.05937](https://arxiv.org/abs/2507.05937)  
 **代码**: 有 (开源评估框架)  

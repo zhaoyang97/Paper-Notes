@@ -12,8 +12,12 @@ tags:
   - "ZeRO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMDP: Asynchronous Multi-Directional Pipeline Parallelism for Large-Scale Models Training
 
+**网页版**: [https://papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/](https://papernotes.org/ICML2026/others/amdp_asynchronous_multi-directional_pipeline_parallelism_for_large-scale_models_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29664](https://arxiv.org/abs/2605.29664)  
 **代码**: https://github.com/Vinsmoke86/AMDP  

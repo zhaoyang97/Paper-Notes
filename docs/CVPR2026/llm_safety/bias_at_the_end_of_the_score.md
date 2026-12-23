@@ -13,8 +13,12 @@ tags:
   - "超性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias at the End of the Score
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/](https://papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magid_Bias_at_the_End_of_the_Score_CVPR_2026_paper.html)  
 **代码**: 无  

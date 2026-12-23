@@ -14,8 +14,12 @@ tags:
   - "最小范数插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk Phase Transitions in Spiked Regression: Alignment Driven Benign and Catastrophic Overfitting
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/](https://papernotes.org/ICLR2026/learning_theory/risk_phase_transitions_in_spiked_regression_alignment_driven_benign_and_catastro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fFG4wZee3f](https://openreview.net/forum?id=fFG4wZee3f)  
 **论文**: OpenReview conference paper  

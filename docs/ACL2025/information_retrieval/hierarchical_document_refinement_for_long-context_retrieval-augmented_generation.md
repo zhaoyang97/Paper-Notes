@@ -14,8 +14,12 @@ tags:
   - "多任务LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Document Refinement for Long-context Retrieval-augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/hierarchical_document_refinement_for_long-context_retrieval-augmented_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10413](https://arxiv.org/abs/2505.10413)  
 **代码**: [GitHub](https://github.com/ignorejjj/LongRefiner)  

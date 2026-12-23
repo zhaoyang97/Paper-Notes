@@ -13,8 +13,12 @@ tags:
   - "physical reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPHERE: Unveiling Spatial Blind Spots in Vision-Language Models Through Hierarchical Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/](https://papernotes.org/ACL2025/multimodal_vlm/sphere_unveiling_spatial_blind_spots_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12693](https://arxiv.org/abs/2412.12693)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "感知vs识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLINK: Multimodal Large Language Models Can See but Not Perceive
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/](https://papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.12390](https://arxiv.org/abs/2404.12390)  
 **代码**: [GitHub](https://github.com/zeyofu/BLINK_Benchmark)  

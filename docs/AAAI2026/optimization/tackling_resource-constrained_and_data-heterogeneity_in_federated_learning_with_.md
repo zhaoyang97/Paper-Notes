@@ -13,8 +13,12 @@ tags:
   - "个性化联邦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Resource-Constrained and Data-Heterogeneity in Federated Learning with Double-Weight Sparse Pack
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/](https://papernotes.org/AAAI2026/optimization/tackling_resource-constrained_and_data-heterogeneity_in_federated_learning_with_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.01840](https://arxiv.org/abs/2601.01840)  
 **代码**: [https://github.com/NigeloYang/FedCSPACK](https://github.com/NigeloYang/FedCSPACK)  

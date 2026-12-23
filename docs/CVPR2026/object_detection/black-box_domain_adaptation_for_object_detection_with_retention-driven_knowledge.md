@@ -12,8 +12,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-Box Domain Adaptation for Object Detection with Retention-Driven Knowledge Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/](https://papernotes.org/CVPR2026/object_detection/black-box_domain_adaptation_for_object_detection_with_retention-driven_knowledge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Black-Box_Domain_Adaptation_for_Object_Detection_with_Retention-Driven_Knowledge_Compression_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

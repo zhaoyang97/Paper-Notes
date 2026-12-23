@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/](https://papernotes.org/CVPR2026/aigc_detection/investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Boldisor_Investigating_Self-Supervised_Representations_for_Audio-Visual_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://bit-ml.github.io/ssr-dfd （项目主页）  

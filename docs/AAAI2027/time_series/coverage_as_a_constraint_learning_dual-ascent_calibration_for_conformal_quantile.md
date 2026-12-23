@@ -13,8 +13,12 @@ tags:
   - "覆盖率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coverage as a Constraint: Learning Dual-Ascent Calibration for Conformal Quantile Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/](https://papernotes.org/AAAI2027/time_series/coverage_as_a_constraint_learning_dual-ascent_calibration_for_conformal_quantile/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07369](https://arxiv.org/abs/2612.07369)  
 **领域**: 时间序列  

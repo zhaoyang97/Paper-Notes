@@ -13,8 +13,12 @@ tags:
   - "multi-agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Neural Incentive Design with Parameterized Mean-Field Approximation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/](https://papernotes.org/NeurIPS2025/reinforcement_learning/scalable_neural_incentive_design_with_parameterized_mean-field_approximation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21442](https://arxiv.org/abs/2510.21442)  
 **代码**: 无  

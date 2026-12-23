@@ -13,8 +13,12 @@ tags:
   - "属性分类树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepPersona: A Generative Engine for Scaling Deep Synthetic Personas
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/](https://papernotes.org/NeurIPS2025/llm_safety/deeppersona_a_generative_engine_for_scaling_deep_synthetic_personas/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07338](https://arxiv.org/abs/2511.07338)  
 **代码**: [https://deeppersona-ai.github.io/](https://deeppersona-ai.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "端到端联合框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blur-Robust Detection via Feature Restoration: An End-to-End Framework for Prior-Guided Infrared UAV Target Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/](https://papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14371](https://arxiv.org/abs/2511.14371)  
 **代码**: [IVPLaboratory/JFD3](https://github.com/IVPLaboratory/JFD3)  

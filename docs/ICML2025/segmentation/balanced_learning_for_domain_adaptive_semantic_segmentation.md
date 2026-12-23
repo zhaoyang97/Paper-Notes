@@ -13,8 +13,12 @@ tags:
   - "self-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Learning for Domain Adaptive Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/](https://papernotes.org/ICML2025/segmentation/balanced_learning_for_domain_adaptive_semantic_segmentation/)  
 **会议**: ICML 2025  
 **arXiv**: [2512.06886](https://arxiv.org/abs/2512.06886)  
 **代码**: [https://github.com/Woof6/BLDA](https://github.com/Woof6/BLDA)  

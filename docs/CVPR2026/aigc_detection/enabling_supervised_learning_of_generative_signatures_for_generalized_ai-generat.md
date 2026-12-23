@@ -12,8 +12,12 @@ tags:
   - "跨模型泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/](https://papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/jumpycat/GenSign  

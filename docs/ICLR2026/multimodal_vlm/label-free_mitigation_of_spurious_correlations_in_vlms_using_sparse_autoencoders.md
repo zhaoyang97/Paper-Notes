@@ -14,8 +14,12 @@ tags:
   - "正交投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label-Free Mitigation of Spurious Correlations in VLMs using Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/](https://papernotes.org/ICLR2026/multimodal_vlm/label-free_mitigation_of_spurious_correlations_in_vlms_using_sparse_autoencoders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NHOLsaHuFv](https://openreview.net/forum?id=NHOLsaHuFv)  
 **代码**: [https://github.com/byalavar/DIAL](https://github.com/byalavar/DIAL)  

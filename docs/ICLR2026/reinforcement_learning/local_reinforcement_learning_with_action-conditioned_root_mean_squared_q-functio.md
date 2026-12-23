@@ -14,8 +14,12 @@ tags:
   - "时序差分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Reinforcement Learning with Action-Conditioned Root Mean Squared Q-Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/](https://papernotes.org/ICLR2026/reinforcement_learning/local_reinforcement_learning_with_action-conditioned_root_mean_squared_q-functio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pi4tbBMLsM](https://openreview.net/forum?id=pi4tbBMLsM)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "逆图形学奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/](https://papernotes.org/ICLR2026/code_intelligence/tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rJv2byEWA3](https://openreview.net/forum?id=rJv2byEWA3)  
 **论文**: [OpenReview](https://openreview.net/forum?id=rJv2byEWA3)  

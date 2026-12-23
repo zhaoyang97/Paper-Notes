@@ -13,8 +13,12 @@ tags:
   - "长程一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking in the Implicit: Interactive World Exploration via Neural Scene Representation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/](https://papernotes.org/ECCV2026/video_generation/walking_in_the_implicit_interactive_world_exploration_via_neural_scene_represent/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30045](https://arxiv.org/abs/2606.30045)  
 **代码**: 待确认  

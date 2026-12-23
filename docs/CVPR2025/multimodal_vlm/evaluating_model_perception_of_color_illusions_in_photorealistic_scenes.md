@@ -13,8 +13,12 @@ tags:
   - "感知对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Model Perception of Color Illusions in Photorealistic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/](https://papernotes.org/CVPR2025/multimodal_vlm/evaluating_model_perception_of_color_illusions_in_photorealistic_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06184](https://arxiv.org/abs/2412.06184)  
 **代码**: [https://github.com/mao1207/RCID](https://github.com/mao1207/RCID)  

@@ -12,8 +12,12 @@ tags:
   - "符号子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking State Tracking in Recurrent Models Through Error Control Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/](https://papernotes.org/NeurIPS2026/learning_theory/rethinking_state_tracking_in_recurrent_models_through_error_control_dynamics/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07755](https://arxiv.org/abs/2605.07755)  
 **OpenReview**: [https://openreview.net/forum?id=WUTtJ13Ih0](https://openreview.net/forum?id=WUTtJ13Ih0)  

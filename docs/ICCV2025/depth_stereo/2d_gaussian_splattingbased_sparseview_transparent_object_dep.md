@@ -13,8 +13,12 @@ tags:
   - "场景更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRAN-D: 2D Gaussian Splatting-based Sparse-view Transparent Object Depth Reconstruction via Physics Simulation for Scene Update
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/](https://papernotes.org/ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.11069](https://arxiv.org/abs/2507.11069)  
 **代码**: [项目主页](https://jeongyun0609.github.io/TRAN-D/)  

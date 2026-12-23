@@ -13,8 +13,12 @@ tags:
   - "图像与语音恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Livin' on a Prior: Likelihood Score Approximation for Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/](https://papernotes.org/ICLR2027/image_restoration/livin_on_a_prior_likelihood_score_approximation_for_inverse_problems/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34446](https://arxiv.org/abs/2609.34446)  
 **OpenReview**: [https://openreview.net/forum?id=PojV5P2w7y](https://openreview.net/forum?id=PojV5P2w7y)  

@@ -12,8 +12,12 @@ tags:
   - "网表生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/](https://papernotes.org/AAAI2027/graph_learning/circuitformer_a_circuit_language_model_for_analog_topology_design_from_natural_l/)  
 **会议**: AAAI2027（录用仅作者自报）  
 **arXiv**: [2605.05773](https://arxiv.org/abs/2605.05773)  
 **代码**: [https://github.com/touhid314/CircuitFormer](https://github.com/touhid314/CircuitFormer)  

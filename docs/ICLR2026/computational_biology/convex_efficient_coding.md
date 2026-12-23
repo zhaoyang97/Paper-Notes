@@ -13,8 +13,12 @@ tags:
   - "半非负矩阵分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Efficient Coding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/](https://papernotes.org/ICLR2026/computational_biology/convex_efficient_coding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Se3YaqtjqE](https://openreview.net/forum?id=Se3YaqtjqE)  
 **代码**: https://github.com/WilburDoz/Convex_Efficient_Coding_ICLR_2026  

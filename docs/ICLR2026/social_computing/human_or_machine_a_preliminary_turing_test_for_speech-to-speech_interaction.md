@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/](https://papernotes.org/ICLR2026/social_computing/human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.24080](https://arxiv.org/abs/2602.24080)  
 **代码**: [GitHub](https://github.com/Carbohydrate1001/Turing-Test)  

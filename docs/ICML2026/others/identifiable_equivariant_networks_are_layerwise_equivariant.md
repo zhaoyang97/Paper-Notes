@@ -13,8 +13,12 @@ tags:
   - "多头注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifiable Equivariant Networks are Layerwise Equivariant
 
+**网页版**: [https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/](https://papernotes.org/ICML2026/others/identifiable_equivariant_networks_are_layerwise_equivariant/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21645](https://arxiv.org/abs/2601.21645)  
 **代码**: 无  

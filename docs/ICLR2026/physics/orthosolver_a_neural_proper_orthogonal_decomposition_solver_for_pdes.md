@@ -13,8 +13,12 @@ tags:
   - "降阶模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoSolver: A Neural Proper Orthogonal Decomposition Solver For PDEs
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/](https://papernotes.org/ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9OOmlDrEfn](https://openreview.net/forum?id=9OOmlDrEfn)  
 **代码**: 待确认  

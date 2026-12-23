@@ -14,8 +14,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroupMamba: Efficient Group-Based Visual State Space Model
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/](https://papernotes.org/CVPR2025/segmentation/groupmamba_efficient_group-based_visual_state_space_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.13772](https://arxiv.org/abs/2407.13772)  
 **代码**: [GitHub](https://github.com/Amshaker/GroupMamba)  

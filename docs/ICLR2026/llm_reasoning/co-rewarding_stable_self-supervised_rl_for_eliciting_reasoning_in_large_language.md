@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/](https://papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.00410](https://arxiv.org/abs/2508.00410)  
 **代码**: [https://github.com/tmlr-group/Co-rewarding](https://github.com/tmlr-group/Co-rewarding)  

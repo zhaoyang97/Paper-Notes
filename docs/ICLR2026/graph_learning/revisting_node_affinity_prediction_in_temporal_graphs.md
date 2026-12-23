@@ -13,8 +13,12 @@ tags:
   - "全局虚拟状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Node Affinity Prediction in Temporal Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/](https://papernotes.org/ICLR2026/graph_learning/revisting_node_affinity_prediction_in_temporal_graphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6UvkemEgK3](https://openreview.net/forum?id=6UvkemEgK3)  
 **代码**: https://github.com/orfeld415/NAVIS  

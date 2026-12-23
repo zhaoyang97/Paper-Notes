@@ -12,8 +12,12 @@ tags:
   - "对照实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolREA: Reaction-Effect Augmented Molecular Representation Learning for Property Prediction
 
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/](https://papernotes.org/AAAI2027/computational_biology/molrea_reaction-effect_augmented_molecular_representation_learning_for_property_/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10485](https://arxiv.org/abs/2612.10485)  
 **领域**: 计算生物学  

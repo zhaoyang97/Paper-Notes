@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionLCM: Real-time Controllable Motion Generation via Latent Consistency Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/](https://papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19759](https://arxiv.org/abs/2404.19759)  
 **领域**: 图像生成

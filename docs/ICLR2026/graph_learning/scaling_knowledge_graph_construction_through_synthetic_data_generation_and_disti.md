@@ -13,8 +13,12 @@ tags:
   - "Graph RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Knowledge Graph Construction through Synthetic Data Generation and Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/](https://papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaBkEapGl5](https://openreview.net/forum?id=VaBkEapGl5)  
 **代码**: 暂未公开（作者承诺将开源 100K 文档-KG 数据集与核心代码）  

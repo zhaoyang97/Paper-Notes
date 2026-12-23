@@ -14,7 +14,12 @@ tags:
   - "long-context"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDCure: A Scalable Pipeline for Multi-Document Instruction-Following
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/](https://papernotes.org/ACL2025/llm_nlp/mdcure_a_scalable_pipeline_for_multi-document_instruction-following/)  
 
 ## 基本信息
 

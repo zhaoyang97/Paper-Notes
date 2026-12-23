@@ -13,8 +13,12 @@ tags:
   - "DINOv3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought Guided Multi-Modal Object Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/](https://papernotes.org/CVPR2026/vlm_reasoning/chain-of-thought_guided_multi-modal_object_re-identification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Chain-of-Thought_Guided_Multi-Modal_Object_Re-Identification_CVPR_2026_paper.html)  
 **代码**: 未公开  

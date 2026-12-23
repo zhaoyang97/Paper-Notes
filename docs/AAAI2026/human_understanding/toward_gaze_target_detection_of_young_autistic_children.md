@@ -13,8 +13,12 @@ tags:
   - "粗到细框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Gaze Target Detection in Young Autistic Children
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/](https://papernotes.org/AAAI2026/human_understanding/toward_gaze_target_detection_of_young_autistic_children/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11244](https://arxiv.org/abs/2511.11244)  
 **代码**: [ShijianDeng/AGT](https://github.com/ShijianDeng/AGT)  

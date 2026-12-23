@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WINA: Weight Informed Neuron Activation for Accelerating Large Language Model Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/](https://papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l7Vb3yxmuz](https://openreview.net/forum?id=l7Vb3yxmuz)  
 **代码**: https://github.com/microsoft/wina  

@@ -7,7 +7,12 @@ tags:
   - "音频/语音"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval
+
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/](https://papernotes.org/CVPR2026/audio_speech/save_speech-aware_video_representation_learning_for_video-text_retrieval/)  
 
 | 信息 | 内容 |
 |------|------|

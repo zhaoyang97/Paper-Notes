@@ -13,8 +13,12 @@ tags:
   - "表征轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Enhanced Alignment for Large Language Models: Trajectory Topology Loss and Topological Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/](https://papernotes.org/ACL2026/llm_alignment/topology-enhanced_alignment_for_large_language_models_trajectory_topology_loss_a/)  
 **会议**: ACL2026  
 **arXiv**: [2605.07172](https://arxiv.org/abs/2605.07172)  
 **代码**: 待确认  

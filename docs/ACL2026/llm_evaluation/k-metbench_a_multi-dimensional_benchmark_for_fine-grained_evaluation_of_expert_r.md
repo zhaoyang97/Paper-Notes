@@ -13,8 +13,12 @@ tags:
   - "LLM-as-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/](https://papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.24645](https://arxiv.org/abs/2604.24645)  
 **代码**: https://github.com/kmetbench/kmetbench-release  

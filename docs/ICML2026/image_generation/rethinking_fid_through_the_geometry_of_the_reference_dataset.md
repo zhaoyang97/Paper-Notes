@@ -13,8 +13,12 @@ tags:
   - "有效秩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking FID Through the Geometry of the Reference Dataset
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/](https://papernotes.org/ICML2026/image_generation/rethinking_fid_through_the_geometry_of_the_reference_dataset/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29335](https://arxiv.org/abs/2605.29335)  
 **代码**: 待确认  

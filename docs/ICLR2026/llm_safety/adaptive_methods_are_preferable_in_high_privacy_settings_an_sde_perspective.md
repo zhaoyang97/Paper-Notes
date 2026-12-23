@@ -13,8 +13,12 @@ tags:
   - "隐私-效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Methods Are Preferable in High Privacy Settings: An SDE Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/](https://papernotes.org/ICLR2026/llm_safety/adaptive_methods_are_preferable_in_high_privacy_settings_an_sde_perspective/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.03226](https://arxiv.org/abs/2603.03226)  
 **代码**: 无（使用 Google 开源 DP² 仓库）  

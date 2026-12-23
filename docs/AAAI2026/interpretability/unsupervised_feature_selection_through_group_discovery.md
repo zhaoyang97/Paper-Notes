@@ -13,8 +13,12 @@ tags:
   - "稀疏正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Feature Selection Through Group Discovery
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/](https://papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09166](https://arxiv.org/abs/2511.09166)  
 **代码**: 无  

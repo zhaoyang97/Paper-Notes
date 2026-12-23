@@ -13,8 +13,12 @@ tags:
   - "闭式解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Linear Autoencoder Recommenders with Decoupled Expected Quadratic Loss
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/](https://papernotes.org/ICLR2026/image_restoration/generalizing_linear_autoencoder_recommenders_with_decoupled_expec/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07402](https://arxiv.org/abs/2603.07402)  
 **代码**: [https://github.com/coderaBruce/DEQL](https://github.com/coderaBruce/DEQL)  

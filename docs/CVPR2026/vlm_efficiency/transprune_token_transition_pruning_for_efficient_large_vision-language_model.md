@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransPrune: Token Transition Pruning for Efficient Large Vision-Language Model
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/](https://papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TransPrune_Token_Transition_Pruning_for_Efficient_Large_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/liaolea/TransPrune  

@@ -13,8 +13,12 @@ tags:
   - "Koopman 算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CasCE: Modeling Event-Controlled Community Evolution for Information Popularity Prediction
 
+**网页版**: [https://papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/](https://papernotes.org/AAAI2027/social_computing/casce_modeling_event-controlled_community_evolution_for_information_popularity_p/)  
 **会议**: AAAI2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.03879](https://arxiv.org/abs/2612.03879)  
 **代码**: [https://github.com/yukun-z/CasCE](https://github.com/yukun-z/CasCE)  

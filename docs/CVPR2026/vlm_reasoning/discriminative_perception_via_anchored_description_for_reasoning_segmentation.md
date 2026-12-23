@@ -15,8 +15,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPAD: Discriminative Perception via Anchored Description for Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/](https://papernotes.org/CVPR2026/vlm_reasoning/discriminative_perception_via_anchored_description_for_reasoning_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04002](https://arxiv.org/abs/2603.04002)  
 **代码**: [https://github.com/mrazhou/DPAD](https://github.com/mrazhou/DPAD)  

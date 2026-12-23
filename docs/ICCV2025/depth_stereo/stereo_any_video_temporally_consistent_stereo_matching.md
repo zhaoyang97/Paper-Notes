@@ -13,8 +13,12 @@ tags:
   - "视差估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stereo Any Video: Temporally Consistent Stereo Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/stereo_any_video_temporally_consistent_stereo_matching/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.05549](https://arxiv.org/abs/2503.05549)  
 **代码**: [项目页面](https://tomtomtommi.github.io/StereoAnyVideo/)  

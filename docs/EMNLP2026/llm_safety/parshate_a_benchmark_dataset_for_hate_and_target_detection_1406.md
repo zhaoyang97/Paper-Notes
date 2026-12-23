@@ -13,8 +13,12 @@ tags:
   - "解释性证据跨度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParsHate: A Benchmark Dataset for Hate and Target Detection in Persian
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/](https://papernotes.org/EMNLP2026/llm_safety/parshate_a_benchmark_dataset_for_hate_and_target_detection_1406/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1406/)  
 **代码**: [https://github.com/zbokaee/ParsHate](https://github.com/zbokaee/ParsHate)  

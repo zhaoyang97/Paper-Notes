@@ -13,8 +13,12 @@ tags:
   - "多阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Fidelity Diffusion Face Swapping with ID-Constrained Facial Conditioning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/](https://papernotes.org/CVPR2026/image_generation/high-fidelity_diffusion_face_swapping_with_id-constrained_facial_conditioning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.22179](https://arxiv.org/abs/2503.22179)  
 **代码**: 无  

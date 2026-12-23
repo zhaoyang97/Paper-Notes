@@ -13,8 +13,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Transformers Meet Mamba: A Hybrid Transformer-Mamba Network for Video Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/](https://papernotes.org/CVPR2026/object_detection/when_transformers_meet_mamba_a_hybrid_transformer-mamba_network_for_video_object/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_When_Transformers_Meet_Mamba_A_Hybrid_Transformer-Mamba_Network_for_Video_CVPR_2026_paper.html)  
 **领域**: 视频目标检测  

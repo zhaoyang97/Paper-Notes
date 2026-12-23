@@ -13,8 +13,12 @@ tags:
   - "上下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Submodular Function Minimization with Dueling Oracle
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/](https://papernotes.org/ICLR2026/optimization/submodular_function_minimization_with_dueling_oracle/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BeMtzSH1d7](https://openreview.net/forum?id=BeMtzSH1d7)  
 **代码**: 补充材料附带（论文未给公开仓库链接）  

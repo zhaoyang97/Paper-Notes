@@ -13,8 +13,12 @@ tags:
   - "可微 MPM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionLaw: Inferring Interpretable Intrinsic Dynamics from Visual Observations via Bilevel Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/](https://papernotes.org/ICLR2026/physics/visionlaw_inferring_interpretable_intrinsic_dynamics_from_visual_observations_vi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eWoUcwEtLt](https://openreview.net/forum?id=eWoUcwEtLt)  
 **代码**: https://github.com/JiajingLin/VisionLaw  

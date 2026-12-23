@@ -13,8 +13,12 @@ tags:
   - "additive valuations"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EFX and PO Allocation Exists for Two Types of Goods
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/](https://papernotes.org/AAAI2026/llm_safety/efx_and_po_allocation_exists_for_two_types_of_goods/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.03438](https://arxiv.org/abs/2601.03438)  
 **代码**: 无（理论工作）  

@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriLite: Efficient WSOL with Universal Visual Features and Tri-Region Disentanglement
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/](https://papernotes.org/CVPR2026/human_understanding/trilite_efficient_weakly_supervised_object_localization_with_universal_visual_fe/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23120](https://arxiv.org/abs/2602.23120)  
 **代码**: 即将发布  

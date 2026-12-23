@@ -13,8 +13,12 @@ tags:
   - "分层检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/](https://papernotes.org/NeurIPS2026/llm_agent/trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.00967](https://arxiv.org/abs/2608.00967)  
 **领域**: 对话系统  

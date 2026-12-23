@@ -13,8 +13,12 @@ tags:
   - "Level-of-Detail"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianZoom: Progressive Zoom-in Generative 3D Gaussian Splatting with Geometric and Semantic Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/](https://papernotes.org/CVPR2026/3d_reconstruction/gaussianzoom_progressive_zoom-in_generative_3d_gaussian_splatting_with_geometric/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_GaussianZoom_Progressive_Zoom-in_Generative_3D_Gaussian_Splatting_with_Geometric_and_CVPR_2026_paper.html)  
 **代码**: 项目页 https://zju3dv.github.io/GaussianZoom/ （代码未明确开源）  

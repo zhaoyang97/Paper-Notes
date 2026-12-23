@@ -13,8 +13,12 @@ tags:
   - "生成效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control
 
+**网页版**: [https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/](https://papernotes.org/ACL2026/image_generation/mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2507.09574](https://arxiv.org/abs/2507.09574)  
 **代码**: 项目页 https://haozhezhao.github.io/MENTOR.page（cache 未给出 GitHub 链接）  

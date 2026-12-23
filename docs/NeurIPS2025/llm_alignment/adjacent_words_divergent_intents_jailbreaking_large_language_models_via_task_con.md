@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjacent Words, Divergent Intents: Jailbreaking Large Language Models via Task Concurrency
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/](https://papernotes.org/NeurIPS2025/llm_alignment/adjacent_words_divergent_intents_jailbreaking_large_language_models_via_task_con/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21189](https://arxiv.org/abs/2510.21189)  
 **代码**: 无  

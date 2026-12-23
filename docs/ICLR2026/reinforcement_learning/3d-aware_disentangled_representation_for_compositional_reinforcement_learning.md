@@ -13,8 +13,12 @@ tags:
   - "compositional generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-aware Disentangled Representation for Compositional Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/3d-aware_disentangled_representation_for_compositional_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GE0IFoDx8a](https://openreview.net/forum?id=GE0IFoDx8a)  
 **代码**: 待确认  

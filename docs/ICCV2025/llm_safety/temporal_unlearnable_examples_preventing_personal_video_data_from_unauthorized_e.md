@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Unlearnable Examples: Preventing Personal Video Data from Unauthorized Exploitation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/](https://papernotes.org/ICCV2025/llm_safety/temporal_unlearnable_examples_preventing_personal_video_data_from_unauthorized_e/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07483](https://arxiv.org/abs/2507.07483)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "数据增广"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch2CT: Multimodal Diffusion for Structure-Aware 3D Medical Volume Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/](https://papernotes.org/CVPR2026/medical_imaging/sketch2ct_multimodal_diffusion_for_structure-aware_3d_medical_volume_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_Sketch2CT_Multimodal_Diffusion_for_Structure-Aware_3D_Medical_Volume_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/adlsn/Sketch2CT  

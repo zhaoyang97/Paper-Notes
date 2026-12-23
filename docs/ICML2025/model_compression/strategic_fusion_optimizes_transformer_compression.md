@@ -13,8 +13,12 @@ tags:
   - "随机森林"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Fusion Optimizes Transformer Compression
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/](https://papernotes.org/ICML2025/model_compression/strategic_fusion_optimizes_transformer_compression/)  
 **会议**: ICML2025  
 **arXiv**: [2501.03273](https://arxiv.org/abs/2501.03273)  
 **代码**: 无  

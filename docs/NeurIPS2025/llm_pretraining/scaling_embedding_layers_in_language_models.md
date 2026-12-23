@@ -13,8 +13,12 @@ tags:
   - "Scone"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Embedding Layers in Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/](https://papernotes.org/NeurIPS2025/llm_pretraining/scaling_embedding_layers_in_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01637](https://arxiv.org/abs/2502.01637)  
 **代码**: 无  

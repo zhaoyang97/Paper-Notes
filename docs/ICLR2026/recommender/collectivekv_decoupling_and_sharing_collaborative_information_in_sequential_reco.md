@@ -13,8 +13,12 @@ tags:
   - "SVD分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CollectiveKV: Decoupling and Sharing Collaborative Information in Sequential Recommendation
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/](https://papernotes.org/ICLR2026/recommender/collectivekv_decoupling_and_sharing_collaborative_information_in_sequential_reco/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19178](https://arxiv.org/abs/2601.19178)  
 **代码**: 待确认  

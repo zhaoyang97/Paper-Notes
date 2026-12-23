@@ -13,8 +13,12 @@ tags:
   - "模拟环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSense: Virtual Sensor Data Generation Using LLM Agents in Simulated Home Environments
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/](https://papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.11773v4](https://arxiv.org/abs/2506.11773v4)  
 **代码**: [https://github.com/ZikangLeng/AgentSense](https://github.com/ZikangLeng/AgentSense)  

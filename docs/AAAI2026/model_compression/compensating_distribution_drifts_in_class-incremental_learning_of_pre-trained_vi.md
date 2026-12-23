@@ -13,8 +13,12 @@ tags:
   - "sequential fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/compensating_distribution_drifts_in_class-incremental_learning_of_pre-trained_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compensating Distribution Drifts in Class-incremental Learning of Pre-trained Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/compensating_distribution_drifts_in_class-incremental_learning_of_pre-trained_vi/](https://papernotes.org/AAAI2026/model_compression/compensating_distribution_drifts_in_class-incremental_learning_of_pre-trained_vi/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.09926](https://arxiv.org/abs/2511.09926)  
 **代码**: [raoxuan98-hash/sldc](https://github.com/raoxuan98-hash/sldc)  

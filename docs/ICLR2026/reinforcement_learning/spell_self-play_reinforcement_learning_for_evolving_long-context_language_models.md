@@ -7,7 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models
+
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/)  
 
 ## 元信息
 - **会议**: ICLR 2026

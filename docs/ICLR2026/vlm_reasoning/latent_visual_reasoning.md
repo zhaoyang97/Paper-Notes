@@ -13,8 +13,12 @@ tags:
   - "细粒度视觉理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/latent_visual_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j84WR5ORsC](https://openreview.net/forum?id=j84WR5ORsC)  
 **代码**: 待开源（论文承诺后续放出代码与模型权重）  

@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's Making That Sound Right Now? Video-centric Audio-Visual Localization
+
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/](https://papernotes.org/ICCV2025/human_understanding/whats_making_that_sound_right_now_video-centric_audio-visual_localization/)  
 
 ## 元信息
 - **会议**: ICCV 2025

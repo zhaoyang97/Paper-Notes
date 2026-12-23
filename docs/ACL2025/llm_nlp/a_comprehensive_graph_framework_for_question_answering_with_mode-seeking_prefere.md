@@ -13,8 +13,12 @@ tags:
   - "社区检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Comprehensive Graph Framework for Question Answering with Mode-Seeking Preference Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/](https://papernotes.org/ACL2025/llm_nlp/a_comprehensive_graph_framework_for_question_answering_with_mode-seeking_prefere/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2506.17951](https://arxiv.org/abs/2506.17951)  
 **代码**: [https://github.com/tangquanwei/GraphMPA](https://github.com/tangquanwei/GraphMPA)  

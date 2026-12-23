@@ -13,8 +13,12 @@ tags:
   - "SCALERL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Art of Scaling Reinforcement Learning Compute for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/the_art_of_scaling_reinforcement_learning_compute_for_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FMjeC9Msws](https://openreview.net/forum?id=FMjeC9Msws)  
 **代码**: [www.devvrit.com/scalerl_curve_fitting](https://www.devvrit.com)（曲线拟合的最小复现脚本）  

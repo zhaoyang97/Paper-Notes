@@ -12,8 +12,12 @@ tags:
   - "Least Squares"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function Encoders: A Principled Approach to Transfer Learning in Hilbert Spaces
 
+**网页版**: [https://papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/](https://papernotes.org/ICML2025/others/function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/)  
 **会议**: ICML2025  
 **arXiv**: [2501.18373](https://arxiv.org/abs/2501.18373)  
 **代码**: [tyler-ingebrand/FEtransfer](https://tyler-ingebrand.github.io/FEtransfer)  

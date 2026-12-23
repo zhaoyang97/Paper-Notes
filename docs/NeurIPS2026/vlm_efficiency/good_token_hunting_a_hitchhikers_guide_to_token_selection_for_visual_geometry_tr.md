@@ -13,8 +13,12 @@ tags:
   - "多视角 3D 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Token Hunting: A Hitchhiker's Guide to Token Selection for Visual Geometry Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/](https://papernotes.org/NeurIPS2026/vlm_efficiency/good_token_hunting_a_hitchhikers_guide_to_token_selection_for_visual_geometry_tr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23892](https://arxiv.org/abs/2605.23892)  
 **OpenReview**: [https://openreview.net/forum?id=qCNsCfsxKh](https://openreview.net/forum?id=qCNsCfsxKh)  

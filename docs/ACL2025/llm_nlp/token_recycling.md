@@ -13,8 +13,12 @@ tags:
   - "无训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/token_recycling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Trash into Treasure: Accelerating Inference of Large Language Models with Token Recycling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/token_recycling/](https://papernotes.org/ACL2025/llm_nlp/token_recycling/)  
 **会议**: ACL 2025 (Outstanding Paper)  
 **arXiv**: [2504.15754](https://arxiv.org/abs/2504.15754)  
 **代码**: 无  

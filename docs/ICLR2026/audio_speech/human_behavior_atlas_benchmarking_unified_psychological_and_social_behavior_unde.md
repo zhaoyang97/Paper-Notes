@@ -13,8 +13,12 @@ tags:
   - "情感计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human Behavior Atlas: Benchmarking Unified Psychological and Social Behavior Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/](https://papernotes.org/ICLR2026/audio_speech/human_behavior_atlas_benchmarking_unified_psychological_and_social_behavior_unde/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04899](https://arxiv.org/abs/2510.04899)  
 **代码**: 待审稿后公开  

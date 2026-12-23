@@ -13,8 +13,12 @@ tags:
   - "免训练引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics in 2-Steps: Locking Motion Priors Before Visual Refinement Erases Them
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/](https://papernotes.org/ICML2026/video_generation/physics_in_2-steps_locking_motion_priors_before_visual_refinement_erases_them/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06361](https://arxiv.org/abs/2606.06361)  
 **代码**: https://dnwjddl.github.io/phaselock/ （项目主页）  

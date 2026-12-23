@@ -13,8 +13,12 @@ tags:
   - "竞争比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Prophet Inequalities with Noisy Observations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/](https://papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TOyf8Z4y22](https://openreview.net/forum?id=TOyf8Z4y22)  
 **代码**: [https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation](https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation)  

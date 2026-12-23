@@ -12,8 +12,12 @@ tags:
   - "法律文本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Evaluation for Generated Patent Claims
 
+**网页版**: [https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/](https://papernotes.org/ACL2025/others/patclaimeval_patent_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11095](https://arxiv.org/abs/2505.11095)  
 **代码**: [https://github.com/scylj1/PatClaimEval](https://github.com/scylj1/PatClaimEval)  

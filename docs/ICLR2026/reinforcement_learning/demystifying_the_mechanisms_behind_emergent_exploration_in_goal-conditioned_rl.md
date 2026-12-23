@@ -13,8 +13,12 @@ tags:
   - "低秩表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying The Mechanisms Behind Emergent Exploration in Goal-Conditioned RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/demystifying_the_mechanisms_behind_emergent_exploration_in_goal-conditioned_rl/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mwgYORsqtv](https://openreview.net/forum?id=mwgYORsqtv)  
 **代码**: 项目页 https://mahsa-bastankhah.github.io/demystifying-single-goal-exploration/  

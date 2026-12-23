@@ -13,8 +13,12 @@ tags:
   - "探索与利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanU: Large Language Model Reasoning through Planning under Uncertainty
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/](https://papernotes.org/NeurIPS2025/time_series/planu_large_language_model_reasoning_through_planning_under_uncertainty/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18442](https://arxiv.org/abs/2510.18442)  
 **作者**: Ziwei Deng, Mian Deng (厦门大学), Chenjing Liang, Zeming Gao, Chennan Ma, Chenxing Lin, Haipeng Zhang, Songzhu Mei (国防科大), Cheng Wang, Siqi Shen (厦门大学)  

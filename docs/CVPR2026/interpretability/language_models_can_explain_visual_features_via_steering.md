@@ -13,8 +13,12 @@ tags:
   - "自动可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Can Explain Visual Features via Steering
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/](https://papernotes.org/CVPR2026/interpretability/language_models_can_explain_visual_features_via_steering/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22593](https://arxiv.org/abs/2603.22593)  
 **代码**: [GitHub](https://github.com/HPAI-BSC/vision-interp)  

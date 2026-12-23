@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AAA-Gaussians: Anti-Aliased and Artifact-Free 3D Gaussian Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/](https://papernotes.org/ICCV2025/3d_reconstruction/aaa_gaussians_anti_aliased_artifact_free_3d_gaussian_rendering/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/DerThomy/AAA-Gaussians](https://github.com/DerThomy/AAA-Gaussians)  
 **领域**: 重建与渲染  

@@ -13,8 +13,12 @@ tags:
   - "硬提示优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Personalized Prompts for Healthcare Guidance
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/](https://papernotes.org/EMNLP2026/medical_nlp/learning_personalized_prompts_for_healthcare/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.13/)  
 **代码**: [https://github.com/CGCL-codes/PPL](https://github.com/CGCL-codes/PPL)  

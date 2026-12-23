@@ -13,8 +13,12 @@ tags:
   - "重参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-DFL: Decision-focused Diffusion Models for Stochastic Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/](https://papernotes.org/ICLR2026/optimization/diffusion-dfl_decision-focused_diffusion_models_for_stochastic_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=uhv3f80jmG](https://openreview.net/forum?id=uhv3f80jmG)  
 **代码**: https://github.com/GT-KOALA/Diffusion_DFL  

@@ -13,8 +13,12 @@ tags:
   - "AI安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Multimodal LLM Safety via Video-Driven Prompting
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/](https://papernotes.org/CVPR2026/multimodal_vlm/breaking_multimodal_llm_safety_via_video-driven_prompting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Breaking_Multimodal_LLM_Safety_via_Video-Driven_Prompting_CVPR_2026_paper.html)  
 **代码**: 无  

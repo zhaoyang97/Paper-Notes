@@ -13,8 +13,12 @@ tags:
   - "多模态LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM2Fx-Tools: Tool Calling for Music Post-Production
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/](https://papernotes.org/ICLR2026/image_generation/llm2fx-tools_tool_calling_for_music_post-production/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.01559](https://arxiv.org/abs/2512.01559)  
 **代码**: [Demo](https://seungheondoh.github.io/llm2fx-tools-demo/)  

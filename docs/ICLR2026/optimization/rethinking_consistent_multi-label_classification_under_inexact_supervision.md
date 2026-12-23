@@ -13,8 +13,12 @@ tags:
   - "风险一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Consistent Multi-Label Classification Under Inexact Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/](https://papernotes.org/ICLR2026/optimization/rethinking_consistent_multi-label_classification_under_inexact_supervision/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04091](https://arxiv.org/abs/2510.04091)  
 **领域**: 优化  

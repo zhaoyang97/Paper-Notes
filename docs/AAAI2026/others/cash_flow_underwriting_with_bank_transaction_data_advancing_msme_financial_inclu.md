@@ -12,8 +12,12 @@ tags:
   - "现金流承保"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cash Flow Underwriting with Bank Transaction Data: Advancing MSME Financial Inclusion in Malaysia
 
+**网页版**: [https://papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/](https://papernotes.org/AAAI2026/others/cash_flow_underwriting_with_bank_transaction_data_advancing_msme_financial_inclu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.16066](https://arxiv.org/abs/2510.16066)  
 **代码**: 无  

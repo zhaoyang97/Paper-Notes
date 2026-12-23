@@ -13,8 +13,12 @@ tags:
   - "视觉信息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Thoughts: A Unified Perspective of Understanding Multimodal Chain-of-Thought
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/](https://papernotes.org/NeurIPS2025/llm_reasoning/visual_thoughts_a_unified_perspective_of_understanding_multi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15510](https://arxiv.org/abs/2505.15510)  
 **代码**: 无  

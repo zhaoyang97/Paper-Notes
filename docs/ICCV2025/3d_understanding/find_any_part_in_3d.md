@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find Any Part in 3D
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/](https://papernotes.org/ICCV2025/3d_understanding/find_any_part_in_3d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.13550](https://arxiv.org/abs/2411.13550)  
 **代码**: [项目主页](https://ziqi-ma.github.io/find3dsite/)  

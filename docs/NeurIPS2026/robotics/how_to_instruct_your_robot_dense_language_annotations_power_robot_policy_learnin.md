@@ -13,8 +13,12 @@ tags:
   - "异步指导生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/](https://papernotes.org/NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17077](https://arxiv.org/abs/2605.17077)  
 **领域**: 机器人  

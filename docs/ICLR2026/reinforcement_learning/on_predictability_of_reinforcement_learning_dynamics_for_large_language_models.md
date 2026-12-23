@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Predictability of Reinforcement Learning Dynamics for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SdHmA6BYVJ](https://openreview.net/forum?id=SdHmA6BYVJ)  
 **代码**: https://github.com/caiyuchenustc/Alpha-RL  

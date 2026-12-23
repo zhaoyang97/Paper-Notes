@@ -12,8 +12,12 @@ tags:
   - "自动评价指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CiteEval: Principle-Driven Citation Evaluation for Source Attribution
 
+**网页版**: [https://papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/](https://papernotes.org/ACL2025/others/citeeval_principle-driven_citation_evaluation_for_source_attribution/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01829](https://arxiv.org/abs/2506.01829)  
 **代码**: [https://github.com/amazon-science/CiteEval](https://github.com/amazon-science/CiteEval)  

@@ -13,8 +13,12 @@ tags:
   - "合成数据管线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InFi-Check: Interpretable and Fine-Grained Fact-Checking of LLMs on Grounding Documents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/](https://papernotes.org/EMNLP2026/llm_nlp/infi_check_interpretable_and_fine_grained_fact_checking_of_llms_on_grounding_doc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1136/)  
 **代码**: [https://github.com/Phosphor-Bai/InFi-Check](https://github.com/Phosphor-Bai/InFi-Check)  

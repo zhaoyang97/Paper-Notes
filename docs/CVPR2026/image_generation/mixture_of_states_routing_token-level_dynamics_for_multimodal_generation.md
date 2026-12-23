@@ -14,8 +14,12 @@ tags:
   - "稀疏交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of States: Routing Token-Level Dynamics for Multimodal Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/](https://papernotes.org/CVPR2026/image_generation/mixture_of_states_routing_token-level_dynamics_for_multimodal_generation/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.12207](https://arxiv.org/abs/2511.12207)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "in-context learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $α$-PFN: Fast Entropy Search via In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/](https://papernotes.org/ICML2026/optimization/α-pfn_fast_entropy_search_via_in-context_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07134](https://arxiv.org/abs/2606.07134)  
 **代码**: https://github.com/automl/AlphaPFN  

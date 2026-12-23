@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/](https://papernotes.org/CVPR2026/llm_reasoning/firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.17171](https://arxiv.org/abs/2511.17171)  
 **代码**: https://firescope.ai/research （项目页，无开源仓库链接）  

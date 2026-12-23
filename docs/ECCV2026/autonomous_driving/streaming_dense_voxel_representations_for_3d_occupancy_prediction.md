@@ -13,8 +13,12 @@ tags:
   - "时域融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamOcc: Streaming Dense Voxel Representations for 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/](https://papernotes.org/ECCV2026/autonomous_driving/streaming_dense_voxel_representations_for_3d_occupancy_prediction/)  
 **会议**: ECCV 2026  
 **arXiv**: [2503.22087](https://arxiv.org/abs/2503.22087)  
 **代码**: 待确认  

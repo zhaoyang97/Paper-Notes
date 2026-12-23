@@ -13,8 +13,12 @@ tags:
   - "强化学习后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Task Alignment as a POMDP
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/](https://papernotes.org/ICLR2027/llm_alignment/interactive_task_alignment_as_a_pomdp/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.16412](https://arxiv.org/abs/2607.16412)  
 **OpenReview**: [https://openreview.net/forum?id=untGC2eNiN](https://openreview.net/forum?id=untGC2eNiN)  

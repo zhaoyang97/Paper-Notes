@@ -13,8 +13,12 @@ tags:
   - "Mondrian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/](https://papernotes.org/ICML2026/optimization/distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19779](https://arxiv.org/abs/2605.19779)  
 **代码**: 待确认  

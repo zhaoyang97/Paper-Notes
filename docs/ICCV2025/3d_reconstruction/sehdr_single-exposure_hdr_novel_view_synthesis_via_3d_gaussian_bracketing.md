@@ -13,8 +13,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeHDR: Single-Exposure HDR Novel View Synthesis via 3D Gaussian Bracketing
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/](https://papernotes.org/ICCV2025/3d_reconstruction/sehdr_single-exposure_hdr_novel_view_synthesis_via_3d_gaussian_bracketing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.20400](https://arxiv.org/abs/2509.20400)  
 **代码**: [https://github.com/yiyulics/SeHDR](https://github.com/yiyulics/SeHDR)  

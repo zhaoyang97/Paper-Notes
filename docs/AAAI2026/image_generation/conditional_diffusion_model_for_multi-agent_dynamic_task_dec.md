@@ -13,8 +13,12 @@ tags:
   - "CTDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Diffusion Model for Multi-Agent Dynamic Task Decomposition
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/](https://papernotes.org/AAAI2026/image_generation/conditional_diffusion_model_for_multi-agent_dynamic_task_dec/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13137](https://arxiv.org/abs/2511.13137)  
 **代码**: 无（基于 PyMARL）  

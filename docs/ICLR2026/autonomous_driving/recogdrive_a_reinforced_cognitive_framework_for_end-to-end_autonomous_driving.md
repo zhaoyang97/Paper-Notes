@@ -13,8 +13,12 @@ tags:
   - "NAVSIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/recogdrive_a_reinforced_cognitive_framework_for_end-to-end_autonomous_driving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JoXwhGbuMi](https://openreview.net/forum?id=JoXwhGbuMi)  
 **代码**: https://github.com/xiaomi-research/recogdrive （ReCogDrive GitHub，⚠️ 仓库地址以原文为准）  

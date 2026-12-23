@@ -13,8 +13,12 @@ tags:
   - "光束法平差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery
 
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/](https://papernotes.org/ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06978](https://arxiv.org/abs/2610.06978)  
 **OpenReview**: [https://openreview.net/forum?id=GgWqVp2apn](https://openreview.net/forum?id=GgWqVp2apn)  

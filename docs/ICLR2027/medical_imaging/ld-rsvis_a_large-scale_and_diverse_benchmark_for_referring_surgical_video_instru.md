@@ -13,8 +13,12 @@ tags:
   - "级联上下文挖掘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/](https://papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.23067](https://arxiv.org/abs/2609.23067)  
 **OpenReview**: [https://openreview.net/forum?id=KCPl6bitBT](https://openreview.net/forum?id=KCPl6bitBT)  

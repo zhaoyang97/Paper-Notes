@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/](https://papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.00673](https://arxiv.org/abs/2509.00673)  
 **代码**: 无（数据 + 复现 bundle 见论文附录）  

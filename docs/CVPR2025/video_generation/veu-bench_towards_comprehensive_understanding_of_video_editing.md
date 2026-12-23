@@ -13,8 +13,12 @@ tags:
   - "抽象推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEU-Bench: Towards Comprehensive Understanding of Video Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/](https://papernotes.org/CVPR2025/video_generation/veu-bench_towards_comprehensive_understanding_of_video_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.17828](https://arxiv.org/abs/2504.17828)  
 **代码**: 项目主页 (project page)  

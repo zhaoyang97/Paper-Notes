@@ -14,8 +14,12 @@ tags:
   - "immunohistochemistry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIStainNet: Foundation-Model-Guided Virtual Staining of H&E to IHC
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/](https://papernotes.org/CVPR2025/medical_imaging/unistainnet_foundation-model-guided_virtual_staining_of_he_to_ihc/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12716](https://arxiv.org/abs/2603.12716)  
 **代码**: [GitHub](https://github.com/facevoid/UNIStainNet)  

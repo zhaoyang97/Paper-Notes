@@ -12,8 +12,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Equivariance Regularization for Invariant Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/soft_equivariance_regularization_for_invariant_self-supervised_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06693](https://arxiv.org/abs/2603.06693)  
 **代码**: [https://github.com/aitrics-chris/SER](https://github.com/aitrics-chris/SER)  

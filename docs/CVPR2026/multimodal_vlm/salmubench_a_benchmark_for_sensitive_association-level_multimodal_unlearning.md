@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALMUBench: A Benchmark for Sensitive Association-Level Multimodal Unlearning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/](https://papernotes.org/CVPR2026/multimodal_vlm/salmubench_a_benchmark_for_sensitive_association-level_multimodal_unlearning/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.26316](https://arxiv.org/abs/2603.26316)  
 **代码**: [cvc-mmu.github.io/salmubench](http://cvc-mmu.github.io/salmubench)  

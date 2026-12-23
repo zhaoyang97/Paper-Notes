@@ -13,8 +13,12 @@ tags:
   - "无标签方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCHM: Depth-Consistent Human Modeling for Multiview Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/](https://papernotes.org/ICCV2025/autonomous_driving/dchm_depth-consistent_human_modeling_for_multiview_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.14505](https://arxiv.org/abs/2507.14505)  
 **代码**: [项目页面](https://github.com/)  

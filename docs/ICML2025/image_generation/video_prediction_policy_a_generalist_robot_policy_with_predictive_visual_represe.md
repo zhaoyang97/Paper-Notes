@@ -13,8 +13,12 @@ tags:
   - "Generalist Policy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Prediction Policy: A Generalist Robot Policy with Predictive Visual Representations
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/](https://papernotes.org/ICML2025/image_generation/video_prediction_policy_a_generalist_robot_policy_with_predictive_visual_represe/)  
 **会议**: ICML 2025 (Spotlight)  
 **arXiv**: [2412.14803](https://arxiv.org/abs/2412.14803)  
 **代码**: [项目主页](https://video-prediction-policy.github.io)  

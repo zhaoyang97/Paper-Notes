@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BWCache: Accelerating Video Diffusion Transformers through Block-Wise Caching
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/](https://papernotes.org/ICLR2026/video_generation/bwcache_accelerating_video_diffusion_transformers_through_block-wise_caching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5bJZtzTFYy](https://openreview.net/forum?id=5bJZtzTFYy)  
 **代码**: [https://github.com/hsc113/BWCache](https://github.com/hsc113/BWCache)  

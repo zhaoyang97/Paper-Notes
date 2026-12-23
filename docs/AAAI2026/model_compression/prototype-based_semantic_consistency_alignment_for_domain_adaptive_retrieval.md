@@ -13,8 +13,12 @@ tags:
   - "semantic alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prototype-Based Semantic Consistency Alignment for Domain Adaptive Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/](https://papernotes.org/AAAI2026/model_compression/prototype-based_semantic_consistency_alignment_for_domain_adaptive_retrieval/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.04524](https://arxiv.org/abs/2512.04524)  
 **代码**: 未公开  

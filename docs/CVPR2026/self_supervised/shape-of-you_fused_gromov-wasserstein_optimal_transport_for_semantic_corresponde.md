@@ -14,8 +14,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shape-of-You: Fused Gromov-Wasserstein Optimal Transport for Semantic Correspondence in-the-Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/](https://papernotes.org/CVPR2026/self_supervised/shape-of-you_fused_gromov-wasserstein_optimal_transport_for_semantic_corresponde/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.11618](https://arxiv.org/abs/2603.11618)  
 **代码**: [Shape-of-You](https://github.com/im-jiin/Shape-of-You)  

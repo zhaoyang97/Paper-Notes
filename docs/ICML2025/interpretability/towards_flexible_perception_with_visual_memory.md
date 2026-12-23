@@ -14,8 +14,12 @@ tags:
   - "scalable search"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Flexible Perception with Visual Memory
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/](https://papernotes.org/ICML2025/interpretability/towards_flexible_perception_with_visual_memory/)  
 **会议**: ICML2025  
 **arXiv**: [2408.08172](https://arxiv.org/abs/2408.08172)  
 **作者**: Robert Geirhos, Priyank Jaini, Austin Stone, Sourabh Medapati, Xi Yi, George Toderici, Abhijit Ogale, Jonathon Shlens (Google DeepMind)

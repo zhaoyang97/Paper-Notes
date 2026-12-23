@@ -13,9 +13,13 @@ tags:
   - "资源理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Neural Garbage Collection: Learning to Forget while Learning to Reason
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/](https://papernotes.org/NeurIPS2026/llm_efficiency/neural_garbage_collection_learning_to_forget_while_learning_to_reason/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.18002](https://arxiv.org/abs/2604.18002)  
 **OpenReview**: [https://openreview.net/forum?id=WibVOPxZMf](https://openreview.net/forum?id=WibVOPxZMf)  

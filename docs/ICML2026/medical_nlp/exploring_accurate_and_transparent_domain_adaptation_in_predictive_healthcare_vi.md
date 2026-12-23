@@ -13,8 +13,12 @@ tags:
   - "概念归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference
 
+**网页版**: [https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/](https://papernotes.org/ICML2026/medical_nlp/exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/)  
 **会议**: ICML2026  
 **arXiv**: [2602.12542](https://arxiv.org/abs/2602.12542)  
 **代码**: 待确认  

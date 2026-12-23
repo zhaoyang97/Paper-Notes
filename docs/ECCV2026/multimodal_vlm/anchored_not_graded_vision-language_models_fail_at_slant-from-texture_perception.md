@@ -13,8 +13,12 @@ tags:
   - "锚定效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored, Not Graded: Vision-Language Models Fail at Slant-from-Texture Perception
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/](https://papernotes.org/ECCV2026/multimodal_vlm/anchored_not_graded_vision-language_models_fail_at_slant-from-texture_perception/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.06714](https://arxiv.org/abs/2606.06714)  
 **代码**: 无  

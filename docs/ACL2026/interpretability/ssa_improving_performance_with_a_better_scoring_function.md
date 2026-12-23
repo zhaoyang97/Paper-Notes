@@ -13,8 +13,12 @@ tags:
   - "ICL泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSA: Improving Performance With a Better Scoring Function
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/](https://papernotes.org/ACL2026/interpretability/ssa_improving_performance_with_a_better_scoring_function/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.14685](https://arxiv.org/abs/2508.14685)  
 **代码**: https://github.com/omyokun/SSA/  

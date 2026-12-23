@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Collaboration with Humans: Metacognitive Policy Optimization for Multi-Agent LLMs with Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/](https://papernotes.org/ICLR2026/llm_agent/adaptive_collaboration_with_humans_metacognitive_policy_optimization_for_multi-a/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IKVUB9Exuc](https://openreview.net/forum?id=IKVUB9Exuc)  
 **代码**: https://github.com/USC-Melady/HILA.git  

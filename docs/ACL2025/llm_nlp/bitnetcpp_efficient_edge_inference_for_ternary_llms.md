@@ -13,8 +13,12 @@ tags:
   - "BitNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bitnet.cpp: Efficient Edge Inference for Ternary LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/](https://papernotes.org/ACL2025/llm_nlp/bitnetcpp_efficient_edge_inference_for_ternary_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11880](https://arxiv.org/abs/2502.11880)  
 **代码**: [https://github.com/microsoft/BitNet/tree/paper](https://github.com/microsoft/BitNet/tree/paper)  

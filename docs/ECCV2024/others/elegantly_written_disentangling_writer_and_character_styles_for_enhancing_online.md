@@ -12,8 +12,12 @@ tags:
   - "风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elegantly Written: Disentangling Writer and Character Styles for Enhancing Online Chinese Handwriting
 
+**网页版**: [https://papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/](https://papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

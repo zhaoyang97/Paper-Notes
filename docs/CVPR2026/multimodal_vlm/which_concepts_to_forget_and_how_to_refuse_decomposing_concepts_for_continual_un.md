@@ -13,8 +13,12 @@ tags:
   - "选择性知识删除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Concepts to Forget and How to Refuse? Decomposing Concepts for Continual Unlearning in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/](https://papernotes.org/CVPR2026/multimodal_vlm/which_concepts_to_forget_and_how_to_refuse_decomposing_concepts_for_continual_un/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21484](https://arxiv.org/abs/2603.21484)  
 **代码**: 无  

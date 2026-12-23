@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Process Reward Models are Symbolic Vision Learners
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/](https://papernotes.org/CVPR2026/vlm_reasoning/hierarchical_process_reward_models_are_symbolic_vision_learners/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Hierarchical_Process_Reward_Models_are_Symbolic_Vision_Learners_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vi-ocean.github.io/projects/SymVAE  

@@ -13,8 +13,12 @@ tags:
   - "主动人机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/](https://papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25621](https://arxiv.org/abs/2605.25621)  
 **OpenReview**: [https://openreview.net/forum?id=kzU6tZ4CEa](https://openreview.net/forum?id=kzU6tZ4CEa)  

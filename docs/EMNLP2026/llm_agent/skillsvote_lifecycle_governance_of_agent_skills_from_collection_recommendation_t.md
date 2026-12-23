@@ -13,8 +13,12 @@ tags:
   - "证据门控自演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillsVote: Lifecycle Governance of Agent Skills from Collection, Recommendation to Evolution
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/](https://papernotes.org/EMNLP2026/llm_agent/skillsvote_lifecycle_governance_of_agent_skills_from_collection_recommendation_t/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.281.pdf)  
 **代码**: [https://github.com/MemTensor/skills-vote](https://github.com/MemTensor/skills-vote)  

@@ -13,8 +13,12 @@ tags:
   - "图级异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Kernel Density Estimation for Graphs and Its Application to Graph-Level Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/](https://papernotes.org/ICML2026/graph_learning/learnable_kernel_density_estimation_for_graphs_and_its_application_to_graph-leve/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.21285](https://arxiv.org/abs/2505.21285)  
 **代码**: 待确认  

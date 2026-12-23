@@ -13,8 +13,12 @@ tags:
   - "语音生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing and Mitigating Inconsistency in Discrete Speech Tokens for Neural Codec Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/](https://papernotes.org/ACL2025/llm_nlp/analyzing_and_mitigating_inconsistency_in_discrete_speech_tokens_for_neural_code/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.19283](https://arxiv.org/abs/2409.19283)  
 **代码**: [https://consistencyinneuralcodec.github.io](https://consistencyinneuralcodec.github.io)  

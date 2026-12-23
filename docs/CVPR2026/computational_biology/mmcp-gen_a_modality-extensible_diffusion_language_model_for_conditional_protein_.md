@@ -13,8 +13,12 @@ tags:
   - "模态可扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/](https://papernotes.org/CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/An_MMCP-GEN_A_Modality-Extensible_Diffusion_Language_Model_for_Conditional_Protein_Sequence_CVPR_2026_paper.html)  
 **代码**: https://github.com/WanyuGroup （论文称公开，⚠️ 仓库地址较泛，以原文为准）  

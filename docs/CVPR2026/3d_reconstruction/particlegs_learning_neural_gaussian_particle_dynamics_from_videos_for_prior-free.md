@@ -13,8 +13,12 @@ tags:
   - "粒子动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParticleGS: Learning Neural Gaussian Particle Dynamics from Videos for Prior-free Physical Motion Extrapolation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/](https://papernotes.org/CVPR2026/3d_reconstruction/particlegs_learning_neural_gaussian_particle_dynamics_from_videos_for_prior-free/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Quan_ParticleGS_Learning_Neural_Gaussian_Particle_Dynamics_from_Videos_for_Prior-free_CVPR_2026_paper.html)  
 **代码**: 无  

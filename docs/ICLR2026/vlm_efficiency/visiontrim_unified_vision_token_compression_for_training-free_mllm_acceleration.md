@@ -13,8 +13,12 @@ tags:
   - "多阶段剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/](https://papernotes.org/ICLR2026/vlm_efficiency/visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=57IXIg6nZ0](https://openreview.net/forum?id=57IXIg6nZ0)  
 **代码**: https://github.com/hanxunyu/VisionTrim  

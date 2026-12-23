@@ -13,8 +13,12 @@ tags:
   - "假模型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/](https://papernotes.org/ICML2026/image_restoration/one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/)  
 **会议**: ICML2026  
 **arXiv**: [2503.13358](https://arxiv.org/abs/2503.13358)  
 **代码**: https://github.com/Daniil-Selikhanovych/RSD  

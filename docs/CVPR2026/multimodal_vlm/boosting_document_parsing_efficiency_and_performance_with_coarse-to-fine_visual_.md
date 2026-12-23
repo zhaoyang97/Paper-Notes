@@ -13,8 +13,12 @@ tags:
   - "阅读顺序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/](https://papernotes.org/CVPR2026/multimodal_vlm/boosting_document_parsing_efficiency_and_performance_with_coarse-to-fine_visual_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_Boosting_Document_Parsing_Efficiency_and_Performance_with_Coarse-to-Fine_Visual_Processing_CVPR_2026_paper.html)  
 **代码**: https://github.com/PaddlePaddle/PaddleOCR  

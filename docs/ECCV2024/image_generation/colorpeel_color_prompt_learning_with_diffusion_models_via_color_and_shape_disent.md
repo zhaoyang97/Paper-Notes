@@ -13,8 +13,12 @@ tags:
   - "交叉注意力对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorPeel: Color Prompt Learning with Diffusion Models via Color and Shape Disentanglement
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/](https://papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07197](https://arxiv.org/abs/2407.07197)  
 **代码**: [https://moatifbutt.github.io/colorpeel/](https://moatifbutt.github.io/colorpeel/) (项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "citation generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation of Attribution Bias in Generator-Aware Retrieval-Augmented Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/](https://papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12380](https://arxiv.org/abs/2410.12380)  
 **代码**: [https://github.com/aminvenv/attrieval](https://github.com/aminvenv/attrieval)  

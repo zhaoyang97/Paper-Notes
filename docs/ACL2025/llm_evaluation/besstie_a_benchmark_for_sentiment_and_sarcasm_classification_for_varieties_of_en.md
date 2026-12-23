@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BESSTIE: A Benchmark for Sentiment and Sarcasm Classification for Varieties of English
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/](https://papernotes.org/ACL2025/llm_evaluation/besstie_a_benchmark_for_sentiment_and_sarcasm_classification_for_varieties_of_en/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.04726](https://arxiv.org/abs/2412.04726)  
 **代码**: [https://huggingface.co/datasets/unswnlporg/BESSTIE](https://huggingface.co/datasets/unswnlporg/BESSTIE)  

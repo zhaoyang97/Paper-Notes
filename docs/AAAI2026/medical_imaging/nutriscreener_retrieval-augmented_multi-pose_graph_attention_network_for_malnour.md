@@ -14,8 +14,12 @@ tags:
   - "人体测量预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NutriScreener: Retrieval-Augmented Multi-Pose Graph Attention Network for Malnourishment Screening
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/](https://papernotes.org/AAAI2026/medical_imaging/nutriscreener_retrieval-augmented_multi-pose_graph_attention_network_for_malnour/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16566](https://arxiv.org/abs/2511.16566)  
 **代码**: [IAB-RUBRIC NutriScreener Toolkit](https://www.iab-rubric.org/resources/healthcare-datasets/nutriscreener)  

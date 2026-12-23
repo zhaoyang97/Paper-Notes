@@ -15,8 +15,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedMuon: Federated Learning with Bias-corrected LMO-based Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/](https://papernotes.org/ICLR2026/optimization/fedmuon_federated_learning_with_bias-corrected_lmo-based_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9k7bvBVenZ](https://openreview.net/forum?id=9k7bvBVenZ)  
 **代码**: 待确认  

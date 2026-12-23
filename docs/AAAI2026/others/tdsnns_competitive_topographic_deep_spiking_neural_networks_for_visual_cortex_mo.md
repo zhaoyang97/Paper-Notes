@@ -12,8 +12,12 @@ tags:
   - "生物合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TDSNNs: Competitive Topographic Deep Spiking Neural Networks for Visual Cortex Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/](https://papernotes.org/AAAI2026/others/tdsnns_competitive_topographic_deep_spiking_neural_networks_for_visual_cortex_mo/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.04270](https://arxiv.org/abs/2508.04270)  
 **代码**: 无  

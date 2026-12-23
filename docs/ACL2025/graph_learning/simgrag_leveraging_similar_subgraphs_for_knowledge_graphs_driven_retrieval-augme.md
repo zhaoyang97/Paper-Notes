@@ -13,8 +13,12 @@ tags:
   - "事实验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimGRAG: Leveraging Similar Subgraphs for Knowledge Graphs Driven Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/](https://papernotes.org/ACL2025/graph_learning/simgrag_leveraging_similar_subgraphs_for_knowledge_graphs_driven_retrieval-augme/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15272](https://arxiv.org/abs/2412.15272)  
 **代码**: [https://github.com/YZ-Cai/SimGRAG](https://github.com/YZ-Cai/SimGRAG)  

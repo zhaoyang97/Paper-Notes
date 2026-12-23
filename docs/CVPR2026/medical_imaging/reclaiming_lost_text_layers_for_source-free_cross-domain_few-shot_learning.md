@@ -14,8 +14,12 @@ tags:
   - "梯度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reclaiming Lost Text Layers for Source-Free Cross-Domain Few-Shot Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/](https://papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.05235](https://arxiv.org/abs/2603.05235)  
 **代码**: [zhenyuZ-HUST/CVPR26-VtT](https://github.com/zhenyuZ-HUST/CVPR26-VtT)  

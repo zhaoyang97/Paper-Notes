@@ -13,8 +13,12 @@ tags:
   - "体素对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HD2-SSC: High-Dimension High-Density Semantic Scene Completion for Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/](https://papernotes.org/AAAI2026/autonomous_driving/hd2-ssc_high-dimension_high-density_semantic_scene_completion_for_autonomous_dri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07925](https://arxiv.org/abs/2511.07925)  
 **代码**: [https://github.com/PKU-ICST-MIPL/HD2-AAAI2026](https://github.com/PKU-ICST-MIPL/HD2-AAAI2026)  

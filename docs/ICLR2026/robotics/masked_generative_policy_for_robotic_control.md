@@ -14,8 +14,12 @@ tags:
   - "自适应重规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Generative Policy for Robotic Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/](https://papernotes.org/ICLR2026/robotics/masked_generative_policy_for_robotic_control/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KFu4p3pd11](https://openreview.net/forum?id=KFu4p3pd11)  
 **代码**: 待确认  

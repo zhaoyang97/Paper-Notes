@@ -13,8 +13,12 @@ tags:
   - "DDoS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExtendAttack: Attacking Servers of LRMs via Extending Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/](https://papernotes.org/AAAI2026/llm_reasoning/extendattack_attacking_servers_of_lrms_via_extending_reasoning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.13737](https://arxiv.org/abs/2506.13737)  
 **代码**: [GitHub](https://github.com/zzh-thu-22/ExtendAttack)  

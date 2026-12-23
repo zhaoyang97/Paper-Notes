@@ -7,7 +7,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes
+
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/](https://papernotes.org/CVPR2025/video_generation/dynamicscaler_seamless_and_scalable_video_generation_for_panoramic_scenes/)  
 
 ## 一句话总结
 

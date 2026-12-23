@@ -14,8 +14,12 @@ tags:
   - "奖励建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSPO: Few-Shot Optimization of Synthetic Preferences Effectively Personalizes to Real Users
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/](https://papernotes.org/ICLR2026/llm_alignment/fspo_few-shot_optimization_of_synthetic_preferences_effectively_personalizes_to_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SzEc5fSBXv](https://openreview.net/forum?id=SzEc5fSBXv)  
 **代码**: 待确认（论文提供匿名仓库，基于 DPO 官方代码库）  

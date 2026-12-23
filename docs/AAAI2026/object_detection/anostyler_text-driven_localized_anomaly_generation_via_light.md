@@ -13,8 +13,12 @@ tags:
   - "工业缺陷检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnoStyler: Text-Driven Localized Anomaly Generation via Lightweight Style Transfer
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/](https://papernotes.org/AAAI2026/object_detection/anostyler_text-driven_localized_anomaly_generation_via_light/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06687v1](https://arxiv.org/abs/2511.06687v1)  
 **代码**: [https://github.com/yulimso/AnoStyler](https://github.com/yulimso/AnoStyler)  

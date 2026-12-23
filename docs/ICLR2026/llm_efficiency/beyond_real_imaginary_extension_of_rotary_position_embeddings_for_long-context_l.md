@@ -13,8 +13,12 @@ tags:
   - "长度外推"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=D5PJX02Jki](https://openreview.net/forum?id=D5PJX02Jki)  
 **代码**: https://github.com/OpenMOSS/rope_pp  

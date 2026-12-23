@@ -14,8 +14,12 @@ tags:
   - "内存高效求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRACLE: Model-free Imitation and Reinforcement Learning for Adaptive Cut-Selection
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/](https://papernotes.org/ICLR2026/reinforcement_learning/miracle_model-free_imitation_and_reinforcement_learning_for_adaptive_cut-selecti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zZyxHmId3w](https://openreview.net/forum?id=zZyxHmId3w)  
 **代码**: 待确认  

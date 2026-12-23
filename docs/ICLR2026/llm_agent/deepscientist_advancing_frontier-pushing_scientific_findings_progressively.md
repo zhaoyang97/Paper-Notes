@@ -13,8 +13,12 @@ tags:
   - "AI Scientist"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepScientist: Advancing Frontier-Pushing Scientific Findings Progressively
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/](https://papernotes.org/ICLR2026/llm_agent/deepscientist_advancing_frontier-pushing_scientific_findings_progressively/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cZFgsLq8Gs](https://openreview.net/forum?id=cZFgsLq8Gs)  
 **代码**: https://github.com/ResearAI/DeepScientist  

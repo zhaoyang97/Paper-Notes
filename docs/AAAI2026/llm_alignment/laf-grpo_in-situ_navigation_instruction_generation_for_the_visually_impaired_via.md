@@ -13,8 +13,12 @@ tags:
   - "导航指令生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaF-GRPO: In-Situ Navigation Instruction Generation for the Visually Impaired via GRPO with LLM-as-Follower Reward
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/](https://papernotes.org/AAAI2026/llm_alignment/laf-grpo_in-situ_navigation_instruction_generation_for_the_visually_impaired_via/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.04070](https://arxiv.org/abs/2506.04070)  
 **代码**: [https://github.com/YiyiyiZhao/NIG4VI](https://github.com/YiyiyiZhao/NIG4VI)  

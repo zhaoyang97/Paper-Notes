@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StegaVAR: Privacy-Preserving Video Action Recognition via Steganographic Domain Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/](https://papernotes.org/AAAI2026/video_understanding/stegavar_privacy-preserving_video_action_recognition_via_steganographic_domain_a/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.12586](https://arxiv.org/abs/2512.12586)  
 **代码**: 即将公开  

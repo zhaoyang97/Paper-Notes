@@ -13,8 +13,12 @@ tags:
   - "自动可验证构造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiGraphHal-Bench: Evaluating Multimodal Large Language Models on Complex Directed Graphs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/](https://papernotes.org/CVPR2026/multimodal_vlm/digraphhal-bench_evaluating_multimodal_large_language_models_on_complex_directed/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_DiGraphHal-Bench_Evaluating_Multimodal_Large_Language_Models_on_Complex_Directed_Graphs_CVPR_2026_paper.html)  
 **代码**: https://github.com/DouziLBean/DiGraphHal-Bench (有)  

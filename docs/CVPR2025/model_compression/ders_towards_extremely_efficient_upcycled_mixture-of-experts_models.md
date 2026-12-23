@@ -12,8 +12,12 @@ tags:
   - "稀疏矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeRS: Towards Extremely Efficient Upcycled Mixture-of-Experts Models
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/](https://papernotes.org/CVPR2025/model_compression/ders_towards_extremely_efficient_upcycled_mixture-of-experts_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01359](https://arxiv.org/abs/2503.01359)  
 **代码**: 无  

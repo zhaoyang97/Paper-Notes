@@ -13,8 +13,12 @@ tags:
   - "实时阴影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComGS: Efficient 3D Object-Scene Composition via Surface Octahedral Probes
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/](https://papernotes.org/ICLR2026/3d_reconstruction/comgs_efficient_3d_object-scene_composition_via_surface_octahedral_probes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yXiSPBMrTT](https://openreview.net/forum?id=yXiSPBMrTT)  
 **代码**: https://nju-3dv.github.io/projects/ComGS/ （含数据集）  

@@ -15,8 +15,12 @@ tags:
   - "冠状动脉疾病"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Experience with Single Domain Generalization in Real World Medical Imaging Deployments
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/](https://papernotes.org/AAAI2026/medical_imaging/experience_with_single_domain_generalization_in_real_world_medical_imaging_deplo/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.16359](https://arxiv.org/abs/2601.16359)  
 **作者**: Ayan Banerjee (ASU), Komandoor Srivathsan, Sandeep K.S. Gupta (ASU)  

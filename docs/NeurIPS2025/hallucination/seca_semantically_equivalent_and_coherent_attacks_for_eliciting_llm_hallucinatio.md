@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SECA: Semantically Equivalent and Coherent Attacks for Eliciting LLM Hallucinations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/](https://papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04398](https://arxiv.org/abs/2510.04398)  
 **代码**: [GitHub](https://github.com/Buyun-Liang/SECA)  

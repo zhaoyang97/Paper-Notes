@@ -13,8 +13,12 @@ tags:
   - "审计预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Control Tax: The Price of Keeping AI in Check
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/](https://papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BpyR6Wkl1c](https://openreview.net/forum?id=BpyR6Wkl1c)  
 **代码**: https://github.com/MikhailTerekhov/control-tax-code  

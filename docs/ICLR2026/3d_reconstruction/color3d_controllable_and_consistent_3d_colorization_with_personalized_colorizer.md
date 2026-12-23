@@ -13,8 +13,12 @@ tags:
   - "视觉一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color3D: Controllable and Consistent 3D Colorization with Personalized Colorizer
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/](https://papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.10152](https://arxiv.org/abs/2510.10152)  
 **代码**: [https://yecongwan.github.io/Color3D/](https://yecongwan.github.io/Color3D/) (Project Page)  

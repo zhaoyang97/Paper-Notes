@@ -13,8 +13,12 @@ tags:
   - "强化微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/minddriver_introducing_progressive_multimodal_reasoning_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21952](https://arxiv.org/abs/2602.21952)  
 **代码**: [https://github.com/hotdogcheesewhite/MindDriver](https://github.com/hotdogcheesewhite/MindDriver)  

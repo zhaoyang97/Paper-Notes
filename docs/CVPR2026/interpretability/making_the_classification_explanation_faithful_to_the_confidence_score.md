@@ -13,8 +13,12 @@ tags:
   - "负贡献区域"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making the Classification Explanation Faithful to the Confidence Score
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/](https://papernotes.org/CVPR2026/interpretability/making_the_classification_explanation_faithful_to_the_confidence_score/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mi_Making_the_Classification_Explanation_Faithful_to_the_Confidence_Score_CVPR_2026_paper.html)  
 **代码**: https://github.com/helloAI007/MHE  

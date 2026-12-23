@@ -13,8 +13,12 @@ tags:
   - "对抗训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Flow-Based Gradual Domain Adaptation: A Semi-Dual Optimal Transport Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/](https://papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/)  
 **会议**: ICML2026  
 **arXiv**: [2602.01179](https://arxiv.org/abs/2602.01179)  
 **代码**: 待确认  

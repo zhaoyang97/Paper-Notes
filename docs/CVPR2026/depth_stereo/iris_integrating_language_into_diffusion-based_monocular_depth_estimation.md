@@ -13,8 +13,12 @@ tags:
   - "文本引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iris: Integrating Language into Diffusion-based Monocular Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/iris_integrating_language_into_diffusion-based_monocular_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Iris_Integrating_Language_into_Diffusion-based_Monocular_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: [项目页 Iris-website](https://adonis-galaxy.github.io/Iris-website/)  

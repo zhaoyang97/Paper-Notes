@@ -12,8 +12,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VecAttention: Vector-wise Sparse Attention for Accelerating Long Context Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/](https://papernotes.org/CVPR2026/video_understanding/vecattention_vector-wise_sparse_attention_for_accelerating_long_context_inferenc/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29494](https://arxiv.org/abs/2603.29494)  
 **代码**: [https://github.com/anminliu/VecAttention](https://github.com/anminliu/VecAttention)  

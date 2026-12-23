@@ -13,8 +13,12 @@ tags:
   - "稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/](https://papernotes.org/AAAI2027/reinforcement_learning/closing_the_replay-policy_loop_adaptive_replay_curriculum_and_future-guided_poli/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.09383](https://arxiv.org/abs/2612.09383)  
 **代码**: [https://github.com/Xuerui-Wang-oss/ARCPO](https://github.com/Xuerui-Wang-oss/ARCPO)  

@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Understand Personality? Rethinking Persona Fidelity Evaluation through Structured Behavioral Inference
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/](https://papernotes.org/EMNLP2026/llm_nlp/do_llms_understand_personality_rethinking_persona_fidelity_evaluation_through_st/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.952/)  
 **代码**: [https://github.com/CGCL-codes/prism-persona](https://github.com/CGCL-codes/prism-persona)  

@@ -13,8 +13,12 @@ tags:
   - "语言类型学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Shapes Cross-Lingual Variation of Word-Order Learnability in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/](https://papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/)  
 **会议**: ACL2026  
 **arXiv**: [2603.19427](https://arxiv.org/abs/2603.19427)  
 **代码**: https://gitlab.gwdg.de/huds/projects/shuffle/-/tree/v1.0.2  

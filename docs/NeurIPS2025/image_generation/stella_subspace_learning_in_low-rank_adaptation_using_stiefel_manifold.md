@@ -13,8 +13,12 @@ tags:
   - "三因子分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StelLA: Subspace Learning in Low-rank Adaptation using Stiefel Manifold
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/](https://papernotes.org/NeurIPS2025/image_generation/stella_subspace_learning_in_low-rank_adaptation_using_stiefel_manifold/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.01938](https://arxiv.org/abs/2510.01938)  
 **代码**: [GitHub](https://github.com/SonyResearch/stella)  

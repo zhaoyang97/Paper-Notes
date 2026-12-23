@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESCAPE: Equivariant Shape Completion via Anchor Point Encoding
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/](https://papernotes.org/CVPR2025/3d_generation/escape_equivariant_shape_completion_via_anchor_point_encoding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00952](https://arxiv.org/abs/2412.00952)  
 **代码**: 无  

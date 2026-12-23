@@ -13,8 +13,12 @@ tags:
   - "黑盒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Red-Teaming Agent Execution Contexts: Open-World Security Evaluation on OpenClaw
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/](https://papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
 **会议**: ICML2026  
 **arXiv**: [2605.11047](https://arxiv.org/abs/2605.11047)  
 **代码**: https://github.com/ZJUICSR/DeepTrap  

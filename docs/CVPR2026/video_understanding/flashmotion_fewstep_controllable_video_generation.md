@@ -13,8 +13,12 @@ tags:
   - "视频加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/flashmotion_fewstep_controllable_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/flashmotion_fewstep_controllable_video_generation/](https://papernotes.org/CVPR2026/video_understanding/flashmotion_fewstep_controllable_video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12146](https://arxiv.org/abs/2603.12146)  
 **代码**: [https://github.com/quanhaol/FlashMotion](https://github.com/quanhaol/FlashMotion)  

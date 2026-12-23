@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DesignX: Human-Competitive Algorithm Designer for Black-Box Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/](https://papernotes.org/NeurIPS2025/computational_biology/designx_human-competitive_algorithm_designer_for_black-box_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17866](https://arxiv.org/abs/2505.17866)  
 **代码**: [GitHub](https://github.com/MetaEvo/DesignX)  

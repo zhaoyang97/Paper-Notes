@@ -12,8 +12,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenBox: Annotate Any Bounding Boxes in 3D
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/](https://papernotes.org/NeurIPS2025/autonomous_driving/openbox_annotate_any_bounding_boxes_in_3d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01352](https://arxiv.org/abs/2512.01352)  
 **代码**: 有（即将发布）  

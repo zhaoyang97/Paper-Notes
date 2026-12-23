@@ -12,8 +12,12 @@ tags:
   - "关键节点识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Network Dismantling Without Handcrafted Inputs
 
+**网页版**: [https://papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/](https://papernotes.org/AAAI2026/others/learning_network_dismantling_without_handcrafted_inputs/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.00706](https://arxiv.org/abs/2508.00706)  
 **代码**: [GitHub](https://github.com/HaozheTian/MIND-ND)  

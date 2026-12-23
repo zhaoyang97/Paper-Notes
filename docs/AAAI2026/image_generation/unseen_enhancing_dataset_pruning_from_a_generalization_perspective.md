@@ -13,8 +13,12 @@ tags:
   - "核心集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNSEEN: Enhancing Dataset Pruning from a Generalization Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/](https://papernotes.org/AAAI2026/image_generation/unseen_enhancing_dataset_pruning_from_a_generalization_perspective/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12988](https://arxiv.org/abs/2511.12988)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHIPS: Efficient CLIP Adaptation via Curvature-aware Hybrid Influence-based Data Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/](https://papernotes.org/CVPR2026/medical_imaging/chips_efficient_clip_adaptation_via_curvature-aware_hybrid_influence-based_data_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18519](https://arxiv.org/abs/2511.18519)  
 **代码**: [有](https://github.com/mihara-bot/CHIPS)  

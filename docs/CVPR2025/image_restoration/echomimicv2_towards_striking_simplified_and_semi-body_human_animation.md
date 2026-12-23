@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/](https://papernotes.org/CVPR2025/image_restoration/echomimicv2_towards_striking_simplified_and_semi-body_human_animation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10061](https://arxiv.org/abs/2411.10061)  
 **代码**: [https://github.com/antgroup/echomimic_v2](https://github.com/antgroup/echomimic_v2)  

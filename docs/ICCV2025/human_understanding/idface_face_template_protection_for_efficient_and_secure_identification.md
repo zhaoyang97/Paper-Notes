@@ -13,8 +13,12 @@ tags:
   - "三值量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDFace: Face Template Protection for Efficient and Secure Identification
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/](https://papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.12050](https://arxiv.org/abs/2507.12050)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventFlash: Towards Efficient MLLMs for Event-Based Vision
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/](https://papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QuvGqzLwf6](https://openreview.net/forum?id=QuvGqzLwf6)  
 **代码**: [https://github.com/XduSyL/EventFlash](https://github.com/XduSyL/EventFlash)  

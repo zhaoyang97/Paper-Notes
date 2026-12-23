@@ -13,8 +13,12 @@ tags:
   - "结构化思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AStar: Boosting Multimodal Reasoning with Automated Structured Thinking
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/](https://papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2502.02339](https://arxiv.org/abs/2502.02339)  
 **代码**: 未公开  

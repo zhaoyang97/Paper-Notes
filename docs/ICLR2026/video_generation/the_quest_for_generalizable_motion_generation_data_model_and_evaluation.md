@@ -13,8 +13,12 @@ tags:
   - "动作评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quest for Generalizable Motion Generation: Data, Model, and Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/](https://papernotes.org/ICLR2026/video_generation/the_quest_for_generalizable_motion_generation_data_model_and_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KNke6Pkq4o](https://openreview.net/forum?id=KNke6Pkq4o)  
 **代码**: 有（论文承诺公开代码、数据与 benchmark）  

@@ -13,8 +13,12 @@ tags:
   - "time-gap expansion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast and Fluent Diffusion Language Models via Convolutional Decoding and Rejective Fine-tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/](https://papernotes.org/NeurIPS2025/segmentation/fast_and_fluent_diffusion_language_models_via_convolutional_decoding_and_rejecti/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15188](https://arxiv.org/abs/2509.15188)  
 **代码**: 未开源  

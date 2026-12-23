@@ -13,8 +13,12 @@ tags:
   - "temporal fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Cost Ray Fusion for Sparse Depth Video Completion
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/](https://papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.14935](https://arxiv.org/abs/2409.14935)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "变异敏感度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenization to Transfer: Do Genomic Foundation Models Learn Good Representations?
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/](https://papernotes.org/ICLR2026/computational_biology/tokenization_to_transfer_do_genomic_foundation_models_learn_good_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4UY1NHG5Ge](https://openreview.net/forum?id=4UY1NHG5Ge)  
 **代码**: https://github.com/m42-health/gfm-random-eval  

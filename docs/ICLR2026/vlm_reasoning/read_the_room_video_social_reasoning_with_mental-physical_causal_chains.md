@@ -13,8 +13,12 @@ tags:
   - "社会认知基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Read the Room: Video Social Reasoning with Mental-Physical Causal Chains
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/](https://papernotes.org/ICLR2026/vlm_reasoning/read_the_room_video_social_reasoning_with_mental-physical_causal_chains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJilJnZjpw](https://openreview.net/forum?id=TJilJnZjpw)  
 **代码**: https://github.com/LiXingNiu/Read-the-Room  

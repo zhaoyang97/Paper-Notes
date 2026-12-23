@@ -13,8 +13,12 @@ tags:
   - "即时监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PropFly: Learning to Propagate via On-the-Fly Supervision from Pre-trained Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/](https://papernotes.org/CVPR2026/video_generation/propfly_learning_to_propagate_via_on-the-fly_supervision_from_pre-trained_video_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_PropFly_Learning_to_Propagate_via_On-the-Fly_Supervision_from_Pre-trained_Video_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://kaist-viclab.github.io/PropFly_site/）  

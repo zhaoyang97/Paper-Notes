@@ -14,8 +14,12 @@ tags:
   - "BFCL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Research-Tool-N1: Exploring Tool-Using Language Models with Reinforced Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/](https://papernotes.org/ICLR2026/llm_agent/nemotron-research-tool-n1_exploring_tool-using_language_models_with_reinforced_r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yiE16lWzDj](https://openreview.net/forum?id=yiE16lWzDj)  
 **代码**: 已开源（NVIDIA）  

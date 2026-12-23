@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/](https://papernotes.org/ICML2026/video_generation/worldcache_accelerating_world_models_for_free_via_heterogeneous_token_caching/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.06331](https://arxiv.org/abs/2603.06331)  
 **代码**: https://github.com/FofGofx/WorldCache  

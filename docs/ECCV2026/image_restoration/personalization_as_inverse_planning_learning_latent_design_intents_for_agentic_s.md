@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalization as Inverse Planning: Learning Latent Design Intents for Agentic Slide Generation via Structural Denoising
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/](https://papernotes.org/ECCV2026/image_restoration/personalization_as_inverse_planning_learning_latent_design_intents_for_agentic_s/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00407](https://arxiv.org/abs/2607.00407)  
 **代码**: 无  

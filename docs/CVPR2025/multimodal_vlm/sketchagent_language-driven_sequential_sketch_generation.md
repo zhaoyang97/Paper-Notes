@@ -14,8 +14,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchAgent: Language-Driven Sequential Sketch Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/](https://papernotes.org/CVPR2025/multimodal_vlm/sketchagent_language-driven_sequential_sketch_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17673](https://arxiv.org/abs/2411.17673)  
 **代码**: 待确认  

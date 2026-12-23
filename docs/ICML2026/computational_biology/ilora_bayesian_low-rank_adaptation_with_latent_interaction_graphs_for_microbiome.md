@@ -13,8 +13,12 @@ tags:
   - "IBD 诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLoRA: Bayesian Low-Rank Adaptation with Latent Interaction Graphs for Microbiome Diagnosis
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/](https://papernotes.org/ICML2026/computational_biology/ilora_bayesian_low-rank_adaptation_with_latent_interaction_graphs_for_microbiome/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30179](https://arxiv.org/abs/2605.30179)  
 **代码**: https://github.com/GoodGoodMaul/iLoRA (有)  

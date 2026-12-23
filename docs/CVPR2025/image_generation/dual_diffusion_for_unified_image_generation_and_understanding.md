@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dual_diffusion_for_unified_image_generation_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Diffusion for Unified Image Generation and Understanding
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dual_diffusion_for_unified_image_generation_and_understanding/](https://papernotes.org/CVPR2025/image_generation/dual_diffusion_for_unified_image_generation_and_understanding/)  
 
 ## 一句话总结
 

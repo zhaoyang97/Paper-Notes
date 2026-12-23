@@ -14,8 +14,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Loc²: Interpretable Cross-View Localization via Depth-Lifted Local Feature Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/](https://papernotes.org/ICLR2026/autonomous_driving/loc2_interpretable_cross-view_localization_via_depth-lifted_local_feature_matchi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2ciXKn2UlS](https://openreview.net/forum?id=2ciXKn2UlS)  
 **代码**: [https://github.com/vita-epfl/Loc2](https://github.com/vita-epfl/Loc2)  

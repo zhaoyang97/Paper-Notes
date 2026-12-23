@@ -13,8 +13,12 @@ tags:
   - "非等距形状"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable-SCore: A Stable Registration-Based Framework for 3D Shape Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/](https://papernotes.org/CVPR2025/localization_slam/stable-score_a_stable_registration-based_framework_for_3d_shape_correspondence/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21766](https://arxiv.org/abs/2503.21766)  
 **代码**: [https://haolinliu97.github.io/Stable-Score](https://haolinliu97.github.io/Stable-Score)  

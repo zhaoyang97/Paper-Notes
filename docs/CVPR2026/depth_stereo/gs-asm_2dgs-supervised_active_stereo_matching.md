@@ -13,8 +13,12 @@ tags:
   - "混合监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-ASM: 2DGS-Supervised Active Stereo Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/](https://papernotes.org/CVPR2026/depth_stereo/gs-asm_2dgs-supervised_active_stereo_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_GS-ASM_2DGS-Supervised_Active_Stereo_Matching_CVPR_2026_paper.html)  
 **代码**: 待发布（论文称代码与数据集将开源）  

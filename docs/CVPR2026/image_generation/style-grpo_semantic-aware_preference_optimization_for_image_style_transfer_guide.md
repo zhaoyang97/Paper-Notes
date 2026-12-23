@@ -13,8 +13,12 @@ tags:
   - "扩散模型后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style-GRPO: Semantic-Aware Preference Optimization for Image Style Transfer Guided by Reward Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/](https://papernotes.org/CVPR2026/image_generation/style-grpo_semantic-aware_preference_optimization_for_image_style_transfer_guide/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Style-GRPO_Semantic-Aware_Preference_Optimization_for_Image_Style_Transfer_Guided_by_CVPR_2026_paper.html)  
 **代码**: 无  

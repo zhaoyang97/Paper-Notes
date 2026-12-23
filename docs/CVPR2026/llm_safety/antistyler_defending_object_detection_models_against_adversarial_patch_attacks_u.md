@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntiStyler: Defending Object Detection Models Against Adversarial Patch Attacks Using Style Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/](https://papernotes.org/CVPR2026/llm_safety/antistyler_defending_object_detection_models_against_adversarial_patch_attacks_u/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yankelev_AntiStyler_Defending_Object_Detection_Models_Against_Adversarial_Patch_Attacks_Using_CVPR_2026_paper.html)  
 **代码**: https://github.com/IdanYankelev/AntiStyler  

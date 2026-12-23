@@ -13,8 +13,12 @@ tags:
   - "能量最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ePC: Fast and Deep Predictive Coding in Digital Simulation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/](https://papernotes.org/ICML2026/optimization/epc_fast_and_deep_predictive_coding_in_digital_simulation/)  
 **会议**: ICML2026  
 **arXiv**: [2505.20137](https://arxiv.org/abs/2505.20137)  
 **代码**: https://github.com/cgoemaere/error_based_PC  

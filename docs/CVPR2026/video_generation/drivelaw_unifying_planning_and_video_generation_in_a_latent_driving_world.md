@@ -12,8 +12,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/drivelaw_unifying_planning_and_video_generation_in_a_latent_driving_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveLaW: Unifying Planning and Video Generation in a Latent Driving World
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/drivelaw_unifying_planning_and_video_generation_in_a_latent_driving_world/](https://papernotes.org/CVPR2026/video_generation/drivelaw_unifying_planning_and_video_generation_in_a_latent_driving_world/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23421](https://arxiv.org/abs/2512.23421)  
 **代码**: [https://github.com/xiaomi-research/drivelaw](https://github.com/xiaomi-research/drivelaw)  

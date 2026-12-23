@@ -13,8 +13,12 @@ tags:
   - "链式思维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling RL to Long Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/](https://papernotes.org/NeurIPS2025/video_generation/scaling_rl_to_long_videos/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07966](https://arxiv.org/abs/2507.07966)  
 **代码**: [GitHub](https://github.com/NVlabs/Long-RL)  

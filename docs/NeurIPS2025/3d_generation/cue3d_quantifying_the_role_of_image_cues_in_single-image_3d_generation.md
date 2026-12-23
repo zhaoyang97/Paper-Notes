@@ -13,8 +13,12 @@ tags:
   - "纹理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cue3D: Quantifying the Role of Image Cues in Single-Image 3D Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/](https://papernotes.org/NeurIPS2025/3d_generation/cue3d_quantifying_the_role_of_image_cues_in_single-image_3d_generation/)  
 **会议**: NeurIPS 2025 Highlight  
 **arXiv**: [2511.22121](https://arxiv.org/abs/2511.22121)  
 **代码**: [有](https://ryanxli.github.io/cue3d)  

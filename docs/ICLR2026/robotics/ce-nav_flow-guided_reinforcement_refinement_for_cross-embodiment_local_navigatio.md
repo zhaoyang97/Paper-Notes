@@ -13,8 +13,12 @@ tags:
   - "多模态决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CE-Nav: Flow-Guided Reinforcement Refinement for Cross-Embodiment Local Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/](https://papernotes.org/ICLR2026/robotics/ce-nav_flow-guided_reinforcement_refinement_for_cross-embodiment_local_navigatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=apaLoTumdO](https://openreview.net/forum?id=apaLoTumdO)
 **代码**: 待确认  

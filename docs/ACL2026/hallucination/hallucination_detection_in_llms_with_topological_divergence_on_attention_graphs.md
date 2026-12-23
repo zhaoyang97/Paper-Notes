@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Detection in LLMs with Topological Divergence on Attention Graphs
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/](https://papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/)  
 **会议**: ACL 2026  
 **arXiv**: [2504.10063](https://arxiv.org/abs/2504.10063)  
 **代码**: https://github.com/sb-ai-lab/TOHA  

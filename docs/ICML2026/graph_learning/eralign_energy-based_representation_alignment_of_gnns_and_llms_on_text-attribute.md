@@ -13,8 +13,12 @@ tags:
   - "Cramér 距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERAlign: Energy-based Representation Alignment of GNNs and LLMs on Text-attributed Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/](https://papernotes.org/ICML2026/graph_learning/eralign_energy-based_representation_alignment_of_gnns_and_llms_on_text-attribute/)  
 **会议**: ICML2026  
 **arXiv**: [2606.10461](https://arxiv.org/abs/2606.10461)  
 **代码**: 待确认  

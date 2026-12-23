@@ -13,8 +13,12 @@ tags:
   - "多任务重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruct Anything Model: A Lightweight General Model for Computational Imaging
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/](https://papernotes.org/ICLR2026/image_restoration/reconstruct_anything_model_a_lightweight_general_model_for_computational_imaging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ks9zNS6OsU](https://openreview.net/forum?id=Ks9zNS6OsU)  
 **代码**: https://github.com/matthieutrs/ram  

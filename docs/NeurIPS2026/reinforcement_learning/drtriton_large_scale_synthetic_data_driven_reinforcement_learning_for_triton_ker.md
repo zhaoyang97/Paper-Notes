@@ -12,8 +12,12 @@ tags:
   - "解耦奖励策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRTriton: Large-Scale Synthetic Data Driven Reinforcement Learning for Triton Kernel Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/](https://papernotes.org/NeurIPS2026/reinforcement_learning/drtriton_large_scale_synthetic_data_driven_reinforcement_learning_for_triton_ker/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.21465](https://arxiv.org/abs/2603.21465)  
 **领域**: 强化学习  

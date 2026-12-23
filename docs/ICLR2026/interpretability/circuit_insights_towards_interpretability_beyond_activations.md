@@ -13,8 +13,12 @@ tags:
   - "稀疏特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Insights: Towards Interpretability Beyond Activations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/](https://papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2Jyb1yu3nN](https://openreview.net/forum?id=2Jyb1yu3nN)  
 **代码**: https://github.com/egolimblevskaia/WeightLens; https://github.com/egolimblevskaia/CircuitLens  

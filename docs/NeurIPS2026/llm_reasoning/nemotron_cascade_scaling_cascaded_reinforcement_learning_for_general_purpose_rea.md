@@ -14,8 +14,12 @@ tags:
   - "竞赛编程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/](https://papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.13607](https://arxiv.org/abs/2512.13607)  
 **代码**: [https://huggingface.co/collections/nvidia/nemotron-cascade](https://huggingface.co/collections/nvidia/nemotron-cascade)  

@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINO: Person-Interaction Noise Optimization for Long-Duration and Customizable Motion Generation of Arbitrary-Sized Groups
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/](https://papernotes.org/ICCV2025/image_generation/pino_person-interaction_noise_optimization_for_long-duration_and_customizable_mo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19292](https://arxiv.org/abs/2507.19292)  
 **代码**: [GitHub](https://sinc865.github.io/pino/)  

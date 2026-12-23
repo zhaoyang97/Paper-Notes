@@ -13,8 +13,12 @@ tags:
   - "二阶导数自由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbiased and Second-Order-Free Training for High-Dimensional PDEs
 
+**网页版**: [https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/](https://papernotes.org/ICML2026/physics/unbiased_and_second-order-free_training_for_high-dimensional_pdes/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14643](https://arxiv.org/abs/2605.14643)  
 **代码**: https://github.com/seojaemin22/Un-EM-BSDE (有)  

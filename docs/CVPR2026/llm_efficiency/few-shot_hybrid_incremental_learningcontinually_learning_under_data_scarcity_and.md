@@ -13,8 +13,12 @@ tags:
   - "自扩展原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Hybrid Incremental Learning: Continually Learning under Data Scarcity and Task Uncertainty
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/](https://papernotes.org/CVPR2026/llm_efficiency/few-shot_hybrid_incremental_learningcontinually_learning_under_data_scarcity_and/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Few-Shot_Hybrid_Incremental_LearningContinually_Learning_under_Data_Scarcity_and_Task_CVPR_2026_paper.html)  
 **代码**: 未公开  

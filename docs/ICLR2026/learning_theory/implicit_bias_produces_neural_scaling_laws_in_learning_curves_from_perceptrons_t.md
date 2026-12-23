@@ -15,8 +15,12 @@ tags:
   - "replica 方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit bias produces neural scaling laws in learning curves, from perceptrons to deep networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/](https://papernotes.org/ICLR2026/learning_theory/implicit_bias_produces_neural_scaling_laws_in_learning_curves_from_perceptrons_t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBAV2DEvAC](https://openreview.net/forum?id=qBAV2DEvAC)  
 **代码**: 待确认  

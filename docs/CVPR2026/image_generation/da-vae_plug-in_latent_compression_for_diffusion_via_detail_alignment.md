@@ -13,8 +13,12 @@ tags:
   - "Token效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-VAE: Plug-in Latent Compression for Diffusion via Detail Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/](https://papernotes.org/CVPR2026/image_generation/da-vae_plug-in_latent_compression_for_diffusion_via_detail_alignment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22125](https://arxiv.org/abs/2603.22125)  
 **代码**: [caixin98.github.io/davae](https://caixin98.github.io/davae)  

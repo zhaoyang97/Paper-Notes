@@ -13,8 +13,12 @@ tags:
   - "容量适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIAD: Prior-Internalized Adaptive Decomposition of Motion-Semantic Layers in X-ray Coronary Angiography Videos
 
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/](https://papernotes.org/AAAI2027/medical_imaging/piad_prior-internalized_adaptive_decomposition_of_motion-semantic_layers_in_x-ra/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.04932](https://arxiv.org/abs/2612.04932)  
 **代码**: [https://github.com/bigOrange123456789/PIAD](https://github.com/bigOrange123456789/PIAD)  

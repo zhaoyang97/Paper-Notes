@@ -13,8 +13,12 @@ tags:
   - "兼容性缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE-T: COherent REtrieval of Tables for Text-to-SQL
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/](https://papernotes.org/EMNLP2026/information_retrieval/core_t_coherent_retrieval_of_tables_for_text_to_sql/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.89/)  
 **代码**: [https://github.com/UKPLab/emnlp2026-core-t](https://github.com/UKPLab/emnlp2026-core-t)  

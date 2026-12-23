@@ -13,8 +13,12 @@ tags:
   - "掩码无关微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masks Can Be Distracting: On Context Comprehension in Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/](https://papernotes.org/ICML2026/llm_nlp/masks_can_be_distracting_on_context_comprehension_in_diffusion_language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2511.21338](https://arxiv.org/abs/2511.21338)  
 **代码**: 待确认  

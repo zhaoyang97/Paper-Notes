@@ -13,8 +13,12 @@ tags:
   - "时序分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12371](https://arxiv.org/abs/2407.12371)  
 **代码**: [项目主页](https://lvxintao.github.io/himo)  

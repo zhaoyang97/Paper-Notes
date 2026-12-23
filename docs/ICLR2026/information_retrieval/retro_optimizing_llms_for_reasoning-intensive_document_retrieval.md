@@ -13,8 +13,12 @@ tags:
   - "复合奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/retro_optimizing_llms_for_reasoning-intensive_document_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0WGl8PNMSA](https://openreview.net/forum?id=0WGl8PNMSA)  
 **代码**: https://github.com/VectorSpaceLab/agentic-search/tree/main/Retro-star  

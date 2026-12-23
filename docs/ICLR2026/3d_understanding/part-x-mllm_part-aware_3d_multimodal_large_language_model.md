@@ -13,8 +13,12 @@ tags:
   - "部件生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part-X-MLLM: Part-aware 3D Multimodal Large Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/](https://papernotes.org/ICLR2026/3d_understanding/part-x-mllm_part-aware_3d_multimodal_large_language_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WffiETiSeU](https://openreview.net/forum?id=WffiETiSeU)  
 **项目页**: [https://chunshi.wang/Part-X-MLLM/](https://chunshi.wang/Part-X-MLLM/)  

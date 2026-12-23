@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Process Supervision for Search Agents via Fact Utility Estimation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/](https://papernotes.org/EMNLP2026/llm_agent/dense_process_supervision_for_search_agents_via_fact_utility_estimation/)  
 **会议**: EMNLP 2026  
 **论文**: https://aclanthology.org/2026.emnlp-main.1050/  
 **领域**: LLM Agent  

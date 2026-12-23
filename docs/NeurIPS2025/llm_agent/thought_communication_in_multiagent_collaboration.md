@@ -14,8 +14,12 @@ tags:
   - "稀疏自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thought Communication in Multiagent Collaboration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/](https://papernotes.org/NeurIPS2025/llm_agent/thought_communication_in_multiagent_collaboration/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.20733](https://arxiv.org/abs/2510.20733)  
 **代码**: 未公开  

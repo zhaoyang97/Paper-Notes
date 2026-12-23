@@ -13,8 +13,12 @@ tags:
   - "自适应推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEST-Route: Adaptive LLM Routing with Test-Time Optimal Compute
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/](https://papernotes.org/ICML2025/llm_nlp/best-route_adaptive_llm_routing_with_test-time_optimal_compute/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.22716](https://arxiv.org/abs/2506.22716)  
 **作者**: Dujian Ding (UBC/Microsoft), Ankur Mallick (Microsoft), Shaokun Zhang (Penn State), Chi Wang (Google DeepMind), Victor Rühle (Microsoft) 等

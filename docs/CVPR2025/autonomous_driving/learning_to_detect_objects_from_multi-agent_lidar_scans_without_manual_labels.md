@@ -13,8 +13,12 @@ tags:
   - "多尺度编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Detect Objects from Multi-Agent LiDAR Scans without Manual Labels
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/](https://papernotes.org/CVPR2025/autonomous_driving/learning_to_detect_objects_from_multi-agent_lidar_scans_without_manual_labels/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08421](https://arxiv.org/abs/2503.08421)  
 **代码**: [https://github.com/xmuqimingxia/DOtA](https://github.com/xmuqimingxia/DOtA)  

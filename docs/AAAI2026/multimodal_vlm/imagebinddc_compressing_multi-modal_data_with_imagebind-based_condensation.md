@@ -13,8 +13,12 @@ tags:
   - "分布匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageBindDC: Compressing Multi-modal Data with ImageBind-based Condensation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/](https://papernotes.org/AAAI2026/multimodal_vlm/imagebinddc_compressing_multi-modal_data_with_imagebind-based_condensation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08263](https://arxiv.org/abs/2511.08263)  
 **代码**: 无  

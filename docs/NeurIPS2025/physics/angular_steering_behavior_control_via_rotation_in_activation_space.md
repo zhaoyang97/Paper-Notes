@@ -13,8 +13,12 @@ tags:
   - "范数保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angular Steering: Behavior Control via Rotation in Activation Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/](https://papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26243](https://arxiv.org/abs/2510.26243)  
 **代码**: [https://github.com/lone17/angular-steering/](https://github.com/lone17/angular-steering/)  

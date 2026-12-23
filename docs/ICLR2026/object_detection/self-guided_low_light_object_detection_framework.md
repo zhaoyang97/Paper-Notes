@@ -13,8 +13,12 @@ tags:
   - "Fourier 融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Guided Low Light Object Detection Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/](https://papernotes.org/ICLR2026/object_detection/self-guided_low_light_object_detection_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MGgAJ8yy2D](https://openreview.net/forum?id=MGgAJ8yy2D)  
 **代码**: https://github.com/gw-shin/SGLDet  

@@ -13,8 +13,12 @@ tags:
   - "共识掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Hoc Merging is Not Enough: Many-Shot Model Merging with Loss-Gap Balancing
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/](https://papernotes.org/ICML2026/model_compression/post-hoc_merging_is_not_enough_many-shot_model_merging_with_loss-gap_balancing/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.16501](https://arxiv.org/abs/2606.16501)  
 **代码**: [项目主页 METIS](https://imkyungjin.github.io/METIS/)  

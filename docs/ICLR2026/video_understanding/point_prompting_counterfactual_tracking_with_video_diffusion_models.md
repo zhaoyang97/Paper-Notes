@@ -13,8 +13,12 @@ tags:
   - "SDEdit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Prompting: Counterfactual Tracking with Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/](https://papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6FFQ007qLX](https://openreview.net/forum?id=6FFQ007qLX)  
 **项目页**: https://point-prompting.github.io  

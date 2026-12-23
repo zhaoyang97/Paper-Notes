@@ -14,8 +14,12 @@ tags:
   - "动态委派"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Exchange with Confidence: Cost-Effective LLM Integration for Reliable and Efficient Visual Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/](https://papernotes.org/ICLR2026/multimodal_vlm/knowledge_exchange_with_confidence_cost-effective_llm_integration_for_reliable_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KCj3j5dNSY](https://openreview.net/forum?id=KCj3j5dNSY)  
 **代码**: 待确认  

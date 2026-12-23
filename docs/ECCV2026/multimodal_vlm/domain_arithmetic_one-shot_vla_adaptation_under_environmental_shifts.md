@@ -13,8 +13,12 @@ tags:
   - "子空间对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Arithmetic: One-Shot VLA Adaptation under Environmental Shifts
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/](https://papernotes.org/ECCV2026/multimodal_vlm/domain_arithmetic_one-shot_vla_adaptation_under_environmental_shifts/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00666](https://arxiv.org/abs/2607.00666)  
 **代码**: [https://github.com/snumprlab/dart](https://github.com/snumprlab/dart)  

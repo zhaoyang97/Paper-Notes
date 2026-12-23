@@ -13,8 +13,12 @@ tags:
   - "long-to-short"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A*-Thought: Efficient Reasoning via Bidirectional Compression for Low-Resource Settings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/](https://papernotes.org/NeurIPS2025/model_compression/a-thought_efficient_reasoning_via_bidirectional_compression_for_low-resource_set/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24550](https://arxiv.org/abs/2505.24550)  
 **代码**: [GitHub](https://github.com/AI9Stars/AStar-Thought)  

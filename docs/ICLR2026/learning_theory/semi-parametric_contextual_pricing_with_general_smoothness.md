@@ -15,8 +15,12 @@ tags:
   - "regret 上界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Parametric Contextual Pricing with General Smoothness
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/](https://papernotes.org/ICLR2026/learning_theory/semi-parametric_contextual_pricing_with_general_smoothness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HhdNIrn7WJ](https://openreview.net/forum?id=HhdNIrn7WJ)  
 **代码**: 无  

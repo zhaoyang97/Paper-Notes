@@ -14,8 +14,12 @@ tags:
   - "Fisher 信息矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghost in the Cloud: Your Geo-Distributed Large Language Models Training is Easily Manipulated
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/](https://papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FwnmQnVc7g](https://openreview.net/forum?id=FwnmQnVc7g)  
 **代码**: 待确认  

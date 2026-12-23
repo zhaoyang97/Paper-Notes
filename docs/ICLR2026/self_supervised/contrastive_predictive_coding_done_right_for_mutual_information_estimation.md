@@ -13,8 +13,12 @@ tags:
   - "proper scoring rule"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Predictive Coding Done Right for Mutual Information Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/](https://papernotes.org/ICLR2026/self_supervised/contrastive_predictive_coding_done_right_for_mutual_information_estimation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JodkBXWgbA](https://openreview.net/forum?id=JodkBXWgbA)  
 **代码**: 待确认  

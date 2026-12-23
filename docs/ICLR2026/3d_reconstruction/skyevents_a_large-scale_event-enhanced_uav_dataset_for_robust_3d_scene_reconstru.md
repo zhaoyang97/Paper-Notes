@@ -13,8 +13,12 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyEvents: A Large-Scale Event-Enhanced UAV Dataset for Robust 3D Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/](https://papernotes.org/ICLR2026/3d_reconstruction/skyevents_a_large-scale_event-enhanced_uav_dataset_for_robust_3d_scene_reconstru/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dxHPqQindP](https://openreview.net/forum?id=dxHPqQindP)  
 **代码**: https://github.com/Anthony-ECPKN/SkyEvent (有)  

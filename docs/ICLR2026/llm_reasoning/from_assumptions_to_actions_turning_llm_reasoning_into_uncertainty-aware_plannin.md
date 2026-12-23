@@ -13,8 +13,12 @@ tags:
   - "通信优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Assumptions to Actions: Turning LLM Reasoning into Uncertainty-Aware Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/](https://papernotes.org/ICLR2026/llm_reasoning/from_assumptions_to_actions_turning_llm_reasoning_into_uncertainty-aware_plannin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04326](https://arxiv.org/abs/2602.04326)  
 **代码**: 有（匿名补充材料）  

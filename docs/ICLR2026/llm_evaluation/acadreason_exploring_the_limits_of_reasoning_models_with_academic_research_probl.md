@@ -13,8 +13,12 @@ tags:
   - "Checklist 评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACADREASON: Exploring the Limits of Reasoning Models with Academic Research Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/](https://papernotes.org/ICLR2026/llm_evaluation/acadreason_exploring_the_limits_of_reasoning_models_with_academic_research_probl/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vl0hQuluv4](https://openreview.net/forum?id=vl0hQuluv4)  
 **代码**: https://github.com/OPPO-PersonalAI/Acadreason-benchmark  

@@ -7,8 +7,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Beyond the Scene: Analyzing and Mitigating Background Bias in Action Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/](https://papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/)  
 **会议/期刊**: NeurIPS 2025 Workshop  
 **作者**: Ellie Zhou, Jihoon Chung, Olga Russakovsky (Princeton University)  
 **arXiv**: [2512.17953](https://arxiv.org/abs/2512.17953)  

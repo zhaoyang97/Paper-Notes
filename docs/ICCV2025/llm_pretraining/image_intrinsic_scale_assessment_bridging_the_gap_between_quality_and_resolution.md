@@ -13,8 +13,12 @@ tags:
   - "主观标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Intrinsic Scale Assessment: Bridging the Gap Between Quality and Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/](https://papernotes.org/ICCV2025/llm_pretraining/image_intrinsic_scale_assessment_bridging_the_gap_between_quality_and_resolution/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.06476](https://arxiv.org/abs/2502.06476)  
 **代码**: [GitHub](https://github.com/SonyResearch/IISA)  

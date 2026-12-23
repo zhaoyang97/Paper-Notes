@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparK: Query-Aware Unstructured Sparsity with Recoverable KV Cache Channel Pruning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/](https://papernotes.org/AAAI2026/interpretability/spark_query-aware_unstructured_sparsity_with_recoverable_kv_cache_channel_prunin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.15212](https://arxiv.org/abs/2508.15212)  
 **代码**: 待公开  

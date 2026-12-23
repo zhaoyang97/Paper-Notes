@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/spatialqa_a_benchmark_for_evaluating_spatial_logical_reasoning_in_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatiaLQA: A Benchmark for Evaluating Spatial Logical Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/spatialqa_a_benchmark_for_evaluating_spatial_logical_reasoning_in_vision-languag/](https://papernotes.org/CVPR2026/vlm_reasoning/spatialqa_a_benchmark_for_evaluating_spatial_logical_reasoning_in_vision-languag/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20901](https://arxiv.org/abs/2602.20901)  
 **代码**: [https://github.com/xieyc99/SpatiaLQA](https://github.com/xieyc99/SpatiaLQA)  

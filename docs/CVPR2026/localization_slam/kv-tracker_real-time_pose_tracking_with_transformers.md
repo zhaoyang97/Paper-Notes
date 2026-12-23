@@ -13,8 +13,12 @@ tags:
   - "物体跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KV-Tracker: Real-Time Pose Tracking with Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/](https://papernotes.org/CVPR2026/localization_slam/kv-tracker_real-time_pose_tracking_with_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taher_KV-Tracker_Real-Time_Pose_Tracking_with_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://marwan99.github.io/kv_tracker/（未明确开源代码）  

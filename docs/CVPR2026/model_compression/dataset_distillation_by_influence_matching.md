@@ -13,8 +13,12 @@ tags:
   - "软标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation by Influence Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/](https://papernotes.org/CVPR2026/model_compression/dataset_distillation_by_influence_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Dataset_Distillation_by_Influence_Matching_CVPR_2026_paper.html)  
 **代码**: https://github.com/hrtan/infmatch (待发布)  

@@ -13,8 +13,12 @@ tags:
   - "编码任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodePromptZip: Code-specific Prompt Compression for Retrieval-Augmented Generation in Coding Tasks with LMs
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/](https://papernotes.org/ACL2026/information_retrieval/codepromptzip_code-specific_prompt_compression_for_retrieval-augmented_generatio/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.14925](https://arxiv.org/abs/2502.14925)  
 **代码**: 无  

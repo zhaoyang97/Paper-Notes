@@ -12,8 +12,12 @@ tags:
   - "predicate invention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Inductive Logic Programming
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/](https://papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.16405](https://arxiv.org/abs/2507.16405)  
 **代码**: [https://github.com/stassa/aaai_26_experiments/](https://github.com/stassa/aaai_26_experiments/)  

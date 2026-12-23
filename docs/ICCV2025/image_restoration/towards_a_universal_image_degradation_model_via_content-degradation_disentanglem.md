@@ -13,8 +13,12 @@ tags:
   - "胶片颗粒模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Universal Image Degradation Model via Content-Degradation Disentanglement
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/](https://papernotes.org/ICCV2025/image_restoration/towards_a_universal_image_degradation_model_via_content-degradation_disentanglem/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.12860](https://arxiv.org/abs/2505.12860)  
 **代码**: 无（将在作者 GitHub 发布）  

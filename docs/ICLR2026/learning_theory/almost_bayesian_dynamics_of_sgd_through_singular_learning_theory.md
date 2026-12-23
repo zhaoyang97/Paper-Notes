@@ -14,8 +14,12 @@ tags:
   - "贝叶斯后验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Almost Bayesian: Dynamics of SGD Through Singular Learning Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/](https://papernotes.org/ICLR2026/learning_theory/almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ebDXlue3d](https://openreview.net/forum?id=5ebDXlue3d)  
 **代码**: 未见开源代码  

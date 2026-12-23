@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn to Think: Improving Multimodal Reasoning through Vision-Aware Self-Improvement Training
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/](https://papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.11931](https://arxiv.org/abs/2605.11931)  
 **代码**: 未提及  

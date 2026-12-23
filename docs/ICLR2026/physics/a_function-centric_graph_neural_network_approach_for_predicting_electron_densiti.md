@@ -14,8 +14,12 @@ tags:
   - "高斯基函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Function-Centric Graph Neural Network Approach for Predicting Electron Densities
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/](https://papernotes.org/ICLR2026/physics/a_function-centric_graph_neural_network_approach_for_predicting_electron_densiti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HDdkFjFEZd](https://openreview.net/forum?id=HDdkFjFEZd)  
 **代码**: [https://github.com/sciai-lab/boa](https://github.com/sciai-lab/boa)  

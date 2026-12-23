@@ -13,8 +13,12 @@ tags:
   - "无参模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Your Own Prompt
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/](https://papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23373](https://arxiv.org/abs/2509.23373)  
 **代码**: 待确认（论文提及 Project website 和 Code 链接）  

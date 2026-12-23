@@ -14,8 +14,12 @@ tags:
   - "生物信息学工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Tokenization: Context as the Key to Unlocking Biomolecular Understanding in Scientific LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/](https://papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RDAhLHEHDm](https://openreview.net/forum?id=RDAhLHEHDm)  
 **代码**: 待确认  

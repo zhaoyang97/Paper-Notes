@@ -13,8 +13,12 @@ tags:
   - "树结构DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debate, Reflect, and Distill: Multi-Agent Feedback with Tree-Structured Preference Optimization for Efficient Language Model Enhancement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/](https://papernotes.org/ACL2025/llm_alignment/debate_reflect_and_distill_multi-agent_feedback_with_tree-structured_preference_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03541](https://arxiv.org/abs/2506.03541)  
 **代码**: [https://github.com/zhouxiaofengshelf/D-R](https://github.com/zhouxiaofengshelf/D-R)  

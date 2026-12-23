@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonlinear Color Transfer via Learnable Bezier Flows
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/](https://papernotes.org/CVPR2026/image_generation/nonlinear_color_transfer_via_learnable_bezier_flows/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Nonlinear_Color_Transfer_via_Learnable_Bezier_Flows_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "多预算探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity Forcing: Reinforcing Token Sparsity of MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/sparsity_forcing_reinforcing_token_sparsity_of_mllms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.18579](https://arxiv.org/abs/2504.18579)  
 **领域**: 多模态VLM  

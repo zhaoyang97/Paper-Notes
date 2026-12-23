@@ -14,8 +14,12 @@ tags:
   - "软硬件协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NLI: Non-uniform Linear Interpolation Approximation of Nonlinear Operations for Efficient LLMs Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/](https://papernotes.org/ICLR2026/model_compression/nli_non-uniform_linear_interpolation_approximation_of_nonlinear_operations_for_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SuJdcjOjgP](https://openreview.net/forum?id=SuJdcjOjgP)  
 **代码**: 待开源（论文承诺发表后释放 DP 搜表与推理代码）  

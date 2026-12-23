@@ -13,8 +13,12 @@ tags:
   - "后训练优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIM: Scalable 3D Gaussian Diffusion Inference with Temporal and Spatial Trimming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/](https://papernotes.org/NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16642](https://arxiv.org/abs/2511.16642)  
 **代码**: 有 (link in paper)  

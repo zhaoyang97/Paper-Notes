@@ -13,8 +13,12 @@ tags:
   - "传记生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Controllable Examination for Long-Context Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/](https://papernotes.org/NeurIPS2025/interpretability/a_controllable_examination_for_longcontext_language_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.02921](https://arxiv.org/abs/2506.02921)  
 **代码**: 无公开代码  

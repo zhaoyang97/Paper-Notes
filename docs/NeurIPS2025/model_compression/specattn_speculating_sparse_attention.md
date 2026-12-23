@@ -14,8 +14,12 @@ tags:
   - "Triton kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecAttn: Speculating Sparse Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/](https://papernotes.org/NeurIPS2025/model_compression/specattn_speculating_sparse_attention/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27641](https://arxiv.org/abs/2510.27641)  
 **领域**: 模型压缩  

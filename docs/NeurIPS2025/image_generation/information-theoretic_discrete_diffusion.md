@@ -14,8 +14,12 @@ tags:
   - "I-MMSE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Theoretic Discrete Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/](https://papernotes.org/NeurIPS2025/image_generation/information-theoretic_discrete_diffusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24088](https://arxiv.org/abs/2510.24088)  
 **代码**: [github.com/Dongjae0324/infodis](https://github.com/Dongjae0324/infodis)  

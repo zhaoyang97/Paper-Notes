@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond SFT-to-RL: Pre-alignment via Black-box On-policy Distillation for Multimodal RL
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/](https://papernotes.org/NeurIPS2026/multimodal_vlm/beyond_sft-to-rl_pre-alignment_via_black-box_on-policy_distillation_for_multimod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28123](https://arxiv.org/abs/2604.28123)  
 **OpenReview**: [https://openreview.net/forum?id=NrU0jOBYTv](https://openreview.net/forum?id=NrU0jOBYTv)  

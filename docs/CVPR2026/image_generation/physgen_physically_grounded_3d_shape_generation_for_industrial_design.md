@@ -13,8 +13,12 @@ tags:
   - "工业设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGen: Physically Grounded 3D Shape Generation for Industrial Design
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/](https://papernotes.org/CVPR2026/image_generation/physgen_physically_grounded_3d_shape_generation_for_industrial_design/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.00422](https://arxiv.org/abs/2512.00422)  
 **代码**: [https://github.com/kasvii/PhysGen](https://github.com/kasvii/PhysGen)  

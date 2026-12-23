@@ -13,8 +13,12 @@ tags:
   - "Gemini 1.5 Pro"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Linguistic Prompting (ALP) Enhances Phishing Webpage Detection in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/](https://papernotes.org/ACL2025/multimodal_vlm/adaptive_linguistic_prompting_alp_enhances_phishing_webpage_detection_in_multimo/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.13357](https://arxiv.org/abs/2507.13357)  
 **代码**: [https://github.com/atharvab167/Adaptive-Linguistic-Prompting-ALP-Multimodal-LLM-Phishing-Detection](https://github.com/atharvab167/Adaptive-Linguistic-Prompting-ALP-Multimodal-LLM-Phishing-Detection)  

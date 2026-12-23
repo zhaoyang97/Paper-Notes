@@ -13,8 +13,12 @@ tags:
   - "InstructBLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Language Models as Zero-Shot Deepfake Detectors
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/](https://papernotes.org/ICML2025/llm_safety/visual_language_models_as_zero-shot_deepfake_detectors/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.22469](https://arxiv.org/abs/2507.22469)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "一般函数逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Actor-Critics Can Achieve Optimal Sample Efficiency
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/](https://papernotes.org/ICML2025/reinforcement_learning/actor-critics_can_achieve_optimal_sample_efficiency/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.03710](https://arxiv.org/abs/2505.03710)  
 **代码**: 无  

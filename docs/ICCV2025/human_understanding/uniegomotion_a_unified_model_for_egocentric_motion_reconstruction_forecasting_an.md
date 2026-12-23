@@ -14,8 +14,12 @@ tags:
   - "头部中心表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniEgoMotion: A Unified Model for Egocentric Motion Reconstruction, Forecasting, and Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/](https://papernotes.org/ICCV2025/human_understanding/uniegomotion_a_unified_model_for_egocentric_motion_reconstruction_forecasting_an/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01126](https://arxiv.org/abs/2508.01126)  
 **代码**: [UniEgoMotion](https://chaitanya100100.github.io/UniEgoMotion/)  

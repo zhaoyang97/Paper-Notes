@@ -13,8 +13,12 @@ tags:
   - "视觉token统计分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/structural_assessment_for_understanding_and_guiding_dataset_distillation_in_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Assessment for Understanding and Guiding Dataset Distillation in Discrete Token Space
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/structural_assessment_for_understanding_and_guiding_dataset_distillation_in_disc/](https://papernotes.org/ECCV2026/model_compression/structural_assessment_for_understanding_and_guiding_dataset_distillation_in_disc/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.21705](https://arxiv.org/abs/2606.21705)  
 **代码**: 无  

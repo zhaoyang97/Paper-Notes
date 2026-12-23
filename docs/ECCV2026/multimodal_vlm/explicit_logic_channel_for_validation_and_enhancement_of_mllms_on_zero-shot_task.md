@@ -13,8 +13,12 @@ tags:
   - "视觉接地"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit Logic Channel for Validation and Enhancement of MLLMs on Zero-Shot Tasks
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/](https://papernotes.org/ECCV2026/multimodal_vlm/explicit_logic_channel_for_validation_and_enhancement_of_mllms_on_zero-shot_task/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.11689](https://arxiv.org/abs/2603.11689)  
 **代码**: 无  

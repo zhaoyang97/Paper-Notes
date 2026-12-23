@@ -12,8 +12,12 @@ tags:
   - "语音合成评价"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSRM：用于细粒度语音评估的统一语音奖励模型
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/](https://papernotes.org/ACL2026/audio_speech/unisrm_a_unified_speech_reward_model_for_reasoning-based_fine-grained_assessment/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.23261](https://arxiv.org/abs/2605.23261)  
 **代码**: https://github.com/lavendery/UniSRM  

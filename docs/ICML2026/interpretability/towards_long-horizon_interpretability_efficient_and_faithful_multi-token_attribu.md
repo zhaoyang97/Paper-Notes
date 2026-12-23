@@ -13,8 +13,12 @@ tags:
   - "long-context interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Horizon Interpretability: Efficient and Faithful Multi-Token Attribution for Reasoning LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/](https://papernotes.org/ICML2026/interpretability/towards_long-horizon_interpretability_efficient_and_faithful_multi-token_attribu/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.01914](https://arxiv.org/abs/2602.01914)  
 **代码**: https://github.com/wbopan/flashtrace  

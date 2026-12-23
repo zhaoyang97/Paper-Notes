@@ -13,8 +13,12 @@ tags:
   - "在线微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Diffusion Model for Unsupervised Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/exploratory_diffusion_model_for_unsupervised_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k0Kb1ynFbt](https://openreview.net/forum?id=k0Kb1ynFbt)  
 **代码**: [https://github.com/yingchengyang/ExDM](https://github.com/yingchengyang/ExDM)  

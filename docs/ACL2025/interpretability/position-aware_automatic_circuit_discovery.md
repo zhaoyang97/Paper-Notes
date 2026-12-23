@@ -13,8 +13,12 @@ tags:
   - "Schema"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position-aware Automatic Circuit Discovery
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/](https://papernotes.org/ACL2025/interpretability/position-aware_automatic_circuit_discovery/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.04577](https://arxiv.org/abs/2502.04577)  
 **代码**: [https://github.com/technion-cs-nlp/PEAP](https://github.com/technion-cs-nlp/PEAP)  

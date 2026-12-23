@@ -13,8 +13,12 @@ tags:
   - "PnP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/](https://papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.15727](https://arxiv.org/abs/2409.15727)  
 **代码**: [github.com/lolrudy/LaPose](https://github.com/lolrudy/LaPose)  

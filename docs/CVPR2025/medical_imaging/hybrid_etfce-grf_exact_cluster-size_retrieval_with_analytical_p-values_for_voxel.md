@@ -13,8 +13,12 @@ tags:
   - "统计推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid eTFCE-GRF: Exact Cluster-Size Retrieval with Analytical p-Values for Voxel-Based Morphometry
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/](https://papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11344](https://arxiv.org/abs/2603.11344)  
 **代码**: pip install pytfce (PyPI)  

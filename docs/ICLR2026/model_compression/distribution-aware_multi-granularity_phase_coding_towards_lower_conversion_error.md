@@ -13,8 +13,12 @@ tags:
   - "能效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution-Aware Multi-Granularity Phase Coding: Towards Lower Conversion Error for Spike-Driven Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/](https://papernotes.org/ICLR2026/model_compression/distribution-aware_multi-granularity_phase_coding_towards_lower_conversion_error/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=meDMftHUlX](https://openreview.net/forum?id=meDMftHUlX)  
 **代码**: https://github.com/njzhenghy/SpikingLLM  

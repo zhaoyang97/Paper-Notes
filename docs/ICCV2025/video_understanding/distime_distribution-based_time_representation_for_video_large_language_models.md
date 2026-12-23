@@ -13,8 +13,12 @@ tags:
   - "时间敏感数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisTime: Distribution-based Time Representation for Video Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/](https://papernotes.org/ICCV2025/video_understanding/distime_distribution-based_time_representation_for_video_large_language_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.24329](https://arxiv.org/abs/2505.24329)  
 **代码**: [GitHub](https://github.com/josephzpng/DisTime)  

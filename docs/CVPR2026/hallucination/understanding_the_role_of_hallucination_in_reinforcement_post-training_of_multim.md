@@ -13,8 +13,12 @@ tags:
   - "模态腐蚀"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/understanding_the_role_of_hallucination_in_reinforcement_post-training_of_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Role of Hallucination in Reinforcement Post-Training of Multimodal Reasoning Models
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/understanding_the_role_of_hallucination_in_reinforcement_post-training_of_multim/](https://papernotes.org/CVPR2026/hallucination/understanding_the_role_of_hallucination_in_reinforcement_post-training_of_multim/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03179](https://arxiv.org/abs/2604.03179)  
 **代码**: 无  

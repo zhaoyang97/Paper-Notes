@@ -13,8 +13,12 @@ tags:
   - "训练无关推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEENA: Interpreting and Enhancing Emotional Circuits in Large Vision-Language Models via Cross-Modal Information Flow
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/](https://papernotes.org/ICML2026/multimodal_vlm/interpreting_and_enhancing_emotional_circuits_in_large_vision-language_models_vi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21980](https://arxiv.org/abs/2605.21980)  
 **代码**: 待确认  

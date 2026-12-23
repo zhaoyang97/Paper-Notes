@@ -12,8 +12,12 @@ tags:
   - "危险能力评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergency Response Measures for Catastrophic AI Risk
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/](https://papernotes.org/NeurIPS2025/others/emergency_response_measures_for_catastrophic_ai_risk/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05526](https://arxiv.org/abs/2511.05526)  
 **代码**: 无  

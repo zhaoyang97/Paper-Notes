@@ -13,8 +13,12 @@ tags:
   - "频率感知致密化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Gabor Splatting: Enhanced Gaussian Splatting with Neural Gabor for High-frequency Surface Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/neural_gabor_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15941](https://arxiv.org/abs/2604.15941)  
 **代码**: [https://github.com/haato-w/neural-gabor-splatting](https://github.com/haato-w/neural-gabor-splatting)  

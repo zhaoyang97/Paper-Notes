@@ -13,8 +13,12 @@ tags:
   - "自适应计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proof-of-Perception: Certified Tool-Using Multimodal Reasoning with Compositional Conformal Guarantees
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/pop_proof_of_perception_conformal_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00324](https://arxiv.org/abs/2603.00324)  
 **代码**: [https://github.com/AryaFayyazi/PoP](https://github.com/AryaFayyazi/PoP)  

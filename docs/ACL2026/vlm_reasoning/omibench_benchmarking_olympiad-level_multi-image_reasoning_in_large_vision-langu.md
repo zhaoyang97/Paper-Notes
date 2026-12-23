@@ -13,8 +13,12 @@ tags:
   - "科学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMIBench: Benchmarking Olympiad-Level Multi-Image Reasoning in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/](https://papernotes.org/ACL2026/vlm_reasoning/omibench_benchmarking_olympiad-level_multi-image_reasoning_in_large_vision-langu/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20806](https://arxiv.org/abs/2604.20806)  
 **代码**: [GitHub](https://github.com/LightChen233/OMIBench)  

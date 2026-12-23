@@ -13,8 +13,12 @@ tags:
   - "ANN+精确搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frustratingly Simple Retrieval Improves Challenging, Reasoning-Intensive Benchmarks
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/](https://papernotes.org/ICLR2026/information_retrieval/frustratingly_simple_retrieval_improves_challenging_reasoning-intensive_benchmar/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9lPq01iKOV](https://openreview.net/forum?id=9lPq01iKOV)  
 **代码**: [CompactDS-102GB / compactds-retrieval](https://huggingface.co/datasets/alrope/CompactDS-102GB)  

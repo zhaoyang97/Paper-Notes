@@ -13,8 +13,12 @@ tags:
   - "spectral reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lumosaic: Hyperspectral Video via Active Illumination and Coded-Exposure Pixels
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/](https://papernotes.org/CVPR2026/image_restoration/lumosaic_hyperspectral_video_via_active_illumination_and_coded-exposure_pixels/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22140](https://arxiv.org/abs/2602.22140)  
 **代码**: 无  

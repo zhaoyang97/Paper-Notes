@@ -13,8 +13,12 @@ tags:
   - "剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/](https://papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.18264](https://arxiv.org/abs/2508.18264)  
 **代码**: 无  

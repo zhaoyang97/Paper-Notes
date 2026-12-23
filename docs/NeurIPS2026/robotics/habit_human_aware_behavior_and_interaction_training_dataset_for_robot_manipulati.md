@@ -14,8 +14,12 @@ tags:
   - "交互数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/](https://papernotes.org/NeurIPS2026/robotics/habit_human_aware_behavior_and_interaction_training_dataset_for_robot_manipulati/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.31682](https://arxiv.org/abs/2606.31682)  
 **项目主页**: [https://habit-dataset.github.io](https://habit-dataset.github.io)  

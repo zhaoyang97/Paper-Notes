@@ -13,8 +13,12 @@ tags:
   - "多步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conan: Progressive Learning to Reason Like a Detective over Multi-Scale Visual Evidence
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/](https://papernotes.org/CVPR2026/vlm_reasoning/conan_progressive_learning_to_reason_like_a_detective_over_multi-scale_visual_ev/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ouyang_Conan_Progressive_Learning_to_Reason_Like_a_Detective_over_Multi-Scale_CVPR_2026_paper.html)  
 **代码**: https://github.com/OuyangKun10/Conan  

@@ -14,8 +14,12 @@ tags:
   - "点云识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Spectral Differences Between NTK and CNTK and Their Implications for Point Cloud Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/](https://papernotes.org/ICLR2026/learning_theory/on_the_spectral_differences_between_ntk_and_cntk_and_their_implications_for_poin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U6SnDgI3gG](https://openreview.net/forum?id=U6SnDgI3gG)  
 **代码**: 待确认  

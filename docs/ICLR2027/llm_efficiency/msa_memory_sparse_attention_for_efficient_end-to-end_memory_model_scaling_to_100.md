@@ -13,8 +13,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/](https://papernotes.org/ICLR2027/llm_efficiency/msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.23516](https://arxiv.org/abs/2603.23516)  
 **领域**: LLM效率  

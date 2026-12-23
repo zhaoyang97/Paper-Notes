@@ -13,8 +13,12 @@ tags:
   - "共轭梯度法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvAtar: Learning to Align via Active Optimal Transport
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/](https://papernotes.org/ICML2026/optimization/avatar_learning_to_align_via_active_optimal_transport/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24395](https://arxiv.org/abs/2605.24395)  
 **代码**: 无  

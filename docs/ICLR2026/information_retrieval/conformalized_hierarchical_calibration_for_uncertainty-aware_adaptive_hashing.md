@@ -13,8 +13,12 @@ tags:
   - "近似最近邻检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Hierarchical Calibration for Uncertainty-Aware Adaptive Hashing
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/](https://papernotes.org/ICLR2026/information_retrieval/conformalized_hierarchical_calibration_for_uncertainty-aware_adaptive_hashing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fBmRLVAw4T](https://openreview.net/forum?id=fBmRLVAw4T)  
 **代码**: 待确认  

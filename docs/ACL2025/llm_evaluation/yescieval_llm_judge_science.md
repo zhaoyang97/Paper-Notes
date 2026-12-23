@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YESciEval: Robust LLM-as-a-Judge for Scientific Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/](https://papernotes.org/ACL2025/llm_evaluation/yescieval_llm_judge_science/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14279](https://arxiv.org/abs/2505.14279)  
 **代码**: [https://github.com/sciknoworg/YESciEval](https://github.com/sciknoworg/YESciEval)  

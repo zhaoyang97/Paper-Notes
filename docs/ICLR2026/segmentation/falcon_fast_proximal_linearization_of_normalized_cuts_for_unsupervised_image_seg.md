@@ -14,8 +14,12 @@ tags:
   - "零样本分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Falcon: Fast Proximal Linearization of Normalized Cuts for Unsupervised Image Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/](https://papernotes.org/ICLR2026/segmentation/falcon_fast_proximal_linearization_of_normalized_cuts_for_unsupervised_image_seg/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PvWHzAf9qp](https://openreview.net/forum?id=PvWHzAf9qp)  
 **代码**: [https://github.com/ZhangXLaurence/Falcon-Seg](https://github.com/ZhangXLaurence/Falcon-Seg)  

@@ -13,8 +13,12 @@ tags:
   - "无人机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Platform Video Person ReID: A New Benchmark Dataset and Adaptation Approach
 
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/](https://papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.07500](https://arxiv.org/abs/2408.07500)  
 **代码**: [https://github.com/FHR-L/VSLA-CLIP](https://github.com/FHR-L/VSLA-CLIP)  

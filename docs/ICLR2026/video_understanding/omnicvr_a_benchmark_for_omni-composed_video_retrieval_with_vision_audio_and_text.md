@@ -13,8 +13,12 @@ tags:
   - "对比检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/](https://papernotes.org/ICLR2026/video_understanding/omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KxxR7emO5K](https://openreview.net/forum?id=KxxR7emO5K)  
 **数据**: https://huggingface.co/datasets/Jun-Yang/OmniCVR  

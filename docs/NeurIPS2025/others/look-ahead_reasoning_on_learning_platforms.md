@@ -12,8 +12,12 @@ tags:
   - "strategic classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look-Ahead Reasoning on Learning Platforms
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/](https://papernotes.org/NeurIPS2025/others/look-ahead_reasoning_on_learning_platforms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.14745](https://arxiv.org/abs/2511.14745)  
 **代码**: 无  

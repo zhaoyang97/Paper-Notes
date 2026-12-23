@@ -12,8 +12,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/](https://papernotes.org/NeurIPS2026/llm_agent/measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.11214](https://arxiv.org/abs/2603.11214)  
 **代码**: [https://github.com/UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai)  

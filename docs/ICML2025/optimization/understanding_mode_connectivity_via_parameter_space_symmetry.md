@@ -13,8 +13,12 @@ tags:
   - "连通分量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Mode Connectivity via Parameter Space Symmetry
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/](https://papernotes.org/ICML2025/optimization/understanding_mode_connectivity_via_parameter_space_symmetry/)  
 **会议**: ICML2025  
 **arXiv**: [2505.23681](https://arxiv.org/abs/2505.23681)  
 **代码**: 待确认  

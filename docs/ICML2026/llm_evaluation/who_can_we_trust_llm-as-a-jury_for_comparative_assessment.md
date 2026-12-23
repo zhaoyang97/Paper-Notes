@@ -13,8 +13,12 @@ tags:
   - "无监督校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who can we trust? LLM-as-a-jury for Comparative Assessment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/](https://papernotes.org/ICML2026/llm_evaluation/who_can_we_trust_llm-as-a-jury_for_comparative_assessment/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.16610](https://arxiv.org/abs/2602.16610)  
 **代码**: 无公开代码  

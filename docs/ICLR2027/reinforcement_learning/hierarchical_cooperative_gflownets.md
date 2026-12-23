@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Cooperative GFlowNets
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/](https://papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.33968](https://arxiv.org/abs/2610.33968)  
 **OpenReview**: [https://openreview.net/forum?id=fLySmX5HRI](https://openreview.net/forum?id=fLySmX5HRI)  

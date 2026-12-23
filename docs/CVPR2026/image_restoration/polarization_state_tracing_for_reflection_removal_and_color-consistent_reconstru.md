@@ -13,8 +13,12 @@ tags:
   - "Stokes-Muller 物理建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polarization State Tracing for Reflection Removal and Color-Consistent Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/](https://papernotes.org/CVPR2026/image_restoration/polarization_state_tracing_for_reflection_removal_and_color-consistent_reconstru/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Polarization_State_Tracing_for_Reflection_Removal_and_Color-Consistent_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无  

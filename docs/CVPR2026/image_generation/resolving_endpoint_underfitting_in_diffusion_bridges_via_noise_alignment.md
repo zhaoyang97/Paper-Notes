@@ -13,8 +13,12 @@ tags:
   - "图像复原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving Endpoint Underfitting in Diffusion Bridges via Noise Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/](https://papernotes.org/CVPR2026/image_generation/resolving_endpoint_underfitting_in_diffusion_bridges_via_noise_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Resolving_Endpoint_Underfitting_in_Diffusion_Bridges_via_Noise_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/gyr02/NADB  

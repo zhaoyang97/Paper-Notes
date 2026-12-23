@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultra Flash: Scaling Real-Time Streaming Video Generation to High Resolutions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/](https://papernotes.org/NeurIPS2026/video_generation/ultra_flash_scaling_real-time_streaming_video_generatio/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.09150](https://arxiv.org/abs/2606.09150)  
 **项目主页**: [https://xin1u.github.io/UltraFlash/](https://xin1u.github.io/UltraFlash/)  

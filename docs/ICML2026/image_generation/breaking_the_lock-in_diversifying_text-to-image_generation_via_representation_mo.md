@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Lock-in: Diversifying Text-to-Image Generation via Representation Modulation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/](https://papernotes.org/ICML2026/image_generation/breaking_the_lock-in_diversifying_text-to-image_generation_via_representation_mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06813](https://arxiv.org/abs/2606.06813)  
 **代码**: 待确认  

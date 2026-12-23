@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OTCache: Optimal Transport for Geometry-Aware Caching in Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/](https://papernotes.org/ECCV2026/image_generation/otcache_optimal_transport_for_geometry-aware_caching_in_diffusion_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31026](https://arxiv.org/abs/2606.31026)  
 **代码**: [https://github.com/UnicomAI/OTCache](https://github.com/UnicomAI/OTCache)  

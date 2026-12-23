@@ -12,8 +12,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HardGen: Generating Hard Samples for Tool-use Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/](https://papernotes.org/EMNLP2026/llm_agent/hardgen_generating_hard_samples_for_tool_use_agents/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.285.pdf](https://aclanthology.org/2026.emnlp-main.285.pdf)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  

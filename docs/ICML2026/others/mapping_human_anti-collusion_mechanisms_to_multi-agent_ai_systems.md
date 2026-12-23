@@ -12,8 +12,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Human Anti-collusion Mechanisms to Multi-agent AI Systems
 
+**网页版**: [https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/](https://papernotes.org/ICML2026/others/mapping_human_anti-collusion_mechanisms_to_multi-agent_ai_systems/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.00360](https://arxiv.org/abs/2601.00360)  
 **代码**: 无  

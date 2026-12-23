@@ -13,8 +13,12 @@ tags:
   - "预测解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAST: Early Action Prediction Sampling Strategy with Token Masking
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/](https://papernotes.org/ICLR2026/video_understanding/east_early_action_prediction_sampling_strategy_with_token_masking/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3Genv8DQgf](https://openreview.net/forum?id=3Genv8DQgf)  
 **代码**: https://github.com/ivasovic/east  

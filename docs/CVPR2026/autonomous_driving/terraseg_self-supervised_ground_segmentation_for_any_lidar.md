@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TerraSeg: Self-Supervised Ground Segmentation for Any LiDAR
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/](https://papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27344](https://arxiv.org/abs/2603.27344)  
 **代码**: 已公开（Apache 2.0）  

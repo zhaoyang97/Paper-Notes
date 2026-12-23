@@ -13,8 +13,12 @@ tags:
   - "迭代修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Guard: Towards Token-Level Hallucination Control via Self-Checking Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/](https://papernotes.org/ICLR2026/hallucination/token-guard_towards_token-level_hallucination_control_via_self-checking_decoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21969](https://arxiv.org/abs/2601.21969)  
 **代码**: [https://github.com/rhq945/Token-Guard](https://github.com/rhq945/Token-Guard)  

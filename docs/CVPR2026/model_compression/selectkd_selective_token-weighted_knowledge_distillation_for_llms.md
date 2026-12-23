@@ -13,8 +13,12 @@ tags:
   - "小语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SelecTKD: Selective Token-Weighted Knowledge Distillation for LLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/](https://papernotes.org/CVPR2026/model_compression/selectkd_selective_token-weighted_knowledge_distillation_for_llms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SelecTKD_Selective_Token-Weighted_Knowledge_Distillation_for_LLMs_CVPR_2026_paper.html)  
 **代码**: 待确认  

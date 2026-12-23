@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXIT: Context-Aware Extractive Compression for Enhancing Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/](https://papernotes.org/ACL2025/information_retrieval/exit_context-aware_extractive_compression_for_enhancing_retrieval-augmented_gene/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12559](https://arxiv.org/abs/2412.12559)  
 **代码**: [ThisIsHwang/EXIT](https://github.com/ThisIsHwang/EXIT)  

@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECTRE：面向体积 CT Transformer 的自监督与跨模态预训练
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/](https://papernotes.org/CVPR2026/medical_imaging/scaling_self-supervised_and_cross-modal_pretraining_for_volumetric_ct_transforme/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Claessens_Scaling_Self-Supervised_and_Cross-Modal_Pretraining_for_Volumetric_CT_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/cclaess/SPECTRE  

@@ -13,8 +13,12 @@ tags:
   - "自适应训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRASS: Gradient-based Adaptive Layer-wise Importance Sampling for Memory-Efficient LLM Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/](https://papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07808](https://arxiv.org/abs/2604.07808)  
 **领域**: LLM/NLP  

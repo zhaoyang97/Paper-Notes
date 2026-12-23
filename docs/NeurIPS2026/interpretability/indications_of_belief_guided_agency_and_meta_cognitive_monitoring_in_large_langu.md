@@ -13,8 +13,12 @@ tags:
   - "元认知监控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Indications of Belief-Guided Agency and Meta-Cognitive Monitoring in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/](https://papernotes.org/NeurIPS2026/interpretability/indications_of_belief_guided_agency_and_meta_cognitive_monitoring_in_large_langu/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02467](https://arxiv.org/abs/2602.02467)  
 **代码**: [https://github.com/Noamste21/HOT-3](https://github.com/Noamste21/HOT-3)  

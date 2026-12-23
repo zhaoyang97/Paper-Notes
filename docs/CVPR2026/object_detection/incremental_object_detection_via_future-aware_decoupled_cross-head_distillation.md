@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incremental Object Detection via Future-Aware Decoupled Cross-Head Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/](https://papernotes.org/CVPR2026/object_detection/incremental_object_detection_via_future-aware_decoupled_cross-head_distillation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Incremental_Object_Detection_via_Future-Aware_Decoupled_Cross-Head_Distillation_CVPR_2026_paper.html)  
 **代码**: 未公布  

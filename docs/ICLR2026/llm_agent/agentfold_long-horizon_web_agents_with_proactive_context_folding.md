@@ -13,8 +13,12 @@ tags:
   - "信息检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentFold: Long-Horizon Web Agents with Proactive Context Folding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/](https://papernotes.org/ICLR2026/llm_agent/agentfold_long-horizon_web_agents_with_proactive_context_folding/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuZoTgsUws](https://openreview.net/forum?id=IuZoTgsUws)  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch （模型 AgentFold-30B-A3B-Preview）  

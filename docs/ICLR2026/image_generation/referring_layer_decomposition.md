@@ -13,8 +13,12 @@ tags:
   - "RefLayer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Layer Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/](https://papernotes.org/ICLR2026/image_generation/referring_layer_decomposition/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19358](https://arxiv.org/abs/2602.19358)  
 **代码**: [https://yaojie-shen.github.io/project/RLD/](https://yaojie-shen.github.io/project/RLD/)  

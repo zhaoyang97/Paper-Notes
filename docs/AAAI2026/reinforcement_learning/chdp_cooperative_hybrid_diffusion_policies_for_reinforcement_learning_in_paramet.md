@@ -13,8 +13,12 @@ tags:
   - "参数化动作MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHDP: Cooperative Hybrid Diffusion Policies for RL in Parametric Environments
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/](https://papernotes.org/AAAI2026/reinforcement_learning/chdp_cooperative_hybrid_diffusion_policies_for_reinforcement_learning_in_paramet/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.05675](https://arxiv.org/abs/2601.05675)  
 **代码**: 无  

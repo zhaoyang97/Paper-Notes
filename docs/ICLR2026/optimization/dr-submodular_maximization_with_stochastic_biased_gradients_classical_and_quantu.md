@@ -13,8 +13,12 @@ tags:
   - "量子加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR-Submodular Maximization with Stochastic Biased Gradients: Classical and Quantum Gradient Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/](https://papernotes.org/ICLR2026/optimization/dr-submodular_maximization_with_stochastic_biased_gradients_classical_and_quantu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0CZAimzcVr](https://openreview.net/forum?id=0CZAimzcVr)  
 **代码**: 待确认  

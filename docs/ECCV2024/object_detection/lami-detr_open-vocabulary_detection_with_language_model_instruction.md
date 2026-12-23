@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaMI-DETR: Open-Vocabulary Detection with Language Model Instruction
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/](https://papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11335](https://arxiv.org/abs/2407.11335)  
 **代码**: [有 (GitHub)](https://github.com/eternaldolphin/LaMI-DETR)  

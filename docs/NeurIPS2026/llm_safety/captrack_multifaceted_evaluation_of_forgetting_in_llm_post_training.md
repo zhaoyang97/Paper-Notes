@@ -13,8 +13,12 @@ tags:
   - "协议执行可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapTrack: Multifaceted Evaluation of Forgetting in LLM Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/](https://papernotes.org/NeurIPS2026/llm_safety/captrack_multifaceted_evaluation_of_forgetting_in_llm_post_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.06610](https://arxiv.org/abs/2603.06610)  
 **代码**: [https://github.com/thomsonreuters/captrack](https://github.com/thomsonreuters/captrack)  

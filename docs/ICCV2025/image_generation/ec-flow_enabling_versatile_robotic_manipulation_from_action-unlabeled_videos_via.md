@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EC-Flow: Enabling Versatile Robotic Manipulation from Action-Unlabeled Videos via Equivariant Flow Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/](https://papernotes.org/ICCV2025/image_generation/ec-flow_enabling_versatile_robotic_manipulation_from_action-unlabeled_videos_via/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.06224](https://arxiv.org/abs/2507.06224)  
 **代码**: [ec-flow1.github.io](https://ec-flow1.github.io)  

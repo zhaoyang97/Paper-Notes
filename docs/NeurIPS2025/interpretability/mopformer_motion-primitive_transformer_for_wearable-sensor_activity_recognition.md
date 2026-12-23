@@ -13,8 +13,12 @@ tags:
   - "时序分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoPFormer: Motion-Primitive Transformer for Wearable-Sensor Activity Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/](https://papernotes.org/NeurIPS2025/interpretability/mopformer_motion-primitive_transformer_for_wearable-sensor_activity_recognition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20744](https://arxiv.org/abs/2505.20744)  
 **代码**: 有  

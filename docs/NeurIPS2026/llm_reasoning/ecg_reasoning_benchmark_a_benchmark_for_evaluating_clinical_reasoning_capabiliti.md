@@ -13,8 +13,12 @@ tags:
   - "多轮验证基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/](https://papernotes.org/NeurIPS2026/llm_reasoning/ecg_reasoning_benchmark_a_benchmark_for_evaluating_clinical_reasoning_capabiliti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14326](https://arxiv.org/abs/2603.14326)  
 **代码**: [https://github.com/Jwoo5/ecg-reasoning-benchmark](https://github.com/Jwoo5/ecg-reasoning-benchmark)  

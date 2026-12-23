@@ -14,8 +14,12 @@ tags:
   - "GOAT-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan in Sandbox, Navigate in Open Worlds: Learning Physics-Grounded Abstracted Experience for Embodied Navigation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/](https://papernotes.org/ICML2026/robotics/plan_in_sandbox_navigate_in_open_worlds_learning_physics-grounded_abstracted_exp/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10118](https://arxiv.org/abs/2605.10118)  
 **代码**: 未公开  

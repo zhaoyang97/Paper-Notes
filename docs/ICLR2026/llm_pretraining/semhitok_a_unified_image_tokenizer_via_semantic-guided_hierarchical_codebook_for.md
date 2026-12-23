@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemHiTok: A Unified Image Tokenizer via Semantic-Guided Hierarchical Codebook
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/](https://papernotes.org/ICLR2026/llm_pretraining/semhitok_a_unified_image_tokenizer_via_semantic-guided_hierarchical_codebook_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.06764](https://arxiv.org/abs/2503.06764)  
 **领域**: LLM预训练  

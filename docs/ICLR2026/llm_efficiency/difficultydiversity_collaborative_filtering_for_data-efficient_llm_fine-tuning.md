@@ -14,8 +14,12 @@ tags:
   - "矩阵分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difficulty–Diversity Collaborative Filtering for Data-Efficient LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/](https://papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n9mXlqD2SJ](https://openreview.net/forum?id=n9mXlqD2SJ)  
 **代码**: [https://github.com/iNLP-Lab/DDCF](https://github.com/iNLP-Lab/DDCF)  

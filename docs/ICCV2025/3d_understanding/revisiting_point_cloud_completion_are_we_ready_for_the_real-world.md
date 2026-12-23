@@ -13,8 +13,12 @@ tags:
   - "工业点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Point Cloud Completion: Are We Ready For The Real-World?
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/](https://papernotes.org/ICCV2025/3d_understanding/revisiting_point_cloud_completion_are_we_ready_for_the_real-world/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17580](https://arxiv.org/abs/2411.17580)  
 **代码**: 即将开源（RealPC数据集+BOSHNet代码）  

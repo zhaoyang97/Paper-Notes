@@ -13,8 +13,12 @@ tags:
   - "活动识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoEMS: A High-Fidelity Multimodal Egocentric Dataset for Cognitive Assistance in Emergency Medical Services
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/](https://papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09894](https://arxiv.org/abs/2511.09894)  
 **代码**: [项目页面](https://uva-dsa.github.io/EgoEMS)  

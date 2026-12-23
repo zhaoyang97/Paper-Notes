@@ -13,8 +13,12 @@ tags:
   - "电商对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quality Over Clicks: Intrinsic Quality-Driven Iterative RL for Cold-Start E-Commerce Query Suggestion
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/](https://papernotes.org/ACL2026/recommender/quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.22922](https://arxiv.org/abs/2603.22922)  
 **代码**: [GitHub](https://github.com/QiSun123/Cold-EQS)  

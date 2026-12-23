@@ -13,8 +13,12 @@ tags:
   - "跨视图生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GM-R²: Generative Matching Learning for Unsupervised Geometric Representation and Registration
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/](https://papernotes.org/CVPR2026/localization_slam/gm-r2_generative_matching_learning_for_unsupervised_geometric_representation_and/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_GM-R2_Generative_Matching_Learning_for_Unsupervised_Geometric_Representation_and_Registration_CVPR_2026_paper.html)  
 **代码**: 无  

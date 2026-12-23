@@ -13,8 +13,12 @@ tags:
   - "贝叶斯后验预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Separability Gap in Prior-Data Fitted Networks
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/](https://papernotes.org/ICLR2027/optimization/characterizing_the_separability_gap_in_prior-data_fitted_networks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14989](https://arxiv.org/abs/2610.14989)  
 **OpenReview**: [https://openreview.net/forum?id=m51bD7lgjx](https://openreview.net/forum?id=m51bD7lgjx)  

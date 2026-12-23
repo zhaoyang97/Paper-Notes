@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variation-Aware Flexible 3D Gaussian Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/](https://papernotes.org/ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N8PDzscNhg](https://openreview.net/forum?id=N8PDzscNhg)  
 **代码**: 无  

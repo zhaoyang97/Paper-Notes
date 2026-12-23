@@ -13,8 +13,12 @@ tags:
   - "轻量微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Vision-Language Models for Evaluating World Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/](https://papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17967](https://arxiv.org/abs/2506.17967)  
 **代码**: 无  

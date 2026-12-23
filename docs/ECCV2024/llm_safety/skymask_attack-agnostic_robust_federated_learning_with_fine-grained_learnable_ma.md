@@ -12,8 +12,12 @@ tags:
   - "Robust Aggregation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkyMask: Attack-Agnostic Robust Federated Learning with Fine-Grained Learnable Masks
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)  
 **会议**: ECCV2024  
 **arXiv**: [2312.12484](https://arxiv.org/abs/2312.12484)  
 **代码**: [KoalaYan/SkyMask](https://github.com/KoalaYan/SkyMask)  

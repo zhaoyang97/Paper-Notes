@@ -13,8 +13,12 @@ tags:
   - "闭环训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPER: Empowering the Self-Evolution of Visual Perception Abilities in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/](https://papernotes.org/ICLR2026/multimodal_vlm/viper_empowering_the_self-evolution_of_visual_perception_abilities_in_vision-lan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uxea0QCT0e](https://openreview.net/forum?id=uxea0QCT0e)  
 **代码**: https://github.com/Icarus1216/ViPER  

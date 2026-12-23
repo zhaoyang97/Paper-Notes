@@ -8,8 +8,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViGiL3D: A Linguistically Diverse Dataset for 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/](https://papernotes.org/ACL2025/multimodal_vlm/vigil3d_a_linguistically_diverse_dataset_for_3d_visual_grounding/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.01366](https://arxiv.org/abs/2501.01366)  
 **代码**: 无  

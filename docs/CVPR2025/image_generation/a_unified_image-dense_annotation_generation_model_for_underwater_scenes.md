@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Image-Dense Annotation Generation Model for Underwater Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/](https://papernotes.org/CVPR2025/image_generation/a_unified_image-dense_annotation_generation_model_for_underwater_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21771](https://arxiv.org/abs/2503.21771)  
 **代码**: [https://github.com/HongkLin/TIDE](https://github.com/HongkLin/TIDE)  

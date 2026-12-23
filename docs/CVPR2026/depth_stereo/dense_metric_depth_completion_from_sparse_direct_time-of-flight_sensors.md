@@ -13,8 +13,12 @@ tags:
   - "跨模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Metric Depth Completion from Sparse Direct Time-of-Flight Sensors
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/](https://papernotes.org/CVPR2026/depth_stereo/dense_metric_depth_completion_from_sparse_direct_time-of-flight_sensors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dense_Metric_Depth_Completion_from_Sparse_Direct_Time-of-Flight_Sensors_CVPR_2026_paper.html)  
 **代码**: 作者承诺开源（论文与模型，附 project page），暂未给出仓库地址  

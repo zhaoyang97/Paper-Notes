@@ -13,8 +13,12 @@ tags:
   - "定理证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/](https://papernotes.org/ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjgaeXNit3](https://openreview.net/forum?id=NjgaeXNit3)  
 **代码**: https://github.com/marcusm117/DNA  

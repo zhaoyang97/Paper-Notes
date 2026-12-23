@@ -13,8 +13,12 @@ tags:
   - "Pre-LN 梯度流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reassessing Layer Pruning in LLMs: New Insights and Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/](https://papernotes.org/ICLR2026/model_compression/reassessing_layer_pruning_in_llms_new_insights_and_methods/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=04Tfwy3LLC](https://openreview.net/forum?id=04Tfwy3LLC)  
 **代码**: https://github.com/yaolu-zjut/Navigation_LLM_layer_pruning  

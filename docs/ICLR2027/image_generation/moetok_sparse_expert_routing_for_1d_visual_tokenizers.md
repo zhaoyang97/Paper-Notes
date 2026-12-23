@@ -13,8 +13,12 @@ tags:
   - "统一多模态建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoETok: Sparse Expert Routing for 1D Visual Tokenizers
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/](https://papernotes.org/ICLR2027/image_generation/moetok_sparse_expert_routing_for_1d_visual_tokenizers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.41992](https://arxiv.org/abs/2610.41992)  
 **OpenReview**: [https://openreview.net/forum?id=iDTOFa9PjK](https://openreview.net/forum?id=iDTOFa9PjK)  

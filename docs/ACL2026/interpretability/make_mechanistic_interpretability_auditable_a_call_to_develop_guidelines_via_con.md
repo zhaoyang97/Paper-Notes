@@ -13,8 +13,12 @@ tags:
   - "源证据追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make Mechanistic Interpretability Auditable: A Call to Develop Guidelines via Continuous Collaborative Reviewing
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/](https://papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/)  
 **会议**: ACL2026  
 **arXiv**: [2606.00033](https://arxiv.org/abs/2606.00033)  
 **代码**: 无公开代码仓库；论文提出平台与审计框架设想  

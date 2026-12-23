@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrackAny3D: Transferring Pretrained 3D Models for Category-unified 3D Point Cloud Tracking
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/](https://papernotes.org/ICCV2025/autonomous_driving/trackany3d_transferring_pretrained_3d_models_for_category-unified_3d_point_cloud/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19908](https://arxiv.org/abs/2507.19908)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "全向语言建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDiff4STR: Mask Diffusion Model for Scene Text Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/](https://papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.01422](https://arxiv.org/abs/2512.01422)  
 **代码**: [https://github.com/Topdu/OpenOCR](https://github.com/Topdu/OpenOCR)  

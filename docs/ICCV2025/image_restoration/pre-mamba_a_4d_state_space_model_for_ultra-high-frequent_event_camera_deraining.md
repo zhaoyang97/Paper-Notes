@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRE-Mamba: A 4D State Space Model for Ultra-High-Frequent Event Camera Deraining
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/](https://papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.05307](https://arxiv.org/abs/2505.05307)  
 **代码**: [https://github.com/softword-tt/PRE-Mamba](https://github.com/softword-tt/PRE-Mamba)  

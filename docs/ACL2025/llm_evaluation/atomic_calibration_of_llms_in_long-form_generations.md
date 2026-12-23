@@ -7,8 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic Calibration of LLMs in Long-Form Generations
 
+- **网页版**: [https://papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/](https://papernotes.org/ACL2025/llm_evaluation/atomic_calibration_of_llms_in_long-form_generations/)
 - **会议**: ACL 2025
 - **arXiv**: [2410.13246](https://arxiv.org/abs/2410.13246)
 - **代码**: 未提供

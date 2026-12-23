@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPTAQ: Efficient Finetuning-Free Quantization for Asymmetric Calibration
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/](https://papernotes.org/ICML2025/model_compression/gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.02692](https://arxiv.org/abs/2504.02692)  
 **代码**: [https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ](https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ)  

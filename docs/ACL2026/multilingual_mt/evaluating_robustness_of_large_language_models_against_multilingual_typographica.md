@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Robustness of Large Language Models Against Multilingual Typographical Errors
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/](https://papernotes.org/ACL2026/multilingual_mt/evaluating_robustness_of_large_language_models_against_multilingual_typographica/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.09536](https://arxiv.org/abs/2510.09536)  
 **代码**: <https://github.com/cisnlp/multypo>  

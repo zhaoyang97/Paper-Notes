@@ -13,8 +13,12 @@ tags:
   - "任务向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Weaving: Parameter Pooling for Data-Free Model Merging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/](https://papernotes.org/NeurIPS2025/model_compression/weight_weaving_parameter_pooling_for_data-free_model_merging/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13921](https://arxiv.org/abs/2510.13921)  
 **代码**: [https://github.com/VirtualSpaceman/weight_weaving](https://github.com/VirtualSpaceman/weight_weaving)  

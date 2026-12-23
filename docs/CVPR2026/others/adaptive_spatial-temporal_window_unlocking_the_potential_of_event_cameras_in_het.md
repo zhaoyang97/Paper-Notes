@@ -13,8 +13,12 @@ tags:
   - "目标检测与跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Spatial-Temporal Window: Unlocking the Potential of Event Cameras in Heterogeneous Velocity Scenarios
 
+**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/](https://papernotes.org/CVPR2026/others/adaptive_spatial-temporal_window_unlocking_the_potential_of_event_cameras_in_het/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sui_Adaptive_Spatial-Temporal_Window_Unlocking_the_Potential_of_Event_Cameras_in_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  

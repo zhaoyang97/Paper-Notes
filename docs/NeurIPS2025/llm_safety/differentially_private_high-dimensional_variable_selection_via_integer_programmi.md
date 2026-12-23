@@ -13,8 +13,12 @@ tags:
   - "最佳子集选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private High-dimensional Variable Selection via Integer Programming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_high-dimensional_variable_selection_via_integer_programmi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22062](https://arxiv.org/abs/2510.22062)  
 **代码**: [github.com/petrosprastakos/DP-variable-selection](https://github.com/petrosprastakos/DP-variable-selection)  

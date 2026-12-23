@@ -13,8 +13,12 @@ tags:
   - "表面-体积混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVG-Head: Hybrid Surface-Volumetric Gaussians for High-Fidelity Head Reconstruction and Real-Time Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/](https://papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09597](https://arxiv.org/abs/2508.09597)  
 **代码**: [项目页](https://heyy-sun.github.io/SVG-Head/)  

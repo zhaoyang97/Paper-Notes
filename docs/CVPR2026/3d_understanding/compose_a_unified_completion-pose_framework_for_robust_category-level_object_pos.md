@@ -13,8 +13,12 @@ tags:
   - "几何关系一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComPose: A Unified Completion-Pose Framework for Robust Category-Level Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/](https://papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.25553](https://arxiv.org/abs/2605.25553)  
 **代码**: https://renhuan1999.github.io/ComPose （项目主页）  

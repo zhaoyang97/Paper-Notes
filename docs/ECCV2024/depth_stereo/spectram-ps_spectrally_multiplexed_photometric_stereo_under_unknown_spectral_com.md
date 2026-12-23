@@ -13,8 +13,12 @@ tags:
   - "单次拍摄"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/](https://papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)  
 **会议**: ECCV 2024 (Oral)  
 **机构**: National Institute of Informatics (NII), Japan
 **代码**: 无  

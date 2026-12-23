@@ -13,8 +13,12 @@ tags:
   - "数据高效 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D$^2$Evo: Dual Difficulty-Aware Self-Evolution for Data-Efficient Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/](https://papernotes.org/ICML2026/reinforcement_learning/d2evo_dual_difficulty-aware_self-evolution_for_data-efficient_reinforcement_lear/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17037](https://arxiv.org/abs/2605.17037)  
 **代码**: 暂无公开链接  

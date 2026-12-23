@@ -13,8 +13,12 @@ tags:
   - "空间基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/](https://papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12881](https://arxiv.org/abs/2610.12881)  
 **OpenReview**: [https://openreview.net/forum?id=U3XQbRi1eq](https://openreview.net/forum?id=U3XQbRi1eq)  

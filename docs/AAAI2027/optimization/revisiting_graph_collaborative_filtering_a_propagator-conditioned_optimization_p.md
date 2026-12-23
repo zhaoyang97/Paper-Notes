@@ -13,8 +13,12 @@ tags:
   - "极分解均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Graph Collaborative Filtering: A Propagator-Conditioned Optimization Perspective
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/](https://papernotes.org/AAAI2027/optimization/revisiting_graph_collaborative_filtering_a_propagator-conditioned_optimization_p/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.09108](https://arxiv.org/abs/2612.09108)  
 **代码**: [https://github.com/LingFeng-Liu-AI/EQUIP](https://github.com/LingFeng-Liu-AI/EQUIP)  

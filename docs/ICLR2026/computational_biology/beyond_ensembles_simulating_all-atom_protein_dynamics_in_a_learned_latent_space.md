@@ -13,8 +13,12 @@ tags:
   - "score-guided Langevin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Ensembles: Simulating All-Atom Protein Dynamics in a Learned Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/](https://papernotes.org/ICLR2026/computational_biology/beyond_ensembles_simulating_all-atom_protein_dynamics_in_a_learned_latent_space/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AwowReRWXI](https://openreview.net/forum?id=AwowReRWXI)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "前馈几何模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trace Anything: Representing Any Video in 4D via Trajectory Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/](https://papernotes.org/ICLR2026/3d_reconstruction/trace_anything_representing_any_video_in_4d_via_trajectory_fields/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqaChqppVh](https://openreview.net/forum?id=BqaChqppVh)  
 **代码**: 将发布（论文称会释放代码与模型权重）  

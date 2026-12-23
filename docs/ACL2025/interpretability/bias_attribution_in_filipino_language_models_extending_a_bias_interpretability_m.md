@@ -12,8 +12,12 @@ tags:
   - "token归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias Attribution in Filipino Language Models: Extending a Bias Interpretability Metric for Application on Agglutinative Languages
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/](https://papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07249](https://arxiv.org/abs/2506.07249)  
 **代码**: [https://github.com/gamboalance/bias_attribution_filipino](https://github.com/gamboalance/bias_attribution_filipino)  

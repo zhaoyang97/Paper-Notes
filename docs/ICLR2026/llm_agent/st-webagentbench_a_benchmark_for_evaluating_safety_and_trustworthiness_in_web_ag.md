@@ -13,8 +13,12 @@ tags:
   - "Policy Compliance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/](https://papernotes.org/ICLR2026/llm_agent/st-webagentbench_a_benchmark_for_evaluating_safety_and_trustworthiness_in_web_ag/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.06703](https://arxiv.org/abs/2410.06703)  
 **代码**: [https://sites.google.com/view/st-webagentbench/home](https://sites.google.com/view/st-webagentbench/home)  

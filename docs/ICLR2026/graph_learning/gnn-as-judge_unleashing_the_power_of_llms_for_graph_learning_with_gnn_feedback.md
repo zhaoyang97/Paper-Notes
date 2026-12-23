@@ -14,8 +14,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GNN-as-Judge: Unleashing the Power of LLMs for Graph Learning with GNN Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/](https://papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nOlhDjNXKa](https://openreview.net/forum?id=nOlhDjNXKa)  
 **代码**: [https://github.com/rux001/GNN-as-Judge](https://github.com/rux001/GNN-as-Judge)  

@@ -13,8 +13,12 @@ tags:
   - "目标/非目标攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^2$TUA: Reconstruction-residual Based Targeted and Untargeted Attack Against Text-Image Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/](https://papernotes.org/CVPR2026/llm_safety/r2tua_reconstruction-residual_based_targeted_and_untargeted_attack_against_text-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_R2TUA_Reconstruction-residual_Based_Targeted_and_Untargeted_Attack_Against_Text-Image_Person_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "剪枝对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cornerstones or Stumbling Blocks? Deciphering the Rock Tokens in On-Policy Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/](https://papernotes.org/NeurIPS2026/model_compression/cornerstones_or_stumbling_blocks_deciphering_the_rock_tokens_in_on_policy_distil/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09253](https://arxiv.org/abs/2605.09253)  
 **代码**: [https://github.com/YuxuanJiang1/Rock-Token](https://github.com/YuxuanJiang1/Rock-Token)  

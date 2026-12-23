@@ -14,8 +14,12 @@ tags:
   - "预训练模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiRex: Zero-Shot Forecasting Across Long and Short Horizons with Enhanced In-Context Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/](https://papernotes.org/NeurIPS2025/time_series/tirex_zero-shot_forecasting_across_long_and_short_horizons_with_enhanced_in-cont/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23719](https://arxiv.org/abs/2505.23719)  
 **作者**: Andreas Auer (NXAI/JKU Linz), Patrick Podest (JKU Linz), Daniel Klotz (ITUA Linz), Sebastian Böck (NXAI), Günter Klambauer (NXAI/JKU), Sepp Hochreiter (NXAI/JKU)  

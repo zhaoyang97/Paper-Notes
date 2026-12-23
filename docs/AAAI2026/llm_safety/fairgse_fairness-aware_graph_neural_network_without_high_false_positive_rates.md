@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairGSE: Fairness-Aware Graph Neural Network without High False Positive Rates
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/](https://papernotes.org/AAAI2026/llm_safety/fairgse_fairness-aware_graph_neural_network_without_high_false_positive_rates/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12132](https://arxiv.org/abs/2511.12132)  
 **代码**: 无  

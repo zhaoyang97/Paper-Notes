@@ -9,8 +9,12 @@ tags:
   - "待补充"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIRES: Video Instance Repainting via Sketch and Text Guided Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/](https://papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: 见CVF  
 **代码**: 待确认  

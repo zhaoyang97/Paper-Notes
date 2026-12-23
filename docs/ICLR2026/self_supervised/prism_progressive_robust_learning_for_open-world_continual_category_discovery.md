@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Progressive Robust Learning for Open-World Continual Category Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/](https://papernotes.org/ICLR2026/self_supervised/prism_progressive_robust_learning_for_open-world_continual_category_discovery/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5JwUWsewWH](https://openreview.net/forum?id=5JwUWsewWH)  
 **领域**: 自监督 / 类别发现  

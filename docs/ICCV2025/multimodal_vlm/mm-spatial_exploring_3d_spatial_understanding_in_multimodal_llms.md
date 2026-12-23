@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-Spatial: Exploring 3D Spatial Understanding in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/](https://papernotes.org/ICCV2025/multimodal_vlm/mm-spatial_exploring_3d_spatial_understanding_in_multimodal_llms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.13111](https://arxiv.org/abs/2503.13111)  
 **代码**: [GitHub](https://github.com/apple/ml-cubifyanything)  

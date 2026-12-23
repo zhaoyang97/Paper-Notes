@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stretching Each Dollar: Diffusion Training from Scratch on a Micro-Budget
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/](https://papernotes.org/CVPR2025/image_generation/stretching_each_dollar_diffusion_training_from_scratch_on_a_micro-budget/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.15811](https://arxiv.org/abs/2407.15811)  
 **代码**: 无（作者承诺开源训练流程）  

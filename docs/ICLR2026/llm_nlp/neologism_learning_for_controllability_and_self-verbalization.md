@@ -14,8 +14,12 @@ tags:
   - "AxBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neologism Learning for Controllability and Self-Verbalization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/](https://papernotes.org/ICLR2026/llm_nlp/neologism_learning_for_controllability_and_self-verbalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wyolJ5sGCT](https://openreview.net/forum?id=wyolJ5sGCT)  
 **代码**: 论文 Appendix B 提供核心组件代码片段  

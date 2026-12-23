@@ -13,8 +13,12 @@ tags:
   - "贝叶斯MLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rao-Blackwellised Reparameterisation Gradients
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/](https://papernotes.org/NeurIPS2025/optimization/rao-blackwellised_reparameterisation_gradients/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2506.07687](https://arxiv.org/abs/2506.07687)

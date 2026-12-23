@@ -13,8 +13,12 @@ tags:
   - "DINOv3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ID-Sim: An Identity-Focused Similarity Metric
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/](https://papernotes.org/CVPR2026/model_compression/id-sim_an_identity-focused_similarity_metric/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chae_ID-Sim_An_Identity-Focused_Similarity_Metric_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称有 project page，链接未在正文给出）  

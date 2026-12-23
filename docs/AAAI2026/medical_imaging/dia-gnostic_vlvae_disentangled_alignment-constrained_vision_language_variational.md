@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiA-gnostic VLVAE: Disentangled Alignment-Constrained Vision Language Variational AutoEncoder for Robust Radiology Reporting with Missing Modalities
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/](https://papernotes.org/AAAI2026/medical_imaging/dia-gnostic_vlvae_disentangled_alignment-constrained_vision_language_variational/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05968](https://arxiv.org/abs/2511.05968)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "率失真优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCF: Hierarchical Cascade Framework for Distributed Multi-Stage Image Compression
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/](https://papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.02051](https://arxiv.org/abs/2508.02051)  
 **代码**: 无  

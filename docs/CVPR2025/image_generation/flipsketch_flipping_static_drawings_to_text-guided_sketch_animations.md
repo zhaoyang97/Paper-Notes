@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlipSketch: Flipping Static Drawings to Text-Guided Sketch Animations
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/](https://papernotes.org/CVPR2025/image_generation/flipsketch_flipping_static_drawings_to_text-guided_sketch_animations/)  
 
 ## 一句话总结
 

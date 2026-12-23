@@ -13,8 +13,12 @@ tags:
   - "时空一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U4D: Uncertainty-Aware 4D World Modeling from LiDAR Sequences
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/](https://papernotes.org/CVPR2026/autonomous_driving/u4d_uncertainty-aware_4d_world_modeling_from_lidar_sequences/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02982](https://arxiv.org/abs/2512.02982)  
 **代码**: 无  

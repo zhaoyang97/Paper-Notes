@@ -13,8 +13,12 @@ tags:
   - "rule retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/low_resource_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Read it in Two Steps: Translating Extremely Low-Resource Languages with Code-Augmented Grammar Books
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/low_resource_translation/](https://papernotes.org/ACL2025/multilingual_mt/low_resource_translation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01796](https://arxiv.org/abs/2506.01796)  
 **代码**: [GitHub - ZhuangRules](https://github.com/Infinite-set/ZhuangRules)  

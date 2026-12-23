@@ -13,8 +13,12 @@ tags:
   - "运动扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniDreamer: Arbitrarily Long Human Motion Generation via Segment Score Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/](https://papernotes.org/ICCV2025/image_generation/infinidreamer_arbitrarily_long_human_motion_generation_via_segment_score_distill/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.18303](https://arxiv.org/abs/2411.18303)  
 **代码**: 待确认  

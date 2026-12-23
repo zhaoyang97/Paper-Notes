@@ -13,8 +13,12 @@ tags:
   - "机制设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Facility Location Mechanisms for Envy Ratio
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/](https://papernotes.org/NeurIPS2025/llm_safety/learning-augmented_facility_location_mechanisms_for_envy_ratio/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2512.11193](https://arxiv.org/abs/2512.11193)

@@ -14,8 +14,12 @@ tags:
   - "后悔界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Causal Bayesian Optimisation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/](https://papernotes.org/ICLR2026/optimization/contextual_causal_bayesian_optimisation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QW0PchhVaD](https://openreview.net/forum?id=QW0PchhVaD)  
 **代码**: 有（Pyro 实现，论文承诺公开）  

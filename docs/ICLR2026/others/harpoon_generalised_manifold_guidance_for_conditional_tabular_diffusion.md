@@ -12,8 +12,12 @@ tags:
   - "不等式约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harpoon: Generalised Manifold Guidance for Conditional Tabular Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/](https://papernotes.org/ICLR2026/others/harpoon_generalised_manifold_guidance_for_conditional_tabular_diffusion/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07875](https://arxiv.org/abs/2602.07875)  
 **代码**: [GitHub](https://github.com/adis98/Harpoon)  

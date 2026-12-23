@@ -13,8 +13,12 @@ tags:
   - "随机矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/](https://papernotes.org/NeurIPS2025/optimization/exact_and_linear_convergence_for_federated_learning_under_arbitrary_client_parti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.20117](https://arxiv.org/abs/2503.20117)  
 **代码**: [github.com/BichengYing/FedASL](https://github.com/BichengYing/FedASL)  

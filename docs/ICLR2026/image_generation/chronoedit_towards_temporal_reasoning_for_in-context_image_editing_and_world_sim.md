@@ -14,8 +14,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoEdit: Towards Temporal Reasoning for In-Context Image Editing and World Simulation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/](https://papernotes.org/ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim/)  
 **会议**: ICLR 2026  
 **代码**: [https://research.nvidia.com/labs/toronto-ai/chronoedit](https://research.nvidia.com/labs/toronto-ai/chronoedit)  
 **领域**: 图像生成 / 图像编辑  

@@ -8,8 +8,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-ReID: Selective Multi-Image Questioner for Interactive Person Re-Identification
 
+**网页版**: [https://papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/](https://papernotes.org/ICML2025/human_understanding/llava-reid_selective_multi-image_questioner_for_interactive_person_re-identifica/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.10174](https://arxiv.org/abs/2504.10174)  
 **领域**: 人体理解  

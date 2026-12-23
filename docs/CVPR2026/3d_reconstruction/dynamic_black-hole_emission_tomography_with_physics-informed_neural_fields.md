@@ -13,8 +13,12 @@ tags:
   - "事件视界望远镜"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic_black-hole_emission_tomography_with_physics-informed_neural_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Black-hole Emission Tomography with Physics-informed Neural Fields
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/dynamic_black-hole_emission_tomography_with_physics-informed_neural_fields/](https://papernotes.org/CVPR2026/3d_reconstruction/dynamic_black-hole_emission_tomography_with_physics-informed_neural_fields/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.08029](https://arxiv.org/abs/2602.08029)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "空间语料库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialScore: Towards Comprehensive Evaluation for Spatial Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/](https://papernotes.org/CVPR2026/multimodal_vlm/spatialscore_towards_comprehensive_evaluation_for_spatial_intelligence/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2505.17012](https://arxiv.org/abs/2505.17012)  
 **代码**: [https://github.com/haoningwu3639/SpatialScore/](https://github.com/haoningwu3639/SpatialScore/)  

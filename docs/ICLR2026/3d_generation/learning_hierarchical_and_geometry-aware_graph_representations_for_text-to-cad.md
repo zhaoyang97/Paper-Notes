@@ -13,8 +13,12 @@ tags:
   - "几何约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Hierarchical and Geometry-Aware Graph Representations for Text-to-CAD
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/](https://papernotes.org/ICLR2026/3d_generation/learning_hierarchical_and_geometry-aware_graph_representations_for_text-to-cad/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oKMomThD6n](https://openreview.net/forum?id=oKMomThD6n)  
 **代码**: https://github.com/SCUT-MMPR/Graph-CAD  

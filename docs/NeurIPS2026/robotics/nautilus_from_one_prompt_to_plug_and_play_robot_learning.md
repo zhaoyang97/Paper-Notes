@@ -13,8 +13,12 @@ tags:
   - "统一接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nautilus: From One Prompt to Plug-and-Play Robot Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/](https://papernotes.org/NeurIPS2026/robotics/nautilus_from_one_prompt_to_plug_and_play_robot_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11665](https://arxiv.org/abs/2605.11665)  
 **代码**: [https://yufengjin.github.io/nautilus/](https://yufengjin.github.io/nautilus/)  

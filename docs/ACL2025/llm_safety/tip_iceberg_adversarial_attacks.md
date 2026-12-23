@@ -14,8 +14,12 @@ tags:
   - "PHRYGE benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIP of the Iceberg: Task-in-Prompt Adversarial Attacks on LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/](https://papernotes.org/ACL2025/llm_safety/tip_iceberg_adversarial_attacks/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.18626](https://arxiv.org/abs/2501.18626)  
 **代码**: 无  

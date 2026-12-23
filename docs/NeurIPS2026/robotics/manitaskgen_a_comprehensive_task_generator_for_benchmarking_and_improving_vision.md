@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManiTaskGen: A Comprehensive Task Generator for Benchmarking and Improving Vision-Language Agents on Embodied Decision-Making
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/](https://papernotes.org/NeurIPS2026/robotics/manitaskgen_a_comprehensive_task_generator_for_benchmarking_and_improving_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.20726](https://arxiv.org/abs/2505.20726)  
 **领域**: 机器人  

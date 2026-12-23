@@ -14,8 +14,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flatness-Guided Test-Time Adaptation for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/flatness_guided_test-time_adaptation_for_vision-language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S90g7NE88b](https://openreview.net/forum?id=S90g7NE88b)  
 **代码**: 待确认  

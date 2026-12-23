@@ -12,8 +12,12 @@ tags:
   - "空间感知池化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamViT-Prune: Causal Token Reduction Inside Vision Transformers for Efficient Streaming Video-LLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/](https://papernotes.org/AAAI2027/vlm_efficiency/streamvit-prune_causal_token_reduction_inside_vision_transformers_for_efficient_/)  
 **会议**: AAAI 2027（录用为作者在预印本中自报，未独立核验）  
 **arXiv**: [2612.05508](https://arxiv.org/abs/2612.05508)  
 **领域**: VLM Efficiency  

@@ -13,8 +13,12 @@ tags:
   - "评测生命周期"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/](https://papernotes.org/ICML2026/llm_evaluation/when_ai_benchmarks_plateau_a_systematic_study_of_benchmark_saturation/)  
 **会议**: ICML2026  
 **arXiv**: [2602.16763](https://arxiv.org/abs/2602.16763)  
 **代码**: 论文称提供数据与代码，缓存未给出明确 URL  

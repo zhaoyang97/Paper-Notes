@@ -13,8 +13,12 @@ tags:
   - "稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeNOTS: Stable Deep Neural ODEs for Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/](https://papernotes.org/ICLR2026/time_series/denots_stable_deep_neural_odes_for_time_series/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SFoDJZ1sSk](https://openreview.net/forum?id=SFoDJZ1sSk)  
 **论文**: [OpenReview](https://openreview.net/forum?id=SFoDJZ1sSk)  

@@ -13,8 +13,12 @@ tags:
   - "主动响应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RIVER: A Real-Time Interaction Benchmark for Video LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/](https://papernotes.org/ICLR2026/video_understanding/river_a_real-time_interaction_benchmark_for_video_llms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xmtvHH62Ic](https://openreview.net/forum?id=xmtvHH62Ic)  
 **代码**: https://github.com/OpenGVLab/RIVER  

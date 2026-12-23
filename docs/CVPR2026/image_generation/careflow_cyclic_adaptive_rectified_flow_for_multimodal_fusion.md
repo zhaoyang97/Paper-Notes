@@ -13,8 +13,12 @@ tags:
   - "distribution mapping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaReFlow: Cyclic Adaptive Rectified Flow for Multimodal Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/](https://papernotes.org/CVPR2026/image_generation/careflow_cyclic_adaptive_rectified_flow_for_multimodal_fusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19140](https://arxiv.org/abs/2602.19140)  
 **代码**: 待确认  

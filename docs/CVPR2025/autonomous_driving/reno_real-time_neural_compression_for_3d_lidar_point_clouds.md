@@ -13,8 +13,12 @@ tags:
   - "神经编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RENO: Real-Time Neural Compression for 3D LiDAR Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/](https://papernotes.org/CVPR2025/autonomous_driving/reno_real-time_neural_compression_for_3d_lidar_point_clouds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12382](https://arxiv.org/abs/2503.12382)  
 **代码**: [github.com/NJUVISION/RENO](https://github.com/NJUVISION/RENO)  

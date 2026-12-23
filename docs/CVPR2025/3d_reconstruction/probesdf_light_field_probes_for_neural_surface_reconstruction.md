@@ -13,8 +13,12 @@ tags:
   - "球谐函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbeSDF: Light Field Probes for Neural Surface Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10084](https://arxiv.org/abs/2412.10084)  
 **代码**: [https://gitlab.inria.fr/projects-morpheo/ProbeSDF](https://gitlab.inria.fr/projects-morpheo/ProbeSDF)  

@@ -13,8 +13,12 @@ tags:
   - "关联图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/](https://papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2602.02268](https://arxiv.org/abs/2602.02268)  
 **领域**: 图学习  

@@ -13,8 +13,12 @@ tags:
   - "AI安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # With Great Capabilities Come Great Responsibilities: Introducing the Agentic Risk & Capability Framework for Governing Agentic AI Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/](https://papernotes.org/AAAI2026/llm_agent/with_great_capabilities_come_great_responsibilities_introducing_the_agentic_risk/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22211](https://arxiv.org/abs/2512.22211)  
 **代码**: 无（框架已开源）  

@@ -13,8 +13,12 @@ tags:
   - "多尺度分位数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliably Bounding False Positives: A Zero-Shot Machine-Generated Text Detection Framework via Multiscaled Conformal Prediction
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/](https://papernotes.org/ACL2025/aigc_detection/reliably_bounding_false_positives_a_zero-shot_machine-generated_text_detection_f/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.05084](https://arxiv.org/abs/2505.05084)  
 **代码**: 无  

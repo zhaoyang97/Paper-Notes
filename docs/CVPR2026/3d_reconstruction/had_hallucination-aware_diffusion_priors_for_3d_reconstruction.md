@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAD: Hallucination-Aware Diffusion Priors for 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/had_hallucination-aware_diffusion_priors_for_3d_reconstruction/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.16873](https://arxiv.org/abs/2605.16873)  
 **代码**: 项目主页（论文称已公开，未给出具体仓库链接）  

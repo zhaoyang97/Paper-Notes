@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Language-Guided Bayesian Optimization for Efficient LoRA Hyperparameter Search
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/](https://papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/)  
 **会议**: ICML2026  
 **arXiv**: [2602.11171](https://arxiv.org/abs/2602.11171)  
 **代码**: 项目页: https://baekseongeun.github.io/lora-bo/（缓存中未见代码仓库）  

@@ -13,8 +13,12 @@ tags:
   - "MLLM Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FCMR: Robust Evaluation of Financial Cross-Modal Multi-Hop Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/](https://papernotes.org/ACL2025/vlm_reasoning/fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12567](https://arxiv.org/abs/2412.12567)  
 **代码**: [HYU-NLP/FCMR](https://github.com/HYU-NLP/FCMR)  

@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeClaw: A Time-Series AI Agent with Exploratory Execution Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/](https://papernotes.org/NeurIPS2026/time_series/timeclaw_a_time_series_ai_agent_with_exploratory_execution_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10038](https://arxiv.org/abs/2605.10038)  
 **OpenReview**: [https://openreview.net/forum?id=MK0e2fxdTl](https://openreview.net/forum?id=MK0e2fxdTl)  

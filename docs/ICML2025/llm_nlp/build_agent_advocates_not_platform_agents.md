@@ -13,8 +13,12 @@ tags:
   - "Agent Advocates"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Build Agent Advocates, Not Platform Agents
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/](https://papernotes.org/ICML2025/llm_nlp/build_agent_advocates_not_platform_agents/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.04345](https://arxiv.org/abs/2505.04345)  
 **代码**: 无  

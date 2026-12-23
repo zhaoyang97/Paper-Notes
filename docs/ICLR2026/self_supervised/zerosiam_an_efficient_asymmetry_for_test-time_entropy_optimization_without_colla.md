@@ -13,8 +13,12 @@ tags:
   - "测试时自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroSiam: An Efficient Asymmetry for Test-Time Entropy Optimization without Collapse
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/](https://papernotes.org/ICLR2026/self_supervised/zerosiam_an_efficient_asymmetry_for_test-time_entropy_optimization_without_colla/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x6jHZYhnhL](https://openreview.net/forum?id=x6jHZYhnhL)  
 **代码**: https://github.com/Cascol-Chen/ZeroSiam  

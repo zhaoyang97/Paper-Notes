@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/](https://papernotes.org/ACL2026/robotics/elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.08799](https://arxiv.org/abs/2605.08799)  
 **代码**: 待确认  

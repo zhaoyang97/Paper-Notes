@@ -13,8 +13,12 @@ tags:
   - "UNet skip-connection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AD-GBC: Anisotropic Granular-Ball Skip-Connection Refiner for UNet-Based Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/](https://papernotes.org/CVPR2026/medical_imaging/ad-gbc_anisotropic_granular-ball_skip-connection_refiner_for_unet-based_medical_image_seg/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_AD-GBC_Anisotropic_Granular-Ball_Skip-Connection_Refiner_for_UNet-Based_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/SiaShen-dot/AD-GBC （有）  

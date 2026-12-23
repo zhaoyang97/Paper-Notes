@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/](https://papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11299](https://arxiv.org/abs/2511.11299)  
 **代码**: 有（arXiv页面标注有代码链接）  

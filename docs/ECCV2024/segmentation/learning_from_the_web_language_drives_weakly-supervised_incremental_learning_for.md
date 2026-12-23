@@ -13,8 +13,12 @@ tags:
   - "catastrophic forgetting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Web: Language Drives Weakly-Supervised Incremental Learning for Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13363](https://arxiv.org/abs/2407.13363)  
 **代码**: [https://github.com/dota-109/Web-WILSS](https://github.com/dota-109/Web-WILSS)  

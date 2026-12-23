@@ -13,8 +13,12 @@ tags:
   - "记忆化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/](https://papernotes.org/ICML2026/image_generation/evaluating_the_representation_space_of_diffusion_models_via_self-supervised_prin/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09718](https://arxiv.org/abs/2606.09718)  
 **代码**: 待确认  

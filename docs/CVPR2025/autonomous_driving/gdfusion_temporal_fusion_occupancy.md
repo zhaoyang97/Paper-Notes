@@ -13,8 +13,12 @@ tags:
   - "场景自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDFusion: Rethinking Temporal Fusion with a Unified Gradient Descent View for 3D Semantic Occupancy Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/](https://papernotes.org/CVPR2025/autonomous_driving/gdfusion_temporal_fusion_occupancy/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.12959](https://arxiv.org/abs/2504.12959)  
 **代码**: [https://cdb342.github.io/GDFusion](https://cdb342.github.io/GDFusion)  

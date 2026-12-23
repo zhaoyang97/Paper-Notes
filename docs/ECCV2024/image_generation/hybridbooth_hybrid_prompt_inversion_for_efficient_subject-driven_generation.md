@@ -13,8 +13,12 @@ tags:
   - "个性化生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.08192](https://arxiv.org/abs/2410.08192)  
 **代码**: [项目主页](https://sites.google.com/view/hybridbooth)  

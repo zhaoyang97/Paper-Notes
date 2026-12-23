@@ -13,8 +13,12 @@ tags:
   - "Adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trans-PEFT: Transferable Parameter-Efficient Fine-Tuning on Evolving Base Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/](https://papernotes.org/ACL2025/model_compression/trans_peft_transferable/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06844](https://arxiv.org/abs/2506.06844)  
 **代码**: [https://github.com/gccnlp/Trans-PEFT](https://github.com/gccnlp/Trans-PEFT)  

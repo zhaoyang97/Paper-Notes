@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Finetuning for Encoder-based Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/](https://papernotes.org/NeurIPS2025/time_series/multi-scale_finetuning_for_encoder-based_time_series_foundation_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.14087](https://arxiv.org/abs/2506.14087)  
 **代码**: [https://github.com/zqiao11/MSFT](https://github.com/zqiao11/MSFT)  

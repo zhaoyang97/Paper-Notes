@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/](https://papernotes.org/ICLR2027/llm_agent/long-horizon_analog_design_bench_benchmarking_agents_on_hours-long_analog_and_mi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33356](https://arxiv.org/abs/2609.33356)  
 **OpenReview**: [https://openreview.net/forum?id=dF36jNvp1t](https://openreview.net/forum?id=dF36jNvp1t)  

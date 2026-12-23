@@ -13,8 +13,12 @@ tags:
   - "条件数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lower Complexity Bounds for Nonconvex-Strongly-Convex Bilevel Optimization with First-Order Oracles
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/](https://papernotes.org/ICML2026/optimization/lower_complexity_bounds_for_nonconvex-strongly-convex_bilevel_optimization_with_/)  
 **会议**: ICML2026  
 **arXiv**: [2511.19656](https://arxiv.org/abs/2511.19656)  
 **代码**: 无（纯理论论文）  

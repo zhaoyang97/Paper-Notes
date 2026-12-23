@@ -13,8 +13,12 @@ tags:
   - "漂移反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The One-Step Symmetry Defect of Stochastic Gradient Descent: Where Noise-Only Diffusion Misleads
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/](https://papernotes.org/AAAI2027/optimization/the_one-step_symmetry_defect_of_stochastic_gradient_descent_where_noise-only_dif/)  
 **会议**: AAAI 2027（录用仅作者自报，未获官方确认）  
 **arXiv**: [2612.06810](https://arxiv.org/abs/2612.06810)  
 **领域**: 优化/理论  

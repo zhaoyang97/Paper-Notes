@@ -13,8 +13,12 @@ tags:
   - "小模型高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TinyChemVL: Advancing Chemical Vision-Language Models via Efficient Visual Token Reduction and Complex Reaction Tasks
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/](https://papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06283](https://arxiv.org/abs/2511.06283)  
 **代码**: [https://github.com/xxlllz/TinyChemVL](https://github.com/xxlllz/TinyChemVL)  

@@ -12,8 +12,12 @@ tags:
   - "分数匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_online_bipartite_fractional_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning-Augmented Online Bipartite Fractional Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_online_bipartite_fractional_matching/](https://papernotes.org/NeurIPS2025/learning_theory/learning-augmented_online_bipartite_fractional_matching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19252](https://arxiv.org/abs/2505.19252)  
 **代码**: 无  

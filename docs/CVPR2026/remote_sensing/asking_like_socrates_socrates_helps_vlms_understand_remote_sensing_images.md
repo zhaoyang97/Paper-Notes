@@ -13,8 +13,12 @@ tags:
   - "两阶段强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asking like Socrates: Socrates helps VLMs understand remote sensing images
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/](https://papernotes.org/CVPR2026/remote_sensing/asking_like_socrates_socrates_helps_vlms_understand_remote_sensing_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22396](https://arxiv.org/abs/2511.22396)  
 **代码**: [https://geox-lab.github.io/Asking_like_Socrates](https://geox-lab.github.io/Asking_like_Socrates)  

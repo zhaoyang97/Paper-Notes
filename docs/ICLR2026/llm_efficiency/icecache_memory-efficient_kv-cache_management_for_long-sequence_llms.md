@@ -14,8 +14,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/](https://papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yHxSKM9kdr](https://openreview.net/forum?id=yHxSKM9kdr)  
 **代码**: [https://yuzhenmao.github.io/IceCache/](https://yuzhenmao.github.io/IceCache/)  

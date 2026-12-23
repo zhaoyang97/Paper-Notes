@@ -12,8 +12,12 @@ tags:
   - "冷启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Language Models to Evolve with Users: Dynamic Profile Modeling for Personalized Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/](https://papernotes.org/NeurIPS2025/reinforcement_learning/teaching_language_models_to_evolve_with_users_dynamic_profile_modeling_for_perso/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15456](https://arxiv.org/abs/2505.15456)  
 **代码**: [GitHub](https://github.com/XingYuSSS/RLPA)  

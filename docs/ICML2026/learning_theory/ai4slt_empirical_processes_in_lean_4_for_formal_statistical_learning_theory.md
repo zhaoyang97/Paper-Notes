@@ -14,8 +14,12 @@ tags:
   - "人机协作形式化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI4SLT: Empirical Processes in Lean 4 for Formal Statistical Learning Theory
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/](https://papernotes.org/ICML2026/learning_theory/ai4slt_empirical_processes_in_lean_4_for_formal_statistical_learning_theory/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02285](https://arxiv.org/abs/2602.02285)  
 **代码**: https://github.com/YuanheZ/lean-stat-learning-theory  

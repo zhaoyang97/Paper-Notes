@@ -13,8 +13,12 @@ tags:
   - "相机响应函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing through Light and Darkness: Sensor-Physics Grounded Deblurring HDR NeRF from Single-Exposure Images and Events
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_light_and_darkness_sensor-physics_grounded_deblurring_hdr_nerf_fr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Seeing_through_Light_and_Darkness_Sensor-Physics_Grounded_Deblurring_HDR_NeRF_CVPR_2026_paper.html)  
 **代码**: https://github.com/iCVTEAM/See-NeRF  

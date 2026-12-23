@@ -13,8 +13,12 @@ tags:
   - "祖先闭包打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/prism-physics_causal_dag-based_process_evaluation_for_physics_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4PZMeopXzP](https://openreview.net/forum?id=4PZMeopXzP)  
 **项目页**: [https://open-prism.github.io/PRISM-Physics/](https://open-prism.github.io/PRISM-Physics/)  

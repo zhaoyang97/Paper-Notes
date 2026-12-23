@@ -13,8 +13,12 @@ tags:
   - "多元对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLD-Steer: Steering Large Language Models via In-Context One-step Learning Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/](https://papernotes.org/ICLR2026/optimization/cold-steer_steering_large_language_models_via_in-context_one-step_learning_dynam/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06495](https://arxiv.org/abs/2603.06495)  
 **代码**: [https://github.com/Ksartik/cold-steer](https://github.com/Ksartik/cold-steer)  

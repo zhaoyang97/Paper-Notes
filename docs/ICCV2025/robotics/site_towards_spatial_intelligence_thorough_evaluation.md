@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SITE: towards Spatial Intelligence Thorough Evaluation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/](https://papernotes.org/ICCV2025/robotics/site_towards_spatial_intelligence_thorough_evaluation/)  
 **会议**: ICCV2025  
 **arXiv**: [2505.05456](https://arxiv.org/abs/2505.05456)  
 **代码**: [https://github.com/SITE-project-page](https://github.com/SITE-project-page) (待确认)  

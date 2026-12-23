@@ -13,8 +13,12 @@ tags:
   - "图像版权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Tamper Protection for Unauthorized Individual Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/](https://papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06325](https://arxiv.org/abs/2508.06325)  
 **代码**: [https://github.com/Seeyn/Anti-Tamper-Perturbation](https://github.com/Seeyn/Anti-Tamper-Perturbation)  

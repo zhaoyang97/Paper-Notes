@@ -12,8 +12,12 @@ tags:
   - "逐步核验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAVE-CoT: Stepwise Actionable Verification for Evidence-Grounded Chain-of-Thought
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/](https://papernotes.org/AAAI2027/vlm_reasoning/save-cot_stepwise_actionable_verification_for_evidence-grounded_chain-of-thought/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.01797](https://arxiv.org/abs/2612.01797)  
 **领域**: VLM Reasoning  

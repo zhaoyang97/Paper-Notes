@@ -13,8 +13,12 @@ tags:
   - "顺序规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Planning for Multi-Attribute Controllable Summarization with Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/](https://papernotes.org/ACL2026/llm_nlp/adaptive_planning_for_multi-attribute_controllable_summarization_with_monte_carl/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.26435](https://arxiv.org/abs/2509.26435)  
 **代码**: 暂无公开  

@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamDiT: Real-Time Streaming Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/](https://papernotes.org/CVPR2026/image_generation/streamdit_real-time_streaming_text-to-video_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.03745](https://arxiv.org/abs/2507.03745)  
 **代码**: [https://cumulo-autumn.github.io/StreamDiT/](https://cumulo-autumn.github.io/StreamDiT/) (项目页)  

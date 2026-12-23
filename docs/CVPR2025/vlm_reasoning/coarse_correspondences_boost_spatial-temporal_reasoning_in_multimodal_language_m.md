@@ -13,8 +13,12 @@ tags:
   - "3D场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coarse Correspondences Boost Spatial-Temporal Reasoning in Multimodal Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/](https://papernotes.org/CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.00754](https://arxiv.org/abs/2408.00754)  
 **代码**: [GitHub](https://coarse-correspondence.github.io)  

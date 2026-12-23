@@ -13,8 +13,12 @@ tags:
   - "实时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-Guided Layer-Adaptive Vision Transformer for UAV Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/](https://papernotes.org/CVPR2025/video_understanding/similarity-guided_layer-adaptive_vision_transformer_for_uav_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06625](https://arxiv.org/abs/2503.06625)  
 **代码**: [GitHub](https://github.com/GXNU-ZhongLab/SGLATrack)  

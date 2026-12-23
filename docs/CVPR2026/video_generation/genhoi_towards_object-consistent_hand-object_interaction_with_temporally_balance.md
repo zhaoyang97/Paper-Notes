@@ -13,8 +13,12 @@ tags:
   - "物体一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenHOI: Towards Object-Consistent Hand-Object Interaction with Temporally Balanced and Spatially Selective Object Injection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/](https://papernotes.org/CVPR2026/video_generation/genhoi_towards_object-consistent_hand-object_interaction_with_temporally_balance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_GenHOI_Towards_Object-Consistent_Hand-Object_Interaction_with_Temporally_Balanced_and_Spatially_CVPR_2026_paper.html)  
 **代码**: [项目页](https://xuanhuang0.github.io/GenHOI/)（未开源代码）  

@@ -14,8 +14,12 @@ tags:
   - "ImagenTime"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Diffusion Model for Regular Time Series Generation from Irregular Data with Completion and Masking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/](https://papernotes.org/NeurIPS2025/image_generation/a_diffusion_model_for_regular_time_series_generation_from_irregular_data_with_co/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06699](https://arxiv.org/abs/2510.06699)  
 **代码**: [GitHub](https://github.com/azencot-group/ImagenI2R)  

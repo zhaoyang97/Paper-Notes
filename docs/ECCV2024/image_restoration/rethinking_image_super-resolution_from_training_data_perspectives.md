@@ -13,8 +13,12 @@ tags:
   - "目标多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Image Super-Resolution from Training Data Perspectives
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/](https://papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.00768](https://arxiv.org/abs/2409.00768)  
 **代码**: [https://github.com/gohtanii/DiverSeg-dataset](https://github.com/gohtanii/DiverSeg-dataset)  

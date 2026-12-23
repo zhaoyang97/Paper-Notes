@@ -13,8 +13,12 @@ tags:
   - "AGI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Engineering AGI: Benchmarking the Engineering Design Capabilities of LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/](https://papernotes.org/NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16204](https://arxiv.org/abs/2509.16204)  
 **代码**: [https://agi4engineering.github.io/Eng-Design/](https://agi4engineering.github.io/Eng-Design/)  

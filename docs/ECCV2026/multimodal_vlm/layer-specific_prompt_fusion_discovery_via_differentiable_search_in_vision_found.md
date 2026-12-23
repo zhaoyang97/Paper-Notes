@@ -13,8 +13,12 @@ tags:
   - "信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-Specific Prompt Fusion Discovery via Differentiable Search in Vision Foundation Models
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/](https://papernotes.org/ECCV2026/multimodal_vlm/layer-specific_prompt_fusion_discovery_via_differentiable_search_in_vision_found/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26379](https://arxiv.org/abs/2606.26379)  
 **项目页**: [https://xixiaouab.github.io/Prompt-Fusion-Discovery/](https://xixiaouab.github.io/Prompt-Fusion-Discovery/)  

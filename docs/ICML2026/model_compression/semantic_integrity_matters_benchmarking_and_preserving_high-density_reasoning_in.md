@@ -13,8 +13,12 @@ tags:
   - "长上下文生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Integrity Matters: Benchmarking and Preserving High-Density Reasoning in KV Cache Compression
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/](https://papernotes.org/ICML2026/model_compression/semantic_integrity_matters_benchmarking_and_preserving_high-density_reasoning_in/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.01941](https://arxiv.org/abs/2502.01941)  
 **代码**: 无（论文未给出公开链接）  

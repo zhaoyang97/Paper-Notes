@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARK: A Dual-Axis Multimodal Retrieval Benchmark along Reasoning and Knowledge
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/](https://papernotes.org/NeurIPS2026/vlm_reasoning/ark_a_dual-axis_multimodal_retrieval_benchmark_along_reasoning_and_knowledge/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09839](https://arxiv.org/abs/2602.09839)  
 **OpenReview**: [https://openreview.net/forum?id=3BQmlx6S58](https://openreview.net/forum?id=3BQmlx6S58)  

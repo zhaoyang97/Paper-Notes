@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiLiCorr: Lightweight Likelihood Correlation of Parallel Drafts for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/](https://papernotes.org/ICLR2027/llm_efficiency/lilicorr_lightweight_likelihood_correlation_of_parallel_drafts_for_speculative_d/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.20530](https://arxiv.org/abs/2608.20530)  
 **OpenReview**: [https://openreview.net/forum?id=Ahc6GUSVu3](https://openreview.net/forum?id=Ahc6GUSVu3)  

@@ -13,8 +13,12 @@ tags:
   - "红队测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Models as Lego Builders: Assembling Malice from Benign Blocks via Semantic Blueprints
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/](https://papernotes.org/CVPR2026/llm_safety/models_as_lego_builders_assembling_malice_from_benign_blocks_via_semantic_bluepr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Models_as_Lego_Builders_Assembling_Malice_from_Benign_Blocks_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yef23/StructAttack  

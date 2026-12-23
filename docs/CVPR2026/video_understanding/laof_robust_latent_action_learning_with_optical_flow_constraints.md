@@ -13,8 +13,12 @@ tags:
   - "视频预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAOF: Robust Latent Action Learning with Optical Flow Constraints
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/](https://papernotes.org/CVPR2026/video_understanding/laof_robust_latent_action_learning_with_optical_flow_constraints/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.16407](https://arxiv.org/abs/2511.16407)  
 **代码**: [GitHub](https://github.com/XizoB/LAOF)  

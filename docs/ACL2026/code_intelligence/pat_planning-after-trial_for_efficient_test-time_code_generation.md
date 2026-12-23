@@ -13,8 +13,12 @@ tags:
   - "异构模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaT: Planning-after-Trial for Efficient Test-Time Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/](https://papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.07248](https://arxiv.org/abs/2605.07248)  
 **代码**: 无公开代码（论文未给出）  

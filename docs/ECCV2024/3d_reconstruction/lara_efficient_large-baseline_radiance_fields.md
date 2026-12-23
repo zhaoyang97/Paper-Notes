@@ -13,8 +13,12 @@ tags:
   - "2D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRa: Efficient Large-Baseline Radiance Fields
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04699](https://arxiv.org/abs/2407.04699)  
 **代码**: [https://apchenstu.github.io/LaRa/](https://apchenstu.github.io/LaRa/)  

@@ -12,8 +12,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA-AC: Distributions as Actions — A Unified RL Framework for Diverse Action Spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/](https://papernotes.org/ICLR2026/others/distributions_as_actions_a_unified_framework_for_diverse_action_spaces/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.16608](https://arxiv.org/abs/2506.16608)  
 **代码**: [GitHub](https://github.com/hejm37/da-ac)  

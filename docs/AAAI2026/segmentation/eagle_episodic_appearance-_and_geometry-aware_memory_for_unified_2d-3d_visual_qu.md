@@ -13,8 +13,12 @@ tags:
   - "2D-3D统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAGLE: Episodic Appearance- and Geometry-Aware Memory for Unified 2D-3D Visual Query Localization
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/](https://papernotes.org/AAAI2026/segmentation/eagle_episodic_appearance-_and_geometry-aware_memory_for_unified_2d-3d_visual_qu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08007](https://arxiv.org/abs/2511.08007)  
 **代码**: 无  

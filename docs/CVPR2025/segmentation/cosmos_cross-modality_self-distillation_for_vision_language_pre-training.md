@@ -12,8 +12,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMOS: Cross-Modality Self-Distillation for Vision Language Pre-training
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/](https://papernotes.org/CVPR2025/segmentation/cosmos_cross-modality_self-distillation_for_vision_language_pre-training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01814](https://arxiv.org/abs/2412.01814)  
 **代码**: [https://github.com/ExplainableML/cosmos](https://github.com/ExplainableML/cosmos)  

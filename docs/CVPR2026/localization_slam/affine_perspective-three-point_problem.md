@@ -13,8 +13,12 @@ tags:
   - "准透视"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affine Perspective-Three-Point Problem
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/](https://papernotes.org/CVPR2026/localization_slam/affine_perspective-three-point_problem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nakano_Affine_Perspective-Three-Point_Problem_CVPR_2026_paper.html)  
 **代码**: 无  

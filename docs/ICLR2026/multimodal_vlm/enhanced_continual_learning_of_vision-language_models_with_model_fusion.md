@@ -13,8 +13,12 @@ tags:
   - "零样本能力保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhanced Continual Learning of Vision-Language Models with Model Fusion
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/](https://papernotes.org/ICLR2026/multimodal_vlm/enhanced_continual_learning_of_vision-language_models_with_model_fusion/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.10705](https://arxiv.org/abs/2503.10705)  
 **代码**: [GitHub](https://github.com/zhangzicong518/ConDU)  

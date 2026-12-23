@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-regularization: Adaptive Model Complexity through Validation Gradients
 
+**网页版**: [https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/](https://papernotes.org/ICML2025/others/cross-regularization_adaptive_model_complexity_through_validation_gradients/)  
 **会议**: ICML2025  
 **arXiv**: [2506.19755](https://arxiv.org/abs/2506.19755)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "自纠错"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/](https://papernotes.org/ICLR2026/llm_efficiency/beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VbvXjs5f72](https://openreview.net/forum?id=VbvXjs5f72)  
 **代码**: https://github.com/FMD-NEXT/DID  

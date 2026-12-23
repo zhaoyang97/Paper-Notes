@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gym-Anything: Turn Any Software into an Agent Environment
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/](https://papernotes.org/NeurIPS2026/llm_agent/gym_anything_turn_any_software_into_an_agent_environment/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06126](https://arxiv.org/abs/2604.06126)  
 **代码**: [https://cmu-l3.github.io/gym-anything](https://cmu-l3.github.io/gym-anything)  

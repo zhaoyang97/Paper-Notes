@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PR-IQA: Partial-Reference Image Quality Assessment for Diffusion-Based Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/](https://papernotes.org/CVPR2026/3d_reconstruction/pr-iqa_partial-reference_image_quality_assessment_for_diffusion-based_novel_view/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04576](https://arxiv.org/abs/2604.04576)  
 **代码**: [https://github.com/Kakaomacao/PR-IQA](https://github.com/Kakaomacao/PR-IQA)  

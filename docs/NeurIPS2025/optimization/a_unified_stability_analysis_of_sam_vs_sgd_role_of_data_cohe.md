@@ -13,8 +13,12 @@ tags:
   - "简单性偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Stability Analysis of SAM vs SGD: Role of Data Coherence and Emergence of Simplicity Bias
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/](https://papernotes.org/NeurIPS2025/optimization/a_unified_stability_analysis_of_sam_vs_sgd_role_of_data_cohe/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17378](https://arxiv.org/abs/2511.17378)  
 **代码**: [https://github.com/changwk1001/Stability_Analysis_and_Simplicity-Bias.git](https://github.com/changwk1001/Stability_Analysis_and_Simplicity-Bias.git)  

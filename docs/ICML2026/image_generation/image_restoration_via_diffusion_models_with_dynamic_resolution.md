@@ -13,8 +13,12 @@ tags:
   - "ISR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Restoration via Diffusion Models with Dynamic Resolution
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/](https://papernotes.org/ICML2026/image_generation/image_restoration_via_diffusion_models_with_dynamic_resolution/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14267](https://arxiv.org/abs/2605.14267)  
 **代码**: https://github.com/StarNextDay/SubDAPS (有)  

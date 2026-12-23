@@ -13,8 +13,12 @@ tags:
   - "帕累托前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Conditioned Multi-Objective Reinforcement Learning: Decomposed, Diversity-Driven Policy Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/](https://papernotes.org/NeurIPS2026/reinforcement_learning/preference_conditioned_multi-objective_reinforcement_learning_decomposed_diversi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07764](https://arxiv.org/abs/2602.07764)  
 **OpenReview**: [https://openreview.net/forum?id=ntjuLx6iMB](https://openreview.net/forum?id=ntjuLx6iMB)  

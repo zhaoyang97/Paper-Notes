@@ -13,8 +13,12 @@ tags:
   - "免训练防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Lag, RAG: Training-Free Adversarial Detection Using RAG
 
+**网页版**: [https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/](https://papernotes.org/ICML2025/information_retrieval/dont_lag_rag_training-free_adversarial_detection_using_rag/)  
 **会议**: ICML 2025 (VecDB Workshop)  
 **arXiv**: [2504.04858](https://arxiv.org/abs/2504.04858)  
 **代码**: 无  

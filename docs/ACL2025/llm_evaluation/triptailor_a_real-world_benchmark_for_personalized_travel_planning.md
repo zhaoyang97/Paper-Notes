@@ -13,8 +13,12 @@ tags:
   - "真实世界评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TripTailor: A Real-World Benchmark for Personalized Travel Planning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/](https://papernotes.org/ACL2025/llm_evaluation/triptailor_a_real-world_benchmark_for_personalized_travel_planning/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.01432](https://arxiv.org/abs/2508.01432)  
 **代码**: 有 ([https://github.com/swxkfm/TripTailor](https://github.com/swxkfm/TripTailor))  

@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM4D: Segment Anything in Camera and LiDAR Streams
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/](https://papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21547](https://arxiv.org/abs/2506.21547)  
 **代码**: [SAM4D-Project.github.io](https://SAM4D-Project.github.io)  

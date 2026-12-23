@@ -13,8 +13,12 @@ tags:
   - "透明材质渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoBio: A Simulation and Benchmark for Robotic Automation in Digital Biology Laboratory
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/](https://papernotes.org/ICLR2026/robotics/autobio_a_simulation_and_benchmark_for_robotic_automation_in_digital_biology_lab/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UUE6HEtjhu](https://openreview.net/forum?id=UUE6HEtjhu)  
 **代码**: 待确认（作者承诺开源代码 + LeRobot 数据集到 GitHub / HuggingFace）  

@@ -13,8 +13,12 @@ tags:
   - "4DGS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AniGS: Animatable Gaussian Avatar from a Single Image with Inconsistent Gaussian Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/](https://papernotes.org/CVPR2025/human_understanding/anigs_animatable_gaussian_avatar_from_a_single_image_with_inconsistent_gaussian_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02684](https://arxiv.org/abs/2412.02684)  
 **代码**: [https://lingtengqiu.github.io/2024/AniGS/](https://lingtengqiu.github.io/2024/AniGS/)  

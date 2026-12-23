@@ -13,8 +13,12 @@ tags:
   - "即插即用模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HERMES: temporal-coHERent long-forM understanding with Episodes and Semantics
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/](https://papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/)  
 **会议**: ICCV 2025  
 **arXiv**: [2408.17443](https://arxiv.org/abs/2408.17443)  
 **代码**: [GitHub](https://github.com/joslefaure/HERMES)  

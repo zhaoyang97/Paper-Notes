@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation
+
+**网页版**: [https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/](https://papernotes.org/ICML2025/model_compression/come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/)  
 
 | 信息 | 内容 |
 |------|------|

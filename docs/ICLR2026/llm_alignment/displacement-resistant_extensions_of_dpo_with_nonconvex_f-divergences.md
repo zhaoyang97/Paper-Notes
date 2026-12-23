@@ -13,8 +13,12 @@ tags:
   - "SquaredPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Displacement-Resistant Extensions of DPO with Nonconvex $f$-Divergences
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/](https://papernotes.org/ICLR2026/llm_alignment/displacement-resistant_extensions_of_dpo_with_nonconvex_f-divergences/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06788](https://arxiv.org/abs/2602.06788)  
 **代码**: 无  

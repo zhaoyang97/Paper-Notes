@@ -13,8 +13,12 @@ tags:
   - "多尺度特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GM-MoE: Low-Light Enhancement with Gated-Mechanism Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/](https://papernotes.org/ICCV2025/autonomous_driving/gm-moe_low-light_enhancement_with_gated-mechanism_mixture-of-experts/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07417](https://arxiv.org/abs/2503.07417)  
 **代码**: [https://github.com/Sameenok/gm-moe-lowlight-enhancement.git](https://github.com/Sameenok/gm-moe-lowlight-enhancement.git)  

@@ -15,8 +15,12 @@ tags:
   - "PAC 泛化界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Covariate-Guided Clusterwise Linear Regression for Generalization to Unseen Data
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/](https://papernotes.org/ICLR2026/learning_theory/covariate-guided_clusterwise_linear_regression_for_generalization_to_unseen_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1XowCDuqSM](https://openreview.net/forum?id=1XowCDuqSM)  
 **代码**: 待确认  

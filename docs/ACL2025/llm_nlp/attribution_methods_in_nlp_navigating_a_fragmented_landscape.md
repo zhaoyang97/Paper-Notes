@@ -13,8 +13,12 @@ tags:
   - "评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribution Methods in NLP: Navigating a Fragmented Landscape
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/](https://papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

@@ -13,8 +13,12 @@ tags:
   - "大规模数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanNOVA: Photorealistic, Universal and Rapid 3D Human Avatar Modeling from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/](https://papernotes.org/CVPR2026/human_understanding/humannova_photorealistic_universal_and_rapid_3d_human_avatar_modeling_from_a_sin/)  
 **会议**: CVPR2026  
 **arXiv**: [2606.02573](https://arxiv.org/abs/2606.02573)  
 **代码**: 项目页 https://HumanNOVA.github.io （未确认开源）  

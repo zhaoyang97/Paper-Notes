@@ -14,8 +14,12 @@ tags:
   - "技能路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtomicVLA: Unlocking the Potential of Atomic Skill Learning in Robots
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/](https://papernotes.org/CVPR2026/robotics/atomicvla_unlocking_the_potential_of_atomic_skill_learning_in_robots/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07648](https://arxiv.org/abs/2603.07648)  
 **机构**: 中山大学、鹏城实验室、银旺智能

@@ -13,8 +13,12 @@ tags:
   - "cross-platform"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiSocial: Multilingual Benchmark of Machine-Generated Text Detection of Social-Media Texts
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/](https://papernotes.org/ACL2025/aigc_detection/multisocial_mgt_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.12549](https://arxiv.org/abs/2406.12549)  
 **代码**: [https://github.com/kinit-sk/multisocial](https://github.com/kinit-sk/multisocial)  

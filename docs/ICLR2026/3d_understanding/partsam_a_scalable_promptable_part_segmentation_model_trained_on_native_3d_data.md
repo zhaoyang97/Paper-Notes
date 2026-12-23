@@ -13,8 +13,12 @@ tags:
   - "open-world"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/](https://papernotes.org/ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21965](https://arxiv.org/abs/2509.21965)  
 **代码**: [https://czvvd.github.io/PartSAMPage/](https://czvvd.github.io/PartSAMPage/)  

@@ -12,8 +12,12 @@ tags:
   - "预训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning is Forgetting: LLM Training As Lossy Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/](https://papernotes.org/ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tvDlQj0GZB](https://openreview.net/forum?id=tvDlQj0GZB)  
 **代码**: 待确认（论文承诺开源）  

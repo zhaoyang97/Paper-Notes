@@ -13,8 +13,12 @@ tags:
   - "残差流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query Lens: Interpreting Sparse Key-Value Features with Indirect Effects
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/](https://papernotes.org/ICML2026/interpretability/query_lens_interpreting_sparse_key-value_features_with_indirect_effects/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07617](https://arxiv.org/abs/2606.07617)  
 **代码**: https://github.com/HYU-NLP/query-lens  

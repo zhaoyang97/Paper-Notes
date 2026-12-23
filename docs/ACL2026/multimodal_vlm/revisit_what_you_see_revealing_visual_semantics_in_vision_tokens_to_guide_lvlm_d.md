@@ -13,8 +13,12 @@ tags:
   - "训练自由方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisit What You See: Revealing Visual Semantics in Vision Tokens to Guide LVLM Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/](https://papernotes.org/ACL2026/multimodal_vlm/revisit_what_you_see_revealing_visual_semantics_in_vision_tokens_to_guide_lvlm_d/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2506.09522](https://arxiv.org/abs/2506.09522)  
 **代码**: https://github.com/bscho333/ReVisiT  

@@ -13,8 +13,12 @@ tags:
   - "expert adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/](https://papernotes.org/CVPR2026/llm_safety/blind_spot_of_adaptation_quantifying_and_mitigating_forgetting_in_fine_tuned_driving_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04857](https://arxiv.org/abs/2604.04857)  
 **代码**: [FidelityDrivingBench](https://github.com/FidelityDrivingBench)  

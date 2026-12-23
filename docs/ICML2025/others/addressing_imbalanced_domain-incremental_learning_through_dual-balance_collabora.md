@@ -12,8 +12,12 @@ tags:
   - "预训练模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Imbalanced Domain-Incremental Learning through Dual-Balance Collaborative Experts (DCE)
 
+**网页版**: [https://papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/](https://papernotes.org/ICML2025/others/addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.07100](https://arxiv.org/abs/2507.07100)  
 **代码**: [https://github.com/Lain810/DCE](https://github.com/Lain810/DCE)  

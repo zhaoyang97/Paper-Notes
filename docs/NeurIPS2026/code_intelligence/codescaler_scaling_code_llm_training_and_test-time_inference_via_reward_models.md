@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeScaler: Scaling Code LLM Training and Test-Time Inference via Reward Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/](https://papernotes.org/NeurIPS2026/code_intelligence/codescaler_scaling_code_llm_training_and_test-time_inference_via_reward_models/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2602.17684](https://arxiv.org/abs/2602.17684)  
 **领域**: 代码智能  

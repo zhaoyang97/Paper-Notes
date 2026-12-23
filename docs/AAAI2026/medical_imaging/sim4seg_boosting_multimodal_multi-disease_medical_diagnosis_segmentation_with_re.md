@@ -13,8 +13,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim4Seg: Boosting Multimodal Multi-disease Medical Diagnosis Segmentation with Region-Aware Vision-Language Similarity Masks
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/](https://papernotes.org/AAAI2026/medical_imaging/sim4seg_boosting_multimodal_multi-disease_medical_diagnosis_segmentation_with_re/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06665](https://arxiv.org/abs/2511.06665)  
 **代码**: [https://github.com/SLR567/Sim4Seg](https://github.com/SLR567/Sim4Seg)  

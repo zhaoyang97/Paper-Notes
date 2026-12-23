@@ -13,8 +13,12 @@ tags:
   - "自然语言先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Bayesian Optimization through Surrogate-Augmented Autoresearch
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/](https://papernotes.org/ICLR2027/optimization/agentic_bayesian_optimization_through_surrogate-augmented_autoresearch/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.00316](https://arxiv.org/abs/2608.00316)  
 **OpenReview**: [https://openreview.net/forum?id=ZIF61XReMF](https://openreview.net/forum?id=ZIF61XReMF)  

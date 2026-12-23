@@ -13,8 +13,12 @@ tags:
   - "任务相似性空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/](https://papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.33926](https://arxiv.org/abs/2610.33926)  
 **OpenReview**: [https://openreview.net/forum?id=mHOeqQAdql](https://openreview.net/forum?id=mHOeqQAdql)  

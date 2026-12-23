@@ -13,8 +13,12 @@ tags:
   - "全局信息保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/](https://papernotes.org/AAAI2026/llm_efficiency/judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.10798](https://arxiv.org/abs/2509.10798)  
 **代码**: [GitHub](https://github.com/Mambaaaaaaaaa/Judge-Q)  

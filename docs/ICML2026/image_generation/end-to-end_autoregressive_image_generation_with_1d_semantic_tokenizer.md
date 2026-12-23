@@ -13,8 +13,12 @@ tags:
   - "ImageNet FID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/](https://papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00503](https://arxiv.org/abs/2605.00503)  
 **代码**: 无  

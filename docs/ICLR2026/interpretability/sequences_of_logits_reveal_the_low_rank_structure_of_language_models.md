@@ -13,8 +13,12 @@ tags:
   - "模型可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequences of Logits Reveal the Low Rank Structure of Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/](https://papernotes.org/ICLR2026/interpretability/sequences_of_logits_reveal_the_low_rank_structure_of_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gdZ6J5hZzF](https://openreview.net/forum?id=gdZ6J5hZzF)  
 **代码**: 待确认  

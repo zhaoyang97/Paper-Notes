@@ -14,8 +14,12 @@ tags:
   - "全双工对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NTPP: Generative Speech Language Modeling for Dual-Channel Spoken Dialogue via Next-Token-Pair Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/](https://papernotes.org/ICML2025/audio_speech/ntpp_generative_speech_language_modeling_for_dual-channel_spoken_dialogue_via_ne/)  
 **会议**: ICML2025  
 **arXiv**: [2506.00975](https://arxiv.org/abs/2506.00975)  
 **代码**: [Demo & Code](https://audio-3059.pages.dev)  

@@ -13,8 +13,12 @@ tags:
   - "CIDNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HVI: A New Color Space for Low-light Image Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/](https://papernotes.org/CVPR2025/image_restoration/hvi_a_new_color_space_for_low-light_image_enhancement/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20272](https://arxiv.org/abs/2502.20272)  
 **代码**: [https://github.com/Fediory/HVI-CIDNet](https://github.com/Fediory/HVI-CIDNet)  

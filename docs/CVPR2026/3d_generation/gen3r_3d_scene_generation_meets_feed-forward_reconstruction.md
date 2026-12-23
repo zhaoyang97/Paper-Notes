@@ -13,8 +13,12 @@ tags:
   - "几何-外观联合隐空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/](https://papernotes.org/CVPR2026/3d_generation/gen3r_3d_scene_generation_meets_feed-forward_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Gen3R_3D_Scene_Generation_Meets_Feed-Forward_Reconstruction_CVPR_2026_paper.html)（项目页 <https://xdimlab.github.io/Gen3R/>）  
 **代码**: 无  

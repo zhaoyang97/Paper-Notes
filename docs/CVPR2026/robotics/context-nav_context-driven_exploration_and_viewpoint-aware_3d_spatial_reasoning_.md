@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Nav: Context-Driven Exploration and Viewpoint-Aware 3D Spatial Reasoning for Instance Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/](https://papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09506](https://arxiv.org/abs/2603.09506)  
 **领域**: 机器人  

@@ -13,8 +13,12 @@ tags:
   - "时序连贯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignPR: A Progressive Vector-Quantized Diffusion Framework for Sign Language Production
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/](https://papernotes.org/CVPR2026/human_understanding/signpr_a_progressive_vector-quantized_diffusion_framework_for_sign_language_prod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SignPR_A_Progressive_Vector-Quantized_Diffusion_Framework_for_Sign_Language_Production_CVPR_2026_paper.html)  
 **代码**: 未提及  

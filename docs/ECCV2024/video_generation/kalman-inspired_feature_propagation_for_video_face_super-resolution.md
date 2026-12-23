@@ -13,8 +13,12 @@ tags:
   - "特征传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kalman-Inspired Feature Propagation for Video Face Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.05205](https://arxiv.org/abs/2408.05205)  
 **代码**: [https://github.com/jnjaby/KEEP](https://github.com/jnjaby/KEEP)  

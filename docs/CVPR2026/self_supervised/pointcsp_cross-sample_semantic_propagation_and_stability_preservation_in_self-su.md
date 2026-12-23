@@ -13,8 +13,12 @@ tags:
   - "语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointCSP: Cross-Sample Semantic Propagation and Stability Preservation in Self-Supervised Point Cloud Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/](https://papernotes.org/CVPR2026/self_supervised/pointcsp_cross-sample_semantic_propagation_and_stability_preservation_in_self-su/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_PointCSP_Cross-Sample_Semantic_Propagation_and_Stability_Preservation_in_Self-Supervised_Point_CVPR_2026_paper.html)  
 **代码**: 待确认  

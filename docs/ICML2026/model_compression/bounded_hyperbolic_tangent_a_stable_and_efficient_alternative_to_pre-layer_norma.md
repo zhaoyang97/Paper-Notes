@@ -13,8 +13,12 @@ tags:
   - "深度缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bounded Hyperbolic Tangent: A Stable and Efficient Alternative to Pre-Layer Normalization in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/](https://papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.09719](https://arxiv.org/abs/2601.09719)  
 **代码**: https://github.com/MLAI-Yonsei/BHyT  

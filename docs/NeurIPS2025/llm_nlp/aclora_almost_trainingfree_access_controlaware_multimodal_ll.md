@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AC-LoRA: (Almost) Training-Free Access Control-Aware Multi-Modal LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/](https://papernotes.org/NeurIPS2025/llm_nlp/aclora_almost_trainingfree_access_controlaware_multimodal_ll/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11557](https://arxiv.org/abs/2505.11557)  
 **代码**: [huawei-csl/AC-LoRA](https://github.com/huawei-csl/AC-LoRA)  

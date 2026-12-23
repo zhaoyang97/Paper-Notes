@@ -8,8 +8,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOFA-Video: Controllable Image Animation via Generative Motion Field Adaptions in Frozen Image-to-Video Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/](https://papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.20222](https://arxiv.org/abs/2405.20222)  
 **领域**: 图像生成

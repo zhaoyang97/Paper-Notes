@@ -13,8 +13,12 @@ tags:
   - "稀疏 LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMRABooth: Subject and Motion Representation Alignment for Customized Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/](https://papernotes.org/CVPR2026/video_generation/smrabooth_subject_and_motion_representation_alignment_for_customized_video_gener/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SMRABooth_Subject_and_Motion_Representation_Alignment_for_Customized_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://smrabooth.github.io)  

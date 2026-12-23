@@ -11,8 +11,12 @@ tags:
   - "隐私评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Last-Layer to Cross-Layer: One-Shot Joint Classifier Reconstruction for Federated Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/](https://papernotes.org/AAAI2027/optimization/from_last-layer_to_cross-layer_one-shot_joint_classifier_reconstruction_for_fede/)  
 **会议**: AAAI 2027（录用仅据作者稿，未经独立核验）  
 **arXiv**: [2610.26953](https://arxiv.org/abs/2610.26953)  
 **领域**: 优化/理论  

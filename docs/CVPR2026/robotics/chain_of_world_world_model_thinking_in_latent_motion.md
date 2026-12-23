@@ -14,8 +14,12 @@ tags:
   - "动作量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain of World: World Model Thinking in Latent Motion (CoWVLA)
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/](https://papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03195](https://arxiv.org/abs/2603.03195)  
 **代码**: [https://fx-hit.github.io/cowvla-io](https://fx-hit.github.io/cowvla-io)  

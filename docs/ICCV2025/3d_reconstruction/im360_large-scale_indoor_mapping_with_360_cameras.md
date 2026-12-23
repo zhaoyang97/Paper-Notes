@@ -13,8 +13,12 @@ tags:
   - "大规模室内场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IM360: Large-scale Indoor Mapping with 360 Cameras
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/](https://papernotes.org/ICCV2025/3d_reconstruction/im360_large-scale_indoor_mapping_with_360_cameras/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.12545](https://arxiv.org/abs/2502.12545)  
 **代码**: [https://jdk9405.github.io/IM360/](https://jdk9405.github.io/IM360/) (有项目页)  

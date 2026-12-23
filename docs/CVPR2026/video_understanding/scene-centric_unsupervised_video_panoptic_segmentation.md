@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scene-Centric Unsupervised Video Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/](https://papernotes.org/CVPR2026/video_understanding/scene-centric_unsupervised_video_panoptic_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.04925](https://arxiv.org/abs/2606.04925)  
 **代码**: https://github.com/visinf/videocups （有，项目页 https://visinf.github.io/videocups/）  

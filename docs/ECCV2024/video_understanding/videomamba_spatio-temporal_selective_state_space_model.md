@@ -13,8 +13,12 @@ tags:
   - "双向扫描"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMamba: Spatio-Temporal Selective State Space Model
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/](https://papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08476](https://arxiv.org/abs/2407.08476)  
 **代码**: [https://github.com/jinyjelly/VideoMamba](https://github.com/jinyjelly/VideoMamba)  

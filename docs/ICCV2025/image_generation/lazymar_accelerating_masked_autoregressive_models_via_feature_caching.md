@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyMAR: Accelerating Masked Autoregressive Models via Feature Caching
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/](https://papernotes.org/ICCV2025/image_generation/lazymar_accelerating_masked_autoregressive_models_via_feature_caching/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12450](https://arxiv.org/abs/2503.12450)  
 **代码**: [https://github.com/feihongyan1/LazyMAR](https://github.com/feihongyan1/LazyMAR)  

@@ -14,8 +14,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature Segregation by Signed Weights in Artificial Vision Systems and Biological Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/](https://papernotes.org/ICLR2026/interpretability/feature_segregation_by_signed_weights_in_artificial_vision_systems_and_biologica/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lnTX3GoeTY](https://openreview.net/forum?id=lnTX3GoeTY)  
 **代码**: 待确认  

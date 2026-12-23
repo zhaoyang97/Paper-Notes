@@ -13,8 +13,12 @@ tags:
   - "生产部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/](https://papernotes.org/ACL2026/graph_learning/compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23585](https://arxiv.org/abs/2604.23585)  
 **代码**: 论文未提供（无）  

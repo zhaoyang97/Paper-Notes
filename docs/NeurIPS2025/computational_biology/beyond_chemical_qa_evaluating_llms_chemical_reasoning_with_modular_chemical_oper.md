@@ -13,8 +13,12 @@ tags:
   - "SMILES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Chemical QA: Evaluating LLM's Chemical Reasoning with Modular Chemical Operations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/](https://papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21318](https://arxiv.org/abs/2505.21318)  
 **代码**: [https://github.com/IDEA-XL/ChemCoTBench/](https://github.com/IDEA-XL/ChemCoTBench/)  

@@ -13,8 +13,12 @@ tags:
   - "ColPali"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune-then-Merge: Towards Efficient Multi-Vector Visual Document Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/](https://papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.19549](https://arxiv.org/abs/2602.19549)  
 **代码**: 无  

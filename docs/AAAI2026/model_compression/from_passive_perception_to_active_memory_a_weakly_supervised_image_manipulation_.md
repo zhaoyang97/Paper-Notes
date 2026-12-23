@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Passive Perception to Active Memory: A Weakly Supervised Image Manipulation Localization Framework Driven by Coarse-Grained Annotations
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/](https://papernotes.org/AAAI2026/model_compression/from_passive_perception_to_active_memory_a_weakly_supervised_image_manipulation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20359](https://arxiv.org/abs/2511.20359)  
 **代码**: [https://github.com/vpsg-research/BoxPromtIML](https://github.com/vpsg-research/BoxPromtIML)  

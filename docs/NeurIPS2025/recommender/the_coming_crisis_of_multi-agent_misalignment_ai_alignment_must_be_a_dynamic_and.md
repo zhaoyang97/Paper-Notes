@@ -13,8 +13,12 @@ tags:
   - "智能体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/](https://papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/)  
 **会议**: NeurIPS 2025 (Position Paper)  
 **arXiv**: [2506.01080](https://arxiv.org/abs/2506.01080)  
 **代码**: 无  

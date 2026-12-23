@@ -13,8 +13,12 @@ tags:
   - "贝叶斯期望损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/flat-lora_low-rank_adaptation_over_a_flat_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flat-LoRA: Low-Rank Adaptation over a Flat Loss Landscape
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/flat-lora_low-rank_adaptation_over_a_flat_loss_landscape/](https://papernotes.org/ICML2025/image_generation/flat-lora_low-rank_adaptation_over_a_flat_loss_landscape/)  
 **会议**: ICML2025  
 **arXiv**: [2409.14396](https://arxiv.org/abs/2409.14396)  
 **代码**: [nblt/Flat-LoRA](https://github.com/nblt/Flat-LoRA)  

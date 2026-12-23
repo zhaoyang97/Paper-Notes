@@ -14,8 +14,12 @@ tags:
   - "复合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Momentum Methods for Non-smooth Non-Convex Finite-Sum Coupled Compositional Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/](https://papernotes.org/NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2506.02504](https://arxiv.org/abs/2506.02504)  
 **作者**: Xingyu Chen, Bokun Wang, Ming Yang, Qihang Lin, Tianbao Yang (Texas A&M, Iowa)

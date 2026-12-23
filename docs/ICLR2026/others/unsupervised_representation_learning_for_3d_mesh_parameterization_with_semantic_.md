@@ -13,8 +13,12 @@ tags:
   - "无监督表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Representation Learning for 3D Mesh Parameterization with Semantic and Visibility Objectives
 
+**网页版**: [https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/](https://papernotes.org/ICLR2026/others/unsupervised_representation_learning_for_3d_mesh_parameterization_with_semantic_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9LYsvna4Sk](https://openreview.net/forum?id=9LYsvna4Sk)  
 **代码**: https://github.com/AHHHZ975/Semantic-Visibility-UV-Param  

@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaCX-MAE: Physiology-Augmented Chest X-Ray Masked Autoencoder
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/](https://papernotes.org/ICML2026/medical_imaging/pacx-mae_physiology-augmented_chest_x-ray_masked_autoencoder/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01537](https://arxiv.org/abs/2606.01537)  
 **代码**: https://github.com/Lyce24/PACX-MAE (有)  

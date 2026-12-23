@@ -13,8 +13,12 @@ tags:
   - "开放式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/](https://papernotes.org/ICLR2026/medical_nlp/counselbench_a_large-scale_expert_evaluation_and_adversarial_benchmarking_of_lar/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8MBYRZHVWT](https://openreview.net/forum?id=8MBYRZHVWT)  
 **代码**: https://github.com/llm-eval-mental-health/CounselBench  

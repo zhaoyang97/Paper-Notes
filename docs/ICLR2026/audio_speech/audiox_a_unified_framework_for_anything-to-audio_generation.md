@@ -13,8 +13,12 @@ tags:
   - "数据构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioX: A Unified Framework for Anything-to-Audio Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/](https://papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qjJWxK3yWo](https://openreview.net/forum?id=qjJWxK3yWo)  
 **代码**: https://zeyuet.github.io/AudioX/  

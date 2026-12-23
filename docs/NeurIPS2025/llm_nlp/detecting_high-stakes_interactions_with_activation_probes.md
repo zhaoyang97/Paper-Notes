@@ -13,8 +13,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting High-Stakes Interactions with Activation Probes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/](https://papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10805](https://arxiv.org/abs/2506.10805)  
 **代码**: [GitHub](https://github.com/arrrlex/models-under-pressure)  

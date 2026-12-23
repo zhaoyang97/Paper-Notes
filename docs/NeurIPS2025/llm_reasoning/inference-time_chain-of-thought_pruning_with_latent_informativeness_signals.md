@@ -13,8 +13,12 @@ tags:
   - "reasoning efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Chain-of-Thought Pruning with Latent Informativeness Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/](https://papernotes.org/NeurIPS2025/llm_reasoning/inference-time_chain-of-thought_pruning_with_latent_informativeness_signals/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00699](https://arxiv.org/abs/2511.00699)  
 **代码**: 未开源  

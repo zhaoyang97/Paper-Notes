@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Search over 9 Million Mathematical Theorems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/](https://papernotes.org/NeurIPS2026/information_retrieval/semantic_search_over_9_million_mathematical_theorems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05216](https://arxiv.org/abs/2602.05216)  
 **OpenReview**: [https://openreview.net/forum?id=GcmwQESSmp](https://openreview.net/forum?id=GcmwQESSmp)  

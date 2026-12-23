@@ -13,8 +13,12 @@ tags:
   - "解析步长"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAST-DIPS: Adjoint-Free Analytic Steps and Hard-Constrained Likelihood Correction for Diffusion-Prior Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/](https://papernotes.org/ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=voMeZVAkKL](https://openreview.net/forum?id=voMeZVAkKL)  
 **代码**: 论文称将公开（Code and data 见原文 §，未给具体仓库链接）  

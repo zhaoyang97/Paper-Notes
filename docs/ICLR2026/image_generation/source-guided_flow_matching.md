@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Source-Guided Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/](https://papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p56ZAQUCUr](https://openreview.net/forum?id=p56ZAQUCUr)  
 **领域**: 扩散模型 / 生成模型 / 流匹配引导  

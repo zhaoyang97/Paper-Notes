@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoAct: Co-Active LLM Preference Learning with Human-AI Synergy
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/](https://papernotes.org/ACL2026/llm_reasoning/coact_co-active_llm_preference_learning_with_human-ai_synergy/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17501](https://arxiv.org/abs/2604.17501)  
 **代码**: https://github.com/rux001/CoAct (有)  

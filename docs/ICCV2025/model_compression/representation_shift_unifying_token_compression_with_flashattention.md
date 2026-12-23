@@ -13,8 +13,12 @@ tags:
   - "模型加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Shift: Unifying Token Compression with FlashAttention
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/](https://papernotes.org/ICCV2025/model_compression/representation_shift_unifying_token_compression_with_flashattention/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00367](https://arxiv.org/abs/2508.00367)  
 **代码**: [https://github.com/mlvlab/Representation-Shift](https://github.com/mlvlab/Representation-Shift)  

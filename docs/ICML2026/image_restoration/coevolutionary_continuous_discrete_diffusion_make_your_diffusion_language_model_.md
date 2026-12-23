@@ -13,8 +13,12 @@ tags:
   - "CFG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/](https://papernotes.org/ICML2026/image_restoration/coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.03206](https://arxiv.org/abs/2510.03206)  
 **代码**: https://github.com/zhouc20/CCDD (有)  

@@ -13,8 +13,12 @@ tags:
   - "Issue 质量过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-rebench V2: Language-Agnostic SWE Task Collection at Scale
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/](https://papernotes.org/ICML2026/code_intelligence/swe-rebench_v2_language-agnostic_swe_task_collection_at_scale/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.23866](https://arxiv.org/abs/2602.23866)  
 **代码**: HuggingFace `nebius/SWE-rebench-V2` 与 `nebius/SWE-rebench-V2-PRs`  

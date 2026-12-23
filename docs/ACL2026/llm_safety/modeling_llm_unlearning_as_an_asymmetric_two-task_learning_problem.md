@@ -13,8 +13,12 @@ tags:
   - "符号对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling LLM Unlearning as an Asymmetric Two-Task Learning Problem
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/](https://papernotes.org/ACL2026/llm_safety/modeling_llm_unlearning_as_an_asymmetric_two-task_learning_problem/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14808](https://arxiv.org/abs/2604.14808)  
 **代码**: https://github.com/sustech-nlp/SAGO  

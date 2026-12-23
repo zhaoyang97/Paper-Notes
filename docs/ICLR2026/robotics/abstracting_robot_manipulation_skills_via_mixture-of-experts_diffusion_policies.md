@@ -13,8 +13,12 @@ tags:
   - "正交基"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/](https://papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VSWjHIveqZ](https://openreview.net/forum?id=VSWjHIveqZ)  
 **代码**: 待确认  

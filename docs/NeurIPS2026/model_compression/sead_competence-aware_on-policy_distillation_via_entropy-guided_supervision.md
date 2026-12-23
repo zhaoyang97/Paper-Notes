@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEAD: Competence-Aware On-Policy Distillation via Entropy-Guided Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/](https://papernotes.org/NeurIPS2026/model_compression/sead_competence-aware_on-policy_distillation_via_entropy-guided_supervision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.28562](https://arxiv.org/abs/2606.28562)  
 **OpenReview**: [https://openreview.net/forum?id=4cZVcqbvw1](https://openreview.net/forum?id=4cZVcqbvw1)  

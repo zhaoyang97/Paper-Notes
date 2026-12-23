@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRAD: Zero-Shot Anomaly Detection with Memory-Driven Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/](https://papernotes.org/ICLR2026/object_detection/mrad_zero-shot_anomaly_detection_with_memory-driven_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TQkFiW3AEX](https://openreview.net/forum?id=TQkFiW3AEX)  
 **代码**: [https://github.com/CROVO1026/MRAD](https://github.com/CROVO1026/MRAD)  

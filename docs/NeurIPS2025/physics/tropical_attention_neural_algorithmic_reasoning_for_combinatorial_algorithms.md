@@ -13,8 +13,12 @@ tags:
   - "神经算法推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tropical Attention: Neural Algorithmic Reasoning for Combinatorial Algorithms
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/](https://papernotes.org/NeurIPS2025/physics/tropical_attention_neural_algorithmic_reasoning_for_combinatorial_algorithms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17190](https://arxiv.org/abs/2505.17190)  
 **代码**: [GitHub](https://github.com/Baran-phys/Tropical-Attention/)  

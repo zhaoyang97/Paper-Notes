@@ -13,8 +13,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Rejection Criterion for Proxy-Based Test-Time Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/](https://papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/)  
 **会议**: ACL2026  
 **arXiv**: [2604.16146](https://arxiv.org/abs/2604.16146)  
 **代码**: https://github.com/ayoubhammal/knapsack-approximation-deferral  

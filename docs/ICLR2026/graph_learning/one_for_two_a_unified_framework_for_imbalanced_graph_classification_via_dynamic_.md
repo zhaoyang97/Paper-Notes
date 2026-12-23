@@ -13,8 +13,12 @@ tags:
   - "信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One for Two: A Unified Framework for Imbalanced Graph Classification via Dynamic Balanced Prototype
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/](https://papernotes.org/ICLR2026/graph_learning/one_for_two_a_unified_framework_for_imbalanced_graph_classification_via_dynamic_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MraQM41SNS](https://openreview.net/forum?id=MraQM41SNS)  
 **代码**: https://github.com (有，原文给出 GitHub 链接)  

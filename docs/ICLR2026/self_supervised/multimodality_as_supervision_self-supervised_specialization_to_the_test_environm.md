@@ -12,8 +12,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodality as Supervision: Self-Supervised Specialization to the Test Environment via Multimodality
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/](https://papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4dMlAKBwrA](https://openreview.net/forum?id=4dMlAKBwrA)  
 **代码**: [https://tst-vision.epfl.ch](https://tst-vision.epfl.ch)  

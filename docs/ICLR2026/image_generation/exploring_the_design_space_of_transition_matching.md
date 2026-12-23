@@ -13,8 +13,12 @@ tags:
   - "随机采样器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Design Space of Transition Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/](https://papernotes.org/ICLR2026/image_generation/exploring_the_design_space_of_transition_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jR8HV4uTcf](https://openreview.net/forum?id=jR8HV4uTcf)  
 **代码**: 待确认  

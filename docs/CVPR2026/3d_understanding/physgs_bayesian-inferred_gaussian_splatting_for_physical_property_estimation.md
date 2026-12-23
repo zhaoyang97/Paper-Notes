@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGS: Bayesian-Inferred Gaussian Splatting for Physical Property Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/](https://papernotes.org/CVPR2026/3d_understanding/physgs_bayesian-inferred_gaussian_splatting_for_physical_property_estimation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18570](https://arxiv.org/abs/2511.18570)  
 **代码**: [项目主页](https://samchopra2003.github.io/physgs)  

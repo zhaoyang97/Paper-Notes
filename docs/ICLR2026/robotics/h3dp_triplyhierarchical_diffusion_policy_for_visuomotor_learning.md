@@ -14,8 +14,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H$^3$DP: Triply-Hierarchical Diffusion Policy for Visuomotor Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/](https://papernotes.org/ICLR2026/robotics/h3dp_triplyhierarchical_diffusion_policy_for_visuomotor_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q1CP0iAmOb](https://openreview.net/forum?id=Q1CP0iAmOb)  
 **代码**: [https://h3-dp.github.io/](https://h3-dp.github.io/)  

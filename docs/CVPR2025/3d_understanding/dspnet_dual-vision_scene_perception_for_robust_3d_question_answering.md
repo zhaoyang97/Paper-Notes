@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSPNet: Dual-vision Scene Perception for Robust 3D Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/](https://papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03190](https://arxiv.org/abs/2503.03190)  
 **代码**: [https://github.com/LZ-CH/DSPNet](https://github.com/LZ-CH/DSPNet)  

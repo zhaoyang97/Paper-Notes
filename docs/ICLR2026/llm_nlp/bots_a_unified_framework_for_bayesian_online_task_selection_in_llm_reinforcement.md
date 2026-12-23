@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOTS: A Unified Framework for Bayesian Online Task Selection in LLM Reinforcement Finetuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/](https://papernotes.org/ICLR2026/llm_nlp/bots_a_unified_framework_for_bayesian_online_task_selection_in_llm_reinforcement/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.26374](https://arxiv.org/abs/2510.26374)  
 **代码**: [GitHub](https://github.com/modelscope/Trinity-RFT/tree/main/examples/bots)  

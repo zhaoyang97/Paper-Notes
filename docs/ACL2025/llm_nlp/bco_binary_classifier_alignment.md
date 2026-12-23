@@ -13,8 +13,12 @@ tags:
   - "reward shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binary Classifier Optimization for Large Language Model Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/](https://papernotes.org/ACL2025/llm_nlp/bco_binary_classifier_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.04656](https://arxiv.org/abs/2404.04656)  
 **代码**: 无  

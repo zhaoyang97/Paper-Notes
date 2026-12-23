@@ -12,8 +12,12 @@ tags:
   - "word对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MockConf: A Student Interpretation Dataset: Analysis, Word- and Span-level Alignment and Baselines
 
+**网页版**: [https://papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/](https://papernotes.org/ACL2025/others/mockconf_a_student_interpretation_dataset_analysis_word-_and_span-level_alignmen/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04848](https://arxiv.org/abs/2506.04848)  
 **代码**: [有 (GitHub)](https://github.com/J4VORSKY/MockConf) + [InterAlign 标注工具](https://github.com/J4VORSKY/InterAlign)  

@@ -14,8 +14,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NI Sampling: Accelerating Discrete Diffusion Sampling by Token Order Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/](https://papernotes.org/ICLR2026/llm_efficiency/ni_sampling_accelerating_discrete_diffusion_sampling_by_token_order_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrD1U0Izt5](https://openreview.net/forum?id=rrD1U0Izt5)  
 **代码**: [https://github.com/imagination-research/NI-Sampling](https://github.com/imagination-research/NI-Sampling)  

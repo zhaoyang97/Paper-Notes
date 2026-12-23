@@ -13,8 +13,12 @@ tags:
   - "生成-比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrienPose: Orientation-Guided Novel View Synthesis for Single-Image Unseen Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/](https://papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OrienPose_Orientation-Guided_Novel_View_Synthesis_for_Single-Image_Unseen_Object_Pose_CVPR_2026_paper.html)  
 **代码**: https://github.com/pubyLu/OrienPose  

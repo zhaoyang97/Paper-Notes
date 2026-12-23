@@ -13,8 +13,12 @@ tags:
   - "异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoFlow: Flow-based Generative Models for Interventional and Counterfactual Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/](https://papernotes.org/ICLR2026/image_generation/doflow_flow-based_generative_models_for_interventional_and_counterfactual_foreca/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.02137](https://arxiv.org/abs/2511.02137)  
 **代码**: [有](https://github.com/StatFusion/DoFlow_Causal_Time_Series)  

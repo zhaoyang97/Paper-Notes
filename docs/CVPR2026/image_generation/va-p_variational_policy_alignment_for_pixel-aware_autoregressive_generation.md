@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-π: Variational Policy Alignment for Pixel-Aware Autoregressive Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/](https://papernotes.org/CVPR2026/image_generation/va-p_variational_policy_alignment_for_pixel-aware_autoregressive_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_VA-p_Variational_Policy_Alignment_for_Pixel-Aware_Autoregressive_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/LilShake/VA-Pi  

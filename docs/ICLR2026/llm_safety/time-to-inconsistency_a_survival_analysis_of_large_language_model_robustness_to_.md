@@ -13,8 +13,12 @@ tags:
   - "风险监控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-To-Inconsistency: A Survival Analysis of Large Language Model Robustness to Adversarial Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/](https://papernotes.org/ICLR2026/llm_safety/time-to-inconsistency_a_survival_analysis_of_large_language_model_robustness_to_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88C7vSdn0t](https://openreview.net/forum?id=88C7vSdn0t)  
 **领域**: AI安全 / LLM鲁棒性  

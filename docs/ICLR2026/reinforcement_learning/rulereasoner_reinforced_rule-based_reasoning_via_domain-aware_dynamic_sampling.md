@@ -7,8 +7,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RuleReasoner: Reinforced Rule-based Reasoning via Domain-aware Dynamic Sampling
 
+- **网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/](https://papernotes.org/ICLR2026/reinforcement_learning/rulereasoner_reinforced_rule-based_reasoning_via_domain-aware_dynamic_sampling/)
 - **会议**: ICLR2026
 - **arXiv**: [2506.08672](https://arxiv.org/abs/2506.08672)
 - **代码**: 待公开

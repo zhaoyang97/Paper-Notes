@@ -13,8 +13,12 @@ tags:
   - "后处理干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Logit Adjustment for Debiasing Multimodal Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/](https://papernotes.org/ICLR2026/llm_safety/adaptive_logit_adjustment_for_debiasing_multimodal_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=u02Tgg4UYg](https://openreview.net/forum?id=u02Tgg4UYg)  
 **代码**: 有（论文称已开源在 GitHub，链接待确认）  

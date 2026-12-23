@@ -13,8 +13,12 @@ tags:
   - "经验学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NADER: Neural Architecture Design via Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/](https://papernotes.org/CVPR2025/llm_agent/nader_neural_architecture_design_via_multi-agent_collaboration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19206](https://arxiv.org/abs/2412.19206)  
 **代码**: 待确认  

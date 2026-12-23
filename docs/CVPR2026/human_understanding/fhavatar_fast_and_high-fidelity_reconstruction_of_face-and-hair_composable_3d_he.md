@@ -13,8 +13,12 @@ tags:
   - "前馈重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FHAvatar: Fast and High-Fidelity Reconstruction of Face-and-Hair Composable 3D Head Avatar from Few Casual Captures
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/](https://papernotes.org/CVPR2026/human_understanding/fhavatar_fast_and_high-fidelity_reconstruction_of_face-and-hair_composable_3d_he/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_FHAvatar_Fast_and_High-Fidelity_Reconstruction_of_Face-and-Hair_Composable_3D_Head_CVPR_2026_paper.html)  
 **代码**: 待确认  

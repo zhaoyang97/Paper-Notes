@@ -8,8 +8,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unintended Harms of Value-Aligned LLMs: Psychological and Empirical Insights
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/](https://papernotes.org/ACL2025/llm_nlp/unintended_harms_of_value-aligned_llms_psychological_and_empirical_insights/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06404](https://arxiv.org/abs/2506.06404)  
 **作者**: Sooyung Choi, Jaehyeok Lee, Xiaoyuan Yi, Jing Yao, Xing Xie, JinYeong Bak (成均馆大学 & 微软亚洲研究院)  

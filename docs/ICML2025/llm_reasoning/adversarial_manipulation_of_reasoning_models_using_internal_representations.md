@@ -14,8 +14,12 @@ tags:
   - "DeepSeek-R1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Manipulation of Reasoning Models using Internal Representations
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/](https://papernotes.org/ICML2025/llm_reasoning/adversarial_manipulation_of_reasoning_models_using_internal_representations/)  
 **会议**: ICML 2025 (R2FM Workshop)  
 **arXiv**: [2507.03167](https://arxiv.org/abs/2507.03167)  
 **代码**: [GitHub](https://github.com/ky295/reasoning-manipulation)  

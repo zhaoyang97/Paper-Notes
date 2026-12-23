@@ -13,8 +13,12 @@ tags:
   - "免标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroVO: Visual Odometry with Minimal Assumptions
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/](https://papernotes.org/CVPR2025/autonomous_driving/zerovo_visual_odometry_with_minimal_assumptions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.08005](https://arxiv.org/abs/2506.08005)  
 **代码**: [https://zvocvpr.github.io/](https://zvocvpr.github.io/)  

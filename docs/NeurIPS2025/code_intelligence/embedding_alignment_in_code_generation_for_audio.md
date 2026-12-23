@@ -13,8 +13,12 @@ tags:
   - "live-coding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding Alignment in Code Generation for Audio
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/](https://papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.05473](https://arxiv.org/abs/2508.05473)  
 **代码**: 无  

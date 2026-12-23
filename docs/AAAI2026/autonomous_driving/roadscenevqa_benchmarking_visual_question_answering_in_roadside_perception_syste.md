@@ -13,8 +13,12 @@ tags:
   - "视觉-语言融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadSceneVQA: Benchmarking Visual Question Answering in Roadside Perception Systems for Intelligent Transportation System
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/](https://papernotes.org/AAAI2026/autonomous_driving/roadscenevqa_benchmarking_visual_question_answering_in_roadside_perception_syste/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18286](https://arxiv.org/abs/2511.18286)  
 **代码**: [github.com/GuanRunwei/RS-VQA](https://github.com/GuanRunwei/RS-VQA)  

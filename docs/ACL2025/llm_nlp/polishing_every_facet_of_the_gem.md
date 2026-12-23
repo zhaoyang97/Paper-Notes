@@ -14,8 +14,12 @@ tags:
   - "LLM evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KoGEM: Polishing Every Facet of the GEM: Testing Linguistic Competence of LLMs and Humans in Korean
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/](https://papernotes.org/ACL2025/llm_nlp/polishing_every_facet_of_the_gem/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01237](https://arxiv.org/abs/2506.01237)  
 **代码**: [https://github.com/SungHo3268/KoGEM](https://github.com/SungHo3268/KoGEM)  

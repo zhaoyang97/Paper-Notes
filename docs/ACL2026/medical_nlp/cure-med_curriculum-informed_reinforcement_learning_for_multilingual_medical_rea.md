@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/](https://papernotes.org/ACL2026/medical_nlp/cure-med_curriculum-informed_reinforcement_learning_for_multilingual_medical_rea/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2601.13262](https://arxiv.org/abs/2601.13262)  
 **代码**: cure_med（论文链接，仓库地址未在缓存中明示）  

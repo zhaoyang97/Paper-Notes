@@ -13,8 +13,12 @@ tags:
   - "连续场重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASER: Learning Active Sensing for Continuum Field Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/](https://papernotes.org/ICML2026/reinforcement_learning/laser_learning_active_sensing_for_continuum_field_reconstruction/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2604.19355](https://arxiv.org/abs/2604.19355)  
 **代码**: 待确认  

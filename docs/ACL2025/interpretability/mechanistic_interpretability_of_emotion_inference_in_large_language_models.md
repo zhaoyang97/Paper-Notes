@@ -13,8 +13,12 @@ tags:
   - "生成引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of Emotion Inference in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/](https://papernotes.org/ACL2025/interpretability/mechanistic_interpretability_of_emotion_inference_in_large_language_models/)  
 **会议**: ACL2025  
 **arXiv**: [2502.05489](https://arxiv.org/abs/2502.05489)  
 **代码**: GitHub（论文中提到）  

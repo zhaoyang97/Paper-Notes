@@ -13,8 +13,12 @@ tags:
   - "逐模块调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better Vision-Language-Action Generalization
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/](https://papernotes.org/CVPR2026/robotics/maps_preserving_vision-language_representations_via_module-wise_proximity_schedu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_MAPS_Preserving_Vision-Language_Representations_via_Module-Wise_Proximity_Scheduling_for_Better_CVPR_2026_paper.html)  
 **代码**: https://mapsvla.github.io （项目页）  

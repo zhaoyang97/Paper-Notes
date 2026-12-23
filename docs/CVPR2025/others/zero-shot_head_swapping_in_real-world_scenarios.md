@@ -12,8 +12,12 @@ tags:
   - "发型注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Head Swapping in Real-World Scenarios
 
+**网页版**: [https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/](https://papernotes.org/CVPR2025/others/zero-shot_head_swapping_in_real-world_scenarios/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00861](https://arxiv.org/abs/2503.00861)  
 **代码**: 无  

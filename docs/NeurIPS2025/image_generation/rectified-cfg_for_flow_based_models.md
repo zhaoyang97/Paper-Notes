@@ -13,8 +13,12 @@ tags:
   - "流模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectified-CFG++ for Flow Based Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/](https://papernotes.org/NeurIPS2025/image_generation/rectified-cfg_for_flow_based_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07631](https://arxiv.org/abs/2510.07631)  
 **作者**: Shreshth Saini, Shashank Gupta, Alan C. Bovik (UT Austin)  

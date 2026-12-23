@@ -14,8 +14,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Subspace Multi-Modal Modeling for Diffusion Models: Estimation, Convergence and Mixture of Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/](https://papernotes.org/ICLR2026/image_generation/multi-subspace_multi-modal_modeling_for_diffusion_models_estimation_convergence_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MPWIM6rxxU](https://openreview.net/forum?id=MPWIM6rxxU)  
 **代码**: 待确认  

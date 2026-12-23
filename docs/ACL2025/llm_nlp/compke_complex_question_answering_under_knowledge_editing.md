@@ -12,8 +12,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompKe: Complex Question Answering under Knowledge Editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/compke_complex_question_answering_under_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00829](https://arxiv.org/abs/2506.00829)  
 **代码**: [GitHub](https://github.com/kzjkzj666/CompKE)  

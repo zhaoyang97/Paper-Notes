@@ -13,8 +13,12 @@ tags:
   - "共享潜空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGenHOI: Unifying Reconstruction and Generation for 3D Human-Object Interaction Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/](https://papernotes.org/CVPR2026/human_understanding/regenhoi_unifying_reconstruction_and_generation_for_3d_human-object_interaction_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ReGenHOI_Unifying_Reconstruction_and_Generation_for_3D_Human-Object_Interaction_Understanding_CVPR_2026_paper.html)  
 **代码**: https://github.com/xumiao66/ReGenHOI  

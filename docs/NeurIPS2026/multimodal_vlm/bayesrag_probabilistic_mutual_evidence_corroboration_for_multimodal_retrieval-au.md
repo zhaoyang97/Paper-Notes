@@ -13,8 +13,12 @@ tags:
   - "文档理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BayesRAG: Probabilistic Mutual Evidence Corroboration for Multimodal Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/](https://papernotes.org/NeurIPS2026/multimodal_vlm/bayesrag_probabilistic_mutual_evidence_corroboration_for_multimodal_retrieval-au/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.07329](https://arxiv.org/abs/2601.07329)  
 **代码**: [https://github.com/TioeAre/BayesRAG](https://github.com/TioeAre/BayesRAG)  

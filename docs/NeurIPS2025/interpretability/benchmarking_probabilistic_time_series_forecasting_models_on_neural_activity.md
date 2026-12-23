@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Probabilistic Time Series Forecasting Models on Neural Activity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/](https://papernotes.org/NeurIPS2025/interpretability/benchmarking_probabilistic_time_series_forecasting_models_on_neural_activity/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18037](https://arxiv.org/abs/2510.18037)  
 **代码**: 待确认  

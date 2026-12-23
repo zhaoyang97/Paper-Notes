@@ -13,8 +13,12 @@ tags:
   - "对话性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Misinformation Speaks and Converses: Rethinking Fact-Checking in Audio Platforms
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/](https://papernotes.org/ACL2026/audio_speech/when_misinformation_speaks_and_converses_rethinking_fact-checking_in_audio_platf/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16767](https://arxiv.org/abs/2604.16767)  
 **代码**: 无  

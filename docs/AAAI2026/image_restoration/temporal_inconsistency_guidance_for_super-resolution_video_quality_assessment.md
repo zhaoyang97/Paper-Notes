@@ -13,8 +13,12 @@ tags:
   - "视觉工作记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Inconsistency Guidance for Super-resolution Video Quality Assessment
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/](https://papernotes.org/AAAI2026/image_restoration/temporal_inconsistency_guidance_for_super-resolution_video_quality_assessment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2412.18933](https://arxiv.org/abs/2412.18933)  
 **代码**: [Lighting-YXLI/TIG-SVQA-main](https://github.com/Lighting-YXLI/TIG-SVQA-main)  

@@ -13,8 +13,12 @@ tags:
   - "传感器校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing After Overwriting: An Exponential POMDP OPE Lower Bound under History-Dependent Logging
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/](https://papernotes.org/ICLR2027/reinforcement_learning/revealing_after_overwriting_an_exponential_pomdp_ope_lower_bound_under_history-d/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05063](https://arxiv.org/abs/2610.05063)  
 **OpenReview**: [https://openreview.net/forum?id=fHnt37QnF2](https://openreview.net/forum?id=fHnt37QnF2)  

@@ -13,8 +13,12 @@ tags:
   - "时间引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoForcing: A Unified Framework for Real-Time Audio-Driven Character Control with Diffusion Forcing
 
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/](https://papernotes.org/ICML2026/human_understanding/discoforcing_a_unified_framework_for_real-time_audio-driven_character_control_wi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28491](https://arxiv.org/abs/2605.28491)  
 **代码**: https://discoforcing.github.io/ (有)  

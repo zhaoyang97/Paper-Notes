@@ -13,8 +13,12 @@ tags:
   - "expert parallelism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capacity-Aware Inference: Mitigating the Straggler Effect in Mixture of Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/](https://papernotes.org/ICLR2026/multimodal_vlm/capacity-aware_inference_mitigating_the_straggler_effect_in_mixture_of_experts/)  
 **会议**: ICLR2026  
 **arXiv**: [2503.05066](https://arxiv.org/abs/2503.05066)  
 **代码**: [https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE](https://github.com/CASE-Lab-UMD/Capacity-Aware-MoE)  

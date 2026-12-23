@@ -14,8 +14,12 @@ tags:
   - "生物标志物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Causal Discovery in Alzheimer's Disease through Latent Pseudotime Modelling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/](https://papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.04619](https://arxiv.org/abs/2511.04619)  
 **代码**: 待确认  

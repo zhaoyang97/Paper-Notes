@@ -12,8 +12,12 @@ tags:
   - "强化学习推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Language Models to Forecast Research Success Through Comparative Idea Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/](https://papernotes.org/ACL2026/llm_evaluation/teaching_language_models_to_forecast_research_success_through_comparative_idea_e/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.21491](https://arxiv.org/abs/2605.21491)  
 **代码**: 待发布  

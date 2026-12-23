@@ -13,8 +13,12 @@ tags:
   - "LLM代码理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Path Not Taken: Duality in Reasoning about Program Execution
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/](https://papernotes.org/ACL2026/code_intelligence/the_path_not_taken_duality_in_reasoning_about_program_execution/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20917](https://arxiv.org/abs/2604.20917)  
 **代码**: [github.com/sail-ucf/dexbench](https://github.com/sail-ucf/dexbench)  

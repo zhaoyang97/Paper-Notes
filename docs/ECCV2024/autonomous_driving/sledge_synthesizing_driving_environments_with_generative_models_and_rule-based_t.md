@@ -13,8 +13,12 @@ tags:
   - "运动规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLEDGE: Synthesizing Driving Environments with Generative Models and Rule-Based Traffic
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.17933](https://arxiv.org/abs/2403.17933)  
 **代码**: [GitHub](https://github.com/autonomousvision/sledge)  

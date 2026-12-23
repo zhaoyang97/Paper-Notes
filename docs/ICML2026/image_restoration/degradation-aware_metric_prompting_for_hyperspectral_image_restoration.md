@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Aware Metric Prompting for Hyperspectral Image Restoration
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/](https://papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.20251](https://arxiv.org/abs/2512.20251)  
 **代码**: https://github.com/MiliLab/DAMP (有)  

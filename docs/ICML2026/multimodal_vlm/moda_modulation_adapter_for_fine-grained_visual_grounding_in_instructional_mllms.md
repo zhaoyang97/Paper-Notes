@@ -13,8 +13,12 @@ tags:
   - "适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDA: Modulation Adapter for Fine-Grained Visual Grounding in Instructional MLLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/](https://papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/)  
 **会议**: ICML2026  
 **arXiv**: [2506.01850](https://arxiv.org/abs/2506.01850)  
 **代码**: https://github.com/waybarrios/MoDA  

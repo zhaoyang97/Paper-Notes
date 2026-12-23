@@ -13,8 +13,12 @@ tags:
   - "长文档推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disco-RAG: Discourse-Aware Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/](https://papernotes.org/ACL2026/information_retrieval/disco-rag_discourse-aware_retrieval-augmented_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.04377](https://arxiv.org/abs/2601.04377)  
 **代码**: https://dongqi.me/projects/Disco-RAG (有)  

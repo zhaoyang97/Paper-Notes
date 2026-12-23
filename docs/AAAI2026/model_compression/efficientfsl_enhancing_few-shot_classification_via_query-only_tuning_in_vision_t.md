@@ -13,8 +13,12 @@ tags:
   - "原型网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientFSL: Enhancing Few-Shot Classification via Query-Only Tuning in Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/](https://papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08499](https://arxiv.org/abs/2601.08499)  
 **代码**: 无  

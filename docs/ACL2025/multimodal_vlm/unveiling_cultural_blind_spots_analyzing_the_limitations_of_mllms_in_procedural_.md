@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Cultural Blind Spots: Analyzing the Limitations of mLLMs in Procedural Text Comprehension
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/](https://papernotes.org/ACL2025/multimodal_vlm/unveiling_cultural_blind_spots_analyzing_the_limitations_of_mllms_in_procedural_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14315](https://arxiv.org/abs/2502.14315)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/AmirHossein2002/CAPTex)  

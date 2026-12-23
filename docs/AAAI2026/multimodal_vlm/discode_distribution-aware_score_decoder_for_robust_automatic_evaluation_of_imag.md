@@ -13,8 +13,12 @@ tags:
   - "分布先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCode: Distribution-Aware Score Decoder for Robust Automatic Evaluation of Image Captioning
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/](https://papernotes.org/AAAI2026/multimodal_vlm/discode_distribution-aware_score_decoder_for_robust_automatic_evaluation_of_imag/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14420](https://arxiv.org/abs/2512.14420)  
 **代码**: 未公开  

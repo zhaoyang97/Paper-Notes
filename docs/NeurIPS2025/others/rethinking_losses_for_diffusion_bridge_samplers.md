@@ -12,8 +12,12 @@ tags:
   - "可学习扩散系数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Losses for Diffusion Bridge Samplers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/](https://papernotes.org/NeurIPS2025/others/rethinking_losses_for_diffusion_bridge_samplers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10982](https://arxiv.org/abs/2506.10982)  
 **代码**: [GitHub](https://github.com/sanokows/RethinkingLossesForDiffusionBridgeSamplers)  

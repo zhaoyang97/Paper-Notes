@@ -13,8 +13,12 @@ tags:
   - "数据净化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What's In My Human Feedback? Learning Interpretable Descriptions of Preference Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/](https://papernotes.org/ICLR2026/llm_alignment/whats_in_my_human_feedback_learning_interpretable_descriptions_of_preference_dat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sC6A1bFDUt](https://openreview.net/forum?id=sC6A1bFDUt)  
 **代码**: https://github.com/rmovva/wimhf (有)  

@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding 3D Perception via BrainSSD: Synergistic Fusion of EEG Representations from Static and Dynamic Visual Streams
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/](https://papernotes.org/CVPR2026/medical_imaging/decoding_3d_perception_via_brainssd_synergistic_fusion_of_eeg_representations_fr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yao_Decoding_3D_Perception_via_BrainSSD_Synergistic_Fusion_of_EEG_Representations_CVPR_2026_paper.html)  
 **代码**: https://github.com/vziacq/BrainSSD  

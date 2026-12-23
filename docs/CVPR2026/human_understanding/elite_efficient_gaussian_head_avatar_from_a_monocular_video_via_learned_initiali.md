@@ -13,8 +13,12 @@ tags:
   - "单步扩散增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELITE: Efficient Gaussian Head Avatar from a Monocular Video via Learned Initialization and Test-time Generative Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/](https://papernotes.org/CVPR2026/human_understanding/elite_efficient_gaussian_head_avatar_from_a_monocular_video_via_learned_initiali/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Youwang_ELITE_Efficient_Gaussian_Head_Avatar_from_a_Monocular_Video_via_CVPR_2026_paper.html)  
 **代码**: [项目页](https://kim-youwang.github.io/elite)  

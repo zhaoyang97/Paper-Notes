@@ -12,8 +12,12 @@ tags:
   - "排列不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Return of Frustratingly Easy Unsupervised Video Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/](https://papernotes.org/ICML2026/video_understanding/return_of_frustratingly_easy_unsupervised_video_domain_adaptation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19510](https://arxiv.org/abs/2605.19510)  
 **代码**: 待确认  

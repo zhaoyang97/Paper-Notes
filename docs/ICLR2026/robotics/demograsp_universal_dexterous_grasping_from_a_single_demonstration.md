@@ -13,8 +13,12 @@ tags:
   - "流匹配策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemoGrasp: Universal Dexterous Grasping from a Single Demonstration
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/](https://papernotes.org/ICLR2026/robotics/demograsp_universal_dexterous_grasping_from_a_single_demonstration/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Bf4FeuW0Mr](https://openreview.net/forum?id=Bf4FeuW0Mr)  
 **代码**: 项目页 https://research.beingbeyond.com/demograsp  

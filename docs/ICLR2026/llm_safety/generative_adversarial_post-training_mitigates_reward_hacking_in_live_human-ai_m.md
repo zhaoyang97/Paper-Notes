@@ -14,8 +14,12 @@ tags:
   - "多样性坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Adversarial Post-Training Mitigates Reward Hacking in Live Human-AI Music Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/](https://papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FXm5U16vxD](https://openreview.net/forum?id=FXm5U16vxD)  
 **代码**: [https://github.com/lukewys/realchords-pytorch](https://github.com/lukewys/realchords-pytorch)  

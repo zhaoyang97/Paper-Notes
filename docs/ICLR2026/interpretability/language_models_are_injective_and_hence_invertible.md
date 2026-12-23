@@ -14,8 +14,12 @@ tags:
   - "隐藏状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models are Injective and Hence Invertible
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/](https://papernotes.org/ICLR2026/interpretability/language_models_are_injective_and_hence_invertible/)  
 **会议**: ICLR 2026  
 **arXiv**: 待确认（OpenReview: [0kHbD6ad07](https://openreview.net/forum?id=0kHbD6ad07)）  
 **代码**: [github.com/giorgosnikolaou/SIPIT](https://github.com/giorgosnikolaou/SIPIT)  

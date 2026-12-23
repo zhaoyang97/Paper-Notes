@@ -14,8 +14,12 @@ tags:
   - "概念误区纠正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/](https://papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1096/)  
 **领域**: 多模态VLM  

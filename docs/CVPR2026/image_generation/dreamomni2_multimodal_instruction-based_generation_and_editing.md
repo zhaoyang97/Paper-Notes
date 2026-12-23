@@ -13,8 +13,12 @@ tags:
   - "统一生成编辑模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOmni2: Multimodal Instruction-based Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/](https://papernotes.org/CVPR2026/image_generation/dreamomni2_multimodal_instruction-based_generation_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DreamOmni2_Multimodal_Instruction-based_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: https://github.com/dvlab-research/DreamOmni2 (有)  

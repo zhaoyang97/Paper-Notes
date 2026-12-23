@@ -13,8 +13,12 @@ tags:
   - "Data Quality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/](https://papernotes.org/ACL2025/code_intelligence/tree_of_evolution_code_gen/)  
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 无  
 **领域**: 代码生成 / 数据合成 / 指令微调  

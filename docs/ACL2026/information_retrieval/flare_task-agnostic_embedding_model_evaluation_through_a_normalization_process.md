@@ -13,8 +13,12 @@ tags:
   - "高维密度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Task-Agnostic Embedding Model Evaluation via Normalizing Flows
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/](https://papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17344](https://arxiv.org/abs/2604.17344)  
 **代码**: 无  

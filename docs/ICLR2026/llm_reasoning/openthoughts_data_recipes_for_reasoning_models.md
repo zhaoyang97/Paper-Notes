@@ -13,8 +13,12 @@ tags:
   - "教师模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenThoughts: Data Recipes for Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/](https://papernotes.org/ICLR2026/llm_reasoning/openthoughts_data_recipes_for_reasoning_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7xjoTuaNmN](https://openreview.net/forum?id=7xjoTuaNmN)  
 **代码**: https://openthoughts.ai (数据与模型开源)  

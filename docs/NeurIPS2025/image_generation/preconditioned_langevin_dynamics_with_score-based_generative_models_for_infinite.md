@@ -13,8 +13,12 @@ tags:
   - "最优预条件器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preconditioned Langevin Dynamics with Score-Based Generative Models for Infinite-Dimensional Linear Bayesian Inverse Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/](https://papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18276](https://arxiv.org/abs/2505.18276)  
 **代码**: 暂无  

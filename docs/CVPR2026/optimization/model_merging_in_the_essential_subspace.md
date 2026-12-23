@@ -13,8 +13,12 @@ tags:
   - "低秩分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Merging in the Essential Subspace
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/](https://papernotes.org/CVPR2026/optimization/model_merging_in_the_essential_subspace/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20208](https://arxiv.org/abs/2602.20208)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Weibull 分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Reward Hacking in RLHF via Bayesian Non-negative Reward Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/](https://papernotes.org/ICML2026/llm_alignment/mitigating_reward_hacking_in_rlhf_via_bayesian_non-negative_reward_modeling/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2602.10623](https://arxiv.org/abs/2602.10623)  
 **代码**: https://github.com/GuoweiRong/Bayesian-Non-negative-Reward-Model (有)  

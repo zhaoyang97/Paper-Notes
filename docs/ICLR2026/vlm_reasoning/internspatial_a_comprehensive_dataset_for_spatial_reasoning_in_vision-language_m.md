@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/](https://papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L6bEitSMeu](https://openreview.net/forum?id=L6bEitSMeu)  
 **论文**: OpenReview  

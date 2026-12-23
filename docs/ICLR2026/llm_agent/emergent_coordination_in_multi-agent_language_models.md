@@ -13,8 +13,12 @@ tags:
   - "集体智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Coordination in Multi-Agent Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/](https://papernotes.org/ICLR2026/llm_agent/emergent_coordination_in_multi-agent_language_models/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/riedlc/AI-GBS  
 **领域**: LLM Agent  

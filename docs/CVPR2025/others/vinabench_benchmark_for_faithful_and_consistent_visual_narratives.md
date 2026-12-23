@@ -12,8 +12,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VinaBench: Benchmark for Faithful and Consistent Visual Narratives
 
+**网页版**: [https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/](https://papernotes.org/CVPR2025/others/vinabench_benchmark_for_faithful_and_consistent_visual_narratives/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20871](https://arxiv.org/abs/2503.20871)  
 **代码**: [https://silin159.github.io/Vina-Bench](https://silin159.github.io/Vina-Bench)  

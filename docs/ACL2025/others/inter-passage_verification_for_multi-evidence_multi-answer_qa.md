@@ -12,8 +12,12 @@ tags:
   - "事实核查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inter-Passage Verification for Multi-evidence Multi-answer QA
 
+**网页版**: [https://papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/](https://papernotes.org/ACL2025/others/inter-passage_verification_for_multi-evidence_multi-answer_qa/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2506.00425](https://arxiv.org/abs/2506.00425)  
 **代码**: 无  

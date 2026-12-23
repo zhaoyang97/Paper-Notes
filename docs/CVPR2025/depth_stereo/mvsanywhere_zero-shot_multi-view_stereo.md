@@ -14,8 +14,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVSAnywhere: Zero-Shot Multi-View Stereo
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/](https://papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22430](https://arxiv.org/abs/2503.22430)  
 **代码**: [https://github.com/nianticlabs/mvsanywhere](https://github.com/nianticlabs/mvsanywhere)  

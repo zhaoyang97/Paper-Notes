@@ -13,8 +13,12 @@ tags:
   - "分布式奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverging Preferences: When do Annotators Disagree and do Models Know?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/](https://papernotes.org/ICML2025/llm_alignment/diverging_preferences_when_do_annotators_disagree_and_do_models_know/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.14632](https://arxiv.org/abs/2410.14632)  
 **代码**: 无  

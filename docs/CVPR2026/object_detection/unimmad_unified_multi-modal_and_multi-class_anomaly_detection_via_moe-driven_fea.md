@@ -14,8 +14,12 @@ tags:
   - "多类别异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMMAD: Unified Multi-Modal and Multi-Class Anomaly Detection via MoE-Driven Feature Decompression
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/](https://papernotes.org/CVPR2026/object_detection/unimmad_unified_multi-modal_and_multi-class_anomaly_detection_via_moe-driven_fea/)  
 **会议**: CVPR2026  
 **arXiv**: [2509.25934](https://arxiv.org/abs/2509.25934)  
 **代码**: [yuanzhao-CVLAB/UniMMAD](https://github.com/yuanzhao-CVLAB/UniMMAD)  

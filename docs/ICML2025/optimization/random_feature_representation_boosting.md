@@ -13,8 +13,12 @@ tags:
   - "convex optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/random_feature_representation_boosting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Feature Representation Boosting
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/random_feature_representation_boosting/](https://papernotes.org/ICML2025/optimization/random_feature_representation_boosting/)  
 **会议**: ICML2025  
 **arXiv**: [2501.18283](https://arxiv.org/abs/2501.18283)  
 **作者**: Nikita Zozoulenko, Thomas Cass, Lukas Gonon

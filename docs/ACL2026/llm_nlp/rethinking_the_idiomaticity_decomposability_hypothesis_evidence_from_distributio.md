@@ -13,8 +13,12 @@ tags:
   - "OLMo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Idiomaticity Decomposability Hypothesis: Evidence from Distributional Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/](https://papernotes.org/ACL2026/llm_nlp/rethinking_the_idiomaticity_decomposability_hypothesis_evidence_from_distributio/)  
 **会议**: ACL2026  
 **arXiv**: [2606.03817](https://arxiv.org/abs/2606.03817)  
 **代码**: https://github.com/mi-m1/idiom_decomp  

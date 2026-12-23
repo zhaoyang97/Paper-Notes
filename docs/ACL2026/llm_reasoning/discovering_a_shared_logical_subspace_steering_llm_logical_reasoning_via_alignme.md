@@ -13,8 +13,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering a Shared Logical Subspace: Steering LLM Logical Reasoning via Alignment of Natural-Language and Symbolic Views
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/](https://papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19716](https://arxiv.org/abs/2604.19716)  
 **代码**: [https://github.com/lei-nlp-lab/logical_subspace_acl_2026](https://github.com/lei-nlp-lab/logical_subspace_acl_2026)  

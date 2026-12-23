@@ -15,8 +15,12 @@ tags:
   - "INS数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MNE-SLAM: Multi-Agent Neural SLAM for Mobile Robots
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/](https://papernotes.org/CVPR2025/localization_slam/mne-slam_multi-agent_neural_slam_for_mobile_robots/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/dtc111111/MNESLAM](https://github.com/dtc111111/MNESLAM)  
 **领域**: 几何匹配与定位  

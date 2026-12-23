@@ -13,8 +13,12 @@ tags:
   - "神经算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Buckingham $\pi$-Invariant Test-Time Projection for Robust PDE Surrogate Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/](https://papernotes.org/ICLR2026/others/buckingham_pi-invariant_testtime_projection_for_robust_pde_surrogate_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2FFhwssQda](https://openreview.net/forum?id=2FFhwssQda)  
 **代码**: 待确认  

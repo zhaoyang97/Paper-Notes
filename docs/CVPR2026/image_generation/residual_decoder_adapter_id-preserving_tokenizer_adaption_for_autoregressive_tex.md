@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Decoder Adapter: ID-Preserving Tokenizer Adaption for Autoregressive Text Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/](https://papernotes.org/CVPR2026/image_generation/residual_decoder_adapter_id-preserving_tokenizer_adaption_for_autoregressive_tex/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.01911](https://arxiv.org/abs/2606.01911)  
 **代码**: https://github.com/CSU-JPG/RDA (有)  

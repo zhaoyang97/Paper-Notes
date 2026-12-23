@@ -13,8 +13,12 @@ tags:
   - "VLM智能体优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact3D: Compositional 3D Generation of Interactive Objects
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/](https://papernotes.org/ECCV2026/3d_generation/interact3d_compositional_3d_generation_of_interactive_objects/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.16085](https://arxiv.org/abs/2603.16085)  
 **代码**: [https://github.com/SII-Hui/Interact3D](https://github.com/SII-Hui/Interact3D)  

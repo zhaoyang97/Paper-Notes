@@ -13,8 +13,12 @@ tags:
   - "有害服从"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLM Agents Mirror Socio-Cognitive Effects in Power-Asymmetric Conversations?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/](https://papernotes.org/ACL2026/llm_agent/do_llm_agents_mirror_socio-cognitive_effects_in_power-asymmetric_conversations/)  
 **会议**: ACL2026  
 **arXiv**: [2605.17694](https://arxiv.org/abs/2605.17694)  
 **代码**: https://github.com/nvshrao/power-asymmetric-conversations  

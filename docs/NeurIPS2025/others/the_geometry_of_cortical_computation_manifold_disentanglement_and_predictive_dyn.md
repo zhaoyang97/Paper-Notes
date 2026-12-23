@@ -12,8 +12,12 @@ tags:
   - "生物启发架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Cortical Computation: Manifold Disentanglement and Predictive Dynamics in VCNet
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/](https://papernotes.org/NeurIPS2025/others/the_geometry_of_cortical_computation_manifold_disentanglement_and_predictive_dyn/)  
 **会议**: NeurIPS 2025 (Workshop: NeurReps & CogInterp)  
 **arXiv**: [2508.02995](https://arxiv.org/abs/2508.02995)  
 **代码**: 无  

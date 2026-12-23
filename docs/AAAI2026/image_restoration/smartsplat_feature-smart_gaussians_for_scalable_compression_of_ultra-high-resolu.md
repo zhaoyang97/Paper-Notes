@@ -13,8 +13,12 @@ tags:
   - "高压缩比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartSplat: Feature-Smart Gaussians for Scalable Compression of Ultra-High-Resolution Images
 
+**网页版**: [https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/](https://papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.20377](https://arxiv.org/abs/2512.20377)  
 **代码**: [lif314/SmartSplat](https://github.com/lif314/SmartSplat)  

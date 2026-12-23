@@ -14,8 +14,12 @@ tags:
   - "谱正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/](https://papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.18024](https://arxiv.org/abs/2606.18024)  
 **代码**: 待确认  

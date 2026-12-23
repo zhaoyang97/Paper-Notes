@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InT: Self-Proposed Interventions Enable Credit Assignment in LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/int_self-proposed_interventions_enable_credit_assignment_in_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YAhTj2VgBw](https://openreview.net/forum?id=YAhTj2VgBw)  
 **领域**: LLM推理  

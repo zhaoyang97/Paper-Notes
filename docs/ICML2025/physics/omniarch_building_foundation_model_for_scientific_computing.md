@@ -13,8 +13,12 @@ tags:
   - "Physics-Informed"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniArch: Building Foundation Model For Scientific Computing
 
+**网页版**: [https://papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/](https://papernotes.org/ICML2025/physics/omniarch_building_foundation_model_for_scientific_computing/)  
 **会议**: ICML 2025  
 **arXiv**: [2402.16014](https://arxiv.org/abs/2402.16014)  
 **代码**: [https://openi.pcl.ac.cn/cty315/OmniArch](https://openi.pcl.ac.cn/cty315/OmniArch)  

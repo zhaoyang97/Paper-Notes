@@ -12,8 +12,12 @@ tags:
   - "Driving Preferences"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drive As You Like: Strategy-Level Motion Planning Based on A Multi-Head Diffusion Model
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/](https://papernotes.org/AAAI2026/autonomous_driving/drive_as_you_like_strategy-level_motion_planning_based_on_a_multi-head_diffusion/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.16947](https://arxiv.org/abs/2508.16947)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "光流一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnthroTAP: Learning Point Tracking with Real-World Motion
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/](https://papernotes.org/CVPR2026/video_understanding/anthrotap_learning_point_tracking_with_real-world_motion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.06233](https://arxiv.org/abs/2507.06233)  
 **代码**: [Project Page](https://cvlab-kaist.github.io/AnthroTAP/)  

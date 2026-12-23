@@ -13,8 +13,12 @@ tags:
   - "时序偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Spoken Dialogue Models from User Interactions
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/](https://papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/)  
 **会议**: ICML2025  
 **arXiv**: [2506.21463](https://arxiv.org/abs/2506.21463)  
 **代码**: 无  

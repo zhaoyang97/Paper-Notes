@@ -13,8 +13,12 @@ tags:
   - "结构-based 模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAPSUL: A Comprehensive Human Protein Benchmark for Subcellular Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/](https://papernotes.org/ICLR2026/computational_biology/capsul_a_comprehensive_human_protein_benchmark_for_subcellular_localization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wJn4WbvSpK](https://openreview.net/forum?id=wJn4WbvSpK)  
 **代码**: 待确认（论文称完整数据与代码在附录 Supp. L 提供）  

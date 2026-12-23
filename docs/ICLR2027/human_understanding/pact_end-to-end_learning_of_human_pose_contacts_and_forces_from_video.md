@@ -13,8 +13,12 @@ tags:
   - "端到端视频学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PACT: End-to-End Learning of Human Pose, Contacts, and Forces from Video
 
+**网页版**: [https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/](https://papernotes.org/ICLR2027/human_understanding/pact_end-to-end_learning_of_human_pose_contacts_and_forces_from_video/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00451](https://arxiv.org/abs/2610.00451)  
 **OpenReview**: [https://openreview.net/forum?id=6zIhJuWxmV](https://openreview.net/forum?id=6zIhJuWxmV)  

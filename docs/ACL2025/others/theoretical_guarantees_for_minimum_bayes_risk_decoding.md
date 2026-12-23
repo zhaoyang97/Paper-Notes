@@ -12,8 +12,12 @@ tags:
   - "理论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Guarantees for Minimum Bayes Risk Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/](https://papernotes.org/ACL2025/others/theoretical_guarantees_for_minimum_bayes_risk_decoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12685](https://arxiv.org/abs/2502.12685)  
 **代码**: 无  

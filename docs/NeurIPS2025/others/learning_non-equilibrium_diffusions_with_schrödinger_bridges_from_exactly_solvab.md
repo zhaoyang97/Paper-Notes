@@ -12,8 +12,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning non-equilibrium diffusions with Schrödinger bridges: from exactly solvable to simulation-free
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/](https://papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16644](https://arxiv.org/abs/2505.16644)  
 **代码**: 无  

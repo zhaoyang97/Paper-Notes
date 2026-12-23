@@ -13,8 +13,12 @@ tags:
   - "动作感知GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldVLN: Autoregressive World Action Model for Aerial Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/](https://papernotes.org/NeurIPS2026/remote_sensing/worldvln_autoregressive_world_action_model_for_aerial_vision-language_navigation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15964](https://arxiv.org/abs/2605.15964)  
 **OpenReview**: [https://openreview.net/forum?id=etFmM8ijdJ](https://openreview.net/forum?id=etFmM8ijdJ)  

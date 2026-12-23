@@ -13,8 +13,12 @@ tags:
   - "道德判断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking Large Language Models with Morality Attacks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/](https://papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17053](https://arxiv.org/abs/2604.17053)  
 **代码**: [GitHub](https://github.com/MMLC-lab/Jailbreaking-LLM-Morality)  

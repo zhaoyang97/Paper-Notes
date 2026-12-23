@@ -15,8 +15,12 @@ tags:
   - "over-defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Indirect Prompt Injection Attacks Be Detected and Removed?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/](https://papernotes.org/ACL2025/llm_safety/indirect_prompt_injection_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16580](https://arxiv.org/abs/2502.16580)  
 **代码**: [GitHub](https://github.com/LukeChen-go/indirect-pia-detection)  

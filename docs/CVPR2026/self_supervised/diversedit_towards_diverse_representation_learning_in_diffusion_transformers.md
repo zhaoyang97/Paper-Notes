@@ -13,8 +13,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiverseDiT: Towards Diverse Representation Learning in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/](https://papernotes.org/CVPR2026/self_supervised/diversedit_towards_diverse_representation_learning_in_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04239](https://arxiv.org/abs/2603.04239)  
 **代码**: [有](https://github.com/kobeshegu/DiverseDiT)  

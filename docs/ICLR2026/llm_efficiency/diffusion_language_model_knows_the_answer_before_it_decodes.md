@@ -13,8 +13,12 @@ tags:
   - "训练免费"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Models Know the Answer Before Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/](https://papernotes.org/ICLR2026/llm_efficiency/diffusion_language_model_knows_the_answer_before_it_decodes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g88nt4ieTG](https://openreview.net/forum?id=g88nt4ieTG)  
 **代码**: https://github.com/pixeli99/Prophet  

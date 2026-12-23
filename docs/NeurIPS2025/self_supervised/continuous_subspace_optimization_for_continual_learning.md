@@ -15,8 +15,12 @@ tags:
   - "GaLore"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Subspace Optimization for Continual Learning (CoSO)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/](https://papernotes.org/NeurIPS2025/self_supervised/continuous_subspace_optimization_for_continual_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11816](https://arxiv.org/abs/2505.11816)  
 **作者**: Quan Cheng, Yuanyu Wan, Lingyu Wu, Chenping Hou, Lijun Zhang（南京大学、浙江大学、国防科技大学）  

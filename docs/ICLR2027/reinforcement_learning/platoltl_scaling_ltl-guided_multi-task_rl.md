@@ -13,8 +13,12 @@ tags:
   - "机器人控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlatoLTL: Scaling LTL-Guided Multi-Task RL
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/platoltl_scaling_ltl-guided_multi-task_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2601.22891](https://arxiv.org/abs/2601.22891)  
 **OpenReview**: [https://openreview.net/forum?id=9TMSyfAu2T](https://openreview.net/forum?id=9TMSyfAu2T)  

@@ -13,8 +13,12 @@ tags:
   - "增强解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELVIS: Enhance Low-Light for Video Instance Segmentation in the Dark
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/](https://papernotes.org/CVPR2026/segmentation/elvis_enhance_low-light_for_video_instance_segmentation_in_the_dark/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.01495](https://arxiv.org/abs/2512.01495)  
 **代码**: [joannelin168.github.io/research/ELVIS](https://joannelin168.github.io/research/ELVIS)  

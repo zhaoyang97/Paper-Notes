@@ -12,8 +12,12 @@ tags:
   - "探索能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jointly Reinforcing Diversity and Quality in Language Model Generations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/](https://papernotes.org/NeurIPS2026/reinforcement_learning/jointly_reinforcing_diversity_and_quality_in_language_model_generations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.02534](https://arxiv.org/abs/2509.02534)  
 **代码**: [https://github.com/facebookresearch/darling](https://github.com/facebookresearch/darling)  

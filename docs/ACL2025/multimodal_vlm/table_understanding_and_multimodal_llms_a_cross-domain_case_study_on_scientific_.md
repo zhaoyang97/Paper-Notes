@@ -7,8 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Table Understanding and (Multimodal) LLMs: A Cross-Domain Case Study on Scientific Tables
 
+- **网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/](https://papernotes.org/ACL2025/multimodal_vlm/table_understanding_and_multimodal_llms_a_cross-domain_case_study_on_scientific_/)
 - **会议**: ACL 2025
 - **arXiv**: [2507.00152](https://arxiv.org/abs/2507.00152)
 - **代码**: [esborisova/TableEval-Study](https://github.com/esborisova/TableEval-Study)

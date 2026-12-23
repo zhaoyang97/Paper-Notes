@@ -13,8 +13,12 @@ tags:
   - "几何内点判别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for LiDAR Semantic Segmentation under Corruption via Geometric Inlier Discrimination
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/](https://papernotes.org/CVPR2026/autonomous_driving/test-time_training_for_lidar_semantic_segmentation_under_corruption_via_geometri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Training_for_LiDAR_Semantic_Segmentation_under_Corruption_via_Geometric_CVPR_2026_paper.html)  
 **代码**: https://github.com/hskim617/GeoID  

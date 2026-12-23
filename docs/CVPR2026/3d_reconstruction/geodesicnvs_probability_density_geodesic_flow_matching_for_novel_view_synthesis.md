@@ -13,8 +13,12 @@ tags:
   - "数据到数据映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeodesicNVS: Probability Density Geodesic Flow Matching for Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/geodesicnvs_probability_density_geodesic_flow_matching_for_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01010](https://arxiv.org/abs/2603.01010)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokUR: Token-Level Uncertainty Estimation for Large Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/](https://papernotes.org/ICLR2026/llm_evaluation/tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VHQc7wzmYv](https://openreview.net/forum?id=VHQc7wzmYv)  
 **代码**: https://github.com/Wang-ML-Lab/TokUR  

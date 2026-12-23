@@ -12,8 +12,12 @@ tags:
   - "可行性奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL-SPH: Learning to Achieve Feasible Solutions for Integer Linear Programs
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/](https://papernotes.org/ICML2026/reinforcement_learning/rl-sph_learning_to_achieve_feasible_solutions_for_integer_linear_programs/)  
 **会议**: ICML 2026  
 **arXiv**: [2411.19517](https://arxiv.org/abs/2411.19517)  
 **代码**: 论文未直接给出仓库地址  

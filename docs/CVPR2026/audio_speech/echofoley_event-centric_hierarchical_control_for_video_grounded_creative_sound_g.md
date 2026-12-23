@@ -13,8 +13,12 @@ tags:
   - "slow-fast thinking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/](https://papernotes.org/CVPR2026/audio_speech/echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EchoFoley_Event-Centric_Hierarchical_Control_for_Video_Grounded_Creative_Sound_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://echofoley.github.io/（代码未公开）  

@@ -13,8 +13,12 @@ tags:
   - "FID 预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/scaling_laws_for_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T985gm4sDA](https://openreview.net/forum?id=T985gm4sDA)  
 **代码**: 无  

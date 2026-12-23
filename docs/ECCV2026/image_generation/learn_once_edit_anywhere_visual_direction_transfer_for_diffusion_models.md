@@ -13,8 +13,12 @@ tags:
   - "零样本编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn Once, Edit Anywhere: Visual Direction Transfer for Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/](https://papernotes.org/ECCV2026/image_generation/learn_once_edit_anywhere_visual_direction_transfer_for_diffusion_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2403.19645](https://arxiv.org/abs/2403.19645)  
 **项目页**: [vidit-edit.github.io](http://vidit-edit.github.io)  

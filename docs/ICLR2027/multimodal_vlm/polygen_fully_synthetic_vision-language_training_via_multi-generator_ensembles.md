@@ -13,8 +13,12 @@ tags:
   - "困难负样本挖掘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/](https://papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.01370](https://arxiv.org/abs/2602.01370)  
 **OpenReview**: [https://openreview.net/forum?id=XmV6XsPvQr](https://openreview.net/forum?id=XmV6XsPvQr)  

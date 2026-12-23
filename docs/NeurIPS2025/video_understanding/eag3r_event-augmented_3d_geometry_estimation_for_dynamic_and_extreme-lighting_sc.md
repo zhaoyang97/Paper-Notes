@@ -13,8 +13,12 @@ tags:
   - "动态场景重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAG3R: Event-Augmented 3D Geometry Estimation for Dynamic and Extreme-Lighting Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/](https://papernotes.org/NeurIPS2025/video_understanding/eag3r_event-augmented_3d_geometry_estimation_for_dynamic_and_extreme-lighting_sc/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2512.00771](https://arxiv.org/abs/2512.00771)  
 **代码**: 待确认  

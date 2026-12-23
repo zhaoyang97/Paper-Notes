@@ -13,8 +13,12 @@ tags:
   - "轻量级仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenApps: Simulating Environment Variations to Measure UI Agent Reliability
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/](https://papernotes.org/ICLR2026/llm_agent/openapps_simulating_environment_variations_to_measure_ui_agent_reliability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cj1MAx7lKs](https://openreview.net/forum?id=cj1MAx7lKs)  
 **代码**: https://facebookresearch.github.io/OpenApps/  

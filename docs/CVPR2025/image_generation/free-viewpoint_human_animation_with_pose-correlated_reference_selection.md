@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-viewpoint Human Animation with Pose-correlated Reference Selection
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/](https://papernotes.org/CVPR2025/image_generation/free-viewpoint_human_animation_with_pose-correlated_reference_selection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17290](https://arxiv.org/abs/2412.17290)  
 **代码**: 无（项目页面已提供，数据集待发布）  

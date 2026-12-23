@@ -13,8 +13,12 @@ tags:
   - "室内场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Open Vocabulary Occupancy Prediction for Indoor Scenes (LegoOcc)
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/](https://papernotes.org/CVPR2026/autonomous_driving/monocular_open_vocabulary_occupancy_prediction_for_indoor_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22667](https://arxiv.org/abs/2602.22667)  
 **代码**: [https://github.com/JuIvyy/LegoOcc](https://github.com/JuIvyy/LegoOcc)  

@@ -14,8 +14,12 @@ tags:
   - "训练无关泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Text-to-Image Generation via Compositional Prompt Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/](https://papernotes.org/ICLR2026/image_generation/long-text-to-image_generation_via_compositional_prompt_decomposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jxyEci13Dd](https://openreview.net/forum?id=jxyEci13Dd)  
 **代码**: [jy-joy.github.io/PRISM](https://jy-joy.github.io/PRISM)（项目主页）  

@@ -13,8 +13,12 @@ tags:
   - "监督降维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jacobian Aligned Random Forests
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/](https://papernotes.org/ICLR2026/optimization/jacobian_aligned_random_forests/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lpYHuxPEXV](https://openreview.net/forum?id=lpYHuxPEXV)  
 **代码**: 待确认  

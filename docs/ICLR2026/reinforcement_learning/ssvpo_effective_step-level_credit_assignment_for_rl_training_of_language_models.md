@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSVPO：面向语言模型 RL 训练的有效步级信用分配
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g33DGvnHYd](https://openreview.net/forum?id=g33DGvnHYd)  
 **代码**: 匿名仓库（论文录用后开源，见 Appendix F）  

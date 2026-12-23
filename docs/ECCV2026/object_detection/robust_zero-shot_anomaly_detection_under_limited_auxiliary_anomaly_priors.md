@@ -13,8 +13,12 @@ tags:
   - "解耦表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Zero-shot Anomaly Detection under Limited Auxiliary Anomaly Priors
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/](https://papernotes.org/ECCV2026/object_detection/robust_zero-shot_anomaly_detection_under_limited_auxiliary_anomaly_priors/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29428](https://arxiv.org/abs/2606.29428)  
 **代码**: [https://github.com/ZhouF-ECNU/DIVE](https://github.com/ZhouF-ECNU/DIVE) (有)  

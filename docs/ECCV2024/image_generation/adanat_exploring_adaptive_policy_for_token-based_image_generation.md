@@ -13,8 +13,12 @@ tags:
   - "token生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaNAT: Exploring Adaptive Policy for Token-Based Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/](https://papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.00342](https://arxiv.org/abs/2409.00342)  
 **代码**: [https://github.com/LeapLabTHU/AdaNAT](https://github.com/LeapLabTHU/AdaNAT)  

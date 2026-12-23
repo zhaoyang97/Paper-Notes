@@ -13,8 +13,12 @@ tags:
   - "组编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curse of High Dimensionality Issue in Transformer for Long-context Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/](https://papernotes.org/ICML2025/llm_efficiency/curse_of_high_dimensionality_issue_in_transformer_for_long-context_modeling/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22107](https://arxiv.org/abs/2505.22107)  
 **代码**: [https://github.com/bolixinyu/DynamicGroupAttention](https://github.com/bolixinyu/DynamicGroupAttention)  

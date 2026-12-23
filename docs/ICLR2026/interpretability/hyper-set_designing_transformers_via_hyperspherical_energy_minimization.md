@@ -14,8 +14,12 @@ tags:
   - "表征坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/](https://papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/)  
 **会议**: ICLR 2026  
 **arXiv**: 待确认（OpenReview: [FinhjyDgYA](https://openreview.net/forum?id=FinhjyDgYA)）  
 **代码**: [github.com/huyunzhe/hyper-set](https://github.com/huyunzhe/hyper-set)  

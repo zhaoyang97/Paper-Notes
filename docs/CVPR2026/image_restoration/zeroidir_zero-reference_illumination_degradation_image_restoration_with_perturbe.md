@@ -13,8 +13,12 @@ tags:
   - "Retinex"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZeroIDIR: Zero-Reference Illumination Degradation Image Restoration with Perturbed Consistency Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/](https://papernotes.org/CVPR2026/image_restoration/zeroidir_zero-reference_illumination_degradation_image_restoration_with_perturbe/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.11435](https://arxiv.org/abs/2605.11435)  
 **代码**: https://github.com/JianghaiSCU/ZeroIDIR (有)  

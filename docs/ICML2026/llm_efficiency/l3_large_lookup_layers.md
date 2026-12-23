@@ -13,8 +13,12 @@ tags:
   - "CPU offload"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L$^3$: Large Lookup Layers
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/](https://papernotes.org/ICML2026/llm_efficiency/l3_large_lookup_layers/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21461](https://arxiv.org/abs/2601.21461)  
 **代码**: 待确认  

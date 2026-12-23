@@ -13,8 +13,12 @@ tags:
   - "人形机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/](https://papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12193](https://arxiv.org/abs/2603.12193)  
 **代码**: [https://lmzpai.github.io/SaPaVe](https://lmzpai.github.io/SaPaVe)  

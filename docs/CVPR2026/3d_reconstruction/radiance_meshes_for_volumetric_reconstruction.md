@@ -13,8 +13,12 @@ tags:
   - "实时视图合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiance Meshes for Volumetric Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/radiance_meshes_for_volumetric_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_Radiance_Meshes_for_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认（论文提供桌面/Web 光栅器与光追参考实现）  

@@ -13,8 +13,12 @@ tags:
   - "梯度解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeCo-DETR: Decoupled Cognition DETR for efficient Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/](https://papernotes.org/ICLR2026/object_detection/deco-detr_decoupled_cognition_detr_for_efficient_open-vocabulary_object_detectio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3UDlRUf1es](https://openreview.net/forum?id=3UDlRUf1es)  
 **代码**: 待确认  

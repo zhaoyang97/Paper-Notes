@@ -13,8 +13,12 @@ tags:
   - "弹性网络正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steer2Edit: From Activation Steering to Component-Level Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/](https://papernotes.org/NeurIPS2026/llm_nlp/steer2edit_from_activation_steering_to_component-level_editing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09870](https://arxiv.org/abs/2602.09870)  
 **论文**: [https://arxiv.org/abs/2602.09870](https://arxiv.org/abs/2602.09870)  

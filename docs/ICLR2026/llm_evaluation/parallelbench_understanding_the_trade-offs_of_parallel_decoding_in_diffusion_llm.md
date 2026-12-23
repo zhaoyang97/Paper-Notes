@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParallelBench: Understanding the Trade-offs of Parallel Decoding in Diffusion LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/](https://papernotes.org/ICLR2026/llm_evaluation/parallelbench_understanding_the_trade-offs_of_parallel_decoding_in_diffusion_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OsZr5T7Cd0](https://openreview.net/forum?id=OsZr5T7Cd0)  
 **代码**: https://github.com/furiosa-ai/ParallelBench  

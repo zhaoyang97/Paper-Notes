@@ -13,8 +13,12 @@ tags:
   - "指数移动平均"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Set AdamW's Weight Decay as You Scale Model and Dataset Size
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/](https://papernotes.org/ICML2025/recommender/how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.13698](https://arxiv.org/abs/2405.13698)  
 **代码**: 无  

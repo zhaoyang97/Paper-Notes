@@ -13,8 +13,12 @@ tags:
   - "不确定性引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptiMVMap: Offline Vectorized Map Construction via Optimal Multi-vehicle Perspectives
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/](https://papernotes.org/CVPR2026/autonomous_driving/optimvmap_offline_vectorized_map_construction_via_optimal_multi-vehicle_perspect/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dan_OptiMVMap_Offline_Vectorized_Map_Construction_via_Optimal_Multi-vehicle_Perspectives_CVPR_2026_paper.html)  
 **代码**: https://github.com/DanZeDong/OptiMVMap  

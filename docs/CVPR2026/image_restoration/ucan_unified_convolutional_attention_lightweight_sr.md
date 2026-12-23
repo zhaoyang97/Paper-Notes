@@ -13,8 +13,12 @@ tags:
   - "参数共享"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in Lightweight Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/](https://papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11680](https://arxiv.org/abs/2603.11680)  
 **代码**: [https://github.com/hokiyoshi/UCAN](https://github.com/hokiyoshi/UCAN)  

@@ -13,8 +13,12 @@ tags:
   - "无人机定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemCityLoc: Aerial 6DoF Localization Using Semantic 3D City Models  
 
+**网页版**: [https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/](https://papernotes.org/ECCV2026/localization_slam/semcityloc_aerial_6dof_localization_using_semantic_3d_city_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.27444](https://arxiv.org/abs/2606.27444)  
 **代码**: [https://albertchen98.github.io/SemCityLoc](https://albertchen98.github.io/SemCityLoc)  

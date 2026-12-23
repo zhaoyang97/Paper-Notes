@@ -12,8 +12,12 @@ tags:
   - "SAM2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMaMa: Mask-Guided Video Matting via Generative Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/](https://papernotes.org/CVPR2026/others/videomama_mask-guided_video_matting_via_generative_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lim_VideoMaMa_Mask-Guided_Video_Matting_via_Generative_Prior_CVPR_2026_paper.html)  
 **代码**: https://cvlab-kaist.github.io/VideoMaMa （项目页）  

@@ -13,8 +13,12 @@ tags:
   - "图像 IP 保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RevINN: An End-to-End Invertible Neural Network for Reversible Adversarial Examples Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/](https://papernotes.org/CVPR2026/llm_safety/revinn_an_end-to-end_invertible_neural_network_for_reversible_adversarial_exampl/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_RevINN_An_End-to-End_Invertible_Neural_Network_for_Reversible_Adversarial_Examples_CVPR_2026_paper.html)  
 **代码**: https://github.com/WongJaylen/RevINN  

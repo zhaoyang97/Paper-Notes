@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP²O-SR: Direct Perceptual Preference Optimization for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/](https://papernotes.org/NeurIPS2025/image_restoration/dp2o-sr_direct_perceptual_preference_optimization_for_real-world_image_super-res/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18851](https://arxiv.org/abs/2510.18851)  
 **代码**: [github.com/cswry/DP2O-SR](https://github.com/cswry/DP2O-SR)  

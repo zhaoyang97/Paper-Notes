@@ -14,8 +14,12 @@ tags:
   - "半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KGOT: Unified Knowledge Graph and Optimal Transport Pseudo-Labeling for Molecule-Protein Interaction Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/](https://papernotes.org/ICLR2026/computational_biology/kgot_unified_knowledge_graph_and_optimal_transport_pseudo-labeling_for_molecule-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UoYdZQIZWj](https://openreview.net/forum?id=UoYdZQIZWj)  
 **代码**: 待确认（论文提及匿名仓库）  

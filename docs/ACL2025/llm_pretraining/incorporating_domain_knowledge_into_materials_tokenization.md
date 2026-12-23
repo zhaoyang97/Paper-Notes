@@ -14,8 +14,12 @@ tags:
   - "MatDetector"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incorporating Domain Knowledge into Materials Tokenization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/](https://papernotes.org/ACL2025/llm_pretraining/incorporating_domain_knowledge_into_materials_tokenization/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.11115](https://arxiv.org/abs/2506.11115)  
 **代码**: [https://github.com/yerimoh/MATTER](https://github.com/yerimoh/MATTER)  

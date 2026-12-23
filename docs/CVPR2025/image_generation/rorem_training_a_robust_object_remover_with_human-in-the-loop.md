@@ -13,8 +13,12 @@ tags:
   - "扩散模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RORem: Training a Robust Object Remover with Human-in-the-Loop
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/](https://papernotes.org/CVPR2025/image_generation/rorem_training_a_robust_object_remover_with_human-in-the-loop/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.00740](https://arxiv.org/abs/2501.00740)  
 **代码**: [https://github.com/leeruibin/RORem](https://github.com/leeruibin/RORem)  

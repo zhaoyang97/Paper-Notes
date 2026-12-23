@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.05231](https://arxiv.org/abs/2403.05231)  
 **代码**: [https://github.com/LitingLin/LoRAT](https://github.com/LitingLin/LoRAT)  

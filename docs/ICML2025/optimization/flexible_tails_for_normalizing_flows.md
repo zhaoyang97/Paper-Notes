@@ -13,8 +13,12 @@ tags:
   - "variational inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Tails for Normalizing Flows
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/](https://papernotes.org/ICML2025/optimization/flexible_tails_for_normalizing_flows/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.16971](https://arxiv.org/abs/2406.16971)  
 **代码**: [GitHub](https://github.com/Tennessee-Wallaceh/tailnflows)  

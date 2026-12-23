@@ -13,8 +13,12 @@ tags:
   - "3D实例映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegMASt3R: Geometry Grounded Segment Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/](https://papernotes.org/NeurIPS2025/self_supervised/segmast3r_geometry_grounded_segment_matching/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.05051](https://arxiv.org/abs/2510.05051)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "束搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Critique Guided Iterative Reasoning for Multi-hop Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/](https://papernotes.org/ACL2025/llm_reasoning/self-critique_guided_iterative_reasoning_for_multi-hop_question_answering/)  
 **会议**: ACL2025  
 **arXiv**: [2505.19112](https://arxiv.org/abs/2505.19112)  
 **代码**: [zchuz/SiGIR-MHQA](https://github.com/zchuz/SiGIR-MHQA)  

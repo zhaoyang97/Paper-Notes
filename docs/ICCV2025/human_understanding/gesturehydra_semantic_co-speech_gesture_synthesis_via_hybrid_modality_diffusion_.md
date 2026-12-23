@@ -13,8 +13,12 @@ tags:
   - "语义手势"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/gesturehydra_semantic_co-speech_gesture_synthesis_via_hybrid_modality_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GestureHYDRA: Semantic Co-speech Gesture Synthesis via Hybrid Modality Diffusion Transformer and Cascaded-Synchronized Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/gesturehydra_semantic_co-speech_gesture_synthesis_via_hybrid_modality_diffusion_/](https://papernotes.org/ICCV2025/human_understanding/gesturehydra_semantic_co-speech_gesture_synthesis_via_hybrid_modality_diffusion_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22731](https://arxiv.org/abs/2507.22731)  
 **代码**: [项目主页](https://mumuwei.github.io/GestureHYDRA/)  

@@ -14,8 +14,12 @@ tags:
   - "力感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForceVLA2: Unleashing Hybrid Force-Position Control with Force Awareness for Contact-Rich Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/](https://papernotes.org/CVPR2026/robotics/forcevla2_unleashing_hybrid_force-position_control_with_force_awareness_for_cont/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15169](https://arxiv.org/abs/2603.15169)  
 **代码**: [项目主页](https://sites.google.com/view/force-vla2/home)  

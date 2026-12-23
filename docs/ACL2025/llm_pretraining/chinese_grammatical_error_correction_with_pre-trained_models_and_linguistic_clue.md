@@ -13,8 +13,12 @@ tags:
   - "多粒度特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chinese Grammatical Error Correction With Pre-trained Models and Linguistic Clues
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/](https://papernotes.org/ACL2025/llm_pretraining/chinese_grammatical_error_correction_with_pre-trained_models_and_linguistic_clue/)  
 **会议**: ACL 2025  
 **领域**: LLM预训练  
 **关键词**: 中文语法纠错, 预训练模型, 语言学线索, GEC, 多粒度特征

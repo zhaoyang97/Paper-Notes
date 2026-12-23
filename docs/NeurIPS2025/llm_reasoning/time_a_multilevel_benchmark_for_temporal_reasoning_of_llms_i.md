@@ -13,8 +13,12 @@ tags:
   - "长对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimE: A Multi-level Benchmark for Temporal Reasoning of LLMs in Real-World Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/](https://papernotes.org/NeurIPS2025/llm_reasoning/time_a_multilevel_benchmark_for_temporal_reasoning_of_llms_i/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.12891](https://arxiv.org/abs/2505.12891)  
 **代码**: [GitHub](https://github.com/) / [HuggingFace Dataset](https://huggingface.co/)  

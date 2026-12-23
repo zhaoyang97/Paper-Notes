@@ -13,8 +13,12 @@ tags:
   - "Adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCA: Unified Covariate Adaptation for Time Series Foundation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/](https://papernotes.org/ICLR2026/time_series/unica_unified_covariate_adaptation_for_time_series_foundation_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I8q4MZb4OP](https://openreview.net/forum?id=I8q4MZb4OP)  
 **代码**: https://github.com/hanlu-nju/UniCA  

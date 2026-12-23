@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-directional Contextual Attention for 3D Dense Captioning
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)  
 **会议**: ECCV2024 (Oral)  
 **arXiv**: [2408.06662](https://arxiv.org/abs/2408.06662)  
 **作者**: Minjung Kim, Hyung Suk Lim, Soonyoung Lee, Bumsoo Kim, Gunhee Kim  

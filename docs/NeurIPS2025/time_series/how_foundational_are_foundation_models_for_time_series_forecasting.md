@@ -13,8 +13,12 @@ tags:
   - "轻量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Foundational are Foundation Models for Time Series Forecasting?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/](https://papernotes.org/NeurIPS2025/time_series/how_foundational_are_foundation_models_for_time_series_forecasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00742](https://arxiv.org/abs/2510.00742)  
 **作者**: Nouha Karaouli, Denis Coquenet, Elisa Fromont, Martial Mermillod, Marina Reyboz

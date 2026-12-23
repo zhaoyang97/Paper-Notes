@@ -13,8 +13,12 @@ tags:
   - "柱坐标系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Smoothing for Enhanced Local Geometry Learning in Point Cloud Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/](https://papernotes.org/AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.11102](https://arxiv.org/abs/2601.11102)  
 **代码**: [https://github.com/shangboyuan/GSPoint](https://github.com/shangboyuan/GSPoint)  

@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoCLUE: Object-Aware Clustering Enhances Monocular 3D Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/](https://papernotes.org/AAAI2026/autonomous_driving/monoclue_object-aware_clustering_enhances_monocular_3d_object_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07862](https://arxiv.org/abs/2511.07862)  
 **代码**: [github](https://github.com/SungHunYang/MonoCLUE)  

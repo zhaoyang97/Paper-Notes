@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientFlow: Efficient Equivariant Flow Policy Learning for Embodied AI
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/](https://papernotes.org/AAAI2026/image_generation/efficientflow_efficient_equivariant_flow_policy_learning_for_embodied_ai/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.02020](https://arxiv.org/abs/2512.02020)  
 **代码**: [GitHub](https://github.com/chang-jl/EfficientFlow)  

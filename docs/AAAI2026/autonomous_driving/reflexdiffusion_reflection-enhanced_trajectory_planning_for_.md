@@ -13,8 +13,12 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexDiffusion: Reflection-Enhanced Trajectory Planning for High-lateral-acceleration Scenarios in Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/](https://papernotes.org/AAAI2026/autonomous_driving/reflexdiffusion_reflection-enhanced_trajectory_planning_for_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09377](https://arxiv.org/abs/2601.09377)  
 **代码**: [https://github.com/Luminous2028/ReflexDiffusion.git](https://github.com/Luminous2028/ReflexDiffusion.git)  

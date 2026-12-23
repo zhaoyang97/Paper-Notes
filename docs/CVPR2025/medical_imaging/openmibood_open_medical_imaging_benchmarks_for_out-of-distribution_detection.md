@@ -13,8 +13,12 @@ tags:
   - "可信AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMIBOOD: Open Medical Imaging Benchmarks for Out-Of-Distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/](https://papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16247](https://arxiv.org/abs/2503.16247)  
 **代码**: [https://github.com/remic-othr/OpenMIBOOD](https://github.com/remic-othr/OpenMIBOOD)  

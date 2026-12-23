@@ -13,8 +13,12 @@ tags:
   - "contraction rate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Benefit of Random Permutations over Uniform Sampling in Stochastic Coordinate Descent
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/](https://papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23152](https://arxiv.org/abs/2505.23152)  
 **代码**: 无  

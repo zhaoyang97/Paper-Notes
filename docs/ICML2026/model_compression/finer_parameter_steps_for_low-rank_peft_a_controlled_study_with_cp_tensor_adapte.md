@@ -13,8 +13,12 @@ tags:
   - "消融研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finer Parameter Steps for Low-Rank PEFT: A Controlled Study with CP Tensor Adapters
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/](https://papernotes.org/ICML2026/model_compression/finer_parameter_steps_for_low-rank_peft_a_controlled_study_with_cp_tensor_adapte/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00428](https://arxiv.org/abs/2606.00428)  
 **代码**: 暂未公开  

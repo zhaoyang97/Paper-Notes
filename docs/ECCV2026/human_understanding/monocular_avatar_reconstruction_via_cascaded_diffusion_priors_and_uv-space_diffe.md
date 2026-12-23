@@ -13,8 +13,12 @@ tags:
   - "级联 LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Avatar Reconstruction via Cascaded Diffusion Priors and UV-Space Differentiable Shading
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/](https://papernotes.org/ECCV2026/human_understanding/monocular_avatar_reconstruction_via_cascaded_diffusion_priors_and_uv-space_diffe/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28144](https://arxiv.org/abs/2606.28144)  
 **代码**: [https://marcus-avatar.github.io](https://marcus-avatar.github.io) (项目页，代码承诺录用后放出)  

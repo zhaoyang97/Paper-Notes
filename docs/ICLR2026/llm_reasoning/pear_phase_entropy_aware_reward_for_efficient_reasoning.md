@@ -13,8 +13,12 @@ tags:
   - "长度压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PEAR: Phase Entropy Aware Reward for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/pear_phase_entropy_aware_reward_for_efficient_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HLc2igXEA3](https://openreview.net/forum?id=HLc2igXEA3)  
 **代码**: https://github.com/iNLP-Lab/PEAR  

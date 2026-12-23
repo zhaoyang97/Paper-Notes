@@ -14,8 +14,12 @@ tags:
   - "可变形机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRL-SNAM: Geometric Reinforcement Learning with Differential Hamiltonians for Navigation and Mapping in Unknown Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/](https://papernotes.org/ICLR2026/reinforcement_learning/grl-snam_geometric_reinforcement_learning_with_differential_hamiltonians_for_nav/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KcC5mwfGf0](https://openreview.net/forum?id=KcC5mwfGf0)  
 **代码**: [https://github.com/CVC-Lab/GRL-SNAM](https://github.com/CVC-Lab/GRL-SNAM)  

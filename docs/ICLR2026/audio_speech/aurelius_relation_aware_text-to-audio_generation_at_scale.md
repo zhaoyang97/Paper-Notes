@@ -13,8 +13,12 @@ tags:
   - "组合推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aurelius: Relation Aware Text-to-Audio Generation At Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/](https://papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LAYCYiIgZ1](https://openreview.net/forum?id=LAYCYiIgZ1)  
 **代码**: https://github.com/yuhanghe01/Aurelius  

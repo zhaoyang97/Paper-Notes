@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing 3D Gaze Estimation in the Wild Using Weak Supervision with Gaze Following Labels
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/](https://papernotes.org/CVPR2025/human_understanding/enhancing_3d_gaze_estimation_in_the_wild_using_weak_supervision_with_gaze_follow/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20249](https://arxiv.org/abs/2502.20249)  
 **代码**: 即将开源  

@@ -14,8 +14,12 @@ tags:
   - "去雾"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple yet Mighty Hartley Diffusion Versatilist for Generalizable Dense Vision Tasks
 
+**网页版**: [https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/](https://papernotes.org/ICCV2025/others/a_simple_yet_mighty_hartley_diffusion_versatilist_for_genera/)  
 **会议**: ICCV 2025  
 **代码**: 无公开信息  
 **领域**: 其他  

@@ -13,8 +13,12 @@ tags:
   - "模型分享平台"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Weights, More Problems: A Practical Attack on LLM Pruning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/](https://papernotes.org/ICLR2026/llm_safety/fewer_weights_more_problems_a_practical_attack_on_llm_pruning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YRwe9fP7j5](https://openreview.net/forum?id=YRwe9fP7j5)  
 **代码**: https://github.com/eth-sri/llm-pruning-attack  

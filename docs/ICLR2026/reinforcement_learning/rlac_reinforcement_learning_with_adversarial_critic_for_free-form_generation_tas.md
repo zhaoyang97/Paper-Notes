@@ -13,8 +13,12 @@ tags:
   - "奖励作弊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAC: Reinforcement Learning with Adversarial Critic for Free-Form Generation Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/](https://papernotes.org/ICLR2026/reinforcement_learning/rlac_reinforcement_learning_with_adversarial_critic_for_free-form_generation_tas/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dBmjnRR1bC](https://openreview.net/forum?id=dBmjnRR1bC)  
 **项目页**: [https://mianwu01.github.io/RLAC-website/](https://mianwu01.github.io/RLAC-website/)  

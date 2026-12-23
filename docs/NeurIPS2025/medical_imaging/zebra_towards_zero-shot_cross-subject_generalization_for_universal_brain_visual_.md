@@ -13,8 +13,12 @@ tags:
   - "脑视觉解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zebra: Towards Zero-Shot Cross-Subject Generalization for Universal Brain Visual Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/](https://papernotes.org/NeurIPS2025/medical_imaging/zebra_towards_zero-shot_cross-subject_generalization_for_universal_brain_visual_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27128](https://arxiv.org/abs/2510.27128)  
 **代码**: [GitHub](https://github.com/xmed-lab/ZEBRA)  

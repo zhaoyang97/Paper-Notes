@@ -13,8 +13,12 @@ tags:
   - "长上下文优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LensVLM: Selective Context Expansion for Compressed Visual Representation of Text
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/](https://papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07019](https://arxiv.org/abs/2605.07019)  
 **代码**: [https://github.com/apple-aiml-research/ml-lensvlm](https://github.com/apple-aiml-research/ml-lensvlm)  

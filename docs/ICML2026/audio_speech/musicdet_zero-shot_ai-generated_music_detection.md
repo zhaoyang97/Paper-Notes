@@ -13,8 +13,12 @@ tags:
   - "似然估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MusicDET: Zero-Shot AI-Generated Music Detection
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/](https://papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18072](https://arxiv.org/abs/2605.18072)  
 **代码**: https://github.com/Chaolei98/MusicDET (有)  

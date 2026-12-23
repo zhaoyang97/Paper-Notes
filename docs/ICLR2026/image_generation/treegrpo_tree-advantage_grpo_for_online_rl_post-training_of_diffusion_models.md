@@ -13,8 +13,12 @@ tags:
   - "采样效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3rZdp4TmUb](https://openreview.net/forum?id=3rZdp4TmUb)  
 **代码**: https://treegrpo.github.io （项目主页）  

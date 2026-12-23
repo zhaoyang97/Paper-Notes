@@ -13,8 +13,12 @@ tags:
   - "双分支"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spe-BEVHead: Rethinking the Detection Head Design for Bird's-Eye-View Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/](https://papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Spe-BEVHead_Rethinking_the_Detection_Head_Design_for_Birds-Eye-View_Object_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

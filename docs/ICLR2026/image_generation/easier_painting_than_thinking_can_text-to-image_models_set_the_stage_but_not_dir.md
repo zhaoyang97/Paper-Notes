@@ -13,8 +13,12 @@ tags:
   - "场景图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easier Painting Than Thinking: Can Text-to-Image Models Set the Stage, but Not Direct the Play?
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/](https://papernotes.org/ICLR2026/image_generation/easier_painting_than_thinking_can_text-to-image_models_set_the_stage_but_not_dir/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.03516](https://arxiv.org/abs/2509.03516)  
 **代码**: [GitHub](https://github.com/) (有，含Leaderboard和Benchmark)  

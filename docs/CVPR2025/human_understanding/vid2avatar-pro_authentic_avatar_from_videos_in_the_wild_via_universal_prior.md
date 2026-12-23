@@ -13,8 +13,12 @@ tags:
   - "前后视图参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vid2Avatar-Pro: Authentic Avatar from Videos in the Wild via Universal Prior
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/](https://papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01610](https://arxiv.org/abs/2503.01610)  
 **代码**: 无（Meta内部项目）  

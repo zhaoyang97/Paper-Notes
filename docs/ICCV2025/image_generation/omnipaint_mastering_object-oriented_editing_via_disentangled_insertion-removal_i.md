@@ -16,8 +16,12 @@ tags:
   - "CFD metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniPaint: Mastering Object-Oriented Editing via Disentangled Insertion-Removal Inpainting
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/](https://papernotes.org/ICCV2025/image_generation/omnipaint_mastering_object-oriented_editing_via_disentangled_insertion-removal_i/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.08677](https://arxiv.org/abs/2503.08677)  
 **代码**: [GitHub](https://github.com/yeates/OmniPaint)  

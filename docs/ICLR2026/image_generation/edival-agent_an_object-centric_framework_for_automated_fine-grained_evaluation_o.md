@@ -13,8 +13,12 @@ tags:
   - "内容一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdiVal-Agent: An Object-Centric Framework for Automated, Fine-Grained Evaluation of Multi-Turn Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/](https://papernotes.org/ICLR2026/image_generation/edival-agent_an_object-centric_framework_for_automated_fine-grained_evaluation_o/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YkV0fnXgJA](https://openreview.net/forum?id=YkV0fnXgJA)  
 **代码**: https://github.com/TianyuCodings/EdiVal  

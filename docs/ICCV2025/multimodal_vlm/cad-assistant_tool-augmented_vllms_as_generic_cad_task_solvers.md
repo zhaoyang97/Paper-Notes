@@ -13,8 +13,12 @@ tags:
   - "FreeCAD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Assistant: Tool-Augmented VLLMs as Generic CAD Task Solvers
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/](https://papernotes.org/ICCV2025/multimodal_vlm/cad-assistant_tool-augmented_vllms_as_generic_cad_task_solvers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.13810](https://arxiv.org/abs/2412.13810)  
 **代码**: [https://github.com/dimitrismallis/CAD-Assistant](https://github.com/dimitrismallis/CAD-Assistant)  

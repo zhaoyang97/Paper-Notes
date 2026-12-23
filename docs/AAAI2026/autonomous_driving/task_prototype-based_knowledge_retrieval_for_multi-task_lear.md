@@ -13,8 +13,12 @@ tags:
   - "任务关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Prototype-Based Knowledge Retrieval for Multi-Task Learning from Partially Annotated Data
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/](https://papernotes.org/AAAI2026/autonomous_driving/task_prototype-based_knowledge_retrieval_for_multi-task_lear/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07474](https://arxiv.org/abs/2601.07474)  
 **代码**: 暂无  

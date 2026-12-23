@@ -12,8 +12,12 @@ tags:
 - 部件解耦
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/](https://papernotes.org/NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.07628](https://arxiv.org/abs/2512.07628)  
 **项目主页**: [https://lizhiqi49.github.io/MoCA](https://lizhiqi49.github.io/MoCA)  

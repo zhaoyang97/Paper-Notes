@@ -13,8 +13,12 @@ tags:
   - "贝叶斯流网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manipulating 3D Molecules in a Fixed-Dimensional E(3)-Equivariant Latent Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/](https://papernotes.org/NeurIPS2025/computational_biology/manipulating_3d_molecules_in_a_fixed-dimensional_e3-equivariant_latent_space/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00771](https://arxiv.org/abs/2506.00771)  
 **代码**: [GitHub](https://github.com/MuZhao2333/MolFLAE)  

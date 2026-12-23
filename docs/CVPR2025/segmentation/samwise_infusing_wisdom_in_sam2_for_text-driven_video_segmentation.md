@@ -13,8 +13,12 @@ tags:
   - "流式处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMWise: Infusing Wisdom in SAM2 for Text-Driven Video Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/](https://papernotes.org/CVPR2025/segmentation/samwise_infusing_wisdom_in_sam2_for_text-driven_video_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17646](https://arxiv.org/abs/2411.17646)  
 **代码**: [https://github.com/ClaudiaCuttano/SAMWISE](https://github.com/ClaudiaCuttano/SAMWISE)  

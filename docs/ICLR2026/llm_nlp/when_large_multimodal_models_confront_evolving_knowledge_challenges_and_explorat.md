@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Large Multimodal Models Confront Evolving Knowledge: Challenges and Explorations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/](https://papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.24449](https://arxiv.org/abs/2505.24449)  
 **代码**: 无  

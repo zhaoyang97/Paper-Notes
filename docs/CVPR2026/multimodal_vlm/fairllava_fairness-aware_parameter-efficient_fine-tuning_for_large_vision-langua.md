@@ -13,8 +13,12 @@ tags:
   - "Medical Image Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairLLaVA: Fairness-Aware Parameter-Efficient Fine-Tuning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/](https://papernotes.org/CVPR2026/multimodal_vlm/fairllava_fairness-aware_parameter-efficient_fine-tuning_for_large_vision-langua/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26008](https://arxiv.org/abs/2603.26008)  
 **代码**: [github.com/bhosalems/FairLLaVA](https://github.com/bhosalems/FairLLaVA)  

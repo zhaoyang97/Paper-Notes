@@ -16,8 +16,12 @@ description: '[NeurIPS 2026][模型压缩][在策略蒸馏] 提出了在策略�
   KL 散度内化到模型自身权重中，摆脱了推理期对昂贵外挂系统的依赖并实现更优独立推理性能。 在复杂数学推导、专业法律分类以及长程决策等任务中…'
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training with Harnesses: On-Policy Harness Self-Distillation for Complex Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/](https://papernotes.org/NeurIPS2026/model_compression/training_with_harnesses_on-policy_harness_self-distilla/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08741](https://arxiv.org/abs/2605.08741)  
 **代码**: [https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation](https://github.com/zzy1127/OPHSD-On-Policy-Harness-Self-Distillation)  

@@ -13,8 +13,12 @@ tags:
   - "类别无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cubify Anything: Scaling Indoor 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/cubify_anything_scaling_indoor_3d_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04458](https://arxiv.org/abs/2412.04458)  
 **代码**: 数据集和模型将公开  

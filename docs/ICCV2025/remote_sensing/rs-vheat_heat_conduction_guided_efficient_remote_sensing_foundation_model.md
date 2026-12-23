@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/](https://papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/)  
 **会议**: ICCV2025  
 **arXiv**: [2411.17984](https://arxiv.org/abs/2411.17984)  
 **代码**: [iecashhy/RS-vHeat](https://github.com/iecashhy/RS-vHeat)  

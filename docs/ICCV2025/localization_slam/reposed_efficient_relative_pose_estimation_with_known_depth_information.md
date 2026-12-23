@@ -13,8 +13,12 @@ tags:
   - "多视图几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePoseD: Efficient Relative Pose Estimation with Known Depth Information
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/](https://papernotes.org/ICCV2025/localization_slam/reposed_efficient_relative_pose_estimation_with_known_depth_information/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.07742](https://arxiv.org/abs/2501.07742)  
 **代码**: 即将公开  

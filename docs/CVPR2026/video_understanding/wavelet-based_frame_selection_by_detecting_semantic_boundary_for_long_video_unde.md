@@ -14,8 +14,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/](https://papernotes.org/CVPR2026/video_understanding/wavelet-based_frame_selection_by_detecting_semantic_boundary_for_long_video_unde/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.00512](https://arxiv.org/abs/2603.00512)  
 **代码**: [MAC-AutoML/WFS-SB](https://github.com/MAC-AutoML/WFS-SB)  

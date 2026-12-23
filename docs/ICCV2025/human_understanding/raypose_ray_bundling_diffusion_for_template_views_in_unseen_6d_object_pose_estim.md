@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayPose: Ray Bundling Diffusion for Template Views in Unseen 6D Object Pose Estimation
+
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/](https://papernotes.org/ICCV2025/human_understanding/raypose_ray_bundling_diffusion_for_template_views_in_unseen_6d_object_pose_estim/)  
 
 ## 元信息
 - **会议**: ICCV 2025

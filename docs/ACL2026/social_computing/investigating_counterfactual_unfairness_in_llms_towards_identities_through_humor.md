@@ -13,8 +13,12 @@ tags:
   - "社会特权层级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Counterfactual Unfairness in LLMs towards Identities through Humor
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/](https://papernotes.org/ACL2026/social_computing/investigating_counterfactual_unfairness_in_llms_towards_identities_through_humor/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18729](https://arxiv.org/abs/2604.18729)  
 **代码**: [GitHub](https://github.com/) (Code and Dataset 已提供)  

@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Evolving Acting and Forecasting for Language Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/](https://papernotes.org/ICLR2027/llm_agent/co-evolving_acting_and_forecasting_for_language_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20597](https://arxiv.org/abs/2610.20597)  
 **OpenReview**: [https://openreview.net/forum?id=cESlRJI2Yk](https://openreview.net/forum?id=cESlRJI2Yk)  

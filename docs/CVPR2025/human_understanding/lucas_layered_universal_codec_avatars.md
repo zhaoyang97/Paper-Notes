@@ -15,8 +15,12 @@ tags:
   - "real-time rendering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUCAS: Layered Universal Codec Avatars
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/](https://papernotes.org/CVPR2025/human_understanding/lucas_layered_universal_codec_avatars/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19739](https://arxiv.org/abs/2502.19739)  
 **代码**: [https://lsn33096.github.io/LUCAS/](https://lsn33096.github.io/LUCAS/)  

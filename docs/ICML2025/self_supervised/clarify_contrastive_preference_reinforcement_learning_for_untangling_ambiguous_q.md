@@ -13,8 +13,12 @@ tags:
   - "离线RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARIFY: Contrastive Preference Reinforcement Learning for Untangling Ambiguous Queries
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/](https://papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.00388](https://arxiv.org/abs/2506.00388)  
 **代码**: 无  

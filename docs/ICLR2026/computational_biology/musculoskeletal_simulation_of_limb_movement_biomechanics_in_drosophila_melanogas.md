@@ -15,8 +15,12 @@ tags:
   - "肌肉协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/](https://papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lEjX1getx](https://openreview.net/forum?id=6lEjX1getx)  
 **代码**: 待确认  

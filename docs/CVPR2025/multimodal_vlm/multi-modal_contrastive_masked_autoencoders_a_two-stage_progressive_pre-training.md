@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Two-Stage Progressive Pre-training using Multi-Modal Contrastive Masked Autoencoders
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/](https://papernotes.org/CVPR2025/multimodal_vlm/multi-modal_contrastive_masked_autoencoders_a_two-stage_progressive_pre-training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.02245](https://arxiv.org/abs/2408.02245)  
 **代码**: 无  

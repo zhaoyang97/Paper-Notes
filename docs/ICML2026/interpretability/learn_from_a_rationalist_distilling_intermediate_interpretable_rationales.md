@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn from A Rationalist: Distilling Intermediate Interpretable Rationales
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/](https://papernotes.org/ICML2026/interpretability/learn_from_a_rationalist_distilling_intermediate_interpretable_rationales/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22531](https://arxiv.org/abs/2601.22531)  
 **代码**: https://github.com/JiayiDai/REKD (有)  

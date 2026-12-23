@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PD²GS: Part-Level Decoupling and Continuous Deformation of Articulated Objects via Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/](https://papernotes.org/ICLR2026/3d_understanding/pd2gs_part-level_decoupling_and_continuous_deformation_of_articulated_objects_vi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.09663](https://arxiv.org/abs/2506.09663)  
 **代码**: 有  

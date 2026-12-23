@@ -13,8 +13,12 @@ tags:
   - "编辑效率奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSRP: Chain-of-Thought Reasoning for Chinese Text Correction via Reinforcement Learning with Efficiency-Aware Rewards
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/](https://papernotes.org/ACL2026/llm_reasoning/csrp_chain-of-thought_reasoning_for_chinese_text_correction_via_reinforcement_le/)  
 **会议**: ACL2026  
 **arXiv**: [2606.00020](https://arxiv.org/abs/2606.00020)  
 **代码**: https://github.com/TW-NLP/ChineseErrorCorrector  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realistic Face Reconstruction from Facial Embeddings via Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/](https://papernotes.org/AAAI2026/image_generation/realistic_face_reconstruction_from_facial_embeddings_via_diffusion_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.13168](https://arxiv.org/abs/2602.13168)  
 **代码**: 无  

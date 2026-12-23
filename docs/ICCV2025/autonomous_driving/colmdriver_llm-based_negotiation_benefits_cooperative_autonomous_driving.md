@@ -14,8 +14,12 @@ tags:
   - "CARLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLMDriver: LLM-based Negotiation Benefits Cooperative Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/colmdriver_llm-based_negotiation_benefits_cooperative_autonomous_driving/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08683](https://arxiv.org/abs/2503.08683)  
 **代码**: [cxliu0314/CoLMDriver](https://github.com/cxliu0314/CoLMDriver)  

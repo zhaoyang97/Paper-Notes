@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mixing_expert_knowledge_bring_human_thoughts_back_to_the_game_of_go/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixing Expert Knowledge: Bring Human Thoughts Back to the Game of Go
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mixing_expert_knowledge_bring_human_thoughts_back_to_the_game_of_go/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mixing_expert_knowledge_bring_human_thoughts_back_to_the_game_of_go/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.16447](https://arxiv.org/abs/2601.16447)  
 **代码**: [GitHub](https://github.com/Entarochuan/LoGos)  

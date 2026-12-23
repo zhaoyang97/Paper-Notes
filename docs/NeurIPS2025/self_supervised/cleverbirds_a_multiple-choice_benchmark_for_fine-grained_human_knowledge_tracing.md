@@ -14,8 +14,12 @@ tags:
   - "鸟类识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CleverBirds: A Multiple-Choice Benchmark for Fine-grained Human Knowledge Tracing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/](https://papernotes.org/NeurIPS2025/self_supervised/cleverbirds_a_multiple-choice_benchmark_for_fine-grained_human_knowledge_tracing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08512](https://arxiv.org/abs/2511.08512)  
 **代码**: [https://cleverbirds-benchmark.github.io](https://cleverbirds-benchmark.github.io)  

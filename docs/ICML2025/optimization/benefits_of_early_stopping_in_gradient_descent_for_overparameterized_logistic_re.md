@@ -15,8 +15,12 @@ tags:
   - "maximum margin"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits of Early Stopping in Gradient Descent for Overparameterized Logistic Regression
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/](https://papernotes.org/ICML2025/optimization/benefits_of_early_stopping_in_gradient_descent_for_overparameterized_logistic_re/)  
 **会议**: ICML2025  
 **arXiv**: [2502.13283](https://arxiv.org/abs/2502.13283)  
 **代码**: 无（理论工作）  

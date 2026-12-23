@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Information-Theoretic Criterion for Efficient Data Synthesis
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/](https://papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/)  
 **会议**: ICML2026  
 **arXiv**: [2605.16379](https://arxiv.org/abs/2605.16379)  
 **代码**: 无  

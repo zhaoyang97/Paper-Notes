@@ -13,8 +13,12 @@ tags:
   - "四次方劣化律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Alignment Collapse: When Fine-Tuning Breaks Safety
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/](https://papernotes.org/NeurIPS2026/llm_safety/the_geometry_of_alignment_collapse_when_fine-tuning_breaks_safety/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15799](https://arxiv.org/abs/2602.15799)  
 **OpenReview**: [https://openreview.net/forum?id=ObCQR8ZBAj](https://openreview.net/forum?id=ObCQR8ZBAj)  

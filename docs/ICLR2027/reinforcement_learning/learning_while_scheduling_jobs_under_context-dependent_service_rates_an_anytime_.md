@@ -13,8 +13,12 @@ tags:
   - "容量松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/](https://papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06006](https://arxiv.org/abs/2610.06006)  
 **OpenReview**: [https://openreview.net/forum?id=ZZ2jyq4qFC](https://openreview.net/forum?id=ZZ2jyq4qFC)  

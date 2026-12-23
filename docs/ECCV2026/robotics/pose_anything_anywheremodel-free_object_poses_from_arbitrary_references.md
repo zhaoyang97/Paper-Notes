@@ -13,8 +13,12 @@ tags:
   - "机器人感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose Anything Anywhere: Model-free Object Poses from Arbitrary References
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/](https://papernotes.org/ECCV2026/robotics/pose_anything_anywheremodel-free_object_poses_from_arbitrary_references/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.23634](https://arxiv.org/abs/2606.23634)  
 **代码**: 无  

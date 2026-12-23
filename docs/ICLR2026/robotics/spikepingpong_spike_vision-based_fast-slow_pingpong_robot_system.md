@@ -13,8 +13,12 @@ tags:
   - "高速操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikePingpong: Spike Vision-based Fast-Slow Pingpong Robot System
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/](https://papernotes.org/ICLR2026/robotics/spikepingpong_spike_vision-based_fast-slow_pingpong_robot_system/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d08yOXs1Dl](https://openreview.net/forum?id=d08yOXs1Dl)  
 **代码**: 暂未公开（论文承诺录用后开源）  

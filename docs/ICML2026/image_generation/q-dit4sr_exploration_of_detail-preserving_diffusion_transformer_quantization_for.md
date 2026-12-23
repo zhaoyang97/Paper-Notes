@@ -13,8 +13,12 @@ tags:
   - "Real-ISR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-DiT4SR: Exploration of Detail-Preserving Diffusion Transformer Quantization for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/](https://papernotes.org/ICML2026/image_generation/q-dit4sr_exploration_of_detail-preserving_diffusion_transformer_quantization_for/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01273](https://arxiv.org/abs/2602.01273)  
 **代码**: https://github.com/xunzhang1128/Q-DiT4SR (待开源)  

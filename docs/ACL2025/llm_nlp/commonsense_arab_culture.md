@@ -14,8 +14,12 @@ tags:
   - "ArabCulture"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commonsense Reasoning in Arab Culture
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/](https://papernotes.org/ACL2025/llm_nlp/commonsense_arab_culture/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12788](https://arxiv.org/abs/2502.12788)  
 **代码**: 无  

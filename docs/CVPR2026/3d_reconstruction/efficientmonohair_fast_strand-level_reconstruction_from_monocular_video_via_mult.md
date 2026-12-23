@@ -13,8 +13,12 @@ tags:
   - "隐式-显式混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EfficientMonoHair: Fast Strand-Level Reconstruction from Monocular Video via Multi-View Direction Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/](https://papernotes.org/CVPR2026/3d_reconstruction/efficientmonohair_fast_strand-level_reconstruction_from_monocular_video_via_mult/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_EfficientMonoHair_Fast_Strand-Level_Reconstruction_from_Monocular_Video_via_Multi-View_Direction_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "循环一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoDiff: Correspondence-Consistent Diffusion Model for Fine-grained Style Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/](https://papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eRSuwB78LH](https://openreview.net/forum?id=eRSuwB78LH)  
 **代码**: https://github.com/Wenbo-Nie/CoCoDiff  

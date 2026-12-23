@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Spatial Understanding in Image Generation via Reward Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/](https://papernotes.org/CVPR2026/image_generation/enhancing_spatial_understanding_in_image_generation_via_reward_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.24233](https://arxiv.org/abs/2602.24233)  
 **代码**: 无  

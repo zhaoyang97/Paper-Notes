@@ -13,8 +13,12 @@ tags:
   - "运动分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeArtGS: Articulated Gaussian Splatting Under Free-Moving Scenario
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/](https://papernotes.org/CVPR2026/3d_reconstruction/freeartgs_articulated_gaussian_splatting_under_free-moving_scenario/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22102](https://arxiv.org/abs/2603.22102)  
 **代码**: [https://freeartgs.github.io/](https://freeartgs.github.io/)  

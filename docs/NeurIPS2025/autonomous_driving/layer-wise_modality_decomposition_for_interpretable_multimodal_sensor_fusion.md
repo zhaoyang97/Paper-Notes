@@ -12,8 +12,12 @@ tags:
   - "LRP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer-wise Modality Decomposition for Interpretable Multimodal Sensor Fusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/](https://papernotes.org/NeurIPS2025/autonomous_driving/layer-wise_modality_decomposition_for_interpretable_multimodal_sensor_fusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00859](https://arxiv.org/abs/2511.00859)  
 **代码**: 无  

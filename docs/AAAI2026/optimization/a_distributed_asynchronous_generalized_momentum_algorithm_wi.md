@@ -13,8 +13,12 @@ tags:
   - "线性收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Distributed Asynchronous Generalized Momentum Algorithm Without Delay Bounds
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/](https://papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.08218](https://arxiv.org/abs/2508.08218)  
 **代码**: [GitHub](https://github.com/aaai26tagm-sim/TAGM)  

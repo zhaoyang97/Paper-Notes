@@ -14,8 +14,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/](https://papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mIeKe74W43](https://openreview.net/forum?id=mIeKe74W43)  
 **代码**: 待确认  

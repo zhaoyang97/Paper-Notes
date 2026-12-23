@@ -13,8 +13,12 @@ tags:
   - "视觉质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open-ended Visual Quality Comparison
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.16641](https://arxiv.org/abs/2402.16641)  
 **代码**: [https://huggingface.co/q-future/co-instruct](https://huggingface.co/q-future/co-instruct)  

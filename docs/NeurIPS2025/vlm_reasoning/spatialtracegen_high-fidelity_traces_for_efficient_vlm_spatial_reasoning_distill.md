@@ -13,8 +13,12 @@ tags:
   - "数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialTraceGen: High-Fidelity Traces for Efficient VLM Spatial Reasoning Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/](https://papernotes.org/NeurIPS2025/vlm_reasoning/spatialtracegen_high-fidelity_traces_for_efficient_vlm_spatial_reasoning_distill/)  
 **会议**: NeurIPS 2025 (Workshop on Efficient Reasoning)  
 **arXiv**: [2511.00054](https://arxiv.org/abs/2511.00054)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "无监督评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VocSim：单源音频零样本内容身份识别的无训练基准
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/](https://papernotes.org/ICML2026/audio_speech/vocsim_a_training-free_benchmark_for_zero-shot_content_identity_in_single-source/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.10120](https://arxiv.org/abs/2512.10120)  
 **代码**: 待确认  

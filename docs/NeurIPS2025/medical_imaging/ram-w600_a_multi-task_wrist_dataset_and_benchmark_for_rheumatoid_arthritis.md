@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/](https://papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.05193](https://arxiv.org/abs/2507.05193)  
 **代码**: [GitHub](https://github.com/YSongxiao/RAM-W600)  

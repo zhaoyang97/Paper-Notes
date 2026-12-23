@@ -14,8 +14,12 @@ tags:
   - "actor-critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-RL: Training Language Models for Critiquing Through Two-Stage Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/](https://papernotes.org/ICLR2026/reinforcement_learning/critique-rl_training_language_models_for_critiquing_through_two-stage_reinforcem/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SsUjdSVdUl](https://openreview.net/forum?id=SsUjdSVdUl)  
 **代码**: [https://github.com/WooooDyy/Critique-RL](https://github.com/WooooDyy/Critique-RL)  

@@ -13,8 +13,12 @@ tags:
   - "Agent Security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/](https://papernotes.org/NeurIPS2026/llm_agent/known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14786](https://arxiv.org/abs/2605.14786)  
 **OpenReview**: [https://openreview.net/forum?id=DT4P4Xo3iP](https://openreview.net/forum?id=DT4P4Xo3iP)  

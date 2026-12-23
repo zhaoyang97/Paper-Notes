@@ -13,8 +13,12 @@ tags:
   - "token 范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/](https://papernotes.org/ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MZi9SYPVz5](https://openreview.net/forum?id=MZi9SYPVz5)  
 **代码**: https://github.com/bingjunluo/ST-GridPool  

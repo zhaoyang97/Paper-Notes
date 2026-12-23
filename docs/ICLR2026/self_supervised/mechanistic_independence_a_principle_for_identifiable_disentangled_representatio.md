@@ -13,8 +13,12 @@ tags:
   - "子空间可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Independence: A Principle for Identifiable Disentangled Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/](https://papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0VVdai71xb](https://openreview.net/forum?id=0VVdai71xb)  
 **代码**: 待确认  

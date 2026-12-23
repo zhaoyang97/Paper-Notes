@@ -13,8 +13,12 @@ tags:
   - "融合门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MP-GUI: Modality Perception with MLLMs for GUI Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/](https://papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14021](https://arxiv.org/abs/2503.14021)  
 **代码**: [https://github.com/BigTaige/MP-GUI](https://github.com/BigTaige/MP-GUI)  

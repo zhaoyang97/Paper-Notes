@@ -13,8 +13,12 @@ tags:
   - "natural distribution shift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Know Their Vulnerabilities: Uncover Safety Gaps through Natural Distribution Shifts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/](https://papernotes.org/ACL2025/llm_nlp/llms_know_their_vulnerabilities_uncover_safety_gaps_through_natural_distribution/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.10700](https://arxiv.org/abs/2410.10700)  
 **代码**: [https://github.com/AI45Lab/ActorAttack](https://github.com/AI45Lab/ActorAttack)  

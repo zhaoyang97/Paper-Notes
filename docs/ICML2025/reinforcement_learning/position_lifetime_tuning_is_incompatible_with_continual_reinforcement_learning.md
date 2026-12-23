@@ -13,7 +13,12 @@ tags:
   - "loss of plasticity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Lifetime Tuning is Incompatible with Continual Reinforcement Learning
+
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/](https://papernotes.org/ICML2025/reinforcement_learning/position_lifetime_tuning_is_incompatible_with_continual_reinforcement_learning/)  
 
 ---
 

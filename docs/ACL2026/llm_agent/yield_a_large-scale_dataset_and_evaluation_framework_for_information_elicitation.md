@@ -13,8 +13,12 @@ tags:
   - "POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YIELD: A Large-Scale Dataset and Evaluation Framework for Information Elicitation Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/](https://papernotes.org/ACL2026/llm_agent/yield_a_large-scale_dataset_and_evaluation_framework_for_information_elicitation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10968](https://arxiv.org/abs/2604.10968)  
 **代码**: [https://github.com/infosenselab/yield](https://github.com/infosenselab/yield)  

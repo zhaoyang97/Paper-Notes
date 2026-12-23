@@ -13,8 +13,12 @@ tags:
   - "LoRA 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pusa V1.0: Unlocking Temporal Control in Pretrained Video Diffusion Models via Vectorized Timestep Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/](https://papernotes.org/ICLR2026/video_generation/pusa_v10_unlocking_temporal_control_in_pretrained_video_diffusion_models_via_vec/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4adY8FepXg](https://openreview.net/forum?id=4adY8FepXg)  
 **代码**: 待确认  

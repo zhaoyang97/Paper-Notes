@@ -13,8 +13,12 @@ tags:
   - "结构化刺激"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Linguistic Competence of Language Models through Pre-training with Language Learning Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/](https://papernotes.org/ACL2026/llm_evaluation/enhancing_linguistic_competence_of_language_models_through_pre-training_with_lan/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03448](https://arxiv.org/abs/2601.03448)  
 **代码**: [https://github.com/gucci-j/l2t](https://github.com/gucci-j/l2t)  

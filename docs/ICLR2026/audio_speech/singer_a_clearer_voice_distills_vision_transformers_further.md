@@ -13,8 +13,12 @@ tags:
   - "LoRA适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiNGER: A Clearer Voice Distills Vision Transformers Further
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/](https://papernotes.org/ICLR2026/audio_speech/singer_a_clearer_voice_distills_vision_transformers_further/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20986](https://arxiv.org/abs/2509.20986)  
 **代码**: [github.com/AIRLABkhu/SiNGER](https://github.com/AIRLABkhu/SiNGER)  

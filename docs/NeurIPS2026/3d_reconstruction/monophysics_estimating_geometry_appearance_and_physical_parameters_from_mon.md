@@ -13,8 +13,12 @@ tags:
   - "可微位置图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoPhysics: Estimating Geometry, Appearance, and Physical Parameters from Monocular Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/](https://papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30320](https://arxiv.org/abs/2605.30320)  
 **代码**: [https://daniel03c1.github.io/MonoPhysics/](https://daniel03c1.github.io/MonoPhysics/)  

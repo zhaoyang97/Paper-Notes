@@ -12,8 +12,12 @@ tags:
   - "训练时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/](https://papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00767](https://arxiv.org/abs/2602.00767)  
 **代码**: https://github.com/ (论文页提到 GitHub)  

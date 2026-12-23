@@ -13,8 +13,12 @@ tags:
   - "金融衍生品"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Adversarial Attacks and Training in Deep Hedging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/](https://papernotes.org/NeurIPS2025/llm_safety/distributional_adversarial_attacks_and_training_in_deep_hedging/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.14757](https://arxiv.org/abs/2508.14757)  
 **代码**: [github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging](https://github.com/Guangyi-Mira/Distributional-Adversarial-Attacks-and-Training-in-Deep-Hedging)  

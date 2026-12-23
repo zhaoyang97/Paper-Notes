@@ -13,8 +13,12 @@ tags:
   - "连续层级学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Differentiable Hierarchies in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Learning_Differentiable_Hierarchies_in_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: 待确认  

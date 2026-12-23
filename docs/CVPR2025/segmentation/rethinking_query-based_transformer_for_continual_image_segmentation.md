@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Query-Based Transformer for Continual Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/](https://papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.07831](https://arxiv.org/abs/2507.07831)  
 **代码**: [https://github.com/SooLab/SimCIS](https://github.com/SooLab/SimCIS)  

@@ -12,8 +12,12 @@ tags:
   - "长尾场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing VLA Potentials in Autonomous Driving via Explicit Learning from Failures
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/](https://papernotes.org/CVPR2026/autonomous_driving/unleashing_vla_potentials_in_autonomous_driving_via_explicit_learning_from_failu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html)  
 **领域**: 自动驾驶 / 视觉-语言-动作 (VLA) / 强化学习  

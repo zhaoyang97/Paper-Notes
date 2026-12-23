@@ -13,8 +13,12 @@ tags:
   - "BLEnD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Language and Culture for Evaluating Multilingual Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/](https://papernotes.org/ACL2025/multilingual_mt/disentangle_language_culture/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24635](https://arxiv.org/abs/2505.24635)  
 **代码**: [https://yingjiahao14.github.io/Dual-Evaluation/](https://yingjiahao14.github.io/Dual-Evaluation/)  

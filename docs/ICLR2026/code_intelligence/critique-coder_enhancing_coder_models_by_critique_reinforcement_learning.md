@@ -13,8 +13,12 @@ tags:
   - "反思能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-Coder: Enhancing Coder Models by Critique Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/](https://papernotes.org/ICLR2026/code_intelligence/critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tsuxIeLUsz](https://openreview.net/forum?id=tsuxIeLUsz)  
 **代码**: [项目页](https://tiger-ai-lab.github.io/Critique-Coder)  

@@ -13,8 +13,12 @@ tags:
   - "text-to-video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Prompt Design for Inference-time Scaling in Text-to-Visual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/](https://papernotes.org/CVPR2026/image_generation/rethinking_prompt_design_for_inference-time_scaling_in_text-to-visual_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Rethinking_Prompt_Design_for_Inference-time_Scaling_in_Text-to-Visual_Generation_CVPR_2026_paper.html)  
 **代码**: https://subin-kim-cv.github.io/PRIS （项目页）  

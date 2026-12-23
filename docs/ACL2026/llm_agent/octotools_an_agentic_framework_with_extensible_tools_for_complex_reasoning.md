@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OctoTools: An Agentic Framework with Extensible Tools for Complex Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/](https://papernotes.org/ACL2026/llm_agent/octotools_an_agentic_framework_with_extensible_tools_for_complex_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.11271](https://arxiv.org/abs/2502.11271)  
 **代码**: [https://github.com/octotools/octotools](https://github.com/octotools/octotools)  

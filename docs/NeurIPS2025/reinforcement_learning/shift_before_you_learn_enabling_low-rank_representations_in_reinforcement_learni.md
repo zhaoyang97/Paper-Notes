@@ -13,8 +13,12 @@ tags:
   - "Goal-Conditioned RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shift Before You Learn: Enabling Low-Rank Representations in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/](https://papernotes.org/NeurIPS2025/reinforcement_learning/shift_before_you_learn_enabling_low-rank_representations_in_reinforcement_learni/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2509.05193](https://arxiv.org/abs/2509.05193)  
 **代码**: 无  

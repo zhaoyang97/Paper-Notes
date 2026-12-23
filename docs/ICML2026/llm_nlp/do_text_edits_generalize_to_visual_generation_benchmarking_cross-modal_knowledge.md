@@ -12,8 +12,12 @@ tags:
   - "条件通路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Text Edits Generalize to Visual Generation? Benchmarking Cross-Modal Knowledge Editing in UMMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/](https://papernotes.org/ICML2026/llm_nlp/do_text_edits_generalize_to_visual_generation_benchmarking_cross-modal_knowledge/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00477](https://arxiv.org/abs/2606.00477)  
 **代码**: https://github.com/gxx27/UniKE (有)  

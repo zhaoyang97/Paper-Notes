@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critic-Adviser-Reviser Cyclic Refinement: Towards High-Quality EMR Corpus Generation with LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/](https://papernotes.org/ICLR2026/medical_nlp/criticadviserreviser_cyclic_refinement_towards_high-quality_emr_corpus_generatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7y11BdJIOp](https://openreview.net/forum?id=7y11BdJIOp)  
 **代码**: 无  

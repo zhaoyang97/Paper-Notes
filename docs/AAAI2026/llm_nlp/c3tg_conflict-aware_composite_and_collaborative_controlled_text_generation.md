@@ -13,8 +13,12 @@ tags:
   - "conflict resolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3TG: Conflict-aware, Composite, and Collaborative Controlled Text Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/](https://papernotes.org/AAAI2026/llm_nlp/c3tg_conflict-aware_composite_and_collaborative_controlled_text_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09292](https://arxiv.org/abs/2511.09292)  
 **代码**: 无  

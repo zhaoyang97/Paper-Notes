@@ -13,8 +13,12 @@ tags:
   - "3D CT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARCH: Multi-Agent Radiology Clinical Hierarchy for CT Report Generation
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/](https://papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16175](https://arxiv.org/abs/2604.16175)  
 **代码**: 无  

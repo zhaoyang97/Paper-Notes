@@ -13,8 +13,12 @@ tags:
   - "探针评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perception-Physics Paradox: Probing Scientific Alignment with TC-Bench
 
+**网页版**: [https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/](https://papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24782](https://arxiv.org/abs/2605.24782)  
 **代码**: https://github.com/CausalLearningAI/tc-bench  

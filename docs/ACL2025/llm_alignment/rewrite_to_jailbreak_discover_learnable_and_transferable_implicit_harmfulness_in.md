@@ -13,8 +13,12 @@ tags:
   - "LLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewrite to Jailbreak: Discover Learnable and Transferable Implicit Harmfulness Instruction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/](https://papernotes.org/ACL2025/llm_alignment/rewrite_to_jailbreak_discover_learnable_and_transferable_implicit_harmfulness_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11084](https://arxiv.org/abs/2502.11084)  
 **代码**: [GitHub](https://github.com/ythuang02/R2J/)  

@@ -13,8 +13,12 @@ tags:
   - "信息增益"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Noisy-TVs: Noise-Robust Exploration Via Learning Progress Monitoring
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_noisy-tvs_noise-robust_exploration_via_learning_progress_monitoring/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wzm38DRLhC](https://openreview.net/forum?id=wzm38DRLhC)  
 **代码**: https://github.com/Akuna23Matata/LPM_exploration  

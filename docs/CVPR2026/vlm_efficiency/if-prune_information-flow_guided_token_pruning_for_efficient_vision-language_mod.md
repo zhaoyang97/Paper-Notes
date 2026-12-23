@@ -13,8 +13,12 @@ tags:
   - "信息流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-Prune: Information-Flow Guided Token Pruning for Efficient Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/](https://papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_IF-Prune_Information-Flow_Guided_Token_Pruning_for_Efficient_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/snap-research/EVLM  

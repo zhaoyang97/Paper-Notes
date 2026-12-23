@@ -12,8 +12,12 @@ tags:
   - "词义量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Formulation of Zipf's Meaning-Frequency Law through Contextual Diversity
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/](https://papernotes.org/ACL2025/others/a_new_formulation_of_zipfs_meaning-frequency_law_through_contextual_diversity/)  
 **会议**: ACL 2025 (Outstanding Paper)  
 **代码**: 无  
 **领域**: 其他  

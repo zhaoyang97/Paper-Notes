@@ -13,8 +13,12 @@ tags:
   - "反向 RL shaping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Hidden Reward in Diffusion-Based Policies
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/](https://papernotes.org/ICML2026/image_generation/recovering_hidden_reward_in_diffusion-based_policies/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00623](https://arxiv.org/abs/2605.00623)  
 **代码**: https://github.com/sotaagi/EnergyFlow  

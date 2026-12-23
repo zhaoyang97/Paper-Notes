@@ -13,8 +13,12 @@ tags:
   - "点云引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2D: Sparse to Dense Lifting for 3D Reconstruction with Minimal Inputs
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/](https://papernotes.org/CVPR2026/3d_reconstruction/s2d_sparse_to_dense_lifting_for_3d_reconstruction_with_minimal_inputs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_S2D_Sparse_to_Dense_Lifting_for_3D_Reconstruction_with_Minimal_CVPR_2026_paper.html)  
 **代码**: https://george-attano.github.io/S2D （项目页）  

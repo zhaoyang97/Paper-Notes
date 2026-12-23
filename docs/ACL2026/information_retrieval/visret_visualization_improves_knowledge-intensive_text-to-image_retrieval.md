@@ -13,8 +13,12 @@ tags:
   - "模态投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisRet: Visualization Improves Knowledge-Intensive Text-to-Image Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/](https://papernotes.org/ACL2026/information_retrieval/visret_visualization_improves_knowledge-intensive_text-to-image_retrieval/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.20291](https://arxiv.org/abs/2505.20291)  
 **代码**: [GitHub](https://github.com/xiaowu0162/Visualize-then-Retrieve)  

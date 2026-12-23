@@ -13,8 +13,12 @@ tags:
   - "视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM-CoT: Active Information-driven Multimodal Chain-of-Thought for Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/](https://papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.25699](https://arxiv.org/abs/2509.25699)  
 **代码**: [GitHub](https://anonymous.4open.science/r/AIMCoT)  

@@ -14,8 +14,12 @@ tags:
   - "ROI 提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PicoSAM3: Real-Time In-Sensor Region-of-Interest Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/](https://papernotes.org/CVPR2025/segmentation/picosam3_real-time_in-sensor_region-of-interest_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11917](https://arxiv.org/abs/2603.11917)  
 **代码**: [GitHub](https://github.com/pbonazzi/picosam3)  

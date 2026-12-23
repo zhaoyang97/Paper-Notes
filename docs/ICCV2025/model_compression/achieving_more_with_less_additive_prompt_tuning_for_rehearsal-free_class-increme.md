@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving More with Less: Additive Prompt Tuning for Rehearsal-Free Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/](https://papernotes.org/ICCV2025/model_compression/achieving_more_with_less_additive_prompt_tuning_for_rehearsal-free_class-increme/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 模型压缩  

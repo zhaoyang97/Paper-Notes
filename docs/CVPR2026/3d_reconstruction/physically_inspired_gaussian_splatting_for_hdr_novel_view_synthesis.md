@@ -13,8 +13,12 @@ tags:
   - "光照引导梯度缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physically Inspired Gaussian Splatting for HDR Novel View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28020](https://arxiv.org/abs/2603.28020)  
 **代码**: [https://huimin-zeng.github.io/PhysHDR-GS/](https://huimin-zeng.github.io/PhysHDR-GS/)  

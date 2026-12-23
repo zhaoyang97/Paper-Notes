@@ -14,8 +14,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cartridges: Lightweight and General-Purpose Long Context Representations via Self-Study
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/](https://papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0k5w8O0SNg](https://openreview.net/forum?id=0k5w8O0SNg)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "momentum 与 batch size"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability Analysis of Sharpness-Aware Minimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/](https://papernotes.org/ICML2026/optimization/stability_analysis_of_sharpness-aware_minimization/)  
 **会议**: ICML 2026  
 **arXiv**: [2301.06308](https://arxiv.org/abs/2301.06308)  
 **代码**: 无  

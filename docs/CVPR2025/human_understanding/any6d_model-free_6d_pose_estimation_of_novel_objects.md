@@ -14,8 +14,12 @@ tags:
   - "render-and-compare"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any6D: Model-free 6D Pose Estimation of Novel Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/](https://papernotes.org/CVPR2025/human_understanding/any6d_model-free_6d_pose_estimation_of_novel_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18673](https://arxiv.org/abs/2503.18673)  
 **代码**: [项目页面](https://taeyeop.com/any6d)  

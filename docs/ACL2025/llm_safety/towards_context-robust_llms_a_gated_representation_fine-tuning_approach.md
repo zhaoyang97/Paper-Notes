@@ -13,8 +13,12 @@ tags:
   - "知识冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Context-Robust LLMs: A Gated Representation Fine-tuning Approach
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/](https://papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14100](https://arxiv.org/abs/2502.14100)  
 **代码**: 无  

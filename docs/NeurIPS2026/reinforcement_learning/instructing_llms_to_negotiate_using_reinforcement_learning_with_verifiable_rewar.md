@@ -13,8 +13,12 @@ tags:
   - "大语言模型智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instructing LLMs to Negotiate using Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/](https://papernotes.org/NeurIPS2026/reinforcement_learning/instructing_llms_to_negotiate_using_reinforcement_learning_with_verifiable_rewar/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.09855](https://arxiv.org/abs/2604.09855)  
 **OpenReview**: [https://openreview.net/forum?id=DzsyxOSHOZ](https://openreview.net/forum?id=DzsyxOSHOZ)  

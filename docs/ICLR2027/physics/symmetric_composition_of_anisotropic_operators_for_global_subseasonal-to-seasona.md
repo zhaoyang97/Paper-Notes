@@ -13,8 +13,12 @@ tags:
   - "气候预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetric Composition of Anisotropic Operators for Global Subseasonal-to-Seasonal Climate Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/](https://papernotes.org/ICLR2027/physics/symmetric_composition_of_anisotropic_operators_for_global_subseasonal-to-seasona/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.15040](https://arxiv.org/abs/2602.15040)  
 **OpenReview**: [https://openreview.net/forum?id=tU0NdZmxRD](https://openreview.net/forum?id=tU0NdZmxRD)  

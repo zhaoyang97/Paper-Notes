@@ -13,8 +13,12 @@ tags:
   - "点云分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Scene-Contextualized Incremental Few-Shot 3D Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/](https://papernotes.org/CVPR2025/3d_understanding/scope_scene-contextualized_incremental_few-shot_3d_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.06572](https://arxiv.org/abs/2603.06572)  
 **代码**: [GitHub](https://github.com/thengane/SCOPE)  

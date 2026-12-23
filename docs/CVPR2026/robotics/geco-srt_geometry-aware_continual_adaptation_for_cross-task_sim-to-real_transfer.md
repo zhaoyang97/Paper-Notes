@@ -13,8 +13,12 @@ tags:
   - "经验回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeCo-SRT: Geometry-aware Continual Adaptation for Cross-Task Sim-to-Real Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/](https://papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_GeCo-SRT_Geometry-aware_Continual_Adaptation_for_Cross-Task_Sim-to-Real_Transfer_CVPR_2026_paper.html)  
 **代码**: 有（论文称已开源，链接见 CVF 论文页）  

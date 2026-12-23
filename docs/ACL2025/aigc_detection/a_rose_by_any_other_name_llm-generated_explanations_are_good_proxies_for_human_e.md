@@ -13,8 +13,12 @@ tags:
   - "标注分歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Rose by Any Other Name: LLM-Generated Explanations Are Good Proxies for Human Explanations to Collect Label Distributions on NLI
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/](https://papernotes.org/ACL2025/aigc_detection/a_rose_by_any_other_name_llm-generated_explanations_are_good_proxies_for_human_e/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13942](https://arxiv.org/abs/2412.13942)  
 **代码**: [https://github.com/mainlp/MJD-Estimator](https://github.com/mainlp/MJD-Estimator)  

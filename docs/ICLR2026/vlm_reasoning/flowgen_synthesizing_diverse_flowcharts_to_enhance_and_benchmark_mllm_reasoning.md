@@ -13,8 +13,12 @@ tags:
   - "跨渲染器泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowGen: Synthesizing Diverse Flowcharts to Enhance and Benchmark MLLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uimrBBfDCH](https://openreview.net/forum?id=uimrBBfDCH)  
 **代码**: [https://github.com/nju-websoft/FlowGen](https://github.com/nju-websoft/FlowGen)  

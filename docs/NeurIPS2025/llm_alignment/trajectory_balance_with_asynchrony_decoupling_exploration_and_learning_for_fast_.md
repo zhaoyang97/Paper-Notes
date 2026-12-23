@@ -13,8 +13,12 @@ tags:
   - "GFlowNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Balance with Asynchrony: Decoupling Exploration and Learning for Fast, Scalable LLM Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/](https://papernotes.org/NeurIPS2025/llm_alignment/trajectory_balance_with_asynchrony_decoupling_exploration_and_learning_for_fast_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.18929](https://arxiv.org/abs/2503.18929)  
 **代码**: [GitHub](https://github.com/bbartoldson/TBA)  

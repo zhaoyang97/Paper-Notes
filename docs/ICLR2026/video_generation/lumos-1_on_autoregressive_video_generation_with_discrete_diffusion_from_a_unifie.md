@@ -12,8 +12,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lumos-1: On Autoregressive Video Generation with Discrete Diffusion from a Unified Model Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/](https://papernotes.org/ICLR2026/video_generation/lumos-1_on_autoregressive_video_generation_with_discrete_diffusion_from_a_unifie/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.08801](https://arxiv.org/abs/2507.08801)  
 **代码**: [https://github.com/alibaba-damo-academy/Lumos](https://github.com/alibaba-damo-academy/Lumos)  

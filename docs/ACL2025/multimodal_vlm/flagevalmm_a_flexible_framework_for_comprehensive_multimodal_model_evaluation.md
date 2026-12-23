@@ -13,8 +13,12 @@ tags:
   - "解耦架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlagEvalMM: A Flexible Framework for Comprehensive Multimodal Model Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/](https://papernotes.org/ACL2025/multimodal_vlm/flagevalmm_a_flexible_framework_for_comprehensive_multimodal_model_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09081](https://arxiv.org/abs/2506.09081)  
 **代码**: [https://github.com/flageval-baai/FlagEvalMM](https://github.com/flageval-baai/FlagEvalMM)  

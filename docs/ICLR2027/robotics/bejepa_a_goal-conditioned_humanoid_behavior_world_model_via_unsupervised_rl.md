@@ -13,8 +13,12 @@ tags:
   - "后继特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/](https://papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23127](https://arxiv.org/abs/2610.23127)  
 **OpenReview**: [https://openreview.net/forum?id=0Krw9xEhhn](https://openreview.net/forum?id=0Krw9xEhhn)  

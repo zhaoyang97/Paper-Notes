@@ -13,8 +13,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseSteer: Steering Small Language Models towards Dense Math Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/densesteer_steering_small_language_models_towards_dense_math_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29247](https://arxiv.org/abs/2605.29247)  
 **代码**: https://github.com/oyy2000/DenseSteer  

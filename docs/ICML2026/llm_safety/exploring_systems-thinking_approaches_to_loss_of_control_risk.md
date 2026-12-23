@@ -14,8 +14,12 @@ tags:
   - "前沿AI内部部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Systems-Thinking Approaches to Loss of Control Risk
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/](https://papernotes.org/ICML2026/llm_safety/exploring_systems-thinking_approaches_to_loss_of_control_risk/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13474](https://arxiv.org/abs/2606.13474)  
 **代码**: 无（分析/立场论文）  

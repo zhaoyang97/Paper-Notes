@@ -13,8 +13,12 @@ tags:
   - "神经符号协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/](https://papernotes.org/ICLR2026/vlm_reasoning/autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PVtZnUh04m](https://openreview.net/forum?id=PVtZnUh04m)  
 **代码**: 待确认  

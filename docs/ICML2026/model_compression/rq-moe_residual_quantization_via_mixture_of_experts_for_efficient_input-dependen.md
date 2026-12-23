@@ -13,8 +13,12 @@ tags:
   - "Normalized Residual Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RQ-MoE: Residual Quantization via Mixture of Experts for Efficient Input-Dependent Vector Compression
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/](https://papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14359](https://arxiv.org/abs/2605.14359)  
 **代码**: [KDEGroup/RQ-MoE](https://github.com/KDEGroup/RQ-MoE)  

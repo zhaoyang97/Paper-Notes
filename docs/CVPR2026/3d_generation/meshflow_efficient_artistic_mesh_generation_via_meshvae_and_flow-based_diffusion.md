@@ -13,8 +13,12 @@ tags:
   - "非自回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshFlow: Efficient Artistic Mesh Generation via MeshVAE and Flow-based Diffusion Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/](https://papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MeshFlow_Efficient_Artistic_Mesh_Generation_via_MeshVAE_and_Flow-based_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  

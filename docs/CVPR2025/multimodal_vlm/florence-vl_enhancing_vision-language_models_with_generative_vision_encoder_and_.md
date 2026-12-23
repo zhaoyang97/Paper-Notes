@@ -13,8 +13,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Florence-VL: Enhancing Vision-Language Models with Generative Vision Encoder and Depth-Breadth Fusion
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/](https://papernotes.org/CVPR2025/multimodal_vlm/florence-vl_enhancing_vision-language_models_with_generative_vision_encoder_and_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04424](https://arxiv.org/abs/2412.04424)  
 **代码**: [https://github.com/JiuhaiChen/Florence-VL](https://github.com/JiuhaiChen/Florence-VL)  

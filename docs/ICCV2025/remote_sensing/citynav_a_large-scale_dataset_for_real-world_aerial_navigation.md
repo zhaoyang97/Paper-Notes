@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CityNav: A Large-Scale Dataset for Real-World Aerial Navigation
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/](https://papernotes.org/ICCV2025/remote_sensing/citynav_a_large-scale_dataset_for_real-world_aerial_navigation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.14240](https://arxiv.org/abs/2406.14240)  
 **代码**: [项目页面](https://water-cookie.github.io/city-nav-proj/)  

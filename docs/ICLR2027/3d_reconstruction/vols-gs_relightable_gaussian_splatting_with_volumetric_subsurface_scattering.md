@@ -13,8 +13,12 @@ tags:
   - "逆渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/](https://papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04007](https://arxiv.org/abs/2610.04007)  
 **OpenReview**: [https://openreview.net/forum?id=RWcRiQ45vV](https://openreview.net/forum?id=RWcRiQ45vV)  

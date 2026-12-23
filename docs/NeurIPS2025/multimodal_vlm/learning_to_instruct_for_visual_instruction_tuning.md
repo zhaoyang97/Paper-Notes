@@ -14,8 +14,12 @@ tags:
   - "captioning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Instruct for Visual Instruction Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_to_instruct_for_visual_instruction_tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.22215](https://arxiv.org/abs/2503.22215)  
 **代码**: [https://github.com/Feng-Hong/L2T](https://github.com/Feng-Hong/L2T)  

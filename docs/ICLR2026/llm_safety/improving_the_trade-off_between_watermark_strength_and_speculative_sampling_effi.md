@@ -14,8 +14,12 @@ tags:
   - "伪随机接受"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Trade-off Between Watermark Strength and Speculative Sampling Efficiency for Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/](https://papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01428](https://arxiv.org/abs/2602.01428)  
 **代码**: [GitHub](https://github.com/hwq0726/watermark-tradeoff)  

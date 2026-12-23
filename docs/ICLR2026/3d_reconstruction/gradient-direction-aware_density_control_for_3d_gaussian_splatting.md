@@ -14,8 +14,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Direction-Aware Density Control for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/gradient-direction-aware_density_control_for_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **代码**: https://github.com/zzcqz/GDAGS  
 **领域**: 重建与渲染  

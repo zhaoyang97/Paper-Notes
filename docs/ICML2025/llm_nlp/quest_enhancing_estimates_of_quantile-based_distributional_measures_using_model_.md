@@ -13,8 +13,12 @@ tags:
   - "LLM自动评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuEst: Enhancing Estimates of Quantile-Based Distributional Measures Using Model Predictions
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/](https://papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.05220](https://arxiv.org/abs/2507.05220)  
 **代码**: [btleyre/quest](https://github.com/btleyre/quest)  

@@ -13,8 +13,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Graph Hypernetworks for Neural Program Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/](https://papernotes.org/ICLR2026/graph_learning/structure-aware_graph_hypernetworks_for_neural_program_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x7zOzUwtR7](https://openreview.net/forum?id=x7zOzUwtR7)  
 **代码**: 有（论文 App. F 承诺开源完整代码与数据集）  

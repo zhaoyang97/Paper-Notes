@@ -13,8 +13,12 @@ tags:
   - "自适应工具使用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nUGPEmQ2ut](https://openreview.net/forum?id=nUGPEmQ2ut)  
 **代码**: https://github.com/ssmisya/AdaReasoner  

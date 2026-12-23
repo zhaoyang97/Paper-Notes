@@ -13,8 +13,12 @@ tags:
   - "最小二乘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LS-ViT: Least-Squares Hessian Based Block Reconstruction for Low-Bit Post-Training Quantization of Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/](https://papernotes.org/CVPR2026/vlm_efficiency/ls-vit_least-squares_hessian_based_block_reconstruction_for_low-bit_post-trainin/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hwang_LS-ViT_Least-Squares_Hessian_Based_Block_Reconstruction_for_Low-Bit_Post-Training_Quantization_CVPR_2026_paper.html)  
 **代码**: https://github.com/hhh7748/LS-ViT  

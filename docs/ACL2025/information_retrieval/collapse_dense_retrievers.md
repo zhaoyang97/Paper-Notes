@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collapse of Dense Retrievers: Short, Early, and Literal Biases Outranking Factual Evidence
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/](https://papernotes.org/ACL2025/information_retrieval/collapse_dense_retrievers/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.05037](https://arxiv.org/abs/2503.05037)  
 **领域**: 信息检索 / NLP  

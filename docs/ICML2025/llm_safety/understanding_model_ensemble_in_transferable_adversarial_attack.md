@@ -13,8 +13,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Model Ensemble in Transferable Adversarial Attack
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/](https://papernotes.org/ICML2025/llm_safety/understanding_model_ensemble_in_transferable_adversarial_attack/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.06851](https://arxiv.org/abs/2410.06851)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "像素级特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global-to-Pixel Regression for Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/](https://papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解  

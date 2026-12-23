@@ -13,8 +13,12 @@ tags:
   - "证据评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/](https://papernotes.org/NeurIPS2025/medical_nlp/cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11985](https://arxiv.org/abs/2510.11985)  
 **代码**: [GitHub](https://github.com/owencqueen/cgbench)  

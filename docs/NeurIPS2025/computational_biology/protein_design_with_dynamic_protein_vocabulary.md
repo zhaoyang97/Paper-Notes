@@ -13,8 +13,12 @@ tags:
   - "功能对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Design with Dynamic Protein Vocabulary
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/](https://papernotes.org/NeurIPS2025/computational_biology/protein_design_with_dynamic_protein_vocabulary/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18966](https://arxiv.org/abs/2505.18966)  
 **代码**: [GitHub](https://github.com/sornkL/ProDVa)  

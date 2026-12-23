@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MD2E: Modeling Depth-to-Edge Cues for Monocular Metric Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/md2e_modeling_depth-to-edge_cues_for_monocular_metric_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ning_MD2E_Modeling_Depth-to-Edge_Cues_for_Monocular_Metric_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://2j472no.github.io/MD2E/ （代码是否开源未明确 ⚠️）  

@@ -13,8 +13,12 @@ tags:
   - "多模态轨迹学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenEvolve: Self-Evolving Image Generation Agents via Tool-Orchestrated Visual Experience Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/](https://papernotes.org/NeurIPS2026/image_generation/genevolve_self-evolving_image_generation_agents_via_tool-orchestrated_visual_exp/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21605](https://arxiv.org/abs/2605.21605)  
 **OpenReview**: [https://openreview.net/forum?id=1wiUEkM8XE](https://openreview.net/forum?id=1wiUEkM8XE)  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Creativity or Brute Force? Using Brainteasers as a Window into the Problem-Solving Abilities of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/](https://papernotes.org/NeurIPS2025/llm_evaluation/creativity_or_brute_force_using_brainteasers_as_a_window_into_the_problem-solvin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10844](https://arxiv.org/abs/2505.10844)  
 **代码**: [https://github.com/stephenxia1/brainteasers](https://github.com/stephenxia1/brainteasers)  

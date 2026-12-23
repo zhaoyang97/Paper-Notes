@@ -13,8 +13,12 @@ tags:
   - "查询驱动检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relink: Constructing Query-Driven Evidence Graph On-the-Fly for GraphRAG
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/](https://papernotes.org/AAAI2026/graph_learning/relink_constructing_query-driven_evidence_graph_on-the-fly_for_graphrag/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07192](https://arxiv.org/abs/2601.07192)  
 **代码**: [GitHub](https://github.com/DMiC-Lab-HFUT/Relink)  

@@ -14,8 +14,12 @@ tags:
   - "人体动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoBind: Motion Binding for Fine-Grained IMU-Video Pose Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/](https://papernotes.org/CVPR2026/human_understanding/mobind_motion_binding_for_fine-grained_imu-video_pose_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_MoBind_Motion_Binding_for_Fine-Grained_IMU-Video_Pose_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/bbvisual/MoBind  

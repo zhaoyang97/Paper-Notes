@@ -13,8 +13,12 @@ tags:
   - "学习率平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Learning Rates Across Layers: Exact Two-Step Dynamics and Optimal Scaling in Linear Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/](https://papernotes.org/ICML2026/optimization/balancing_learning_rates_across_layers_exact_two-step_dynamics_and_optimal_scali/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00340](https://arxiv.org/abs/2606.00340)  
 **代码**: https://github.com/TDCSZ327/Layer-Balancing  

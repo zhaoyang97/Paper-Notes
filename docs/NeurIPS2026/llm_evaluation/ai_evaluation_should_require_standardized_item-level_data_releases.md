@@ -13,8 +13,12 @@ tags:
   - "OpenEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Evaluation Should Require Standardized Item-Level Data Releases
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/](https://papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03244](https://arxiv.org/abs/2604.03244)  
 **OpenReview**: [https://openreview.net/forum?id=MTjR4BxEXy](https://openreview.net/forum?id=MTjR4BxEXy)  

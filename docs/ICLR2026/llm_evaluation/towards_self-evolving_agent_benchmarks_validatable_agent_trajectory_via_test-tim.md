@@ -13,8 +13,12 @@ tags:
   - "任务演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Self-Evolving Agent Benchmarks: Validatable Agent Trajectory via Test-Time Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/](https://papernotes.org/ICLR2026/llm_evaluation/towards_self-evolving_agent_benchmarks_validatable_agent_trajectory_via_test-tim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2H03gm4Rq6](https://openreview.net/forum?id=2H03gm4Rq6)  
 **代码**: https://github.com/titanwings/trace-benchmark-evolving  

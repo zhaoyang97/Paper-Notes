@@ -13,8 +13,12 @@ tags:
   - "BIRD基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/](https://papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iMkvR2ICSE](https://openreview.net/forum?id=iMkvR2ICSE)  
 **代码**: 待确认  

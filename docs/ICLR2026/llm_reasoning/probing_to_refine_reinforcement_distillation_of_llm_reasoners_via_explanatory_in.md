@@ -13,8 +13,12 @@ tags:
   - "多轮对话奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing to Refine: Reinforcement Distillation of LLMs via Explanatory Inversion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/](https://papernotes.org/ICLR2026/llm_reasoning/probing_to_refine_reinforcement_distillation_of_llm_reasoners_via_explanatory_in/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rkIw2GqYEt](https://openreview.net/forum?id=rkIw2GqYEt)  
 **代码**: https://github.com/Zhen-Tan-dmml/ExGRPO  

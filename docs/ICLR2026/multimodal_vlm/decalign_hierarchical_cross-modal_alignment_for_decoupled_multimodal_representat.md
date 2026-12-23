@@ -13,8 +13,12 @@ tags:
   - "最大均值差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecAlign: Hierarchical Cross-Modal Alignment for Decoupled Multimodal Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/](https://papernotes.org/ICLR2026/multimodal_vlm/decalign_hierarchical_cross-modal_alignment_for_decoupled_multimodal_representat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LasUPe2UxG](https://openreview.net/forum?id=LasUPe2UxG)  
 **代码**: https://taco-group.github.io/DecAlign/ （项目页）  

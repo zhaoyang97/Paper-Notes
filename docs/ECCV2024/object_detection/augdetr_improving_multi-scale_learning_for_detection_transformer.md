@@ -13,8 +13,12 @@ tags:
   - "跨层融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AugDETR: Improving Multi-scale Learning for Detection Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/](https://papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 目标检测  

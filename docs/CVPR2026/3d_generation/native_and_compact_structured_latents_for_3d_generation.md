@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Native and Compact Structured Latents for 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/](https://papernotes.org/CVPR2026/3d_generation/native_and_compact_structured_latents_for_3d_generation/)  
 **会议**: CVPR 2026 (Best Student Paper)  
 **arXiv**: [2512.14692](https://arxiv.org/abs/2512.14692)  
 **代码**: [GitHub](https://github.com/microsoft/TRELLIS.2)（已开源；即 TRELLIS.2，模型 TRELLIS.2-4B 已上 HuggingFace）  

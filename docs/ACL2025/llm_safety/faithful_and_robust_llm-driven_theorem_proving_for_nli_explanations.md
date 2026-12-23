@@ -13,8 +13,12 @@ tags:
   - "忠实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful and Robust LLM-Driven Theorem Proving for NLI Explanations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/](https://papernotes.org/ACL2025/llm_safety/faithful_and_robust_llm-driven_theorem_proving_for_nli_explanations/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24264](https://arxiv.org/abs/2505.24264)  
 **代码**: 无  

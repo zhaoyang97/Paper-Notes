@@ -13,8 +13,12 @@ tags:
   - "单事件挖掘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Semantically Consistent Dataset for Data-Efficient Query-Based Universal Sound Separation
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/](https://papernotes.org/ICML2026/audio_speech/a_semantically_consistent_dataset_for_data-efficient_query-based_universal_sound/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22599](https://arxiv.org/abs/2601.22599)  
 **代码**: https://cslikai.cn/Hive  

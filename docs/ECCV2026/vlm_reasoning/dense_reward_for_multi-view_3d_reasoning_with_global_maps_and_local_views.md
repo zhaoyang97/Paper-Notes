@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Reward for Multi-View 3D Reasoning with Global Maps and Local Views
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/](https://papernotes.org/ECCV2026/vlm_reasoning/dense_reward_for_multi-view_3d_reasoning_with_global_maps_and_local_views/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23557](https://arxiv.org/abs/2606.23557)  
 **代码**: [https://github.com/kaist-cvml/dr-mv3d](https://github.com/kaist-cvml/dr-mv3d)  

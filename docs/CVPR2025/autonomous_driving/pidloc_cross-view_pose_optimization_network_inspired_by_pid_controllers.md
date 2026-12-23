@@ -13,8 +13,12 @@ tags:
   - "卫星图像匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/pidloc_cross-view_pose_optimization_network_inspired_by_pid_controllers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIDLoc: Cross-View Pose Optimization Network Inspired by PID Controllers
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/pidloc_cross-view_pose_optimization_network_inspired_by_pid_controllers/](https://papernotes.org/CVPR2025/autonomous_driving/pidloc_cross-view_pose_optimization_network_inspired_by_pid_controllers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02388](https://arxiv.org/abs/2503.02388)  
 **代码**: 无  

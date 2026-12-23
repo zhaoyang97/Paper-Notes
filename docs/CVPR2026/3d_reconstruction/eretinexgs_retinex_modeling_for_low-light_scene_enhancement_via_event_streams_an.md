@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # eRetinexGS: Retinex Modeling for Low-Light Scene Enhancement via Event Streams and 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/](https://papernotes.org/CVPR2026/3d_reconstruction/eretinexgs_retinex_modeling_for_low-light_scene_enhancement_via_event_streams_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_eRetinexGS_Retinex_Modeling_for_Low-Light_Scene_Enhancement_via_Event_Streams_CVPR_2026_paper.html)  
 **代码**: 项目页 https://zju-bmi-lab.github.io/eRetinexGS-homepage/ （未见开源 code 仓库）  

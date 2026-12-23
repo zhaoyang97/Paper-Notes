@@ -14,8 +14,12 @@ tags:
   - "合作原则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Enable Effective Cooperation Between Humans and NLP Models: A Survey of Principles, Formalizations, and Beyond
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/](https://papernotes.org/ACL2025/llm_nlp/human_nlp_cooperation_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.05714](https://arxiv.org/abs/2501.05714)  
 **代码**: 无  

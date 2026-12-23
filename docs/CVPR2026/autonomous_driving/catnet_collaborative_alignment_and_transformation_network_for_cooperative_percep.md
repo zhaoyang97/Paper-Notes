@@ -13,8 +13,12 @@ tags:
   - "中间特征融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CATNet: Collaborative Alignment and Transformation Network for Cooperative Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/](https://papernotes.org/CVPR2026/autonomous_driving/catnet_collaborative_alignment_and_transformation_network_for_cooperative_percep/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_CATNet_Collaborative_Alignment_and_Transformation_Network_for_Cooperative_Perception_CVPR_2026_paper.html)  
 **代码**: 无  

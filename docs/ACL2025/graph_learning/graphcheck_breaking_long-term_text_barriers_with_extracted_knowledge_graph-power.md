@@ -12,7 +12,12 @@ tags:
   - "幻觉检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphCheck: Breaking Long-Term Text Barriers with Extracted Knowledge Graph-Powered Fact-Checking
+
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/](https://papernotes.org/ACL2025/graph_learning/graphcheck_breaking_long-term_text_barriers_with_extracted_knowledge_graph-power/)  
 
 | 会议 | 领域 | arXiv | 代码 |
 |------|------|-------|------|

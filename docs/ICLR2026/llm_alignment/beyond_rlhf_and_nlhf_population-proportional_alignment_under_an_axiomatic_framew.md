@@ -14,8 +14,12 @@ tags:
   - "公理化框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond RLHF and NLHF: Population-Proportional Alignment under an Axiomatic Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/](https://papernotes.org/ICLR2026/llm_alignment/beyond_rlhf_and_nlhf_population-proportional_alignment_under_an_axiomatic_framew/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05619](https://arxiv.org/abs/2506.05619)  
 **代码**: 补充材料中包含实验代码  

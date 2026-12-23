@@ -13,8 +13,12 @@ tags:
   - "概率论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Role of Prompting Strategies in LLM Test-Time Scaling: A Perspective of Probability Theory
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/](https://papernotes.org/ACL2025/llm_reasoning/rethinking_the_role_of_prompting_strategies_in_llm_test-time_scaling_a_perspecti/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10981](https://arxiv.org/abs/2505.10981)  
 **代码**: [GitHub](https://github.com/MraDonkey/rethinking_prompting)  

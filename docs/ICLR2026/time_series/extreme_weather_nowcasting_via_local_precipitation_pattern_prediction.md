@@ -13,8 +13,12 @@ tags:
   - "雷达数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extreme Weather Nowcasting via Local Precipitation Pattern Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/](https://papernotes.org/ICLR2026/time_series/extreme_weather_nowcasting_via_local_precipitation_pattern_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fDknsQhSgm](https://openreview.net/forum?id=fDknsQhSgm)  
 **代码**: [https://github.com/tony890048/exPreCast](https://github.com/tony890048/exPreCast)  

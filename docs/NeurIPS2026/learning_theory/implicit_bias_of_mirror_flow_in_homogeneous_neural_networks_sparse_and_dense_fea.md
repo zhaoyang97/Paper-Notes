@@ -13,8 +13,12 @@ tags:
   - "特征学习 (Feature Learning)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias of Mirror Flow in Homogeneous Neural Networks: Sparse and Dense Feature Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/](https://papernotes.org/NeurIPS2026/learning_theory/implicit_bias_of_mirror_flow_in_homogeneous_neural_networks_sparse_and_dense_fea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19458](https://arxiv.org/abs/2605.19458)  
 **领域**: 学习理论  

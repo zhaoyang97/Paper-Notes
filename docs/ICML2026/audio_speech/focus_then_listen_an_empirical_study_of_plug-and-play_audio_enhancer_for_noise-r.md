@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus Then Listen: An Empirical Study of Plug-and-Play Audio Enhancer for Noise-Robust Large Audio Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/](https://papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.04862](https://arxiv.org/abs/2603.04862)  
 **代码**: [项目页](https://sites.google.com/view/ftl-lalm)  

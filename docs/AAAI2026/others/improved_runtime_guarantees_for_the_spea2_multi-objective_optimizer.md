@@ -12,8 +12,12 @@ tags:
   - "Pareto前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Runtime Guarantees for the SPEA2 Multi-Objective Optimizer
 
+**网页版**: [https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/](https://papernotes.org/AAAI2026/others/improved_runtime_guarantees_for_the_spea2_multi-objective_optimizer/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07150](https://arxiv.org/abs/2511.07150)  
 **代码**: 无  

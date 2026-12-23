@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SenseFlow: Scaling Distribution Matching for Flow-based Text-to-Image Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/](https://papernotes.org/ICLR2026/image_generation/senseflow_scaling_distribution_matching_for_flow-based_text-to-image_distillatio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.00523](https://arxiv.org/abs/2506.00523)  
 **代码**: [GitHub](https://github.com/XingtongGe/SenseFlow)  

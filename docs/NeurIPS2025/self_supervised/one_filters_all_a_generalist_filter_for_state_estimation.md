@@ -13,8 +13,12 @@ tags:
   - "泛化滤波器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Filters All: A Generalist Filter for State Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/](https://papernotes.org/NeurIPS2025/self_supervised/one_filters_all_a_generalist_filter_for_state_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20051](https://arxiv.org/abs/2509.20051)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VectorGym: A Multi-Task Benchmark for SVG Code Generation, Sketching and Editing
 
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/](https://papernotes.org/EMNLP2026/code_intelligence/vectorgym_a_multi_task_benchmark_for_svg_code_generation_sketching_and_editing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.820/)  
 **代码**: [https://github.com/ServiceNow/VectorGym](https://github.com/ServiceNow/VectorGym)  

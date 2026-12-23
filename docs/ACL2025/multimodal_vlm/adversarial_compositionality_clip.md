@@ -13,8 +13,12 @@ tags:
   - "多模态表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Deceive CLIP? Benchmarking Adversarial Compositionality of Pre-trained Multimodal Representation via Text Updates
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/](https://papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22943](https://arxiv.org/abs/2505.22943)  
 **代码**: [https://vision.snu.ac.kr/projects/mac](https://vision.snu.ac.kr/projects/mac)  

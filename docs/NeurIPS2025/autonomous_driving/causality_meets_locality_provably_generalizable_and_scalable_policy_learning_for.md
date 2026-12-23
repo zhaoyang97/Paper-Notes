@@ -13,8 +13,12 @@ tags:
   - "元学习Actor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality Meets Locality: Provably Generalizable and Scalable Policy Learning for Networked Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/](https://papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21427](https://arxiv.org/abs/2510.21427)  
 **代码**: 待确认  

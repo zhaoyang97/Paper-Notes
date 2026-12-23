@@ -13,8 +13,12 @@ tags:
   - "手术场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEMON: A Large Endoscopic MONocular Dataset and Foundation Model for Perception in Surgical Settings
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/](https://papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.19740](https://arxiv.org/abs/2503.19740)  
 **代码**: [https://github.com/visurg-ai/LEMON](https://github.com/visurg-ai/LEMON)  

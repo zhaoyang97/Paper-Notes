@@ -13,8 +13,12 @@ tags:
   - "mode collapse prevention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Alignment as Variational Expectation-Maximization
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/](https://papernotes.org/ICLR2026/computational_biology/diffusion_alignment_as_variational_expectation-maximization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00502](https://arxiv.org/abs/2510.00502)  
 **代码**: [https://github.com/Jaewoopudding/dav](https://github.com/Jaewoopudding/dav)  

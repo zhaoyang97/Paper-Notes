@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Token Rewards via Training-Free Reward Attribution
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/](https://papernotes.org/CVPR2026/llm_alignment/unlocking_token_rewards_via_training-free_reward_attribution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unlocking_Token_Rewards_via_Training-Free_Reward_Attribution_CVPR_2026_paper.html)  
 **代码**: https://github.com/JIA-Lab-research/P2T  

@@ -15,8 +15,12 @@ tags:
   - "视频语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeVideoFormer: An Efficient Spike-Driven Video Transformer with Hamming Attention and $\mathcal{O}(T)$ Complexity
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/](https://papernotes.org/ICML2025/segmentation/spikevideoformer_an_efficient_spike-driven_video_transformer_with_hamming_attent/)  
 **会议**: ICML2025  
 **arXiv**: [2505.10352](https://arxiv.org/abs/2505.10352)  
 **代码**: [JimmyZou/SpikeVideoFormer](https://github.com/JimmyZou/SpikeVideoFormer)  

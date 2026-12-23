@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkelEM: Training-Signal Decoupling of Skeleton and Diffusion for Self-supervised Axial Super-Resolution in Volume Microscopy
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/](https://papernotes.org/ECCV2026/segmentation/skelem_training-signal_decoupling_of_skeleton_and_diffusion_for_self-supervised_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30012](https://arxiv.org/abs/2606.30012)  
 **代码**: 无  

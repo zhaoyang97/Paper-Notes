@@ -13,8 +13,12 @@ tags:
   - "集成 critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Offline Reinforcement Learning via Peer-Influenced Constraint
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bPWCIJyp1K](https://openreview.net/forum?id=bPWCIJyp1K)  
 **代码**: 待确认  

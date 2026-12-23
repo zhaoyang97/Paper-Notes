@@ -13,8 +13,12 @@ tags:
   - "本地清洗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/](https://papernotes.org/ICML2026/llm_safety/minim_privacy-aware_minimal_view_for_agents_via_trusted_local_sanitization/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13949](https://arxiv.org/abs/2606.13949)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "inference-time"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/](https://papernotes.org/ACL2025/social_computing/fairsteer_inference_time_debiasing_for_llms_with_dynamic_activation_steering/)  
 **会议**: ACL2025  
 **arXiv**: [2504.14492](https://arxiv.org/abs/2504.14492)  
 **代码**: [GitHub](https://github.com/LiYichen99/FairSteer)  

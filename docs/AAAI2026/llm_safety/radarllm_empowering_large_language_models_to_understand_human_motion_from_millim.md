@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadarLLM: Empowering Large Language Models to Understand Human Motion from Millimeter-Wave Point Cloud Sequence
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/](https://papernotes.org/AAAI2026/llm_safety/radarllm_empowering_large_language_models_to_understand_human_motion_from_millim/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.09862](https://arxiv.org/abs/2504.09862)  
 **代码**: [inowlzy.github.io/RadarLLM](https://inowlzy.github.io/RadarLLM/)  

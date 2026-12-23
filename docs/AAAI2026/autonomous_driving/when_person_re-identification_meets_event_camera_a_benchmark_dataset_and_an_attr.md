@@ -13,8 +13,12 @@ tags:
   - "benchmark dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/when_person_re-identification_meets_event_camera_a_benchmark_dataset_and_an_attr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Person Re-Identification Meets Event Camera: A Benchmark Dataset and An Attribute-guided Re-Identification Framework
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/when_person_re-identification_meets_event_camera_a_benchmark_dataset_and_an_attr/](https://papernotes.org/AAAI2026/autonomous_driving/when_person_re-identification_meets_event_camera_a_benchmark_dataset_and_an_attr/)  
 **会议**: AAAI2026  
 **arXiv**: [2507.13659](https://arxiv.org/abs/2507.13659)  
 **代码**: [Event-AHU/Neuromorphic_ReID](https://github.com/Event-AHU/Neuromorphic_ReID)  

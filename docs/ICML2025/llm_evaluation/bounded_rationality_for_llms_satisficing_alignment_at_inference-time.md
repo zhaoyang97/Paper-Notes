@@ -13,8 +13,12 @@ tags:
   - "受控解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bounded Rationality for LLMs: Satisficing Alignment at Inference-Time
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/](https://papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23729](https://arxiv.org/abs/2505.23729)  
 **代码**: 无  

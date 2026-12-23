@@ -12,8 +12,12 @@ tags:
   - "agglomerative clustering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Level-Wise News Article Clustering via Multilingual Matryoshka Embeddings
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/](https://papernotes.org/ACL2025/multilingual_mt/hierarchical_news_clustering/)  
 **会议/期刊**: ACL 2025  
 **arXiv**: [2506.00277](https://arxiv.org/abs/2506.00277)  
 **代码**: [GitHub](https://github.com/hanshanley/multilingual-matryoshka-news)  

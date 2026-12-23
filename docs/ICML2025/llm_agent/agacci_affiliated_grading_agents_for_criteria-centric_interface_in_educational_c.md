@@ -13,8 +13,12 @@ tags:
   - "自动反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/](https://papernotes.org/ICML2025/llm_agent/agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/)  
 **会议**: ICML 2025 (Workshop on Multi-Agent Systems)  
 **arXiv**: [2507.05321](https://arxiv.org/abs/2507.05321)  
 **代码**: 无  

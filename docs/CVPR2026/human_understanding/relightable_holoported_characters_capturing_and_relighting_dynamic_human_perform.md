@@ -13,8 +13,12 @@ tags:
   - "Light Stage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relightable Holoported Characters: Capturing and Relighting Dynamic Human Performance from Sparse Views
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/](https://papernotes.org/CVPR2026/human_understanding/relightable_holoported_characters_capturing_and_relighting_dynamic_human_perform/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Singh_Relightable_Holoported_Characters_Capturing_and_Relighting_Dynamic_Human_Performance_from_CVPR_2026_paper.html)  
 **代码**: 无  

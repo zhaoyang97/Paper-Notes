@@ -12,8 +12,12 @@ tags:
   - "多项式基"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPPO Zoo: Explicit Memory Mechanisms for Interpretable State Space Models
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/](https://papernotes.org/ICML2026/time_series/hippo_zoo_explicit_memory_mechanisms_for_interpretable_state_space_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.21340](https://arxiv.org/abs/2602.21340)  
 **代码**: 待确认  

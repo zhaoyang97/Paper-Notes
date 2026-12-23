@@ -13,8 +13,12 @@ tags:
   - "数据剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotation-Efficient Coreset Selection for Context-dependent Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/](https://papernotes.org/CVPR2026/segmentation/annotation-efficient_coreset_selection_for_context-dependent_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Annotation-Efficient_Coreset_Selection_for_Context-dependent_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  

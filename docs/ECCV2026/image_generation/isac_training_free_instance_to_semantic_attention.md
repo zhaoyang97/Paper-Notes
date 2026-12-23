@@ -13,8 +13,12 @@ tags:
   - "免训练引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ISAC: Training-Free Instance-to-Semantic Attention Control for Multi-Instance Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/](https://papernotes.org/ECCV2026/image_generation/isac_training_free_instance_to_semantic_attention/)  
 **会议**: ECCV 2026  
 **arXiv**: [2505.20935](https://arxiv.org/abs/2505.20935)  
 **代码**: [https://shjo-april.github.io/ISAC](https://shjo-april.github.io/ISAC) (有)  

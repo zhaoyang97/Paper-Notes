@@ -13,8 +13,12 @@ tags:
   - "新轨迹渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReconDreamer: Crafting World Models for Driving Scene Reconstruction via Online Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/](https://papernotes.org/CVPR2025/autonomous_driving/recondreamer_crafting_world_models_for_driving_scene_reconstruction_via_online_r/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19548](https://arxiv.org/abs/2411.19548)  
 **代码**: [https://recondreamer.github.io](https://recondreamer.github.io)  

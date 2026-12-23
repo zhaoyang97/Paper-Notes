@@ -13,8 +13,12 @@ tags:
   - "马尔可夫随机场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuSymEA: Neuro-symbolic Entity Alignment via Variational Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/](https://papernotes.org/NeurIPS2025/optimization/neuro-symbolic_entity_alignment_via_variational_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.04153](https://arxiv.org/abs/2410.04153)  
 **代码**: [GitHub](https://github.com/chensyCN/NeuSymEA-NeurIPS25)  

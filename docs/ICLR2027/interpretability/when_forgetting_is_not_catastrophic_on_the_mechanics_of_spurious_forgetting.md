@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Forgetting is not Catastrophic: On the Mechanics of Spurious Forgetting
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/](https://papernotes.org/ICLR2027/interpretability/when_forgetting_is_not_catastrophic_on_the_mechanics_of_spurious_forgetting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.08718](https://arxiv.org/abs/2610.08718)  
 **OpenReview**: [https://openreview.net/forum?id=wuZff77mFn](https://openreview.net/forum?id=wuZff77mFn)  

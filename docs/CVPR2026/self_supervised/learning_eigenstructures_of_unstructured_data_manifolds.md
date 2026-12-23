@@ -13,8 +13,12 @@ tags:
   - "流形学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Eigenstructures of Unstructured Data Manifolds
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/](https://papernotes.org/CVPR2026/self_supervised/learning_eigenstructures_of_unstructured_data_manifolds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Velich_Learning_Eigenstructures_of_Unstructured_Data_Manifolds_CVPR_2026_paper.html)  
 **代码**: https://github.com/royvelich/learning-eigenstructures  

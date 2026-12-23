@@ -13,8 +13,12 @@ tags:
   - "合成数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGE: Sparse Adaptive Guidance for Dependency-Aware Tabular Data Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/](https://papernotes.org/ACL2026/llm_safety/sage_sparse_adaptive_guidance_for_dependency-aware_tabular_data_generation/)  
 **会议**: ACL2026  
 **arXiv**: [2604.24368](https://arxiv.org/abs/2604.24368)  
 **代码**: https://github.com/ShuoYangtum/SAGE  

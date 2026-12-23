@@ -13,8 +13,12 @@ tags:
   - "散度函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/](https://papernotes.org/ICML2025/model_compression/abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2505.04560](https://arxiv.org/abs/2505.04560)  
 **代码**: [ghwang-s/abkd](https://github.com/ghwang-s/abkd)  

@@ -14,8 +14,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-NTFM: A Unified Foundation Model for EEG Signal Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/](https://papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24222](https://arxiv.org/abs/2509.24222)  
 **代码**: [https://anonymous.4open.science/r/Uni-NTFM-0924](https://anonymous.4open.science/r/Uni-NTFM-0924)  

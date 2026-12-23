@@ -14,8 +14,12 @@ tags:
   - "Gender-ECE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Confidence Trap: Gender Bias and Predictive Certainty in LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/](https://papernotes.org/AAAI2026/llm_safety/the_confidence_trap_gender_bias_and_predictive_certainty_in_llms/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2601.07806](https://arxiv.org/abs/2601.07806)  
 **作者**: Ahmed Sabir, Markus Kängsepp, Rajesh Sharma (University of Tartu)  

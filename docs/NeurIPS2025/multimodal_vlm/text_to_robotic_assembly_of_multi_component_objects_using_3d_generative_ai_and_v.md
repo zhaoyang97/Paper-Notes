@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text to Robotic Assembly of Multi Component Objects using 3D Generative AI and Vision Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/](https://papernotes.org/NeurIPS2025/multimodal_vlm/text_to_robotic_assembly_of_multi_component_objects_using_3d_generative_ai_and_v/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02162](https://arxiv.org/abs/2511.02162)  
 **代码**: 暂无（依赖Autodesk内部平台）  

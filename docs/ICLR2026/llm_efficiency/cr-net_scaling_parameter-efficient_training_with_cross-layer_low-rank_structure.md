@@ -13,8 +13,12 @@ tags:
   - "内存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CR-Net: Scaling Parameter-Efficient Training with Cross-Layer Low-Rank Structure
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/](https://papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVruwk9404](https://openreview.net/forum?id=VVruwk9404)  
 **代码**: https://github.com/KongBoao/CR-Net  

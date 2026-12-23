@@ -13,8 +13,12 @@ tags:
   - "curiosity drain"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity (GLANCE)
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/](https://papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.03782](https://arxiv.org/abs/2605.03782)  
 **代码**: 暂未公开 (无)  

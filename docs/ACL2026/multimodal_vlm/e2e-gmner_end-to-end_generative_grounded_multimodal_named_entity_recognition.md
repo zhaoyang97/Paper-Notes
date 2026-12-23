@@ -13,8 +13,12 @@ tags:
   - "CoT推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E2E-GMNER: End-to-End Generative Grounded Multimodal Named Entity Recognition
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/](https://papernotes.org/ACL2026/multimodal_vlm/e2e-gmner_end-to-end_generative_grounded_multimodal_named_entity_recognition/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17319](https://arxiv.org/abs/2604.17319)  
 **代码**: [https://github.com/Finch-coder/E2E-GMNER](https://github.com/Finch-coder/E2E-GMNER)  

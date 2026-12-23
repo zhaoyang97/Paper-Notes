@@ -13,8 +13,12 @@ tags:
   - "LLM 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERIFY: A Novel Multi-Domain Dataset Grounding LTL in Contextual Natural Language via Provable Intermediate Logic
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/](https://papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NChBLvOr7I](https://openreview.net/forum?id=NChBLvOr7I)  
 **代码**: https://github.com/sedislab/Verify （数据另发布于 HuggingFace / Kaggle）  

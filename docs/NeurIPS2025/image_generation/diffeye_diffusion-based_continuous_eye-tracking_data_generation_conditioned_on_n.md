@@ -13,8 +13,12 @@ tags:
   - "对应位置嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffEye: Diffusion-Based Continuous Eye-Tracking Data Generation Conditioned on Natural Images
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/](https://papernotes.org/NeurIPS2025/image_generation/diffeye_diffusion-based_continuous_eye-tracking_data_generation_conditioned_on_n/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16767](https://arxiv.org/abs/2509.16767)  
 **代码**: 有 ([https://diff-eye.github.io/](https://diff-eye.github.io/))  

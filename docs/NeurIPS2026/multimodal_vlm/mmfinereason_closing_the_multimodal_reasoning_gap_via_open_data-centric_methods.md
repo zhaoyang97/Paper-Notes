@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMFineReason: Closing the Multimodal Reasoning Gap via Open Data-Centric Methods
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmfinereason_closing_the_multimodal_reasoning_gap_via_open_data-centric_methods/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21821](https://arxiv.org/abs/2601.21821)  
 **OpenReview**: [https://openreview.net/forum?id=Z3ctdgrbBf](https://openreview.net/forum?id=Z3ctdgrbBf)  

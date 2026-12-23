@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training a Predictive Coding Network on ImageNet using Equilibrium Propagation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/](https://papernotes.org/NeurIPS2026/optimization/training_a_predictive_coding_network_on_imagenet_using_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.03584](https://arxiv.org/abs/2606.03584)  
 **领域**: 优化/理论  

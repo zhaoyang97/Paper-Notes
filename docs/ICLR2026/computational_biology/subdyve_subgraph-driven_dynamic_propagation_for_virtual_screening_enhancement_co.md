@@ -13,8 +13,12 @@ tags:
   - "种子精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SubDyve: Subgraph-Driven Dynamic Propagation for Virtual Screening Enhancement
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/](https://papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9vo3J4LwoT](https://openreview.net/forum?id=9vo3J4LwoT)  
 **领域**: 计算生物学 / 药物虚拟筛选 / 图网络传播  

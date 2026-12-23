@@ -13,8 +13,12 @@ tags:
   - "样本重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligner, Diagnose Thyself: A Meta-Learning Paradigm for Fusing Intrinsic Feedback in Preference Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/](https://papernotes.org/ICLR2026/llm_alignment/aligner_diagnose_thyself_a_meta-learning_paradigm_for_fusing_intrinsic_feedback_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oIAUP1K5Dq](https://openreview.net/forum?id=oIAUP1K5Dq)  
 **代码**: 待确认  

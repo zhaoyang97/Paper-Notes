@@ -12,8 +12,12 @@ tags:
   - "逆向优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/](https://papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11754](https://arxiv.org/abs/2510.11754)  
 **代码**: 无  

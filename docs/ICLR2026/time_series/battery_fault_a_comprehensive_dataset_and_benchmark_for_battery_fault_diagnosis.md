@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Battery Fault: A Comprehensive Dataset and Benchmark for Battery Fault Diagnosis
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/](https://papernotes.org/ICLR2026/time_series/battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jSM71b1JsV](https://openreview.net/forum?id=jSM71b1JsV)  
 **代码**: [https://github.com/CH-BatteryGen/dataset-warehouse](https://github.com/CH-BatteryGen/dataset-warehouse)  

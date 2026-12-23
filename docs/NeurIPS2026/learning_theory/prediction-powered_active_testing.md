@@ -12,8 +12,12 @@ tags:
   - "置信区间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction-Powered Active Testing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/](https://papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.08347](https://arxiv.org/abs/2607.08347)  
 **OpenReview**: [https://openreview.net/forum?id=7YBe8ZysCG](https://openreview.net/forum?id=7YBe8ZysCG)  

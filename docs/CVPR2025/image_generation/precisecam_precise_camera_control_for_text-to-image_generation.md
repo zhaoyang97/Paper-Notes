@@ -13,8 +13,12 @@ tags:
   - "镜头语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreciseCam: Precise Camera Control for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.12910](https://arxiv.org/abs/2501.12910)  
 **代码**: [项目页面](https://graphics.unizar.es/projects/PreciseCam2024)  

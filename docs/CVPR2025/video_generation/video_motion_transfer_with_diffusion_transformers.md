@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiTFlow: Video Motion Transfer with Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/](https://papernotes.org/CVPR2025/video_generation/video_motion_transfer_with_diffusion_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07776](https://arxiv.org/abs/2412.07776)  
 **代码**: [ditflow.github.io](https://ditflow.github.io)  

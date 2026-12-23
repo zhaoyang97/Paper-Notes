@@ -13,8 +13,12 @@ tags:
   - "空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lifting Unlabeled Internet-level Data for 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/lifting_unlabeled_internet-level_data_for_3d_scene_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01907](https://arxiv.org/abs/2604.01907)  
 **代码**: [项目页面](https://sv-pp.github.io/)  

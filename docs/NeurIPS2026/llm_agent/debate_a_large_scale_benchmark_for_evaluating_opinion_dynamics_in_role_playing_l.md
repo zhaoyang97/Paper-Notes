@@ -13,8 +13,12 @@ tags:
   - "群体极化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/](https://papernotes.org/NeurIPS2026/llm_agent/debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.25110](https://arxiv.org/abs/2510.25110)  
 **代码**: [https://github.com/seantw/DEBATE_LLM](https://github.com/seantw/DEBATE_LLM)  

@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Whose Boat Does it Float? Improving Personalization in Preference Tuning via Inferred User Personas
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/](https://papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.11549](https://arxiv.org/abs/2501.11549)  
 **代码**: [Pinafore/alignment-personalization](https://github.com/Pinafore/alignment-personalization)  

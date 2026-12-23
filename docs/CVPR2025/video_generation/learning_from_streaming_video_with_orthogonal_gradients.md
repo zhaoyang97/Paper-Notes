@@ -13,8 +13,12 @@ tags:
   - "非IID训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Streaming Video with Orthogonal Gradients
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/](https://papernotes.org/CVPR2025/video_generation/learning_from_streaming_video_with_orthogonal_gradients/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01961](https://arxiv.org/abs/2504.01961)  
 **代码**: 无  

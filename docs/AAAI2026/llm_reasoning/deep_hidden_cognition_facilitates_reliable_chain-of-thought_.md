@@ -13,8 +13,12 @@ tags:
   - "Beam Search引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Hidden Cognition Facilitates Reliable Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/](https://papernotes.org/AAAI2026/llm_reasoning/deep_hidden_cognition_facilitates_reliable_chain-of-thought_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.10007](https://arxiv.org/abs/2507.10007)  
 **代码**: [https://github.com/hfutml/cog-cot](https://github.com/hfutml/cog-cot)  

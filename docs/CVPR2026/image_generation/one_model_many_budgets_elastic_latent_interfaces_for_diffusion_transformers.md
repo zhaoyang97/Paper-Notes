@@ -14,8 +14,12 @@ tags:
   - "跨注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Model, Many Budgets: Elastic Latent Interfaces for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/one_model_many_budgets_elastic_latent_interfaces_for_diffusion_transformers/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.12245](https://arxiv.org/abs/2603.12245)  
 **代码**: [snap-research/elit](https://snap-research.github.io/elit)  

@@ -13,8 +13,12 @@ tags:
   - "协方差自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oracle-Efficient Combinatorial Semi-Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/](https://papernotes.org/NeurIPS2025/optimization/oracle-efficient_combinatorial_semi-bandits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21431](https://arxiv.org/abs/2510.21431)  
 **代码**: [GitHub](https://github.com/junghunkim7786/OracleEfficientCombinatorialBandits)  

@@ -13,8 +13,12 @@ tags:
   - "视界加权蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaState: Self-Evolving Anchors for Streaming Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/adastate_self-evolving_anchors_for_streaming_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30349](https://arxiv.org/abs/2605.30349)  
 **OpenReview**: [https://openreview.net/forum?id=elLf1P8oAQ](https://openreview.net/forum?id=elLf1P8oAQ)  

@@ -13,8 +13,12 @@ tags:
   - "探索多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEALing Entropy Collapse: Enhancing Exploration in Few-Shot RLVR via Hybrid-Domain Entropy Dynamics Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/](https://papernotes.org/ACL2026/reinforcement_learning/healing_entropy_collapse_enhancing_exploration_in_few-shot_rlvr_via_hybrid-domai/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17928](https://arxiv.org/abs/2604.17928)  
 **代码**: [https://github.com/XMUDeepLIT/HEAL](https://github.com/XMUDeepLIT/HEAL)  

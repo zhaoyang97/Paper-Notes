@@ -13,8 +13,12 @@ tags:
   - "代码理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Lean on Priors, Not Programming Language Semantics
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/](https://papernotes.org/ICML2026/interpretability/llms_lean_on_priors_not_programming_language_semantics/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.03415](https://arxiv.org/abs/2510.03415)  
 **代码**: https://EngineeringSoftware.github.io/PLSemanticsBench (有)  

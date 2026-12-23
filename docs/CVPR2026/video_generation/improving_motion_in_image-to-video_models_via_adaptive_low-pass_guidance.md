@@ -13,8 +13,12 @@ tags:
   - "扩散采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Motion in Image-to-Video Models via Adaptive Low-Pass Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/](https://papernotes.org/CVPR2026/video_generation/improving_motion_in_image-to-video_models_via_adaptive_low-pass_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Improving_Motion_in_Image-to-Video_Models_via_Adaptive_Low-Pass_Guidance_CVPR_2026_paper.html)  
 **代码**: 项目页有源码（论文称见 project page），具体仓库待确认  

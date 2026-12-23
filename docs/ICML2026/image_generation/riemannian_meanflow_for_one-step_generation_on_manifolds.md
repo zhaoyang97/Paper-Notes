@@ -14,8 +14,12 @@ tags:
   - "多任务优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian MeanFlow for One-Step Generation on Manifolds
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/](https://papernotes.org/ICML2026/image_generation/riemannian_meanflow_for_one-step_generation_on_manifolds/)  
 **会议**: ICML2026  
 **arXiv**: [2603.10718](https://arxiv.org/abs/2603.10718)  
 **代码**: 论文未提供  

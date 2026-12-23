@@ -12,8 +12,12 @@ tags:
   - "约束解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/](https://papernotes.org/AAAI2027/llm_safety/simulating_the_patient_not_just_the_population_aligning_autoregressive_patient_s/)  
 **会议**: AAAI2027（录用仅作者自报）  
 **arXiv**: [2612.09457](https://arxiv.org/abs/2612.09457)  
 **代码**: [https://github.com/jameszhou-gl/CLiPS](https://github.com/jameszhou-gl/CLiPS)  

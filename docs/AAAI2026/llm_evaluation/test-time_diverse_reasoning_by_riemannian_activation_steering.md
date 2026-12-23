@@ -15,8 +15,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time Diverse Reasoning by Riemannian Activation Steering
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/](https://papernotes.org/AAAI2026/llm_evaluation/test-time_diverse_reasoning_by_riemannian_activation_steering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08305](https://arxiv.org/abs/2511.08305)  
 **代码**: [https://github.com/lythk88/SPREAD](https://github.com/lythk88/SPREAD)  

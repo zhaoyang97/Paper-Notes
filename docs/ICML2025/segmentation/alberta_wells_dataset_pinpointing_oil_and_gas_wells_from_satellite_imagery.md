@@ -13,8 +13,12 @@ tags:
   - "卫星图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alberta Wells Dataset: Pinpointing Oil and Gas Wells from Satellite Imagery
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/](https://papernotes.org/ICML2025/segmentation/alberta_wells_dataset_pinpointing_oil_and_gas_wells_from_satellite_imagery/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.09032](https://arxiv.org/abs/2410.09032)  
 **代码**: [GitHub](https://github.com/RolnickLab/Alberta_Wells_Dataset)  

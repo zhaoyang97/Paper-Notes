@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quadratic Upper Bound for Boosting Robustness
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/](https://papernotes.org/ICML2025/llm_safety/quadratic_upper_bound_for_boosting_robustness/)  
 **会议**: ICML2025  
 **arXiv**: [2601.13645](https://arxiv.org/abs/2601.13645)  
 **代码**: 待确认  

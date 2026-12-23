@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConstStyle: Robust Domain Generalization with Unified Style Transformation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/](https://papernotes.org/ICCV2025/llm_pretraining/conststyle_robust_domain_generalization_with_unified_style_transformation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.05975](https://arxiv.org/abs/2509.05975)  
 **代码**: [https://github.com/nduongw/ConstStyle](https://github.com/nduongw/ConstStyle)  

@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TableLoRA: Low-rank Adaptation on Table Structure Understanding for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/](https://papernotes.org/ACL2025/llm_nlp/table_lora_structure_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04396](https://arxiv.org/abs/2503.04396)  
 **代码**: [https://github.com/microsoft/TableLoRA](https://github.com/microsoft/TableLoRA)  

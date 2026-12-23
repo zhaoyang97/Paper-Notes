@@ -13,8 +13,12 @@ tags:
   - "向量场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Inference Models for Ordinary Differential Equations
 
+**网页版**: [https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/](https://papernotes.org/ICML2026/physics/foundation_inference_models_for_ordinary_differential_equations/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08733](https://arxiv.org/abs/2602.08733)  
 **代码**: https://fim4science.github.io/OpenFIM/intro.html  

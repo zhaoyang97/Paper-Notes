@@ -15,8 +15,12 @@ tags:
   - "逻辑形式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/](https://papernotes.org/ICML2025/llm_agent/kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/)  
 **会议**: ICML2025  
 **arXiv**: [2501.18922](https://arxiv.org/abs/2501.18922)  
 **代码**: [LHRLAB/KBQA-o1](https://github.com/LHRLAB/KBQA-o1)  

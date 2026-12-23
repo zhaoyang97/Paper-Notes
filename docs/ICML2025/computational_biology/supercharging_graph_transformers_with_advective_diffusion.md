@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supercharging Graph Transformers with Advective Diffusion
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/](https://papernotes.org/ICML2025/computational_biology/supercharging_graph_transformers_with_advective_diffusion/)  
 **会议**: ICML 2025  
 **arXiv**: [2310.06417](https://arxiv.org/abs/2310.06417)  
 **代码**: [GitHub](https://github.com/qitianwu/AdvDIFFormer)  

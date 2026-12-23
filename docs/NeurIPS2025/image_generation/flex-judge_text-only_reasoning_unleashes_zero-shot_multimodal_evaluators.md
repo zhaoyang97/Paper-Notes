@@ -14,8 +14,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flex-Judge: Text-Only Reasoning Unleashes Zero-Shot Multimodal Evaluators
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/](https://papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18601](https://arxiv.org/abs/2505.18601)  
 **代码**: [https://flex-judge.github.io](https://flex-judge.github.io)  

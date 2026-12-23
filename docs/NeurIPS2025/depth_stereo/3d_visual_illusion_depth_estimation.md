@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Visual Illusion Depth Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/](https://papernotes.org/NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13061](https://arxiv.org/abs/2505.13061)  
 **代码**: [GitHub](https://github.com/YaoChengTang/3D-Visual-Illusion-Depth-Estimation)  

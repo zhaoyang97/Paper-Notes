@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptEnhancer: Taming Your Rewriter for Text-to-Image Generation via Fine-Grained Reward
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/](https://papernotes.org/CVPR2026/image_generation/promptenhancer_taming_your_rewriter_for_text-to-image_generation_via_fine-graine/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PromptEnhancer_Taming_Your_Rewriter_for_Text-to-Image_Generation_via_Fine-Grained_Reward_CVPR_2026_paper.html)  
 **代码**: 项目页 https://hunyuanpromptenhancer.github.io  

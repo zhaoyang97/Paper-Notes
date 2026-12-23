@@ -5,8 +5,12 @@ tags: ["LLM Agent", "Multi-Agent Systems", "AI Safety", "Adversarial Attack", "W
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/](https://papernotes.org/NeurIPS2026/llm_agent/flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11514](https://arxiv.org/abs/2605.11514)  
 **OpenReview**: [https://openreview.net/forum?id=nJmiz6WjNX](https://openreview.net/forum?id=nJmiz6WjNX)  

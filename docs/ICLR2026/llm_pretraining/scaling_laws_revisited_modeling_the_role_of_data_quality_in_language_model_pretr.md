@@ -12,8 +12,12 @@ tags:
   - "Chinchilla"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws Revisited: Modeling the Role of Data Quality in Language Model Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/](https://papernotes.org/ICLR2026/llm_pretraining/scaling_laws_revisited_modeling_the_role_of_data_quality_in_language_model_pretr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x54wwB6QvL](https://openreview.net/forum?id=x54wwB6QvL)  
 **领域**: LLM 预训练 / Scaling Law  

@@ -13,8 +13,12 @@ tags:
   - "异质推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/](https://papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06727](https://arxiv.org/abs/2511.06727)  
 **代码**: [https://github.com/WanyuGroup/AAAI2026_S-DAG](https://github.com/WanyuGroup/AAAI2026_S-DAG)  

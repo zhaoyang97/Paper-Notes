@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection
 
+**网页版**: [https://papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/](https://papernotes.org/ICLR2027/aigc_detection/ivt-guard_all-in-one_reasoning_model_for_ai-generated_content_detection/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33585](https://arxiv.org/abs/2609.33585)  
 **OpenReview**: [https://openreview.net/forum?id=RafiZ0ikvb](https://openreview.net/forum?id=RafiZ0ikvb)  

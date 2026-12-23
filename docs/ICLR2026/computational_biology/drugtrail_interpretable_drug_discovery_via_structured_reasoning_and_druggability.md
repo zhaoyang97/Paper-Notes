@@ -13,8 +13,12 @@ tags:
   - "成药性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrugTrail: Interpretable Drug Discovery via Structured Reasoning and Druggability‑Tailored Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/](https://papernotes.org/ICLR2026/computational_biology/drugtrail_interpretable_drug_discovery_via_structured_reasoning_and_druggability/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1pAW0y8WLH](https://openreview.net/forum?id=1pAW0y8WLH)  
 **代码**: 待确认  

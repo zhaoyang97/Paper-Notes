@@ -13,8 +13,12 @@ tags:
   - "宇宙学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Diffusion Priors for 3D Mapping of the Dark Universe
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/](https://papernotes.org/CVPR2026/physics/generative_diffusion_priors_for_3d_mapping_of_the_dark_universe/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.00803](https://arxiv.org/abs/2606.00803)  
 **代码**: 论文承诺公开数据与代码（暂未给出仓库地址）  

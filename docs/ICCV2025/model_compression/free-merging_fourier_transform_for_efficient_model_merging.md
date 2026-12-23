@@ -13,8 +13,12 @@ tags:
   - "轻量级专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FREE-Merging: Fourier Transform for Efficient Model Merging
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/](https://papernotes.org/ICCV2025/model_compression/free-merging_fourier_transform_for_efficient_model_merging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16815](https://arxiv.org/abs/2411.16815)  
 **代码**: [GitHub](https://github.com/Zhenghe123/FREE-Merging)  

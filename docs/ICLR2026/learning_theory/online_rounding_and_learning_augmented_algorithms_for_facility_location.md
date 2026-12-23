@@ -14,8 +14,12 @@ tags:
   - "度量空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Rounding and Learning Augmented Algorithms for Facility Location
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/](https://papernotes.org/ICLR2026/learning_theory/online_rounding_and_learning_augmented_algorithms_for_facility_location/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=euOVJEhflG](https://openreview.net/forum?id=euOVJEhflG)  
 **代码**: 无（纯理论论文）  

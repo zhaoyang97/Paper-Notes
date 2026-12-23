@@ -13,8 +13,12 @@ tags:
   - "Energy Pointing Game"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIM: Amending Inherent Interpretability via Self-Supervised Masking
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/](https://papernotes.org/ICCV2025/interpretability/aim_amending_inherent_interpretability_via_self-supervised_masking/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.11502](https://arxiv.org/abs/2508.11502)  
 **代码**: 暂无公开代码  

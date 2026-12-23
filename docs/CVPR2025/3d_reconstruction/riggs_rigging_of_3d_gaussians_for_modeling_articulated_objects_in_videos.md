@@ -13,8 +13,12 @@ tags:
   - "无模板先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RigGS: Rigging of 3D Gaussians for Modeling Articulated Objects in Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/](https://papernotes.org/CVPR2025/3d_reconstruction/riggs_rigging_of_3d_gaussians_for_modeling_articulated_objects_in_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16822](https://arxiv.org/abs/2503.16822)  
 **代码**: [项目页面](https://yaoyx689.github.io/RigGS.html)  

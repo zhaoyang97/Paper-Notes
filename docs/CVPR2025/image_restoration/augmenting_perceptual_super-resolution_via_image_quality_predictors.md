@@ -13,8 +13,12 @@ tags:
   - "感知-失真权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Augmenting Perceptual Super-Resolution via Image Quality Predictors
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/](https://papernotes.org/CVPR2025/image_restoration/augmenting_perceptual_super-resolution_via_image_quality_predictors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.18524](https://arxiv.org/abs/2504.18524)  
 **代码**: 无  

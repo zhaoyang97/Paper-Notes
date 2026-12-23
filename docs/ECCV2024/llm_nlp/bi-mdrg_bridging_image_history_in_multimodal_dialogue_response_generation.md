@@ -13,8 +13,12 @@ tags:
   - "对话响应生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)  
 **会议**: ECCV2024  
 **arXiv**: [2408.05926](https://arxiv.org/abs/2408.05926)  
 **代码**: [hee-suk-yoon/BI-MDRG](https://github.com/hee-suk-yoon/BI-MDRG)  

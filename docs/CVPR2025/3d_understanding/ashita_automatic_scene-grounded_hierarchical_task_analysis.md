@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASHiTA: Automatic Scene-grounded Hierarchical Task Analysis
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/](https://papernotes.org/CVPR2025/3d_understanding/ashita_automatic_scene-grounded_hierarchical_task_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06553](https://arxiv.org/abs/2504.06553)  
 **代码**: 无  

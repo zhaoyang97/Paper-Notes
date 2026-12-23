@@ -14,8 +14,12 @@ tags:
   - "协同自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Summarize User Information for Personalized RLHF（PLUS）
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/](https://papernotes.org/ICLR2026/llm_alignment/learning_to_summarize_user_information_for_personalized_reinforcement_learning_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ar078WR3um](https://openreview.net/forum?id=Ar078WR3um)  
 **代码**: 已开源（基于 OpenRLHF）  

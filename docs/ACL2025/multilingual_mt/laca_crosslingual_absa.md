@@ -13,8 +13,12 @@ tags:
   - "Zero-shot Transfer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LACA: Improving Cross-lingual Aspect-Based Sentiment Analysis with LLM Data Augmentation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/](https://papernotes.org/ACL2025/multilingual_mt/laca_crosslingual_absa/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.09515](https://arxiv.org/abs/2508.09515)  
 **代码**: [https://nlp.kiv.zcu.cz](https://nlp.kiv.zcu.cz)  

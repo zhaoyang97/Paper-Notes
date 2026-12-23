@@ -13,8 +13,12 @@ tags:
   - "One-shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AvatarPointillist: AutoRegressive 4D Gaussian Avatarization
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/](https://papernotes.org/CVPR2026/human_understanding/avatarpointillist_autoregressive_4d_gaussian_avatarization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04787](https://arxiv.org/abs/2604.04787)  
 **代码**: [https://kumapowerliu.github.io/AvatarPointillist](https://kumapowerliu.github.io/AvatarPointillist)  

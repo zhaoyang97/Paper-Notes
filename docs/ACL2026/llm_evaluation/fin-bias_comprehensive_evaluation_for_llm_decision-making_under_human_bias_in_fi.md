@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fin-Bias: Comprehensive Evaluation for LLM Decision-Making under human bias in Finance Domain
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/](https://papernotes.org/ACL2026/llm_evaluation/fin-bias_comprehensive_evaluation_for_llm_decision-making_under_human_bias_in_fi/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.09106](https://arxiv.org/abs/2605.09106)  
 **代码**: https://github.com/Xiaoyu1216/Fin-Bias.git (有)  

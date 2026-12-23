@@ -13,8 +13,12 @@ tags:
   - "retriever"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revela: Dense Retriever Learning via Language Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/](https://papernotes.org/ICLR2026/information_retrieval/revela_dense_retriever_learning_via_language_modeling/)  
 **会议**: ICLR2026 Oral  
 **arXiv**: [2506.16552](https://arxiv.org/abs/2506.16552)  
 **代码**: 待确认  

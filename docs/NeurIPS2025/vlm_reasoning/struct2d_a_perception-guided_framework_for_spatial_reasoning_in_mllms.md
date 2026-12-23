@@ -13,8 +13,12 @@ tags:
   - "3D场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Struct2D: A Perception-Guided Framework for Spatial Reasoning in MLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/](https://papernotes.org/NeurIPS2025/vlm_reasoning/struct2d_a_perception-guided_framework_for_spatial_reasoning_in_mllms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04220](https://arxiv.org/abs/2506.04220)  
 **代码**: [GitHub](https://github.com/neu-vi/struct2d)  

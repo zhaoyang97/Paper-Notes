@@ -15,8 +15,12 @@ tags:
   - "WITS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sandcastles in the Storm: Revisiting Watermarking Impossibility
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/](https://papernotes.org/ACL2025/llm_safety/sandcastles_watermarking_impossibility/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.06827](https://arxiv.org/abs/2505.06827)  
 **代码**: 无  

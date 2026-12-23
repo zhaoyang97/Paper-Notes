@@ -13,8 +13,12 @@ tags:
   - "文本扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Robustness and Chain-of-Thought Consistency of RL-Finetuned VLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/](https://papernotes.org/ICML2026/llm_reasoning/on_robustness_and_chain-of-thought_consistency_of_rl-finetuned_vlms/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.12506](https://arxiv.org/abs/2602.12506)  
 **代码**: 无  

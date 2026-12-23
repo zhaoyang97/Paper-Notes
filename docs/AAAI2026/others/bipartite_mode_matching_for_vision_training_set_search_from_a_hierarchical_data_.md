@@ -12,8 +12,12 @@ tags:
   - "数据中心方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bipartite Mode Matching for Vision Training Set Search from a Hierarchical Data Server
 
+**网页版**: [https://papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/](https://papernotes.org/AAAI2026/others/bipartite_mode_matching_for_vision_training_set_search_from_a_hierarchical_data_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09531](https://arxiv.org/abs/2601.09531)  
 **代码**: [github.com/yorkeyao/BMM](https://github.com/yorkeyao/BMM)  

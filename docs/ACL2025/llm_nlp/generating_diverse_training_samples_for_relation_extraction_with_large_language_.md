@@ -13,8 +13,12 @@ tags:
   - "多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Diverse Training Samples for Relation Extraction with Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/](https://papernotes.org/ACL2025/llm_nlp/generating_diverse_training_samples_for_relation_extraction_with_large_language_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23108](https://arxiv.org/abs/2505.23108)  
 **代码**: [github.com/Lzx-ZBC](https://github.com/Lzx-ZBC)  

@@ -13,8 +13,12 @@ tags:
   - "coarse-to-fine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMG-Avatar: One-shot Multi-LOD Gaussian Head Avatar
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/](https://papernotes.org/CVPR2026/human_understanding/omg-avatar_one-shot_multi-lod_gaussian_head_avatar/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_OMG-Avatar_One-shot_Multi-LOD_Gaussian_Head_Avatar_CVPR_2026_paper.html)  
 **代码**: 待确认  

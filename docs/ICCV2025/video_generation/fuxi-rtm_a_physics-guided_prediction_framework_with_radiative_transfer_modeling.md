@@ -13,8 +13,12 @@ tags:
   - "物理一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FuXi-RTM: A Physics-Guided Prediction Framework with Radiative Transfer Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/](https://papernotes.org/ICCV2025/video_generation/fuxi-rtm_a_physics-guided_prediction_framework_with_radiative_transfer_modeling/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19940](https://arxiv.org/abs/2503.19940)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "neural vocoder"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechFake: A Large-Scale Multilingual Speech Deepfake Dataset Incorporating Cutting-Edge Generation Methods
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/](https://papernotes.org/ACL2025/llm_safety/speechfake_a_largescale_multilingual_speech_deepfake/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.21463](https://arxiv.org/abs/2507.21463)  
 **代码**: [YMLLG/SpeechFake](https://github.com/YMLLG/SpeechFake)  

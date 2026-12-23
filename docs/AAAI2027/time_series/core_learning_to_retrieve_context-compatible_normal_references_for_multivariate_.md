@@ -12,8 +12,12 @@ tags:
   - "兼容性学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/](https://papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/)  
 **会议**: AAAI 2027（仅作者自报录用，未独立核验）  
 **arXiv**: [2612.10399](https://arxiv.org/abs/2612.10399)  
 **领域**: 时间序列  

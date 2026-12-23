@@ -13,8 +13,12 @@ tags:
   - "可持续性报告"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust ESG Analysis Against Greenwashing Risks: A3CG
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/](https://papernotes.org/ACL2025/llm_nlp/a3cg_esg_greenwashing/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15821](https://arxiv.org/abs/2502.15821)  
 **代码**: [https://github.com/keanepotato/a3cg_greenwash](https://github.com/keanepotato/a3cg_greenwash)  

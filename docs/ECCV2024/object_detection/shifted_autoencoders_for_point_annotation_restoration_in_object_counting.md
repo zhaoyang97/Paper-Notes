@@ -13,8 +13,12 @@ tags:
   - "通用预处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shifted Autoencoders for Point Annotation Restoration in Object Counting
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/](https://papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.07190](https://arxiv.org/abs/2312.07190)  
 **代码**: 有（将公开代码和修正后的标注）  

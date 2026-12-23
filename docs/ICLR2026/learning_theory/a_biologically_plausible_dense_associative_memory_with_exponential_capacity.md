@@ -15,8 +15,12 @@ tags:
   - "生物可信性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Biologically Plausible Dense Associative Memory with Exponential Capacity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/](https://papernotes.org/ICLR2026/learning_theory/a_biologically_plausible_dense_associative_memory_with_exponential_capacity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mRZOayQL1i](https://openreview.net/forum?id=mRZOayQL1i)  
 **代码**: 待确认  

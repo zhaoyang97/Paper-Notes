@@ -13,8 +13,12 @@ tags:
   - "视觉监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Small VLMs to Think with Dynamic Memorization and Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/](https://papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.23061](https://arxiv.org/abs/2506.23061)  
 **代码**: [有](https://github.com/HKUST-LongGroup/DyME)  

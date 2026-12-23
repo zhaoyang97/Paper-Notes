@@ -13,8 +13,12 @@ tags:
   - "动态Token路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Color When It Counts: Grayscale-Guided Online Triggering for Always-On Streaming Video Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/](https://papernotes.org/CVPR2026/video_understanding/color_when_it_counts_grayscale-guided_online_triggering_for_always-on_streaming_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22466](https://arxiv.org/abs/2603.22466)  
 **代码**: [lvgd.github.io/ColorTrigger](https://lvgd.github.io/ColorTrigger/)  

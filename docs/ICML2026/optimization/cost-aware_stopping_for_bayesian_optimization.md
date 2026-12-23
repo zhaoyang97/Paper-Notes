@@ -13,8 +13,12 @@ tags:
   - "expected improvement per cost"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Aware Stopping for Bayesian Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/](https://papernotes.org/ICML2026/optimization/cost-aware_stopping_for_bayesian_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2507.12453](https://arxiv.org/abs/2507.12453)  
 **代码**: https://github.com/QianJaneXie/CostAwareStoppingBayesOpt  

@@ -13,8 +13,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoFA: Learning to Predict Personalized Prior for Fast Adaptation of Visual Generative Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/](https://papernotes.org/CVPR2026/image_generation/lofa_learning_to_predict_personalized_prior_for_fast_adaptation_of_visual_genera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_LoFA_Learning_to_Predict_Personalized_Prior_for_Fast_Adaptation_of_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jaeger416.github.io/lofa （代码与预训练模型作者承诺开源）  

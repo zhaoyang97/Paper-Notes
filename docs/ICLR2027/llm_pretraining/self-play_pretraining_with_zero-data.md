@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Play Pretraining with Zero Data
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/](https://papernotes.org/ICLR2027/llm_pretraining/self-play_pretraining_with_zero-data/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.30063](https://arxiv.org/abs/2609.30063)  
 **OpenReview**: [https://openreview.net/forum?id=dUI1uFVvNt](https://openreview.net/forum?id=dUI1uFVvNt)  

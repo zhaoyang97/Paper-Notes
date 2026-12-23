@@ -13,8 +13,12 @@ tags:
   - "细粒度标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2rc-Eval: Massively Multilingual Repository-level Code Completion Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/](https://papernotes.org/ACL2025/multilingual_mt/m2rc-eval_massively_multilingual_repository-level_code_completion_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.21157](https://arxiv.org/abs/2410.21157)  
 **代码**: [github.com/M2RC-Eval-Team/M2RC-Eval](https://github.com/M2RC-Eval-Team/M2RC-Eval)  

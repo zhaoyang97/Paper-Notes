@@ -13,8 +13,12 @@ tags:
   - "模型修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervening in Black Box: Concept Bottleneck Model for Enhancing Human-Neural Network Mutual Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/](https://papernotes.org/ICCV2025/object_detection/intervening_in_black_box_concept_bottleneck_model_for_enhancing_human_neural_net/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22803](https://arxiv.org/abs/2506.22803)  
 **代码**: [https://github.com/XiGuaBo/CBM-HNMU](https://github.com/XiGuaBo/CBM-HNMU)  

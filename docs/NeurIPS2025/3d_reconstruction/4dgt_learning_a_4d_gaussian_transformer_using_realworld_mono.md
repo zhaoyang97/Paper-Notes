@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DGT: Learning a 4D Gaussian Transformer Using Real-World Monocular Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/](https://papernotes.org/NeurIPS2025/3d_reconstruction/4dgt_learning_a_4d_gaussian_transformer_using_realworld_mono/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2506.08015](https://arxiv.org/abs/2506.08015)  
 **代码**: [https://github.com/facebookresearch/4dgt](https://github.com/facebookresearch/4dgt)  

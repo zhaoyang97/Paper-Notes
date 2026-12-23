@@ -13,8 +13,12 @@ tags:
   - "句法概念涌现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crosscoding Through Time: Tracking Emergence & Consolidation Of Linguistic Representations Throughout LLM Pretraining
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/](https://papernotes.org/ACL2026/interpretability/crosscoding_through_time_tracking_emergence_consolidation_of_linguistic_represen/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.05291](https://arxiv.org/abs/2509.05291)  
 **代码**: [github.com/bayazitdeniz/crosscoding-through-time](https://github.com/bayazitdeniz/crosscoding-through-time)  

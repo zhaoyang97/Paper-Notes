@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time Sparsity for Extreme Fast Action Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/](https://papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Test-time_Sparsity_for_Extreme_Fast_Action_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ky-ji/Test-time-Sparsity  

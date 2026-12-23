@@ -14,8 +14,12 @@ tags:
   - "叠加干扰"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Features Emerge as Discrete States: The First Application of SAEs to 3D Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/](https://papernotes.org/ICLR2026/interpretability/features_emerge_as_discrete_states_the_first_application_of_saes_to_3d_represent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UcaSiq18Tb](https://openreview.net/forum?id=UcaSiq18Tb)  
 **代码**: [https://feature3d.github.io/Dora-SAE/](https://feature3d.github.io/Dora-SAE/)  

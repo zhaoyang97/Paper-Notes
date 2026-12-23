@@ -14,8 +14,12 @@ tags:
   - "早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Small Initialization in Noisy Low-Tubal-Rank Tensor Recovery
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/](https://papernotes.org/ICLR2026/optimization/the_power_of_small_initialization_in_noisy_low-tubal-rank_tensor_recovery/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lobo2PXdl](https://openreview.net/forum?id=6lobo2PXdl)  
 **代码**: 待确认  

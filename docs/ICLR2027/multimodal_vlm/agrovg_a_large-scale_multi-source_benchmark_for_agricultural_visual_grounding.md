@@ -13,8 +13,12 @@ tags:
   - "集合预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/](https://papernotes.org/ICLR2027/multimodal_vlm/agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.22034](https://arxiv.org/abs/2605.22034)  
 **OpenReview**: [https://openreview.net/forum?id=rwXDHw7vxW](https://openreview.net/forum?id=rwXDHw7vxW)  

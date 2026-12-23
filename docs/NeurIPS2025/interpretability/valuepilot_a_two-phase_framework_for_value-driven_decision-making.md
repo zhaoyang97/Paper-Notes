@@ -13,8 +13,12 @@ tags:
   - "human values"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ValuePilot: A Two-Phase Framework for Value-Driven Decision-Making
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/](https://papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.13716](https://arxiv.org/abs/2512.13716)  
 **代码**: 未公开  

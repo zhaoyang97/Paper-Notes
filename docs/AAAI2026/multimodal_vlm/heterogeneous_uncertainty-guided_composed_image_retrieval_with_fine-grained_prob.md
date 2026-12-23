@@ -13,8 +13,12 @@ tags:
   - "高斯表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Uncertainty-Guided Composed Image Retrieval with Fine-Grained Probabilistic Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/](https://papernotes.org/AAAI2026/multimodal_vlm/heterogeneous_uncertainty-guided_composed_image_retrieval_with_fine-grained_prob/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.11393](https://arxiv.org/abs/2601.11393)  
 **代码**: [https://github.com/tanghme0w/AAAI26-HUG](https://github.com/tanghme0w/AAAI26-HUG)  

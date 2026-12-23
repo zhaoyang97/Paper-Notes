@@ -13,8 +13,12 @@ tags:
   - "混合损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Linear Bandits: Almost Optimal Regret with One-Pass Update
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/](https://papernotes.org/NeurIPS2025/reinforcement_learning/generalized_linear_bandits_almost_optimal_regret_with_one-pass_update/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.11847](https://arxiv.org/abs/2507.11847)  
 **代码**: 无  

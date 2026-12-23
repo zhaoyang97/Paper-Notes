@@ -13,8 +13,12 @@ tags:
   - "功能特异性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive Expert Language Models Better Align with the Corresponding Brain Systems
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/](https://papernotes.org/ICLR2027/interpretability/cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36239](https://arxiv.org/abs/2609.36239)  
 **OpenReview**: [https://openreview.net/forum?id=MpWfEs4E4v](https://openreview.net/forum?id=MpWfEs4E4v)  

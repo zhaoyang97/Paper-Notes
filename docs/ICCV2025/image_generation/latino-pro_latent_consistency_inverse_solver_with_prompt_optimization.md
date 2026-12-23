@@ -13,8 +13,12 @@ tags:
   - "图像重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATINO-PRO: LAtent consisTency INverse sOlver with PRompt Optimization
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/](https://papernotes.org/ICCV2025/image_generation/latino-pro_latent_consistency_inverse_solver_with_prompt_optimization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12615](https://arxiv.org/abs/2503.12615)  
 **代码**: 有  

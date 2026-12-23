@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness
 
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/](https://papernotes.org/CVPR2025/social_computing/project-probe-aggregate_efficient_fine-tuning_for_group_robustness/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09487](https://arxiv.org/abs/2503.09487)  
 **代码**: 无  

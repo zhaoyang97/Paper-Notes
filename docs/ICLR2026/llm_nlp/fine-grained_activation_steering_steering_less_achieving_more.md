@@ -13,8 +13,12 @@ tags:
   - "推理时对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Activation Steering: Steering Less, Achieving More
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/](https://papernotes.org/ICLR2026/llm_nlp/fine-grained_activation_steering_steering_less_achieving_more/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04428](https://arxiv.org/abs/2602.04428)  
 **代码**: [https://github.com/zijian678/AUSteer](https://github.com/zijian678/AUSteer)  

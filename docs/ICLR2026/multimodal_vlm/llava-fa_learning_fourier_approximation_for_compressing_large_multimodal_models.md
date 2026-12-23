@@ -13,8 +13,12 @@ tags:
   - "多模态语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/llava-fa_learning_fourier_approximation_for_compressing_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-FA: Learning Fourier Approximation for Compressing Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/llava-fa_learning_fourier_approximation_for_compressing_large_multimodal_models/](https://papernotes.org/ICLR2026/multimodal_vlm/llava-fa_learning_fourier_approximation_for_compressing_large_multimodal_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00135](https://arxiv.org/abs/2602.00135)  
 **代码**: 无  

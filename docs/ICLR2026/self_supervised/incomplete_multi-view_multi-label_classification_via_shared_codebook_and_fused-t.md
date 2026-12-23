@@ -14,8 +14,12 @@ tags:
   - "标签相关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incomplete Multi-View Multi-Label Classification via Shared Codebook and Fused-Teacher Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/](https://papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LAuep7N7rF](https://openreview.net/forum?id=LAuep7N7rF)  
 **代码**: [https://github.com/xuy11/SCSD](https://github.com/xuy11/SCSD)  

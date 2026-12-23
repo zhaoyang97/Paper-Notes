@@ -13,8 +13,12 @@ tags:
   - "选择性声学注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindFlow: Harmonizing Cognitive Semantics and Acoustic Dynamics for Facial Animation Generation in Dyadic Conversations
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/](https://papernotes.org/ECCV2026/image_generation/mindflow_harmonizing_cognitive_semantics_and_acoustic_dynamics_for_facial_animat/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.27779](https://arxiv.org/abs/2606.27779)  
 **代码**: [https://harryxd2018.github.io/MindFlow/](https://harryxd2018.github.io/MindFlow/) (项目页)  

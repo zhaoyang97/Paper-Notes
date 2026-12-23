@@ -12,8 +12,12 @@ tags:
   - "论文检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaSa: An LLM Agent for Comprehensive Academic Paper Search
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/](https://papernotes.org/ACL2025/llm_agent/pasa_an_llm_agent_for_comprehensive_academic_paper_search/)  
 **会议**: ACL2025  
 **arXiv**: [2501.10120](https://arxiv.org/abs/2501.10120)  
 **代码**: [bytedance/pasa](https://github.com/bytedance/pasa)  

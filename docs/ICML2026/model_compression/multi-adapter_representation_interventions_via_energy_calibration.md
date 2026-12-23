@@ -13,8 +13,12 @@ tags:
   - "推理时编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Adapter Representation Interventions via Energy Calibration
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/](https://papernotes.org/ICML2026/model_compression/multi-adapter_representation_interventions_via_energy_calibration/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28722](https://arxiv.org/abs/2605.28722)  
 **代码**: https://github.com/V1centNevwake/MARI  

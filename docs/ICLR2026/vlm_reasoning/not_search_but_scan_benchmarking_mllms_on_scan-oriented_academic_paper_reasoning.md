@@ -13,8 +13,12 @@ tags:
   - "过程感知评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/)  
 **会议**: ICLR 2026  
 **论文**: [ScholScan 项目主页](https://bupt-reasoning-lab.github.io/ScholScan)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/ScholScan  

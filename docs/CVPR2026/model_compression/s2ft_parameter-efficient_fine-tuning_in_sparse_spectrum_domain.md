@@ -13,8 +13,12 @@ tags:
   - "权重变化建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2FT: Parameter-Efficient Fine-Tuning in Sparse Spectrum Domain
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/](https://papernotes.org/CVPR2026/model_compression/s2ft_parameter-efficient_fine-tuning_in_sparse_spectrum_domain/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.08589](https://arxiv.org/abs/2605.08589)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "masked token prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/](https://papernotes.org/ICML2026/medical_imaging/meg-xl_data-efficient_brain-to-text_via_long-context_pre-training/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02494](https://arxiv.org/abs/2602.02494)  
 **代码**: 已开源（论文声明 release code + weights）  

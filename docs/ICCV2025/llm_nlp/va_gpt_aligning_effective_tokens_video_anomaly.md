@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-GPT: Aligning Effective Tokens with Video Anomaly in Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/](https://papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06350](https://arxiv.org/abs/2508.06350)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "性能评估理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Is the Optimal Ranking Score Between Precision and Recall? We Can Always Find It and It Is Rarely F₁
 
+**网页版**: [https://papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/](https://papernotes.org/CVPR2026/others/what_is_the_optimal_ranking_score_between_precision_and_recall_we_can_always_fin/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22442](https://arxiv.org/abs/2511.22442)  
 **代码**: [https://github.com/pierard/cvpr-2026-optimal-tradeoff-precision-recall](https://github.com/pierard/cvpr-2026-optimal-tradeoff-precision-recall)  

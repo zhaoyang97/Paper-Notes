@@ -13,8 +13,12 @@ tags:
   - "人类视觉系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R3-PCQA: Ray-Reprojection-Reinforcement for No-Reference 3D Point Cloud Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/](https://papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seo_R3-PCQA_Ray-Reprojection-Reinforcement_for_No-Reference_3D_Point_Cloud_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Prediction Policy 2: Predict Better, Act Better
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/](https://papernotes.org/ICLR2027/robotics/video_prediction_policy_2_predict_better_act_better/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10270](https://arxiv.org/abs/2610.10270)  
 **OpenReview**: [https://openreview.net/forum?id=puc8b9cUyy](https://openreview.net/forum?id=puc8b9cUyy)  

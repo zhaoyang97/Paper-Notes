@@ -15,8 +15,12 @@ tags:
   - "reward-free exploration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-Dependent Fixed-Budget Pure Exploration in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/instance-dependent_fixed-budget_pure_exploration_in_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xIycolc5Xw](https://openreview.net/forum?id=xIycolc5Xw)  
 **代码**: 未开源（纯理论工作）  

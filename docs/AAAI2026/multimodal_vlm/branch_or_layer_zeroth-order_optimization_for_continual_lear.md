@@ -13,8 +13,12 @@ tags:
   - "模态感知优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branch, or Layer? Zeroth-Order Optimization for Continual Learning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/](https://papernotes.org/AAAI2026/multimodal_vlm/branch_or_layer_zeroth-order_optimization_for_continual_lear/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.12409](https://arxiv.org/abs/2506.12409)  
 **代码**: 无  

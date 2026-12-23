@@ -13,8 +13,12 @@ tags:
   - "梯度自由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden in Plain Tokens: Simply Robust, Gradient-Free Watermark for Synthetic Audio
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/](https://papernotes.org/ICML2026/llm_safety/hidden_in_plain_tokens_simply_robust_gradient-free_watermark_for_synthetic_audio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25967](https://arxiv.org/abs/2605.25967)  
 **代码**: https://g-milis.github.io/projects/nograd-audio-wm.html (项目页 + 部分代码)  

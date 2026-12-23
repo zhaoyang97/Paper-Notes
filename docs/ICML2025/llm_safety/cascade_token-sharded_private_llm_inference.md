@@ -13,8 +13,12 @@ tags:
   - "vocab-matching攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cascade: Token-Sharded Private LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/](https://papernotes.org/ICML2025/llm_safety/cascade_token-sharded_private_llm_inference/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.05228](https://arxiv.org/abs/2507.05228)  
 **代码**: 无  

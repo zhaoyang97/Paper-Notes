@@ -13,8 +13,12 @@ tags:
   - "线性探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/](https://papernotes.org/ICLR2026/time_series/brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/)  
 **会议**: ICLR2026  
 **arXiv**: [2512.11582](https://arxiv.org/abs/2512.11582)  
 **代码**: [https://github.com/SamGijsen/Brain-Semantoks](https://github.com/SamGijsen/Brain-Semantoks)  

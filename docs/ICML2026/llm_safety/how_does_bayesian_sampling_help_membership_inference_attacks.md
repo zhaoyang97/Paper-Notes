@@ -13,8 +13,12 @@ tags:
   - "方差分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Bayesian Sampling Help Membership Inference Attacks?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/](https://papernotes.org/ICML2026/llm_safety/how_does_bayesian_sampling_help_membership_inference_attacks/)  
 **会议**: ICML 2026  
 **arXiv**: [2503.07482](https://arxiv.org/abs/2503.07482)  
 **代码**: https://github.com/zhenlong-liu/BMIA (有)  

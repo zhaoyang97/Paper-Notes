@@ -13,8 +13,12 @@ tags:
   - "视频时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Augmenting Moment Retrieval: Zero-Dependency Two-Stage Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/](https://papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.19622](https://arxiv.org/abs/2510.19622)  
 **代码**: [https://github.com/SooLab/AMR](https://github.com/SooLab/AMR)  

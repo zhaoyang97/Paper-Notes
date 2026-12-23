@@ -13,8 +13,12 @@ tags:
   - "Human Body"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompleteMe: Reference-based Human Image Completion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/](https://papernotes.org/ICCV2025/image_generation/completeme_reference-based_human_image_completion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.20042](https://arxiv.org/abs/2504.20042)  
 **代码**: 无  

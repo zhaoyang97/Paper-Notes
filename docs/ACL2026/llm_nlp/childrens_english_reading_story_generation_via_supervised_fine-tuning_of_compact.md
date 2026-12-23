@@ -13,8 +13,12 @@ tags:
   - "QLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Children's English Reading Story Generation via Supervised Fine-Tuning of Compact LLMs with Controllable Difficulty and Safety
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/](https://papernotes.org/ACL2026/llm_nlp/childrens_english_reading_story_generation_via_supervised_fine-tuning_of_compact/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.13709](https://arxiv.org/abs/2605.13709)  
 **代码**: 无（数据基于 UFLI K–2 课程 + GPT-4o/Llama-3.3 生成）  

@@ -13,8 +13,12 @@ tags:
   - "Bench2Drive"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BridgeDrive: Diffusion Bridge Policy for Closed-Loop Trajectory Planning in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/](https://papernotes.org/ICLR2026/autonomous_driving/bridgedrive_diffusion_bridge_policy_for_closed-loop_trajectory_planning_in_auton/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23589](https://arxiv.org/abs/2509.23589)  
 **代码**: [https://github.com/shuliu-ethz/BridgeDrive](https://github.com/shuliu-ethz/BridgeDrive)  

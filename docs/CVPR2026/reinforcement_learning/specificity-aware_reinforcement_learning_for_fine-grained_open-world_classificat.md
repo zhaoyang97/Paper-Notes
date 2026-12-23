@@ -13,8 +13,12 @@ tags:
   - "特异性感知奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Specificity-aware Reinforcement Learning for Fine-grained Open-world Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/](https://papernotes.org/CVPR2026/reinforcement_learning/specificity-aware_reinforcement_learning_for_fine-grained_open-world_classificat/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.03197](https://arxiv.org/abs/2603.03197)  
 **代码**: [s-angheben/SpeciaRL](https://github.com/s-angheben/SpeciaRL)  

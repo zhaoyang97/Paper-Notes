@@ -13,8 +13,12 @@ tags:
   - "熵驱动路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Single to Multi-Granularity: Toward Long-Term Memory Association and Selection of Conversational Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/](https://papernotes.org/ICLR2026/llm_agent/from_single_to_multi-granularity_toward_long-term_memory_association_and_selecti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i2yIvZARnG](https://openreview.net/forum?id=i2yIvZARnG)  
 **代码**: [https://github.com/Applied-Machine-Learning-Lab/ICLR2026_MemGAS](https://github.com/Applied-Machine-Learning-Lab/ICLR2026_MemGAS)  

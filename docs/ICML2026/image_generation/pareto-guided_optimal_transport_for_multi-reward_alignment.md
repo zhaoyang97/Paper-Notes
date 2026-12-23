@@ -13,8 +13,12 @@ tags:
   - "JDR/JCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto-Guided Optimal Transport for Multi-Reward Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/](https://papernotes.org/ICML2026/image_generation/pareto-guided_optimal_transport_for_multi-reward_alignment/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13155](https://arxiv.org/abs/2605.13155)  
 **代码**: 无  

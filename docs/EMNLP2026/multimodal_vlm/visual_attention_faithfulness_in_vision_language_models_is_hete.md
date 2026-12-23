@@ -13,8 +13,12 @@ tags:
   - "注意力机制解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Attention Faithfulness in Vision-Language Models is Heterogeneous
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/](https://papernotes.org/EMNLP2026/multimodal_vlm/visual_attention_faithfulness_in_vision_language_models_is_hete/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1155/)  
 **领域**: 多模态 VLM  

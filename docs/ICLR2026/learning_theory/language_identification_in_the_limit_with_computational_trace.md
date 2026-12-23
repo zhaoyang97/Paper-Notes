@@ -16,8 +16,12 @@ tags:
   - "鲁棒可学习性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Identification in the Limit with Computational Trace
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/](https://papernotes.org/ICLR2026/learning_theory/language_identification_in_the_limit_with_computational_trace/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1OAGf7ntSE](https://openreview.net/forum?id=1OAGf7ntSE)  
 **代码**: 暂无（纯理论工作）  

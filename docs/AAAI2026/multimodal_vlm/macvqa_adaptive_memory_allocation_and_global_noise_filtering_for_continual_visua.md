@@ -13,8 +13,12 @@ tags:
   - "原型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacVQA: Adaptive Memory Allocation and Global Noise Filtering for Continual Visual Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/](https://papernotes.org/AAAI2026/multimodal_vlm/macvqa_adaptive_memory_allocation_and_global_noise_filtering_for_continual_visua/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.01926](https://arxiv.org/abs/2601.01926)  
 **代码**: [https://github.com/HubuKG/MacVQA](https://github.com/HubuKG/MacVQA)  

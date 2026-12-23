@@ -14,8 +14,12 @@ tags:
   - "one-step defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instant Adversarial Purification with Adversarial Consistency Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/](https://papernotes.org/CVPR2025/image_generation/instant_adversarial_purification_with_adversarial_consistency_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.17064](https://arxiv.org/abs/2408.17064)  
 **代码**: 待确认  

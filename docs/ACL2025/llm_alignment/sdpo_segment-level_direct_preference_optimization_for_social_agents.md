@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDPO: Segment-Level Direct Preference Optimization for Social Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/](https://papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.01821](https://arxiv.org/abs/2501.01821)  
 **代码**: 已开源（具体链接见论文）  

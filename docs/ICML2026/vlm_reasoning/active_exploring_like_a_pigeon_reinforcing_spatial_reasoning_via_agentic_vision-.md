@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Active Exploring like a Pigeon: Reinforcing Spatial Reasoning via Agentic Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/](https://papernotes.org/ICML2026/vlm_reasoning/active_exploring_like_a_pigeon_reinforcing_spatial_reasoning_via_agentic_vision-/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02459](https://arxiv.org/abs/2606.02459)  
 **代码**: https://github.com/dw-dengwei/active-spatial-reasoning.git  

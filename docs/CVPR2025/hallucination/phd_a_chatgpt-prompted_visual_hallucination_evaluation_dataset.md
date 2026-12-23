@@ -13,8 +13,12 @@ tags:
   - "二值VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/](https://papernotes.org/CVPR2025/hallucination/phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/)  
 **会议**: CVPR 2025  
 **arXiv**: [2403.11116](https://arxiv.org/abs/2403.11116)  
 **代码**: [https://github.com/jiazhen-code/PhD](https://github.com/jiazhen-code/PhD)  

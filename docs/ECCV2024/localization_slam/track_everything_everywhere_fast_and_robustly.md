@@ -8,8 +8,12 @@ tags:
   - "几何匹配与定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Track Everything Everywhere Fast and Robustly
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/](https://papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.17931](https://arxiv.org/abs/2403.17931)  
 **代码**: [项目页](https://timsong412.github.io/FastOmniTrack/)  

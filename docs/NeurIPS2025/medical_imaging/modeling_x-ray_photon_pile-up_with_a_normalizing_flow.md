@@ -13,8 +13,12 @@ tags:
   - "后验估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling X-ray Photon Pile-up with a Normalizing Flow
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/](https://papernotes.org/NeurIPS2025/medical_imaging/modeling_x-ray_photon_pile-up_with_a_normalizing_flow/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.11863](https://arxiv.org/abs/2511.11863)  
 **代码**: 无  

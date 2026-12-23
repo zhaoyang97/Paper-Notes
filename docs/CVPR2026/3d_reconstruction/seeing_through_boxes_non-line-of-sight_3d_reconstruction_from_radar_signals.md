@@ -13,8 +13,12 @@ tags:
   - "视觉先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing through boxes: Non-Line-of-Sight 3D Reconstruction from Radar Signals
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/](https://papernotes.org/CVPR2026/3d_reconstruction/seeing_through_boxes_non-line-of-sight_3d_reconstruction_from_radar_signals/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Seeing_through_boxes_Non-Line-of-Sight_3D_Reconstruction_from_Radar_Signals_CVPR_2026_paper.html)  
 **代码**: 待确认  

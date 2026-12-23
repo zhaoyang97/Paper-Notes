@@ -13,8 +13,12 @@ tags:
   - "校准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Based Block Pruning for Efficient Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/](https://papernotes.org/ICLR2026/model_compression/entropy-based_block_pruning_for_efficient_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bzQvL797PS](https://openreview.net/forum?id=bzQvL797PS)  
 **代码**: https://github.com/SalesforceAIResearch/EntroDrop  

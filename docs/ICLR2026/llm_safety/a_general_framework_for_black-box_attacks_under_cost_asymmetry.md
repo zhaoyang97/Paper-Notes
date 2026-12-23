@@ -13,8 +13,12 @@ tags:
   - "重要性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Framework for Black-Box Attacks Under Cost Asymmetry
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/](https://papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G1fFulgfd8](https://openreview.net/forum?id=G1fFulgfd8)  
 **代码**: https://github.com/mahdisalmani/Asymmetric-Attacks  

@@ -13,8 +13,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepTri: 物理、进化与互信息三重引导的全原子扩散肽设计
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/](https://papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yQlTgHo1um](https://openreview.net/forum?id=yQlTgHo1um)  
 **代码**: https://github.com/aigensciences/PepTri  

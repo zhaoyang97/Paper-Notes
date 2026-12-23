@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bone Soups: A Seek-and-Soup Model Merging Approach for Controllable Multi-Objective Generation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/](https://papernotes.org/ACL2025/model_compression/bone_soups_multi_objective_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10762](https://arxiv.org/abs/2502.10762)  
 **代码**: [https://github.com/andyclsr/BoneSoups](https://github.com/andyclsr/BoneSoups)  

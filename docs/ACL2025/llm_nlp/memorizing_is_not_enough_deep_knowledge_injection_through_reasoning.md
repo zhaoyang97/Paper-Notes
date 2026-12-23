@@ -14,8 +14,12 @@ tags:
   - "知识类型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorizing is Not Enough: Deep Knowledge Injection Through Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/](https://papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.00472](https://arxiv.org/abs/2504.00472)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/](https://papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.16348](https://arxiv.org/abs/2505.16348)  
 **代码**: [https://github.com/Connoriginal/MEMENTO](https://github.com/Connoriginal/MEMENTO)  

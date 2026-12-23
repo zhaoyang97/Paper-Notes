@@ -14,8 +14,12 @@ tags:
   - "合成到真实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiM3D: Single-Instance Multiview Multimodal and Multisetup 3D Anomaly Detection Benchmark
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/](https://papernotes.org/ICCV2025/3d_understanding/sim3d_single-instance_multiview_multimodal_and_multisetup_3d_anomaly_detection_b/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21549](https://arxiv.org/abs/2506.21549)  
 **代码**: [alex-costanzino/SiM3D](https://alex-costanzino.github.io/SiM3D/)  

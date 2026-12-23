@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClusterMark: Towards Robust Watermarking for Autoregressive Image Generators with Visual Token Clustering
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/](https://papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.06656](https://arxiv.org/abs/2508.06656)  
 **代码**: [https://github.com/lukovnikov/ClusterMark](https://github.com/lukovnikov/ClusterMark)  

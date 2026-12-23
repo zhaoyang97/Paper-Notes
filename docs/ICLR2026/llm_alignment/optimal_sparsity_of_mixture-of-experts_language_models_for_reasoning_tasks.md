@@ -16,8 +16,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Sparsity of Mixture-of-Experts Language Models for Reasoning Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/](https://papernotes.org/ICLR2026/llm_alignment/optimal_sparsity_of_mixture-of-experts_language_models_for_reasoning_tasks/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2508.18672](https://arxiv.org/abs/2508.18672)  
 **代码**: [GitHub](https://github.com/rioyokotalab/optimal-sparsity)  

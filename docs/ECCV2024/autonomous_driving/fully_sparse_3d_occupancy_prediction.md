@@ -13,8 +13,12 @@ tags:
   - "BEV感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fully Sparse 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/](https://papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.17118](https://arxiv.org/abs/2312.17118)  
 **代码**: [GitHub](https://github.com/MCG-NJU/SparseOcc)  

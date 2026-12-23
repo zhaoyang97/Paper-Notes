@@ -13,8 +13,12 @@ tags:
   - "数据混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minibatch Selection via Partition Matroid Constrained Gradient Matching
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/](https://papernotes.org/ICML2026/optimization/minibatch_selection_via_partition_matroid_constrained_gradient_matching/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07954](https://arxiv.org/abs/2606.07954)  
 **代码**: 已开源（论文 "Code is available here"，链接以原文为准）  

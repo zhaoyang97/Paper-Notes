@@ -14,8 +14,12 @@ tags:
   - "长时序操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAMLET: Switch Your Vision-Language-Action Model into a History-Aware Policy
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/](https://papernotes.org/ICLR2026/robotics/hamlet_switch_your_vision-language-action_model_into_a_history-aware_policy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KcJ9U0x6kO](https://openreview.net/forum?id=KcJ9U0x6kO)  
 **代码**: [https://myungkyukoo.github.io/hamlet/](https://myungkyukoo.github.io/hamlet/)  

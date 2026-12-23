@@ -13,8 +13,12 @@ tags:
   - "轨迹规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Generative Modeling for Human-Object Interaction Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/](https://papernotes.org/CVPR2026/human_understanding/decoupled_generative_modeling_for_human-object_interaction_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jung_Decoupled_Generative_Modeling_for_Human-Object_Interaction_Synthesis_CVPR_2026_paper.html)  
 **代码**: 未公开  

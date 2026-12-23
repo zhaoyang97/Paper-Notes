@@ -13,8 +13,12 @@ tags:
   - "two-stage training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Knowledgeable Self-Awareness
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/](https://papernotes.org/ACL2025/llm_agent/agentic_knowledgeable_self-awareness/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.03553](https://arxiv.org/abs/2504.03553)  
 **代码**: [https://github.com/zjunlp/KnowSelf](https://github.com/zjunlp/KnowSelf)  

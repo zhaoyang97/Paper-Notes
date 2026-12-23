@@ -13,8 +13,12 @@ tags:
   - "受控退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking
 
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/](https://papernotes.org/AAAI2027/video_understanding/beyond_missing_modalities_a_dynamic_target-evidence_degradation_benchmark_and_ob/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2612.08791](https://arxiv.org/abs/2612.08791)  
 **领域**: 视频理解  

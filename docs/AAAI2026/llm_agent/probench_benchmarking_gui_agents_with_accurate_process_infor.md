@@ -13,8 +13,12 @@ tags:
   - "中英双语应用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProBench: Benchmarking GUI Agents with Accurate Process Information
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/](https://papernotes.org/AAAI2026/llm_agent/probench_benchmarking_gui_agents_with_accurate_process_infor/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09157](https://arxiv.org/abs/2511.09157)  
 **代码**: 无（基于 adbutils）  

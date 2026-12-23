@@ -13,8 +13,12 @@ tags:
   - "双采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-Omit: Adaptive Context Omission for Efficient LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/](https://papernotes.org/ICML2026/llm_agent/agent-omit_adaptive_context_omission_for_efficient_llm_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04284](https://arxiv.org/abs/2602.04284)  
 **代码**: https://github.com/usail-hkust/Agent-Omit (有)  

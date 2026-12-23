@@ -13,8 +13,12 @@ tags:
   - "心血管诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Masked ECG-Text Auto-Encoders as Discriminative Learners (D-BETA)
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/](https://papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.02131](https://arxiv.org/abs/2410.02131)  
 **代码**: [https://github.com/manhph2211/D-BETA](https://github.com/manhph2211/D-BETA)  

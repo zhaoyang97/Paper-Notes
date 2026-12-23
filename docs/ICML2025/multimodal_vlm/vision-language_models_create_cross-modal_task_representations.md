@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Create Cross-Modal Task Representations
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/](https://papernotes.org/ICML2025/multimodal_vlm/vision-language_models_create_cross-modal_task_representations/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.22330](https://arxiv.org/abs/2410.22330)  
 **代码**: [https://github.com/g-luo/vlm_cross_modal_reps](https://github.com/g-luo/vlm_cross_modal_reps)  

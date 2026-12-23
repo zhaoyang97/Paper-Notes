@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration
 
+**网页版**: [https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/](https://papernotes.org/ICML2026/object_detection/omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28805](https://arxiv.org/abs/2605.28805)  
 **代码**: 论文未提供仓库链接（无）  

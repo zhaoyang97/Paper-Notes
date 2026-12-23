@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoDiT: A Diffusion-based Vision-Language Model for Geospatial Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/](https://papernotes.org/CVPR2026/remote_sensing/geodit_a_diffusion-based_vision-language_model_for_geospatial_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GeoDiT_A_Diffusion-based_Vision-Language_Model_for_Geospatial_Understanding_CVPR_2026_paper.html)  
 **代码**: 论文称资源可在项目页获取，未给出明确仓库链接（⚠️ 以原文为准）  

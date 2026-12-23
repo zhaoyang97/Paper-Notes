@@ -12,8 +12,12 @@ tags:
   - "HotpotQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Hop Question Generation via Dual-Perspective Keyword Guidance
 
+**网页版**: [https://papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/](https://papernotes.org/ACL2025/others/multi-hop_question_generation_via_dual-perspective_keyword_guidance/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.15299](https://arxiv.org/abs/2505.15299)  
 **代码**: [GitHub](https://github.com/imaodong/DPKG)  

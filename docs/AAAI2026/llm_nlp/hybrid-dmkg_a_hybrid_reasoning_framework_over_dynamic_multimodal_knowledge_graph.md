@@ -14,8 +14,12 @@ tags:
   - "混合推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid-DMKG: A Hybrid Reasoning Framework over Dynamic Multimodal Knowledge Graphs for Multimodal Multihop QA with Knowledge Editing
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/](https://papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.00881](https://arxiv.org/abs/2512.00881)  
 **作者**: Li Yuan, Qingfei Huang, Bingshan Zhu, Yi Cai, Qingbao Huang, Changmeng Zheng, Zikun Deng, Tao Wang (SCUT等)  

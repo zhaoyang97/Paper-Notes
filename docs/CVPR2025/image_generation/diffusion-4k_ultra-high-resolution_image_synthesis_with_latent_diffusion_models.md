@@ -13,8 +13,12 @@ tags:
   - "Aesthetic-4K基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-4K: Ultra-High-Resolution Image Synthesis with Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/diffusion-4k_ultra-high-resolution_image_synthesis_with_latent_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18352](https://arxiv.org/abs/2503.18352)  
 **代码**: [https://github.com/zhang0jhon/diffusion-4k](https://github.com/zhang0jhon/diffusion-4k)  

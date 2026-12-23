@@ -13,8 +13,12 @@ tags:
   - "超参数调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adopt Constraints Over Fixed Penalties in Deep Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/](https://papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.20628](https://arxiv.org/abs/2505.20628)  
 **代码**: [https://github.com/merajhashemi/constraints-vs-penalties](https://github.com/merajhashemi/constraints-vs-penalties)  

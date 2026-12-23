@@ -13,8 +13,12 @@ tags:
   - "多模态LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/](https://papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03248](https://arxiv.org/abs/2601.03248)  
 **代码**: https://github.com/LingFengGold/STReasoner  

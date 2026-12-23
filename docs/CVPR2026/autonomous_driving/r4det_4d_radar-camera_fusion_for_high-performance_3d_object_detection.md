@@ -13,8 +13,12 @@ tags:
   - "时序融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4Det: 4D Radar-Camera Fusion for High-Performance 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/r4det_4d_radar-camera_fusion_for_high-performance_3d_object_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11566](https://arxiv.org/abs/2603.11566)  
 **代码**: 无  

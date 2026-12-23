@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VULCAN: Tool-Augmented Multi Agents for Iterative 3D Object Arrangement
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/](https://papernotes.org/CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_VULCAN_Tool-Augmented_Multi_Agents_for_Iterative_3D_Object_Arrangement_CVPR_2026_paper.html)  
 **代码**: [vulcan-3d.github.io](https://vulcan-3d.github.io)（项目页）  

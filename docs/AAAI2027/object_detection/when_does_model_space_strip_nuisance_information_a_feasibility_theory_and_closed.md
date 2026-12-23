@@ -13,8 +13,12 @@ tags:
   - "阶次分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/when_does_model_space_strip_nuisance_information_a_feasibility_theory_and_closed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does Model Space Strip Nuisance Information? A Feasibility Theory and Closed-Form Mechanisms for Fault Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2027/object_detection/when_does_model_space_strip_nuisance_information_a_feasibility_theory_and_closed/](https://papernotes.org/AAAI2027/object_detection/when_does_model_space_strip_nuisance_information_a_feasibility_theory_and_closed/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.06701](https://arxiv.org/abs/2612.06701)  
 **代码**: [https://github.com/Alexs57/ModelSpace-Nuisance](https://github.com/Alexs57/ModelSpace-Nuisance)  

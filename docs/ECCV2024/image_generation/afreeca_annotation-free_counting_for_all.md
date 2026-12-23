@@ -13,8 +13,12 @@ tags:
   - "Density Estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFreeCA: Annotation-Free Counting for All
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04943](https://arxiv.org/abs/2403.04943)  
 **代码**: [https://github.com/adrian-dalessandro/AFreeCA](https://github.com/adrian-dalessandro/AFreeCA)  

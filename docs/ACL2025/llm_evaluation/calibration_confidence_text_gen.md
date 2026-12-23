@@ -13,8 +13,12 @@ tags:
   - "生成不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Calibration of Confidence Scores in Text Generation Using the Output Distribution's Characteristics
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/](https://papernotes.org/ACL2025/llm_evaluation/calibration_confidence_text_gen/)  
 **会议**: ACL 2025 (Short)  
 **arXiv**: [2506.00637](https://arxiv.org/abs/2506.00637)  
 **代码**: [https://github.com/ljyflores/calibrated-confidence-for-nlg](https://github.com/ljyflores/calibrated-confidence-for-nlg)  

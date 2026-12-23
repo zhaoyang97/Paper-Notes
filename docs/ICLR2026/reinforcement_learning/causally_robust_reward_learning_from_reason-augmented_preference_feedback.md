@@ -14,8 +14,12 @@ tags:
   - "任务迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causally Robust Reward Learning from Reason-Augmented Preference Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/](https://papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wviOOX5JVn](https://openreview.net/forum?id=wviOOX5JVn)  
 **代码**: [https://github.com/mj-hwang/ReCouPLe](https://github.com/mj-hwang/ReCouPLe)  

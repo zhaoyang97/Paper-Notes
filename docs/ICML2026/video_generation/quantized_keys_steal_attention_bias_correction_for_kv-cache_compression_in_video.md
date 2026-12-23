@@ -12,8 +12,12 @@ tags:
   - "Jensen 不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Keys Steal Attention: Bias Correction for KV-Cache Compression in Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/](https://papernotes.org/ICML2026/video_generation/quantized_keys_steal_attention_bias_correction_for_kv-cache_compression_in_video/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26266](https://arxiv.org/abs/2605.26266)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "收敛加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Late-to-Early Training: 让 LLM 更早学到后期知识，从而更快更好
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/](https://papernotes.org/ICLR2026/llm_pretraining/late-to-early_training_let_llms_learn_earlier_so_faster_and_better/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EVZMZQogUm](https://openreview.net/forum?id=EVZMZQogUm)  
 **代码**: 待确认  

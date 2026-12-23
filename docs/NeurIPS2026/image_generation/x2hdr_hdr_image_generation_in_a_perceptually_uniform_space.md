@@ -14,8 +14,12 @@ tags:
   - "RAW图像重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X2HDR: HDR Image Generation in a Perceptually Uniform Space
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/](https://papernotes.org/NeurIPS2026/image_generation/x2hdr_hdr_image_generation_in_a_perceptually_uniform_space/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.04814](https://arxiv.org/abs/2602.04814)  
 **OpenReview**: [https://openreview.net/forum?id=xjyKFJeXLL](https://openreview.net/forum?id=xjyKFJeXLL)  

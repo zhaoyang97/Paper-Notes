@@ -13,8 +13,12 @@ tags:
   - "noise robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnHiPPO: Uncertainty-Aware Initialization for State Space Models
 
+**网页版**: [https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/](https://papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05065](https://arxiv.org/abs/2506.05065)  
 **代码**: [https://cs.cit.tum.de/daml/unhippo](https://cs.cit.tum.de/daml/unhippo)  

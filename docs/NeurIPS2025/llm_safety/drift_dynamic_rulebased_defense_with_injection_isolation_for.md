@@ -13,8 +13,12 @@ tags:
   - "system-level defense"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRIFT: Dynamic Rule-Based Defense with Injection Isolation for Securing LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/](https://papernotes.org/NeurIPS2025/llm_safety/drift_dynamic_rulebased_defense_with_injection_isolation_for/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12104](https://arxiv.org/abs/2506.12104)  
 **代码**: [https://github.com/SaFoLab-WISC/DRIFT](https://github.com/SaFoLab-WISC/DRIFT)  

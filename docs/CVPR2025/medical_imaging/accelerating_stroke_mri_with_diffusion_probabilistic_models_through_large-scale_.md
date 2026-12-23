@@ -13,8 +13,12 @@ tags:
   - "Fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Stroke MRI with Diffusion Probabilistic Models through Large-Scale Pre-training and Target-Specific Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/](https://papernotes.org/CVPR2025/medical_imaging/accelerating_stroke_mri_with_diffusion_probabilistic_models_through_large-scale_/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13007](https://arxiv.org/abs/2603.13007)  
 **代码**: 未公开  

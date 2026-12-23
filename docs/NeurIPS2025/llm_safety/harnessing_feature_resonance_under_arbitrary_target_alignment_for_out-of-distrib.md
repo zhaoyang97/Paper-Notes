@@ -14,8 +14,12 @@ tags:
   - "label-agnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing Feature Resonance under Arbitrary Target Alignment for Out-of-Distribution Node Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/](https://papernotes.org/NeurIPS2025/llm_safety/harnessing_feature_resonance_under_arbitrary_target_alignment_for_out-of-distrib/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16076](https://arxiv.org/abs/2502.16076)  
 **代码**: [ShenzhiYang2000/RSL](https://github.com/ShenzhiYang2000/RSL)  

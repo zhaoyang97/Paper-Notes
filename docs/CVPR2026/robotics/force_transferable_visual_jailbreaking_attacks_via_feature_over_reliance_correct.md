@@ -14,8 +14,12 @@ tags:
   - "红队测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FORCE: Transferable Visual Jailbreaking Attacks via Feature Over-Reliance CorrEction
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/](https://papernotes.org/CVPR2026/robotics/force_transferable_visual_jailbreaking_attacks_via_feature_over_reliance_correct/)  
 **会议**: CVPR2026  
 **arXiv**: [2509.21029](https://arxiv.org/abs/2509.21029)  
 **代码**: [tmllab/2026_CVPR_FORCE](https://github.com/tmllab/2026_CVPR_FORCE)  

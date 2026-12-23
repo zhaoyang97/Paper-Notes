@@ -8,8 +8,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vista3D: Unravel the 3D Darkside of a Single Image
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/](https://papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.12193](https://arxiv.org/abs/2409.12193)  
 **代码**: [GitHub](https://github.com/florinshen/Vista3D)  

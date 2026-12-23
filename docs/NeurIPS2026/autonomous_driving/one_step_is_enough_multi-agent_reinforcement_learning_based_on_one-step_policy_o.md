@@ -13,8 +13,12 @@ tags:
   - "单步奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Step is Enough: Multi-Agent Reinforcement Learning Based on One-Step Policy Optimization for Order Dispatch on Ride-Sharing Platforms
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/](https://papernotes.org/NeurIPS2026/autonomous_driving/one_step_is_enough_multi-agent_reinforcement_learning_based_on_one-step_policy_o/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.15351](https://arxiv.org/abs/2507.15351)  
 **代码**: [https://github.com/RS2002/OSPO](https://github.com/RS2002/OSPO)  

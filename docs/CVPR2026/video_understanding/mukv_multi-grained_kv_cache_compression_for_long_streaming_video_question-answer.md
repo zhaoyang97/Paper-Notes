@@ -13,8 +13,12 @@ tags:
   - "分层检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuKV: Multi-Grained KV Cache Compression for Long Streaming Video Question-Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/](https://papernotes.org/CVPR2026/video_understanding/mukv_multi-grained_kv_cache_compression_for_long_streaming_video_question-answer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_MuKV_Multi-Grained_KV_Cache_Compression_for_Long_Streaming_Video_Question-Answering_CVPR_2026_paper.html)  
 **代码**: 待确认  

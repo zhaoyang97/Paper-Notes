@@ -13,8 +13,12 @@ tags:
   - "镜头语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidComposition: Can MLLMs Analyze Compositions in Compiled Videos?
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/](https://papernotes.org/CVPR2025/multimodal_vlm/vidcomposition_can_mllms_analyze_compositions_in_compiled_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10979](https://arxiv.org/abs/2411.10979)  
 **代码**: [https://yunlong10.github.io/VidComposition/](https://yunlong10.github.io/VidComposition/)  

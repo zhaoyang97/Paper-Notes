@@ -13,8 +13,12 @@ tags:
   - "interatomic potentials"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of Freedom: Exploring Expressivity and Runtime Tradeoffs in Equivariant Networks
 
+**网页版**: [https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/](https://papernotes.org/ICML2025/others/the_price_of_freedom_exploring_expressivity_and_runtime_tradeoffs_in_equivariant/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.13523](https://arxiv.org/abs/2506.13523)  
 **代码**: [https://github.com/atomicarchitects/PriceofFreedom](https://github.com/atomicarchitects/PriceofFreedom)  

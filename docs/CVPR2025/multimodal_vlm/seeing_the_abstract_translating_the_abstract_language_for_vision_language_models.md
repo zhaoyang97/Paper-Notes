@@ -13,8 +13,12 @@ tags:
   - "VLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing the Abstract: Translating the Abstract Language for Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/seeing_the_abstract_translating_the_abstract_language_for_vision_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.03242](https://arxiv.org/abs/2505.03242)  
 **代码**: [https://github.com/davidetalon/fashionact](https://github.com/davidetalon/fashionact)  

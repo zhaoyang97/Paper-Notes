@@ -13,8 +13,12 @@ tags:
   - "p-value combination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Ensemble Conditional Independence Test Framework for Causal Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/](https://papernotes.org/ICLR2026/causal_inference/efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21021](https://arxiv.org/abs/2509.21021)  
 **代码**: 无  

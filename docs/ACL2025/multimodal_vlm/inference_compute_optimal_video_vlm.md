@@ -15,8 +15,12 @@ tags:
   - "参数化建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference Compute-Optimal Video Vision Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/](https://papernotes.org/ACL2025/multimodal_vlm/inference_compute_optimal_video_vlm/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2505.18855](https://arxiv.org/abs/2505.18855)  
 **代码**: [github/vvlm_inference_scaling](https://github.com/tt6746690/vvlm_inference_scaling)  

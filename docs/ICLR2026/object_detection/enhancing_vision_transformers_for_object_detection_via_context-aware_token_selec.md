@@ -13,8 +13,12 @@ tags:
   - "Token Packing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vision Transformers for Object Detection via Context-Aware Token Selection and Packing
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/](https://papernotes.org/ICLR2026/object_detection/enhancing_vision_transformers_for_object_detection_via_context-aware_token_selec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q1LVcZ1PWc](https://openreview.net/forum?id=Q1LVcZ1PWc)  
 **代码**: 待确认  

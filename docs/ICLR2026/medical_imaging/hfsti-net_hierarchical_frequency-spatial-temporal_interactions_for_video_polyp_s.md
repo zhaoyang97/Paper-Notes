@@ -13,8 +13,12 @@ tags:
   - "Colonoscopy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFSTI-Net: Hierarchical Frequency-spatial-temporal Interactions for Video Polyp Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/](https://papernotes.org/ICLR2026/medical_imaging/hfsti-net_hierarchical_frequency-spatial-temporal_interactions_for_video_polyp_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6I9yjRTfuT](https://openreview.net/forum?id=6I9yjRTfuT)  
 **代码**: [https://github.com/Yuanqin-He/HFSTI-Net](https://github.com/Yuanqin-He/HFSTI-Net)  

@@ -12,8 +12,12 @@ tags:
   - "特征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Priors Enhance Gait Recognition with Large Vision Models
 
+**网页版**: [https://papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/](https://papernotes.org/AAAI2027/human_understanding/structural_priors_enhance_gait_recognition_with_large_vision_models/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.08814](https://arxiv.org/abs/2612.08814)  
 **代码**: [https://github.com/ShiqiYu/OpenGait](https://github.com/ShiqiYu/OpenGait)  

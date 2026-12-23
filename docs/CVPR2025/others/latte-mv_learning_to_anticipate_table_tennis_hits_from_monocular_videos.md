@@ -12,8 +12,12 @@ tags:
   - "共形预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATTE-MV: Learning to Anticipate Table Tennis Hits from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/](https://papernotes.org/CVPR2025/others/latte-mv_learning_to_anticipate_table_tennis_hits_from_monocular_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20936](https://arxiv.org/abs/2503.20936)  
 **代码**: [https://sastry-group.github.io/LATTE-MV/](https://sastry-group.github.io/LATTE-MV/) (项目页)  

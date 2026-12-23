@@ -13,8 +13,12 @@ tags:
   - "生成式内容溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PECCAVI: Overcoming the Brittleness of AI Image Watermarking Under Visual Paraphrasing Attacks
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/](https://papernotes.org/CVPR2026/llm_safety/peccvai_overcoming_the_brittleness_of_ai_image_watermarking_under_visual_paraphr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dixit_PECCVAI_Overcoming_the_Brittleness_of_AI_Image_Watermarking_Under_Visual_CVPR_2026_paper.html)  
 **代码**: 有（论文声明开源，见原文脚注短链）  

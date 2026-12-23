@@ -13,8 +13,12 @@ tags:
   - "模型高效化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/](https://papernotes.org/CVPR2025/model_compression/sketch_down_the_flops_towards_efficient_networks_for_human_sketch/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.23763](https://arxiv.org/abs/2505.23763)  
 **代码**: 无  

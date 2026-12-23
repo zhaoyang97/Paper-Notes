@@ -13,8 +13,12 @@ tags:
   - "interventional distribution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transferring Causal Effects using Proxies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/](https://papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.25924](https://arxiv.org/abs/2510.25924)  
 **代码**: [manueligal/proxy-intervention](https://github.com/manueligal/proxy-intervention)  

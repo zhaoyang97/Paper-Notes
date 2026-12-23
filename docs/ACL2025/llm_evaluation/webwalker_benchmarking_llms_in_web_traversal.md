@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebWalker: Benchmarking LLMs in Web Traversal
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/](https://papernotes.org/ACL2025/llm_evaluation/webwalker_benchmarking_llms_in_web_traversal/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.07572](https://arxiv.org/abs/2501.07572)  
 **代码**: [https://github.com/Alibaba-NLP/DeepResearch](https://github.com/Alibaba-NLP/DeepResearch)  

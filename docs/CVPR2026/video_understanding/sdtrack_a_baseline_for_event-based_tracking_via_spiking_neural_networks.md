@@ -13,8 +13,12 @@ tags:
   - "事件聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDTrack: A Baseline for Event-based Tracking via Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/](https://papernotes.org/CVPR2026/video_understanding/sdtrack_a_baseline_for_event-based_tracking_via_spiking_neural_networks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_SDTrack_A_Baseline_for_Event-based_Tracking_via_Spiking_Neural_Networks_CVPR_2026_paper.html)  
 **代码**: https://github.com/YmShan/SDTrack  

@@ -13,8 +13,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/](https://papernotes.org/ICLR2026/reinforcement_learning/cde_curiosity-driven_exploration_for_efficient_reinforcement_learning_in_large_l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5rXN5knHKW](https://openreview.net/forum?id=5rXN5knHKW)  
 **领域**: 强化学习 / LLM 推理  

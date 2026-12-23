@@ -13,8 +13,12 @@ tags:
   - "feature consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Generalized Stereo Matching with Uncertainty-guided Data Augmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/](https://papernotes.org/AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.01303](https://arxiv.org/abs/2508.01303)  
 **代码**: 待确认  

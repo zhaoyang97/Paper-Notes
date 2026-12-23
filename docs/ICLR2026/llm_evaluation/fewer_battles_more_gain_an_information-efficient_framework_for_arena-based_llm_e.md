@@ -14,8 +14,12 @@ tags:
   - "标注效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fewer Battles, More Gain: An Information-Efficient Framework for Arena-based LLM Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/](https://papernotes.org/ICLR2026/llm_evaluation/fewer_battles_more_gain_an_information-efficient_framework_for_arena-based_llm_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XUVqFRp9oi](https://openreview.net/forum?id=XUVqFRp9oi)  
 **代码**: [https://github.com/Liuz-rui/Adaptive-Arena](https://github.com/Liuz-rui/Adaptive-Arena)  

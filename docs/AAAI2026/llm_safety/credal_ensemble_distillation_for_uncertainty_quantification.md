@@ -13,8 +13,12 @@ tags:
   - "OOD检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/credal_ensemble_distillation_for_uncertainty_quantification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Credal Ensemble Distillation for Uncertainty Quantification
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/credal_ensemble_distillation_for_uncertainty_quantification/](https://papernotes.org/AAAI2026/llm_safety/credal_ensemble_distillation_for_uncertainty_quantification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13766](https://arxiv.org/abs/2511.13766)  
 **代码**: 无（补充文件中提供了实验代码）  

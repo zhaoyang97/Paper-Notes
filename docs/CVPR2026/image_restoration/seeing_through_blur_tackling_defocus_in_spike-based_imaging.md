@@ -13,8 +13,12 @@ tags:
   - "图像重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeSpike：脉冲相机的离焦去模糊与图像重建
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/](https://papernotes.org/CVPR2026/image_restoration/seeing_through_blur_tackling_defocus_in_spike-based_imaging/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Seeing_Through_Blur_Tackling_Defocus_in_Spike-Based_Imaging_CVPR_2026_paper.html)  
 **代码**: 无  

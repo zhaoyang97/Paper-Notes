@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Intention Grounding for Egocentric Assistants
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/](https://papernotes.org/ICCV2025/multimodal_vlm/visual_intention_grounding_for_egocentric_assistants/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.13621](https://arxiv.org/abs/2504.13621)  
 **代码**: 待公开  

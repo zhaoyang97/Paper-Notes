@@ -13,8 +13,12 @@ tags:
   - "背景知识捷径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Vision-Language Models Really Understand Visual Language?
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/](https://papernotes.org/ICML2025/multimodal_vlm/do_vision-language_models_really_understand_visual_language/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.00193](https://arxiv.org/abs/2410.00193)  
 **代码**: 无  

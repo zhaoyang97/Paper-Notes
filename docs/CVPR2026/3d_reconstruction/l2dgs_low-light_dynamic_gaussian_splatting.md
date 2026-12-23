@@ -13,8 +13,12 @@ tags:
   - "光照-反射率分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $L^{2}DGS$: Low-Light Dynamic Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/l2dgs_low-light_dynamic_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kumar_L2DGS_Low-Light_Dynamic_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://github.com/akumar005/L2DGS  

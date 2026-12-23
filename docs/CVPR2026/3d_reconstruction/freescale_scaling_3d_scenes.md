@@ -13,8 +13,12 @@ tags:
   - "确定性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeScale: Scaling 3D Scenes via Certainty-Aware Free-View Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/freescale_scaling_3d_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10512](https://arxiv.org/abs/2604.10512)  
 **代码**: [https://mvp-ai-lab.github.io/FreeScale](https://mvp-ai-lab.github.io/FreeScale)  

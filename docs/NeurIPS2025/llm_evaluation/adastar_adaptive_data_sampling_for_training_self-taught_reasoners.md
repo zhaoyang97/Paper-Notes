@@ -13,8 +13,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSTaR: Adaptive Data Sampling for Training Self-Taught Reasoners
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/](https://papernotes.org/NeurIPS2025/llm_evaluation/adastar_adaptive_data_sampling_for_training_self-taught_reasoners/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16322](https://arxiv.org/abs/2505.16322)  
 **代码**: [GitHub](https://github.com/reiss-koh/AdaSTaR)  

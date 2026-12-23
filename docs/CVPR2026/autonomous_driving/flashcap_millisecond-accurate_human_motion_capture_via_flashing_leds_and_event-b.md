@@ -13,8 +13,12 @@ tags:
   - "脉冲神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashCap: Millisecond-Accurate Human Motion Capture via Flashing LEDs and Event-Based Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/](https://papernotes.org/CVPR2026/autonomous_driving/flashcap_millisecond-accurate_human_motion_capture_via_flashing_leds_and_event-b/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19770](https://arxiv.org/abs/2603.19770)  
 **代码**: 即将公开  

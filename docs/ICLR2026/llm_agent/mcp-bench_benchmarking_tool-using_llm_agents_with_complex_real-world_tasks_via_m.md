@@ -14,8 +14,12 @@ tags:
   - "任务合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/](https://papernotes.org/ICLR2026/llm_agent/mcp-bench_benchmarking_tool-using_llm_agents_with_complex_real-world_tasks_via_m/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fe8mzHwMxN](https://openreview.net/forum?id=fe8mzHwMxN)  
 **代码**: [https://github.com/Accenture/mcp-bench](https://github.com/Accenture/mcp-bench)  

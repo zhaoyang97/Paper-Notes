@@ -13,8 +13,12 @@ tags:
   - "数据分布误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATRI: Mitigating Multilingual Audio Text Retrieval Inconsistencies by Reducing Data Distribution Errors
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/](https://papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14627](https://arxiv.org/abs/2502.14627)  
 **代码**: [github.com/ATRI-ACL/ATRI-ACL](https://github.com/ATRI-ACL/ATRI-ACL)  

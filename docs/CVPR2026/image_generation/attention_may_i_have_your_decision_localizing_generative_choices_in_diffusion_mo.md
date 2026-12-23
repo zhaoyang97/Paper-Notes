@@ -13,8 +13,12 @@ tags:
   - "Implicit Decision"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention, May I Have Your Decision? Localizing Generative Choices in Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/](https://papernotes.org/CVPR2026/image_generation/attention_may_i_have_your_decision_localizing_generative_choices_in_diffusion_mo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06052](https://arxiv.org/abs/2604.06052)  
 **代码**: [https://github.com/kzaleskaa/icm](https://github.com/kzaleskaa/icm)  

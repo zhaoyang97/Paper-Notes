@@ -13,8 +13,12 @@ tags:
   - "物理感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenieDrive: Towards Physics-Aware Driving World Model with 4D Occupancy Guided Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/](https://papernotes.org/CVPR2026/autonomous_driving/geniedrive_towards_physics-aware_driving_world_model_with_4d_occupancy_guided_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_GenieDrive_Towards_Physics-Aware_Driving_World_Model_with_4D_Occupancy_Guided_CVPR_2026_paper.html)  
 **代码**: 待确认（项目主页有可视化）  

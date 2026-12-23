@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code Driven Planning with Domain-Adaptive Selector
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/](https://papernotes.org/ICLR2026/llm_agent/code_driven_planning_with_domain-adaptive_selector/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDbJHQlrbf](https://openreview.net/forum?id=yDbJHQlrbf)  
 **代码**: 补充材料随论文提供（待确认公开仓库）  

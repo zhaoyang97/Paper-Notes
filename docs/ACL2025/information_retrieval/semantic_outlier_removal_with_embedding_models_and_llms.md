@@ -13,8 +13,12 @@ tags:
   - "多语言处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Outlier Removal with Embedding Models and LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/](https://papernotes.org/ACL2025/information_retrieval/semantic_outlier_removal_with_embedding_models_and_llms/)  
 **会议**: ACL 2025 (Industry Track)  
 **arXiv**: [2506.16644](https://arxiv.org/abs/2506.16644)  
 **代码**: 有（论文提供）  

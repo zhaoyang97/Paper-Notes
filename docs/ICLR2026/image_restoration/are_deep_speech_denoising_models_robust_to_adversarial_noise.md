@@ -14,8 +14,12 @@ tags:
   - "PGD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Deep Speech Denoising Models Robust to Adversarial Noise?
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/](https://papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.11627](https://arxiv.org/abs/2503.11627)  
 **代码**: [GitHub](https://github.com/audiolabs/speech-denoising-adversarial)（UMass Amherst + Dolby Labs）  

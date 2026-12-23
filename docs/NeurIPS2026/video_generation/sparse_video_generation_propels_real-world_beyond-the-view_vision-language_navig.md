@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/](https://papernotes.org/NeurIPS2026/video_generation/sparse_video_generation_propels_real-world_beyond-the-view_vision-language_navig/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05827](https://arxiv.org/abs/2602.05827)  
 **OpenReview**: [https://openreview.net/forum?id=6xFifx1LaW](https://openreview.net/forum?id=6xFifx1LaW)  

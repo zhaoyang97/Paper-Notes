@@ -13,8 +13,12 @@ tags:
   - "Dense Patcher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLAVC: Learned Video Compression with Feature Level Attention
 
+**网页版**: [https://papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/](https://papernotes.org/CVPR2025/time_series/flavc_learned_video_compression_with_feature_level_attention/)  
 **会议**: CVPR 2025  
 **代码**: [https://github.com/Z-CV-code/FLAVC](https://github.com/Z-CV-code/FLAVC)  
 **领域**: 视频压缩  

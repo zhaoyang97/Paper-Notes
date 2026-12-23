@@ -14,8 +14,12 @@ tags:
   - "VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Diffusability of Autoencoders
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/](https://papernotes.org/ICML2025/image_generation/improving_the_diffusability_of_autoencoders/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.14831](https://arxiv.org/abs/2502.14831)  
 **代码**: [GitHub](https://github.com/snap-research/diffusability)  

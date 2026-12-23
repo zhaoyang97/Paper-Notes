@@ -13,8 +13,12 @@ tags:
   - "推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-GRPO: Advancing LLM Reasoning with Natural Language and Numerical Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/](https://papernotes.org/ICML2026/llm_reasoning/critique-grpo_advancing_llm_reasoning_with_natural_language_and_numerical_feedba/)  
 **会议**: ICML2026  
 **arXiv**: [2506.03106](https://arxiv.org/abs/2506.03106)  
 **代码**: https://github.com/zhangxy-2019/critique-GRPO  

@@ -13,8 +13,12 @@ tags:
   - "概率上下文无关文法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Visual Concepts as Vision-Language Programs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/](https://papernotes.org/CVPR2026/multimodal_vlm/synthesizing_visual_concepts_as_vision-language_programs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wust_Synthesizing_Visual_Concepts_as_Vision-Language_Programs_CVPR_2026_paper.html)  
 **代码**: 无（项目页 ml-research.github.io/vision-language-programs）  

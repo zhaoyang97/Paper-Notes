@@ -13,8 +13,12 @@ tags:
   - "因果干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beliefs in feedback: Factored representations of interacting agents in transformers
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/](https://papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.02047](https://arxiv.org/abs/2611.02047)  
 **OpenReview**: [https://openreview.net/forum?id=cm0fjA9Pwf](https://openreview.net/forum?id=cm0fjA9Pwf)  

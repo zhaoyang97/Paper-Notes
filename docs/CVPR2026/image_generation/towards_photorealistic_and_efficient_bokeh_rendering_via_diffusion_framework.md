@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/](https://papernotes.org/CVPR2026/image_generation/towards_photorealistic_and_efficient_bokeh_rendering_via_diffusion_framework/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.07429](https://arxiv.org/abs/2605.07429)  
 **代码**: 有（论文称 code and models available，链接待确认）  

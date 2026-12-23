@@ -13,8 +13,12 @@ tags:
   - "注意力机制分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MulDimIF: A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/](https://papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.07591](https://arxiv.org/abs/2505.07591)  
 **代码**: [GitHub](https://github.com/Junjie-Ye/MulDimIF)  

@@ -13,8 +13,12 @@ tags:
   - "标签粒度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BackSplit: The Importance of Sub-dividing the Background in Biomedical Lesion Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/](https://papernotes.org/CVPR2026/medical_imaging/backsplit_the_importance_of_sub-dividing_the_background_in_biomedical_lesion_seg/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19394](https://arxiv.org/abs/2511.19394)  
 **代码**: 有（Project Page，论文未给出仓库链接）  

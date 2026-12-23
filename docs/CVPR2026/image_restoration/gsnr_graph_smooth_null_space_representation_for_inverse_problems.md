@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSNR: Graph Smooth Null-Space Representation for Inverse Problems
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/](https://papernotes.org/CVPR2026/image_restoration/gsnr_graph_smooth_null_space_representation_for_inverse_problems/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20328](https://arxiv.org/abs/2602.20328)  
 **代码**: 无  

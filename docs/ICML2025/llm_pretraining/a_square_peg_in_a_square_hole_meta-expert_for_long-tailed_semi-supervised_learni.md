@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/](https://papernotes.org/ICML2025/llm_pretraining/a_square_peg_in_a_square_hole_meta-expert_for_long-tailed_semi-supervised_learni/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.16341](https://arxiv.org/abs/2505.16341)  
 **代码**: [有](https://github.com/yaxinhou/Meta-Expert)  

@@ -13,8 +13,12 @@ tags:
   - "图决策问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConRep4CO: Contrastive Representation Learning of Combinatorial Optimization Instances across Types
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/](https://papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OXRnvOOiAf](https://openreview.net/forum?id=OXRnvOOiAf)  
 **代码**: https://github.com/Thinklab-SJTU/ConRep4CO  

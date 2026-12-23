@@ -14,8 +14,12 @@ tags:
   - "MPM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let it Snow! Animating 3D Gaussian Scenes with Dynamic Weather Effects via Physics-Guided Score Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/](https://papernotes.org/CVPR2026/3d_generation/let_it_snow_animating_3d_gaussian_scenes_with_dynamic_weather_effects_via_physic/)  
 **会议**: CVPR2026  
 **arXiv**: [2504.05296](https://arxiv.org/abs/2504.05296)  
 **代码**: [项目主页](https://galfiebelman.github.io/let-it-snow/)  

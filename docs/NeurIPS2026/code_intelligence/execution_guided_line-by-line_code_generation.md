@@ -13,8 +13,12 @@ tags:
   - "推理时搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Execution Guided Line-by-Line Code Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/)  
 **会议**: NeurIPS2026（任务清单归档；本文缓存未提供该会议录用依据）  
 **arXiv**: [2506.10948](https://arxiv.org/abs/2506.10948)  
 **代码**: [https://github.com/boazlavon/eg_cfg](https://github.com/boazlavon/eg_cfg)  

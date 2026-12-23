@@ -13,8 +13,12 @@ tags:
   - "group sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Diffusion for Dataset Distillation with High Representativeness (D³HR)
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/](https://papernotes.org/ICML2025/image_generation/taming_diffusion_for_dataset_distillation_with_high_representativeness/)  
 **会议**: ICML2025  
 **arXiv**: [2505.18399](https://arxiv.org/abs/2505.18399)  
 **代码**: [lin-zhao-resoLve/D3HR](https://github.com/lin-zhao-resoLve/D3HR)  

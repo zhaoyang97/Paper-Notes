@@ -13,8 +13,12 @@ tags:
   - "线性探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification of the Implicit World Model in a Generative Model via Adversarial Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/](https://papernotes.org/ICLR2026/image_generation/verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05903](https://arxiv.org/abs/2602.05903)  
 **代码**: [https://github.com/szegedai/world-model-verification](https://github.com/szegedai/world-model-verification)  

@@ -13,8 +13,12 @@ tags:
   - "大规模视觉模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Autoregressive Pre-training of Large Vision Encoders
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/](https://papernotes.org/CVPR2025/multimodal_vlm/multimodal_autoregressive_pre-training_of_large_vision_encoders/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2411.14402](https://arxiv.org/abs/2411.14402)  
 **代码**: [https://github.com/apple/ml-aim](https://github.com/apple/ml-aim)  

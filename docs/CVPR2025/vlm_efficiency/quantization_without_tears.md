@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantization without Tears
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/](https://papernotes.org/CVPR2025/vlm_efficiency/quantization_without_tears/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13918](https://arxiv.org/abs/2411.13918)  
 **代码**: [https://github.com/wujx2001/QwT](https://github.com/wujx2001/QwT)  

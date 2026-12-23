@@ -13,8 +13,12 @@ tags:
   - "开放LM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/](https://papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.07096](https://arxiv.org/abs/2504.07096)  
 **代码**: [allenai/infinigram-api](https://github.com/allenai/infinigram-api)  

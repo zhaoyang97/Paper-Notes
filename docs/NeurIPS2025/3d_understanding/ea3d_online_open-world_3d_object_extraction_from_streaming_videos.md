@@ -14,8 +14,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA3D: Online Open-World 3D Object Extraction from Streaming Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/](https://papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25146](https://arxiv.org/abs/2510.25146)  
 **代码**: [VDIGPKU/EA3D](https://github.com/VDIGPKU/EA3D)  

@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvolvingGrasp: Evolutionary Grasp Generation via Efficient Preference Alignment
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/](https://papernotes.org/ICCV2025/robotics/evolvinggrasp_evolutionary_grasp_generation_via_efficient_preference_alignment/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14329](https://arxiv.org/abs/2503.14329)  
 **代码**: [https://evolvinggrasp.github.io/](https://evolvinggrasp.github.io/)  

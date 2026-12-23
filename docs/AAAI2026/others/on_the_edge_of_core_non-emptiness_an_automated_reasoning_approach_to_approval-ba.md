@@ -12,8 +12,12 @@ tags:
   - "比例代表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Edge of Core (Non-)Emptiness: An Automated Reasoning Approach to Approval-Based Multi-Winner Voting
 
+**网页版**: [https://papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/](https://papernotes.org/AAAI2026/others/on_the_edge_of_core_non-emptiness_an_automated_reasoning_approach_to_approval-ba/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.16895](https://arxiv.org/abs/2512.16895)  
 **代码**: [GitHub](https://github.com/emanueltewolde/Core-MILP)  

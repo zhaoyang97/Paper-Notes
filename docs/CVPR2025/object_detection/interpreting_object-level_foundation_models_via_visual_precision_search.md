@@ -12,8 +12,12 @@ tags:
   - "归因分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpreting Object-level Foundation Models via Visual Precision Search
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/](https://papernotes.org/CVPR2025/object_detection/interpreting_object-level_foundation_models_via_visual_precision_search/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16198](https://arxiv.org/abs/2411.16198)  
 **代码**: [https://github.com/RuoyuChen10/VPS](https://github.com/RuoyuChen10/VPS)  

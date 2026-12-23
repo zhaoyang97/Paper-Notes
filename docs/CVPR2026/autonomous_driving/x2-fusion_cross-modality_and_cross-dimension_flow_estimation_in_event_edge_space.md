@@ -13,8 +13,12 @@ tags:
   - "边缘空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # x2-Fusion: Cross-Modality and Cross-Dimension Flow Estimation in Event Edge Space
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/](https://papernotes.org/CVPR2026/autonomous_driving/x2-fusion_cross-modality_and_cross-dimension_flow_estimation_in_event_edge_space/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16671](https://arxiv.org/abs/2603.16671)  
 **代码**: 无  

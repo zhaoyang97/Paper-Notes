@@ -13,8 +13,12 @@ tags:
   - "内部表征探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeadHunt-VAD: Hunting Robust Anomaly-Sensitive Heads in MLLM for Tuning-Free Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/](https://papernotes.org/AAAI2026/video_understanding/headhunt-vad_hunting_robust_anomaly-sensitive_heads_in_mllm_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.17601](https://arxiv.org/abs/2512.17601)  
 **代码**: 无  

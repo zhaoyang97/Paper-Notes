@@ -13,8 +13,12 @@ tags:
   - "black-box attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyJuice Makes It Real: Black-Box, Universal Red Teaming for Synthetic Image Detectors
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/](https://papernotes.org/NeurIPS2025/llm_alignment/polyjuice_makes_it_real_black-box_universal_red_teaming_for_synthetic_image_dete/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15551](https://arxiv.org/abs/2509.15551)  
 **代码**: [项目页面](https://sepehrdehdashtian.github.io/Papers/PolyJuice)  

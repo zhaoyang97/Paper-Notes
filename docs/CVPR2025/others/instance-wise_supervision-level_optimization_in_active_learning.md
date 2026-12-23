@@ -12,8 +12,12 @@ tags:
   - "多层级标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-wise Supervision-level Optimization in Active Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/](https://papernotes.org/CVPR2025/others/instance-wise_supervision-level_optimization_in_active_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06517](https://arxiv.org/abs/2503.06517)  
 **代码**: [https://github.com/matsuo-shinnosuke/ISOAL](https://github.com/matsuo-shinnosuke/ISOAL)  

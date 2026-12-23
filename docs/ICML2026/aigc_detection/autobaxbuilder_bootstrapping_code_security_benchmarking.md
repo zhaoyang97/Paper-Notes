@@ -13,8 +13,12 @@ tags:
   - "BAXBENCH"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoBaxBuilder: Bootstrapping Code Security Benchmarking
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/](https://papernotes.org/ICML2026/aigc_detection/autobaxbuilder_bootstrapping_code_security_benchmarking/)  
 **会议**: ICML2026  
 **arXiv**: [2512.21132](https://arxiv.org/abs/2512.21132)  
 **代码**: https://github.com/eth-sri/autobaxbuilder  

@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason Through the Latent! Making Latent Visual Reasoning Necessary
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/](https://papernotes.org/ICLR2027/vlm_reasoning/reason_through_the_latent_making_latent_visual_reasoning_necessary/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.06746](https://arxiv.org/abs/2609.06746)  
 **OpenReview**: [https://openreview.net/forum?id=BP4NLWzSMg](https://openreview.net/forum?id=BP4NLWzSMg)  

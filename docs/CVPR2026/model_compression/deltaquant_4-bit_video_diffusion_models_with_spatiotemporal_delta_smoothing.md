@@ -13,8 +13,12 @@ tags:
   - "混合精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeltaQuant: 4-bit Video Diffusion Models with Spatiotemporal Delta Smoothing
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/](https://papernotes.org/CVPR2026/model_compression/deltaquant_4-bit_video_diffusion_models_with_spatiotemporal_delta_smoothing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DeltaQuant_4-bit_Video_Diffusion_Models_with_Spatiotemporal_Delta_Smoothing_CVPR_2026_paper.html)  
 **代码**: 待确认（基于 Nunchaku/SVDQuant 引擎实现自定义 CUDA kernel）  

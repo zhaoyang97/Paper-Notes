@@ -13,8 +13,12 @@ tags:
   - "大规模基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/](https://papernotes.org/ICLR2026/llm_evaluation/cybergym_evaluating_ai_agents_real-world_cybersecurity_capabilities_at_scale/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2YvbLQEdYt](https://openreview.net/forum?id=2YvbLQEdYt)  
 **代码**: https://github.com/sunblaze-ucb/cybergym （数据集见 https://huggingface.co/datasets/sunblaze-ucb/cybergym）  

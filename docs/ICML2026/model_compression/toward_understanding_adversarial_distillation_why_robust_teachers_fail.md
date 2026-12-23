@@ -13,8 +13,12 @@ tags:
   - "教师选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Understanding Adversarial Distillation: Why Robust Teachers Fail
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/](https://papernotes.org/ICML2026/model_compression/toward_understanding_adversarial_distillation_why_robust_teachers_fail/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21999](https://arxiv.org/abs/2605.21999)  
 **代码**: 无  

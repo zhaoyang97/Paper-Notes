@@ -13,8 +13,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation
 
+**网页版**: [https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/](https://papernotes.org/ICML2025/image_restoration/timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/)  
 **会议**: ICML2025  
 **arXiv**: [2410.05711](https://arxiv.org/abs/2410.05711)  
 **代码**: [GitHub](https://github.com/Melmaphother/TimeDART)  

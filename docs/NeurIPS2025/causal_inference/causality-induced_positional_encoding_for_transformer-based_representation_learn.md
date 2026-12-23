@@ -13,8 +13,12 @@ tags:
   - "multi-omics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causality-Induced Positional Encoding for Transformer-Based Representation Learning of Non-Sequential Features
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/](https://papernotes.org/NeurIPS2025/causal_inference/causality-induced_positional_encoding_for_transformer-based_representation_learn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16629](https://arxiv.org/abs/2509.16629)  
 **代码**: [https://github.com/Catchxu/CAPE](https://github.com/Catchxu/CAPE)  

@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLADE: Single-view Body Mesh Learning through Accurate Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/](https://papernotes.org/CVPR2025/human_understanding/blade_single-view_body_mesh_estimation_through_accurate_depth_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08640](https://arxiv.org/abs/2412.08640)  
 **代码**: [项目主页](https://research.nvidia.com/labs/amri/projects/blade/)  

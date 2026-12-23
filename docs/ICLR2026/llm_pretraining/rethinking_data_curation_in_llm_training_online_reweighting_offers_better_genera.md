@@ -13,8 +13,12 @@ tags:
   - "逐样本学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Data Curation in LLM Training: Online Reweighting Offers Better Generalization than Offline Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/](https://papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwnsmFZ6R](https://openreview.net/forum?id=UFwnsmFZ6R)  
 **代码**: https://github.com/Ryan0v0/ADAPT  

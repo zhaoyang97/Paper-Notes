@@ -13,8 +13,12 @@ tags:
   - "反事实干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/](https://papernotes.org/ICML2026/llm_agent/edumirror_modeling_educational_social_dynamics_with_value-driven_multi-agent_sim/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07948](https://arxiv.org/abs/2606.07948)  
 **代码**: 项目页 https://edumirror.net  

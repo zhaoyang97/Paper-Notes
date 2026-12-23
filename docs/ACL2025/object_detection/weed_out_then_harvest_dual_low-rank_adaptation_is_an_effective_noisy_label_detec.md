@@ -13,8 +13,12 @@ tags:
   - "LLM fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weed Out, Then Harvest: Dual Low-Rank Adaptation is an Effective Noisy Label Detector for Noise-Robust Learning
 
+**网页版**: [https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/](https://papernotes.org/ACL2025/object_detection/weed_out_then_harvest_dual_low-rank_adaptation_is_an_effective_noisy_label_detec/)  
 **会议**: ACL 2025  
 **arXiv**: [2510.10208](https://arxiv.org/abs/2510.10208)  
 **代码**: 无（论文未提供公开链接）  

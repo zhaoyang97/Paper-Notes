@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning over Video: Evaluating How MLLMs Extract, Integrate, and Reconstruct Spatiotemporal Evidence
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/](https://papernotes.org/CVPR2025/vlm_reasoning/reasoning_over_video_evaluating_how_mllms_extract_integrate_and_reconstruct_spat/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13091](https://arxiv.org/abs/2603.13091)  
 **代码**: 即将发布  

@@ -14,8 +14,12 @@ tags:
   - "鉴别诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Note2Chat: Improving LLMs for Multi-Turn Clinical History Taking Using Medical Notes
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/](https://papernotes.org/AAAI2026/medical_imaging/note2chat_improving_llms_for_multi-turn_clinical_history_taking_using_medical_no/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.21551](https://arxiv.org/abs/2601.21551)  
 **代码**: [GitHub](https://github.com/zhentingsheng/Note2Chat)  

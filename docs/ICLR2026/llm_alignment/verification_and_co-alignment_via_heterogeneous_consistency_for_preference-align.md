@@ -13,8 +13,12 @@ tags:
   - "训练无关校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/](https://papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jugY302BAh](https://openreview.net/forum?id=jugY302BAh)  
 **代码**: https://github.com/858006908cc/VERIFICATION-AND-CO-ALIGNMENT-ICLR26  

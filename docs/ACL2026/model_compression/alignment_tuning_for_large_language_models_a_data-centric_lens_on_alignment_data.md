@@ -13,8 +13,12 @@ tags:
   - "数据中心 AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Tuning for Large Language Models: A Data-Centric Lens on Alignment Data Pipelines
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/](https://papernotes.org/ACL2026/model_compression/alignment_tuning_for_large_language_models_a_data-centric_lens_on_alignment_data/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.26442](https://arxiv.org/abs/2605.26442)  
 **代码**: 无公开代码 / 不适用（综述论文）  

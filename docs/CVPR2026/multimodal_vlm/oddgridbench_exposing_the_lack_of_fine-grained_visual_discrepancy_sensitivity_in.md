@@ -13,8 +13,12 @@ tags:
   - "细粒度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OddGridBench: Exposing the Lack of Fine-Grained Visual Discrepancy Sensitivity in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/](https://papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09326](https://arxiv.org/abs/2603.09326)  
 **代码**: [https://wwwtttjjj.github.io/OddGridBench/](https://wwwtttjjj.github.io/OddGridBench/)  

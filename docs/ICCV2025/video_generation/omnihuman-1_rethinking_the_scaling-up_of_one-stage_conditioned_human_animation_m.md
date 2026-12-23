@@ -13,8 +13,12 @@ tags:
   - "data scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/](https://papernotes.org/ICCV2025/video_generation/omnihuman-1_rethinking_the_scaling-up_of_one-stage_conditioned_human_animation_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01061](https://arxiv.org/abs/2502.01061)  
 **代码**: 无（项目页 [https://omnihuman-lab.github.io/](https://omnihuman-lab.github.io/)）  

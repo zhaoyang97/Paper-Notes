@@ -13,8 +13,12 @@ tags:
   - "跨模态分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assessing Adversarial Robustness of Latent Reasoning Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/](https://papernotes.org/EMNLP2026/llm_safety/assessing_adversarial_robustness_of_latent_reasoning_models_1421/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1421/)  
 **代码**: [https://github.com/PKU-ML/latent-reasoning-model-assessment](https://github.com/PKU-ML/latent-reasoning-model-assessment)  

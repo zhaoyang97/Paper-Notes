@@ -13,8 +13,12 @@ tags:
   - "开放词汇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOLO-Count: Differentiable Object Counting for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/](https://papernotes.org/ICCV2025/object_detection/yolo-count_differentiable_object_counting_for_text-to-image_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00728](https://arxiv.org/abs/2508.00728)  
 **代码**: 无  

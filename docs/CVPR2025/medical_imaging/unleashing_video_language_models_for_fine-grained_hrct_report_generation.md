@@ -14,8 +14,12 @@ tags:
   - "3D 医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Video Language Models for Fine-grained HRCT Report Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/](https://papernotes.org/CVPR2025/medical_imaging/unleashing_video_language_models_for_fine-grained_hrct_report_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12469](https://arxiv.org/abs/2603.12469)  
 **代码**: [GitHub](https://anonymous.4open.science/r/hrct-report-generation-video-vlm-728C/)  

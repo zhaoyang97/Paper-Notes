@@ -13,8 +13,12 @@ tags:
   - "流形学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Busemann Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/](https://papernotes.org/CVPR2026/computational_biology/hyperbolic_busemann_neural_networks/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18858](https://arxiv.org/abs/2602.18858)  
 **代码**: [有](https://github.com/GitZH-Chen/HBNN)  

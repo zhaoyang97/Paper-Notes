@@ -13,8 +13,12 @@ tags:
   - "数据/参数/推理高效适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Operationalising the Superficial Alignment Hypothesis via Task Complexity
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/](https://papernotes.org/ICML2026/llm_alignment/operationalising_the_superficial_alignment_hypothesis_via_task_complexity/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15829](https://arxiv.org/abs/2602.15829)  
 **代码**: 待确认  

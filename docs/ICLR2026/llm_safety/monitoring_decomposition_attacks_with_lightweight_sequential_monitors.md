@@ -13,8 +13,12 @@ tags:
   - "轻量级护栏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monitoring Decomposition Attacks with Lightweight Sequential Monitors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/](https://papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HQuboWvFA1](https://openreview.net/forum?id=HQuboWvFA1)  
 **代码**: [github.com/YuehHanChen/Monitoring-Decomposition-Attack](https://github.com/YuehHanChen/Monitoring-Decomposition-Attack)  

@@ -12,8 +12,12 @@ tags:
   - "Probe&Prefill"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # llm agents already know when to call tools - even without reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/](https://papernotes.org/NeurIPS2026/llm_agent/llm_agents_already_know_when_to_call_tools_even_without_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09252](https://arxiv.org/abs/2605.09252)  
 **代码**: [https://github.com/Trustworthy-ML-Lab/when2tool](https://github.com/Trustworthy-ML-Lab/when2tool)  

@@ -13,8 +13,12 @@ tags:
   - "Spider benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQL-of-Thought: Multi-agentic Text-to-SQL with Guided Error Correction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-of-thought_multi-agentic_text-to-sql_with_guided_error_correction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.00581](https://arxiv.org/abs/2509.00581)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaS2S: Benchmarking and Aligning Spoken Language Models for Paralinguistic-Aware Speech-to-Speech Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/](https://papernotes.org/ICLR2026/audio_speech/paras2s_benchmarking_and_aligning_spoken_language_models_for_paralinguistic-awar/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.08723](https://arxiv.org/abs/2511.08723)  
 **代码**: [项目页面](https://paras2sbench.github.io/)  

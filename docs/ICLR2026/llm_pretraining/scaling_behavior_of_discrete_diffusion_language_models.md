@@ -13,8 +13,12 @@ tags:
   - "计算最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Behavior of Discrete Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/](https://papernotes.org/ICLR2026/llm_pretraining/scaling_behavior_of_discrete_diffusion_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GDYaNzxt9T](https://openreview.net/forum?id=GDYaNzxt9T)  
 **代码**: [https://github.com/dvruette/gidd-easydel](https://github.com/dvruette/gidd-easydel)  

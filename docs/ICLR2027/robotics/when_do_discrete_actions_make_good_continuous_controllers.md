@@ -13,8 +13,12 @@ tags:
   - "无分类器引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Do Discrete Actions Make Good Continuous Controllers?
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/](https://papernotes.org/ICLR2027/robotics/when_do_discrete_actions_make_good_continuous_controllers/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20429](https://arxiv.org/abs/2610.20429)  
 **OpenReview**: [https://openreview.net/forum?id=c62T490HwA](https://openreview.net/forum?id=c62T490HwA)  

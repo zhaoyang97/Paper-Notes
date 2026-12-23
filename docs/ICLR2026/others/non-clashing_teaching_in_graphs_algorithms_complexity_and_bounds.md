@@ -13,8 +13,12 @@ tags:
   - "参数化复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Clashing Teaching in Graphs: Algorithms, Complexity, and Bounds
 
+**网页版**: [https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/](https://papernotes.org/ICLR2026/others/non-clashing_teaching_in_graphs_algorithms_complexity_and_bounds/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00657](https://arxiv.org/abs/2602.00657)
 

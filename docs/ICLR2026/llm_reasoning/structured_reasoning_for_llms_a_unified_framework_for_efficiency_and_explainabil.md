@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Reasoning for LLMs: A Unified Framework for Efficiency and Explainability
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/](https://papernotes.org/ICLR2026/llm_reasoning/structured_reasoning_for_llms_a_unified_framework_for_efficiency_and_explainabil/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIu1RM84P0](https://openreview.net/forum?id=TIu1RM84P0)  
 **代码**: 项目页 Structured-Reasoning（论文未给 GitHub 链接）  

@@ -14,8 +14,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IndEgo: A Dataset of Industrial Scenarios and Collaborative Work for Egocentric Assistants
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/](https://papernotes.org/NeurIPS2025/video_understanding/indego_a_dataset_of_industrial_scenarios_and_collaborative_work_for_egocentric_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.19684](https://arxiv.org/abs/2511.19684)  
 **作者**: Vivek Chavan (Fraunhofer IPK / TU Berlin), Yasmina Imgrund, Tung Dao, Sanwantri Bai, Bosong Wang, Ze Lu, Oliver Heimann, Jörg Krüger  

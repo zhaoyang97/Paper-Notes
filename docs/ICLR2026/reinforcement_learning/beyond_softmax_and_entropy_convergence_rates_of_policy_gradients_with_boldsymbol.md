@@ -14,8 +14,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Softmax and Entropy: Convergence Rates of Policy Gradients with $f$-SoftArgmax Parameterization & Coupled Regularization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/](https://papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O93c9H4SXc](https://openreview.net/forum?id=O93c9H4SXc)  
 **代码**: [https://github.com/Labbi-Safwan/f-regularised-policy-gradient](https://github.com/Labbi-Safwan/f-regularised-policy-gradient)  

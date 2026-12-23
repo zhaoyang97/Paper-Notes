@@ -13,8 +13,12 @@ tags:
   - "视觉中心基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoReasonBench: Can MLLMs Perform Vision-Centric Complex Video Reasoning?
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/videoreasonbench_can_mllms_perform_vision-centric_complex_video_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Mblo6U8kp](https://openreview.net/forum?id=1Mblo6U8kp)  
 **代码**: https://llyx97.github.io/video_reason_bench/  

@@ -13,8 +13,12 @@ tags:
   - "视觉安全检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/](https://papernotes.org/ICLR2026/llm_alignment/guardalign_test-time_safety_alignment_in_multimodal_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.24027](https://arxiv.org/abs/2602.24027)  
 **代码**: 无  

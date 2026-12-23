@@ -13,8 +13,12 @@ tags:
   - "可信通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Trust or Not to Trust: Attention-Based Trust Management for LLM Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/](https://papernotes.org/ACL2026/llm_agent/to_trust_or_not_to_trust_attention-based_trust_management_for_llm_multi-agent_sy/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.02546](https://arxiv.org/abs/2506.02546)  
 **代码**: [GitHub](https://anonymous.4open.science/r/multi-com-1808)  

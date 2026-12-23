@@ -13,8 +13,12 @@ tags:
   - "多语言评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Idiom Understanding as a Tool to Measure the Dialect Gap
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/](https://papernotes.org/ACL2026/llm_evaluation/idiom_understanding_as_a_tool_to_measure_the_dialect_gap/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.05026](https://arxiv.org/abs/2510.05026)  
 **代码**: 无  

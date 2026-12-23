@@ -13,8 +13,12 @@ tags:
   - "分布保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/](https://papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17351](https://arxiv.org/abs/2604.17351)  
 **代码**: [https://github.com/cruiseresearchgroup/SOCIA/tree/evo](https://github.com/cruiseresearchgroup/SOCIA/tree/evo)  

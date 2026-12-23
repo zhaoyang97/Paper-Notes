@@ -13,8 +13,12 @@ tags:
   - "协同迭代学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuIVRS-2: An LLM-based Interactive Voice Response System for Large-scale POI Attribute Acquisition
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/](https://papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.17900](https://arxiv.org/abs/2605.17900)  
 **代码**: 无公开代码（缓存未提供项目代码链接）  

@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergOPT: A Merge-Aware Optimizer for Robust Model Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/](https://papernotes.org/ICLR2026/model_compression/mergopt_a_merge-aware_optimizer_for_robust_model_merging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=C21rz8mo65](https://openreview.net/forum?id=C21rz8mo65)  
 **代码**: 待确认  

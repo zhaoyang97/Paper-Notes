@@ -13,8 +13,12 @@ tags:
   - "prototype library"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Images: Retrieval Self-Augmented Unsupervised Camouflaged Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/](https://papernotes.org/ICCV2025/segmentation/beyond_single_images_retrieval_self-augmented_unsupervised_camouflaged_object_de/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.18437](https://arxiv.org/abs/2510.18437)  
 **代码**: [https://github.com/xiaohainku/RISE](https://github.com/xiaohainku/RISE)  

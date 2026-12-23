@@ -13,8 +13,12 @@ tags:
   - "少步文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Conditioned Flow Map Language Models via Fixed-Point Flows
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/](https://papernotes.org/ICLR2027/llm_nlp/self-conditioned_flow_map_language_models_via_fixed-point_flows/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.00714](https://arxiv.org/abs/2607.00714)  
 **代码**: [https://github.com/Ugness/self-conditioned-fmlm](https://github.com/Ugness/self-conditioned-fmlm)  

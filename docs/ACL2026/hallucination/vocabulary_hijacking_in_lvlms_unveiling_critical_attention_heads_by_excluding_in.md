@@ -13,8 +13,12 @@ tags:
   - "训练无关干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Hijacking in LVLMs: Unveiling Critical Attention Heads by Excluding Inert Tokens to Mitigate Hallucination
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/](https://papernotes.org/ACL2026/hallucination/vocabulary_hijacking_in_lvlms_unveiling_critical_attention_heads_by_excluding_in/)  
 **会议**: ACL2026  
 **arXiv**: [2605.10622](https://arxiv.org/abs/2605.10622)  
 **代码**: https://github.com/lab-klc/HAVAE  

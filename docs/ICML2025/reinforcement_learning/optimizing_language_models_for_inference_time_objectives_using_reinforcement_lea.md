@@ -15,8 +15,12 @@ tags:
   - "推理时目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Language Models for Inference Time Objectives using Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/](https://papernotes.org/ICML2025/reinforcement_learning/optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/)  
 **会议**: ICML2025  
 **arXiv**: [2503.19595](https://arxiv.org/abs/2503.19595)  
 **作者**: Yunhao Tang, Kunhao Zheng, Gabriel Synnaeve, Rémi Munos

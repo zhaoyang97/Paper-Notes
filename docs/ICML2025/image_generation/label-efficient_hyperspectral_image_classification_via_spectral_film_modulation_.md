@@ -13,8 +13,12 @@ tags:
   - "FiLM Modulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label-Efficient Hyperspectral Image Classification via Spectral FiLM Modulation of Low-Level Pretrained Diffusion Features
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/](https://papernotes.org/ICML2025/image_generation/label-efficient_hyperspectral_image_classification_via_spectral_film_modulation_/)  
 **会议**: ICML2025  
 **arXiv**: [2512.03430](https://arxiv.org/abs/2512.03430)  
 **作者**: Yuzhen Hu, Biplab Banerjee, Saurabh Prasad

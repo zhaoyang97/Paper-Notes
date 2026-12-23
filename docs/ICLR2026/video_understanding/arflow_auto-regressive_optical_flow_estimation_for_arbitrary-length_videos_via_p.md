@@ -13,8 +13,12 @@ tags:
   - "运动预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/](https://papernotes.org/ICLR2026/video_understanding/arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iJ7cyttpVj](https://openreview.net/forum?id=iJ7cyttpVj)  
 **代码**: 暂未确认  

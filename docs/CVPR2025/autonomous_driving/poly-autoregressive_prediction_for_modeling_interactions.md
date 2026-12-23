@@ -13,8 +13,12 @@ tags:
   - "行为预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAR: Poly-Autoregressive Prediction for Modeling Interactions
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/](https://papernotes.org/CVPR2025/autonomous_driving/poly-autoregressive_prediction_for_modeling_interactions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.08646](https://arxiv.org/abs/2502.08646)  
 **代码**: 已开源  

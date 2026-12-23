@@ -13,8 +13,12 @@ tags:
   - "跨文化公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VULCA-Bench: A Multicultural Vision-Language Benchmark for Evaluating Cultural Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/](https://papernotes.org/ACL2026/multimodal_vlm/vulca-bench_a_multicultural_vision-language_benchmark_for_evaluating_cultural_un/)  
 **会议**: ACL2026  
 **arXiv**: [2601.07986](https://arxiv.org/abs/2601.07986)  
 **代码**: https://github.com/yha9806/VULCA-Bench  

@@ -13,8 +13,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Spatial Decay for Vision Transformers
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/](https://papernotes.org/AAAI2026/llm_nlp/learning_spatial_decay_for_vision_transformers/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.09525](https://arxiv.org/abs/2508.09525)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictive Preference Learning from Human Interventions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/](https://papernotes.org/NeurIPS2025/autonomous_driving/predictive_preference_learning_from_human_interventions/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.01545](https://arxiv.org/abs/2510.01545)  
 **代码**: [https://metadriverse.github.io/ppl](https://metadriverse.github.io/ppl)  

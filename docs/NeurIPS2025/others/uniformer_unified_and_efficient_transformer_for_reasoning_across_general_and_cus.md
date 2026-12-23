@@ -12,8 +12,12 @@ tags:
   - "双分支注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFormer: Unified and Efficient Transformer for Reasoning Across General and Custom Computing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/](https://papernotes.org/NeurIPS2025/others/uniformer_unified_and_efficient_transformer_for_reasoning_across_general_and_cus/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08135](https://arxiv.org/abs/2511.08135)  
 **代码**: 无  

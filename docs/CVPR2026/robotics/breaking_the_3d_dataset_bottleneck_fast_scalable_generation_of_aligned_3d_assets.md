@@ -13,8 +13,12 @@ tags:
   - "机器人抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the 3D Dataset Bottleneck: Fast Scalable Generation of Aligned 3D Assets from Scratch for Category 6D Pose Estimation and Robotic Grasping
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/](https://papernotes.org/CVPR2026/robotics/breaking_the_3d_dataset_bottleneck_fast_scalable_generation_of_aligned_3d_assets/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guillaume_Breaking_the_3D_Dataset_Bottleneck_Fast_Scalable_Generation_of_Aligned_CVPR_2026_paper.html)  
 **代码**: https://genomni3d.github.io/  

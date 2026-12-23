@@ -13,8 +13,12 @@ tags:
   - "结构感知生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/](https://papernotes.org/ICLR2026/3d_generation/quartet_of_diffusions_structure-aware_point_cloud_generation_through_part_and_sy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BT9rsod6Hc](https://openreview.net/forum?id=BT9rsod6Hc)  
 **代码**: 无  

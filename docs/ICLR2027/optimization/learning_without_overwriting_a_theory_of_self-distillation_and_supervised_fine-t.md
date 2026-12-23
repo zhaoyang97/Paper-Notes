@@ -13,8 +13,12 @@ tags:
   - "推理图理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/](https://papernotes.org/ICLR2027/optimization/learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.05200](https://arxiv.org/abs/2610.05200)  
 **OpenReview**: [https://openreview.net/forum?id=zQnQL2xLJ9](https://openreview.net/forum?id=zQnQL2xLJ9)  

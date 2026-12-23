@@ -12,8 +12,12 @@ tags:
   - "Probing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Token Probes: Hallucination Detection via Activation Tensors with ACT-ViT
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/](https://papernotes.org/NeurIPS2025/hallucination/beyond_token_probes_hallucination_detection_via_activation_tensors_with_act-vit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.00296](https://arxiv.org/abs/2510.00296)  
 **代码**: [https://github.com/BarSGuy/ACT-ViT](https://github.com/BarSGuy/ACT-ViT)  

@@ -13,8 +13,12 @@ tags:
   - "o1-like模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Detect Errors in Long Chain-of-Thought Reasoning?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/can_large_language_models_detect_errors_in_long_chain-of-thought_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19361](https://arxiv.org/abs/2502.19361)  
 **代码**: [https://github.com/OpenStellarTeam/DeltaBench](https://github.com/OpenStellarTeam/DeltaBench)  

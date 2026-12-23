@@ -13,8 +13,12 @@ tags:
   - "机器人预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Act Robustly with View-Invariant Latent Actions
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/](https://papernotes.org/CVPR2026/robotics/learning_to_act_robustly_with_view-invariant_latent_actions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Learning_to_Act_Robustly_with_View-Invariant_Latent_Actions_CVPR_2026_paper.html)  
 **代码**: 待确认  

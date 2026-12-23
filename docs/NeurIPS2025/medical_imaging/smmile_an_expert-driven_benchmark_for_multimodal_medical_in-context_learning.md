@@ -13,8 +13,12 @@ tags:
   - "近因偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMMILE: An Expert-Driven Benchmark for Multimodal Medical In-Context Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/](https://papernotes.org/NeurIPS2025/medical_imaging/smmile_an_expert-driven_benchmark_for_multimodal_medical_in-context_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21355](https://arxiv.org/abs/2506.21355)  
 **代码**: [项目主页](https://smmile-benchmark.github.io)  

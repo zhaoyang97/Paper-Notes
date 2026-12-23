@@ -13,8 +13,12 @@ tags:
   - "SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pushing on Multilingual Reasoning Models with Language-Mixed Chain-of-Thought
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/](https://papernotes.org/ICLR2026/llm_reasoning/pushing_on_multilingual_reasoning_models_with_language-mixed_chain-of-thought/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ABc5y3741T](https://openreview.net/forum?id=ABc5y3741T)  
 **代码**: https://huggingface.co/KOREAson （数据与模型集合）  

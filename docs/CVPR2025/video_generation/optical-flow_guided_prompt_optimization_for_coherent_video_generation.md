@@ -13,8 +13,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optical-Flow Guided Prompt Optimization for Coherent Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/](https://papernotes.org/CVPR2025/video_generation/optical-flow_guided_prompt_optimization_for_coherent_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15540](https://arxiv.org/abs/2411.15540)  
 **代码**: [motionprompt.github.io](https://motionprompt.github.io/)  

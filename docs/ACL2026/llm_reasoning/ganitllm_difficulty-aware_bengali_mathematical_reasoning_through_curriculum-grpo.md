@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GanitLLM: Difficulty-Aware Bengali Mathematical Reasoning through Curriculum-GRPO
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/](https://papernotes.org/ACL2026/llm_reasoning/ganitllm_difficulty-aware_bengali_mathematical_reasoning_through_curriculum-grpo/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.06767](https://arxiv.org/abs/2601.06767)  
 **代码**: [网站](https://dipta007.github.io/GanitLLM/)  

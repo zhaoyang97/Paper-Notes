@@ -13,8 +13,12 @@ tags:
   - "生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Sliced Wasserstein Distance: A Geometric Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/](https://papernotes.org/ICML2025/image_generation/tree-sliced_wasserstein_distance_a_geometric_perspective/)  
 **会议**: ICML2025  
 **arXiv**: [2406.13725](https://arxiv.org/abs/2406.13725)  
 **代码**: [GitHub](https://github.com/mint-vu/TSW-SL)  

@@ -13,8 +13,12 @@ tags:
   - "联合预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Diffusion Models for Joint Trajectory Prediction and Controllable Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00766](https://arxiv.org/abs/2408.00766)  
 **代码**: [https://yixiaowang7.github.io/OptTrajDiff_Page/](https://yixiaowang7.github.io/OptTrajDiff_Page/) (有项目页)  

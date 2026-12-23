@@ -13,8 +13,12 @@ tags:
   - "2D先验迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/](https://papernotes.org/CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09373](https://arxiv.org/abs/2512.09373)  
 **代码**: https://github.com/Jiang-HB/FUSER （有）  

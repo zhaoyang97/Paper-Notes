@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Learning It All to Mitigate Visual Hallucination, Focus on the Hallucination Target
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/](https://papernotes.org/CVPR2025/hallucination/stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.11417](https://arxiv.org/abs/2506.11417)  
 **代码**: 未公开  

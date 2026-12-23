@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Text Quality Interventions Reshape Neural Scaling Laws for LLMs: Empirical Study
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/](https://papernotes.org/ICLR2026/llm_pretraining/how_text_quality_interventions_reshape_neural_scaling_laws_for_llms_empirical_st/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZC5QBfdOw7](https://openreview.net/forum?id=ZC5QBfdOw7)  
 **领域**: LLM预训练 / Scaling Law / 数据质量  

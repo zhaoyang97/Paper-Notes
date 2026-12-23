@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Twin-T & TwintVQA: A Reliable Structure-Detail Separating VLM and a Comprehensive Benchmark for Chart and Table Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/](https://papernotes.org/CVPR2026/multimodal_vlm/twin-t_twintvqa_a_reliable_structure-detail_separating_vlm_and_a_comprehensive_b/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bao_Twin-T__TwintVQA_A_Reliable_Structure-Detail_Separating_VLM_and_a_CVPR_2026_paper.html)  
 **代码**: https://github.com/Samsara-1999/Twin-T-TwintVQA  

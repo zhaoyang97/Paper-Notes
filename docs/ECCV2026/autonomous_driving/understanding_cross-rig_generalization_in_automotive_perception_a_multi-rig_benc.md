@@ -13,8 +13,12 @@ tags:
   - "三维目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/understanding_cross-rig_generalization_in_automotive_perception_a_multi-rig_benc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Cross-Rig Generalization in Automotive Perception: a Multi-Rig Benchmark and Rig Variation Metrics
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/understanding_cross-rig_generalization_in_automotive_perception_a_multi-rig_benc/](https://papernotes.org/ECCV2026/autonomous_driving/understanding_cross-rig_generalization_in_automotive_perception_a_multi-rig_benc/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.27554](https://arxiv.org/abs/2606.27554)  
 **项目页**: https://badertim.github.io/plentiful-carla-camera-rigs/  

@@ -16,8 +16,12 @@ tags:
   - "域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimax-Optimal Aggregation for Density Ratio Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/](https://papernotes.org/ICLR2026/learning_theory/minimax-optimal_aggregation_for_density_ratio_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gDxJK8yvZU](https://openreview.net/forum?id=gDxJK8yvZU)  
 **代码**: 待确认  

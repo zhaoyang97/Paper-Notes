@@ -13,8 +13,12 @@ tags:
   - "数据流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom-Data: Towards a General Subject-Consistent Video Generation Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/](https://papernotes.org/ICLR2026/video_generation/phantom-data_towards_a_general_subject-consistent_video_generation_dataset/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IjqKXnzUXx](https://openreview.net/forum?id=IjqKXnzUXx)  
 **项目页**: [https://phantom-video.github.io/Phantom-Data/](https://phantom-video.github.io/Phantom-Data/)  

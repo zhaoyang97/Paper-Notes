@@ -13,8 +13,12 @@ tags:
   - "迁移攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Semantic-constrained Adversarial Example with Instruction Uncertainty Reduction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/](https://papernotes.org/NeurIPS2025/image_generation/exploring_semantic-constrained_adversarial_example_with_instruction_uncertainty_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22981](https://arxiv.org/abs/2510.22981)  
 **代码**: 未公开  

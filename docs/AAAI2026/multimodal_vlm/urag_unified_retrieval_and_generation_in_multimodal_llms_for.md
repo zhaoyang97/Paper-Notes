@@ -13,8 +13,12 @@ tags:
   - "Token效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URaG: Unified Retrieval and Generation in Multimodal LLMs for Efficient Long Document Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/](https://papernotes.org/AAAI2026/multimodal_vlm/urag_unified_retrieval_and_generation_in_multimodal_llms_for/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.10552](https://arxiv.org/abs/2511.10552)  
 **代码**: [https://github.com/shi-yx/URaG](https://github.com/shi-yx/URaG)  

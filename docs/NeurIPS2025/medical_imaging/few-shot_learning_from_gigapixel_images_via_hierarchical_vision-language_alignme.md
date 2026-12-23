@@ -14,8 +14,12 @@ tags:
   - "病理学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Learning from Gigapixel Images via Hierarchical Vision-Language Alignment and Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/](https://papernotes.org/NeurIPS2025/medical_imaging/few-shot_learning_from_gigapixel_images_via_hierarchical_vision-language_alignme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17982](https://arxiv.org/abs/2505.17982)  
 **代码**: [GitHub](https://github.com/bryanwong17/HiVE-MIL)  

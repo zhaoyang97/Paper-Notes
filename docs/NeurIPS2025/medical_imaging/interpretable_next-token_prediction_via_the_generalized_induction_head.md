@@ -13,8 +13,12 @@ tags:
   - "fMRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Next-token Prediction via the Generalized Induction Head
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/](https://papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2411.00066](https://arxiv.org/abs/2411.00066)

@@ -14,8 +14,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-GRPO: Stabilizing Self-Supervised Reinforcement Learning for Large Language Models with Momentum-Anchored Policy Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/](https://papernotes.org/NeurIPS2025/self_supervised/m-grpo_stabilizing_self-supervised_reinforcement_learning_for_multimodal_underst/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.13070](https://arxiv.org/abs/2512.13070)  
 **代码**: [https://github.com/M_GRPO](https://github.com/M_GRPO)  

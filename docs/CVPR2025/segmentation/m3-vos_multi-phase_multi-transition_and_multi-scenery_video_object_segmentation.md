@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3-VOS: Multi-Phase, Multi-Transition, and Multi-Scenery Video Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/](https://papernotes.org/CVPR2025/segmentation/m3-vos_multi-phase_multi-transition_and_multi-scenery_video_object_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.13803](https://arxiv.org/abs/2412.13803)  
 **代码**: [https://zixuan-chen.github.io/M-cube-VOS.github.io/](https://zixuan-chen.github.io/M-cube-VOS.github.io/)  

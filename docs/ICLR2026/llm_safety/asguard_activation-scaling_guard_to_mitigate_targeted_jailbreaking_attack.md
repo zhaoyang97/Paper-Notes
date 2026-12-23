@@ -13,8 +13,12 @@ tags:
   - "安全-效用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASGuard: Activation-Scaling Guard to Mitigate Targeted Jailbreaking Attack
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/](https://papernotes.org/ICLR2026/llm_safety/asguard_activation-scaling_guard_to_mitigate_targeted_jailbreaking_attack/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wmiEXNEXPs](https://openreview.net/forum?id=wmiEXNEXPs)  
 **代码**: [https://github.com/dmis-lab/ASGuard](https://github.com/dmis-lab/ASGuard)  

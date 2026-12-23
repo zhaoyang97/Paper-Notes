@@ -13,8 +13,12 @@ tags:
   - "稀疏视角重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decompositional Neural Scene Reconstruction with Generative Diffusion Prior
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/](https://papernotes.org/CVPR2025/3d_reconstruction/decompositional_neural_scene_reconstruction_with_generative_diffusion_prior/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14830](https://arxiv.org/abs/2503.14830)  
 **代码**: [项目页面](https://dp-recon.github.io/)  

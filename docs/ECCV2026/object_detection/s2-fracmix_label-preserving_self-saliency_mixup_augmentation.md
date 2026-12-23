@@ -13,8 +13,12 @@ tags:
   - "自监督增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $S^{2}$-FracMix: Label-Preserving Self-Saliency Mixup Augmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/](https://papernotes.org/ECCV2026/object_detection/s2-fracmix_label-preserving_self-saliency_mixup_augmentation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25784](https://arxiv.org/abs/2606.25784)  
 **代码**: 无（项目页: fracmix-data-augmentation.github.io）  

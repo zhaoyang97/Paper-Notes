@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-WIPER: Training-Free Object and Associated Effect Removal in Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/](https://papernotes.org/CVPR2026/image_generation/object-wiper_training-free_object_and_associated_effect_removal_in_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.06391](https://arxiv.org/abs/2601.06391)  
 **代码**: 即将发布  

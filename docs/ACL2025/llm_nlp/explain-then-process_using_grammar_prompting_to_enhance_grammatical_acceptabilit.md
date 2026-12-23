@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explain-then-Process: Using Grammar Prompting to Enhance Grammatical Acceptability Judgments
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/](https://papernotes.org/ACL2025/llm_nlp/explain-then-process_using_grammar_prompting_to_enhance_grammatical_acceptabilit/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02302](https://arxiv.org/abs/2506.02302)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "点云上采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Underground Plant Exploration: Non-Destructive 3D Root Assessment with GPR Based on Point Graph Neural Network
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/](https://papernotes.org/CVPR2026/3d_reconstruction/underground_plant_exploration_non-destructive_3d_root_assessment_with_gpr_based_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Underground_Plant_Exploration_Non-Destructive_3D_Root_Assessment_with_GPR_Based_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

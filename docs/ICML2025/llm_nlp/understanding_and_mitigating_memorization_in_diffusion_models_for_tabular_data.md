@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Mitigating Memorization in Diffusion Models for Tabular Data
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/](https://papernotes.org/ICML2025/llm_nlp/understanding_and_mitigating_memorization_in_diffusion_models_for_tabular_data/)  
 **会议**: ICML2025  
 **arXiv**: [2412.11044](https://arxiv.org/abs/2412.11044)  
 **代码**: [GitHub - TabCutMix](https://github.com/fangzy96/TabCutMix)  

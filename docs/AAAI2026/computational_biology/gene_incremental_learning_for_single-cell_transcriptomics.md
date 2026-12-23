@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gene Incremental Learning for Single-Cell Transcriptomics
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/](https://papernotes.org/AAAI2026/computational_biology/gene_incremental_learning_for_single-cell_transcriptomics/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13762](https://arxiv.org/abs/2511.13762)  
 **代码**: [GitHub](https://github.com/simpleshinobu/scbenchmark)  

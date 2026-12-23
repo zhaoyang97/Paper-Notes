@@ -13,8 +13,12 @@ tags:
   - "调制识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS-DDAE: A Novel Temporal-Spectral Denoising Diffusion AutoEncoder for Wireless Signal Recognition Model Pre-training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/](https://papernotes.org/ICLR2026/image_restoration/ts-ddae_a_novel_temporal-spectral_denoising_diffusion_autoencoder_for_wireless_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKDkqkkZ5m](https://openreview.net/forum?id=RKDkqkkZ5m)  
 **代码**: https://github.com/BUPT-GAMMA/FoundWSR  

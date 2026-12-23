@@ -14,8 +14,12 @@ tags:
   - "interaction video"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulation in Motion: Prior-Free Part Mobility Analysis for Articulated Objects
 
+**网页版**: [https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/](https://papernotes.org/ICLR2026/others/articulation_in_motion_prior-free_part_mobility_analysis_for_articulated_objects/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02910](https://arxiv.org/abs/2603.02910)  
 **项目主页**: [AiM](https://haoai-1997.github.io/AiM/)

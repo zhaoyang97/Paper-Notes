@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentPO: Enhancing Multi-Agent Collaboration via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_agent/agentpo_enhancing_multi-agent_collaboration_via_reinforcement_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5L8uyzjn2l](https://openreview.net/forum?id=5L8uyzjn2l)  
 **代码**: https://github.com/sunlin-ai/agentpo  

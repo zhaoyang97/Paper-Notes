@@ -13,8 +13,12 @@ tags:
   - "Token级路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaFuse: Accelerating Dynamic Adapter Inference via Token-Level Pre-Gating and Fused Kernel Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/](https://papernotes.org/AAAI2026/model_compression/adafuse_accelerating_dynamic_adapter_inference_via_token-lev/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.11873v1](https://arxiv.org/abs/2603.11873v1)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "双重预言机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturbing Best Responses in Zero-Sum Games
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/](https://papernotes.org/AAAI2026/reinforcement_learning/perturbing_best_responses_in_zero-sum_games/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12523](https://arxiv.org/abs/2511.12523)  
 **代码**: [github](https://github.com/geoborek/perturbing-best-responses)  

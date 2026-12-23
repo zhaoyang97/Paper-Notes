@@ -13,8 +13,12 @@ tags:
   - "公平评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accessible, Realistic, and Fair Evaluation of Positive-Unlabeled Learning Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/](https://papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24228](https://arxiv.org/abs/2509.24228)  
 **代码**: 有 (benchmark)  

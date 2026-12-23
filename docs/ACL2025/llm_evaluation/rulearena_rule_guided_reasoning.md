@@ -13,8 +13,12 @@ tags:
   - "tool augmentation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RuleArena: A Benchmark for Rule-Guided Reasoning with LLMs in Real-World Scenarios
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/](https://papernotes.org/ACL2025/llm_evaluation/rulearena_rule_guided_reasoning/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2412.08972](https://arxiv.org/abs/2412.08972)  
 **代码**: [https://github.com/skyriver-2000/rulearena](https://github.com/skyriver-2000/rulearena)  

@@ -12,8 +12,12 @@ tags:
   - "运动预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DONUT: A Decoder-Only Model for Trajectory Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.06854](https://arxiv.org/abs/2506.06854)  
 **代码**: [https://vision.rwth-aachen.de/donut](https://vision.rwth-aachen.de/donut)  

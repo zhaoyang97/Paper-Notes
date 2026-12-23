@@ -13,8 +13,12 @@ tags:
   - "轻量训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BézierFlow: Learning Bézier Stochastic Interpolant Schedulers for Few-Step Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/](https://papernotes.org/ICLR2026/image_generation/bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PCuDI32xhQ](https://openreview.net/forum?id=PCuDI32xhQ)  
 **项目页**: https://bezierflow.github.io  

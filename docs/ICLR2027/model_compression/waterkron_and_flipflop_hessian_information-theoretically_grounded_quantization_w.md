@@ -13,8 +13,12 @@ tags:
   - "率失真理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-Factored Hessians
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/](https://papernotes.org/ICLR2027/model_compression/waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.14706](https://arxiv.org/abs/2609.14706)  
 **OpenReview**: [https://openreview.net/forum?id=khyAiOYkPl](https://openreview.net/forum?id=khyAiOYkPl)  

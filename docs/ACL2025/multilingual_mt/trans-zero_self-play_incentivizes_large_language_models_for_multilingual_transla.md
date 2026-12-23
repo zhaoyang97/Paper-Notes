@@ -13,8 +13,12 @@ tags:
   - "无平行数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trans-Zero: Self-Play Incentivizes Large Language Models for Multilingual Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/](https://papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/)  
 **会议**: ACL2025  
 **arXiv**: [2504.14669](https://arxiv.org/abs/2504.14669)  
 **代码**: [NJUNLP/trans0](https://github.com/NJUNLP/trans0)  

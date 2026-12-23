@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Attention Generates Better Proofs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/](https://papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.19188](https://arxiv.org/abs/2504.19188)  
 **代码**: [https://github.com/Car-pe/HAGBP](https://github.com/Car-pe/HAGBP)  

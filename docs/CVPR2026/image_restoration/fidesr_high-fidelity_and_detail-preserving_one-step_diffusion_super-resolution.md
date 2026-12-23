@@ -13,8 +13,12 @@ tags:
   - "高保真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiDeSR: High-Fidelity and Detail-Preserving One-Step Diffusion Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/fidesr_high-fidelity_and_detail-preserving_one-step_diffusion_super-resolution/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02692](https://arxiv.org/abs/2603.02692)  
 **代码**: [GitHub](https://github.com/Ar0Kim/FiDeSR)  

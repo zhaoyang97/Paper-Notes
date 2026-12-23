@@ -13,8 +13,12 @@ tags:
   - "bilingual benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMBench: Is Your Multi-modal Model an All-Around Player?
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)  
 **会议**: ECCV2024  
 **arXiv**: [2307.06281](https://arxiv.org/abs/2307.06281)  
 **代码**: [VLMEvalKit](https://github.com/open-compass/VLMEvalKit)  

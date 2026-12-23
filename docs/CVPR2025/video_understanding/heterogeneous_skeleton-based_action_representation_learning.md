@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Skeleton-Based Action Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/](https://papernotes.org/CVPR2025/video_understanding/heterogeneous_skeleton-based_action_representation_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.03481](https://arxiv.org/abs/2506.03481)  
 **代码**: 无  

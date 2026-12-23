@@ -13,8 +13,12 @@ tags:
   - "科教内容生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciEducator: Scientific Video Understanding and Educating via Deming-Cycle Multi-Agent System
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/](https://papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  

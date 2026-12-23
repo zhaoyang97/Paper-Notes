@@ -13,8 +13,12 @@ tags:
   - "名词复合词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Meets the Eye: Measuring the Semiotic Gap in Vision-Language Models via Semantic Anchorage
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/](https://papernotes.org/ACL2026/multimodal_vlm/more_than_meets_the_eye_measuring_the_semiotic_gap_in_vision-language_models_via/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17354](https://arxiv.org/abs/2604.17354)  
 **代码**: [GitHub](https://github.com/risehnhew/More-than-meets-the-eye)  

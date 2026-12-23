@@ -13,8 +13,12 @@ tags:
   - "引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Integrated Gradients: Controllable Path Generation for Flexible Feature Attribution
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/](https://papernotes.org/ECCV2026/image_generation/diffusion_integrated_gradients_controllable_path_generation_for_flexible_feature/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22314](https://arxiv.org/abs/2606.22314)  
 **代码**: 无  

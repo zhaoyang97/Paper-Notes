@@ -15,8 +15,12 @@ tags:
   - "scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Brain's Bitter Lesson: Scaling Speech Decoding With Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/](https://papernotes.org/ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.04328](https://arxiv.org/abs/2406.04328)  
 **代码**: -  

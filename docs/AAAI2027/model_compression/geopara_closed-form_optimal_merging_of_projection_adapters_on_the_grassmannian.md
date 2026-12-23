@@ -13,8 +13,12 @@ tags:
   - "多概念个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoPaRa: Closed-Form Optimal Merging of Projection Adapters on the Grassmannian
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/](https://papernotes.org/AAAI2027/model_compression/geopara_closed-form_optimal_merging_of_projection_adapters_on_the_grassmannian/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10761](https://arxiv.org/abs/2612.10761)  
 **代码**: [https://github.com/CCRobert1997/geopara-research](https://github.com/CCRobert1997/geopara-research)  

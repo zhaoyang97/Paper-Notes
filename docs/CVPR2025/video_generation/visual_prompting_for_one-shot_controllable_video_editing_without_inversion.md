@@ -13,8 +13,12 @@ tags:
   - "Stein变分梯度下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prompting for One-Shot Controllable Video Editing Without Inversion
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/](https://papernotes.org/CVPR2025/video_generation/visual_prompting_for_one-shot_controllable_video_editing_without_inversion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14335](https://arxiv.org/abs/2504.14335)  
 **代码**: [https://vp4video-editing.github.io/](https://vp4video-editing.github.io/)  

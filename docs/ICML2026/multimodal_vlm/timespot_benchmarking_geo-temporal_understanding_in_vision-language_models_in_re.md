@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSpot: Benchmarking Geo-Temporal Understanding in Vision-Language Models in Real-World Settings
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/](https://papernotes.org/ICML2026/multimodal_vlm/timespot_benchmarking_geo-temporal_understanding_in_vision-language_models_in_re/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.06687](https://arxiv.org/abs/2603.06687)  
 **代码**: https://TimeSpot-GT.github.io  

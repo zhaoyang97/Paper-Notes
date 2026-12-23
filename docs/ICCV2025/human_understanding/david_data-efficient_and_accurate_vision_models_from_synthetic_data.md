@@ -14,8 +14,12 @@ tags:
   - "高保真标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/david_data-efficient_and_accurate_vision_models_from_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAViD: Data-efficient and Accurate Vision Models from Synthetic Data
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/david_data-efficient_and_accurate_vision_models_from_synthetic_data/](https://papernotes.org/ICCV2025/human_understanding/david_data-efficient_and_accurate_vision_models_from_synthetic_data/)  
 **会议**: ICCV 2025  
 **代码**: [项目主页](https://aka.ms/DAViD)  
 **领域**: 人体理解  

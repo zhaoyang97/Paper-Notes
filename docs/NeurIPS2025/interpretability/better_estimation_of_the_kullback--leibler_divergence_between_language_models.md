@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better Estimation of the Kullback-Leibler Divergence Between Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/](https://papernotes.org/NeurIPS2025/interpretability/better_estimation_of_the_kullback--leibler_divergence_between_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10637](https://arxiv.org/abs/2504.10637)  
 **代码**: [https://github.com/rycolab/kl-rb](https://github.com/rycolab/kl-rb)  

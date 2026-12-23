@@ -13,8 +13,12 @@ tags:
   - "大语言模型评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/alexandria_a_multi-domain_dialectal_arabic_machine_translation_dataset_for_cultu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alexandria: A Multi-Domain Dialectal Arabic Machine Translation Dataset for Culturally Inclusive and Linguistically Diverse LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/alexandria_a_multi-domain_dialectal_arabic_machine_translation_dataset_for_cultu/](https://papernotes.org/ACL2026/multilingual_mt/alexandria_a_multi-domain_dialectal_arabic_machine_translation_dataset_for_cultu/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.13099](https://arxiv.org/abs/2601.13099)  
 **代码**: [https://github.com/UBC-NLP/Alexandria](https://github.com/UBC-NLP/Alexandria)  

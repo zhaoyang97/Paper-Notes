@@ -13,8 +13,12 @@ tags:
   - "rectified flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDRO: Group-level Reward Post-training Suitable for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/gdro_group-level_reward_post-training_suitable_for_diffusion_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GDRO_Group-level_Reward_Post-training_Suitable_for_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

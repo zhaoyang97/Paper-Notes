@@ -13,8 +13,12 @@ tags:
   - "速率退火"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering One-Step Diffusion Model with Fidelity-Rich Decoder for Fast Image Compression
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/](https://papernotes.org/AAAI2026/image_generation/steering_one-step_diffusion_model_with_fidelity-rich_decoder_for_fast_image_comp/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04979](https://arxiv.org/abs/2508.04979)  
 **代码**: [https://github.com/zhengchen1999/SODEC](https://github.com/zhengchen1999/SODEC)  

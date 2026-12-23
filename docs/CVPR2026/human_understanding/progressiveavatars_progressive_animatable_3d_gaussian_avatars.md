@@ -13,8 +13,12 @@ tags:
   - "自适应细分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProgressiveAvatars: Progressive Animatable 3D Gaussian Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/](https://papernotes.org/CVPR2026/human_understanding/progressiveavatars_progressive_animatable_3d_gaussian_avatars/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16447](https://arxiv.org/abs/2603.16447)  
 **代码**: [GitHub](https://ustc3dv/ProgressiveAvatars)  

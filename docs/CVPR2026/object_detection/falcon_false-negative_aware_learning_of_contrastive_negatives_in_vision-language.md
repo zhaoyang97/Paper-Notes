@@ -14,8 +14,12 @@ tags:
   - "调度器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: False-Negative Aware Learning of Contrastive Negatives in Vision-Language Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/](https://papernotes.org/CVPR2026/object_detection/falcon_false-negative_aware_learning_of_contrastive_negatives_in_vision-language/)  
 **会议**: CVPR2026  
 **arXiv**: [2505.11192](https://arxiv.org/abs/2505.11192)  
 **代码**: 待确认  

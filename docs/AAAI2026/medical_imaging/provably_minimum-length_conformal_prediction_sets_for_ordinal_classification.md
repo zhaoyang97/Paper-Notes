@@ -14,8 +14,12 @@ tags:
   - "模型无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Minimum-Length Conformal Prediction Sets for Ordinal Classification
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/](https://papernotes.org/AAAI2026/medical_imaging/provably_minimum-length_conformal_prediction_sets_for_ordinal_classification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16845](https://arxiv.org/abs/2511.16845)  
 **代码**: [github.com/xrty/OCP](https://github.com/xrty/OCP)  

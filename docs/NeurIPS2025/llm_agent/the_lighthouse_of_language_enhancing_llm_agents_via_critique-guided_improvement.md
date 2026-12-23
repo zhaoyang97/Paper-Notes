@@ -13,8 +13,12 @@ tags:
   - "Agent训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lighthouse of Language: Enhancing LLM Agents via Critique-Guided Improvement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/](https://papernotes.org/NeurIPS2025/llm_agent/the_lighthouse_of_language_enhancing_llm_agents_via_critique-guided_improvement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16024](https://arxiv.org/abs/2503.16024)  
 **代码**: [https://github.com/rhyang2021/CGI](https://github.com/rhyang2021/CGI)  

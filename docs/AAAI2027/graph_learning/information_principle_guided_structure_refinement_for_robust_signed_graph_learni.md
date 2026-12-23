@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Principle Guided Structure Refinement for Robust Signed Graph Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/](https://papernotes.org/AAAI2027/graph_learning/information_principle_guided_structure_refinement_for_robust_signed_graph_learni/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07320](https://arxiv.org/abs/2612.07320)  
 **代码**: [https://github.com/Wu-Junran/RobSign](https://github.com/Wu-Junran/RobSign)  

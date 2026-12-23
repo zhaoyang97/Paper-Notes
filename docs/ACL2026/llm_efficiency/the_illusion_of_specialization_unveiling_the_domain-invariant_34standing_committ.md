@@ -13,8 +13,12 @@ tags:
   - "稀疏计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 专业化的幻觉：揭示混合专家模型中的"常设委员会"
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/](https://papernotes.org/ACL2026/llm_efficiency/the_illusion_of_specialization_unveiling_the_domain-invariant_34standing_committ/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03425](https://arxiv.org/abs/2601.03425)  
 **代码**: https://github.com/The-FinAI/CommitteeAudit  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08227](https://arxiv.org/abs/2502.08227)  
 **代码**: [tmllab/2025_NeurIPS_MEE](https://github.com/tmllab/2025_NeurIPS_MEE)  

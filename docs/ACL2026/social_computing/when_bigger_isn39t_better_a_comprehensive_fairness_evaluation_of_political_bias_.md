@@ -13,8 +13,12 @@ tags:
   - "模型规模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Bigger Isn't Better: A Comprehensive Fairness Evaluation of Political Bias in Multi-News Summarisation
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/](https://papernotes.org/ACL2026/social_computing/when_bigger_isn39t_better_a_comprehensive_fairness_evaluation_of_political_bias_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21309](https://arxiv.org/abs/2604.21309)  
 **代码**: [https://github.com/nii-yamagishilab-visitors/fair_multi_news_summ](https://github.com/nii-yamagishilab-visitors/fair_multi_news_summ)  

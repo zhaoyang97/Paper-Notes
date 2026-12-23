@@ -13,8 +13,12 @@ tags:
   - "VAE 归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionCrafter: Dense Geometry and Motion Reconstruction with a 4D VAE
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/](https://papernotes.org/CVPR2026/3d_reconstruction/motioncrafter_dense_geometry_and_motion_reconstruction_with_a_4d_vae/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_MotionCrafter_Dense_Geometry_and_Motion_Reconstruction_with_a_4D_VAE_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ruijiezhu94.github.io/MotionCrafter_Page/)  

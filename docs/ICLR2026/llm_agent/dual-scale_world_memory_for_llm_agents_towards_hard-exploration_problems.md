@@ -14,8 +14,12 @@ tags:
   - "Jericho"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Scale World Memory for LLM Agents towards Hard-Exploration Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/](https://papernotes.org/ICLR2026/llm_agent/dual-scale_world_memory_for_llm_agents_towards_hard-exploration_problems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bH5uHIVtTe](https://openreview.net/forum?id=bH5uHIVtTe)  
 **代码**: [https://github.com/mnskim/glow](https://github.com/mnskim/glow)  

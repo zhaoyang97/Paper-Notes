@@ -13,8 +13,12 @@ tags:
   - "温度排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CFT-RAG: An Entity Tree Based Retrieval Augmented Generation Algorithm With Cuckoo Filter
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/](https://papernotes.org/ICLR2026/information_retrieval/cft-rag_an_entity_tree_based_retrieval_augmented_generation_algorithm_with_cucko/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4y25Ifytn8](https://openreview.net/forum?id=4y25Ifytn8)  
 **代码**: https://github.com/TUPYP7180/CFT-RAG-2025  

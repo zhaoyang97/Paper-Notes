@@ -13,8 +13,12 @@ tags:
   - "极限低比特"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Float8@2bits: Entropy Coding Enables Data-Free Model Compression
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/](https://papernotes.org/ICML2026/model_compression/float82bits_entropy_coding_enables_data-free_model_compression/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22787](https://arxiv.org/abs/2601.22787)  
 **代码**: https://github.com/merantix-momentum/entquant  

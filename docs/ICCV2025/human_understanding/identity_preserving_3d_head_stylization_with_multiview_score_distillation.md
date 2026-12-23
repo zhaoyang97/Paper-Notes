@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identity Preserving 3D Head Stylization with Multiview Score Distillation
+
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/](https://papernotes.org/ICCV2025/human_understanding/identity_preserving_3d_head_stylization_with_multiview_score_distillation/)  
 
 ## 元信息
 - **会议**: ICCV 2025

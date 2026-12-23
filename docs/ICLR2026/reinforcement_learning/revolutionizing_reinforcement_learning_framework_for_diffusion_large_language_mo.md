@@ -13,8 +13,12 @@ tags:
   - "数学/代码推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/](https://papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KNAyc9DMe3](https://openreview.net/forum?id=KNAyc9DMe3)  
 **代码**: https://github.com/Gen-Verse/dLLM-RL  

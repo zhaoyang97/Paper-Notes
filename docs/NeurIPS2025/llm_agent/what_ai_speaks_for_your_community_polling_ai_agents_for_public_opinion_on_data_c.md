@@ -13,8 +13,12 @@ tags:
   - "community engagement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What AI Speaks for Your Community: Polling AI Agents for Public Opinion on Data Center Projects
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/](https://papernotes.org/NeurIPS2025/llm_agent/what_ai_speaks_for_your_community_polling_ai_agents_for_public_opinion_on_data_c/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22037](https://arxiv.org/abs/2511.22037)  
 **代码**: 无  

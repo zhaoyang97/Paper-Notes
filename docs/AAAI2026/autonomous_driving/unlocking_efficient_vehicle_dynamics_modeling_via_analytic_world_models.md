@@ -13,8 +13,12 @@ tags:
   - "模型预测控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Efficient Vehicle Dynamics Modeling via Analytic World Models
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/](https://papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.10012](https://arxiv.org/abs/2502.10012)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "尺度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AeroGS: Scale-Aware Gaussian Splatting for Pose-Free Dynamic UAV Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/](https://papernotes.org/CVPR2026/3d_reconstruction/aerogs_scale-aware_gaussian_splatting_for_pose-free_dynamic_uav_scene_reconstruc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_AeroGS_Scale-Aware_Gaussian_Splatting_for_Pose-Free_Dynamic_UAV_Scene_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 未公开  

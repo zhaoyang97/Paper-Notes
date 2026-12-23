@@ -13,8 +13,12 @@ tags:
   - "空间感知标签平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajTok: What makes for a good trajectory tokenizer in behavior generation?
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/](https://papernotes.org/ICLR2026/autonomous_driving/trajtok_what_makes_for_a_good_trajectory_tokenizer_in_behavior_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zvy2agYouY](https://openreview.net/forum?id=Zvy2agYouY)  
 **论文**: [OpenReview](https://openreview.net/forum?id=Zvy2agYouY)  

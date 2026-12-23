@@ -13,8 +13,12 @@ tags:
   - "自回归模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Discriminative Optimization: Your Likelihood-Based Visual Generative Model is also a GAN Discriminator
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/](https://papernotes.org/ICML2025/image_generation/direct_discriminative_optimization_your_likelihood-based_visual_generative_model/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2503.01103](https://arxiv.org/abs/2503.01103)  
 **代码**: [https://research.nvidia.com/labs/dir/ddo/](https://research.nvidia.com/labs/dir/ddo/)  

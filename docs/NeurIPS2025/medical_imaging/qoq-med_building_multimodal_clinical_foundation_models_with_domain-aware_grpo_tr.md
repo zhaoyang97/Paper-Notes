@@ -13,8 +13,12 @@ tags:
   - "可解释推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QoQ-Med: Building Multimodal Clinical Foundation Models with Domain-Aware GRPO Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/](https://papernotes.org/NeurIPS2025/medical_imaging/qoq-med_building_multimodal_clinical_foundation_models_with_domain-aware_grpo_tr/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.00711](https://arxiv.org/abs/2506.00711)  
 **代码**: 权重和训练管线已发布  

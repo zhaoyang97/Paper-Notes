@@ -12,8 +12,12 @@ tags:
   - "参数化量子电路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-REM: Hybrid Quantum-Conditioned Physics-Aware Latent Diffusion for Continuous Radio Map Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/](https://papernotes.org/AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08732](https://arxiv.org/abs/2612.08732)  
 **领域**: 物理/科学计算  

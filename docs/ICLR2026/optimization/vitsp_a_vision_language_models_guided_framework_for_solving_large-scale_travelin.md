@@ -13,8 +13,12 @@ tags:
   - "异步编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViTSP: 用视觉语言模型引导求解大规模旅行商问题
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/](https://papernotes.org/ICLR2026/optimization/vitsp_a_vision_language_models_guided_framework_for_solving_large-scale_travelin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2LoaiaGKuV](https://openreview.net/forum?id=2LoaiaGKuV)  
 **代码**: https://github.itap.purdue.edu/uSMART/ViTSP_ICLR2026  

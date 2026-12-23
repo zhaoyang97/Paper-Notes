@@ -13,8 +13,12 @@ tags:
   - "role-playing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personality-Guided Code Generation Using Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/](https://papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.00006](https://arxiv.org/abs/2411.00006)  
 **代码**: [GitHub](https://github.com/IanWalls/Persona-Code)  

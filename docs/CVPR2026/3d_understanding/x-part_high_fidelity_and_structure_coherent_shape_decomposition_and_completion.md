@@ -13,8 +13,12 @@ tags:
   - "语义点特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-Part: High Fidelity And Structure Coherent Shape Decomposition And Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/](https://papernotes.org/CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_X-Part_High_Fidelity_And_Structure_Coherent_Shape_Decomposition_And_Completion_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称将公开，Project Page: https://yanxinhao.github.io/Projects/X-Part/）  

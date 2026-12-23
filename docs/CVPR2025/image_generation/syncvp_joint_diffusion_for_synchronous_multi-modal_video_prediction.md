@@ -13,8 +13,12 @@ tags:
   - "深度预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncVP: Joint Diffusion for Synchronous Multi-Modal Video Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/](https://papernotes.org/CVPR2025/image_generation/syncvp_joint_diffusion_for_synchronous_multi-modal_video_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18933](https://arxiv.org/abs/2503.18933)  
 **代码**: [https://SyncVp.github.io/](https://SyncVp.github.io/)  

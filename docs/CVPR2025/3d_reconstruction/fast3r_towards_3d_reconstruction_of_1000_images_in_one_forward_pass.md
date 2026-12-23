@@ -14,8 +14,12 @@ tags:
   - "scalability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/](https://papernotes.org/CVPR2025/3d_reconstruction/fast3r_towards_3d_reconstruction_of_1000_images_in_one_forward_pass/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.13928](https://arxiv.org/abs/2501.13928)  
 **代码**: [https://fast3r-3d.github.io](https://fast3r-3d.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "端到端延迟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtocolBench: Which LLM MultiAgent Protocol to Choose?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/](https://papernotes.org/ICML2026/llm_agent/protocolbench_which_llm_multiagent_protocol_to_choose/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.17149](https://arxiv.org/abs/2510.17149)  
 **代码**: 待确认  

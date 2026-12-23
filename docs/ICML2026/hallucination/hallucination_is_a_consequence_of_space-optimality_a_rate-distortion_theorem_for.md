@@ -14,8 +14,12 @@ tags:
   - "记忆容量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/](https://papernotes.org/ICML2026/hallucination/hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00906](https://arxiv.org/abs/2602.00906)  
 **代码**: 暂未公开  

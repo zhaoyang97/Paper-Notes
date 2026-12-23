@@ -13,8 +13,12 @@ tags:
   - "策略修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/](https://papernotes.org/ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2603.23129](https://arxiv.org/abs/2603.23129)  
 **代码**: 论文缓存中未给出公开仓库地址  

@@ -13,8 +13,12 @@ tags:
   - "策略平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Deep Reinforcement Learning against Adversarial Behavior Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/](https://papernotes.org/ICLR2026/reinforcement_learning/robust_deep_reinforcement_learning_against_adversarial_behavior_manipulation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2406.03862](https://arxiv.org/abs/2406.03862)  
 **代码**: 无  

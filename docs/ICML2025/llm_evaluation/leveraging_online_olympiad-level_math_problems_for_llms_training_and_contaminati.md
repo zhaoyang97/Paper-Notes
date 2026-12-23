@@ -13,8 +13,12 @@ tags:
   - "评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Online Olympiad-Level Math Problems for LLMs Training and Contamination-Resistant Evaluation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/](https://papernotes.org/ICML2025/llm_evaluation/leveraging_online_olympiad-level_math_problems_for_llms_training_and_contaminati/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.14275](https://arxiv.org/abs/2501.14275)  
 **代码**: [livemathbench.github.io](https://livemathbench.github.io/leaderboard.html)  

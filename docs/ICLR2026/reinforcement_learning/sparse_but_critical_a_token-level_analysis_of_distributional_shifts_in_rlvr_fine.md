@@ -13,8 +13,12 @@ tags:
   - "稀疏性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse but Critical: A Token-Level Analysis of Distributional Shifts in RLVR Fine-Tuning of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/](https://papernotes.org/ICLR2026/reinforcement_learning/sparse_but_critical_a_token-level_analysis_of_distributional_shifts_in_rlvr_fine/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8vWIXno8LW](https://openreview.net/forum?id=8vWIXno8LW)  
 **代码**: 待确认  

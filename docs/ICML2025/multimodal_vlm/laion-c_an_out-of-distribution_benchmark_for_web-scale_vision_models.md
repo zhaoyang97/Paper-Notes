@@ -13,8 +13,12 @@ tags:
   - "人机对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAION-C: An Out-of-Distribution Benchmark for Web-Scale Vision Models
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/](https://papernotes.org/ICML2025/multimodal_vlm/laion-c_an_out-of-distribution_benchmark_for_web-scale_vision_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.16950](https://arxiv.org/abs/2506.16950)  
 **代码**: [GitHub](https://github.com/FanfeiLi/LAION-C)  

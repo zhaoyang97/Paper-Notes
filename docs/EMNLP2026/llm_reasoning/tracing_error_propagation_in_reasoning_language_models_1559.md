@@ -13,8 +13,12 @@ tags:
   - "前缀重采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing Error Propagation in Reasoning Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/](https://papernotes.org/EMNLP2026/llm_reasoning/tracing_error_propagation_in_reasoning_language_models_1559/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1559/)  
 **领域**: LLM推理  

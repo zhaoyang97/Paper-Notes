@@ -13,8 +13,12 @@ tags:
   - "注意力先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NC-Bench and NCfold: A Benchmark and Closed-Loop Framework for RNA Non-Canonical Base-Pair Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/](https://papernotes.org/ICLR2026/computational_biology/nc-bench_and_ncfold_a_benchmark_and_closed-loop_framework_for_rna_non-canonical_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G9UhQEZHjY](https://openreview.net/forum?id=G9UhQEZHjY)  
 **代码**: [https://github.com/heqin-zhu/NCBench](https://github.com/heqin-zhu/NCBench)  

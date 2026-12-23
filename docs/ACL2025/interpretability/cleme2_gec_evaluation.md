@@ -13,8 +13,12 @@ tags:
   - "Reference-based Metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLEME2.0: Towards Interpretable Evaluation by Disentangling Edits for Grammatical Error Correction
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/](https://papernotes.org/ACL2025/interpretability/cleme2_gec_evaluation/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2407.00934](https://arxiv.org/abs/2407.00934)  
 **代码**: [https://github.com/THUKElab/CLEME](https://github.com/THUKElab/CLEME)  

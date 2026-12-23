@@ -14,8 +14,12 @@ tags:
   - "多数投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason via Mixture-of-Thought for Logical Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/learning_to_reason_via_mixture-of-thought_for_logical_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xhrN80hmJ9](https://openreview.net/forum?id=xhrN80hmJ9)  
 **代码**: 待确认  

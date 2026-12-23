@@ -13,8 +13,12 @@ tags:
   - "adversarial training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning of Population Dynamics: Inverse Optimization Meets JKO Scheme
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/](https://papernotes.org/ICLR2026/optimization/learning_of_population_dynamics_inverse_optimization_meets_jko_scheme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tVJIKd6CLF](https://openreview.net/forum?id=tVJIKd6CLF)  
 **代码**: [https://github.com/MuXauJl11110/iJKOnet](https://github.com/MuXauJl11110/iJKOnet)  

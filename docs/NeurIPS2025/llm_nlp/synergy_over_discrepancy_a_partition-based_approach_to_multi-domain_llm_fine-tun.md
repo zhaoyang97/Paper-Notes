@@ -13,8 +13,12 @@ tags:
   - "Adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergy over Discrepancy: A Partition-Based Approach to Multi-Domain LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/](https://papernotes.org/NeurIPS2025/llm_nlp/synergy_over_discrepancy_a_partition-based_approach_to_multi-domain_llm_fine-tun/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.07198](https://arxiv.org/abs/2511.07198)  
 **代码**: 未公开  

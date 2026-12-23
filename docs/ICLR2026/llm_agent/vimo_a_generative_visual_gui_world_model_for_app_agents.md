@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViMo: A Generative Visual GUI World Model for App Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/](https://papernotes.org/ICLR2026/llm_agent/vimo_a_generative_visual_gui_world_model_for_app_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mWoMyDEfbM](https://openreview.net/forum?id=mWoMyDEfbM)  
 **论文**: [Project Page](https://ai-agents-2030.github.io/ViMo/)  

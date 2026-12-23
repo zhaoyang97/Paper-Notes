@@ -15,8 +15,12 @@ tags:
   - "Volterra equation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/](https://papernotes.org/ICLR2026/learning_theory/fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ae4eZpkXBX](https://openreview.net/forum?id=Ae4eZpkXBX)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Aware Zeroth-Order Optimization for Memory-Efficient Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/](https://papernotes.org/CVPR2026/vlm_efficiency/curvature-aware_zeroth-order_optimization_for_memory-efficient_test-time_adaptat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Curvature-Aware_Zeroth-Order_Optimization_for_Memory-Efficient_Test-Time_Adaptation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Hollyming/CAZO  

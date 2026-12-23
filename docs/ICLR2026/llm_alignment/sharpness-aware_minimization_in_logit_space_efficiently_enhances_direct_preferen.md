@@ -13,8 +13,12 @@ tags:
   - "曲率正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharpness-Aware Minimization in Logit Space Efficiently Enhances Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/](https://papernotes.org/ICLR2026/llm_alignment/sharpness-aware_minimization_in_logit_space_efficiently_enhances_direct_preferen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4mE2FlL66E](https://openreview.net/forum?id=4mE2FlL66E)  
 **代码**: https://github.com/RitianLuo/logits-sam-dpo  

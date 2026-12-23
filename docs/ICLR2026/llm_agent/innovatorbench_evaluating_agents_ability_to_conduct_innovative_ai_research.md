@@ -13,8 +13,12 @@ tags:
   - "ReAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnovatorBench: Evaluating Agents' Ability to Conduct Innovative AI Research
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/](https://papernotes.org/ICLR2026/llm_agent/innovatorbench_evaluating_agents_ability_to_conduct_innovative_ai_research/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w8rZ2Jd6Jo](https://openreview.net/forum?id=w8rZ2Jd6Jo)  
 **代码**: https://github.com/GAIR-NLP/InnovatorBench  

@@ -13,8 +13,12 @@ tags:
   - "执行忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Well Can Modern LLMs Act as Agent Cores in Radiology Environments?
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/](https://papernotes.org/EMNLP2026/medical_nlp/how_well_can_modern_llms_act_as_agent_cores_in_radiology_environments/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1000/)  
 **代码**: [https://github.com/MAGIC-AI4Med/RadABench](https://github.com/MAGIC-AI4Med/RadABench)  

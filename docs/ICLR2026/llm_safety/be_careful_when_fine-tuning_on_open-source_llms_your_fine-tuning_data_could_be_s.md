@@ -13,8 +13,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Be Careful When Fine-tuning On Open-Source LLMs: Your Fine-tuning Data Could Be Secretly Stolen!
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/](https://papernotes.org/ICLR2026/llm_safety/be_careful_when_fine-tuning_on_open-source_llms_your_fine-tuning_data_could_be_s/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HhXOVhO3ia](https://openreview.net/forum?id=HhXOVhO3ia)  
 **代码**: https://github.com/thu-coai/Backdoor-Data-Extraction  

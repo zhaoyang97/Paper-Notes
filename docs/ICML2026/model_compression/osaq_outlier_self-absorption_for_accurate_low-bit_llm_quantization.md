@@ -13,8 +13,12 @@ tags:
   - "闭式解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSAQ: Outlier Self-Absorption for Accurate Low-bit LLM Quantization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/](https://papernotes.org/ICML2026/model_compression/osaq_outlier_self-absorption_for_accurate_low-bit_llm_quantization/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04738](https://arxiv.org/abs/2605.04738)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuron Empirical Gradient: Discovering and Quantifying Neurons' Global Linear Controllability
 
+**网页版**: [https://papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/](https://papernotes.org/ACL2025/others/neuron_empirical_gradient_discovering_and_quantifying_neurons_global_linear_cont/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18053](https://arxiv.org/abs/2412.18053)  
 **代码**: [有 (GitHub)](https://github.com/xzhao-tkl/NEG)  

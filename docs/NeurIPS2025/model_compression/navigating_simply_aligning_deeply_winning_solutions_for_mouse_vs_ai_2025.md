@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/navigating_simply_aligning_deeply_winning_solutions_for_mouse_vs_ai_2025/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating Simply, Aligning Deeply: Winning Solutions for Mouse vs. AI 2025
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/navigating_simply_aligning_deeply_winning_solutions_for_mouse_vs_ai_2025/](https://papernotes.org/NeurIPS2025/model_compression/navigating_simply_aligning_deeply_winning_solutions_for_mouse_vs_ai_2025/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.00982](https://arxiv.org/abs/2602.00982)  
 **代码**: 暂无  

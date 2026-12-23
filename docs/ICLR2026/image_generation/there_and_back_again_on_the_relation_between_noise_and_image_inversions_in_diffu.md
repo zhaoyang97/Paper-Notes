@@ -13,8 +13,12 @@ tags:
   - "正向扩散修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # There and Back Again: On the Relation between Noise and Image Inversions in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/](https://papernotes.org/ICLR2026/image_generation/there_and_back_again_on_the_relation_between_noise_and_image_inversions_in_diffu/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.23530](https://arxiv.org/abs/2410.23530)  
 **代码**: [GitHub](https://github.com/luk-st/taba)  

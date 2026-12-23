@@ -13,8 +13,12 @@ tags:
   - "扩散训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Dataset Condensation for Diffusion Model Training
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/](https://papernotes.org/ICML2026/image_generation/geometry-aware_dataset_condensation_for_diffusion_model_training/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05883](https://arxiv.org/abs/2606.05883)  
 **代码**: https://github.com/2018cx/GADC  

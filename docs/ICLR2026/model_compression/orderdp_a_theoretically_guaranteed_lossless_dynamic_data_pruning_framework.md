@@ -13,8 +13,12 @@ tags:
   - "收敛与泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrderDP: A Theoretically Guaranteed Lossless Dynamic Data Pruning Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/](https://papernotes.org/ICLR2026/model_compression/orderdp_a_theoretically_guaranteed_lossless_dynamic_data_pruning_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e77QyyRQPz](https://openreview.net/forum?id=e77QyyRQPz)  
 **代码**: https://github.com/shengze-xu/OrderDP  

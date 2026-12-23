@@ -13,8 +13,12 @@ tags:
   - "记忆化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Memorization Editing: Turning Memorization into a Defense to Strengthen Data Privacy in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/](https://papernotes.org/ACL2025/llm_safety/private_memorization_editing_turning_memorization_into_a_defense_to_strengthen_d/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10024](https://arxiv.org/abs/2506.10024)  
 **代码**: [GitHub](https://github.com/elenasofia98/PME)  

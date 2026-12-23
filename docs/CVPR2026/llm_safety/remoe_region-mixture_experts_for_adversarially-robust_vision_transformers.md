@@ -13,8 +13,12 @@ tags:
   - "注意力路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoE: Region-Mixture Experts for Adversarially-Robust Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/](https://papernotes.org/CVPR2026/llm_safety/remoe_region-mixture_experts_for_adversarially-robust_vision_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_ReMoE_Region-Mixture_Experts_for_Adversarially-Robust_Vision_Transformers_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhongskr0114/ReMoE  

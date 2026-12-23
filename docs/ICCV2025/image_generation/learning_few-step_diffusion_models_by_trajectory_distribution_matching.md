@@ -13,8 +13,12 @@ tags:
   - "文生图加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Few-Step Diffusion Models by Trajectory Distribution Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/](https://papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06674](https://arxiv.org/abs/2503.06674)  
 **代码**: [项目页面](https://tdm-t2x.github.io/)  

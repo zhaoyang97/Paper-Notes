@@ -13,8 +13,12 @@ tags:
   - "非参数检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/optimal_online_change_detection_via_random_fourier_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Online Change Detection via Random Fourier Features
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/optimal_online_change_detection_via_random_fourier_features/](https://papernotes.org/NeurIPS2025/llm_pretraining/optimal_online_change_detection_via_random_fourier_features/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17789](https://arxiv.org/abs/2505.17789)  
 **代码**: [GitHub](https://github.com/FlopsKa/rff-change-detection)  

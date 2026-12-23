@@ -13,8 +13,12 @@ tags:
   - "无监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEF-DTS: Deductive Reasoning for Open-domain Dialogue Topic Segmentation
 
+**网页版**: [https://papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/](https://papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21033](https://arxiv.org/abs/2505.21033)  
 **代码**: [https://github.com/ElPlaguister/Def-DTS](https://github.com/ElPlaguister/Def-DTS)  

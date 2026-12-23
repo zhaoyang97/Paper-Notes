@@ -13,8 +13,12 @@ tags:
   - "少样本操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/](https://papernotes.org/CVPR2026/robotics/tracegen_world_modeling_in_3d_trace_space_enables_learning_from_cross-embodiment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_TraceGen_World_Modeling_in_3D_Trace_Space_Enables_Learning_from_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  

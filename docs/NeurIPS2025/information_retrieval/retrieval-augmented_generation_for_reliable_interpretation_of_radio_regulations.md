@@ -13,8 +13,12 @@ tags:
   - "ITU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-Augmented Generation for Reliable Interpretation of Radio Regulations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.09651](https://arxiv.org/abs/2509.09651)  
 **代码**: [GitHub](https://github.com/Zakaria010/Radio-RAG)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeapAlign: Post-Training Flow Matching Models at Any Generation Step by Building Two-Step Trajectories
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/](https://papernotes.org/CVPR2026/image_generation/leapalign_post_training_flow_matching_models_at_any_generation_step/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15311](https://arxiv.org/abs/2604.15311)  
 **代码**: [rockeycoss.github.io/leapalign/](https://rockeycoss.github.io/leapalign/)  

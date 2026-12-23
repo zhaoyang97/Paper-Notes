@@ -13,8 +13,12 @@ tags:
   - "测试时自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA Knows Its Limits: Adaptive Execution Horizons for Robot Policies
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/](https://papernotes.org/ECCV2026/robotics/vla_knows_its_limits_adaptive_execution_horizons_for_robot_policies/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.21445](https://arxiv.org/abs/2602.21445)  
 **代码**: 项目页有 video demo（论文未直接给出 GitHub）  

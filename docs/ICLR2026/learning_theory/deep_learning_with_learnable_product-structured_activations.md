@@ -15,8 +15,12 @@ tags:
   - "谱偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning with Learnable Product-Structured Activations
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/](https://papernotes.org/ICLR2026/learning_theory/deep_learning_with_learnable_product-structured_activations/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EB2Qgp5Vb0](https://openreview.net/forum?id=EB2Qgp5Vb0)  
 **代码**: https://github.com/dacelab/lrnn  

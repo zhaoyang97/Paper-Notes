@@ -13,8 +13,12 @@ tags:
   - "Self-Evolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K²-Agent: Co-Evolving Know-What and Know-How for Hierarchical Mobile Device Control
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/](https://papernotes.org/ICLR2026/llm_agent/k²-agent_co-evolving_know-what_and_know-how_for_hierarchical_mobile_device_contr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9BKg0BAWrb](https://openreview.net/forum?id=9BKg0BAWrb)  
 **代码**: 待确认  

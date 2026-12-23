@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Short-length Adversarial Training Helps LLMs Defend Long-length Jailbreak Attacks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/](https://papernotes.org/NeurIPS2025/llm_alignment/short-length_adversarial_training_helps_llms_defend_long-length_jailbreak_attack/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04204](https://arxiv.org/abs/2502.04204)  
 **代码**: [GitHub](https://github.com/fshp971/adv-icl)  

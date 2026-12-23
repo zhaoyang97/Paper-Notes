@@ -13,8 +13,12 @@ tags:
   - "决策验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-PRA: Process Reward Agents for GUI Tasks
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/](https://papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1304/)  
 **代码**: [https://github.com/YuanDaoze/GUI-PRA/](https://github.com/YuanDaoze/GUI-PRA/)  

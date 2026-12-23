@@ -13,8 +13,12 @@ tags:
   - "gradient estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Straight-Through Estimator with Zeroth-Order Information
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/](https://papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23926](https://arxiv.org/abs/2510.23926)  
 **代码**: [GitHub](https://github.com/1733116199/fogzo)  

@@ -13,8 +13,12 @@ tags:
   - "模型有机体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepIt: Steering Language Models with Concept-Specific Refusal Vectors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/](https://papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fsZkx8gek0](https://openreview.net/forum?id=fsZkx8gek0)  
 **代码**: https://github.com/wang-research-lab/RepIt  

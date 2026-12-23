@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditReward: A Human-Aligned Reward Model for Instruction-Guided Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/](https://papernotes.org/ICLR2026/image_generation/editreward_a_human-aligned_reward_model_for_instruction-guided_image_editing/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26346](https://arxiv.org/abs/2509.26346)  
 **代码**: [GitHub](https://tiger-ai-lab.github.io/EditReward)  

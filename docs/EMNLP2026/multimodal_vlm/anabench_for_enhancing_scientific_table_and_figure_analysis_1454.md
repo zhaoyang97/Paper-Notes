@@ -13,8 +13,12 @@ tags:
   - "多模态长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnaBench for Enhancing Scientific Table & Figure Analysis
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/](https://papernotes.org/EMNLP2026/multimodal_vlm/anabench_for_enhancing_scientific_table_and_figure_analysis_1454/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1454/)  
 **领域**: 多模态 VLM  

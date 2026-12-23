@@ -13,8 +13,12 @@ tags:
   - "高保真恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FideDiff: Efficient Diffusion Model for High-Fidelity Image Motion Deblurring
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/](https://papernotes.org/ICLR2026/image_restoration/fidediff_efficient_diffusion_model_for_high-fidelity_image_motion_deblurring/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AFJMB9SkHT](https://openreview.net/forum?id=AFJMB9SkHT)  
 **代码**: [https://github.com/xyLiu339/FideDiff](https://github.com/xyLiu339/FideDiff)  

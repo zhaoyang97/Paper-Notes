@@ -13,8 +13,12 @@ tags:
   - "视频目标分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProGait: A Multi-Purpose Video Dataset and Benchmark for Transfemoral Prosthesis Users
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/](https://papernotes.org/ICCV2025/medical_imaging/progait_a_multi-purpose_video_dataset_and_benchmark_for_transfemoral_prosthesis_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10223](https://arxiv.org/abs/2507.10223)  
 **代码**: [https://github.com/pittisl/ProGait](https://github.com/pittisl/ProGait)  

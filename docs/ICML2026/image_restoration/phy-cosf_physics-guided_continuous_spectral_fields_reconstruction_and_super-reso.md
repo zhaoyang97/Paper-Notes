@@ -13,8 +13,12 @@ tags:
   - "连续光谱超分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/](https://papernotes.org/ICML2026/image_restoration/phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13583](https://arxiv.org/abs/2605.13583)  
 **代码**: [github.com/PaiDii/Phy-CoSF](https://github.com/PaiDii/Phy-CoSF)  

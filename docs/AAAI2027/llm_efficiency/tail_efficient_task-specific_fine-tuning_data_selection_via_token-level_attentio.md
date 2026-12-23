@@ -12,8 +12,12 @@ tags:
   - "词元级注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/](https://papernotes.org/AAAI2027/llm_efficiency/tail_efficient_task-specific_fine-tuning_data_selection_via_token-level_attentio/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11042](https://arxiv.org/abs/2612.11042)  
 **领域**: LLM效率  

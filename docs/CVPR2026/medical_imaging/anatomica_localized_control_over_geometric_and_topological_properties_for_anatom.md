@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anatomica: Localized Control over Geometric and Topological Properties for Anatomical Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/](https://papernotes.org/CVPR2026/medical_imaging/anatomica_localized_control_over_geometric_and_topological_properties_for_anatom/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kadry_Anatomica_Localized_Control_over_Geometric_and_Topological_Properties_for_Anatomical_CVPR_2026_paper.html)  
 **代码**: https://github.com/kkadry/Anatomica  

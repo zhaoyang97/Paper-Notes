@@ -14,8 +14,12 @@ tags:
   - "human-AI annotation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UVLM: Benchmarking Video Language Model for Underwater World Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/](https://papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.02373](https://arxiv.org/abs/2507.02373)  
 **代码**: [GitHub](https://github.com/Cecilia-xue/UVLM-Benchmark)  

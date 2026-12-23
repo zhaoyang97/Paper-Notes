@@ -13,8 +13,12 @@ tags:
   - "测试时scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Value-based Process Verifier via Low-Cost Variance Reduction
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/](https://papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.10539](https://arxiv.org/abs/2508.10539)  
 **代码**: 无  

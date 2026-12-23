@@ -13,8 +13,12 @@ tags:
   - "foundation model fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering DINO Representations for Underwater Instance Segmentation via Aligner and Prompter
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/](https://papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.08334](https://arxiv.org/abs/2511.08334)  
 **代码**: [ettof/Diveseg](https://github.com/ettof/Diveseg)  

@@ -13,8 +13,12 @@ tags:
   - "训练免费"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perceptual Bandwidth Bottleneck in Vision-Language Models: Active Visual Reasoning via Sequential Experimental Design
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/](https://papernotes.org/ICML2026/vlm_reasoning/the_perceptual_bandwidth_bottleneck_in_vision-language_models_active_visual_reas/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01345](https://arxiv.org/abs/2605.01345)  
 **代码**: 无  

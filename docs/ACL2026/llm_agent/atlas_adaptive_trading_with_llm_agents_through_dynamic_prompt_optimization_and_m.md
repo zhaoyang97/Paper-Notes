@@ -13,8 +13,12 @@ tags:
   - "自适应策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Adaptive Trading with LLM AgentS Through Dynamic Prompt Optimization and Multi-Agent Coordination
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/](https://papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.15949](https://arxiv.org/abs/2510.15949)  
 **代码**: 待发布  

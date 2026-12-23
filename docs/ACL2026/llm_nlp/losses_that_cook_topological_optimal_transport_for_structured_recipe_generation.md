@@ -13,8 +13,12 @@ tags:
   - "复合损失函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Losses that Cook: Topological Optimal Transport for Structured Recipe Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/](https://papernotes.org/ACL2026/llm_nlp/losses_that_cook_topological_optimal_transport_for_structured_recipe_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.02531](https://arxiv.org/abs/2601.02531)  
 **代码**: [GitHub](https://github.com/DarthReca/losses-cook)  

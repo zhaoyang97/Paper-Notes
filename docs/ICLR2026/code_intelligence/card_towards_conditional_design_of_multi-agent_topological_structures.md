@@ -13,8 +13,12 @@ tags:
   - "Agent协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: Towards Conditional Design of Multi-agent Topological Structures
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/](https://papernotes.org/ICLR2026/code_intelligence/card_towards_conditional_design_of_multi-agent_topological_structures/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01089](https://arxiv.org/abs/2603.01089)  
 **代码**: [https://github.com/Warma10032/CARD](https://github.com/Warma10032/CARD)  

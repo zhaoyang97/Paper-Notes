@@ -14,8 +14,12 @@ tags:
   - "反向传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShortFT: Diffusion Model Alignment via Shortcut-based Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/](https://papernotes.org/ICCV2025/image_generation/shortft_diffusion_model_alignment_via_shortcut-based_fine-tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22604](https://arxiv.org/abs/2507.22604)  
 **代码**: [https://xiefan-guo.github.io/shortft](https://xiefan-guo.github.io/shortft)  

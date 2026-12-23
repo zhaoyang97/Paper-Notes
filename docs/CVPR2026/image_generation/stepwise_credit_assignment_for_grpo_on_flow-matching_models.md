@@ -13,8 +13,12 @@ tags:
   - "文生图RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stepwise-Flow-GRPO：给流匹配模型的去噪步逐步分配信用
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/](https://papernotes.org/CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Savani_Stepwise_Credit_Assignment_for_GRPO_on_Flow-Matching_Models_CVPR_2026_paper.html)  
 **代码**: 无（项目页 stepwiseflowgrpo.com）  

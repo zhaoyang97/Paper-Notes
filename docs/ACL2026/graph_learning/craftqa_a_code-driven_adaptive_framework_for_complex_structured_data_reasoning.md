@@ -13,8 +13,12 @@ tags:
   - "知识图谱推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFTQA: A Code-Driven Adaptive Framework for Complex Structured Data Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/](https://papernotes.org/ACL2026/graph_learning/craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.02170](https://arxiv.org/abs/2606.02170)  
 **代码**: 未说明  

@@ -13,8 +13,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gravitation-Driven Semantic Alignment for Text Video Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/](https://papernotes.org/CVPR2026/multimodal_vlm/gravitation-driven_semantic_alignment_for_text_video_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Gravitation-Driven_Semantic_Alignment_for_Text_Video_Retrieval_CVPR_2026_paper.html)  
 **代码**: 待确认  

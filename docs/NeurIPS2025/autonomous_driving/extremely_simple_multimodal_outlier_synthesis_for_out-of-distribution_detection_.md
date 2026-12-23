@@ -13,8 +13,12 @@ tags:
   - "Feature Mixing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extremely Simple Multimodal Outlier Synthesis for Out-of-Distribution Detection and Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/](https://papernotes.org/NeurIPS2025/autonomous_driving/extremely_simple_multimodal_outlier_synthesis_for_out-of-distribution_detection_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16985](https://arxiv.org/abs/2505.16985)  
 **代码**: [https://github.com/mona4399/FeatureMixing](https://github.com/mona4399/FeatureMixing)  

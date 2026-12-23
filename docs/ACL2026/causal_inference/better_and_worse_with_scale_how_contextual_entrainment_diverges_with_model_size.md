@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/](https://papernotes.org/ACL2026/causal_inference/better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.13275](https://arxiv.org/abs/2604.13275)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "KL散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Truthful Mechanisms for Asymptotic Fair Division
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/](https://papernotes.org/AAAI2026/llm_safety/designing_truthful_mechanisms_for_asymptotic_fair_division/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.10892](https://arxiv.org/abs/2512.10892)  
 **代码**: 无  

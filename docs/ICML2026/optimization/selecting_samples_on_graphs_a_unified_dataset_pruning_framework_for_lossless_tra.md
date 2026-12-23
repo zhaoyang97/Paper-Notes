@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selecting Samples on Graphs: A Unified Dataset Pruning Framework for Lossless Training Acceleration
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/](https://papernotes.org/ICML2026/optimization/selecting_samples_on_graphs_a_unified_dataset_pruning_framework_for_lossless_tra/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12913](https://arxiv.org/abs/2606.12913)  
 **代码**: 待确认  

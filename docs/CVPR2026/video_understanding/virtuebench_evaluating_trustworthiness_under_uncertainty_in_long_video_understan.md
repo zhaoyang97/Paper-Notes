@@ -13,8 +13,12 @@ tags:
   - "VLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VirtueBench: Evaluating Trustworthiness under Uncertainty in Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/](https://papernotes.org/CVPR2026/video_understanding/virtuebench_evaluating_trustworthiness_under_uncertainty_in_long_video_understan/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07071](https://arxiv.org/abs/2603.07071)  
 **代码**: 无  

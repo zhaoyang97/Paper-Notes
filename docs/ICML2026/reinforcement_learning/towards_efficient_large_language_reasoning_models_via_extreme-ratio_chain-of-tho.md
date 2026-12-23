@@ -12,8 +12,12 @@ tags:
   - "token预算控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extra-CoT：极端压缩比下的思维链压缩框架
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/](https://papernotes.org/ICML2026/reinforcement_learning/towards_efficient_large_language_reasoning_models_via_extreme-ratio_chain-of-tho/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08324](https://arxiv.org/abs/2602.08324)  
 **代码**: https://github.com/Mwie1024/Extra-CoT  

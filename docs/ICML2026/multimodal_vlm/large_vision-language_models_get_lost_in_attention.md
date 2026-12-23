@@ -13,8 +13,12 @@ tags:
   - "注意力替换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Vision-Language Models Get Lost in Attention
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/](https://papernotes.org/ICML2026/multimodal_vlm/large_vision-language_models_get_lost_in_attention/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05668](https://arxiv.org/abs/2605.05668)  
 **代码**: 公开  

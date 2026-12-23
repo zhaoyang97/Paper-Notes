@@ -13,8 +13,12 @@ tags:
   - "免训练蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Dataset Distillation Made Simple by Prototype-Guided Data Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_dataset_distillation_made_simple_by_prototype-guided_data_synthesis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19756](https://arxiv.org/abs/2602.19756)  
 **代码**: [GitHub](https://github.com/junhyeok9712/PDS)  

@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Augmentation-Aware Latent Learning for Robust LiDAR Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/](https://papernotes.org/ICLR2026/autonomous_driving/adaptive_augmentation-aware_latent_learning_for_robust_lidar_semantic_segmentati/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01074](https://arxiv.org/abs/2603.01074)  
 **代码**: 无  

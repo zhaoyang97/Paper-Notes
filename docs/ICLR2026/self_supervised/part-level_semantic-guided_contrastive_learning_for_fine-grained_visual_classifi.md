@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part-level Semantic-guided Contrastive Learning for Fine-grained Visual Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/](https://papernotes.org/ICLR2026/self_supervised/part-level_semantic-guided_contrastive_learning_for_fine-grained_visual_classifi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Bzmb5LeCKx](https://openreview.net/forum?id=Bzmb5LeCKx)  
 **代码**: https://github.com/joker-lin9/PSCL  

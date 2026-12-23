@@ -13,8 +13,12 @@ tags:
   - "游戏状态预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnimeGamer: Infinite Anime Life Simulation with Next Game State Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/](https://papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.01014](https://arxiv.org/abs/2504.01014)  
 **代码**: [https://github.com/TencentARC/AnimeGamer](https://github.com/TencentARC/AnimeGamer)  

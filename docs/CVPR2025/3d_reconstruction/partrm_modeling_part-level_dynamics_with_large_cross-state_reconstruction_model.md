@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartRM: Modeling Part-Level Dynamics with Large Cross-State Reconstruction Model
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/](https://papernotes.org/CVPR2025/3d_reconstruction/partrm_modeling_part-level_dynamics_with_large_cross-state_reconstruction_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19913](https://arxiv.org/abs/2503.19913)  
 **代码**: [https://PartRM.c7w.tech/](https://PartRM.c7w.tech/)  

@@ -14,8 +14,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/](https://papernotes.org/ICLR2026/learning_theory/an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oyxExc7TEl](https://openreview.net/forum?id=oyxExc7TEl)  
 **代码**: https://github.com/junyilin559/SEINT  

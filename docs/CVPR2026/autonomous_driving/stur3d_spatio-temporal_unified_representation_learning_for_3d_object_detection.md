@@ -13,8 +13,12 @@ tags:
   - "深度几何编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STUR3D: Spatio-Temporal Unified Representation Learning for 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/](https://papernotes.org/CVPR2026/autonomous_driving/stur3d_spatio-temporal_unified_representation_learning_for_3d_object_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_STUR3D_Spatio-Temporal_Unified_Representation_Learning_for_3D_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/snowindog/STUR3D  

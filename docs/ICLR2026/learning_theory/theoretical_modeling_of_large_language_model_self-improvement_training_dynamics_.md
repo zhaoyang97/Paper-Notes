@@ -14,8 +14,12 @@ tags:
   - "跨提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical Modeling of Large Language Model Self-Improvement Training Dynamics Through Solver-Verifier Gap
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/](https://papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hh7x3c0cZl](https://openreview.net/forum?id=Hh7x3c0cZl)  
 **代码**: 待确认  

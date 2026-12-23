@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAN: Bootstrapping Contrastive Pre-training for Data Efficiency
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/](https://papernotes.org/ICCV2025/multimodal_vlm/scan_bootstrapping_contrastive_pre-training_for_data_efficiency/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "数据高效学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does YOLO Really Need to See Every Training Image in Every Epoch?
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/](https://papernotes.org/CVPR2026/object_detection/does_yolo_really_need_to_see_every_training_image_in_every_epoch/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17684](https://arxiv.org/abs/2603.17684)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "视频表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Procedural-aware Video Representations through State-Grounded Hierarchy Unfolding
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/](https://papernotes.org/AAAI2026/llm_pretraining/learning_procedural-aware_video_representations_through_state-grounded_hierarchy/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20073](https://arxiv.org/abs/2511.20073)  
 **代码**: [https://github.com/zhao-jinghan/TSS-unfolding](https://github.com/zhao-jinghan/TSS-unfolding)  

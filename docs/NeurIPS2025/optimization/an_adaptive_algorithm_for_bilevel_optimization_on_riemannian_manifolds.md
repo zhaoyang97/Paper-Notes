@@ -13,8 +13,12 @@ tags:
   - "共轭梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Adaptive Algorithm for Bilevel Optimization on Riemannian Manifolds
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/](https://papernotes.org/NeurIPS2025/optimization/an_adaptive_algorithm_for_bilevel_optimization_on_riemannian_manifolds/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06042](https://arxiv.org/abs/2504.06042)  
 **代码**: [https://github.com/RufengXiao/AdaRHD](https://github.com/RufengXiao/AdaRHD)  

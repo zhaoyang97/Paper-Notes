@@ -13,8 +13,12 @@ tags:
   - "alpha合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VarSplat: Uncertainty-aware 3D Gaussian Splatting for Robust RGB-D SLAM
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/](https://papernotes.org/CVPR2026/localization_slam/varsplat_uncertainty-aware_3d_gaussian_splatting_for_robust_rgb-d_slam/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.09673](https://arxiv.org/abs/2603.09673)  
 **代码**: [项目主页](https://anhthuan1999.github.io/varsplat/)  

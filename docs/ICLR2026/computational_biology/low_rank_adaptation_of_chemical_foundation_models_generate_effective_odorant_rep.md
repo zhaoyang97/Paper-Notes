@@ -14,8 +14,12 @@ tags:
   - "表征对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low rank adaptation of chemical foundation models generate effective odorant representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/](https://papernotes.org/ICLR2026/computational_biology/low_rank_adaptation_of_chemical_foundation_models_generate_effective_odorant_rep/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BUUfUcIcfE](https://openreview.net/forum?id=BUUfUcIcfE)  
 **代码**: 待确认  

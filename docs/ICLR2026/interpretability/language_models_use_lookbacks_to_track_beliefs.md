@@ -15,8 +15,12 @@ tags:
   - "lookback 机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models Use Lookbacks to Track Beliefs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/](https://papernotes.org/ICLR2026/interpretability/language_models_use_lookbacks_to_track_beliefs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6gO6KTRMpG](https://openreview.net/forum?id=6gO6KTRMpG)  
 **代码**: [https://belief.baulab.info](https://belief.baulab.info)  

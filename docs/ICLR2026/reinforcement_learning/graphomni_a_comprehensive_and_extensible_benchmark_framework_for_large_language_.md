@@ -12,8 +12,12 @@ tags:
   - "提示策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphOmni: A Comprehensive and Extensible Benchmark Framework for Large Language Models on Graph-theoretic Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/](https://papernotes.org/ICLR2026/reinforcement_learning/graphomni_a_comprehensive_and_extensible_benchmark_framework_for_large_language_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.12764](https://arxiv.org/abs/2504.12764)  
 **代码**: [GitHub](https://github.com/GAI-Community/GraphOmni)  

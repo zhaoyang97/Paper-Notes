@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenSqueeze: Performance-Preserving Compression for Reasoning LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/](https://papernotes.org/NeurIPS2025/model_compression/tokensqueeze_performance-preserving_compression_for_reasoning_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13223](https://arxiv.org/abs/2511.13223)  
 **代码**: [GitHub](https://github.com/zhangyx1122/TokenSqueeze)  

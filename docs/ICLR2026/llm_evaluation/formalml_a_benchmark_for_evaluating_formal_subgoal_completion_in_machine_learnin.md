@@ -13,8 +13,12 @@ tags:
   - "premise utilization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/](https://papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wCRZbspSZi](https://openreview.net/forum?id=wCRZbspSZi)  
 **代码**: 已开源（Codebase + Dataset，论文内提供链接）  

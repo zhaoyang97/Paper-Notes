@@ -13,8 +13,12 @@ tags:
   - "无状态决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Router: On the Feasibility of Hijacking MLLMs via a Single Adversarial Perturbation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/](https://papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/)  
 **会议**: ICML2026  
 **arXiv**: [2511.20002](https://arxiv.org/abs/2511.20002)  
 **代码**: https://github.com/lcycode/semantic-router  

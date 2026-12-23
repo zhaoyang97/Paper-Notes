@@ -13,8 +13,12 @@ tags:
   - "体积量化指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REVIVE 3D: Refinement via Encoded Voluminous Inflated prior for Volume Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/](https://papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.27504](https://arxiv.org/abs/2604.27504)  
 **代码**: https://guts4.github.io/REVIVE3D/ (项目主页)  

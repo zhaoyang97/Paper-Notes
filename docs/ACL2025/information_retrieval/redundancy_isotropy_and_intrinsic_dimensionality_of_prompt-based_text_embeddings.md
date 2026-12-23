@@ -14,8 +14,12 @@ tags:
   - "MTEB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Redundancy, Isotropy and Intrinsic Dimensionality of Prompt-Based Text Embeddings
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/](https://papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01435](https://arxiv.org/abs/2506.01435)  
 **作者**: Hayato Tsukagoshi, Ryohei Sasano (名古屋大学)  

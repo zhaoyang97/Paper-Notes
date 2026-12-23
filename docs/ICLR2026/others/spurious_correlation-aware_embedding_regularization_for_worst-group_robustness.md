@@ -12,8 +12,12 @@ tags:
   - "GroupDRO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spurious Correlation-Aware Embedding Regularization for Worst-Group Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/](https://papernotes.org/ICLR2026/others/spurious_correlation-aware_embedding_regularization_for_worst-group_robustness/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Grb5AOs7WC](https://openreview.net/forum?id=Grb5AOs7WC)  
 **代码**: https://github.com/MLAI-Yonsei/SCER  

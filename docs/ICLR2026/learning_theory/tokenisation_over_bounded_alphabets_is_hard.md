@@ -13,8 +13,12 @@ tags:
   - "不可近似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenisation over Bounded Alphabets is Hard
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/](https://papernotes.org/ICLR2026/learning_theory/tokenisation_over_bounded_alphabets_is_hard/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xhf9YqwlM4](https://openreview.net/forum?id=Xhf9YqwlM4)  
 **代码**: 无  

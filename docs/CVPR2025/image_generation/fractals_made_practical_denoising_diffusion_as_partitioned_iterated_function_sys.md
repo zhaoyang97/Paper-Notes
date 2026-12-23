@@ -14,8 +14,12 @@ tags:
   - "理论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fractals made Practical: Denoising Diffusion as Partitioned Iterated Function Systems
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/](https://papernotes.org/CVPR2025/image_generation/fractals_made_practical_denoising_diffusion_as_partitioned_iterated_function_sys/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13069](https://arxiv.org/abs/2603.13069)  
 **代码**: 无  

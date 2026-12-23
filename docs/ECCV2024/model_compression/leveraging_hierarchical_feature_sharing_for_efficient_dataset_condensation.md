@@ -13,8 +13,12 @@ tags:
   - "存储效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Hierarchical Feature Sharing for Efficient Dataset Condensation
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.07506](https://arxiv.org/abs/2310.07506)  
 **代码**: 无（论文未提供代码链接）  

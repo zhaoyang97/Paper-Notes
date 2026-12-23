@@ -13,8 +13,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.13604](https://arxiv.org/abs/2312.13604)  
 **代码**: [https://keqiangsun.github.io/projects/ponymation](https://keqiangsun.github.io/projects/ponymation)  

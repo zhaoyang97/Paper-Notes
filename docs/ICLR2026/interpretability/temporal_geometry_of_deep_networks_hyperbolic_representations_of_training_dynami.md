@@ -13,8 +13,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Geometry of Deep Networks: Hyperbolic Representations of Training Dynamics for Intrinsic Explainability
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/](https://papernotes.org/ICLR2026/interpretability/temporal_geometry_of_deep_networks_hyperbolic_representations_of_training_dynami/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xq64xkQCak](https://openreview.net/forum?id=Xq64xkQCak)  
 **领域**: 可解释性 / 元网络 / 双曲几何  

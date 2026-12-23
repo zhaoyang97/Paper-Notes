@@ -13,8 +13,12 @@ tags:
   - "byte-level LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Can Learn Tokenization End-to-End with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/](https://papernotes.org/ICML2026/reinforcement_learning/you_can_learn_tokenization_end-to-end_with_reinforcement_learning/)  
 **会议**: ICML2026  
 **arXiv**: [2602.13940](https://arxiv.org/abs/2602.13940)  
 **代码**: https://github.com/SamD770/bitter-lesson-tokenization  

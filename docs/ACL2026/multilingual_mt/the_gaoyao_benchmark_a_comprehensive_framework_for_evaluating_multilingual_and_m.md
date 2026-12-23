@@ -13,8 +13,12 @@ tags:
   - "文化理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The GaoYao Benchmark: A Comprehensive Framework for Evaluating Multilingual and Multicultural Abilities of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/](https://papernotes.org/ACL2026/multilingual_mt/the_gaoyao_benchmark_a_comprehensive_framework_for_evaluating_multilingual_and_m/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20225](https://arxiv.org/abs/2604.20225)  
 **代码**: [github.com/lunyiliu/GaoYao](https://github.com/lunyiliu/GaoYao)  

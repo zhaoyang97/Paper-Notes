@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Integration of Low-Rank Adaptation for Continual Learning of Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/](https://papernotes.org/NeurIPS2025/model_compression/gated_integration_of_low-rank_adaptation_for_continual_learning_of_large_languag/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15424](https://arxiv.org/abs/2505.15424)  
 **代码**: [GitHub](https://github.com/liangyanshuo/gainlora)  

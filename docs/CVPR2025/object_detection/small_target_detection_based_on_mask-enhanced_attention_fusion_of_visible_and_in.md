@@ -13,8 +13,12 @@ tags:
   - "训练时超分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Target Detection Based on Mask-Enhanced Attention Fusion of Visible and Infrared Remote Sensing Images
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/](https://papernotes.org/CVPR2025/object_detection/small_target_detection_based_on_mask-enhanced_attention_fusion_of_visible_and_in/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.06925](https://arxiv.org/abs/2603.06925)  
 **代码**: 待确认  

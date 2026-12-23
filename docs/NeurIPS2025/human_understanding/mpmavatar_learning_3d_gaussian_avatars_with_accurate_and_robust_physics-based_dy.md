@@ -13,8 +13,12 @@ tags:
   - "garment dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPMAvatar: Learning 3D Gaussian Avatars with Accurate and Robust Physics-Based Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/](https://papernotes.org/NeurIPS2025/human_understanding/mpmavatar_learning_3d_gaussian_avatars_with_accurate_and_robust_physics-based_dy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.01619](https://arxiv.org/abs/2510.01619)  
 **代码**: [https://KAISTChangmin.github.io/MPMAvatar/](https://KAISTChangmin.github.io/MPMAvatar/)  

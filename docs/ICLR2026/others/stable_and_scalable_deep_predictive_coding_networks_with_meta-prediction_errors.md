@@ -12,8 +12,12 @@ tags:
   - "局部学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable and Scalable Deep Predictive Coding Networks with Meta-Prediction Errors
 
+**网页版**: [https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/](https://papernotes.org/ICLR2026/others/stable_and_scalable_deep_predictive_coding_networks_with_meta-prediction_errors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kE5jJUHl9i](https://openreview.net/forum?id=kE5jJUHl9i)  
 **代码**: 无  

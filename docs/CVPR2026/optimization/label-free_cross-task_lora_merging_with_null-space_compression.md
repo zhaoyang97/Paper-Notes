@@ -13,8 +13,12 @@ tags:
   - "跨任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label-Free Cross-Task LoRA Merging with Null-Space Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/](https://papernotes.org/CVPR2026/optimization/label-free_cross-task_lora_merging_with_null-space_compression/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26317](https://arxiv.org/abs/2603.26317)  
 **代码**: [GitHub](https://github.com/wonyoung01/nsc_merging)  

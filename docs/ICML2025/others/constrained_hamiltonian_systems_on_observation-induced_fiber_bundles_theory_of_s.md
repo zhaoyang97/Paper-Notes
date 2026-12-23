@@ -16,8 +16,12 @@ tags:
   - "安全控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Hamiltonian Systems on Observation-Induced Fiber Bundles: Theory of Symmetry and Integrability
 
+**网页版**: [https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/](https://papernotes.org/ICML2025/others/constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.22824](https://arxiv.org/abs/2505.22824)  
 **代码**: 无  

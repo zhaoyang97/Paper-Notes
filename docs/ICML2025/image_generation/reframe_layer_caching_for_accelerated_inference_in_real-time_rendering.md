@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFrame: Layer Caching for Accelerated Inference in Real-Time Rendering
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/](https://papernotes.org/ICML2025/image_generation/reframe_layer_caching_for_accelerated_inference_in_real-time_rendering/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.13814](https://arxiv.org/abs/2506.13814)  
 **代码**: [https://ubc-aamodt-group.github.io/reframe-layer-caching/](https://ubc-aamodt-group.github.io/reframe-layer-caching/)  

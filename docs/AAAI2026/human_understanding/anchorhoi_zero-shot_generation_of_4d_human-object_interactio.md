@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnchorHOI: Zero-shot Generation of 4D Human-Object Interaction via Anchor-based Prior Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/](https://papernotes.org/AAAI2026/human_understanding/anchorhoi_zero-shot_generation_of_4d_human-object_interactio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14095v1](https://arxiv.org/abs/2512.14095v1)  
 **代码**: 无  

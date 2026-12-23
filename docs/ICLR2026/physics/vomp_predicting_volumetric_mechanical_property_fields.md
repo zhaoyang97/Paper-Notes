@@ -13,8 +13,12 @@ tags:
   - "多视角特征聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoMP: Predicting Volumetric Mechanical Property Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/](https://papernotes.org/ICLR2026/physics/vomp_predicting_volumetric_mechanical_property_fields/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aTP1IM6alo](https://openreview.net/forum?id=aTP1IM6alo)  
 **论文**: [NVIDIA Project Page](https://research.nvidia.com/labs/sil/projects/vomp)  

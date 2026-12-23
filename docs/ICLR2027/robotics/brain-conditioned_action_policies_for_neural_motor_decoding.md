@@ -13,8 +13,12 @@ tags:
   - "因果推演解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-Conditioned Action Policies for Neural Motor Decoding
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/](https://papernotes.org/ICLR2027/robotics/brain-conditioned_action_policies_for_neural_motor_decoding/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34561](https://arxiv.org/abs/2609.34561)  
 **OpenReview**: [https://openreview.net/forum?id=2rS4h4KlVA](https://openreview.net/forum?id=2rS4h4KlVA)  

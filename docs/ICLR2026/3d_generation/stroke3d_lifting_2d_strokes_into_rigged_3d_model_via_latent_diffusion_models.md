@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stroke3D: Lifting 2D Strokes into Rigged 3D Model via Latent Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/](https://papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09713](https://arxiv.org/abs/2602.09713)  
 **代码**: [https://whalesong-zrs.github.io/Stroke3D_project_page/](https://whalesong-zrs.github.io/Stroke3D_project_page/)  

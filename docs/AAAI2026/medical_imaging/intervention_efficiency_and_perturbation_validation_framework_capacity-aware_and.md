@@ -14,8 +14,12 @@ tags:
   - "临床部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intervention Efficiency and Perturbation Validation Framework: Capacity-Aware and Robust Clinical Model Selection under the Rashomon Effect
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/](https://papernotes.org/AAAI2026/medical_imaging/intervention_efficiency_and_perturbation_validation_framework_capacity-aware_and/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14317](https://arxiv.org/abs/2511.14317)  
 **代码**: [GitHub](https://github.com/YuwenZhang-Peter/PVF-IE)  

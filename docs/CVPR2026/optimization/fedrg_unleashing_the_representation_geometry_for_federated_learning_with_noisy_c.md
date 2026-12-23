@@ -12,8 +12,12 @@ tags:
   - "数据异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedRG: Unleashing the Representation Geometry for Federated Learning with Noisy Clients
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/](https://papernotes.org/CVPR2026/optimization/fedrg_unleashing_the_representation_geometry_for_federated_learning_with_noisy_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_FedRG_Unleashing_the_Representation_Geometry_for_Federated_Learning_with_Noisy_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tianjoker/FedRG  

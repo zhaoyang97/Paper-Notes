@@ -12,8 +12,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Lexicon: Rich Image Features in Language Space
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/](https://papernotes.org/CVPR2025/image_generation/visual_lexicon_rich_image_features_in_language_space/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06774](https://arxiv.org/abs/2412.06774)  
 **代码**: 无  

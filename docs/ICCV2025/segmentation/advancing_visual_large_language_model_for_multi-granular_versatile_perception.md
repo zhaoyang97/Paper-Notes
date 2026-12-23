@@ -13,8 +13,12 @@ tags:
   - "全景分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Visual Large Language Model for Multi-granular Versatile Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/](https://papernotes.org/ICCV2025/segmentation/advancing_visual_large_language_model_for_multi-granular_versatile_perception/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.16213](https://arxiv.org/abs/2507.16213)  
 **代码**: 无（论文提到 "The code will be available here" 但未给出链接）  

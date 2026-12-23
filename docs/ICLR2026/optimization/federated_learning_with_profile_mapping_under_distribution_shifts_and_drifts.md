@@ -15,8 +15,12 @@ tags:
   - "Test-time Adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Learning with Profile Mapping under Distribution Shifts and Drifts
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/](https://papernotes.org/ICLR2026/optimization/federated_learning_with_profile_mapping_under_distribution_shifts_and_drifts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=thoPskdIcE](https://openreview.net/forum?id=thoPskdIcE)  
 **代码**: [https://github.com/dariofenoglio98/FEROMA](https://github.com/dariofenoglio98/FEROMA)  

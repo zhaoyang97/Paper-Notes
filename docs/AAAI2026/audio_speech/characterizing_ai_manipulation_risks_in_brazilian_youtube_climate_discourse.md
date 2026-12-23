@@ -14,8 +14,12 @@ tags:
   - "Social Media Analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing AI Manipulation Risks in Brazilian YouTube Climate Discourse
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/](https://papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.06091](https://arxiv.org/abs/2511.06091)  
 **代码**: 待确认  

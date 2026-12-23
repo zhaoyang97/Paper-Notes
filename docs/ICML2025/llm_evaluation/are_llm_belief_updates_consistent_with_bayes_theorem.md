@@ -13,8 +13,12 @@ tags:
   - "scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are LLM Belief Updates Consistent with Bayes' Theorem?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/](https://papernotes.org/ICML2025/llm_evaluation/are_llm_belief_updates_consistent_with_bayes_theorem/)  
 **会议**: ICML 2025 (Workshop on Assessing World Models)  
 **arXiv**: [2507.17951](https://arxiv.org/abs/2507.17951)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "梯度图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-based Mosaicing Bundle Adjustment
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/](https://papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.07365](https://arxiv.org/abs/2409.07365)  
 **代码**: [有](https://github.com/tub-rip/emba)  

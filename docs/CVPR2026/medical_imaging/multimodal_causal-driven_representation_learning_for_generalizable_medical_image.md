@@ -13,8 +13,12 @@ tags:
   - "内镜分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Causality-Driven Representation Learning for Generalizable Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/](https://papernotes.org/CVPR2026/medical_imaging/multimodal_causal-driven_representation_learning_for_generalizable_medical_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.05008](https://arxiv.org/abs/2508.05008)  
 **代码**: 无  

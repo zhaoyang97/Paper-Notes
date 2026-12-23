@@ -13,8 +13,12 @@ tags:
   - "形态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonar-TS: Search-Then-Verify Natural Language Querying for Time Series Databases
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/](https://papernotes.org/ICML2026/time_series/sonar-ts_search-then-verify_natural_language_querying_for_time_series_databases/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.17001](https://arxiv.org/abs/2602.17001)  
 **代码**: https://github.com/Atlamtiz/Sonar-TS  

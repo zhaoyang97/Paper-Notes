@@ -13,8 +13,12 @@ tags:
   - "概率单纯形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Map Language Models: One-step Language Modeling via Continuous Denoising
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/](https://papernotes.org/NeurIPS2026/llm_nlp/flow_map_language_models_one-step_language_modeling_via_continuous_denoising/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.16813](https://arxiv.org/abs/2602.16813)  
 **OpenReview**: [https://openreview.net/forum?id=VqiKJfJ98m](https://openreview.net/forum?id=VqiKJfJ98m)  

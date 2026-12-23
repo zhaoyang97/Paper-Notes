@@ -13,8 +13,12 @@ tags:
   - "语言模型预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral-Sphere-Constrained Hyper-Connections
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/](https://papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/)  
 **会议**: NeurIPS2026（清单归属；解读依据 arXiv v2）  
 **arXiv**: [2603.20896](https://arxiv.org/abs/2603.20896)  
 **代码**: [https://github.com/6zHAOyi/s2HC](https://github.com/6zHAOyi/s2HC)  

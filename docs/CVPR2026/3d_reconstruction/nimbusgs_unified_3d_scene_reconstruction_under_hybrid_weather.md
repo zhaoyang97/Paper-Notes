@@ -13,8 +13,12 @@ tags:
   - "天气分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/](https://papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27228](https://arxiv.org/abs/2603.27228)  
 **代码**: [https://github.com/lyy-ovo/NimbusGS](https://github.com/lyy-ovo/NimbusGS)  

@@ -13,8 +13,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tra-MoE: Learning Trajectory Prediction Model from Multiple Domains for Adaptive Policy Conditioning
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/](https://papernotes.org/CVPR2025/autonomous_driving/tra-moe_learning_trajectory_prediction_model_from_multiple_domains_for_adaptive_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14519](https://arxiv.org/abs/2411.14519)  
 **代码**: [https://github.com/MCG-NJU/Tra-MoE](https://github.com/MCG-NJU/Tra-MoE)  

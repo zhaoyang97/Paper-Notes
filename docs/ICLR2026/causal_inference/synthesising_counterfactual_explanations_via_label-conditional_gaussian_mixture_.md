@@ -13,8 +13,12 @@ tags:
   - "算法追索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/](https://papernotes.org/ICLR2026/causal_inference/synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04855](https://arxiv.org/abs/2510.04855)  
 **代码**: 无（使用 CARLA 库）  

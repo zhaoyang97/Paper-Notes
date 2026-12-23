@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRD: Multi-resolution Retrieval-Detection Fusion for High-Resolution Image Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/](https://papernotes.org/CVPR2026/object_detection/mrd_multi-resolution_retrieval-detection_fusion_for_high-resolution_image_unders/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.02906](https://arxiv.org/abs/2512.02906)  
 **代码**: [yf0412/MRD](https://github.com/yf0412/MRD)  

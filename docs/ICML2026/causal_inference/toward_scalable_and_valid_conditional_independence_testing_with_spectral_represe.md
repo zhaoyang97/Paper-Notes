@@ -13,8 +13,12 @@ tags:
   - "卡方零分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Scalable and Valid Conditional Independence Testing with Spectral Representations
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/](https://papernotes.org/ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/)  
 **会议**: ICML2026  
 **arXiv**: [2512.19510](https://arxiv.org/abs/2512.19510)  
 **代码**: [github.com/alekfrohlich/SCIT](https://github.com/alekfrohlich/SCIT)  

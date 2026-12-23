@@ -13,8 +13,12 @@ tags:
   - "预训练策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the (Data) Gap: Evaluating Vision Systems in Small Data Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/](https://papernotes.org/NeurIPS2025/medical_imaging/mind_the_data_gap_evaluating_vision_systems_in_small_data_applications/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06486](https://arxiv.org/abs/2504.06486)  
 **代码**: 暂无  

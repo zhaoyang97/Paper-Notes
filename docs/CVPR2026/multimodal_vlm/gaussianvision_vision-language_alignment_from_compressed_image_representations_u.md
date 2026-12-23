@@ -13,8 +13,12 @@ tags:
   - "视觉token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/](https://papernotes.org/CVPR2026/multimodal_vlm/gaussianvision_vision-language_alignment_from_compressed_image_representations_u/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Omri_GaussianVision_Vision-Language_Alignment_from_Compressed_Image_Representations_using_2D_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tambe-Lab/GaussianVision  

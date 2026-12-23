@@ -13,8 +13,12 @@ tags:
   - "效用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding and Enhancing Informativeness and Utility in Dataset Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/](https://papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21296](https://arxiv.org/abs/2601.21296)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "object retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenLex3D: A Tiered Evaluation Benchmark for Open-Vocabulary 3D Scene Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/](https://papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.19764](https://arxiv.org/abs/2503.19764)  
 **代码**: [项目主页](https://openlex3d.github.io/)  

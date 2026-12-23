@@ -13,8 +13,12 @@ tags:
   - "Set-of-Mark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCR-Memory: Optical Context Retrieval for Long-Horizon Agent Memory
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/](https://papernotes.org/ACL2026/llm_agent/ocr-memory_optical_context_retrieval_for_long-horizon_agent_memory/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.26622](https://arxiv.org/abs/2604.26622)  
 **代码**: 未公开（论文未给出代码链接）  

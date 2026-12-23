@@ -13,8 +13,12 @@ tags:
   - "分布式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpareTrain: Fault-Tolerant LLM Training via Low-Cost Dual Modular Redundancy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/](https://papernotes.org/ICLR2026/llm_efficiency/sparetrain_fault-tolerant_llm_training_via_low-cost_dual_modular_redundancy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDeS8jpeiZ](https://openreview.net/forum?id=kDeS8jpeiZ)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "双粒度检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/](https://papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.04953v3](https://arxiv.org/abs/2506.04953v3)  
 **代码**: 无公开链接  

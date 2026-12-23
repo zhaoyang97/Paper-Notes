@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/](https://papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.324.pdf)  
 **代码**: [https://github.com/tiankanghui/ViCuR](https://github.com/tiankanghui/ViCuR)  

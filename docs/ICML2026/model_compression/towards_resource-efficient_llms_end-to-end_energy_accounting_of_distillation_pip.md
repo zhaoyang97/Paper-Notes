@@ -13,8 +13,12 @@ tags:
   - "教师复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Resource-Efficient LLMs: End-to-End Energy Accounting of Distillation Pipelines
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/](https://papernotes.org/ICML2026/model_compression/towards_resource-efficient_llms_end-to-end_energy_accounting_of_distillation_pip/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13981](https://arxiv.org/abs/2605.13981)  
 **代码**: https://github.com/StellarLuminosity/Energy (有)  

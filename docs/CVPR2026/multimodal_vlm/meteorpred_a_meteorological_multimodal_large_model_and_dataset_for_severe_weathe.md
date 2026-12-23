@@ -13,8 +13,12 @@ tags:
   - "文本驱动注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeteorPred: A Meteorological Multimodal Large Model and Dataset for Severe Weather Event Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/](https://papernotes.org/CVPR2026/multimodal_vlm/meteorpred_a_meteorological_multimodal_large_model_and_dataset_for_severe_weathe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_MeteorPred_A_Meteorological_Multimodal_Large_Model_and_Dataset_for_Severe_CVPR_2026_paper.html)  
 **代码**: https://github.com/tsluvjk/MeteorPred  

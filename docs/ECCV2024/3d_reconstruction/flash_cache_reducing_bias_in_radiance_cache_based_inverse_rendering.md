@@ -13,8 +13,12 @@ tags:
   - "重要性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.05867](https://arxiv.org/abs/2409.05867)  
 **代码**: [https://benattal.github.io/flash-cache/](https://benattal.github.io/flash-cache/) (项目页面)  

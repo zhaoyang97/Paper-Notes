@@ -13,8 +13,12 @@ tags:
   - "可扩展评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SILO-BENCH: A Scalable Environment for Evaluating Distributed Coordination in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/](https://papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.01045](https://arxiv.org/abs/2603.01045)  
 **代码**: [https://github.com/jwyjohn/acl26-silo-bench](https://github.com/jwyjohn/acl26-silo-bench)  

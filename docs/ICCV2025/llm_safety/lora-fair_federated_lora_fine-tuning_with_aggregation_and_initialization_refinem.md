@@ -13,8 +13,12 @@ tags:
   - "foundation models"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-FAIR: Federated LoRA Fine-Tuning with Aggregation and Initialization Refinement
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/](https://papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.14961](https://arxiv.org/abs/2411.14961)  
 **代码**: 无  

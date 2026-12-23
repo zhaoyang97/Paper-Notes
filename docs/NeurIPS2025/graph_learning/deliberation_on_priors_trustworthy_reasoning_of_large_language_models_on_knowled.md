@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deliberation on Priors: Trustworthy Reasoning of Large Language Models on Knowledge Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/](https://papernotes.org/NeurIPS2025/graph_learning/deliberation_on_priors_trustworthy_reasoning_of_large_language_models_on_knowled/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15210](https://arxiv.org/abs/2505.15210)  
 **代码**: [GitHub](https://github.com/mira-ai-lab/Deliberation-on-Priors)  

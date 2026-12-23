@@ -13,8 +13,12 @@ tags:
   - "图过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Shape of Representations in Protein Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/](https://papernotes.org/ICLR2026/computational_biology/towards_understanding_the_shape_of_representations_in_protein_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dnn8SSBJaY](https://openreview.net/forum?id=Dnn8SSBJaY)  
 **代码**: https://github.com/KBeshkov/ProtGeom (有)  

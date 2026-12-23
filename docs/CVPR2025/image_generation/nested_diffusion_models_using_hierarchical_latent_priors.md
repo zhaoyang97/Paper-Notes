@@ -13,8 +13,12 @@ tags:
   - "非马尔可夫生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nested Diffusion Models Using Hierarchical Latent Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/](https://papernotes.org/CVPR2025/image_generation/nested_diffusion_models_using_hierarchical_latent_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05984](https://arxiv.org/abs/2412.05984)  
 **代码**: 无  

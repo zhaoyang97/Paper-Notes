@@ -14,8 +14,12 @@ tags:
   - "分层状态机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Medical Records to Diagnostic Dialogues: A Clinical-Grounded Approach and Dataset for Psychiatric Comorbidity
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/](https://papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sWWAZVHtke](https://openreview.net/forum?id=sWWAZVHtke)  
 **代码**: 待确认  

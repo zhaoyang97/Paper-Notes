@@ -14,8 +14,12 @@ tags:
   - "跨模型泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategy-Induct: Task-Level Strategy Induction for Instruction Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/](https://papernotes.org/ACL2026/llm_reasoning/strategy-induct_task-level_strategy_induction_for_instruction_generation/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.20924](https://arxiv.org/abs/2605.20924)  
 **代码**: 待确认  

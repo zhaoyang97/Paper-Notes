@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianPile: A Unified Sparse Gaussian Splatting Framework for Slice-based Volumetric Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/](https://papernotes.org/CVPR2026/medical_imaging/gaussianpile_a_unified_sparse_gaussian_splatting_framework_for_slice-based_volum/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20611](https://arxiv.org/abs/2603.20611)  
 **代码**: 无  

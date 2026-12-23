@@ -13,8 +13,12 @@ tags:
   - "K-means analogy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Environment Inference for Learning Generalizable Dynamical System
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/](https://papernotes.org/NeurIPS2025/llm_safety/environment_inference_for_learning_generalizable_dynamical_system/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19784](https://arxiv.org/abs/2510.19784)  
 **代码**: [GitHub](https://github.com/shixuanliu-andy/DynaInfer)  

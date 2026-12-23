@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCon-GS: Continuum-Preserved Gaussian Streaming for Fast and Compact Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/](https://papernotes.org/NeurIPS2025/object_detection/recon-gs_continuum-preserved_gaussian_streaming_for_fast_and_compact_reconstruct/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24325](https://arxiv.org/abs/2509.24325)  
 **代码**: 有  

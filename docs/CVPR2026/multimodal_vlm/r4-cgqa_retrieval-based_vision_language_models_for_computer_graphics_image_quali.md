@@ -13,8 +13,12 @@ tags:
   - "内容-质量双流检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4-CGQA: Retrieval-based Vision Language Models for Computer Graphics Image Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/](https://papernotes.org/CVPR2026/multimodal_vlm/r4-cgqa_retrieval-based_vision_language_models_for_computer_graphics_image_quali/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_R4-CGQA_Retrieval-based_Vision_Language_Models_for_Computer_Graphics_Image_Quality_CVPR_2026_paper.html)  
 **代码**: https://github.com/lizhuangzi/R4-CGQA  

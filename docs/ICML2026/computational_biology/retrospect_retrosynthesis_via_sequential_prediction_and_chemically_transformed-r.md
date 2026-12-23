@@ -13,8 +13,12 @@ tags:
   - "USPTO-50K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RETROSPECT: RETROsynthesis via Sequential Prediction, and Chemically Transformed-ranking
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/](https://papernotes.org/ICML2026/computational_biology/retrospect_retrosynthesis_via_sequential_prediction_and_chemically_transformed-r/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07181](https://arxiv.org/abs/2606.07181)  
 **代码**: 待确认  

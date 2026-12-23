@@ -13,8 +13,12 @@ tags:
   - "硬件设计自动化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Tokens: Enhancing RTL Quality Estimation via Structural Graph Learning
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/](https://papernotes.org/ICML2026/model_compression/beyond_tokens_enhancing_rtl_quality_estimation_via_structural_graph_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.18730](https://arxiv.org/abs/2508.18730)  
 **代码**: https://github.com/cure-lab/StructRTL  

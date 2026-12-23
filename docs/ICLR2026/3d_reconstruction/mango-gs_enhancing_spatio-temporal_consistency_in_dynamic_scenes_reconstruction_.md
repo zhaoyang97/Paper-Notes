@@ -14,8 +14,12 @@ tags:
   - "多帧建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mango-GS: Enhancing Spatio-Temporal Consistency in Dynamic Scenes Reconstruction using Multi-Frame Node-Guided 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/](https://papernotes.org/ICLR2026/3d_reconstruction/mango-gs_enhancing_spatio-temporal_consistency_in_dynamic_scenes_reconstruction_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N4VKlSxCLc](https://openreview.net/forum?id=N4VKlSxCLc)  
 **代码**: 待确认  

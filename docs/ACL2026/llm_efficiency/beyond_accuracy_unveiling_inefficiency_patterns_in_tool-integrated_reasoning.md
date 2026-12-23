@@ -13,8 +13,12 @@ tags:
   - "推理模式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Accuracy: Unveiling Inefficiency Patterns in Tool-Integrated Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/](https://papernotes.org/ACL2026/llm_efficiency/beyond_accuracy_unveiling_inefficiency_patterns_in_tool-integrated_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05404](https://arxiv.org/abs/2604.05404)  
 **代码**: [https://github.com/sqs-ustc/tool-reasoning-framework-PTE](https://github.com/sqs-ustc/tool-reasoning-framework-PTE)  

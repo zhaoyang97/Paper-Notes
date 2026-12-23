@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/](https://papernotes.org/NeurIPS2025/vlm_efficiency/flowcut_rethinking_redundancy_via_information_flow_for_effic/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19536](https://arxiv.org/abs/2505.19536)  
 **代码**: [https://github.com/TungChintao/FlowCut](https://github.com/TungChintao/FlowCut)  

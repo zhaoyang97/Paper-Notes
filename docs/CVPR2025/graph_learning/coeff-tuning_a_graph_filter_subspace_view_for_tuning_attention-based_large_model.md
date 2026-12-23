@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models
 
+**网页版**: [https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/](https://papernotes.org/CVPR2025/graph_learning/coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18337](https://arxiv.org/abs/2503.18337)  
 **代码**: [https://github.com/ZichenMiao/Coeff_Tuning](https://github.com/ZichenMiao/Coeff_Tuning)  

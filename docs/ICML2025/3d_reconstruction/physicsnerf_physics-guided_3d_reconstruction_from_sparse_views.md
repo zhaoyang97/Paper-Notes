@@ -13,8 +13,12 @@ tags:
   - "泛化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicsNeRF: Physics-Guided 3D Reconstruction from Sparse Views
 
+**网页版**: [https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/](https://papernotes.org/ICML2025/3d_reconstruction/physicsnerf_physics-guided_3d_reconstruction_from_sparse_views/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23481](https://arxiv.org/abs/2505.23481)  
 **代码**: [有](https://github.com/bmrayan/PhysicsNeRF)  

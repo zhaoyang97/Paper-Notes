@@ -13,8 +13,12 @@ tags:
   - "任务进度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressor: A Perceptually Guided Reward Estimator with Self-Supervised Online Refinement
 
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/](https://papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17764](https://arxiv.org/abs/2411.17764)  
 **代码**: [https://ripl.github.io/progressor](https://ripl.github.io/progressor)  

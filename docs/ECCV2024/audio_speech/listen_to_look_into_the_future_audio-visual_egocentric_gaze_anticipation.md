@@ -13,8 +13,12 @@ tags:
   - "增强现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listen to Look into the Future: Audio-Visual Egocentric Gaze Anticipation
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/](https://papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.03907](https://arxiv.org/abs/2305.03907)  
 **代码**: [https://github.com/bolinlai/CSTS-EgoGazeAnticipation](https://github.com/bolinlai/CSTS-EgoGazeAnticipation)  

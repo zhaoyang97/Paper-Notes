@@ -13,8 +13,12 @@ tags:
   - "秩剪枝与扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/](https://papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tqnkbdYWWm](https://openreview.net/forum?id=tqnkbdYWWm)  
 **代码**: 待确认  

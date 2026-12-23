@@ -13,8 +13,12 @@ tags:
   - "lossless/lossy compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyPcc: Compressing Any Point Cloud with a Single Universal Model
 
+**网页版**: [https://papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/](https://papernotes.org/CVPR2026/others/anypcc_compressing_any_point_cloud_with_a_single_universal_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.20331](https://arxiv.org/abs/2510.20331)  
 **代码**: [anypcc.github.io](https://anypcc.github.io)  

@@ -12,8 +12,12 @@ tags:
   - "算法策展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Digital Gatekeepers: Google's Role in Curating Hashtags and Subreddits
 
+**网页版**: [https://papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/](https://papernotes.org/ACL2025/others/digital_gatekeepers_googles_role_in_curating_hashtags_and_subreddits/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.14370](https://arxiv.org/abs/2506.14370)  
 **代码**: 无  

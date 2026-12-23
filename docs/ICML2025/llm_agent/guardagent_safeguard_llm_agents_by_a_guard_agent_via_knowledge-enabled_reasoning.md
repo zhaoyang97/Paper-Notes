@@ -13,8 +13,12 @@ tags:
   - "安全策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/](https://papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/)  
 **会议**: ICML2025  
 **arXiv**: [2406.09187](https://arxiv.org/abs/2406.09187)  
 **代码**: [GuardAgent 项目页](https://guardagent.github.io/)  

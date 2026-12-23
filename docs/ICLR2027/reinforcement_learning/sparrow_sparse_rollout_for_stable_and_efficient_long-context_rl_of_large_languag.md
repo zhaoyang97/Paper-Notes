@@ -13,8 +13,12 @@ tags:
   - "在线蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/](https://papernotes.org/ICLR2027/reinforcement_learning/sparrow_sparse_rollout_for_stable_and_efficient_long-context_rl_of_large_languag/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.08446](https://arxiv.org/abs/2606.08446)  
 **代码**: [https://github.com/Infini-AI-Lab/Sparrow](https://github.com/Infini-AI-Lab/Sparrow)  

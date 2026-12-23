@@ -13,8 +13,12 @@ tags:
   - "在线重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proactive Scene Decomposition and Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/proactive_scene_decomposition_and_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.16272](https://arxiv.org/abs/2510.16272)  
 **代码**: 无  

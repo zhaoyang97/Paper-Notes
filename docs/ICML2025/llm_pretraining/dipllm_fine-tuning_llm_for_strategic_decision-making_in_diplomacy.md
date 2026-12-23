@@ -13,8 +13,12 @@ tags:
   - "Nash equilibrium"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DipLLM: Fine-Tuning LLM for Strategic Decision-Making in Diplomacy
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/](https://papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.09655](https://arxiv.org/abs/2506.09655)  
 **代码**: 无  

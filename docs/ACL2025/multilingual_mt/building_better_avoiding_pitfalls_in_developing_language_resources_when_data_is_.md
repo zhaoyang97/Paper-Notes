@@ -13,8 +13,12 @@ tags:
   - "NLP practices"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building Better: Avoiding Pitfalls in Developing Language Resources when Data is Scarce
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/](https://papernotes.org/ACL2025/multilingual_mt/building_better_avoiding_pitfalls_in_developing_language_resources_when_data_is_/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12691](https://arxiv.org/abs/2410.12691)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowWAM: Optical Flow as a Unified Action Representation for World Action Models
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/](https://papernotes.org/ICLR2027/robotics/flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.13017](https://arxiv.org/abs/2607.13017)  
 **OpenReview**: [https://openreview.net/forum?id=JH9BScjevX](https://openreview.net/forum?id=JH9BScjevX)  

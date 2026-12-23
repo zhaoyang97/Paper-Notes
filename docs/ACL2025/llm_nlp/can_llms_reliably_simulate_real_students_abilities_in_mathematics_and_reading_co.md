@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Reliably Simulate Real Students' Abilities in Mathematics and Reading Comprehension?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/](https://papernotes.org/ACL2025/llm_nlp/can_llms_reliably_simulate_real_students_abilities_in_mathematics_and_reading_co/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.08232](https://arxiv.org/abs/2507.08232)  
 **代码**: [GitHub](https://github.com/kvadityasrivatsa/IRT-for-LLMs-as-Students)  

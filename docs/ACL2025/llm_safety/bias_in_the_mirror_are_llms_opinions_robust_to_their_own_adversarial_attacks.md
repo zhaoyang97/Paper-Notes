@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias in the Mirror: Are LLMs' Opinions Robust to Their Own Adversarial Attacks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/](https://papernotes.org/ACL2025/llm_safety/bias_in_the_mirror_are_llms_opinions_robust_to_their_own_adversarial_attacks/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.13517](https://arxiv.org/abs/2410.13517)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "稳定性仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability-Driven Motion Generation for Object-Guided Human-Human Co-Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/](https://papernotes.org/CVPR2026/image_generation/stability-driven_motion_generation_for_object-guided_human-human_co-manipulation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.20336](https://arxiv.org/abs/2604.20336)  
 **代码**: https://github.com/boycehbz/StaCOM (有)  

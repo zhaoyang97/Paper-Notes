@@ -13,8 +13,12 @@ tags:
   - "错误传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Mathematical Reasoning in LLMs by Stepwise Correction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/](https://papernotes.org/ACL2025/llm_reasoning/enhancing_mathematical_reasoning_in_llms_by_stepwise_correction/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12934](https://arxiv.org/abs/2410.12934)  
 **代码**: [https://github.com/wzy6642/StepCo](https://github.com/wzy6642/StepCo)  

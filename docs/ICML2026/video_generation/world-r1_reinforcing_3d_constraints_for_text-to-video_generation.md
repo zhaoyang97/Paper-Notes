@@ -13,8 +13,12 @@ tags:
   - "相机控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World-R1: Reinforcing 3D Constraints for Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/](https://papernotes.org/ICML2026/video_generation/world-r1_reinforcing_3d_constraints_for_text-to-video_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.24764](https://arxiv.org/abs/2604.24764)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "无监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoDepth: Unsupervised Continual Depth Completion with Prototypes
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/](https://papernotes.org/CVPR2025/depth_stereo/protodepth_unsupervised_continual_depth_completion_with_prototypes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12745](https://arxiv.org/abs/2503.12745)  
 **代码**: [protodepth.github.io](https://protodepth.github.io/)  

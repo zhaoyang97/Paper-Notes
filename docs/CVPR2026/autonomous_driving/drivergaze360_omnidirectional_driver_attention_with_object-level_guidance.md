@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriverGaze360: OmniDirectional Driver Attention with Object-Level Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/](https://papernotes.org/CVPR2026/autonomous_driving/drivergaze360_omnidirectional_driver_attention_with_object-level_guidance/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.14266](https://arxiv.org/abs/2512.14266)  
 **代码**: [dfki-av/drivergaze360](https://github.com/dfki-av/drivergaze360)  

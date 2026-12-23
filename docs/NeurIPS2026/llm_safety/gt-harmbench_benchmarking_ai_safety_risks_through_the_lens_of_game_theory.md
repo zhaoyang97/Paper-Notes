@@ -13,8 +13,12 @@ tags:
   - "评测有效性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/](https://papernotes.org/NeurIPS2026/llm_safety/gt-harmbench_benchmarking_ai_safety_risks_through_the_lens_of_game_theory/)  
 **会议**: NeurIPS2026（任务队列标签，不代表已核验录用）  
 **arXiv**: [2602.12316](https://arxiv.org/abs/2602.12316)  
 **代码**: [https://github.com/causalNLP/gt-harmbench](https://github.com/causalNLP/gt-harmbench)  

@@ -13,8 +13,12 @@ tags:
   - "模型感知先验软化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Believing: Benchmarking and Mitigating the Interference of Language Priors on Visual Perception in MLLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/](https://papernotes.org/EMNLP2026/multimodal_vlm/seeing_is_believing_benchmarking_and_mitigating_the_interference_1512/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1512/)  
 **领域**: 多模态VLM  

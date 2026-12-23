@@ -13,8 +13,12 @@ tags:
   - "城市数字孪生"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Olbedo: An Albedo and Shading Aerial Dataset for Large-Scale Outdoor Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/](https://papernotes.org/CVPR2026/remote_sensing/olbedo_an_albedo_and_shading_aerial_dataset_for_large-scale_outdoor_environments/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22025](https://arxiv.org/abs/2602.22025)  
 **代码**: [Project](https://gdaosu.github.io/olbedo/)  

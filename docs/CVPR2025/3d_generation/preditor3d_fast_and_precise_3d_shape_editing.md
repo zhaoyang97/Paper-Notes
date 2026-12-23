@@ -13,8 +13,12 @@ tags:
   - "Mesh编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrEditor3D: Fast and Precise 3D Shape Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/](https://papernotes.org/CVPR2025/3d_generation/preditor3d_fast_and_precise_3d_shape_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06592](https://arxiv.org/abs/2412.06592)  
 **代码**: [项目页面](https://ziyaerkoc.com/preditor3d)  

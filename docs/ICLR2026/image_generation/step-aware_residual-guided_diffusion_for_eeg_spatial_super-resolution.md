@@ -13,8 +13,12 @@ tags:
   - "条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Step-Aware Residual-Guided Diffusion for EEG Spatial Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/](https://papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19166](https://arxiv.org/abs/2510.19166)  
 **代码**: [GitHub](https://github.com/DhrLhj/ICLR2026SRGDiff)  

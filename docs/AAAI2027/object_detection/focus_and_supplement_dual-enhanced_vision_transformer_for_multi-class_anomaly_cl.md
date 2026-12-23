@@ -13,8 +13,12 @@ tags:
   - "类数估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus and Supplement: Dual-Enhanced Vision Transformer for Multi-Class Anomaly Classification
 
+**网页版**: [https://papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/](https://papernotes.org/AAAI2027/object_detection/focus_and_supplement_dual-enhanced_vision_transformer_for_multi-class_anomaly_cl/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2609.33353](https://arxiv.org/abs/2609.33353)  
 **代码**: [https://github.com/HUST-SLOW/MACO](https://github.com/HUST-SLOW/MACO)  

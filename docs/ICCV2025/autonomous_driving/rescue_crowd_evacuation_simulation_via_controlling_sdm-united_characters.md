@@ -7,7 +7,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESCUE: Crowd Evacuation Simulation via Controlling SDM-United Characters
+
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/](https://papernotes.org/ICCV2025/autonomous_driving/rescue_crowd_evacuation_simulation_via_controlling_sdm-united_characters/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason Only When Needed: Efficient Generative Reward Modeling via Model-Internal Uncertainty
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/](https://papernotes.org/ACL2026/model_compression/reason_only_when_needed_efficient_generative_reward_modeling_via_model-internal_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.10072](https://arxiv.org/abs/2604.10072)  
 **代码**: 无  

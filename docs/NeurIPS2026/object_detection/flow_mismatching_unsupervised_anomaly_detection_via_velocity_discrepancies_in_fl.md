@@ -13,8 +13,12 @@ tags:
   - "无重构范式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Mismatching: Unsupervised Anomaly Detection via Velocity Discrepancies in Flow Matching Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/](https://papernotes.org/NeurIPS2026/object_detection/flow_mismatching_unsupervised_anomaly_detection_via_velocity_discrepancies_in_fl/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23070](https://arxiv.org/abs/2605.23070)  
 **OpenReview**: [https://openreview.net/forum?id=uo8TtP3G5g](https://openreview.net/forum?id=uo8TtP3G5g)  

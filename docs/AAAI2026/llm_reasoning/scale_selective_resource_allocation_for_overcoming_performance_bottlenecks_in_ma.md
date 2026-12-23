@@ -13,8 +13,12 @@ tags:
   - "子问题分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCALE: Selective Resource Allocation for Overcoming Performance Bottlenecks in Mathematical Test-time Scaling
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/](https://papernotes.org/AAAI2026/llm_reasoning/scale_selective_resource_allocation_for_overcoming_performance_bottlenecks_in_ma/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00466](https://arxiv.org/abs/2512.00466)  
 **代码**: [https://github.com/XiaoYang66/DualThinking](https://github.com/XiaoYang66/DualThinking)  

@@ -13,8 +13,12 @@ tags:
   - "单目视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Lanes and Points in Complex Scenarios for Monocular 3D Lane Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/](https://papernotes.org/CVPR2025/autonomous_driving/rethinking_lanes_and_points_in_complex_scenarios_for_monocular_3d_lane_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06237](https://arxiv.org/abs/2503.06237)  
 **代码**: 即将发布  

@@ -13,8 +13,12 @@ tags:
   - "调和对抗损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealthy in Semantics, Antagonistic in Space: Attacking Visible-Infrared Object Detectors via Object-Level Misalignment
 
+**网页版**: [https://papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/](https://papernotes.org/AAAI2027/segmentation/stealthy_in_semantics_antagonistic_in_space_attacking_visible-infrared_object_de/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2609.18133](https://arxiv.org/abs/2609.18133)  
 **领域**: 语义分割  

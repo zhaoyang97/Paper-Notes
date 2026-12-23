@@ -12,8 +12,12 @@ tags:
   - "length generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/](https://papernotes.org/ICML2025/reinforcement_learning/a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/)  
 **会议**: ICML 2025  
 **作者**: Muhammed Ustaomeroglu, Guannan Qu (CMU)  
 **arXiv**: [2506.06179](https://arxiv.org/abs/2506.06179)  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataProphet: Demystifying Supervision Data Generalization in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/](https://papernotes.org/ICLR2026/multimodal_vlm/demystifying_supervision_data_generalization_in_multimodal_lms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iYMZKz5BGz](https://openreview.net/forum?id=iYMZKz5BGz)  
 **代码**: [https://dataprophet26.github.io/](https://dataprophet26.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "两方计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/](https://papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09551](https://arxiv.org/abs/2606.09551)  
 **代码**: 待确认  

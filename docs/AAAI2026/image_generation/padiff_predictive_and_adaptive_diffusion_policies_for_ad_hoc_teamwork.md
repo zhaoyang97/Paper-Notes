@@ -13,8 +13,12 @@ tags:
   - "自适应特征调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PADiff: Predictive and Adaptive Diffusion Policies for Ad Hoc Teamwork
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/](https://papernotes.org/AAAI2026/image_generation/padiff_predictive_and_adaptive_diffusion_policies_for_ad_hoc_teamwork/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07260](https://arxiv.org/abs/2511.07260)  
 **代码**: 无  

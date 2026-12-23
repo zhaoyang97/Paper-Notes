@@ -13,8 +13,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resilience of Entropy Model in Distributed Neural Networks
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/](https://papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.00942](https://arxiv.org/abs/2403.00942)  
 **代码**: [EntropyR](https://github.com/Restuccia-Group/EntropyR)  

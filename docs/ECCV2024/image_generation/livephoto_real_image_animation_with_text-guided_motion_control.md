@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LivePhoto: Real Image Animation with Text-guided Motion Control
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/](https://papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.02928](https://arxiv.org/abs/2312.02928)  
 **领域**: 图像生成

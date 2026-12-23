@@ -13,8 +13,12 @@ tags:
   - "in-the-wild"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildCap: Facial Albedo Capture in the Wild via Hybrid Inverse Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/](https://papernotes.org/CVPR2026/human_understanding/wildcap_facial_albedo_capture_in_the_wild_via_hybrid_inverse_rendering/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.11237](https://arxiv.org/abs/2512.11237)  
 **代码**: [已开源](https://arxiv.org/abs/2512.11237)（论文中声明 code released）  

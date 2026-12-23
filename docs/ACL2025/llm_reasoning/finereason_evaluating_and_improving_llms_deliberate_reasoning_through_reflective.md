@@ -14,8 +14,12 @@ tags:
   - "中间步骤验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineReason: Evaluating and Improving LLMs' Deliberate Reasoning through Reflective Puzzle Solving
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/](https://papernotes.org/ACL2025/llm_reasoning/finereason_evaluating_and_improving_llms_deliberate_reasoning_through_reflective/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20238](https://arxiv.org/abs/2502.20238)  
 **代码**: [https://github.com/DAMO-NLP-SG/FineReason](https://github.com/DAMO-NLP-SG/FineReason)  

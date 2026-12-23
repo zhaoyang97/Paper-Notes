@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding a Diffusion Transformer with the Internal Dynamics of Itself
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/](https://papernotes.org/CVPR2026/image_generation/guiding_a_diffusion_transformer_with_the_internal_dynamics_of_itself/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.24176](https://arxiv.org/abs/2512.24176)  
 **代码**: [https://github.com/xy-chou/Internal-Guidance](https://github.com/xy-chou/Internal-Guidance) (项目页面)  

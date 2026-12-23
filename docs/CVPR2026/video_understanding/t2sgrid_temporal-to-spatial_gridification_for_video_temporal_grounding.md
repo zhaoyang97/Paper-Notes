@@ -13,8 +13,12 @@ tags:
   - "滑动窗口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/t2sgrid_temporal-to-spatial_gridification_for_video_temporal_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_T2SGrid_Temporal-to-Spatial_Gridification_for_Video_Temporal_Grounding_CVPR_2026_paper.html)  
 **代码**: 无  

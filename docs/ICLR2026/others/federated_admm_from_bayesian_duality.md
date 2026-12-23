@@ -12,8 +12,12 @@ tags:
   - "贝叶斯对偶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated ADMM from Bayesian Duality
 
+**网页版**: [https://papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/](https://papernotes.org/ICLR2026/others/federated_admm_from_bayesian_duality/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.13150](https://arxiv.org/abs/2506.13150)  
 **代码**: [有](https://github.com/xxx)  

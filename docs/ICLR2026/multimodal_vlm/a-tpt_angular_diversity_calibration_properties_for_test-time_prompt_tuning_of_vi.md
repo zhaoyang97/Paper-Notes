@@ -13,8 +13,12 @@ tags:
   - "超球面均匀分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A-TPT: Angular Diversity Calibration Properties for Test-Time Prompt Tuning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/](https://papernotes.org/ICLR2026/multimodal_vlm/a-tpt_angular_diversity_calibration_properties_for_test-time_prompt_tuning_of_vi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.26441](https://arxiv.org/abs/2510.26441)  
 **代码**: 即将开源  

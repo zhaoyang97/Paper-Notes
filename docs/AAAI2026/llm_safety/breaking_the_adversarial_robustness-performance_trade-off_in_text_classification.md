@@ -15,8 +15,12 @@ tags:
   - "测地线净化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Adversarial Robustness-Performance Trade-off in Text Classification via Manifold Purification
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/](https://papernotes.org/AAAI2026/llm_safety/breaking_the_adversarial_robustness-performance_trade-off_in_text_classification/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07888](https://arxiv.org/abs/2511.07888)  
 **代码**: 待确认  

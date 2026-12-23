@@ -12,8 +12,12 @@ tags:
   - "上下文感知分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graphically Speaking: Unmasking Abuse in Social Media with Conversation Insights
 
+**网页版**: [https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/](https://papernotes.org/ACL2025/others/graphically_speaking_unmasking_abuse_in_social_media_with_conversation_insights/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.01902](https://arxiv.org/abs/2504.01902)  
 **代码**: 已开源（论文中附链接）  

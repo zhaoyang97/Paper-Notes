@@ -13,8 +13,12 @@ tags:
   - "跳跃连接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/](https://papernotes.org/ICLR2027/medical_imaging/structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta/)  
 **会议**: ICLR 2027  
 **arXiv**: [2612.28922](https://arxiv.org/abs/2612.28922)  
 **OpenReview**: [https://openreview.net/forum?id=U1IsCTzxjN](https://openreview.net/forum?id=U1IsCTzxjN)  

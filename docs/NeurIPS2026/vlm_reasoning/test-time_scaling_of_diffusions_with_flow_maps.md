@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-time scaling of diffusions with flow maps
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/](https://papernotes.org/NeurIPS2026/vlm_reasoning/test-time_scaling_of_diffusions_with_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.22688](https://arxiv.org/abs/2511.22688)  
 **代码**: [https://flow-map-trajectory-tilting.github.io/](https://flow-map-trajectory-tilting.github.io/)  

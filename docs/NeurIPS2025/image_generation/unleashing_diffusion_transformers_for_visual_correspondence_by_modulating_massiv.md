@@ -13,8 +13,12 @@ tags:
   - "特征提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Diffusion Transformers for Visual Correspondence by Modulating Massive Activations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/](https://papernotes.org/NeurIPS2025/image_generation/unleashing_diffusion_transformers_for_visual_correspondence_by_modulating_massiv/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18584](https://arxiv.org/abs/2505.18584)  
 **代码**: [GitHub](https://github.com/ganchaofan0000/DiTF)  

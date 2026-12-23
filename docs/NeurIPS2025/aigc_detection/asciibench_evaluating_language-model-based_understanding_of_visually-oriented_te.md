@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/](https://papernotes.org/NeurIPS2025/aigc_detection/asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.04125](https://arxiv.org/abs/2512.04125)  
 **代码**: [https://github.com/ASCIIBench/ASCIIBench](https://github.com/ASCIIBench/ASCIIBench)  

@@ -13,8 +13,12 @@ tags:
   - "数据异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Convergence Analysis for Semi-Decentralized Learning: Sampled-to-Sampled vs. Sampled-to-All Communication
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/](https://papernotes.org/AAAI2026/optimization/a_unified_convergence_analysis_for_semi-decentralized_learni/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11560](https://arxiv.org/abs/2511.11560)  
 **代码**: [https://github.com/arodio/SemiDec](https://github.com/arodio/SemiDec)  

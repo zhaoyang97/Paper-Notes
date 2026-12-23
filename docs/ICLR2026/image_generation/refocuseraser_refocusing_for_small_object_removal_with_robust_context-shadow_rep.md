@@ -13,8 +13,12 @@ tags:
   - "阴影修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFocusEraser: Refocusing for Small Object Removal with Robust Context-Shadow Repair
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/](https://papernotes.org/ICLR2026/image_generation/refocuseraser_refocusing_for_small_object_removal_with_robust_context-shadow_rep/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OkNxZGenYr](https://openreview.net/forum?id=OkNxZGenYr)  
 **代码**: https://github.com/ProAirVerse/ReFocusEraser.git  

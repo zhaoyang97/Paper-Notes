@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Disentanglement and Cross-Modal Alignment for Enhanced Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/](https://papernotes.org/ICCV2025/multimodal_vlm/causal_disentanglement_and_cross-modal_alignment_for_enhanced_few-shot_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03102](https://arxiv.org/abs/2508.03102)  
 **代码**: [github.com/tianjiao-j/CCA](https://github.com/tianjiao-j/CCA)  

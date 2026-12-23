@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlugTrack: Multi-Perceptive Motion Analysis for Adaptive Fusion in Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/](https://papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13105](https://arxiv.org/abs/2511.13105)  
 **代码**: [https://github.com/VisualScienceLab-KHU/PlugTrack](https://github.com/VisualScienceLab-KHU/PlugTrack)  

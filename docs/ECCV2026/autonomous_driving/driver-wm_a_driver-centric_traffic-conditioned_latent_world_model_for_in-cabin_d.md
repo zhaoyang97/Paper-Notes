@@ -13,8 +13,12 @@ tags:
   - "因果 rollout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Driver-WM: A Driver-Centric Traffic-Conditioned Latent World Model for In-Cabin Dynamics Rollout
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/](https://papernotes.org/ECCV2026/autonomous_driving/driver-wm_a_driver-centric_traffic-conditioned_latent_world_model_for_in-cabin_d/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.05092](https://arxiv.org/abs/2605.05092)  
 **代码**: 有项目页（原文 Project page: Driver-WM，未给出完整 URL）  

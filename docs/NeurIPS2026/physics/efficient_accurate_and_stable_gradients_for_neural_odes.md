@@ -13,8 +13,12 @@ tags:
   - "数值稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient, Accurate and Stable Gradients for Neural ODEs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/](https://papernotes.org/NeurIPS2026/physics/efficient_accurate_and_stable_gradients_for_neural_odes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2410.11648](https://arxiv.org/abs/2410.11648)  
 **代码**: [https://github.com/sammccallum/reversible-solvers](https://github.com/sammccallum/reversible-solvers)  

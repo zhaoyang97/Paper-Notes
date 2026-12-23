@@ -13,8 +13,12 @@ tags:
   - "元科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NSF-SciFy: Mining the NSF Awards Database for Scientific Claims
 
+**网页版**: [https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/](https://papernotes.org/ACL2026/others/nsf-scify_mining_the_nsf_awards_database_for_scientific_claims/)  
 **会议**: ACL2026  
 **arXiv**: [2503.08600](https://arxiv.org/abs/2503.08600)  
 **代码**: https://github.com/darpa-scify/NSFSciFy  

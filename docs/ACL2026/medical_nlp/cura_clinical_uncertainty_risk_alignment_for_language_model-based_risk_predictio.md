@@ -13,8 +13,12 @@ tags:
   - "临床语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURA: Clinical Uncertainty Risk Alignment for Language Model-Based Risk Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/](https://papernotes.org/ACL2026/medical_nlp/cura_clinical_uncertainty_risk_alignment_for_language_model-based_risk_predictio/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14651](https://arxiv.org/abs/2604.14651)  
 **代码**: [GitHub](https://github.com/sizhe04/CURA)  

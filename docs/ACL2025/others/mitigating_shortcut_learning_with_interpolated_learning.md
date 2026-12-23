@@ -11,7 +11,12 @@ tags:
   - "ERM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Shortcut Learning with InterpoLated Learning
+
+**网页版**: [https://papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/](https://papernotes.org/ACL2025/others/mitigating_shortcut_learning_with_interpolated_learning/)  
 
 | 会议/期刊 | 年份 | 论文链接 | 代码 |
 |----------|------|---------|------|

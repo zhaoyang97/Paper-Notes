@@ -14,8 +14,12 @@ tags:
   - "黑盒防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NullSwap: Proactive Identity Cloaking Against Deepfake Face Swapping
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/](https://papernotes.org/ICCV2025/image_generation/nullswap_proactive_identity_cloaking_against_deepfake_face_swapping/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.18678](https://arxiv.org/abs/2503.18678)  
 **代码**: 未开源  

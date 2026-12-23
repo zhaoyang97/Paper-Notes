@@ -14,8 +14,12 @@ tags:
   - "程序正确性判定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dockerless: Environment-Free Program Verifier for Coding Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/](https://papernotes.org/EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.640/)  
 **领域**: LLM Agent  

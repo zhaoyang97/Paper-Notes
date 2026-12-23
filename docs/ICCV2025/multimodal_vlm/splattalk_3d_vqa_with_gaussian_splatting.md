@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatTalk: 3D VQA with Gaussian Splatting
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/](https://papernotes.org/ICCV2025/multimodal_vlm/splattalk_3d_vqa_with_gaussian_splatting/)  
 
 ## 元信息
 - **会议**: ICCV 2025

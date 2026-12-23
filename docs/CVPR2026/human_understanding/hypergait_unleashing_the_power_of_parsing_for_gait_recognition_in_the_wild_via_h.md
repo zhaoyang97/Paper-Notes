@@ -13,8 +13,12 @@ tags:
   - "单模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGait: Unleashing the Power of Parsing for Gait Recognition in the Wild via Hypergraph
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/](https://papernotes.org/CVPR2026/human_understanding/hypergait_unleashing_the_power_of_parsing_for_gait_recognition_in_the_wild_via_h/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_HyperGait_Unleashing_the_Power_of_Parsing_for_Gait_Recognition_in_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

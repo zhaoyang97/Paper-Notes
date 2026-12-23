@@ -12,8 +12,12 @@ tags:
   - "信念收缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Belief Contraction in Dynamic Epistemic Logic
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31861](https://arxiv.org/abs/2606.31861)  
 **代码**: 无  

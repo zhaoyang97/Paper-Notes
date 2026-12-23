@@ -13,8 +13,12 @@ tags:
   - "抽取攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/](https://papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18052](https://arxiv.org/abs/2610.18052)  
 **OpenReview**: [https://openreview.net/forum?id=ByTiyPcxn0](https://openreview.net/forum?id=ByTiyPcxn0)  

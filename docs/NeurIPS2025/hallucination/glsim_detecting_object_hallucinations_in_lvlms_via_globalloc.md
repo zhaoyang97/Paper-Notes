@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/](https://papernotes.org/NeurIPS2025/hallucination/glsim_detecting_object_hallucinations_in_lvlms_via_globalloc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.19972](https://arxiv.org/abs/2508.19972)  
 **代码**: [https://github.com/deeplearning-wisc/glsim](https://github.com/deeplearning-wisc/glsim)  

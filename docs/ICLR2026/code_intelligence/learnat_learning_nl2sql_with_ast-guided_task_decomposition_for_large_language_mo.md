@@ -13,8 +13,12 @@ tags:
   - "偏好优化(DPO)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LearNAT: Learning NL2SQL with AST-guided Task Decomposition for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/](https://papernotes.org/ICLR2026/code_intelligence/learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q6kXd8Gpfj](https://openreview.net/forum?id=q6kXd8Gpfj)  
 **代码**: [https://github.com/MrBlankness/LearNAT](https://github.com/MrBlankness/LearNAT)  

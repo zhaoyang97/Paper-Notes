@@ -13,8 +13,12 @@ tags:
   - "抑郁检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Voices, Faces, and Feelings: Multi-modal Emotion-Cognition Captioning for Mental Health Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/](https://papernotes.org/AAAI2026/medical_nlp/voices_faces_and_feelings_multi-modal_emotion-cognition_captioning_for_mental_he/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01816](https://arxiv.org/abs/2603.01816)  
 **代码**: [github](https://github.com/zhouzyhfut/ECMC)  

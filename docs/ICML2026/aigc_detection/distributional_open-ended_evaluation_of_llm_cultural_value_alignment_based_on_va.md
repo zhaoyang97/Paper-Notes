@@ -13,8 +13,12 @@ tags:
   - "不平衡最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Open-Ended Evaluation of LLM Cultural Value Alignment Based on Value Codebook
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/](https://papernotes.org/ICML2026/aigc_detection/distributional_open-ended_evaluation_of_llm_cultural_value_alignment_based_on_va/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.06210](https://arxiv.org/abs/2604.06210)  
 **代码**: 无  

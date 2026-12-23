@@ -13,8 +13,12 @@ tags:
   - "LLM智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Reasoning Trap: How Enhancing LLM Reasoning Amplifies Tool Hallucination
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/](https://papernotes.org/ACL2026/hallucination/the_reasoning_trap_how_enhancing_llm_reasoning_amplifies_tool_hallucination/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.22977](https://arxiv.org/abs/2510.22977)  
 **代码**: [GitHub](https://github.com/albert-y1n/Reasoning_Trap)  

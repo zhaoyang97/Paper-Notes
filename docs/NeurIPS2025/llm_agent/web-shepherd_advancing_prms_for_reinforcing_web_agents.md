@@ -13,8 +13,12 @@ tags:
   - "网页导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-Shepherd: Advancing PRMs for Reinforcing Web Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/](https://papernotes.org/NeurIPS2025/llm_agent/web-shepherd_advancing_prms_for_reinforcing_web_agents/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.15277](https://arxiv.org/abs/2505.15277)  
 **代码**: 有  

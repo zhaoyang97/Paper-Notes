@@ -13,8 +13,12 @@ tags:
   - "高斯泼溅仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeForm: Reduced-Order Deformable Simulation from Particle-Based Skinning Eigenmodes
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/](https://papernotes.org/CVPR2026/physics/freeform_reduced-order_deformable_simulation_from_particle-based_skinning_eigenm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.29318](https://arxiv.org/abs/2605.29318)  
 **代码**: 无（论文未提供）  

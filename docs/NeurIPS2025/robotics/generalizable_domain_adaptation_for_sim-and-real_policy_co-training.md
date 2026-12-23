@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Domain Adaptation for Sim-and-Real Policy Co-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/](https://papernotes.org/NeurIPS2025/robotics/generalizable_domain_adaptation_for_sim-and-real_policy_co-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18631](https://arxiv.org/abs/2509.18631)  
 **代码**: [项目页](https://ot-sim2real.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "SVG生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layered Image Vectorization via Semantic Simplification
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/](https://papernotes.org/CVPR2025/model_compression/layered_image_vectorization_via_semantic_simplification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.05404](https://arxiv.org/abs/2406.05404)  
 **代码**: 无（基于 PyTorch + DiffVG 实现）  

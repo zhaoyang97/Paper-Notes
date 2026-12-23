@@ -13,8 +13,12 @@ tags:
   - "摊销条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Diffusion-based Generation for Multi-channel Biological Data
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/](https://papernotes.org/ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=t7wIerUT2E](https://openreview.net/forum?id=t7wIerUT2E)  
 **代码**: https://github.com/tansey-lab/MCD  

@@ -12,8 +12,12 @@ tags:
   - "分子性质预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Post Training Enhancement of Regression Models with Calibrated Rankings
 
+**网页版**: [https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/](https://papernotes.org/ICLR2026/others/bayesian_post_training_enhancement_of_regression_models_with_calibrated_rankings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b2tBRLic4V](https://openreview.net/forum?id=b2tBRLic4V)  
 **代码**: [https://github.com/ktirta/regref](https://github.com/ktirta/regref)  

@@ -15,8 +15,12 @@ tags:
   - "score vector"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Variational Manifold Embedding Framework for Nonlinear Dimensionality Reduction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/](https://papernotes.org/NeurIPS2025/physics/a_variational_manifold_embedding_framework_for_nonlinear_dimensionality_reductio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22128](https://arxiv.org/abs/2511.22128)  
 **代码**: [GitHub](https://github.com/john-vastola/varembed-neurreps25)  

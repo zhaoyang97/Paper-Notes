@@ -14,8 +14,12 @@ tags:
   - "Gradient-based Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GradPCA: Leveraging NTK Alignment for Reliable Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/](https://papernotes.org/ICLR2026/llm_safety/gradpca_leveraging_ntk_alignment_for_reliable_out-of-distribution_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7rvMexIZA1](https://openreview.net/forum?id=7rvMexIZA1)  
 **代码**: 已开源（论文 GitHub 仓库，JAX 实现）  

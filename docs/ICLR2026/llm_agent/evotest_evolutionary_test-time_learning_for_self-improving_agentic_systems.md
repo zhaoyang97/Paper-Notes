@@ -14,8 +14,12 @@ tags:
   - "UCB selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/](https://papernotes.org/ICLR2026/llm_agent/evotest_evolutionary_test-time_learning_for_self-improving_agentic_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JFnnajbkvP](https://openreview.net/forum?id=JFnnajbkvP)  
 **代码**: [https://github.com/yf-he/EvoTest](https://github.com/yf-he/EvoTest)  

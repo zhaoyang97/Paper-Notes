@@ -13,8 +13,12 @@ tags:
   - "离线A/B验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/](https://papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.30932](https://arxiv.org/abs/2610.30932)  
 **OpenReview**: [https://openreview.net/forum?id=E3oxNn1S47](https://openreview.net/forum?id=E3oxNn1S47)  

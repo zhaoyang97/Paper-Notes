@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # My Fault: Self-Diagnosis as Credit Assignment in Self-Evolving Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/](https://papernotes.org/ICLR2027/llm_agent/my_fault_self-diagnosis_as_credit_assignment_in_self-evolving_agentic_reinforcem/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01161](https://arxiv.org/abs/2610.01161)  
 **OpenReview**: [https://openreview.net/forum?id=UtOpoFqHdi](https://openreview.net/forum?id=UtOpoFqHdi)  

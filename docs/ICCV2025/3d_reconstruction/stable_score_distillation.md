@@ -15,8 +15,12 @@ tags:
   - "3DGS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Score Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/](https://papernotes.org/ICCV2025/3d_reconstruction/stable_score_distillation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09168](https://arxiv.org/abs/2507.09168)  
 **代码**: [https://github.com/Alex-Zhu1/SSD](https://github.com/Alex-Zhu1/SSD)  

@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auto-PRE: An Automatic and Cost-Efficient Peer-Review Framework for Language Generation Evaluation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/](https://papernotes.org/AAAI2026/llm_evaluation/auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.12265](https://arxiv.org/abs/2410.12265)  
 **代码**: [cjj826/Auto-PRE](https://github.com/cjj826/Auto-PRE)  

@@ -13,8 +13,12 @@ tags:
   - "多级评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Skill Gap in Clinical CBCT Interpretation with CBCTRepD
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/](https://papernotes.org/CVPR2025/medical_imaging/bridging_the_skill_gap_in_clinical_cbct_interpretation_with_cbctrepd/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10933](https://arxiv.org/abs/2603.10933)  
 **代码**: 无  

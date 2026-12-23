@@ -13,8 +13,12 @@ tags:
   - "图生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LabInstruct: Benchmarking Situated Instructional Video Generation for Lab Procedures
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/](https://papernotes.org/ICLR2027/video_generation/labinstruct_benchmarking_situated_instructional_video_generation_for_lab_procedu/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14020](https://arxiv.org/abs/2610.14020)  
 **OpenReview**: [https://openreview.net/forum?id=mMigl82L9y](https://openreview.net/forum?id=mMigl82L9y)  

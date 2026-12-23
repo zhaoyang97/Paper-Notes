@@ -12,8 +12,12 @@ tags:
   - "结构化d-DNNF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variance Computation for Weighted Model Counting with Knowledge Compilation Approach
 
+**网页版**: [https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/](https://papernotes.org/AAAI2026/others/variance_computation_for_weighted_model_counting_with_knowledge_compilation_appr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.03523](https://arxiv.org/abs/2601.03523)  
 **代码**: [https://github.com/nttcslab/variance-wmc](https://github.com/nttcslab/variance-wmc)  

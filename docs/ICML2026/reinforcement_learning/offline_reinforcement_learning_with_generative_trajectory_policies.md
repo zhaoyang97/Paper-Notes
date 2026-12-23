@@ -13,8 +13,12 @@ tags:
   - "优势加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Reinforcement Learning with Generative Trajectory Policies
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/](https://papernotes.org/ICML2026/reinforcement_learning/offline_reinforcement_learning_with_generative_trajectory_policies/)  
 **会议**: ICML2026  
 **arXiv**: [2510.11499](https://arxiv.org/abs/2510.11499)  
 **代码**: https://github.com/wmd3i/gtp  

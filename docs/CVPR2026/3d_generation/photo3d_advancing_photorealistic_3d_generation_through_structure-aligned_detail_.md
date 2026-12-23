@@ -13,8 +13,12 @@ tags:
   - "结构对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photo3D: Advancing Photorealistic 3D Generation through Structure-Aligned Detail Enhancement
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/](https://papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Photo3D_Advancing_Photorealistic_3D_Generation_through_Structure-Aligned_Detail_Enhancement_CVPR_2026_paper.html)  
 **代码**: [项目页](https://liangsanzhu.github.io/photo3d-page/)  

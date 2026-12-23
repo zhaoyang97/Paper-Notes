@@ -13,8 +13,12 @@ tags:
   - "结构化演进拓扑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/](https://papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.28158](https://arxiv.org/abs/2604.28158)  
 **代码**: [https://github.com/Intern-Atlas/Intern-Atlas](https://github.com/Intern-Atlas/Intern-Atlas)  

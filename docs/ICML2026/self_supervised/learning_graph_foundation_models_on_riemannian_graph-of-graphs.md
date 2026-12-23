@@ -13,8 +13,12 @@ tags:
   - "域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Graph Foundation Models on Riemannian Graph-of-Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/](https://papernotes.org/ICML2026/self_supervised/learning_graph_foundation_models_on_riemannian_graph-of-graphs/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09993](https://arxiv.org/abs/2605.09993)  
 **代码**: <https://github.com/USTC-DataDarknessLab/R-GFM>  

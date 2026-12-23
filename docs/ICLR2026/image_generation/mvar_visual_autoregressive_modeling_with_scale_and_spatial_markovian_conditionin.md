@@ -13,8 +13,12 @@ tags:
   - "内存效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVAR: Visual Autoregressive Modeling with Scale and Spatial Markovian Conditioning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/](https://papernotes.org/ICLR2026/image_generation/mvar_visual_autoregressive_modeling_with_scale_and_spatial_markovian_conditionin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.12742](https://arxiv.org/abs/2505.12742)  
 **代码**: [Project Page](https://nuanbaobao.github.io/MVAR)  

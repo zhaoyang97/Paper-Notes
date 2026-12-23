@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVinci: Enhancing Architecture and Data for Omni-Modal Understanding LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/](https://papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DZeic3NpHy](https://openreview.net/forum?id=DZeic3NpHy)  
 **代码**: 有（NVIDIA 开源，含模型权重与项目主页）  

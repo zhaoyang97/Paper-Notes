@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACE: Noise Contrastive Estimation Stabilizes Self-Play Fine-Tuning for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/](https://papernotes.org/NeurIPS2025/llm_nlp/space_noise_contrastive_estimation_stabilizes_self-play_fine-tuning_for_large_la/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.07175](https://arxiv.org/abs/2512.07175)  
 **代码**: 未公开  

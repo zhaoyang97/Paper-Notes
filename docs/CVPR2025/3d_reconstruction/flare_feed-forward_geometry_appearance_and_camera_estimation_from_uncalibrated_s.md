@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Feed-forward Geometry, Appearance and Camera Estimation from Uncalibrated Sparse Views
+
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/](https://papernotes.org/CVPR2025/3d_reconstruction/flare_feed-forward_geometry_appearance_and_camera_estimation_from_uncalibrated_s/)  
 
 ## 一句话总结
 

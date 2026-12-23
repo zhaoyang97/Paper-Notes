@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phoenix: A Motion-based Self-Reflection Framework for Fine-grained Robotic Action Correction
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/](https://papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.14588](https://arxiv.org/abs/2504.14588)  
 **代码**: [https://github.com/GeWu-Lab/Motion-based-Self-Reflection-Framework](https://github.com/GeWu-Lab/Motion-based-Self-Reflection-Framework)  

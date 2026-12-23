@@ -13,8 +13,12 @@ tags:
   - "VAE 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeAdapt: Unleashing Diffusion Priors for Ultra-High-Definition Image Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/](https://papernotes.org/ICLR2026/image_restoration/freeadapt_unleashing_diffusion_priors_for_ultra-high-definition_image_restoratio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OKUGAxu6Ww](https://openreview.net/forum?id=OKUGAxu6Ww)  
 **代码**: 待确认  

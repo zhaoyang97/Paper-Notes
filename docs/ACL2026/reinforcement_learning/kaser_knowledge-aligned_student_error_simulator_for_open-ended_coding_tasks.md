@@ -13,8 +13,12 @@ tags:
   - "知识追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KASER: Knowledge-Aligned Student Error Simulator for Open-Ended Coding Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/](https://papernotes.org/ACL2026/reinforcement_learning/kaser_knowledge-aligned_student_error_simulator_for_open-ended_coding_tasks/)  
 **会议**: ACL2026  
 **arXiv**: [2601.06633](https://arxiv.org/abs/2601.06633)  
 **代码**: https://github.com/umass-ml4ed/code_personalization  

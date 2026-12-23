@@ -13,8 +13,12 @@ tags:
   - "Locality"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massive Editing for Large Language Models Based on Dynamic Weight Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/](https://papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GJfWu4BjoI](https://openreview.net/forum?id=GJfWu4BjoI)  
 **代码**: [https://github.com/RodeWayne/MeG-for-Knowledge-Editing](https://github.com/RodeWayne/MeG-for-Knowledge-Editing)  

@@ -14,8 +14,12 @@ tags:
   - "激活导向"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Syntactic Knowledge in Instruction-Tuned LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/](https://papernotes.org/EMNLP2026/llm_reasoning/a_unified_mechanistic_analysis_of_knowledge-_and_safety-based_refusals/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1111/)  
 **领域**: LLM推理  

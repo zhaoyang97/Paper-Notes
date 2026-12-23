@@ -14,8 +14,12 @@ tags:
   - "镶嵌 (mosaic)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSA: Mosaic Shared Adaptation of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/](https://papernotes.org/ICLR2026/model_compression/mosa_mosaic_shared_adaptation_of_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jg8JIKBAlb](https://openreview.net/forum?id=jg8JIKBAlb)  
 **代码**: [https://github.com/XiequnWang/MoSA-ICLR26](https://github.com/XiequnWang/MoSA-ICLR26)  

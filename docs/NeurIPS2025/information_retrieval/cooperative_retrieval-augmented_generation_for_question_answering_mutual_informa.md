@@ -13,8 +13,12 @@ tags:
   - "合作机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperative Retrieval-Augmented Generation for Question Answering: Mutual Information Exchange and Ranking by Contrasting Layers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/](https://papernotes.org/NeurIPS2025/information_retrieval/cooperative_retrieval-augmented_generation_for_question_answering_mutual_informa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.10422](https://arxiv.org/abs/2512.10422)  
 **代码**: [GitHub](https://github.com/meaningful96/CoopRAG)  

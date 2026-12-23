@@ -13,8 +13,12 @@ tags:
   - "多步训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Long-Range Interactions in Graph Neural Simulators via Hamiltonian Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/](https://papernotes.org/ICLR2026/graph_learning/improving_long-range_interactions_in_graph_neural_simulators_via_hamiltonian_dyn/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.08185](https://arxiv.org/abs/2511.08185)  
 **代码**: [thobotics/neural_pde_matching](https://thobotics.github.io/neural_pde_matching)  

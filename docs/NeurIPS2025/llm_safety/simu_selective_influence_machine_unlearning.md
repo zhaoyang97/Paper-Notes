@@ -12,8 +12,12 @@ tags:
   - "影响函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMU: Selective Influence Machine Unlearning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07822](https://arxiv.org/abs/2510.07822)  
 **代码**: 未公开  

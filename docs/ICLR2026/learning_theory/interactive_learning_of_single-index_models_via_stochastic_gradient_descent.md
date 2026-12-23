@@ -17,8 +17,12 @@ tags:
   - "后悔界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Learning of Single-Index Models via Stochastic Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/](https://papernotes.org/ICLR2026/learning_theory/interactive_learning_of_single-index_models_via_stochastic_gradient_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lZY0uluCzl](https://openreview.net/forum?id=lZY0uluCzl)  
 **代码**: 未公开  

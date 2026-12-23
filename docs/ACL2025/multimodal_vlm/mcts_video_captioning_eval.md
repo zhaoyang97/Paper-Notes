@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Multimodal Large Language Models on Video Captioning via Monte Carlo Tree Search
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/](https://papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.11155](https://arxiv.org/abs/2506.11155)  
 **代码**: [https://github.com/tjunlp-lab/MCTS-VCB](https://github.com/tjunlp-lab/MCTS-VCB)  

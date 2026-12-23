@@ -13,8 +13,12 @@ tags:
   - "模型诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAN: Structured Capability Assessment and Navigation for LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/](https://papernotes.org/ACL2026/llm_evaluation/scan_structured_capability_assessment_and_navigation_for_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2505.06698](https://arxiv.org/abs/2505.06698)  
 **代码**: https://github.com/liudan193/SCAN  

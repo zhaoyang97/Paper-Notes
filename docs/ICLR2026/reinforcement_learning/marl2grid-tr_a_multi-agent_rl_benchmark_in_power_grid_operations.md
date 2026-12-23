@@ -14,8 +14,12 @@ tags:
   - "Grid2Op"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARL2Grid-TR: A Multi-Agent RL Benchmark in Power Grid Operations
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/](https://papernotes.org/ICLR2026/reinforcement_learning/marl2grid-tr_a_multi-agent_rl_benchmark_in_power_grid_operations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mpAMH1OyMO](https://openreview.net/forum?id=mpAMH1OyMO)  
 **代码**: 已开源（随论文发布于 OpenReview）  

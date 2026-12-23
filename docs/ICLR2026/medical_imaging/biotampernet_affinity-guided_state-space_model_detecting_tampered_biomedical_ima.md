@@ -13,8 +13,12 @@ tags:
   - "孪生网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioTamperNet: Affinity-Guided State-Space Model Detecting Tampered Biomedical Images
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/](https://papernotes.org/ICLR2026/medical_imaging/biotampernet_affinity-guided_state-space_model_detecting_tampered_biomedical_ima/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TB0Pdvxpm8](https://openreview.net/forum?id=TB0Pdvxpm8)  
 **代码**: https://github.com/SoumyaroopNandi/BioTamperNet  

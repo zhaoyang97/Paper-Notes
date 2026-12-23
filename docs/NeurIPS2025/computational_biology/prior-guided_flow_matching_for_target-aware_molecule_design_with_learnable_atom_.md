@@ -13,8 +13,12 @@ tags:
   - "3D分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Guided Flow Matching for Target-Aware Molecule Design with Learnable Atom Number
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/](https://papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01486](https://arxiv.org/abs/2509.01486)  
 **代码**: [GitHub](https://github.com/CMACH508/PAFlow)  

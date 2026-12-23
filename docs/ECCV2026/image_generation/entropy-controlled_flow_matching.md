@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-Controlled Flow Matching
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/](https://papernotes.org/ECCV2026/image_generation/entropy-controlled_flow_matching/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.22265](https://arxiv.org/abs/2602.22265)  
 **领域**: 生成模型 / 最优传输理论  

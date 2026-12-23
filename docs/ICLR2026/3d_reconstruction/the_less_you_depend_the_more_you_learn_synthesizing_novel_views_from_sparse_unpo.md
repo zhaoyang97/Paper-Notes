@@ -13,8 +13,12 @@ tags:
   - "Plücker射线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Less You Depend, the More You Learn: Synthesizing Novel Views from Sparse, Unposed Images with Minimal 3D Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/](https://papernotes.org/ICLR2026/3d_reconstruction/the_less_you_depend_the_more_you_learn_synthesizing_novel_views_from_sparse_unpo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QXc2NBJFHr](https://openreview.net/forum?id=QXc2NBJFHr)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "对话式澄清"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARITY: A Framework and Benchmark for Conversational Language Ambiguity and Unanswerability in Interactive NL2SQL Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/](https://papernotes.org/ACL2026/llm_evaluation/clarity_a_framework_and_benchmark_for_conversational_language_ambiguity_and_unan/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.22313](https://arxiv.org/abs/2604.22313)  
 **代码**: 暂无（Oracle 内部框架）  

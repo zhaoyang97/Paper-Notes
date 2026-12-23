@@ -14,8 +14,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grouping Nodes with Known Value Differences: A Lossless UCT-based Abstraction Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/](https://papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zk0zZMSAYc](https://openreview.net/forum?id=Zk0zZMSAYc)  
 **代码**: 已开源（论文中 Schmöcker, 2025，C++ 实现）  

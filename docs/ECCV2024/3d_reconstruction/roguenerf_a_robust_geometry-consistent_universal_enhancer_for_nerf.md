@@ -13,8 +13,12 @@ tags:
   - "通用增强器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoGUENeRF: A Robust Geometry-Consistent Universal Enhancer for NeRF
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/](https://papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11909](https://arxiv.org/abs/2403.11909)  
 **代码**: [https://sib1.github.io/projects/roguenerf/](https://sib1.github.io/projects/roguenerf/)  

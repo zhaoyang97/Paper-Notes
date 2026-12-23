@@ -13,8 +13,12 @@ tags:
   - "检测器审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAID: A Benchmark for Bias Assessment of AI Detectors
 
+**网页版**: [https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/](https://papernotes.org/AAAI2026/aigc_detection/baid_a_benchmark_for_bias_assessment_of_ai_detectors/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11505](https://arxiv.org/abs/2512.11505)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "行星科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mars-Bench: A Benchmark for Evaluating Foundation Models for Mars Science Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/](https://papernotes.org/NeurIPS2025/segmentation/mars-bench_a_benchmark_for_evaluating_foundation_models_for_mars_science_tasks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24010](https://arxiv.org/abs/2510.24010)  
 **代码**: [有 (GitHub)](https://github.com/kerner-lab/Mars-Bench)  

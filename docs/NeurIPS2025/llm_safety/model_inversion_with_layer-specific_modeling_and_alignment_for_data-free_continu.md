@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Inversion with Layer-Specific Modeling and Alignment for Data-Free Continual Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/](https://papernotes.org/NeurIPS2025/llm_safety/model_inversion_with_layer-specific_modeling_and_alignment_for_data-free_continu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26311](https://arxiv.org/abs/2510.26311)  
 **代码**: 无  

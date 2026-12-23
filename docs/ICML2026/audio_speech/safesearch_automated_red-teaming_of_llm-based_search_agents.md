@@ -13,8 +13,12 @@ tags:
   - "错误信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeSearch: Automated Red-Teaming of LLM-Based Search Agents
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/](https://papernotes.org/ICML2026/audio_speech/safesearch_automated_red-teaming_of_llm-based_search_agents/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.23694](https://arxiv.org/abs/2509.23694)  
 **代码**: https://github.com/jianshuod/SafeSearch  

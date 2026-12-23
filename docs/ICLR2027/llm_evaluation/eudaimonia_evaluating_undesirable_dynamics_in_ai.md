@@ -13,8 +13,12 @@ tags:
   - "多轮对话安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EUDAIMONIA: Evaluating Undesirable Dynamics in AI
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/](https://papernotes.org/ICLR2027/llm_evaluation/eudaimonia_evaluating_undesirable_dynamics_in_ai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.30654](https://arxiv.org/abs/2605.30654)  
 **OpenReview**: [https://openreview.net/forum?id=FjFgIPVp2X](https://openreview.net/forum?id=FjFgIPVp2X)  

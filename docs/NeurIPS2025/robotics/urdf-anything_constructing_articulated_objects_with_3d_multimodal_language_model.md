@@ -13,8 +13,12 @@ tags:
   - "机器人仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URDF-Anything: Constructing Articulated Objects with 3D Multimodal Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/](https://papernotes.org/NeurIPS2025/robotics/urdf-anything_constructing_articulated_objects_with_3d_multimodal_language_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00940](https://arxiv.org/abs/2511.00940)  
 **代码**: [项目主页](https://lzvsdy.github.io/URDF-Anything/)  

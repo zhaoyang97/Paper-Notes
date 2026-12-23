@@ -13,8 +13,12 @@ tags:
   - "各向同性重采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Can Sometimes be Bad: A Unified Attack against 3D Point Cloud Classifier by a Flexible Isotropic Resampling
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/](https://papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Good_Can_Sometimes_be_Bad_A_Unified_Attack_against_3D_CVPR_2026_paper.html)  
 **代码**: 无  

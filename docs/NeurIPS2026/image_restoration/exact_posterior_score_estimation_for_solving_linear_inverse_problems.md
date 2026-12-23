@@ -13,8 +13,12 @@ tags:
   - "贝叶斯推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Posterior Score Estimation for Solving Linear Inverse Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/](https://papernotes.org/NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.17048](https://arxiv.org/abs/2606.17048)  
 **OpenReview**: [https://openreview.net/forum?id=7u8YcL4Z4P](https://openreview.net/forum?id=7u8YcL4Z4P)  

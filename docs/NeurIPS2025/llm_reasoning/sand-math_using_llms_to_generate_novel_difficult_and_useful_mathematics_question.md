@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAND-Math: Using LLMs to Generate Novel, Difficult and Useful Mathematics Questions and Answers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/](https://papernotes.org/NeurIPS2025/llm_reasoning/sand-math_using_llms_to_generate_novel_difficult_and_useful_mathematics_question/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.20527](https://arxiv.org/abs/2507.20527)  
 **代码**: [HuggingFace Dataset](https://huggingface.co/datasets/amd/SAND-MATH)  

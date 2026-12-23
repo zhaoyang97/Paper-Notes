@@ -13,8 +13,12 @@ tags:
   - "长度约束提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2-Router: A New Paradigm for LLM Routing with Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/r2-router_a_new_paradigm_for_llm_routing_with_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02823](https://arxiv.org/abs/2602.02823)  
 **代码**: https://github.com/UCF-ML-Research/R2-Router (有)  

@@ -13,8 +13,12 @@ tags:
   - "结构关系建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosFormer: Recognizing Complex Handwritten Mathematical Expression with Position Forest Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/](https://papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07764](https://arxiv.org/abs/2407.07764)  
 **代码**: [有](https://github.com/SJTU-DeepVisionLab/PosFormer)  

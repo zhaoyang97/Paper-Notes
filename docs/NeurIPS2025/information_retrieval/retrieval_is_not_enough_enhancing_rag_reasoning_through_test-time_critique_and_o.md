@@ -13,8 +13,12 @@ tags:
   - "retrieval-augmented reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval is Not Enough: Enhancing RAG Reasoning through Test-Time Critique and Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/](https://papernotes.org/NeurIPS2025/information_retrieval/retrieval_is_not_enough_enhancing_rag_reasoning_through_test-time_critique_and_o/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14858](https://arxiv.org/abs/2504.14858)  
 **代码**: [GitHub](https://github.com/AlignRAG/AlignRAG)  

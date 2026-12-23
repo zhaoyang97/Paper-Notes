@@ -13,8 +13,12 @@ tags:
   - "LLM 训练曲率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mirror Descent Under Generalized Smoothness
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/](https://papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.00753](https://arxiv.org/abs/2502.00753)  
 **代码**: 无  

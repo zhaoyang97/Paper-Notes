@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Calibrated Speculative Decoding: Frequency-Guided Candidate Selection for Efficient Inference
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/](https://papernotes.org/ACL2026/model_compression/calibrated_speculative_decoding_frequency-guided_candidate_selection_for_efficie/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.13634](https://arxiv.org/abs/2604.13634)  
 **代码**: 无  

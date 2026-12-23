@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-the-Flow Agentic System Optimization for Effective Planning and Tool Use
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/](https://papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mf5AleTUVK](https://openreview.net/forum?id=Mf5AleTUVK)  
 **代码**: https://agentflow.stanford.edu （项目页，含 Code/Model/Demo）  

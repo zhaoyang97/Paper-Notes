@@ -14,8 +14,12 @@ tags:
   - "置信度冷却"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Rewarded Multimodal Coherent Reasoning Across Diverse Visual Domains
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/](https://papernotes.org/NeurIPS2026/vlm_reasoning/self-rewarded_multimodal_coherent_reasoning_across_diverse_visual_domains/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.22545](https://arxiv.org/abs/2512.22545)  
 **论文**: [https://arxiv.org/abs/2512.22545](https://arxiv.org/abs/2512.22545) [https://openreview.net/forum?id=tMbUp1FMia](https://openreview.net/forum?id=tMbUp1FMia)  

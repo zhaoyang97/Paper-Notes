@@ -14,8 +14,12 @@ tags:
   - "无需微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Length Controlled Generation for Black-box LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/](https://papernotes.org/ACL2025/llm_nlp/length_controlled_generation_for_black-box_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14656](https://arxiv.org/abs/2412.14656)  
 **代码**: 未公开  

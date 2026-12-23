@@ -13,8 +13,12 @@ tags:
   - "可验证奖励强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Uniform Token-Level Trust Region in LLM Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/](https://papernotes.org/ICLR2027/reinforcement_learning/beyond_uniform_token-level_trust_region_in_llm_reinforcement_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.10968](https://arxiv.org/abs/2606.10968)  
 **OpenReview**: [https://openreview.net/forum?id=XPE0YgOE6H](https://openreview.net/forum?id=XPE0YgOE6H)  

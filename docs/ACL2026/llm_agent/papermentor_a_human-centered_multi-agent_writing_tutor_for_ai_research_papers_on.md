@@ -12,8 +12,12 @@ tags:
   - "行内评论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaperMentor: A Human-Centered Multi-Agent Writing Tutor for AI Research Papers on Overleaf
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/](https://papernotes.org/ACL2026/llm_agent/papermentor_a_human-centered_multi-agent_writing_tutor_for_ai_research_papers_on/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.08857](https://arxiv.org/abs/2606.08857)  
 **代码**: https://github.com/jiarui-liu/overleaf （AGPL-3.0；Demo: https://overleafmentor.ai.toronto.edu/）  

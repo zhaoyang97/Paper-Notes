@@ -13,8 +13,12 @@ tags:
   - "去重生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shielded Diffusion: Generating Novel and Diverse Images using Sparse Repellency
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/](https://papernotes.org/ICML2025/image_generation/shielded_diffusion_generating_novel_and_diverse_images_using_sparse_repellency/)  
 **会议**: ICML2025  
 **arXiv**: [2410.06025](https://arxiv.org/abs/2410.06025)  
 **代码**: 待确认  

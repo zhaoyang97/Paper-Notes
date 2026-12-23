@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making FETCH! Happen: Finding Emergent Dog Whistles Through Common Habitats
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/](https://papernotes.org/ACL2025/llm_nlp/making_fetch_happen_finding_emergent_dog_whistles_through_common_habitats/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12072](https://arxiv.org/abs/2412.12072)  
 **代码**: [https://github.com/KuleenS/FETCH-Dog-Whistle](https://github.com/KuleenS/FETCH-Dog-Whistle)  

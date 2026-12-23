@@ -14,8 +14,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECHO: Terminal Agents Learn World Models for Free
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/](https://papernotes.org/NeurIPS2026/llm_agent/echo_terminal_agents_learn_world_models_for_free/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.24517](https://arxiv.org/abs/2605.24517)  
 **OpenReview**: [https://openreview.net/forum?id=9rkAbf5ICO](https://openreview.net/forum?id=9rkAbf5ICO)  

@@ -13,8 +13,12 @@ tags:
   - "3D人体姿态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertAF: Expert Actionable Feedback from Video
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/](https://papernotes.org/CVPR2025/video_understanding/expertaf_expert_actionable_feedback_from_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.00672](https://arxiv.org/abs/2408.00672)  
 **代码**: 即将公开  

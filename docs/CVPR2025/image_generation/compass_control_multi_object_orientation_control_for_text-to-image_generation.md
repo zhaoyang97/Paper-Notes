@@ -13,8 +13,12 @@ tags:
   - "注意力约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compass Control: Multi Object Orientation Control for Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/](https://papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06752](https://arxiv.org/abs/2504.06752)  
 **代码**: 无  

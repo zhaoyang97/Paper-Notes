@@ -13,8 +13,12 @@ tags:
   - "块索引"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Mesh Generation via Compressive Tokenization
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/](https://papernotes.org/CVPR2025/3d_generation/scaling_mesh_generation_via_compressive_tokenization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.07025](https://arxiv.org/abs/2411.07025)  
 **代码**: [https://whaohan.github.io/bpt](https://whaohan.github.io/bpt)  

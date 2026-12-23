@@ -13,8 +13,12 @@ tags:
   - "多模态LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynImg: Key Frames with Visual Prompts are Good Representation for Multi-Modal Video Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/](https://papernotes.org/ICCV2025/video_understanding/dynimg_key_frames_with_visual_prompts_are_good_representation_for_multi-modal_vi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15569](https://arxiv.org/abs/2507.15569)  
 **代码**: [https://dynimg.github.io/](https://dynimg.github.io/)  

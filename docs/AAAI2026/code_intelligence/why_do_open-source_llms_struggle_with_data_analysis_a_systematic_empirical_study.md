@@ -13,8 +13,12 @@ tags:
   - "开源模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/](https://papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.19794](https://arxiv.org/abs/2506.19794)  
 **代码**: [github.com/zjunlp/DataMind](https://github.com/zjunlp/DataMind)  

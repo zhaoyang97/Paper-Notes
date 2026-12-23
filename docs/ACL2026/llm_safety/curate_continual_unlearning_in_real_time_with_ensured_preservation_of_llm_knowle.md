@@ -13,8 +13,12 @@ tags:
   - "知识保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURaTE: Continual Unlearning in Real Time with Ensured Preservation of LLM Knowledge
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/](https://papernotes.org/ACL2026/llm_safety/curate_continual_unlearning_in_real_time_with_ensured_preservation_of_llm_knowle/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14644](https://arxiv.org/abs/2604.14644)  
 **代码**: [GitHub](https://github.com/bsu1313/CURaTE)  

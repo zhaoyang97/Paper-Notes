@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoG3D: Ultra-High-Resolution 3D Shape Modeling via Local-to-Global Partitioning
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/](https://papernotes.org/CVPR2026/3d_generation/log3d_ultra-high-resolution_3d_shape_modeling_via_local-to-global_partitioning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_LoG3D_Ultra-High-Resolution_3D_Shape_Modeling_via_Local-to-Global_Partitioning_CVPR_2026_paper.html)  
 **代码**: 待确认  

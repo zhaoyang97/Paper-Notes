@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/](https://papernotes.org/AAAI2026/llm_evaluation/dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20225](https://arxiv.org/abs/2511.20225)  
 **代码**: [github.com/hb-studying/DiCaP](https://github.com/hb-studying/DiCaP)  

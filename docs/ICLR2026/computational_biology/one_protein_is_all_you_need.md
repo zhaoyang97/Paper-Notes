@@ -13,8 +13,12 @@ tags:
   - "困惑度最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Protein Is All You Need
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/](https://papernotes.org/ICLR2026/computational_biology/one_protein_is_all_you_need/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5zAde2jch7](https://openreview.net/forum?id=5zAde2jch7)  
 **代码**: https://github.com/anton-bushuiev/ProteinTTT  

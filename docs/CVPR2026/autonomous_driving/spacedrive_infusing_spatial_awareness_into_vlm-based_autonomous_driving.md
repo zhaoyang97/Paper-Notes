@@ -13,8 +13,12 @@ tags:
   - "闭环规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaceDrive: Infusing Spatial Awareness into VLM-based Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/spacedrive_infusing_spatial_awareness_into_vlm-based_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SpaceDrive_Infusing_Spatial_Awareness_into_VLM-based_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhenghao2519/SpaceDrive  

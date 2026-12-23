@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KazMMLU: Evaluating Language Models on Kazakh, Russian, and Regional Knowledge of Kazakhstan
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/](https://papernotes.org/ACL2025/llm_nlp/kazmmlu_evaluating_language_models_on_kazakh_russian_and_regional_knowledge_of_k/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "多模态理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-Reinforcement Learning for Unified Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/](https://papernotes.org/NeurIPS2025/image_generation/coreinforcement_learning_for_unified_multimodal_understandin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17534](https://arxiv.org/abs/2505.17534)  
 **代码**: [https://github.com/mm-vl/ULM-R1](https://github.com/mm-vl/ULM-R1)  

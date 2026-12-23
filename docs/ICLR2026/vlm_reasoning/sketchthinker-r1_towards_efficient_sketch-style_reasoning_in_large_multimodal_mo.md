@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/](https://papernotes.org/ICLR2026/vlm_reasoning/sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZSMDuKtYbt](https://openreview.net/forum?id=ZSMDuKtYbt)  
 **代码**: https://github.com/Ruiyang-061X/SketchThinker-R1  

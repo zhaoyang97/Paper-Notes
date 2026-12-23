@@ -13,8 +13,12 @@ tags:
   - "分子构象采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/](https://papernotes.org/NeurIPS2026/physics/few_step_boltzmann_generators_via_scalable_likelihood_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.29110](https://arxiv.org/abs/2606.29110)  
 **论文**: [https://arxiv.org/abs/2606.29110](https://arxiv.org/abs/2606.29110)  

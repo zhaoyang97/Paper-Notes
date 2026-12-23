@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Camera: A Unified Multimodal Model for Camera-Centric Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/thinking_with_camera_a_unified_multimodal_model_for_camera-centric_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5THcDkGGjt](https://openreview.net/forum?id=5THcDkGGjt)  
 **代码**: https://kangliao929.github.io/projects/puffin (有)  

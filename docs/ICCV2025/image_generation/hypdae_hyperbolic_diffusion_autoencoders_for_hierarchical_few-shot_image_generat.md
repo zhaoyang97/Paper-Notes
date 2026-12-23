@@ -13,8 +13,12 @@ tags:
   - "Poincaré圆盘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/hypdae_hyperbolic_diffusion_autoencoders_for_hierarchical_few-shot_image_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HypDAE: Hyperbolic Diffusion Autoencoders for Hierarchical Few-shot Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/hypdae_hyperbolic_diffusion_autoencoders_for_hierarchical_few-shot_image_generat/](https://papernotes.org/ICCV2025/image_generation/hypdae_hyperbolic_diffusion_autoencoders_for_hierarchical_few-shot_image_generat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17784](https://arxiv.org/abs/2411.17784)  
 **代码**: [https://github.com/lingxiao-li/HypDAE](https://github.com/lingxiao-li/HypDAE)  

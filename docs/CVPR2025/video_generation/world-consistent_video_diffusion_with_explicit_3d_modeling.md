@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World-Consistent Video Diffusion with Explicit 3D Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/](https://papernotes.org/CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01821](https://arxiv.org/abs/2412.01821)  
 **代码**: [https://zqh0253.github.io/wvd](https://zqh0253.github.io/wvd)  

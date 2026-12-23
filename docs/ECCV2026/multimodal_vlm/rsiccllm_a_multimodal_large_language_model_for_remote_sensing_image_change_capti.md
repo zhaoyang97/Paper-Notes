@@ -13,8 +13,12 @@ tags:
   - "差分感知微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSICCLLM: A Multimodal Large Language Model for Remote Sensing Image Change Captioning
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/](https://papernotes.org/ECCV2026/multimodal_vlm/rsiccllm_a_multimodal_large_language_model_for_remote_sensing_image_change_capti/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28266](https://arxiv.org/abs/2606.28266)  
 **代码**: [https://github.com/keaill/RSICCLLM](https://github.com/keaill/RSICCLLM) (有)  

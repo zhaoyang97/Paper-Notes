@@ -12,8 +12,12 @@ tags:
   - "轨迹预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveGPT: Scaling Autoregressive Behavior Models for Driving
 
+**网页版**: [https://papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/](https://papernotes.org/ICML2025/autonomous_driving/drivegpt_scaling_autoregressive_behavior_models_for_driving/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.14415](https://arxiv.org/abs/2412.14415)  
 **代码**: 无（未开源）  

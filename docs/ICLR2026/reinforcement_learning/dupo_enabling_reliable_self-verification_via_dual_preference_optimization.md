@@ -14,8 +14,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuPO: Enabling Reliable Self-Verification via Dual Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/](https://papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SD8Z231C45](https://openreview.net/forum?id=SD8Z231C45)  
 **代码**: 待确认  

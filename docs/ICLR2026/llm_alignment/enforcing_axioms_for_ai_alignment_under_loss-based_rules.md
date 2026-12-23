@@ -14,8 +14,12 @@ tags:
   - "数据设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enforcing Axioms for AI Alignment under Loss-Based Rules
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/](https://papernotes.org/ICLR2026/llm_alignment/enforcing_axioms_for_ai_alignment_under_loss-based_rules/)  
 **会议**: ICLR 2026  
 **代码**: 无  
 **领域**: LLM Alignment / 社会选择理论  

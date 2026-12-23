@@ -13,8 +13,12 @@ tags:
   - "自动化评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouterArena: An Open Platform for Comprehensive Comparison of LLM Routers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/](https://papernotes.org/ICLR2026/llm_evaluation/routerarena_an_open_platform_for_comprehensive_comparison_of_llm_routers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9HsaIi4ngF](https://openreview.net/forum?id=9HsaIi4ngF)  
 **代码**: https://routeworks.github.io/ （平台主页）  

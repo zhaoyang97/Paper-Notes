@@ -13,8 +13,12 @@ tags:
   - "human evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Literature Meets Data: A Synergistic Approach to Hypothesis Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/](https://papernotes.org/ACL2025/llm_nlp/literature_meets_data_hypothesis/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.17309](https://arxiv.org/abs/2410.17309)  
 **代码**: [https://github.com/ChicagoHAI/hypothesis-generation](https://github.com/ChicagoHAI/hypothesis-generation)  

@@ -13,8 +13,12 @@ tags:
   - "RAG 幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Magnitude Mirage: Rethinking Confidence for Reasoning-Intensive Retrieval
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/](https://papernotes.org/EMNLP2026/information_retrieval/the_magnitude_mirage_rethinking_confidence_for_reasoning_intensive_retrieval/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.517/)  
 **代码**: [https://github.com/JamieHoldcroft/the-magnitude-mirage](https://github.com/JamieHoldcroft/the-magnitude-mirage)  

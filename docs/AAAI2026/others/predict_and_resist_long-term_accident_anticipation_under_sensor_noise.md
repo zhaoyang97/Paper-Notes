@@ -12,8 +12,12 @@ tags:
   - "长期时间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predict and Resist: Long-Term Accident Anticipation under Sensor Noise
 
+**网页版**: [https://papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/](https://papernotes.org/AAAI2026/others/predict_and_resist_long-term_accident_anticipation_under_sensor_noise/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08640](https://arxiv.org/abs/2511.08640)  
 **代码**: 无  

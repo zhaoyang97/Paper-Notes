@@ -13,8 +13,12 @@ tags:
   - "生物合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering heterogeneous synaptic plasticity rules via large-scale neural evolution
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/](https://papernotes.org/ICLR2026/computational_biology/discovering_heterogeneous_synaptic_plasticity_rules_via_large-scale_neural_evolu/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hJBPMSUNUG](https://openreview.net/forum?id=hJBPMSUNUG)  
 **代码**: 无  

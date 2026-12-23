@@ -13,8 +13,12 @@ tags:
   - "interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DecoupledGaussian: Object-Scene Decoupling for Physics-Based Interaction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/](https://papernotes.org/CVPR2025/autonomous_driving/decoupledgaussian_object-scene_decoupling_for_physics-based_interaction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.05484](https://arxiv.org/abs/2503.05484)  
 **代码**: 无  

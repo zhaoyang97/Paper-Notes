@@ -13,8 +13,12 @@ tags:
   - "蛋白质动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/jamun_bridging_smoothed_molecular_dynamics_and_score-based_learning_for_conforma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JAMUN: Bridging Smoothed Molecular Dynamics and Score-Based Learning for Conformational Ensembles
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/jamun_bridging_smoothed_molecular_dynamics_and_score-based_learning_for_conforma/](https://papernotes.org/NeurIPS2025/computational_biology/jamun_bridging_smoothed_molecular_dynamics_and_score-based_learning_for_conforma/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2410.14621](https://arxiv.org/abs/2410.14621)

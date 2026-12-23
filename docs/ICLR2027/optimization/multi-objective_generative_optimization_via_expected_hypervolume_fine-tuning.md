@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Objective Generative Optimization via Expected Hypervolume Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/](https://papernotes.org/ICLR2027/optimization/multi-objective_generative_optimization_via_expected_hypervolume_fine-tuning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.05207](https://arxiv.org/abs/2611.05207)  
 **OpenReview**: [https://openreview.net/forum?id=PZtabdsl7E](https://openreview.net/forum?id=PZtabdsl7E)  

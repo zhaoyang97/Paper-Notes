@@ -13,8 +13,12 @@ tags:
   - "零样本检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVBench: Benchmarking Deepfake Video Detection Capability of Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/](https://papernotes.org/CVPR2026/llm_safety/fvbench_benchmarking_deepfake_video_detection_capability_of_large_multimodal_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FVBench_Benchmarking_Deepfake_Video_Detection_Capability_of_Large_Multimodal_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/IntMeGroup/FVBench  

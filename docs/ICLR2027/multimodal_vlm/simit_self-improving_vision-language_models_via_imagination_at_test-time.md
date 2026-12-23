@@ -13,8 +13,12 @@ tags:
   - "测试时训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/](https://papernotes.org/ICLR2027/multimodal_vlm/simit_self-improving_vision-language_models_via_imagination_at_test-time/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00053](https://arxiv.org/abs/2611.00053)  
 **OpenReview**: [https://openreview.net/forum?id=m4ccvE2AMl](https://openreview.net/forum?id=m4ccvE2AMl)  

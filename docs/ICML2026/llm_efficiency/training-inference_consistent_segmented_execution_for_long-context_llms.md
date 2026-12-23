@@ -13,8 +13,12 @@ tags:
   - "KV 缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Inference Consistent Segmented Execution for Long-Context LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/](https://papernotes.org/ICML2026/llm_efficiency/training-inference_consistent_segmented_execution_for_long-context_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.11744](https://arxiv.org/abs/2605.11744)  
 **代码**: 论文中提到「Our code is available at: link」，未给出明确仓库地址  

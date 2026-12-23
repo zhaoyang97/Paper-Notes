@@ -13,8 +13,12 @@ tags:
   - "Lean"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/](https://papernotes.org/ACL2025/llm_reasoning/local_look-ahead_guidance_via_verifier-in-the-loop_for_automated_theorem_proving/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.09730](https://arxiv.org/abs/2503.09730)  
 **代码**: 无  

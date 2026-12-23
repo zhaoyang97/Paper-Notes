@@ -13,8 +13,12 @@ tags:
   - "Sinkhorn 散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Generative Modeling via Unbalanced Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/](https://papernotes.org/ICLR2027/image_generation/one-step_generative_modeling_via_unbalanced_optimal_transport/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32708](https://arxiv.org/abs/2609.32708)  
 **OpenReview**: [https://openreview.net/forum?id=MfjkNRJYDT](https://openreview.net/forum?id=MfjkNRJYDT)  

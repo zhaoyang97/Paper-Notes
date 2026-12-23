@@ -13,8 +13,12 @@ tags:
   - "鲁棒策略学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Sharp Off-Policy Learning under Unobserved Confounding
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/](https://papernotes.org/ICLR2026/causal_inference/efficient_and_sharp_off-policy_learning_under_unobserved_confounding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7nTKiJLkWS](https://openreview.net/forum?id=7nTKiJLkWS)  
 **代码**: [https://github.com/konstantinhess/Efficient_sharp_policy_learning](https://github.com/konstantinhess/Efficient_sharp_policy_learning)  

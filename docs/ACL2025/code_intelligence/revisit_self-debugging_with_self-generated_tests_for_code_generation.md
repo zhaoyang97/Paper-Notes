@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisit Self-Debugging with Self-Generated Tests for Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/](https://papernotes.org/ACL2025/code_intelligence/revisit_self-debugging_with_self-generated_tests_for_code_generation/)  
 **会议**: ACL 2025  
 **代码**: -  
 **领域**: 代码智能  

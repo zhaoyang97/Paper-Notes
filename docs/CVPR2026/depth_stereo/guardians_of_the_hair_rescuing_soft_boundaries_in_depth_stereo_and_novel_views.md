@@ -13,8 +13,12 @@ tags:
   - "图像抠图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guardians of the Hair: Rescuing Soft Boundaries in Depth, Stereo, and Novel Views
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/](https://papernotes.org/CVPR2026/depth_stereo/guardians_of_the_hair_rescuing_soft_boundaries_in_depth_stereo_and_novel_views/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Guardians_of_the_Hair_Rescuing_Soft_Boundaries_in_Depth_Stereo_CVPR_2026_paper.html)  
 **代码**: 未公开  

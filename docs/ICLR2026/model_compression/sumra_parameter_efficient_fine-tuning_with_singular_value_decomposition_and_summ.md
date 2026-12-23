@@ -13,8 +13,12 @@ tags:
   - "多语种 ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SumRA: Parameter Efficient Fine-Tuning with Singular Value Decomposition and Summed Orthogonal Basis
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/](https://papernotes.org/ICLR2026/model_compression/sumra_parameter_efficient_fine-tuning_with_singular_value_decomposition_and_summ/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v23Pqcm6qp](https://openreview.net/forum?id=v23Pqcm6qp)  
 **领域**: 模型压缩 / 参数高效微调  

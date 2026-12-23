@@ -13,8 +13,12 @@ tags:
   - "testing-by-betting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Prediction-Powered AutoEval with Reliability and Efficiency Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/](https://papernotes.org/NeurIPS2025/model_compression/adaptive_predictionpowered_autoeval_with_reliability_and_eff/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18659](https://arxiv.org/abs/2505.18659)  
 **代码**: [https://github.com/kclip/R_AutoEval_plus](https://github.com/kclip/R_AutoEval_plus)  

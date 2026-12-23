@@ -13,8 +13,12 @@ tags:
   - "神经形态视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Structural Valley: A Unified Theoretical and Practical Framework for Event Camera Autofocus
 
+**网页版**: [https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/](https://papernotes.org/CVPR2026/others/event_structural_valley_a_unified_theoretical_and_practical_framework_for_event_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Event_Structural_Valley_A_Unified_Theoretical_and_Practical_Framework_for_CVPR_2026_paper.html)  
 **代码**: 未公开  

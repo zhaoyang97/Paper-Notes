@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionChain: Conversational Motion Controllers via Multimodal Prompts
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/](https://papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.01700](https://arxiv.org/abs/2404.01700)  
 **领域**: 多模态VLM

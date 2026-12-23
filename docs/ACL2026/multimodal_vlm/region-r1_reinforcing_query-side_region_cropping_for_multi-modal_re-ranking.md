@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-R1: Reinforcing Query-Side Region Cropping for Multi-Modal Re-Ranking
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/](https://papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05268](https://arxiv.org/abs/2604.05268)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "regex-guided chunking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoC: Mixtures of Text Chunking Learners for Retrieval-Augmented Generation System
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/](https://papernotes.org/ACL2025/information_retrieval/moc_mixtures_of_text_chunking_learners_for_retrieval-augmented_generation_system/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.09600](https://arxiv.org/abs/2503.09600)  
 **代码**: [github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC](https://github.com/IAAR-Shanghai/Meta-Chunking/tree/main/MoC)  

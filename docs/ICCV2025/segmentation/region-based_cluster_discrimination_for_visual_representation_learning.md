@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-based Cluster Discrimination for Visual Representation Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/](https://papernotes.org/ICCV2025/segmentation/region-based_cluster_discrimination_for_visual_representation_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20025](https://arxiv.org/abs/2507.20025)  
 **代码**: [GitHub](https://github.com/deepglint/MVT)  

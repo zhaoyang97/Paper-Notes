@@ -13,8 +13,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/](https://papernotes.org/CVPR2026/graph_learning/m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.20136](https://arxiv.org/abs/2512.20136)  
 **代码**: [项目页面](https://kuai-lab.github.io/cvpr2026m3kgrag/)  

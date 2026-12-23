@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Geometry-Enhanced Parameter-Efficient Fine-Tuning for 3D Scene Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/](https://papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22444](https://arxiv.org/abs/2505.22444)  
 **代码**: [https://github.com/LiyaoTang/GEM](https://github.com/LiyaoTang/GEM)  

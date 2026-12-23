@@ -13,8 +13,12 @@ tags:
   - "后训练量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DartQuant: Efficient Rotational Distribution Calibration for LLM Quantization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/](https://papernotes.org/NeurIPS2025/optimization/dartquant_efficient_rotational_distribution_calibration_for_llm_quantization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04063](https://arxiv.org/abs/2511.04063)  
 **代码**: [https://github.com/CAS-CLab/DartQuant](https://github.com/CAS-CLab/DartQuant)  

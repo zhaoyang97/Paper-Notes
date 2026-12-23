@@ -14,8 +14,12 @@ tags:
   - "人类判断建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is This Just Fantasy? Language Model Representations Reflect Human Judgments of Event Plausibility
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/](https://papernotes.org/ICLR2026/interpretability/is_this_just_fantasy_language_model_representations_reflect_human_judgments_of_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Czul60ELOH](https://openreview.net/forum?id=Czul60ELOH)  
 **代码**: 论文声明开源（"Code available here"，仓库链接见原文脚注）  

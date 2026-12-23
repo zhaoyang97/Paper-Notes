@@ -13,8 +13,12 @@ tags:
   - "可微渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobotArena ∞: Scalable Robot Benchmarking via Real-to-Sim Translation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/](https://papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OutljIofvS](https://openreview.net/forum?id=OutljIofvS)  
 **代码**: https://robotarenainf.github.io (项目页，环境与评测代码将开源)  

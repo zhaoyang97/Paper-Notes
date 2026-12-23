@@ -13,8 +13,12 @@ tags:
   - "医学影像基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fetal-Gauge: A Benchmark for Assessing Vision-Language Models in Fetal Ultrasound
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/](https://papernotes.org/ICLR2026/medical_imaging/fetal-gauge_a_benchmark_for_assessing_vision-language_models_in_fetal_ultrasound/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AHZuGrWZ0d](https://openreview.net/forum?id=AHZuGrWZ0d)  
 **代码**: 待确认（论文称 benchmark 已公开）  

@@ -13,8 +13,12 @@ tags:
   - "跨类别对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoSMo3D: Open-World Promptable 3D Semantic Segmentation through LLM-Guided Canonical Spatial Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/](https://papernotes.org/CVPR2026/3d_understanding/cosmo3d_open-world_promptable_3d_semantic_segmentation_through_llm-guided_canoni/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_CoSMo3D_Open-World_Promptable_3D_Semantic_Segmentation_through_LLM-Guided_Canonical_Spatial_CVPR_2026_paper.html)  
 **代码**: https://github.com/JinLi998/CoSMo3D  

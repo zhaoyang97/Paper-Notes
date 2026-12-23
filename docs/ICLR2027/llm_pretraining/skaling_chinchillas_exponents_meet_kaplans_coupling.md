@@ -13,8 +13,12 @@ tags:
   - "L 形稀疏网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skaling: Chinchilla's Exponents Meet Kaplan's Coupling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/](https://papernotes.org/ICLR2027/llm_pretraining/skaling_chinchillas_exponents_meet_kaplans_coupling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.07222](https://arxiv.org/abs/2608.07222)  
 **论文**: [OpenReview](https://openreview.net/forum?id=AIy7MvmZLA)  

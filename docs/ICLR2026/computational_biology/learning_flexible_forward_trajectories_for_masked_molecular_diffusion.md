@@ -13,8 +13,12 @@ tags:
   - "逐元素扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Flexible Forward Trajectories for Masked Molecular Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/](https://papernotes.org/ICLR2026/computational_biology/learning_flexible_forward_trajectories_for_masked_molecular_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=raVuVPbnQL](https://openreview.net/forum?id=raVuVPbnQL)  
 **代码**: [https://holymollyhao.github.io/MELD](https://holymollyhao.github.io/MELD)  

@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spanning the Visual Analogy Space with a Weight Basis of LoRAs
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/](https://papernotes.org/ECCV2026/image_generation/spanning_the_visual_analogy_space_with_a_weight_basis_of_loras/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.15727](https://arxiv.org/abs/2602.15727)  
 **代码**: 有（见项目主页）  

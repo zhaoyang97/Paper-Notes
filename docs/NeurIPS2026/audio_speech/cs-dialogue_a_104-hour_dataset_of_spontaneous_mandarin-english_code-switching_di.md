@@ -13,8 +13,12 @@ tags:
   - "语音数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CS-Dialogue: A 104-Hour Dataset of Spontaneous Mandarin-English Code-Switching Dialogues for Speech Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/](https://papernotes.org/NeurIPS2026/audio_speech/cs-dialogue_a_104-hour_dataset_of_spontaneous_mandarin-english_code-switching_di/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.18913](https://arxiv.org/abs/2502.18913)  
 **OpenReview**: [https://openreview.net/forum?id=S7MdGXCTY0](https://openreview.net/forum?id=S7MdGXCTY0)  

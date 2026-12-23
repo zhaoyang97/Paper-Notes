@@ -13,8 +13,12 @@ tags:
   - "Fisher 信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing Memorized Regions in Diffusion Models via Coordinate-Wise Curvature Differences
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/](https://papernotes.org/ICML2026/image_generation/localizing_memorized_regions_in_diffusion_models_via_coordinate-wise_curvature_d/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26756](https://arxiv.org/abs/2605.26756)  
 **代码**: https://github.com/Gwangho99/mem-curv-diff  

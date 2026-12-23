@@ -13,8 +13,12 @@ tags:
   - "一致性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRCoRSurg: Temporal-Relational Co-Reasoning for Surgical Video Triplet Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/](https://papernotes.org/CVPR2026/medical_imaging/trcorsurg_temporal-relational_co-reasoning_for_surgical_video_triplet_recognitio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TRCoRSurg_Temporal-Relational_Co-Reasoning_for_Surgical_Video_Triplet_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/Neesky/TRCoRSurg  

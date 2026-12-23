@@ -14,8 +14,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Learning in Matching Markets Robust to Adversarial Corruptions
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/](https://papernotes.org/ICLR2026/learning_theory/bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CoWJc5ofDO](https://openreview.net/forum?id=CoWJc5ofDO)  
 **代码**: 待确认  

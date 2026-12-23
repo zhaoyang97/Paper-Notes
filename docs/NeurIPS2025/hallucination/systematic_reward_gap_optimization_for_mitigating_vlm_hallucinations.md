@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Systematic Reward Gap Optimization for Mitigating VLM Hallucinations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/](https://papernotes.org/NeurIPS2025/hallucination/systematic_reward_gap_optimization_for_mitigating_vlm_hallucinations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.17265](https://arxiv.org/abs/2411.17265)  
 **代码**: [https://tpr-dpo.github.io](https://tpr-dpo.github.io)  

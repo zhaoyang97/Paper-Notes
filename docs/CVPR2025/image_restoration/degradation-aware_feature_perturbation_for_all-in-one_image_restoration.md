@@ -13,8 +13,12 @@ tags:
   - "退化感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Degradation-Aware Feature Perturbation for All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/degradation-aware_feature_perturbation_for_all-in-one_image_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.12630](https://arxiv.org/abs/2505.12630)  
 **代码**: [GitHub](https://github.com/TxpHome/DFPIR)  

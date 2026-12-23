@@ -12,8 +12,12 @@ tags:
   - "planning-before-perception"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVA: Efficient Reinforcement Learning for End-to-End Video Agent
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/](https://papernotes.org/CVPR2026/reinforcement_learning/eva_efficient_reinforcement_learning_for_end-to-end_video_agent/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EVA_Efficient_Reinforcement_Learning_for_End-to-End_Video_Agent_CVPR_2026_paper.html)  
 **代码**: 有（论文首页 "Our Code and model are at this link"，SenseTime Research）  

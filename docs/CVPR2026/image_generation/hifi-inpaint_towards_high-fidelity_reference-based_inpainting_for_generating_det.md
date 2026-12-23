@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiFi-Inpaint: Towards High-Fidelity Reference-Based Inpainting for Generating Detail-Preserving Human-Product Images
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/](https://papernotes.org/CVPR2026/image_generation/hifi-inpaint_towards_high-fidelity_reference-based_inpainting_for_generating_det/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02210](https://arxiv.org/abs/2603.02210)  
 **代码**: [项目页面](https://correr-zhou.github.io/HiFi-Inpaint)  

@@ -15,8 +15,12 @@ tags:
   - "OOD 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Guessing: Choosing the Optimization-Consistent Uncertainty Measurement for Evidential Deep Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/](https://papernotes.org/ICLR2026/learning_theory/stop_guessing_choosing_the_optimization-consistent_uncertainty_measurement_for_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rGoJxYibgj](https://openreview.net/forum?id=rGoJxYibgj)  
 **代码**: https://github.com/LinyeLi60/M-EDL  

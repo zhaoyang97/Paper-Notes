@@ -13,8 +13,12 @@ tags:
   - "认知科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evoking User Memory: Personalizing LLM via Recollection-Familiarity Adaptive Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/](https://papernotes.org/ICLR2026/llm_reasoning/evoking_user_memory_personalizing_llm_via_recollection-familiarity_adaptive_retr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.09250](https://arxiv.org/abs/2603.09250)  
 **代码**: 见论文 Reproducibility Statement  

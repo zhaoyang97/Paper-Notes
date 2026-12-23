@@ -13,8 +13,12 @@ tags:
   - "persona 模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cyber-Zero: Training Cybersecurity Agents without Runtime
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/](https://papernotes.org/ICLR2026/llm_agent/cyber-zero_training_cybersecurity_agents_without_runtime/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1gRTeAik4G](https://openreview.net/forum?id=1gRTeAik4G)  
 **代码**: https://github.com/amazon-science/Cyber-Zero （有）  

@@ -8,8 +8,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaRoSA: Enhancing LLM Efficiency via Layerwise Rotated Sparse Activation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/](https://papernotes.org/ICML2025/llm_nlp/la_rosa_enhancing_llm_efficiency_via_layerwise_rotated_sparse_activation/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.01299](https://arxiv.org/abs/2507.01299)  
 **领域**: LLM/NLP  

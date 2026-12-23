@@ -13,8 +13,12 @@ tags:
   - "自洽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reusing Pre-training Data at Test Time is a Compute Multiplier
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/](https://papernotes.org/ICLR2026/information_retrieval/reusing_pre-training_data_at_test_time_is_a_compute_multiplier/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xUS8SBL5iM](https://openreview.net/forum?id=xUS8SBL5iM)  
 **代码**: 无  

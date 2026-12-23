@@ -14,8 +14,12 @@ tags:
   - "泛化误差界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding In-Context Learning on Structured Manifolds: Bridging Attention to Kernel Methods
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/](https://papernotes.org/ICLR2026/learning_theory/understanding_in-context_learning_on_structured_manifolds_bridging_attention_to_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WbRULwqsIy](https://openreview.net/forum?id=WbRULwqsIy)  
 **领域**: 学习理论 / In-Context Learning 理论  

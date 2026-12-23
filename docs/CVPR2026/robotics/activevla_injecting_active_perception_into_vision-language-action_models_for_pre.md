@@ -13,8 +13,12 @@ tags:
   - "虚拟 Zoom-in"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveVLA: Injecting Active Perception into Vision-Language-Action Models for Precise 3D Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/](https://papernotes.org/CVPR2026/robotics/activevla_injecting_active_perception_into_vision-language-action_models_for_pre/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ActiveVLA_Injecting_Active_Perception_into_Vision-Language-Action_Models_for_Precise_3D_CVPR_2026_paper.html)  
 **代码**: [项目页](https://ZhenyangLiu.github.io/ActiveVLA)（未见开源仓库）  

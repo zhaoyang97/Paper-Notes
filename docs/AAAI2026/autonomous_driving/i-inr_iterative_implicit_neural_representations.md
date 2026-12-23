@@ -13,8 +13,12 @@ tags:
   - "即插即用框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I-INR: Iterative Implicit Neural Representations
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/](https://papernotes.org/AAAI2026/autonomous_driving/i-inr_iterative_implicit_neural_representations/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.17364](https://arxiv.org/abs/2504.17364)  
 **代码**: [https://github.com/optimizer077/I-INR](https://github.com/optimizer077/I-INR)  

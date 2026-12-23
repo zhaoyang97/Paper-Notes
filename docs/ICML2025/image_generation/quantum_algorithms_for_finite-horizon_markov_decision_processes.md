@@ -13,8 +13,12 @@ tags:
   - "样本复杂度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Algorithms for Finite-horizon Markov Decision Processes
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/](https://papernotes.org/ICML2025/image_generation/quantum_algorithms_for_finite-horizon_markov_decision_processes/)  
 **会议**: ICML2025  
 **arXiv**: [2508.05712](https://arxiv.org/abs/2508.05712)  
 **代码**: 无  

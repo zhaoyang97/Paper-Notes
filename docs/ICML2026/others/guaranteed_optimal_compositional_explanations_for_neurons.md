@@ -12,8 +12,12 @@ tags:
   - "束搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guaranteed Optimal Compositional Explanations for Neurons
 
+**网页版**: [https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/](https://papernotes.org/ICML2026/others/guaranteed_optimal_compositional_explanations_for_neurons/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2511.20934](https://arxiv.org/abs/2511.20934)  
 **代码**: 论文中给出（"We release the code at the following repository"，具体链接见原文）  

@@ -13,8 +13,12 @@ tags:
   - "图自适应门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deft Scheduling of Dynamic Cloud Workflows with Varying Deadlines via Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/](https://papernotes.org/ICLR2026/reinforcement_learning/deft_scheduling_of_dynamic_cloud_workflows_with_varying_deadlines_via_mixture-of/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yVFOdLjd7V](https://openreview.net/forum?id=yVFOdLjd7V)  
 **代码**: https://github.com/yashenCS/DEFT  

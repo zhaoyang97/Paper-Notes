@@ -13,8 +13,12 @@ tags:
   - "视频条件提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Temporal Contextualization for Video Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.09490](https://arxiv.org/abs/2404.09490)  
 **代码**: [GitHub](https://github.com/naver-ai/tc-clip)  

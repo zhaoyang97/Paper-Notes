@@ -13,8 +13,12 @@ tags:
   - "NormalFloat"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantized Gradient Projection for Memory-Efficient Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/](https://papernotes.org/ICLR2026/model_compression/quantized_gradient_projection_for_memory-efficient_continual_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xJtxpJ6QdD](https://openreview.net/forum?id=xJtxpJ6QdD)  
 **代码**: 论文称已开源（"Our code is available here"，链接以原文为准）  

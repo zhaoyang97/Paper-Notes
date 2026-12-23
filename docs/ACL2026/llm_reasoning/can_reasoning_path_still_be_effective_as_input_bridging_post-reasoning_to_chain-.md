@@ -13,8 +13,12 @@ tags:
   - "UCoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Reasoning Path still be Effective as Input? Bridging Post-Reasoning to Chain-of-Thought Compression
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/](https://papernotes.org/ACL2026/llm_reasoning/can_reasoning_path_still_be_effective_as_input_bridging_post-reasoning_to_chain-/)  
 **会议**: ACL2026  
 **arXiv**: [2510.08647](https://arxiv.org/abs/2510.08647)  
 **代码**: 未在缓存中发现公开代码链接  

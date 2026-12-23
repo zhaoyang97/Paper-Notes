@@ -14,8 +14,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy Compatible Skill Incremental Learning via Lazy Learning Interface
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/](https://papernotes.org/NeurIPS2025/robotics/policy_compatible_skill_incremental_learning_via_lazy_learning_interface/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.20612](https://arxiv.org/abs/2509.20612)  
 **作者**: Daehee Lee (SKKU), Dongsu Lee (UT Austin), TaeYoon Kwack (SKKU), Wonje Choi (SKKU), Honguk Woo (SKKU)  

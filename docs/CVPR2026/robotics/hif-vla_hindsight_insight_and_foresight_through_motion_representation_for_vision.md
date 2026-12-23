@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiF-VLA: Hindsight, Insight and Foresight through Motion Representation for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/](https://papernotes.org/CVPR2026/robotics/hif-vla_hindsight_insight_and_foresight_through_motion_representation_for_vision/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09928](https://arxiv.org/abs/2512.09928)  
 **代码**: [GitHub](https://github.com/OpenHelix-Team/HiF-VLA)  

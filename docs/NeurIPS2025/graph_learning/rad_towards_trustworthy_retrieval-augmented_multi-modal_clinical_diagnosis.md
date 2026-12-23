@@ -13,8 +13,12 @@ tags:
   - "临床指南"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAD: Towards Trustworthy Retrieval-Augmented Multi-modal Clinical Diagnosis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/](https://papernotes.org/NeurIPS2025/graph_learning/rad_towards_trustworthy_retrieval-augmented_multi-modal_clinical_diagnosis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19980](https://arxiv.org/abs/2509.19980)  
 **代码**: 暂无  

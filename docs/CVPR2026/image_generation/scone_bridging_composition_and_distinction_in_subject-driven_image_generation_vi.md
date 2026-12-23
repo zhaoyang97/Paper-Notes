@@ -13,8 +13,12 @@ tags:
   - "主体辨别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scone: Bridging Composition and Distinction in Subject-Driven Image Generation via Unified Understanding-Generation Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/](https://papernotes.org/CVPR2026/image_generation/scone_bridging_composition_and_distinction_in_subject-driven_image_generation_vi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.12675](https://arxiv.org/abs/2512.12675)  
 **代码**: https://github.com/Ryann-Ran/Scone (有)  

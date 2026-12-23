@@ -13,8 +13,12 @@ tags:
   - "高效4K生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfGen: A Resolution-Agnostic Paradigm for Scalable Image Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/](https://papernotes.org/ICCV2025/image_generation/infgen_a_resolution-agnostic_paradigm_for_scalable_image_synthesis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.10441](https://arxiv.org/abs/2509.10441)  
 **代码**: [GitHub](https://github.com/taohan10200/InfGen)  

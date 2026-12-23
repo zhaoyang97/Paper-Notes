@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orient Anything V2: Unifying Orientation and Rotation Understanding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/](https://papernotes.org/NeurIPS2025/image_generation/orient_anything_v2_unifying_orientation_and_rotation_understanding/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2601.05573](https://arxiv.org/abs/2601.05573)  
 **代码**: 有 ([https://orient-anythingv2.github.io/](https://orient-anythingv2.github.io/))  

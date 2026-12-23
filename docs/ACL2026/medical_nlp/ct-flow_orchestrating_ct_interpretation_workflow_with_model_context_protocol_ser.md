@@ -14,8 +14,12 @@ tags:
   - "CT-FlowBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CT-Flow: Orchestrating CT Interpretation Workflow with Model Context Protocol Servers
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/](https://papernotes.org/ACL2026/medical_nlp/ct-flow_orchestrating_ct_interpretation_workflow_with_model_context_protocol_ser/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.00123](https://arxiv.org/abs/2603.00123)  
 **代码**: 暂未公开（论文承诺将放出 CT-FlowBench）  

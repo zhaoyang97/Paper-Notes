@@ -13,8 +13,12 @@ tags:
   - "纯注意力架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseWorld-TC: Trajectory-Conditioned Sparse Occupancy World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/](https://papernotes.org/CVPR2026/autonomous_driving/sparseworld_tc_trajectory_conditioned_sparse_occupancy_world_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22039](https://arxiv.org/abs/2511.22039)  
 **代码**: [GitHub](https://github.com/MrPicklesGG/SparseWorld)  

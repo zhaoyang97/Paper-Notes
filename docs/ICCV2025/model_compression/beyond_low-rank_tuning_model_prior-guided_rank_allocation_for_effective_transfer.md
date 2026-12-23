@@ -13,8 +13,12 @@ tags:
   - "少样本迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Low-Rank Tuning: Model Prior-Guided Rank Allocation for Effective Transfer in Low-Data and Large-Gap Regimes
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/](https://papernotes.org/ICCV2025/model_compression/beyond_low-rank_tuning_model_prior-guided_rank_allocation_for_effective_transfer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00327](https://arxiv.org/abs/2507.00327)  
 **代码**: [https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA](https://github.com/EndoluminalSurgicalVision-IMR/SR-LoRA)  

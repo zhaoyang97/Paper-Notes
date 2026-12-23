@@ -13,8 +13,12 @@ tags:
   - "adaptive exploration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bandit Algorithms for Contextual Matching Markets
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/](https://papernotes.org/ICML2026/reinforcement_learning/adaptive_bandit_algorithms_for_contextual_matching_markets/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28290](https://arxiv.org/abs/2605.28290)  
 **代码**: 无  

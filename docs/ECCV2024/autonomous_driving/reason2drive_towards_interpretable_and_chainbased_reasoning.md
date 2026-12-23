@@ -12,8 +12,12 @@ tags:
   - "interpretable decision-making"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason2Drive: Towards Interpretable and Chain-Based Reasoning for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.03661](https://arxiv.org/abs/2312.03661)  
 **代码**: [https://github.com/fudan-zvg/Reason2Drive](https://github.com/fudan-zvg/Reason2Drive)  

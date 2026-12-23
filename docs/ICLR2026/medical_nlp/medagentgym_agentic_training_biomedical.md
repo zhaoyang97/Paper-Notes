@@ -14,8 +14,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedAgentGym: A Scalable Agentic Training Environment for Code-Centric Reasoning in Biomedical Data Science
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/](https://papernotes.org/ICLR2026/medical_nlp/medagentgym_agentic_training_biomedical/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.04405](https://arxiv.org/abs/2506.04405)  
 **代码**: 有  

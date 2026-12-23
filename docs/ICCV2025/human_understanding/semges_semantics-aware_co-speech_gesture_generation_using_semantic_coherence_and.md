@@ -7,8 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/semges_semantics-aware_co-speech_gesture_generation_using_semantic_coherence_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemGes: Semantics-aware Co-Speech Gesture Generation using Semantic Coherence and Relevance Learning
 
+- **网页版**: [https://papernotes.org/ICCV2025/human_understanding/semges_semantics-aware_co-speech_gesture_generation_using_semantic_coherence_and/](https://papernotes.org/ICCV2025/human_understanding/semges_semantics-aware_co-speech_gesture_generation_using_semantic_coherence_and/)
 - **会议**: ICCV 2025
 - **arXiv**: 2507.19359
 - **代码**: https://semgesture.github.io/

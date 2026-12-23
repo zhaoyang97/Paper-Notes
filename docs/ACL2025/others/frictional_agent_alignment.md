@@ -12,8 +12,12 @@ tags:
   - "human-AI collaboration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/frictional_agent_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frictional Agent Alignment Framework: Slow Down and Don't Break Things
 
+**网页版**: [https://papernotes.org/ACL2025/others/frictional_agent_alignment/](https://papernotes.org/ACL2025/others/frictional_agent_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19428](https://arxiv.org/abs/2505.19428)  
 **代码**: [https://github.com/csu-signal/FAAF_ACL](https://github.com/csu-signal/FAAF_ACL)  

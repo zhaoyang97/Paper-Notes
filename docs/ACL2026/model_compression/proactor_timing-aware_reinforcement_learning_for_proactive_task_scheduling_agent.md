@@ -13,8 +13,12 @@ tags:
   - "RULER奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/](https://papernotes.org/ACL2026/model_compression/proactor_timing-aware_reinforcement_learning_for_proactive_task_scheduling_agent/)  
 **会议**: ACL2026  
 **arXiv**: [2605.24900](https://arxiv.org/abs/2605.24900)  
 **代码**: 计划开源，cache 未提供明确 URL  

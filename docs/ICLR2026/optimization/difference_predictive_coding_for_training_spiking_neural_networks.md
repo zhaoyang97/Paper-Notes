@@ -13,8 +13,12 @@ tags:
   - "三值脉冲"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Difference Predictive Coding for Training Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/](https://papernotes.org/ICLR2026/optimization/difference_predictive_coding_for_training_spiking_neural_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iu9dbz2lB9](https://openreview.net/forum?id=iu9dbz2lB9)  
 **代码**: 待确认  

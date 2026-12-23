@@ -13,8 +13,12 @@ tags:
   - "OOD 鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bradley–Terry and Multi-Objective Reward Modeling Are Complementary
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/](https://papernotes.org/ICLR2026/llm_alignment/bradley-terry_and_multi-objective_reward_modeling_are_complementary/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3QHKJcwnpb](https://openreview.net/forum?id=3QHKJcwnpb)  
 **领域**: 对齐RLHF / 奖励建模  

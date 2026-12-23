@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2AM3D: Scale-controllable Part Segmentation of 3D Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/](https://papernotes.org/CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.00995](https://arxiv.org/abs/2512.00995)  
 **代码**: [项目主页](https://sumuru789.github.io/S2AM3D-website/)  

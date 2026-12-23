@@ -8,8 +8,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Multi-Object Scene Completion
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14628](https://arxiv.org/abs/2403.14628)  
 **代码**: [项目页](https://sh8.io/#/oct_mae)  

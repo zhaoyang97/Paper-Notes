@@ -13,8 +13,12 @@ tags:
   - "不规则时序预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SELDON: Supernova Explosions Learned by Deep ODE Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/](https://papernotes.org/AAAI2026/time_series/seldon_supernova_explosions_learned_by_deep_ode_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.04392](https://arxiv.org/abs/2603.04392)  
 **代码**: [GitHub](https://github.com/skai-institute/seldon)  

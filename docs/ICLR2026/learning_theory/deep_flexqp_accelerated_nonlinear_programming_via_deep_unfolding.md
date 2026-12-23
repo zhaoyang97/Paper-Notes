@@ -14,8 +14,12 @@ tags:
   - "PAC-Bayes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/](https://papernotes.org/ICLR2026/learning_theory/deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/)  
 **会议**: ICLR2026  
 **arXiv**: [2512.01565](https://arxiv.org/abs/2512.01565)  
 **代码**: 待确认  

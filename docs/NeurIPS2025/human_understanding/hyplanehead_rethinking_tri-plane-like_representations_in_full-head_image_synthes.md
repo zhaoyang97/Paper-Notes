@@ -13,8 +13,12 @@ tags:
   - "hybrid representation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyPlaneHead: Rethinking Tri-plane-like Representations in Full-Head Image Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/](https://papernotes.org/NeurIPS2025/human_understanding/hyplanehead_rethinking_tri-plane-like_representations_in_full-head_image_synthes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16748](https://arxiv.org/abs/2509.16748)  
 **代码**: 无  

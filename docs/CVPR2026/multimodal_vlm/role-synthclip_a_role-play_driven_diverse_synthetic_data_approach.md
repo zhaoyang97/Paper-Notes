@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Role-SynthCLIP: A Role-Play Driven Diverse Synthetic Data Approach
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/](https://papernotes.org/CVPR2026/multimodal_vlm/role-synthclip_a_role-play_driven_diverse_synthetic_data_approach/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huangfu_Role-SynthCLIP_A_Role-Play_Driven_Diverse_Synthetic_Data_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/huangfu170/Role-SynthCLIP  

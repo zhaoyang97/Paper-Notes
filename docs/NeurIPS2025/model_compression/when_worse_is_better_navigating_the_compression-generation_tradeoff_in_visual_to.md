@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Worse is Better: Navigating the Compression-Generation Trade-off in Visual Tokenization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/](https://papernotes.org/NeurIPS2025/model_compression/when_worse_is_better_navigating_the_compression-generation_tradeoff_in_visual_to/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.16326](https://arxiv.org/abs/2412.16326)  
 **代码**: 无  

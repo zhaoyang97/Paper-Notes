@@ -13,8 +13,12 @@ tags:
   - "提示引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting MLLM Reasoning with Text-Debiased Hint-GRPO
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/](https://papernotes.org/ICCV2025/vlm_reasoning/boosting_mllm_reasoning_with_text-debiased_hint-grpo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.23905](https://arxiv.org/abs/2503.23905)  
 **代码**: [github.com/hqhQAQ/Hint-GRPO](https://github.com/hqhQAQ/Hint-GRPO)  

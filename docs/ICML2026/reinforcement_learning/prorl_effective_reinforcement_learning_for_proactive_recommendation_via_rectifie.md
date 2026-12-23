@@ -13,8 +13,12 @@ tags:
   - "多目标奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProRL: Effective Reinforcement Learning for Proactive Recommendation via Rectified Policy Gradient Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/](https://papernotes.org/ICML2026/reinforcement_learning/prorl_effective_reinforcement_learning_for_proactive_recommendation_via_rectifie/)  
 **会议**: ICML2026  
 **arXiv**: [2605.28293](https://arxiv.org/abs/2605.28293)  
 **代码**: https://github.com/hongruhou89/ProRL  

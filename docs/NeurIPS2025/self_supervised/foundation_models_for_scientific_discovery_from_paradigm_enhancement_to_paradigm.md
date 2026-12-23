@@ -13,8 +13,12 @@ tags:
   - "human-AI co-creation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/](https://papernotes.org/NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15280](https://arxiv.org/abs/2510.15280)  
 **作者**: Fan Liu, Jindong Han, Tengfei Lyu, Weijia Zhang, Zhe-Rui Yang, Lu Dai, Cancheng Liu, Hao Liu (HKUST(GZ) & HKUST)

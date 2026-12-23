@@ -13,8 +13,12 @@ tags:
   - "stochastic optimal control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Augmented Potential Field Theory: A Framework for Adaptive Control in Non-Convex Domains
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/](https://papernotes.org/NeurIPS2025/robotics/memory-augmented_potential_field_theory_a_framework_for_adaptive_control_in_non-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19672](https://arxiv.org/abs/2509.19672)  
 **代码**: [GitHub](https://anonymous.4open.science/r/MA_MPPI-6555)  

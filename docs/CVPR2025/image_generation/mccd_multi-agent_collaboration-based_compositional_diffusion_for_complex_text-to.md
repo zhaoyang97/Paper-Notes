@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/](https://papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.02648](https://arxiv.org/abs/2505.02648)  
 **代码**: 无  

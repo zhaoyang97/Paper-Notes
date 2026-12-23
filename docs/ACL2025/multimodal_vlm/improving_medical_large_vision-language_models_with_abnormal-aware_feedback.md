@@ -14,8 +14,12 @@ tags:
   - "Abnormal-Aware Reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Medical Large Vision-Language Models with Abnormal-Aware Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/](https://papernotes.org/ACL2025/multimodal_vlm/improving_medical_large_vision-language_models_with_abnormal-aware_feedback/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.01377](https://arxiv.org/abs/2501.01377)  
 **代码**: 未公开  

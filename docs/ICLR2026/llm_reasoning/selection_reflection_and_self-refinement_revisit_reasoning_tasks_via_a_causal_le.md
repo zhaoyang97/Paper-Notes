@@ -13,8 +13,12 @@ tags:
   - "约束满足"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/](https://papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0X5moS8KSm](https://openreview.net/forum?id=0X5moS8KSm)  
 **代码**: https://github.com/dengyl20/SR2  

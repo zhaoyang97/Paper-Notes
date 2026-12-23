@@ -13,8 +13,12 @@ tags:
   - "网约车调位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Myopic Best-Response Dynamics in Ride-Hailing Mean-Field Games: Convergence, Multiplicity, and Uniqueness
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/](https://papernotes.org/AAAI2027/optimization/myopic_best-response_dynamics_in_ride-hailing_mean-field_games_convergence_multi/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.10945](https://arxiv.org/abs/2612.10945)  
 **代码**: [https://github.com/LYP-CUHKSZ/rh-mfg](https://github.com/LYP-CUHKSZ/rh-mfg)  

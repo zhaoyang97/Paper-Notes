@@ -13,8 +13,12 @@ tags:
   - "pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Scaling Properties of Downstream Metrics in Large Language Model Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/](https://papernotes.org/ICLR2026/llm_pretraining/revisiting_the_scaling_properties_of_downstream_metrics_in_large_language_model_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YnJ2s4WeNF](https://openreview.net/forum?id=YnJ2s4WeNF)  
 **代码**: https://github.com/apple/ml-scaling-downstream-metrics  

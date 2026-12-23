@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysVLM-AVR: Active Visual Reasoning for Multimodal Large Language Models in Physical Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/](https://papernotes.org/NeurIPS2025/vlm_reasoning/physvlm-avr_active_visual_reasoning_for_multimodal_large_language_models_in_phys/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21111](https://arxiv.org/abs/2510.21111)  
 **代码**: [GitHub](https://anonymous.4open.science/r/anonymous-je99tt)  

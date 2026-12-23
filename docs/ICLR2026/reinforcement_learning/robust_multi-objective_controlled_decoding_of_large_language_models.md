@@ -13,8 +13,12 @@ tags:
   - "最小最大博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multi-Objective Controlled Decoding of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/robust_multi-objective_controlled_decoding_of_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.08796](https://arxiv.org/abs/2503.08796)  
 **代码**: [GitHub](https://github.com/williambankes/robust-multi-objective-decoding)  

@@ -13,8 +13,12 @@ tags:
   - "排斥式 KL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Perceptual Shortcuts: Causal-Inspired Debiasing Optimization for Generalizable Video Reasoning in Lightweight MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/](https://papernotes.org/CVPR2026/vlm_reasoning/beyond_perceptual_shortcuts_causal-inspired_debiasing_optimization_for_generaliz/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01324](https://arxiv.org/abs/2605.01324)  
 **代码**: https://github.com/falonss703/VideoThinker （有）  

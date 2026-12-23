@@ -15,8 +15,12 @@ tags:
   - "深度搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Parallel Tree Search for Efficient LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/](https://papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16235](https://arxiv.org/abs/2502.16235)  
 **代码**: 未公开  

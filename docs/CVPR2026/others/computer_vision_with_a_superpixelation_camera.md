@@ -12,8 +12,12 @@ tags:
   - "资源受限推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computer Vision with a Superpixelation Camera
 
+**网页版**: [https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/](https://papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahalingam_Computer_Vision_with_a_Superpixelation_Camera_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "时间因果指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PINNfluence: Interpreting PINNs Through Influence Functions
 
+**网页版**: [https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/](https://papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/)  
 **会议**: ICML 2026  
 **arXiv**: [2409.08958](https://arxiv.org/abs/2409.08958)  
 **代码**: https://github.com/aleks-krasowski/pinnfluence  

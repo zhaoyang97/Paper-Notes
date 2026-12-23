@@ -13,8 +13,12 @@ tags:
   - "外推泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamSAC: Learning Hamiltonian World Models via Symmetry Exploration
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/](https://papernotes.org/CVPR2026/reinforcement_learning/dreamsac_learning_hamiltonian_world_models_via_symmetry_exploration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_DreamSAC_Learning_Hamiltonian_World_Models_via_Symmetry_Exploration_CVPR_2026_paper.html)  
 **代码**: 无  

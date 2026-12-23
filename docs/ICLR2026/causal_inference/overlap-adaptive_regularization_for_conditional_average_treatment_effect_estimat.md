@@ -13,8 +13,12 @@ tags:
   - "元学习器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overlap-Adaptive Regularization for Conditional Average Treatment Effect Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/](https://papernotes.org/ICLR2026/causal_inference/overlap-adaptive_regularization_for_conditional_average_treatment_effect_estimat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HMMSnGgYOy](https://openreview.net/forum?id=HMMSnGgYOy)  
 **代码**: https://github.com/Valentyn1997/OAR  

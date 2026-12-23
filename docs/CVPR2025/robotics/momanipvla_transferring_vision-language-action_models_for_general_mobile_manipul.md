@@ -13,8 +13,12 @@ tags:
   - "可达性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoManipVLA: Transferring Vision-Language-Action Models for General Mobile Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/](https://papernotes.org/CVPR2025/robotics/momanipvla_transferring_vision-language-action_models_for_general_mobile_manipul/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13446](https://arxiv.org/abs/2503.13446)  
 **代码**: 有（项目主页）  

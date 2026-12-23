@@ -13,8 +13,12 @@ tags:
   - "优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-SAM: Seeking Flatter Minima for Better Cross-Subset Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/](https://papernotes.org/ICLR2026/optimization/align-sam_seeking_flatter_minima_for_better_cross-subset_alignment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LvllbDxKZt](https://openreview.net/forum?id=LvllbDxKZt)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数值特征膨胀 (NFI)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grokking or Glitching? How Low-Precision Drives Slingshot Loss Spikes
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/](https://papernotes.org/NeurIPS2026/optimization/grokking_or_glitching_how_low_precision_drives_slingshot_loss_spikes/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06152](https://arxiv.org/abs/2605.06152)  
 **代码**: [https://github.com/google-deepmind/nanodo](https://github.com/google-deepmind/nanodo)  

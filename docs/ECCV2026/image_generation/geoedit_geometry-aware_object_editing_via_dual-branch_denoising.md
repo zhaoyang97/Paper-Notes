@@ -13,8 +13,12 @@ tags:
   - "单图物体操纵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoEdit: Geometry-Aware Object Editing via Dual-Branch Denoising
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/](https://papernotes.org/ECCV2026/image_generation/geoedit_geometry-aware_object_editing_via_dual-branch_denoising/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30003](https://arxiv.org/abs/2606.30003)  
 **代码**: [https://github.com/Heey731/GeoEdit](https://github.com/Heey731/GeoEdit)  

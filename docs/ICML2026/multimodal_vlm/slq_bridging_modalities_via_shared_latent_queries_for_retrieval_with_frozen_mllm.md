@@ -13,8 +13,12 @@ tags:
   - "KARR-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLQ: Bridging Modalities via Shared Latent Queries for Retrieval with Frozen MLLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/](https://papernotes.org/ICML2026/multimodal_vlm/slq_bridging_modalities_via_shared_latent_queries_for_retrieval_with_frozen_mllm/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.13710](https://arxiv.org/abs/2604.13710)  
 **代码**: <https://github.com/CnFaker/SLQ>  

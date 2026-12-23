@@ -13,8 +13,12 @@ tags:
   - "特征选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Network Automatic Relevance Determination
 
+**网页版**: [https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/](https://papernotes.org/ICML2025/others/efficient_network_automatic_relevance_determination/)  
 **会议**: ICML2025  
 **arXiv**: [2506.12352](https://arxiv.org/abs/2506.12352)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "Bias-Free Score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/](https://papernotes.org/ICLR2026/social_computing/biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00232](https://arxiv.org/abs/2510.00232)  
 **代码**: [https://github.com/xxupiano/BiasFreeBench](https://github.com/xxupiano/BiasFreeBench)  

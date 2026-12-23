@@ -13,8 +13,12 @@ tags:
   - "概念记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego: Embedding-Guided Personalization of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/ego_embedding-guided_personalization_of_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Seifi_Ego_Embedding-Guided_Personalization_of_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无（作者称实现将公开，暂未给出链接）  

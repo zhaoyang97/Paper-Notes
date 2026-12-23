@@ -12,8 +12,12 @@ tags:
   - "EDL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Possibilistic Predictive Uncertainty for Deep Learning
 
+**网页版**: [https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/](https://papernotes.org/ICML2026/others/possibilistic_predictive_uncertainty_for_deep_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00600](https://arxiv.org/abs/2605.00600)  
 **代码**: https://github.com/MaxwellYaoNi/DAPPr  

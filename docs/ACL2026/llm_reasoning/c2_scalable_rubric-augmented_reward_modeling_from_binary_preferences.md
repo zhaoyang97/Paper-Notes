@@ -13,8 +13,12 @@ tags:
   - "协作通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C2: Scalable Rubric-Augmented Reward Modeling from Binary Preferences
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/](https://papernotes.org/ACL2026/llm_reasoning/c2_scalable_rubric-augmented_reward_modeling_from_binary_preferences/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.13618](https://arxiv.org/abs/2604.13618)  
 **代码**: https://github.com/asahi-research/C2 (有)  

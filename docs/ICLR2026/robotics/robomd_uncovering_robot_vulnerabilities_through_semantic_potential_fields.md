@@ -13,8 +13,12 @@ tags:
   - "深度强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/](https://papernotes.org/ICLR2026/robotics/robomd_uncovering_robot_vulnerabilities_through_semantic_potential_fields/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gsrw1vxq1G](https://openreview.net/forum?id=Gsrw1vxq1G)  
 **代码**: https://github.com/somsagar07/RoboMD (有)  

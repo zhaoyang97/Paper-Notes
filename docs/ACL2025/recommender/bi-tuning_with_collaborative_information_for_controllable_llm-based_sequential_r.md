@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/](https://papernotes.org/ACL2025/recommender/bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.01605](https://arxiv.org/abs/2409.01605)  
 **代码**: 无  

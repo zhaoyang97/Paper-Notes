@@ -13,8 +13,12 @@ tags:
   - "变分推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Silent Thought: Modeling Internal Cognition in Full-Duplex Spoken Dialogue Models via Latent Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/](https://papernotes.org/ICML2026/audio_speech/the_silent_thought_modeling_internal_cognition_in_full-duplex_spoken_dialogue_mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.17837](https://arxiv.org/abs/2603.17837)  
 **代码**: 待确认  

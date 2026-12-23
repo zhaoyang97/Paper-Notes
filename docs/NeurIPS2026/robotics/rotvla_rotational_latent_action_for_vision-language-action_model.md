@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RotVLA: Rotational Latent Action for Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/](https://papernotes.org/NeurIPS2026/robotics/rotvla_rotational_latent_action_for_vision-language-action_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13403](https://arxiv.org/abs/2605.13403)  
 **OpenReview**: [https://openreview.net/forum?id=VcnKuCNmo3](https://openreview.net/forum?id=VcnKuCNmo3)  

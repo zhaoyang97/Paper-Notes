@@ -13,8 +13,12 @@ tags:
   - "在线蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WPT: World-to-Policy Transfer via Online World Model Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/](https://papernotes.org/CVPR2026/model_compression/wpt_world-to-policy_transfer_via_online_world_model_distillation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20095](https://arxiv.org/abs/2511.20095)  
 **代码**: 无  

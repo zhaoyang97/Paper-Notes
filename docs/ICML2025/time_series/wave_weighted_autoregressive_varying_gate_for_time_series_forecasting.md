@@ -13,8 +13,12 @@ tags:
   - "线性注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/](https://papernotes.org/ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.03159](https://arxiv.org/abs/2410.03159)  
 **代码**: 有  

@@ -14,8 +14,12 @@ tags:
   - "模拟稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Graph Neural Diffusion for Stable Molecular Dynamics Simulations
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/](https://papernotes.org/ICLR2026/graph_learning/geometric_graph_neural_diffusion_for_stable_molecular_dynamics_simulations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T8VcTykTf1](https://openreview.net/forum?id=T8VcTykTf1)  
 **代码**: 待确认  

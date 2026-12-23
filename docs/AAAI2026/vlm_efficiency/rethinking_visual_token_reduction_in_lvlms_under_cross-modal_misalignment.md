@@ -7,8 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Visual Token Reduction in LVLMs under Cross-Modal Misalignment
 
+- **网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/](https://papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/)
 - **会议**: AAAI 2026
 - **arXiv**: [2506.22283](https://arxiv.org/abs/2506.22283)
 - **代码**: [https://github.com/Ruixxxx/VisionDrop](https://github.com/Ruixxxx/VisionDrop)

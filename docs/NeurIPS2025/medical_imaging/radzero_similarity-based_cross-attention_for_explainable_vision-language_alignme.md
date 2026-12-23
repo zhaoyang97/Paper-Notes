@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadZero: Similarity-Based Cross-Attention for Explainable Vision-Language Alignment in Chest X-ray
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/](https://papernotes.org/NeurIPS2025/medical_imaging/radzero_similarity-based_cross-attention_for_explainable_vision-language_alignme/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2504.07416](https://arxiv.org/abs/2504.07416)

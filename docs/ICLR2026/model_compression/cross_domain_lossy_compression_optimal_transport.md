@@ -14,8 +14,12 @@ tags:
   - "DRPC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Lossy Compression via Rate- and Classification-Constrained Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/](https://papernotes.org/ICLR2026/model_compression/cross_domain_lossy_compression_optimal_transport/)  
 **会议**: ICLR 2026 (Oral)  
 **OpenReview**: [https://openreview.net/forum?id=mUIGdUTtk2](https://openreview.net/forum?id=mUIGdUTtk2)  
 **代码**: 有  

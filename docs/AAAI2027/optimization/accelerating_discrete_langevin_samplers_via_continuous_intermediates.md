@@ -13,8 +13,12 @@ tags:
   - "Metropolis–Hastings"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Discrete Langevin Samplers via Continuous Intermediates
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/](https://papernotes.org/AAAI2027/optimization/accelerating_discrete_langevin_samplers_via_continuous_intermediates/)  
 **会议**: AAAI 2027（录用为作者声明）  
 **arXiv**: [2612.09123](https://arxiv.org/abs/2612.09123)  
 **领域**: 优化/理论  

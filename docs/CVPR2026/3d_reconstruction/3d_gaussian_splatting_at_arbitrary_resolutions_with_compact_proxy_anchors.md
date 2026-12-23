@@ -13,8 +13,12 @@ tags:
   - "FiLM 调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/](https://papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html)  
 **代码**: https://github.com/JungMinKyun/ARCA-GS (有)  

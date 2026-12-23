@@ -14,8 +14,12 @@ tags:
   - "WebArena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Data Protocol: Unifying Datasets for Diverse, Effective Fine-tuning of LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/](https://papernotes.org/ICLR2026/llm_agent/agent_data_protocol_unifying_datasets_for_diverse_effective_fine-tuning_of_llm_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tG6301ORHd](https://openreview.net/forum?id=tG6301ORHd)  
 **代码**: [https://agentdataprotocol.com](https://agentdataprotocol.com)  

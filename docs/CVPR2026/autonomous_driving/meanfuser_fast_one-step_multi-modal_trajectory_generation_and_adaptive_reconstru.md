@@ -13,8 +13,12 @@ tags:
   - "自适应轨迹重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeanFuser: Fast One-Step Multi-Modal Trajectory Generation and Adaptive Reconstruction via MeanFlow for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/](https://papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20060](https://arxiv.org/abs/2602.20060)  
 **代码**: [https://github.com/wjl2244/MeanFuser](https://github.com/wjl2244/MeanFuser)  

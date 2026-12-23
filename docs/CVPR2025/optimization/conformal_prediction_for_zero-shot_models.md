@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction for Zero-Shot Models
 
+**网页版**: [https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/](https://papernotes.org/CVPR2025/optimization/conformal_prediction_for_zero-shot_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.24693](https://arxiv.org/abs/2505.24693)  
 **代码**: 无  

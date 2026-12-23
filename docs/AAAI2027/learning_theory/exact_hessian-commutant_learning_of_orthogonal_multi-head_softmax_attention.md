@@ -13,8 +13,12 @@ tags:
   - "谱扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exact Hessian-Commutant Learning of Orthogonal Multi-Head Softmax Attention
 
+**网页版**: [https://papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/](https://papernotes.org/AAAI2027/learning_theory/exact_hessian-commutant_learning_of_orthogonal_multi-head_softmax_attention/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11244](https://arxiv.org/abs/2612.11244)  
 **代码**: [https://github.com/anetigone/hessian-commutant-attention](https://github.com/anetigone/hessian-commutant-attention)  

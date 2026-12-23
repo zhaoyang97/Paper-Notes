@@ -13,8 +13,12 @@ tags:
   - "load balancing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Expert Specialization for Better MoE
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/](https://papernotes.org/NeurIPS2025/llm_efficiency/advancing_expert_specialization_for_better_moe/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2505.22323](https://arxiv.org/abs/2505.22323)  
 **代码**: 无  

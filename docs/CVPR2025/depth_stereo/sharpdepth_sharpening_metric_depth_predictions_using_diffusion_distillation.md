@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SharpDepth: Sharpening Metric Depth Predictions Using Diffusion Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/](https://papernotes.org/CVPR2025/depth_stereo/sharpdepth_sharpening_metric_depth_predictions_using_diffusion_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18229](https://arxiv.org/abs/2411.18229)  
 **代码**: 无  

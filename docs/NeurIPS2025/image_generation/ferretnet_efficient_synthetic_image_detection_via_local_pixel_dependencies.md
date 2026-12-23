@@ -13,8 +13,12 @@ tags:
   - "跨模型泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FerretNet: Efficient Synthetic Image Detection via Local Pixel Dependencies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/](https://papernotes.org/NeurIPS2025/image_generation/ferretnet_efficient_synthetic_image_detection_via_local_pixel_dependencies/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20890](https://arxiv.org/abs/2509.20890)  
 **代码**: [https://github.com/xigua7105/FerretNet](https://github.com/xigua7105/FerretNet)  

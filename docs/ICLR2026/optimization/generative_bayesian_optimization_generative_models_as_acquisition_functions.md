@@ -14,8 +14,12 @@ tags:
   - "蛋白质设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Bayesian Optimization: Generative Models as Acquisition Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/](https://papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GBWkRRJrdu](https://openreview.net/forum?id=GBWkRRJrdu)  
 **代码**: 待确认  

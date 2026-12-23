@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/self-npo_data-free_diffusion_model_enhancement_via_truncated_diffusion_fine-tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-NPO: Data-Free Diffusion Model Enhancement via Truncated Diffusion Fine-Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/self-npo_data-free_diffusion_model_enhancement_via_truncated_diffusion_fine-tuni/](https://papernotes.org/AAAI2026/image_generation/self-npo_data-free_diffusion_model_enhancement_via_truncated_diffusion_fine-tuni/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.11777](https://arxiv.org/abs/2505.11777)  
 **代码**: [https://github.com/G-U-N/Diffusion-NPO](https://github.com/G-U-N/Diffusion-NPO)  

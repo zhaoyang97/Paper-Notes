@@ -14,8 +14,12 @@ tags:
   - "scale equivariance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Symmetry and Robustness: On the Role of Equivariance in Enhancing Adversarial Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/](https://papernotes.org/NeurIPS2025/llm_safety/bridging_symmetry_and_robustness_on_the_role_of_equivariance_in_enhancing_advers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16171](https://arxiv.org/abs/2510.16171)  
 **代码**: [ifratmitul/Role-of-Equivariance](https://github.com/ifratmitul/Role-of-Equivariance)  

@@ -12,8 +12,12 @@ tags:
   - "幻觉消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-SAE: Interpreting and Enhancing Vision-Language Alignment with a Unified Concept Set
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/](https://papernotes.org/NeurIPS2025/interpretability/vlsae_interpreting_and_enhancing_visionlanguage_alignment_wi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21323](https://arxiv.org/abs/2510.21323)  
 **代码**: [https://github.com/ssfgunner/VL-SAE](https://github.com/ssfgunner/VL-SAE)  

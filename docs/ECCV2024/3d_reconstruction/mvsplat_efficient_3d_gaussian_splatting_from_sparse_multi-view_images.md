@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/](https://papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14627](https://arxiv.org/abs/2403.14627)  
 **代码**: [GitHub](https://github.com/donydchen/mvsplat)  

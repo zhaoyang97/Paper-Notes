@@ -13,8 +13,12 @@ tags:
   - "视频扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashMotion: Few-Step Controllable Video Generation with Trajectory Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/](https://papernotes.org/CVPR2025/video_generation/flashmotion_few-step_controllable_video_generation_with_trajectory_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12146](https://arxiv.org/abs/2603.12146)  
 **代码**: 无  

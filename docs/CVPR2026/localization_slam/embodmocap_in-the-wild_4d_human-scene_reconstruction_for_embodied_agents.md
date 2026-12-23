@@ -13,8 +13,12 @@ tags:
   - "人形机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmbodMocap: In-the-Wild 4D Human-Scene Reconstruction for Embodied Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/](https://papernotes.org/CVPR2026/localization_slam/embodmocap_in-the-wild_4d_human-scene_reconstruction_for_embodied_agents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_EmbodMocap_In-the-Wild_4D_Human-Scene_Reconstruction_for_Embodied_Agents_CVPR_2026_paper.html)  
 **代码**: 无（论文提供 project page）  

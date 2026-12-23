@@ -13,8 +13,12 @@ tags:
   - "内容安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Replacer: Replacing Sensitive Concepts in Diffusion Models via Precision Localization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/](https://papernotes.org/CVPR2025/image_generation/concept_replacer_replacing_sensitive_concepts_in_diffusion_models_via_precision_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01244](https://arxiv.org/abs/2412.01244)  
 **代码**: [https://github.com/zhang-lingyun/ConceptReplacer](https://github.com/zhang-lingyun/ConceptReplacer)  

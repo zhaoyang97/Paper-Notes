@@ -14,8 +14,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Labels, No Problem: Training Visual Reasoners with Multimodal Verifiers
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/](https://papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H7gtryDnVK](https://openreview.net/forum?id=H7gtryDnVK)  
 **代码 / 项目主页**: [https://glab-caltech.github.io/valor/](https://glab-caltech.github.io/valor/)  

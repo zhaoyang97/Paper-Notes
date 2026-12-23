@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Outside the Policy: In-Context Steered Policy Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/](https://papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.26519](https://arxiv.org/abs/2510.26519)  
 **代码**: [GitHub](https://github.com/Celine-hxy/ICPO)  

@@ -15,8 +15,12 @@ tags:
   - "DreamBooth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Semantic Collapse in Generative Personalization with Test-Time Embedding Adjustment
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/](https://papernotes.org/ICLR2026/image_generation/mitigating_semantic_collapse_in_generative_personalization_with_test-time_embedd/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P7sPfvq7Ih](https://openreview.net/forum?id=P7sPfvq7Ih)  
 **代码**: [https://github.com/tuananhbui89/Embedding-Adjustment](https://github.com/tuananhbui89/Embedding-Adjustment)  

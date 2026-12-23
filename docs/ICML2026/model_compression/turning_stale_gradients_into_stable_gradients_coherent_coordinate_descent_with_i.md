@@ -13,8 +13,12 @@ tags:
   - "设备端学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Stale Gradients into Stable Gradients: Coherent Coordinate Descent with Implicit Landscape Smoothing for Lightweight Zeroth-Order Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/](https://papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14373](https://arxiv.org/abs/2605.14373)  
 **代码**: https://github.com/chen-dylan-liang/CoCD (有)  

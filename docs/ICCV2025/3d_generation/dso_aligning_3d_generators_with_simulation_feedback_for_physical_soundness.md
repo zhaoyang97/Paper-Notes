@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSO: Aligning 3D Generators with Simulation Feedback for Physical Soundness
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/](https://papernotes.org/ICCV2025/3d_generation/dso_aligning_3d_generators_with_simulation_feedback_for_physical_soundness/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

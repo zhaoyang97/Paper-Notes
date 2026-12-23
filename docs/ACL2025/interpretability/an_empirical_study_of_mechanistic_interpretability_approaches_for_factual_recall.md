@@ -13,8 +13,12 @@ tags:
   - "知识定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Mechanistic Interpretability Approaches for Factual Recall
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/](https://papernotes.org/ACL2025/interpretability/an_empirical_study_of_mechanistic_interpretability_approaches_for_factual_recall/)  
 **会议**: ACL 2025  
 **领域**: LLM/NLP（可解释性）  
 **关键词**: 机理可解释性、事实回忆、因果追踪、激活修补、知识定位

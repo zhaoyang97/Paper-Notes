@@ -13,8 +13,12 @@ tags:
   - "屏幕空间光线追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RainyGS: Efficient Rain Synthesis with Physically-Based Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/rainygs_efficient_rain_synthesis_with_physically-based_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21442](https://arxiv.org/abs/2503.21442)  
 **代码**: [https://pku-vcl-geometry.github.io/RainyGS/](https://pku-vcl-geometry.github.io/RainyGS/)  

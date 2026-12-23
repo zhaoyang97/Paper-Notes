@@ -13,8 +13,12 @@ tags:
   - "跨工况持久调节"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoTransolver: Learning Physics on Irregular Domains using Multi-scale Geometry Aware Physics Attention Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/](https://papernotes.org/NeurIPS2026/physics/geotransolver_learning_physics_on_irregular_domains_using_multi-scale_geometry_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.20399](https://arxiv.org/abs/2512.20399)  
 **代码**: [https://github.com/NVIDIA/physicsnemo-cfd](https://github.com/NVIDIA/physicsnemo-cfd)  

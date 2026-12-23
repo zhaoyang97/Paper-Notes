@@ -13,8 +13,12 @@ tags:
   - "financial/medical/legal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpGuard: LLM Content Moderation in Specialized Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/](https://papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.02588](https://arxiv.org/abs/2603.02588)  
 **代码**: [brightjade/ExpGuard](https://github.com/brightjade/ExpGuard)  

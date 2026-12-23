@@ -13,8 +13,12 @@ tags:
   - "人脸合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMFace-DiT: A Dual-Stream Diffusion Transformer for High-Fidelity Multimodal Face Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/](https://papernotes.org/CVPR2026/image_generation/mmface-dit_a_dual-stream_diffusion_transformer_for_high-fidelity_multimodal_face/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Krishnamurthy_MMFace-DiT_A_Dual-Stream_Diffusion_Transformer_for_High-Fidelity_Multimodal_Face_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 vcbsl/MMFace-DiT（论文称代码与数据集开源）  

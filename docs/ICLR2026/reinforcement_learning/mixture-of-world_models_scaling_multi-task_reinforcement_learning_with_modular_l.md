@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture-of-World Models: Scaling Multi-Task Reinforcement Learning with Modular Latent Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/](https://papernotes.org/ICLR2026/reinforcement_learning/mixture-of-world_models_scaling_multi-task_reinforcement_learning_with_modular_l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qUQARlAx5y](https://openreview.net/forum?id=qUQARlAx5y)  
 **代码**: 待确认  

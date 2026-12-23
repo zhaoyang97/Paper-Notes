@@ -13,8 +13,12 @@ tags:
   - "双重假设检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Auditing of AI Systems with Anytime-Valid Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/](https://papernotes.org/NeurIPS2026/llm_safety/adaptive_auditing_of_ai_systems_with_anytime-valid_guarantees/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07002](https://arxiv.org/abs/2605.07002)  
 **代码**: [https://github.com/jjfenglab/safe-adaptive-testing](https://github.com/jjfenglab/safe-adaptive-testing)  

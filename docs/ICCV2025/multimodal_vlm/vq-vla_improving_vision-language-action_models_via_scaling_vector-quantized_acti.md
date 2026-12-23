@@ -13,8 +13,12 @@ tags:
   - "机器人操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/](https://papernotes.org/ICCV2025/multimodal_vlm/vq-vla_improving_vision-language-action_models_via_scaling_vector-quantized_acti/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.01016](https://arxiv.org/abs/2507.01016)  
 **代码**: [https://github.com/VQ-VLA](https://github.com/VQ-VLA) (待确认)  

@@ -13,8 +13,12 @@ tags:
   - "人口画像路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuMA: Aligning LLMs with Sparse Cultural Values via Demographic-Aware Mixture of Adapters
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/](https://papernotes.org/ACL2026/llm_alignment/cuma_aligning_llms_with_sparse_cultural_values_via_demographic-aware_mixture_of_/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.04885](https://arxiv.org/abs/2601.04885)  
 **代码**: https://github.com/Throll/CuMA  

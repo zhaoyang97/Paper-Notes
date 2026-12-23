@@ -13,8 +13,12 @@ tags:
   - "延迟加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/](https://papernotes.org/ICLR2027/llm_pretraining/effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24814](https://arxiv.org/abs/2608.24814)  
 **领域**: 预训练  

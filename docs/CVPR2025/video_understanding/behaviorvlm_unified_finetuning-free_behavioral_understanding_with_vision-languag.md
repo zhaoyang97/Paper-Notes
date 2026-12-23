@@ -14,8 +14,12 @@ tags:
   - "量子点标记"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BehaviorVLM: Unified Finetuning-Free Behavioral Understanding with Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/](https://papernotes.org/CVPR2025/video_understanding/behaviorvlm_unified_finetuning-free_behavioral_understanding_with_vision-languag/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12176](https://arxiv.org/abs/2603.12176)  
 **代码**: 待确认  

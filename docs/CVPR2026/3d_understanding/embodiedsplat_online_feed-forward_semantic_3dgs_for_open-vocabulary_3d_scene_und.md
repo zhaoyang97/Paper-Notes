@@ -13,8 +13,12 @@ tags:
   - "语义嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmbodiedSplat: Online Feed-Forward Semantic 3DGS for Open-Vocabulary 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/](https://papernotes.org/CVPR2026/3d_understanding/embodiedsplat_online_feed-forward_semantic_3dgs_for_open-vocabulary_3d_scene_und/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04254](https://arxiv.org/abs/2603.04254)  
 **代码**: 有（项目主页 EmbodiedSplat.io）  

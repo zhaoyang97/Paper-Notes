@@ -13,8 +13,12 @@ tags:
   - "语音评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Form Speech Generation with Spoken Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/](https://papernotes.org/ICML2025/audio_speech/long-form_speech_generation_with_spoken_language_models/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2412.18603](https://arxiv.org/abs/2412.18603)  
 **代码**: [https://google.github.io/tacotron/publications/speechssm/](https://google.github.io/tacotron/publications/speechssm/)  

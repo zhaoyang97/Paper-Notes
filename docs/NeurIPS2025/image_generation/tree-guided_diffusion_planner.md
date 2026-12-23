@@ -13,8 +13,12 @@ tags:
   - "轨迹生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Guided Diffusion Planner
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/](https://papernotes.org/NeurIPS2025/image_generation/tree-guided_diffusion_planner/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.21800](https://arxiv.org/abs/2508.21800)  
 **代码**: [项目主页](https://tree-diffusion-planner.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "记忆机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM2Text: Towards Prompt-Free and Multi-Resolution Video Scene Text Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/](https://papernotes.org/CVPR2026/video_understanding/sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SAM2Text_Towards_Prompt-Free_and_Multi-Resolution_Video_Scene_Text_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/insuper-zhang/SAM2Text/  

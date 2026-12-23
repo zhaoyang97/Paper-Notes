@@ -13,8 +13,12 @@ tags:
   - "可学习提示词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Conditions for Diffusion Models in Robotic Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/](https://papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.15510](https://arxiv.org/abs/2510.15510)  
 **代码**: [https://orca-rc.github.io/](https://orca-rc.github.io/)  

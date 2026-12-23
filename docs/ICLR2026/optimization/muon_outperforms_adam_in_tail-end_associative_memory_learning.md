@@ -14,8 +14,12 @@ tags:
   - "长尾学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon Outperforms Adam in Tail-End Associative Memory Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/](https://papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=twbMFL0DMp](https://openreview.net/forum?id=twbMFL0DMp)  
 **代码**: 待确认  

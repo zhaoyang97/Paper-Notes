@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3OD: Towards Generalizable Salient Object Detection with Synthetic Data
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/](https://papernotes.org/ICLR2026/segmentation/s3od_towards_generalizable_salient_object_detection_with_synthetic_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QdCp9VTOlO](https://openreview.net/forum?id=QdCp9VTOlO)  
 **论文**: [项目主页](https://s3odproject.github.io)  

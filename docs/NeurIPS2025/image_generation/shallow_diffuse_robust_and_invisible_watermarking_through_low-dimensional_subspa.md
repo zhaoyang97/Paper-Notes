@@ -13,8 +13,12 @@ tags:
   - "频域嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shallow Diffuse: Robust and Invisible Watermarking through Low-Dimensional Subspaces in Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/](https://papernotes.org/NeurIPS2025/image_generation/shallow_diffuse_robust_and_invisible_watermarking_through_low-dimensional_subspa/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2410.21088](https://arxiv.org/abs/2410.21088)  
 **代码**: 暂无  

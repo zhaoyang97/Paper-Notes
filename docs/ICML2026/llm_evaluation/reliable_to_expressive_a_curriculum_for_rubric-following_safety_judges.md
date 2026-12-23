@@ -13,8 +13,12 @@ tags:
   - "跨标准鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable to Expressive: A Curriculum for Rubric-Following Safety Judges
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/](https://papernotes.org/ICML2026/llm_evaluation/reliable_to_expressive_a_curriculum_for_rubric-following_safety_judges/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09165](https://arxiv.org/abs/2606.09165)  
 **代码**: 待确认  

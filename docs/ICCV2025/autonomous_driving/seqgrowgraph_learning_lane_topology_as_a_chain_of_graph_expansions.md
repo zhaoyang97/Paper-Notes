@@ -7,7 +7,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeqGrowGraph: Learning Lane Topology as a Chain of Graph Expansions
+
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/](https://papernotes.org/ICCV2025/autonomous_driving/seqgrowgraph_learning_lane_topology_as_a_chain_of_graph_expansions/)  
 
 ## 元信息
 - **会议**: ICCV 2025

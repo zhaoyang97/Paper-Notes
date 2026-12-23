@@ -13,8 +13,12 @@ tags:
   - "全局-局部引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Compression Commander: Plug-and-Play Inference Acceleration for High-Resolution Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/](https://papernotes.org/AAAI2026/vlm_efficiency/global_compression_commander_plug-and-play_inference_acceler/)  
 **会议**: AAAI 2026  
 **arXiv**: [2501.05179](https://arxiv.org/abs/2501.05179)  
 **代码**: [https://github.com/xuyang-liu16/GlobalCom2](https://github.com/xuyang-liu16/GlobalCom2)  

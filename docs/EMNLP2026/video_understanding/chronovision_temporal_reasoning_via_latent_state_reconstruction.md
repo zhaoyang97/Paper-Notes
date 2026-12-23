@@ -13,8 +13,12 @@ tags:
   - "视频问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoVision: Temporal Reasoning via Latent State Reconstruction
 
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/](https://papernotes.org/EMNLP2026/video_understanding/chronovision_temporal_reasoning_via_latent_state_reconstruction/)  
 **会议**: EMNLP 2026  
 **论文**: [https://aclanthology.org/2026.emnlp-main.791/](https://aclanthology.org/2026.emnlp-main.791/)  
 **代码**: [https://pediamedai.com/Cognition-MLLM/ChronoVision/](https://pediamedai.com/Cognition-MLLM/ChronoVision/)  

@@ -13,8 +13,12 @@ tags:
   - "优化稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditioned Initialization for Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/](https://papernotes.org/ICLR2026/llm_pretraining/conditioned_initialization_for_attention/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cKNOCYPo2W](https://openreview.net/forum?id=cKNOCYPo2W)  
 **代码**: 待确认  

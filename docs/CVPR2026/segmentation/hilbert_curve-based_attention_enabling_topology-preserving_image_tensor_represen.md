@@ -13,8 +13,12 @@ tags:
   - "无人机巡检"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert Curve-Based Attention Enabling Topology-Preserving Image Tensor Representation for Semantic Segmentation Network
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/](https://papernotes.org/CVPR2026/segmentation/hilbert_curve-based_attention_enabling_topology-preserving_image_tensor_represen/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Hilbert_Curve-Based_Attention_Enabling_Topology-Preserving_Image_Tensor_Representation_for_Semantic_CVPR_2026_paper.html)  
 **代码**: https://github.com/mumu-k/TPSegformer  

@@ -13,8 +13,12 @@ tags:
   - "自主系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detection of Unknown Unknowns in Autonomous Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/](https://papernotes.org/ICLR2026/time_series/detection_of_unknown_unknowns_in_autonomous_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=GrsofC2FqF](https://openreview.net/forum?id=GrsofC2FqF)  
 **代码**: https://github.com/ImpactLabASU/U2Recognition  

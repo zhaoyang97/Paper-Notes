@@ -13,8 +13,12 @@ tags:
   - "CLIP/SigLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware Batch Sampling Improves Language-Image Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/](https://papernotes.org/CVPR2026/multimodal_vlm/concept-aware_batch_sampling_improves_language-image_pretraining/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghosh_Concept-Aware_Batch_Sampling_Improves_Language-Image_Pretraining_CVPR_2026_paper.html)  
 **代码**: https://cabs-vlp.github.io  

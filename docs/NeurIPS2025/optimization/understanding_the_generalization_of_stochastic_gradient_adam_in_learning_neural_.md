@@ -14,8 +14,12 @@ tags:
   - "feature learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Generalization of Stochastic Gradient Adam in Learning Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/](https://papernotes.org/NeurIPS2025/optimization/understanding_the_generalization_of_stochastic_gradient_adam_in_learning_neural_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11354](https://arxiv.org/abs/2510.11354)  
 **代码**: 无  

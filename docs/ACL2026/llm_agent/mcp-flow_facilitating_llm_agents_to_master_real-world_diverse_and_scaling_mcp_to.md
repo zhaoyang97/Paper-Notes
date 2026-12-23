@@ -12,8 +12,12 @@ tags:
   - "大规模基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP-Flow: Facilitating LLM Agents to Master Real-World, Diverse and Scaling MCP Tools
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/](https://papernotes.org/ACL2026/llm_agent/mcp-flow_facilitating_llm_agents_to_master_real-world_diverse_and_scaling_mcp_to/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.24284](https://arxiv.org/abs/2510.24284)  
 **代码**: [https://github.com/wwh0411/MCP-Flow](https://github.com/wwh0411/MCP-Flow)  

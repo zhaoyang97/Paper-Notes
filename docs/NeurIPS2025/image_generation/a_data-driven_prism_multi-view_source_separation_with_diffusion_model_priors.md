@@ -13,8 +13,12 @@ tags:
   - "Bayesian inverse problem"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Data-Driven Prism: Multi-View Source Separation with Diffusion Model Priors
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/](https://papernotes.org/NeurIPS2025/image_generation/a_data-driven_prism_multi-view_source_separation_with_diffusion_model_priors/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.05205](https://arxiv.org/abs/2510.05205)  
 **代码**: [GitHub](https://github.com/swagnercarena/DDPRISM)  

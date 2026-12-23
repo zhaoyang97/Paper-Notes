@@ -12,8 +12,12 @@ tags:
   - "形式语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Counting Power of Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/](https://papernotes.org/ICLR2026/others/the_counting_power_of_transformers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.11199](https://arxiv.org/abs/2505.11199)  
 **代码**: 无  

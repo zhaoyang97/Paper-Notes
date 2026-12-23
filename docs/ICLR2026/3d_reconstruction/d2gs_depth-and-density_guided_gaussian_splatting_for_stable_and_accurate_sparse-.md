@@ -13,8 +13,12 @@ tags:
   - "鲁棒性度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D²GS: Depth-and-Density Guided Gaussian Splatting for Stable and Accurate Sparse-View Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/](https://papernotes.org/ICLR2026/3d_reconstruction/d2gs_depth-and-density_guided_gaussian_splatting_for_stable_and_accurate_sparse-/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7yvz93kBw9](https://openreview.net/forum?id=7yvz93kBw9)  
 **代码**: [项目页](https://insta360-research-team.github.io/DDGS-website/)  

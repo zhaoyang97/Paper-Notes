@@ -13,8 +13,12 @@ tags:
   - "损失不连续"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08489](https://arxiv.org/abs/2407.08489)  
 **代码**: [https://PointAxis.github.io/](https://PointAxis.github.io/)  

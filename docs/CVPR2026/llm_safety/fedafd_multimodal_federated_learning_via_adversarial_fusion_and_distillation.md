@@ -13,8 +13,12 @@ tags:
   - "Model Heterogeneity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedAFD: Multimodal Federated Learning via Adversarial Fusion and Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/](https://papernotes.org/CVPR2026/llm_safety/fedafd_multimodal_federated_learning_via_adversarial_fusion_and_distillation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04890](https://arxiv.org/abs/2603.04890)  
 **代码**: [Chao2433/FedAFD](https://github.com/Chao2433/FedAFD)  

@@ -13,8 +13,12 @@ tags:
   - "延迟控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs Can Achieve High-quality Simultaneous Machine Translation as Efficiently as Offline
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/](https://papernotes.org/ACL2025/multilingual_mt/llms_can_achieve_high-quality_simultaneous_machine_translation_as_efficiently_as/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.09570](https://arxiv.org/abs/2504.09570)  
 **代码**: 无  

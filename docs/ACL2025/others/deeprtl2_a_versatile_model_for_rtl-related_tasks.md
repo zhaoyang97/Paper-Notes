@@ -12,8 +12,12 @@ tags:
   - "GRIT训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepRTL2: A Versatile Model for RTL-Related Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/](https://papernotes.org/ACL2025/others/deeprtl2_a_versatile_model_for_rtl-related_tasks/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15697](https://arxiv.org/abs/2506.15697)  
 **代码**: 无（数据集和benchmark可能公开）  

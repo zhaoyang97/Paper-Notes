@@ -13,8 +13,12 @@ tags:
   - "3D视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Object Relation Encoding for Better 3D Spatial Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/](https://papernotes.org/CVPR2026/3d_understanding/scalable_object_relation_encoding_for_better_3d_spatial_reasoning_in_large_langu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24721](https://arxiv.org/abs/2603.24721)  
 **代码**: [https://github.com/oceanflowlab/QuatRoPE](https://github.com/oceanflowlab/QuatRoPE)  

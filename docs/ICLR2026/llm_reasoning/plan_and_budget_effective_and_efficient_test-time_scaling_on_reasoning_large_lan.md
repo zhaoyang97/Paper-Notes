@@ -13,8 +13,12 @@ tags:
   - "推理LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plan and Budget: Effective and Efficient Test-Time Scaling on Reasoning LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/](https://papernotes.org/ICLR2026/llm_reasoning/plan_and_budget_effective_and_efficient_test-time_scaling_on_reasoning_large_lan/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.16122](https://arxiv.org/abs/2505.16122)  
 **代码**: [github.com/junhongmit/P-and-B](https://github.com/junhongmit/P-and-B)  

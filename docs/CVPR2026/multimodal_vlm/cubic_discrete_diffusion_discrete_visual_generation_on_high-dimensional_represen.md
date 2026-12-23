@@ -13,8 +13,12 @@ tags:
   - "统一多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cubic Discrete Diffusion: Discrete Visual Generation on High-Dimensional Representation Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/](https://papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19232](https://arxiv.org/abs/2603.19232)  
 **代码**: [GitHub](https://github.com/YuqingWang1029/CubiD)  

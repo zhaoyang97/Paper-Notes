@@ -13,8 +13,12 @@ tags:
   - "交互式探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/](https://papernotes.org/ICLR2026/llm_agent/newtonbench_benchmarking_generalizable_scientific_law_discovery_in_llm_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.07172](https://arxiv.org/abs/2510.07172)  
 **代码**: 有  

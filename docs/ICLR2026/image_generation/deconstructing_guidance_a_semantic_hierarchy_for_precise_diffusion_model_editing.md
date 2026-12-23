@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconstructing Guidance: A Semantic Hierarchy for Precise Diffusion Model Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/](https://papernotes.org/ICLR2026/image_generation/deconstructing_guidance_a_semantic_hierarchy_for_precise_diffusion_model_editing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nLikuHmC98](https://openreview.net/forum?id=nLikuHmC98)  
 **代码**: 待开源（补充材料含源码，论文发表后公开）  

@@ -13,8 +13,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Play Multi-Follower Bayesian Stackelberg Games
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_play_multi-follower_bayesian_stackelberg_games/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01387](https://arxiv.org/abs/2510.01387)  
 **代码**: 无  

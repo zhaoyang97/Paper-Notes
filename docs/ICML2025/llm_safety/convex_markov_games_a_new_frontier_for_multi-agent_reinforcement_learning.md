@@ -15,8 +15,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Markov Games: A New Frontier for Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/](https://papernotes.org/ICML2025/llm_safety/convex_markov_games_a_new_frontier_for_multi-agent_reinforcement_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2410.16600](https://arxiv.org/abs/2410.16600)  
 **代码**: 未开源  

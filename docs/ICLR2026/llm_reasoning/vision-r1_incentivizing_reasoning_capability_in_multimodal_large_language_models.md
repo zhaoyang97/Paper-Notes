@@ -13,8 +13,12 @@ tags:
   - "冷启动初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-R1: Incentivizing Reasoning Capability in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/vision-r1_incentivizing_reasoning_capability_in_multimodal_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.06749](https://arxiv.org/abs/2503.06749)  
 **代码**: [GitHub](https://github.com/Osilly/Vision-R1)  

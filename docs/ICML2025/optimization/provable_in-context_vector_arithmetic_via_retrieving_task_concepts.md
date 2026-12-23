@@ -15,8 +15,12 @@ tags:
   - "OOD generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable In-Context Vector Arithmetic via Retrieving Task Concepts
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/](https://papernotes.org/ICML2025/optimization/provable_in-context_vector_arithmetic_via_retrieving_task_concepts/)  
 **会议**: ICML2025  
 **arXiv**: [2508.09820](https://arxiv.org/abs/2508.09820)  
 **代码**: 无  

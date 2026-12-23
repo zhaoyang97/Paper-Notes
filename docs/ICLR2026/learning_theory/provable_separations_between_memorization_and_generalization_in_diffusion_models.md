@@ -13,8 +13,12 @@ tags:
   - "网络逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Separations between Memorization and Generalization in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/provable_separations_between_memorization_and_generalization_in_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=42gfTZzyvV](https://openreview.net/forum?id=42gfTZzyvV)  
 **代码**: 待确认  

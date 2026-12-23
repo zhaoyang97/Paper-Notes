@@ -13,8 +13,12 @@ tags:
   - "视觉幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VistaQA: Benchmarking Joint Visual Question Answering and Pixel-Level Evidence
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/](https://papernotes.org/NeurIPS2026/multimodal_vlm/vistaqa_benchmarking_joint_visual_question_answering_and_pixel-level_evidence/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20676](https://arxiv.org/abs/2605.20676)  
 **OpenReview**: [https://openreview.net/forum?id=26ADcnvSjf](https://openreview.net/forum?id=26ADcnvSjf)  

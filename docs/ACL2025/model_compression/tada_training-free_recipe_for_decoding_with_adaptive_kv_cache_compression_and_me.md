@@ -8,8 +8,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaDA: Training-free recipe for Decoding with Adaptive KV Cache Compression and Mean-centering
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/](https://papernotes.org/ACL2025/model_compression/tada_training-free_recipe_for_decoding_with_adaptive_kv_cache_compression_and_me/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04642](https://arxiv.org/abs/2506.04642)  
 **代码**: 无  

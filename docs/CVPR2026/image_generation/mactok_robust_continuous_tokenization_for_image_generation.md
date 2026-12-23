@@ -13,8 +13,12 @@ tags:
   - "KL-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacTok: Robust Continuous Tokenization for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/](https://papernotes.org/CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_MacTok_Robust_Continuous_Tokenization_for_Image_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

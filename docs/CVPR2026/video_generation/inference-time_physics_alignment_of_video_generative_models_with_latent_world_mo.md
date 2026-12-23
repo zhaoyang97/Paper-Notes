@@ -12,8 +12,12 @@ tags:
   - "奖励引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-time Physics Alignment of Video Generative Models with Latent World Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/](https://papernotes.org/CVPR2026/video_generation/inference-time_physics_alignment_of_video_generative_models_with_latent_world_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_Inference-time_Physics_Alignment_of_Video_Generative_Models_with_Latent_World_CVPR_2026_paper.html)  
 **代码**: https://github.com/facebookresearch/WMReward  

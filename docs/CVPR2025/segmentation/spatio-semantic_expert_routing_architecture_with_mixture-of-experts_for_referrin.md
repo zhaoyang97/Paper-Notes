@@ -15,8 +15,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Semantic Expert Routing Architecture with Mixture-of-Experts for Referring Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/](https://papernotes.org/CVPR2025/segmentation/spatio-semantic_expert_routing_architecture_with_mixture-of-experts_for_referrin/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12538](https://arxiv.org/abs/2603.12538)  
 **代码**: 待确认  

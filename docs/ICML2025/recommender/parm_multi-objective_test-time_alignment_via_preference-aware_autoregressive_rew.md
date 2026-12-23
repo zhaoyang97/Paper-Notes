@@ -13,8 +13,12 @@ tags:
   - "PBLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARM: Multi-Objective Test-Time Alignment via Preference-Aware Autoregressive Reward Model
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/](https://papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.06274](https://arxiv.org/abs/2505.06274)  
 **代码**: 无  

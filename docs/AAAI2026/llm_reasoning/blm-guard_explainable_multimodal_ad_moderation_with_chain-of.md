@@ -13,8 +13,12 @@ tags:
   - "跨模态不一致检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLM-Guard: Explainable Multimodal Ad Moderation with Chain-of-Thought and Policy-Aligned Rewards
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/](https://papernotes.org/AAAI2026/llm_reasoning/blm-guard_explainable_multimodal_ad_moderation_with_chain-of/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.18193](https://arxiv.org/abs/2602.18193)  
 **代码**: 无  

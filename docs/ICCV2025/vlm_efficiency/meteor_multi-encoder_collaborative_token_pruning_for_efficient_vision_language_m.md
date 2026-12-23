@@ -13,8 +13,12 @@ tags:
   - "特征秩分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/](https://papernotes.org/ICCV2025/vlm_efficiency/meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20842](https://arxiv.org/abs/2507.20842)  
 **代码**: [https://github.com/YuchenLiu98/METEOR](https://github.com/YuchenLiu98/METEOR)  

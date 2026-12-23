@@ -14,8 +14,12 @@ tags:
   - "标准作业程序 (SoP)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/](https://papernotes.org/EMNLP2026/llm_agent/trace2skill_distill_trajectory_local_lessons_into_transferable_agent_skills/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.758.pdf)  
 **代码**: [https://github.com/Qwen-Applications/Trace2Skill](https://github.com/Qwen-Applications/Trace2Skill)  

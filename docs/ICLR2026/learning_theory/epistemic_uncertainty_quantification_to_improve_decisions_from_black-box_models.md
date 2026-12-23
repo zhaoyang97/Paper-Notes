@@ -14,8 +14,12 @@ tags:
   - "LLM 级联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Epistemic Uncertainty Quantification To Improve Decisions From Black-Box Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/](https://papernotes.org/ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JfiwaTxhI8](https://openreview.net/forum?id=JfiwaTxhI8)  
 **代码**: 待确认  

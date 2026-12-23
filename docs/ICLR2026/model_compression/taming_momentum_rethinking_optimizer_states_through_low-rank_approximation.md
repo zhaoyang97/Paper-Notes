@@ -14,8 +14,12 @@ tags:
   - "Muon"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Momentum: Rethinking Optimizer States Through Low-Rank Approximation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/](https://papernotes.org/ICLR2026/model_compression/taming_momentum_rethinking_optimizer_states_through_low-rank_approximation/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.24283](https://arxiv.org/abs/2602.24283)  
 **代码**: [github.com/mrflogs/LoRA-Pre](https://github.com/mrflogs/LoRA-Pre)  

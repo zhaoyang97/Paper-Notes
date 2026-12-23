@@ -13,8 +13,12 @@ tags:
   - "多目标跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniTrack: Omnidirectional Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/](https://papernotes.org/CVPR2025/video_understanding/omnidirectional_multi-object_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04565](https://arxiv.org/abs/2503.04565)  
 **代码**: [GitHub](https://github.com/xifen523/OmniTrack)  

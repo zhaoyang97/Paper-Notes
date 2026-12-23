@@ -13,8 +13,12 @@ tags:
   - "局部判别线索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Effective Sign Features without Text for Gloss-free Sign Language Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/](https://papernotes.org/CVPR2026/human_understanding/learning_effective_sign_features_without_text_for_gloss-free_sign_language_trans/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gan_Learning_Effective_Sign_Features_without_Text_for_Gloss-free_Sign_Language_CVPR_2026_paper.html)  
 **代码**: 待确认  

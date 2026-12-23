@@ -13,8 +13,12 @@ tags:
   - "零样本基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TALES: Text Adventure Learning Environment Suite
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/](https://papernotes.org/NeurIPS2026/llm_reasoning/tales_text_adventure_learning_environment_suite/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2504.14128](https://arxiv.org/abs/2504.14128)  
 **代码**: [https://microsoft.github.io/tale-suite](https://microsoft.github.io/tale-suite)  

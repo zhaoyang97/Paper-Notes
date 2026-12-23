@@ -15,8 +15,12 @@ tags:
   - "狭窄检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vascular Anatomy-aware Self-supervised Pre-training for X-ray Angiogram Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/](https://papernotes.org/AAAI2026/medical_imaging/vascular_anatomy-aware_self-supervised_pre-training_for_x-ray_angiogram_analysis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.11536](https://arxiv.org/abs/2602.11536)  
 **代码**: [GitHub](https://github.com/Dxhuang-CASIA/XA-SSL)  

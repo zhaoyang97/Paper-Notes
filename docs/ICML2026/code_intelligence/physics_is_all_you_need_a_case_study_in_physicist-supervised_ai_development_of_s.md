@@ -13,8 +13,12 @@ tags:
   - "可解释代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/](https://papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30353](https://arxiv.org/abs/2605.30353)  
 **代码**: https://github.com/MinhMPA/clax-pt  

@@ -13,8 +13,12 @@ tags:
   - "自我修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Principle Discovery for Language Model Self-Improvement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/](https://papernotes.org/NeurIPS2025/interpretability/latent_principle_discovery_for_language_model_self-improvement/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16927](https://arxiv.org/abs/2505.16927)  
 **代码**: 无  

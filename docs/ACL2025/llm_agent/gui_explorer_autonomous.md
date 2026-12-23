@@ -13,8 +13,12 @@ tags:
   - "knowledge extraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI-explorer: Autonomous Exploration and Mining of Transition-aware Knowledge for GUI Agent
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/](https://papernotes.org/ACL2025/llm_agent/gui_explorer_autonomous/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16827](https://arxiv.org/abs/2505.16827)  
 **代码**: [https://github.com/JiuTian-VL/GUI-explorer](https://github.com/JiuTian-VL/GUI-explorer)  

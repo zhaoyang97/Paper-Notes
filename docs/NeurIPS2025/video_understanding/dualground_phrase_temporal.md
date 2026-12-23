@@ -13,8 +13,12 @@ tags:
   - "高亮检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualGround: Structured Phrase and Sentence-Level Temporal Grounding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/](https://papernotes.org/NeurIPS2025/video_understanding/dualground_phrase_temporal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20244](https://arxiv.org/abs/2510.20244)  
 **代码**: 无  

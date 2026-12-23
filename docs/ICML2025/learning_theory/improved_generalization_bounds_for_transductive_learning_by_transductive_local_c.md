@@ -15,8 +15,12 @@ tags:
   - "无放回抽样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Generalization Bounds for Transductive Learning by Transductive Local Complexity and Its Applications
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/](https://papernotes.org/ICML2025/learning_theory/improved_generalization_bounds_for_transductive_learning_by_transductive_local_c/)  
 **会议**: ICML2025  
 **arXiv**: [2309.16858](https://arxiv.org/abs/2309.16858)  
 **代码**: 无  

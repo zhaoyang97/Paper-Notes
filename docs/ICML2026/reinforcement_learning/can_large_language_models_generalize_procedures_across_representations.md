@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Generalize Procedures Across Representations?
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/](https://papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/)  
 **会议**: ICML2026  
 **arXiv**: [2602.03542](https://arxiv.org/abs/2602.03542)  
 **代码**: 有 (论文附带数据集与代码)  

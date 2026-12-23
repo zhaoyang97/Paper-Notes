@@ -13,8 +13,12 @@ tags:
   - "代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Convergence Rate of Ray Search Optimization for Query-Efficient Hard-Label Attacks
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/](https://papernotes.org/AAAI2026/llm_safety/improving_the_convergence_rate_of_ray_search_optimization_for_query-efficient_ha/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2512.21241](https://arxiv.org/abs/2512.21241)  
 **代码**: 无  

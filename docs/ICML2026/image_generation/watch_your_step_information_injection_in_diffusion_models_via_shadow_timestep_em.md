@@ -14,8 +14,12 @@ tags:
   - "隐写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Watch Your Step: Information Injection in Diffusion Models via Shadow Timestep Embedding
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/](https://papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00935](https://arxiv.org/abs/2605.00935)  
 **代码**: 论文中未明确给出  

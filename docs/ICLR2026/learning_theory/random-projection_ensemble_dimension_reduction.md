@@ -13,8 +13,12 @@ tags:
   - "收敛速率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random-Projection Ensemble Dimension Reduction
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/](https://papernotes.org/ICLR2026/learning_theory/random-projection_ensemble_dimension_reduction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Cl84lwpdv](https://openreview.net/forum?id=1Cl84lwpdv)  
 **领域**: 学习理论 / 充分降维  

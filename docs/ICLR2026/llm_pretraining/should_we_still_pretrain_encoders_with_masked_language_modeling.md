@@ -13,8 +13,12 @@ tags:
   - "两阶段预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Should We Still Pretrain Encoders with Masked Language Modeling?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jpz7e3jhRq](https://openreview.net/forum?id=jpz7e3jhRq)  
 **代码**: https://hf.co/MLMvsCLM ｜ https://github.com/Nicolas-BZRD/EuroBERT/tree/MLM_vs_CLM  

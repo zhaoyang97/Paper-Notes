@@ -13,8 +13,12 @@ tags:
   - "学习排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDS-VQA: Model-Informed Data Selection for Video Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/](https://papernotes.org/CVPR2026/video_understanding/mds-vqa_model-informed_data_selection_for_video_quality_assessment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_MDS-VQA_Model-Informed_Data_Selection_for_Video_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: https://github.com/Multimedia-Analytics-Laboratory/MDS-VQA  

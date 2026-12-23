@@ -7,8 +7,12 @@ tags:
   - "VLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?
 
+- **网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/)
 - **会议**: ICLR 2026
 - **arXiv**: [2603.07888](https://arxiv.org/abs/2603.07888)
 - **代码**: [GitHub](https://github.com/krafton-ai/VLM-SubtleBench) / [Dataset](https://huggingface.co/datasets/KRAFTON/VLM-SubtleBench)

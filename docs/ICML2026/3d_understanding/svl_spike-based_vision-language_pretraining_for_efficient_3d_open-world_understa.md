@@ -13,8 +13,12 @@ tags:
   - "神经形态硬件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVL: Spike-based Vision-Language Pretraining for Efficient 3D Open-World Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/](https://papernotes.org/ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2505.17674](https://arxiv.org/abs/2505.17674)  
 **代码**: 有（论文中标注 "Code is available at SVL"）  

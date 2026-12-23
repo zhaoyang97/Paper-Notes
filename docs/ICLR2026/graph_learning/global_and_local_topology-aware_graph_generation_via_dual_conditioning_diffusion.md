@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global and Local Topology-Aware Graph Generation via Dual Conditioning Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/](https://papernotes.org/ICLR2026/graph_learning/global_and_local_topology-aware_graph_generation_via_dual_conditioning_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IZV9k5BGxi](https://openreview.net/forum?id=IZV9k5BGxi)  
 **代码**: 待确认  

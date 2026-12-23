@@ -13,8 +13,12 @@ tags:
   - "ρ-正则性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Good Allocations from Bad Estimates
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/](https://papernotes.org/ICLR2026/causal_inference/good_allocations_from_bad_estimates/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rxZdaKhu2I](https://openreview.net/forum?id=rxZdaKhu2I)  
 **代码**: 待确认  

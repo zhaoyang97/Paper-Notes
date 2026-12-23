@@ -12,8 +12,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemBN: Robust Test-Time Adaptation via Batch Norm with Statistics Memory
 
+**网页版**: [https://papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/](https://papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)  
 **会议**: ECCV 2024  
 **作者**: Juwon Kang, Nayeong Kim, Jungseul Ok, Suha Kwak
 **代码**: 无  

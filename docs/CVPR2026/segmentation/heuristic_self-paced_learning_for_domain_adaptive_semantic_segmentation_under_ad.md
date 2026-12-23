@@ -12,8 +12,12 @@ tags:
   - "恶劣天气"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/](https://papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24322](https://arxiv.org/abs/2603.24322)  
 **代码**: 无  

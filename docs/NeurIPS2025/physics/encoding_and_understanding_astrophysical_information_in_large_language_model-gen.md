@@ -13,8 +13,12 @@ tags:
   - "物理编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Encoding and Understanding Astrophysical Information in Large Language Model-Generated Summaries
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/](https://papernotes.org/NeurIPS2025/physics/encoding_and_understanding_astrophysical_information_in_large_language_model-gen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.14685](https://arxiv.org/abs/2511.14685)  
 **代码**: 无  

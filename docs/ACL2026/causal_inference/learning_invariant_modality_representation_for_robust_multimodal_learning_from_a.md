@@ -13,8 +13,12 @@ tags:
   - "虚拟环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Invariant Modality Representation for Robust Multimodal Learning from a Causal Inference Perspective
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/](https://papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18460](https://arxiv.org/abs/2604.18460)  
 **代码**: [GitHub](https://github.com/TmacMai/CmIR)  

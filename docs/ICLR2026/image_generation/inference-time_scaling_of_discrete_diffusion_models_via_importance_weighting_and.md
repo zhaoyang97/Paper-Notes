@@ -13,8 +13,12 @@ tags:
   - "推理时对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Scaling of Discrete Diffusion Models via Importance Weighting and Optimal Proposal Design
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_discrete_diffusion_models_via_importance_weighting_and/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7wbrFQvfdH](https://openreview.net/forum?id=7wbrFQvfdH)  
 **代码**: 未公开  

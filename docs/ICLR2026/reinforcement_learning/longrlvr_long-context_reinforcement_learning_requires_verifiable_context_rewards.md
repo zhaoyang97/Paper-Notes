@@ -14,8 +14,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/](https://papernotes.org/ICLR2026/reinforcement_learning/longrlvr_long-context_reinforcement_learning_requires_verifiable_context_rewards/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02146](https://arxiv.org/abs/2603.02146)  
 **代码**: [real-absolute-AI/LongRLVR](https://github.com/real-absolute-AI/LongRLVR)  

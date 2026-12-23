@@ -13,8 +13,12 @@ tags:
   - "上下文 belief 估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Adaptation of Behavioral Foundation Models to Unseen Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/](https://papernotes.org/ICLR2026/reinforcement_learning/zero-shot_adaptation_of_behavioral_foundation_models_to_unseen_dynamics/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dBDBg4WF4F](https://openreview.net/forum?id=dBDBg4WF4F)  
 **代码**: 待确认  

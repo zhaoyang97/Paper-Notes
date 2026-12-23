@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDoP: Auto-regressive Camera Trajectory Generation as a Director of Photography
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/](https://papernotes.org/ICCV2025/multimodal_vlm/gendop_auto-regressive_camera_trajectory_generation_as_a_director_of_photography/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07083](https://arxiv.org/abs/2504.07083)  
 **代码**: [项目主页](https://kszpxxzmc.github.io/GenDoP/)  

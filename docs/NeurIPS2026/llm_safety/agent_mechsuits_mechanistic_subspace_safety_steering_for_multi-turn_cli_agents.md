@@ -13,8 +13,12 @@ tags:
   - "多轮轨迹安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/](https://papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.22673](https://arxiv.org/abs/2606.22673)  
 **OpenReview**: [https://openreview.net/forum?id=GAW18QTdGu](https://openreview.net/forum?id=GAW18QTdGu)  

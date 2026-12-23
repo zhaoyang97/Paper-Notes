@@ -13,8 +13,12 @@ tags:
   - "思维链推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U-Mind: A Unified Framework for Real-Time Multimodal Interaction with Audiovisual Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/](https://papernotes.org/CVPR2026/video_generation/u-mind_a_unified_framework_for_real-time_multimodal_interaction_with_audiovisual/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23739](https://arxiv.org/abs/2602.23739)  
 **代码**: 无  

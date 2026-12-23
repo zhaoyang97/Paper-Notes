@@ -13,8 +13,12 @@ tags:
   - "视频稳定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating 2D Camera Motion with Hybrid Motion Basis
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/](https://papernotes.org/ICCV2025/localization_slam/estimating_2d_camera_motion_with_hybrid_motion_basis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22480](https://arxiv.org/abs/2507.22480)  
 **代码**: [lhaippp.github.io/CamFlow](https://lhaippp.github.io/CamFlow/)  

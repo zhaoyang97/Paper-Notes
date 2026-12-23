@@ -13,8 +13,12 @@ tags:
   - "时间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond CVaR: Leveraging Static Spectral Risk Measures for Enhanced Decision-Making in Distributional Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/](https://papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.02087](https://arxiv.org/abs/2501.02087)  
 **代码**: 无  

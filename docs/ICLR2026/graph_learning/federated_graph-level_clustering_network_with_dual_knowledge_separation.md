@@ -13,8 +13,12 @@ tags:
   - "图核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Federated Graph-Level Clustering Network with Dual Knowledge Separation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/](https://papernotes.org/ICLR2026/graph_learning/federated_graph-level_clustering_network_with_dual_knowledge_separation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FwKFjBX0PK](https://openreview.net/forum?id=FwKFjBX0PK)  
 **代码**: 待确认  

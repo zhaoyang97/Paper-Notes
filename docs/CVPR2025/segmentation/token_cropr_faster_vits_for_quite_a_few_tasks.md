@@ -12,8 +12,12 @@ tags:
   - "多任务通用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token CropR: Faster ViTs for Quite a Few Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/](https://papernotes.org/CVPR2025/segmentation/token_cropr_faster_vits_for_quite_a_few_tasks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00965](https://arxiv.org/abs/2412.00965)  
 **代码**: [GitHub](https://github.com/benbergner/cropr)  

@@ -13,8 +13,12 @@ tags:
   - "轨迹筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Efficiency and Efficacy in WebAgent via Enabling Info-Rich Seeking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/](https://papernotes.org/ICLR2026/llm_agent/empowering_efficiency_and_efficacy_in_webagent_via_enabling_info-rich_seeking/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MVFGY1nS6b](https://openreview.net/forum?id=MVFGY1nS6b)  
 **代码**: 待确认  

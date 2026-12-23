@@ -13,8 +13,12 @@ tags:
   - "prototype"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/](https://papernotes.org/ICLR2026/self_supervised/fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.16877](https://arxiv.org/abs/2510.16877)  
 **代码**: [GitHub](https://github.com/gfyddha/Fly-CL)  

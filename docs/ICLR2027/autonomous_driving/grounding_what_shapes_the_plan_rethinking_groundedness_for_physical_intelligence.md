@@ -12,8 +12,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/](https://papernotes.org/ICLR2027/autonomous_driving/grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07521](https://arxiv.org/abs/2610.07521)  
 **OpenReview**: [https://openreview.net/forum?id=nYiGxv1qqJ](https://openreview.net/forum?id=nYiGxv1qqJ)  

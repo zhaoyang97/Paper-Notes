@@ -13,8 +13,12 @@ tags:
   - "多模态条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multi-Modal Interactive and Reactive 3D Motion Generation via Rectified Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/](https://papernotes.org/ICLR2026/human_understanding/unified_multi-modal_interactive_and_reactive_3d_motion_generation_via_rectified_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QaAgHKbJop](https://openreview.net/forum?id=QaAgHKbJop)  
 **论文**: [项目页](https://gprerit96.github.io/dualflow-page)  

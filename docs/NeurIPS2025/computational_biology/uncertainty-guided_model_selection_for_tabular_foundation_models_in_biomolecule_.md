@@ -13,8 +13,12 @@ tags:
   - "模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Guided Model Selection for Tabular Foundation Models in Biomolecule Efficacy Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/](https://papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/)  
 **会议**: NeurIPS 2025 (Workshop: Multi-modal Foundation Models for Life Sciences)  
 **arXiv**: [2510.02476](https://arxiv.org/abs/2510.02476)  
 **代码**: 无  

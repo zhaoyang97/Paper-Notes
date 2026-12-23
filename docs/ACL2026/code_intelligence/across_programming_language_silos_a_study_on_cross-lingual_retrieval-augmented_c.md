@@ -13,8 +13,12 @@ tags:
   - "代码检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Across Programming Language Silos: A Study on Cross-Lingual Retrieval-Augmented Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/](https://papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.03535](https://arxiv.org/abs/2506.03535)  
 **代码**: [GitHub](https://github.com/icip-cas/Cross-Lingual-RACG)  

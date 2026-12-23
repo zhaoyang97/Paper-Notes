@@ -13,8 +13,12 @@ tags:
   - "运动迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/](https://papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.03736](https://arxiv.org/abs/2404.03736)  
 **代码**: [https://github.com/JarrentWu1031/SC4D](https://github.com/JarrentWu1031/SC4D)  

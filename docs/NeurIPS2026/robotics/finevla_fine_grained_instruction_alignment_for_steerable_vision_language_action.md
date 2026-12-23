@@ -13,8 +13,12 @@ tags:
   - "双臂协同操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineVLA: Fine-Grained Instruction Alignment for Steerable Vision-Language-Action Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/](https://papernotes.org/NeurIPS2026/robotics/finevla_fine_grained_instruction_alignment_for_steerable_vision_language_action/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27284](https://arxiv.org/abs/2605.27284)  
 **代码**: [https://finevla.xlang.ai/](https://finevla.xlang.ai/)  

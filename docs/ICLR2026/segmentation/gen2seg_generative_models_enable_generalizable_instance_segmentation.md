@@ -14,8 +14,12 @@ tags:
   - "类别无关分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gen2seg: Generative Models Enable Generalizable Instance Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/](https://papernotes.org/ICLR2026/segmentation/gen2seg_generative_models_enable_generalizable_instance_segmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cSpjHOf04S](https://openreview.net/forum?id=cSpjHOf04S)  
 **代码**: [reachomk.github.io/gen2seg](https://reachomk.github.io/gen2seg)  

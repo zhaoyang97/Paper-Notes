@@ -13,8 +13,12 @@ tags:
   - "网络压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Unseen Frontier: Pushing the Limits of LLM Sparsity with Surrogate-Free ADMM
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/](https://papernotes.org/ICLR2026/model_compression/the_unseen_frontier_pushing_the_limits_of_llm_sparsity_with_surrogate-free_admm/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.01650](https://arxiv.org/abs/2510.01650)  
 **代码**: [https://github.com/log-postech/elsa](https://github.com/log-postech/elsa)  

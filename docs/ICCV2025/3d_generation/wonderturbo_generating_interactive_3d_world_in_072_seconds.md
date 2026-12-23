@@ -13,8 +13,12 @@ tags:
   - "交互式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WonderTurbo: Generating Interactive 3D World in 0.72 Seconds
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/](https://papernotes.org/ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.02261](https://arxiv.org/abs/2504.02261)  
 **代码**: [https://github.com/GigaAI-research/WonderTurbo](https://github.com/GigaAI-research/WonderTurbo)  

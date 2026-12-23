@@ -13,8 +13,12 @@ tags:
   - "速度-质量权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saber: Efficient Sampling with Adaptive Acceleration and Backtracking Enhanced Remasking for DLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/](https://papernotes.org/ACL2026/llm_efficiency/saber_an_efficient_sampling_with_adaptive_acceleration_and_backtracking_enhanced/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.18165](https://arxiv.org/abs/2510.18165)  
 **代码**: [GitHub](https://github.com/zhaoyMa/Saber)  

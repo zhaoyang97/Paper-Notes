@@ -13,8 +13,12 @@ tags:
   - "收敛率分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/](https://papernotes.org/ICLR2027/optimization/a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07290](https://arxiv.org/abs/2610.07290)  
 **OpenReview**: [https://openreview.net/forum?id=Z8CJon2kYe](https://openreview.net/forum?id=Z8CJon2kYe)  

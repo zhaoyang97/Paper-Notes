@@ -13,8 +13,12 @@ tags:
   - "一次性后训练压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARMOR: High-Performance Semi-Structured Pruning via Adaptive Matrix Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/](https://papernotes.org/ICLR2026/model_compression/armor_high-performance_semi-structured_pruning_via_adaptive_matrix_factorization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8NE554wv0m](https://openreview.net/forum?id=8NE554wv0m)  
 **代码**: https://github.com/LawrenceRLiu/ARMOR  

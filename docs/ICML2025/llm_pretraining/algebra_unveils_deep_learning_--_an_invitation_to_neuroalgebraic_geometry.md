@@ -13,8 +13,12 @@ tags:
   - "半代数簇"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algebra Unveils Deep Learning -- An Invitation to Neuroalgebraic Geometry
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/](https://papernotes.org/ICML2025/llm_pretraining/algebra_unveils_deep_learning_--_an_invitation_to_neuroalgebraic_geometry/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18915](https://arxiv.org/abs/2501.18915)  
 **代码**: 无（理论 position paper）  

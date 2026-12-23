@@ -13,8 +13,12 @@ tags:
   - "共形预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failure Prediction at Runtime for Generative Robot Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/](https://papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09459](https://arxiv.org/abs/2510.09459)  
 **代码**: [GitHub](https://github.com/utiasDSL/fiper)  

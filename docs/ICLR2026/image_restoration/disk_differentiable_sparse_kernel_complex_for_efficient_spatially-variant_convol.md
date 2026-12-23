@@ -13,8 +13,12 @@ tags:
   - "移动成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISK: Differentiable Sparse Kernel Complex for Efficient Spatially-Variant Convolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/](https://papernotes.org/ICLR2026/image_restoration/disk_differentiable_sparse_kernel_complex_for_efficient_spatially-variant_convol/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bbuxDoRD2D](https://openreview.net/forum?id=bbuxDoRD2D)  
 **代码**: 待确认  

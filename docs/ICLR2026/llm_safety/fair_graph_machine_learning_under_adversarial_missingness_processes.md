@@ -14,8 +14,12 @@ tags:
   - "最坏情况填补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Graph Machine Learning under Adversarial Missingness Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/](https://papernotes.org/ICLR2026/llm_safety/fair_graph_machine_learning_under_adversarial_missingness_processes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WgZJCnb8lJ](https://openreview.net/forum?id=WgZJCnb8lJ)  
 **代码**: [https://github.com/DebolinaHalder/BFtS](https://github.com/DebolinaHalder/BFtS)  

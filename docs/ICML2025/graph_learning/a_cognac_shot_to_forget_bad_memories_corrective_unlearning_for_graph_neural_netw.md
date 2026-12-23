@@ -13,8 +13,12 @@ tags:
   - "图遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cognac Shot To Forget Bad Memories: Corrective Unlearning for Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/](https://papernotes.org/ICML2025/graph_learning/a_cognac_shot_to_forget_bad_memories_corrective_unlearning_for_graph_neural_netw/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.00789](https://arxiv.org/abs/2412.00789)  
 **代码**: [https://github.com/corrective-unlearning-for-gnns](https://github.com/corrective-unlearning-for-gnns)  

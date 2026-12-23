@@ -13,8 +13,12 @@ tags:
   - "低秩适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Primacy of Magnitude in Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/](https://papernotes.org/NeurIPS2025/physics/the_primacy_of_magnitude_in_low-rank_adaptation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.06558](https://arxiv.org/abs/2507.06558)  
 **代码**: [GitHub](https://github.com/zhangzicheng-jd/LoRAM)  

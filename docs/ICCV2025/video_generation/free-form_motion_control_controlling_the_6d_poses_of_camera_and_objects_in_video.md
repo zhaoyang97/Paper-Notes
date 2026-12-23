@@ -13,8 +13,12 @@ tags:
   - "文本到视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free-Form Motion Control: Controlling the 6D Poses of Camera and Objects in Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/](https://papernotes.org/ICCV2025/video_generation/free-form_motion_control_controlling_the_6d_poses_of_camera_and_objects_in_video/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.01425](https://arxiv.org/abs/2501.01425)  
 **代码**: [https://henghuiding.com/SynFMC/](https://henghuiding.com/SynFMC/)  

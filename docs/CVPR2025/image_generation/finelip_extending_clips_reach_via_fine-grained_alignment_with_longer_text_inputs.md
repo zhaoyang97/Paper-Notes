@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineLIP: Extending CLIP's Reach via Fine-Grained Alignment with Longer Text Inputs
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/](https://papernotes.org/CVPR2025/image_generation/finelip_extending_clips_reach_via_fine-grained_alignment_with_longer_text_inputs/)  
 
 ## 一句话总结
 

@@ -13,8 +13,12 @@ tags:
   - "utility-fairness trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness via Independence: A General Regularization Framework for Machine Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/](https://papernotes.org/ICLR2026/llm_safety/fairness_via_independence_a_general_regularization_framework_for_machine_learnin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sbEb0Ld6MK](https://openreview.net/forum?id=sbEb0Ld6MK)  
 **代码**: 待确认  

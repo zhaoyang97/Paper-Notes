@@ -13,8 +13,12 @@ tags:
   - "大规模预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Label Cluster Discrimination for Visual Representation Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/](https://papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.17331](https://arxiv.org/abs/2407.17331)  
 **代码**: 有 ([https://github.com/deepglint/unicom](https://github.com/deepglint/unicom) + Hugging Face)  

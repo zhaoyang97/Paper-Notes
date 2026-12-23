@@ -13,8 +13,12 @@ tags:
   - "随机循环采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Recurrent Dynamics for Test-Time Scalable Latent Reasoning in Looped Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/](https://papernotes.org/ICML2026/llm_reasoning/stabilizing_recurrent_dynamics_for_test-time_scalable_latent_reasoning_in_looped/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26733](https://arxiv.org/abs/2605.26733)  
 **代码**: https://github.com/njuyxw/STARS (有)  

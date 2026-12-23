@@ -13,8 +13,12 @@ tags:
   - "推理时调控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Kinetic Energy Perspective of Flow Matching
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/](https://papernotes.org/ICML2026/image_generation/a_kinetic_energy_perspective_of_flow_matching/)  
 **会议**: ICML2026 Spotlight  
 **arXiv**: [2602.07928](https://arxiv.org/abs/2602.07928)  
 **代码**: 论文未提供代码  

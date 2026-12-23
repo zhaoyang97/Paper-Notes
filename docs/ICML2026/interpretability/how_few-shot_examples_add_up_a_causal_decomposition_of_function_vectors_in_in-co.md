@@ -13,8 +13,12 @@ tags:
   - "QK/V 因果分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Few-Shot Examples Add Up: A Causal Decomposition of Function Vectors in In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/](https://papernotes.org/ICML2026/interpretability/how_few-shot_examples_add_up_a_causal_decomposition_of_function_vectors_in_in-co/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16591](https://arxiv.org/abs/2605.16591)  
 **代码**: 无  

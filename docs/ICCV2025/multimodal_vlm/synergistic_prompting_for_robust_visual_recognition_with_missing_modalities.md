@@ -12,8 +12,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergistic Prompting for Robust Visual Recognition with Missing Modalities
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/](https://papernotes.org/ICCV2025/multimodal_vlm/synergistic_prompting_for_robust_visual_recognition_with_missing_modalities/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07802](https://arxiv.org/abs/2507.07802)  
 **代码**: 无  

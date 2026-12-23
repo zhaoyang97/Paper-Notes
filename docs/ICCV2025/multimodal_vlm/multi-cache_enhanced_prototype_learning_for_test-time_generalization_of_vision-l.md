@@ -13,8 +13,12 @@ tags:
   - "原型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Cache Enhanced Prototype Learning for Test-Time Generalization of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/](https://papernotes.org/ICCV2025/multimodal_vlm/multi-cache_enhanced_prototype_learning_for_test-time_generalization_of_vision-l/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01225](https://arxiv.org/abs/2508.01225)  
 **代码**: [Project Page](https://zhaihaotian.github.io/MCP-ICCV25/)  

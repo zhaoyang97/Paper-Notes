@@ -13,8 +13,12 @@ tags:
   - "移动 CPU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightAVSeg: Lightweight Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/](https://papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08805](https://arxiv.org/abs/2605.08805)  
 **代码**: 无  

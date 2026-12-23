@@ -13,8 +13,12 @@ tags:
   - "Benchmark Fairness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Establishing Trustworthy LLM Evaluation via Shortcut Neuron Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/](https://papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04142](https://arxiv.org/abs/2506.04142)  
 **代码**: [https://github.com/GaryStack/Trustworthy-Evaluation](https://github.com/GaryStack/Trustworthy-Evaluation)  

@@ -13,8 +13,12 @@ tags:
   - "在线几何推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrameVGGT: Frame Evidence Rolling Memory for streaming VGGT
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/](https://papernotes.org/CVPR2025/localization_slam/framevggt_frame_evidence_rolling_memory_for_streaming_vggt/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.07690](https://arxiv.org/abs/2603.07690)  
 **代码**: 无  

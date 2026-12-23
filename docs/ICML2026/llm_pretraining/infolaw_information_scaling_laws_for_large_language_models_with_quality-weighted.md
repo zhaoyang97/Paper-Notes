@@ -13,8 +13,12 @@ tags:
   - "信息量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoLaw: Information Scaling Laws for Large Language Models with Quality-Weighted Mixture Data and Repetition
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/](https://papernotes.org/ICML2026/llm_pretraining/infolaw_information_scaling_laws_for_large_language_models_with_quality-weighted/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02364](https://arxiv.org/abs/2605.02364)  
 **代码**: 无  

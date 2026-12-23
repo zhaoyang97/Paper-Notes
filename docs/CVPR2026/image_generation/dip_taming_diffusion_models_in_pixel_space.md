@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiP: Taming Diffusion Models in Pixel Space
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/](https://papernotes.org/CVPR2026/image_generation/dip_taming_diffusion_models_in_pixel_space/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18822](https://arxiv.org/abs/2511.18822)  
 **代码**: [GitHub](https://github.com/NJU-PCALab/DiP)  

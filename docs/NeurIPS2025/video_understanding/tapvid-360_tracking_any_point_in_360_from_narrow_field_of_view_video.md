@@ -13,8 +13,12 @@ tags:
   - "全景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPVid-360: Tracking Any Point in 360 from Narrow Field of View Video
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/](https://papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21946](https://arxiv.org/abs/2511.21946)  
 **代码**: [https://finlay-hudson.github.io/tapvid360](https://finlay-hudson.github.io/tapvid360) (项目页面)  

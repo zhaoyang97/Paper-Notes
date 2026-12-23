@@ -12,8 +12,12 @@ tags:
   - "LLM compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboBoA: Faster and Exact Attention-aware Quantization without Backpropagation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/](https://papernotes.org/ICLR2026/model_compression/turboboa_faster_and_exact_attention-aware_quantization_without_backpropagation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04929](https://arxiv.org/abs/2602.04929)  
 **代码**: [GitHub](https://github.com/SamsungLabs/TurboBoA)  

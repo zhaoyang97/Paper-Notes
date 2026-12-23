@@ -12,8 +12,12 @@ tags:
   - "迷宫导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoEmpirBench: Dynamic Spatial Reasoning with Agent-ExpVer
 
+**网页版**: [https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/](https://papernotes.org/AAAI2026/others/evoempirbench_dynamic_spatial_reasoning_with_agent-expver/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.12718](https://arxiv.org/abs/2509.12718)  
 **代码**: [https://anonymous.4open.science/r/EvoEmpirBench-143C/](https://anonymous.4open.science/r/EvoEmpirBench-143C/)  

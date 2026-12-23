@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning is All You Need for Video Generalization: A Counterfactual Benchmark with Sub-question Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/](https://papernotes.org/ACL2025/causal_inference/reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10691](https://arxiv.org/abs/2503.10691)  
 **代码**: [https://github.com/gongyifan-hash/COVER-Benchmark](https://github.com/gongyifan-hash/COVER-Benchmark)  

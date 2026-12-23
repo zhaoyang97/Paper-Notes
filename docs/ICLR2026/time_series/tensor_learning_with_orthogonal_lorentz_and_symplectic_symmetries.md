@@ -14,8 +14,12 @@ tags:
   - "稀疏向量恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tensor learning with orthogonal, Lorentz, and symplectic symmetries
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/](https://papernotes.org/ICLR2026/time_series/tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/)  
 **会议**: ICLR 2026  
 **arXiv**: [2406.01552](https://arxiv.org/abs/2406.01552)  
 **代码**: [https://github.com/WilsonGregory/TensorPolynomials](https://github.com/WilsonGregory/TensorPolynomials)  

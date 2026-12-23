@@ -13,8 +13,12 @@ tags:
   - "动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Factorized Encoder Models: Time and Memory Reduction for Scalable and Efficient Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 视频理解 / 动作识别  

@@ -13,8 +13,12 @@ tags:
   - "音视频同步"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMControl: Unified Multi-Modal Control for Joint Audio-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/](https://papernotes.org/ECCV2026/video_generation/mmcontrol_unified_multi-modal_control_for_joint_audio-video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.19679](https://arxiv.org/abs/2604.19679)  
 **代码**: 无  

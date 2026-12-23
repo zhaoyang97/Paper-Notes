@@ -13,8 +13,12 @@ tags:
   - "特征预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETA: Efficiency through Thinking Ahead, A Dual Approach to Self-Driving with Large Models
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/](https://papernotes.org/ICCV2025/autonomous_driving/eta_efficiency_through_thinking_ahead_a_dual_approach_to_self-driving_with_large/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07725](https://arxiv.org/abs/2506.07725)  
 **代码**: [https://github.com/OpenDriveLab/ETA](https://github.com/OpenDriveLab/ETA)  

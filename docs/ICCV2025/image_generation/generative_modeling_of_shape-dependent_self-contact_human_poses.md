@@ -14,8 +14,12 @@ tags:
   - "Pose Refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Shape-Dependent Self-Contact Human Poses
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/](https://papernotes.org/ICCV2025/image_generation/generative_modeling_of_shape-dependent_self-contact_human_poses/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.23393](https://arxiv.org/abs/2509.23393)  
 **代码**: [https://tkhkaeio.github.io/projects/25-scgen](https://tkhkaeio.github.io/projects/25-scgen)  

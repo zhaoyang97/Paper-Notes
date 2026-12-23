@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuraLeaf: Neural Parametric Leaf Models with Shape and Deformation Disentanglement
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/](https://papernotes.org/ICCV2025/3d_reconstruction/neuraleaf_neural_parametric_leaf_models_with_shape_and_deformation_disentangleme/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

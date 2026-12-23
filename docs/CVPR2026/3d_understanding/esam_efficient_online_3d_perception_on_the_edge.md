@@ -13,8 +13,12 @@ tags:
   - "稀疏卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESAM++: Efficient Online 3D Perception on the Edge
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/](https://papernotes.org/CVPR2026/3d_understanding/esam_efficient_online_3d_perception_on_the_edge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ESAM_Efficient_Online_3D_Perception_on_the_Edge_CVPR_2026_paper.html)  
 **代码**: https://github.com/qinliuliuqin/esamplusplus  

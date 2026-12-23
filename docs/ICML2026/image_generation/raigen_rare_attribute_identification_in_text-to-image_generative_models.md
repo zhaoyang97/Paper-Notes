@@ -13,8 +13,12 @@ tags:
   - "T2I 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAIGen: Rare Attribute Identification in Text-to-Image Generative Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/](https://papernotes.org/ICML2026/image_generation/raigen_rare_attribute_identification_in_text-to-image_generative_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06806](https://arxiv.org/abs/2602.06806)  
 **代码**: https://vssilpa.github.io/RAIGen_webpage/ (项目主页)  

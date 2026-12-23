@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiPreManip: Learning Affordance-Based Bimanual Preparatory Manipulation through Anticipatory Collaboration
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/](https://papernotes.org/CVPR2026/robotics/bipremanip_learning_affordance-based_bimanual_preparatory_manipulation_through_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21679](https://arxiv.org/abs/2603.21679)  
 **代码**: [项目页面](https://sites.google.com/view/bipremanip)  

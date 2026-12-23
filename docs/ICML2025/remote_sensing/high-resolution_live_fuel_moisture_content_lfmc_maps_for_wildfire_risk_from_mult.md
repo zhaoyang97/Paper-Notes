@@ -13,8 +13,12 @@ tags:
   - "Galileo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/](https://papernotes.org/ICML2025/remote_sensing/high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.20132](https://arxiv.org/abs/2506.20132)  
 **代码**: [github.com/allenai/lfmc](https://github.com/allenai/lfmc)  

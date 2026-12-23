@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delving into Spectral Clustering with Vision-Language Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/](https://papernotes.org/ICLR2026/multimodal_vlm/delving_into_spectral_clustering_with_vision-language_representations/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=s1ea8y8VUL](https://openreview.net/forum?id=s1ea8y8VUL)  
 **代码**: 待确认（论文称在补充材料提供源码）  

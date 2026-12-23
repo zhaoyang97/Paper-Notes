@@ -13,8 +13,12 @@ tags:
   - "各向异性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-DA: Data-Aware Initialization for Low-Rank Adaptation via Asymptotic Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/](https://papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.24561](https://arxiv.org/abs/2510.24561)  
 **代码**: https://github.com/zqy0126/LoRA-DA  

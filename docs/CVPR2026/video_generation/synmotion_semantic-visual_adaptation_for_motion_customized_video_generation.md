@@ -12,8 +12,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynMotion: Semantic-Visual Adaptation for Motion Customized Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/](https://papernotes.org/CVPR2026/video_generation/synmotion_semantic-visual_adaptation_for_motion_customized_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_SynMotion_Semantic-Visual_Adaptation_for_Motion_Customized_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [lucariaacademy.github.io/SynMotion](https://lucariaacademy.github.io/SynMotion/)（项目页，权重待开源）  

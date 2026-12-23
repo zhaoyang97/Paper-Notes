@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Powered Test Case Generation for Detecting Bugs in Plausible Programs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/](https://papernotes.org/ACL2025/llm_nlp/llm_test_case_gen_bugs/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.10304](https://arxiv.org/abs/2404.10304)  
 **代码**: [https://github.com/RinCloud/TrickCatcher](https://github.com/RinCloud/TrickCatcher)  

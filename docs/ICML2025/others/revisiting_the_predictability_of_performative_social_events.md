@@ -12,8 +12,12 @@ tags:
   - "online learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Predictability of Performative, Social Events
 
+**网页版**: [https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/](https://papernotes.org/ICML2025/others/revisiting_the_predictability_of_performative_social_events/)  
 **会议**: ICML2025  
 **arXiv**: [2503.11713](https://arxiv.org/abs/2503.11713)  
 **代码**: 无（理论工作）  

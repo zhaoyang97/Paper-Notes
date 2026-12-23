@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IPO: Your Language Model is Secretly a Preference Classifier
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/](https://papernotes.org/ACL2025/llm_nlp/ipo_your_language_model_is_secretly_a_preference_classifier/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16182](https://arxiv.org/abs/2502.16182)  
 **代码**: [github](https://github.com/shivank21/Implicit_Preference_Optimization)  

@@ -13,8 +13,12 @@ tags:
   - "inference slowdown"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLMInferSlow: Evaluating the Efficiency Robustness of Large Vision-Language Models as a Service
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/](https://papernotes.org/ACL2025/multimodal_vlm/vlminferslow_evaluating_the_efficiency_robustness_of/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15755](https://arxiv.org/abs/2506.15755)  
 **代码**: [https://github.com/wangdaha1/VLMInferSlow](https://github.com/wangdaha1/VLMInferSlow)  

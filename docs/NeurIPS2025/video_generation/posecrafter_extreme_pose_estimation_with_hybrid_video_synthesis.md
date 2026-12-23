@@ -13,8 +13,12 @@ tags:
   - "稀疏重叠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/](https://papernotes.org/NeurIPS2025/video_generation/posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19527](https://arxiv.org/abs/2510.19527)  
 **代码**: [https://github.com/maoqingsunny/PoseCrafter](https://github.com/maoqingsunny/PoseCrafter)  

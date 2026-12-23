@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Language Models 无法推理物理变换
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/](https://papernotes.org/ICML2026/multimodal_vlm/vision_language_models_cannot_reason_about_physical_transformation/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.07109](https://arxiv.org/abs/2603.07109)  
 **代码**: 待确认  

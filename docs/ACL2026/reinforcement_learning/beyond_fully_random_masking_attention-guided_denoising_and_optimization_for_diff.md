@@ -13,8 +13,12 @@ tags:
   - "推理增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fully Random Masking: Attention-Guided Denoising and Optimization for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/](https://papernotes.org/ACL2026/reinforcement_learning/beyond_fully_random_masking_attention-guided_denoising_and_optimization_for_diff/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.12273](https://arxiv.org/abs/2606.12273)  
 **代码**: 待确认  

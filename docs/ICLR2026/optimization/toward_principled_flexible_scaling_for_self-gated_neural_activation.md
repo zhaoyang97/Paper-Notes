@@ -13,8 +13,12 @@ tags:
   - "决策视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Principled Flexible Scaling for Self-Gated Neural Activation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/](https://papernotes.org/ICLR2026/optimization/toward_principled_flexible_scaling_for_self-gated_neural_activation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XGODWn7HeJ](https://openreview.net/forum?id=XGODWn7HeJ)  
 **代码**: https://github.com/SudongCAI/FleS  

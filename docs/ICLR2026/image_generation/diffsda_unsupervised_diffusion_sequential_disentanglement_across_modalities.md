@@ -13,8 +13,12 @@ tags:
   - "无监督表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSDA: Unsupervised Diffusion Sequential Disentanglement Across Modalities
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/](https://papernotes.org/ICLR2026/image_generation/diffsda_unsupervised_diffusion_sequential_disentanglement_across_modalities/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tooDJHBSvO](https://openreview.net/forum?id=tooDJHBSvO)  
 **代码**: https://github.com/azencot-group/DiffSDA  

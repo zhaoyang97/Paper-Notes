@@ -13,8 +13,12 @@ tags:
   - "元认知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Small Models Are Right for Wrong Reasons: Process Verification for Trustworthy Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/](https://papernotes.org/AAAI2026/information_retrieval/when_small_models_are_right_for_wrong_reasons_process_verification_for_trustwort/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.00513](https://arxiv.org/abs/2601.00513)  
 **代码**: 无  

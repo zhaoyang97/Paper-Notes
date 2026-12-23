@@ -13,8 +13,12 @@ tags:
   - "LLM推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORBIT -- Open Recommendation Benchmark for Reproducible Research with Hidden Tests
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/](https://papernotes.org/NeurIPS2025/llm_safety/orbit_--_open_recommendation_benchmark_for_reproducible_research_with_hidden_tes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26095](https://arxiv.org/abs/2510.26095)  
 **代码**: [官网](https://www.open-reco-bench.ai)  

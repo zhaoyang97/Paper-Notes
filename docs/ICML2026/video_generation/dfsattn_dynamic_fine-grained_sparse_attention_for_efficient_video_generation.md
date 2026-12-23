@@ -11,8 +11,12 @@ tags:
   - "动态掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFSAttn: Dynamic Fine-Grained Sparse Attention for Efficient Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/](https://papernotes.org/ICML2026/video_generation/dfsattn_dynamic_fine-grained_sparse_attention_for_efficient_video_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23445](https://arxiv.org/abs/2605.23445)  
 **代码**: 待确认  

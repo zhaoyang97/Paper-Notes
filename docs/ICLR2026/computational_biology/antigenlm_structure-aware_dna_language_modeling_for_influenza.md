@@ -13,8 +13,12 @@ tags:
   - "疫苗设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AntigenLM: Structure-Aware DNA Language Modeling for Influenza
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/](https://papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09067](https://arxiv.org/abs/2602.09067)  
 **代码**: [https://github.com/peilab-cnic/AntigenLM](https://github.com/peilab-cnic/AntigenLM)  

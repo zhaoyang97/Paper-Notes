@@ -13,8 +13,12 @@ tags:
   - "粉红噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/](https://papernotes.org/CVPR2026/image_generation/its_never_too_late_noise_optimization_for_collapse_recovery_in_trained_diffusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.00090](https://arxiv.org/abs/2601.00090)  
 **代码**: https://github.com/anneharrington/divgen (有)  

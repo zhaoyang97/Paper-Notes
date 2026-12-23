@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDMatte: Grafting Diffusion Models for Interactive Matting
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/](https://papernotes.org/ICCV2025/image_generation/sdmatte_grafting_diffusion_models_for_interactive_matting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00443](https://arxiv.org/abs/2508.00443)  
 **代码**: [https://github.com/vivoCameraResearch/SDMatte](https://github.com/vivoCameraResearch/SDMatte)  

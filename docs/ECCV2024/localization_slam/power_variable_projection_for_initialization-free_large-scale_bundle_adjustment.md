@@ -13,8 +13,12 @@ tags:
   - "黎曼流形优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Power Variable Projection for Initialization-Free Large-Scale Bundle Adjustment
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/](https://papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.05079](https://arxiv.org/abs/2405.05079)  
 **代码**: [GitHub](https://github.com/tum-vision/povar)  

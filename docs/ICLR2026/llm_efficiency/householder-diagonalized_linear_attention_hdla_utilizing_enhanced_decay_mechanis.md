@@ -13,8 +13,12 @@ tags:
   - "序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Householder-Diagonalized Linear Attention (HDLA): Utilizing Rank-Enhanced Decay Mechanism for Efficient Sequence Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/](https://papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HVFjzaQeig](https://openreview.net/forum?id=HVFjzaQeig)  
 **代码**: https://github.com/Zhangjiefu777/HDLA-Impl  

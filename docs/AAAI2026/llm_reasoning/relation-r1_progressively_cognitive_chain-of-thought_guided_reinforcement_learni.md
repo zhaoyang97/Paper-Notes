@@ -14,8 +14,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/relation-r1_progressively_cognitive_chain-of-thought_guided_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relation-R1: Progressively Cognitive Chain-of-Thought Guided Reinforcement Learning for Unified Relation Comprehension
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/relation-r1_progressively_cognitive_chain-of-thought_guided_reinforcement_learni/](https://papernotes.org/AAAI2026/llm_reasoning/relation-r1_progressively_cognitive_chain-of-thought_guided_reinforcement_learni/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.14642](https://arxiv.org/abs/2504.14642)  
 **代码**: [github.com/HKUST-LongGroup/Relation-R1](https://github.com/HKUST-LongGroup/Relation-R1)  

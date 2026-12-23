@@ -13,8 +13,12 @@ tags:
   - "过程监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Utterance to Vividity: Training Expressive Subtitle Translation LLM via Adaptive Local Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/](https://papernotes.org/ICLR2026/multilingual_mt/from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01068](https://arxiv.org/abs/2602.01068)  
 **代码**: [GitHub](https://github.com/CcQunResearch/ALPO)  

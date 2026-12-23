@@ -13,8 +13,12 @@ tags:
   - "数据级预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/specsia_stylization_dataset_for_novel-view_enhancement_in_drawing-based_3d_anima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECSIA: Stylization Dataset for Novel-View Enhancement in Drawing-based 3D Animation
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/specsia_stylization_dataset_for_novel-view_enhancement_in_drawing-based_3d_anima/](https://papernotes.org/ECCV2026/3d_reconstruction/specsia_stylization_dataset_for_novel-view_enhancement_in_drawing-based_3d_anima/)  
 **会议**: ECCV2026  
 **arXiv**: [2607.00525](https://arxiv.org/abs/2607.00525)  
 **代码**: 无（将发布）  

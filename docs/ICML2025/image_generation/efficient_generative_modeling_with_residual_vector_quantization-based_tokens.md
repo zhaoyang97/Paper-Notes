@@ -13,8 +13,12 @@ tags:
   - "高效生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Generative Modeling with Residual Vector Quantization-Based Tokens
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/](https://papernotes.org/ICML2025/image_generation/efficient_generative_modeling_with_residual_vector_quantization-based_tokens/)  
 **会议**: ICML2025  
 **arXiv**: [2412.10208](https://arxiv.org/abs/2412.10208)  
 **代码**: 无  

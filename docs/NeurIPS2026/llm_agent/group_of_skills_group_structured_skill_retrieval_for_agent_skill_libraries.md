@@ -13,8 +13,12 @@ tags:
   - "覆盖债务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/](https://papernotes.org/NeurIPS2026/llm_agent/group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06978](https://arxiv.org/abs/2605.06978)  
 **代码**: [https://anonymous.4open.science/r/Group-of-Skills-E861](https://anonymous.4open.science/r/Group-of-Skills-E861)  

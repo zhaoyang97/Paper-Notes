@@ -13,8 +13,12 @@ tags:
   - "数据复用瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reformulation for Pretraining Data Augmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/](https://papernotes.org/ICLR2026/llm_pretraining/reformulation_for_pretraining_data_augmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dIOYpj9K8P](https://openreview.net/forum?id=dIOYpj9K8P)  
 **代码**: 数据集开源 [ByteDance-Seed/mga-fineweb-edu](https://huggingface.co/datasets/ByteDance-Seed/mga-fineweb-edu)  

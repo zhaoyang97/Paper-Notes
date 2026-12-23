@@ -13,8 +13,12 @@ tags:
   - "上下文ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAPO: End-to-end Slide-Enhanced Speech Recognition with Omni-modal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/](https://papernotes.org/ACL2026/audio_speech/vapo_end-to-end_slide-enhanced_speech_recognition_with_omni-modal_large_language/)  
 **会议**: ACL2026  
 **arXiv**: [2510.08618](https://arxiv.org/abs/2510.08618)  
 **代码**: https://github.com/isruihu/SlideASR-Bench  

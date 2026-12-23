@@ -13,8 +13,12 @@ tags:
   - "logit lens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/](https://papernotes.org/ICML2026/information_retrieval/linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.13930](https://arxiv.org/abs/2509.13930)  
 **代码**: https://github.com/dayeonki/lang_preference  

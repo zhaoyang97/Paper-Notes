@@ -15,8 +15,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/](https://papernotes.org/AAAI2026/computational_biology/s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07006](https://arxiv.org/abs/2511.07006)  
 **代码**: 有（附录中提供）  

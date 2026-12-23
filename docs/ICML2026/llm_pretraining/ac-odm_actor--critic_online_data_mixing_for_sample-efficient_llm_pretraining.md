@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AC-ODM: Actor–Critic Online Data Mixing for Sample-Efficient LLM Pretraining
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/](https://papernotes.org/ICML2026/llm_pretraining/ac-odm_actor--critic_online_data_mixing_for_sample-efficient_llm_pretraining/)  
 **会议**: ICML2026  
 **arXiv**: [2505.23878](https://arxiv.org/abs/2505.23878)  
 **代码**: https://github.com/DANG-ai/AC-ODM  

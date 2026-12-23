@@ -13,8 +13,12 @@ tags:
   - "薛定谔桥"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplineFlow: Flow Matching for Dynamical Systems with B-Spline Interpolants
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/](https://papernotes.org/NeurIPS2026/optimization/splineflow_flow_matching_for_dynamical_systems_with_b-spline_interpolants/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.23072](https://arxiv.org/abs/2601.23072)  
 **代码**: [https://github.com/santanurathod/SplineFlow](https://github.com/santanurathod/SplineFlow)  

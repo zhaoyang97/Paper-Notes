@@ -13,8 +13,12 @@ tags:
   - "API工作流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolGrad: Efficient Tool-use Dataset Generation with Textual "Gradients"
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/](https://papernotes.org/ACL2026/llm_agent/toolgrad_efficient_tool-use_dataset_generation_with_textual_gradients/)  
 **会议**: ACL2026  
 **arXiv**: [2508.04086](https://arxiv.org/abs/2508.04086)  
 **代码**: https://github.com/zhongyi-zhou/toolgrad  

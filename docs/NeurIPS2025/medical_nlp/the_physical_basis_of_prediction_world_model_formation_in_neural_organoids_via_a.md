@@ -13,8 +13,12 @@ tags:
   - "突触可塑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/](https://papernotes.org/NeurIPS2025/medical_nlp/the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/)  
 **会议**: NeurIPS 2025 (Workshop: Scaling Environments for Agents / Embodied World Models)  
 **arXiv**: [2509.04633](https://arxiv.org/abs/2509.04633)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "图结构学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperation of Experts: Fusing Heterogeneous Information with Large Margin
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/](https://papernotes.org/ICML2025/llm_efficiency/cooperation_of_experts_fusing_heterogeneous_information_with_large_margin/)  
 **会议**: ICML2025  
 **arXiv**: [2505.20853](https://arxiv.org/abs/2505.20853)  
 **代码**: [strangeAlan/CoE](https://github.com/strangeAlan/CoE)  

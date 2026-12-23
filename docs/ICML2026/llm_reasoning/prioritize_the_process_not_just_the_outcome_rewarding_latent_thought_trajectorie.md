@@ -13,8 +13,12 @@ tags:
   - "过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/](https://papernotes.org/ICML2026/llm_reasoning/prioritize_the_process_not_just_the_outcome_rewarding_latent_thought_trajectorie/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10520](https://arxiv.org/abs/2602.10520)  
 **代码**: https://github.com/jonwill8/RLTT.git  

@@ -13,8 +13,12 @@ tags:
   - "世界知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-VA World: Towards High-Quality Visual Question-Visual Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/](https://papernotes.org/CVPR2026/multimodal_vlm/vq-va_world_towards_high-quality_visual_question-visual_answering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gou_VQ-VA_World_Towards_High-Quality_Visual_Question-Visual_Answering_CVPR_2026_paper.html)  
 **代码**: https://github.com/chenhuigou/VQ-VA-World  

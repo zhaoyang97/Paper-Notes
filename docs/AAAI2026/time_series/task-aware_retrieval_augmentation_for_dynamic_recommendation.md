@@ -13,8 +13,12 @@ tags:
   - "时序泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware Retrieval Augmentation for Dynamic Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/](https://papernotes.org/AAAI2026/time_series/task-aware_retrieval_augmentation_for_dynamic_recommendation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12495](https://arxiv.org/abs/2511.12495)  
 **代码**: 无  

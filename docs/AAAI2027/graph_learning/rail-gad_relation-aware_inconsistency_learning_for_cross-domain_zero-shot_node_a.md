@@ -12,8 +12,12 @@ tags:
   - "相对差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs
 
+**网页版**: [https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/](https://papernotes.org/AAAI2027/graph_learning/rail-gad_relation-aware_inconsistency_learning_for_cross-domain_zero-shot_node_a/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.08801](https://arxiv.org/abs/2612.08801)  
 **代码**: [https://github.com/hedongxiao-tju/RAIL-GAD](https://github.com/hedongxiao-tju/RAIL-GAD)  

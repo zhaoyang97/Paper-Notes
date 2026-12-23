@@ -13,8 +13,12 @@ tags:
   - "机器人具身控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Images: End-to-End Policy Learning via Multiview Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/](https://papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06168](https://arxiv.org/abs/2604.06168)  
 **论文**: [https://arxiv.org/abs/2604.06168](https://arxiv.org/abs/2604.06168)  

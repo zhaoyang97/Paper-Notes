@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up AI-Generated Image Detection with Generator-Aware Prototypes
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/](https://papernotes.org/CVPR2026/llm_safety/scaling_up_ai-generated_image_detection_with_generator-aware_prototypes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qin_Scaling_Up_AI-Generated_Image_Detection_with_Generator-Aware_Prototypes_CVPR_2026_paper.html)  
 **代码**: https://github.com/UltraCapture/GAPL  

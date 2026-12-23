@@ -12,8 +12,12 @@ tags:
   - "医学图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Anchors with Low-rank Decorrelated Learning: A Minimalist Pipeline for Class-Incremental Medical Image Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/](https://papernotes.org/ICLR2026/others/random_anchors_with_low-rank_decorrelated_learning_a_minimalist_pipeline_for_cla/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mduCc7XKXH](https://openreview.net/forum?id=mduCc7XKXH)  
 **代码**: [https://github.com/CUHK-BMEAI/RA-LDL](https://github.com/CUHK-BMEAI/RA-LDL)  

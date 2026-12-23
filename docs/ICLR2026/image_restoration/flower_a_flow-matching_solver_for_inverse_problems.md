@@ -13,8 +13,12 @@ tags:
   - "plug-and-play"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flower: A Flow-Matching Solver for Inverse Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/](https://papernotes.org/ICLR2026/image_restoration/flower_a_flow-matching_solver_for_inverse_problems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QGd34p02mI](https://openreview.net/forum?id=QGd34p02mI)  
 **论文**: [OpenReview](https://openreview.net/forum?id=QGd34p02mI)  

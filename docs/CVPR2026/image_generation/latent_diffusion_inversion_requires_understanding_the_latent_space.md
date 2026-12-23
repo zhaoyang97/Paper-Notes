@@ -13,8 +13,12 @@ tags:
   - "VAE 解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Diffusion Inversion Requires Understanding the Latent Space
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/](https://papernotes.org/CVPR2026/image_generation/latent_diffusion_inversion_requires_understanding_the_latent_space/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rao_Latent_Diffusion_Inversion_Requires_Understanding_the_Latent_Space_CVPR_2026_paper.html)  
 **代码**: https://github.com/mx-ethan-rao/VAE2Diffusion.git  

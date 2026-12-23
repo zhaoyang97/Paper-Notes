@@ -13,8 +13,12 @@ tags:
   - "高分辨率表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoScan: Information-Efficient Visual Scanning via Resource-Adaptive Walks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/](https://papernotes.org/ICLR2026/model_compression/infoscan_information-efficient_visual_scanning_via_resource-adaptive_walks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aiGqJwOE2x](https://openreview.net/forum?id=aiGqJwOE2x)  
 **代码**: [https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026](https://github.com/SIAT-CV-wuyifeng/Infoscan-ICLR2026)  

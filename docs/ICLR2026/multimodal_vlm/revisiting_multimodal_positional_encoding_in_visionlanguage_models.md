@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Multimodal Positional Encoding in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/](https://papernotes.org/ICLR2026/multimodal_vlm/revisiting_multimodal_positional_encoding_in_visionlanguage_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sCCF4ygDAw](https://openreview.net/forum?id=sCCF4ygDAw)  
 **代码**: https://github.com/JJJYmmm/Multimodal-RoPEs (有)  

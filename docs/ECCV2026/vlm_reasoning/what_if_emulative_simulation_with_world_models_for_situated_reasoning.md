@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What if? Emulative Simulation with World Models for Situated Reasoning
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/what_if_emulative_simulation_with_world_models_for_situated_reasoning/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.06445](https://arxiv.org/abs/2603.06445)  
 **代码**: [https://github.com/RuipingL/WanderDream](https://github.com/RuipingL/WanderDream)  

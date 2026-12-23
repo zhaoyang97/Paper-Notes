@@ -13,8 +13,12 @@ tags:
   - "时间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent and Controllable Image Animation with Motion Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.15642](https://arxiv.org/abs/2407.15642)  
 **代码**: [https://maxin-cn.github.io/cinemo_project](https://maxin-cn.github.io/cinemo_project)  

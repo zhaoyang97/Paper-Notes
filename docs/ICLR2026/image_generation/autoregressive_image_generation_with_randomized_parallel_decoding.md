@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Image Generation with Randomized Parallel Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/](https://papernotes.org/ICLR2026/image_generation/autoregressive_image_generation_with_randomized_parallel_decoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.10568](https://arxiv.org/abs/2503.10568)  
 **代码**: [https://github.com/hp-l33/ARPG](https://github.com/hp-l33/ARPG)  

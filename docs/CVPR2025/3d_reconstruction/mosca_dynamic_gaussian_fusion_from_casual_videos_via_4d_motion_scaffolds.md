@@ -14,8 +14,12 @@ tags:
   - "pose-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoSca: Dynamic Gaussian Fusion from Casual Videos via 4D Motion Scaffolds
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/](https://papernotes.org/CVPR2025/3d_reconstruction/mosca_dynamic_gaussian_fusion_from_casual_videos_via_4d_motion_scaffolds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.17421](https://arxiv.org/abs/2405.17421)  
 **代码**: [https://www.cis.upenn.edu/~leijh/projects/mosca](https://www.cis.upenn.edu/~leijh/projects/mosca)  

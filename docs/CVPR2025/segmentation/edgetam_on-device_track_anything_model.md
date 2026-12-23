@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EdgeTAM: On-Device Track Anything Model
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/](https://papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.07256](https://arxiv.org/abs/2501.07256)  
 **代码**: 有（Meta Reality Labs）  

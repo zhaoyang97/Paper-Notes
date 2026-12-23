@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Idempotent Unsupervised Representation Learning for Skeleton-Based Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/](https://papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.20349](https://arxiv.org/abs/2410.20349)  
 **代码**: [GitHub](https://github.com/LanglandsLin/IGM)  

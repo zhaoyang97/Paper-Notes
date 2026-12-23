@@ -13,8 +13,12 @@ tags:
   - "One-Step Sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Rectified Flow for Image Fusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/](https://papernotes.org/NeurIPS2025/image_generation/efficient_rectified_flow_for_image_fusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16549](https://arxiv.org/abs/2509.16549)  
 **代码**: [zirui0625/RFfusion](https://github.com/zirui0625/RFfusion)  

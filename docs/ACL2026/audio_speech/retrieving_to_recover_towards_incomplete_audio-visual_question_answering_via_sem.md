@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieving to Recover: Towards Incomplete Audio-Visual Question Answering via Semantic-consistent Purification
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/](https://papernotes.org/ACL2026/audio_speech/retrieving_to_recover_towards_incomplete_audio-visual_question_answering_via_sem/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10695](https://arxiv.org/abs/2604.10695)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "代码生成评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioXArena: Benchmarking LLM Agents on Multi-modal Biomedical Machine Learning Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/](https://papernotes.org/NeurIPS2026/llm_evaluation/bioxarena_benchmarking_llm_agents_on_multi_modal_biomedical_machine_learning_tas/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15766](https://arxiv.org/abs/2605.15766)  
 **代码**: [https://github.com/bioxarena/bioxarena](https://github.com/bioxarena/bioxarena)  

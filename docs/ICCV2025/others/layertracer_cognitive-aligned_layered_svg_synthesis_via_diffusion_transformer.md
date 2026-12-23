@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerTracer: Cognitive-Aligned Layered SVG Synthesis via Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/](https://papernotes.org/ICCV2025/others/layertracer_cognitive-aligned_layered_svg_synthesis_via_diffusion_transformer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01105](https://arxiv.org/abs/2502.01105)  
 **代码**: [https://github.com/showlab/LayerTracer](https://github.com/showlab/LayerTracer)  

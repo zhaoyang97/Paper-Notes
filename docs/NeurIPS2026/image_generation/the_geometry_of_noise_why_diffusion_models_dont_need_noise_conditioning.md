@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Noise: Why Diffusion Models Don't Need Noise Conditioning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/](https://papernotes.org/NeurIPS2026/image_generation/the_geometry_of_noise_why_diffusion_models_dont_need_noise_conditioning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.18428](https://arxiv.org/abs/2602.18428)  
 **OpenReview**: [https://openreview.net/forum?id=YLJPbabQTH](https://openreview.net/forum?id=YLJPbabQTH)  

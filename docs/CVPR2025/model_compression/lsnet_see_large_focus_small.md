@@ -14,8 +14,12 @@ tags:
   - "token mixing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LSNet: See Large, Focus Small
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/](https://papernotes.org/CVPR2025/model_compression/lsnet_see_large_focus_small/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23135](https://arxiv.org/abs/2503.23135)  
 **代码**: [https://github.com/jameslahm/lsnet](https://github.com/jameslahm/lsnet)  

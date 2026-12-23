@@ -13,8 +13,12 @@ tags:
   - "鲁棒聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Loop Byzantine-Resilient Federated Bilevel Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/](https://papernotes.org/ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzaE6Dcz1C](https://openreview.net/forum?id=AzaE6Dcz1C)  
 **代码**: 无  

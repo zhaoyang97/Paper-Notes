@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Visual Query Localization in the 3D World
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/](https://papernotes.org/CVPR2026/3d_understanding/towards_visual_query_localization_in_the_3d_world/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01498](https://arxiv.org/abs/2605.01498)  
 **代码**: https://github.com/wuhengliangliang/3DVQL (有)  

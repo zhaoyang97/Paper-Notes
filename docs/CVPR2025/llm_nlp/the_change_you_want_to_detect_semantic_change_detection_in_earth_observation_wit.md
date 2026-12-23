@@ -13,8 +13,12 @@ tags:
   - "地表覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Change You Want To Detect: Semantic Change Detection In Earth Observation With Hybrid Data Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/](https://papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

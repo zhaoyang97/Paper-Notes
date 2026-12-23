@@ -13,8 +13,12 @@ tags:
   - "自推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithfulRAG: Fact-Level Conflict Modeling for Context-Faithful Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/](https://papernotes.org/ACL2025/information_retrieval/faithfulrag_fact_level_conflict/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.08938](https://arxiv.org/abs/2506.08938)  
 **代码**: [https://github.com/DeepLearnXMU/Faithful-RAG](https://github.com/DeepLearnXMU/Faithful-RAG)  

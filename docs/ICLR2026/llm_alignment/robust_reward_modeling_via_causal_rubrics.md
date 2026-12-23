@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Reward Modeling via Causal Rubrics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/](https://papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oP99JQiDYp](https://openreview.net/forum?id=oP99JQiDYp)  
 **代码**: 无  

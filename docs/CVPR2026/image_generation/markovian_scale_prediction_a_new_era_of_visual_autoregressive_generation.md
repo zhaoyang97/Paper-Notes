@@ -12,8 +12,12 @@ tags:
   - "内存效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Markovian Scale Prediction: A New Era of Visual Autoregressive Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/](https://papernotes.org/CVPR2026/image_generation/markovian_scale_prediction_a_new_era_of_visual_autoregressive_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.23334](https://arxiv.org/abs/2511.23334)  
 **代码**: [有](https://luokairo.github.io/markov-var-page/)  

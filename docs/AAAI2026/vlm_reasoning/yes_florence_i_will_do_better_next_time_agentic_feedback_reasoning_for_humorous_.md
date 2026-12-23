@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yes FLoReNce, I Will Do Better Next Time! Agentic Feedback Reasoning for Humorous Meme Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/](https://papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.07232](https://arxiv.org/abs/2601.07232)  
 **代码**: 无  

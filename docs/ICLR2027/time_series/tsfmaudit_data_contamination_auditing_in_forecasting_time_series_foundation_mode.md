@@ -13,8 +13,12 @@ tags:
   - "零误报校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/](https://papernotes.org/ICLR2027/time_series/tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.26161](https://arxiv.org/abs/2605.26161)  
 **代码**: [https://github.com/kkevin117/TSFMAudit](https://github.com/kkevin117/TSFMAudit)  

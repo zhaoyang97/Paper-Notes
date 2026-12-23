@@ -13,8 +13,12 @@ tags:
   - "外参估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/](https://papernotes.org/CVPR2026/autonomous_driving/lirec-net_a_target-free_and_learning-based_network_for_lidar_rgb_and_event_calib/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21754](https://arxiv.org/abs/2602.21754)  
 **代码**: 无  

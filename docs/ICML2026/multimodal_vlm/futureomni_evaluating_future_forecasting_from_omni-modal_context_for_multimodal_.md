@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureOmni: Evaluating Future Forecasting from Omni-Modal Context for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/](https://papernotes.org/ICML2026/multimodal_vlm/futureomni_evaluating_future_forecasting_from_omni-modal_context_for_multimodal_/)  
 **会议**: ICML2026  
 **arXiv**: [2601.13836](https://arxiv.org/abs/2601.13836)  
 **代码**: https://github.com/OpenMOSS/FutureOmni  

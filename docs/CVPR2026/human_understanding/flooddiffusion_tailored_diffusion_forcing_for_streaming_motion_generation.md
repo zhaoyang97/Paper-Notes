@@ -13,8 +13,12 @@ tags:
   - "因果 VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloodDiffusion: Tailored Diffusion Forcing for Streaming Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/](https://papernotes.org/CVPR2026/human_understanding/flooddiffusion_tailored_diffusion_forcing_for_streaming_motion_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_FloodDiffusion_Tailored_Diffusion_Forcing_for_Streaming_Motion_Generation_CVPR_2026_paper.html)  
 **代码**: https://shandaai.github.io/FloodDiffusion/ （项目页，已开源模型/代码/权重）  

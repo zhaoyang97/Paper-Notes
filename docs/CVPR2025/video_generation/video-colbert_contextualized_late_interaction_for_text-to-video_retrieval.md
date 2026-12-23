@@ -13,8 +13,12 @@ tags:
   - "Sigmoid损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-ColBERT: Contextualized Late Interaction for Text-to-Video Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/](https://papernotes.org/CVPR2025/video_generation/video-colbert_contextualized_late_interaction_for_text-to-video_retrieval/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19009](https://arxiv.org/abs/2503.19009)  
 **代码**: 无  

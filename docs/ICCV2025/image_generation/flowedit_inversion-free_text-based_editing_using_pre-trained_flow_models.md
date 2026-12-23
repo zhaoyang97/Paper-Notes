@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/](https://papernotes.org/ICCV2025/image_generation/flowedit_inversion-free_text-based_editing_using_pre-trained_flow_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.08629](https://arxiv.org/abs/2412.08629)  
 **代码**: [https://github.com/fallenshock/FlowEdit](https://github.com/fallenshock/FlowEdit)  

@@ -14,8 +14,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solaris: Building a Multiplayer Video World Model in Minecraft
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/](https://papernotes.org/NeurIPS2026/video_generation/solaris_building_a_multiplayer_video_world_model_in_minecraft/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22208](https://arxiv.org/abs/2602.22208)  
 **代码**: [https://github.com/solaris-wm/solaris](https://github.com/solaris-wm/solaris)  

@@ -13,8 +13,12 @@ tags:
   - "Best-of-Many训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/](https://papernotes.org/CVPR2026/video_generation/a_frame_is_worth_one_token_efficient_generative_world_modeling_with_delta_tokens/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04913](https://arxiv.org/abs/2604.04913)  
 **代码**: [deltatok.github.io](https://deltatok.github.io)  

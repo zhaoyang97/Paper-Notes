@@ -12,8 +12,12 @@ tags:
   - "无正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimism Without Regularization: Constant Regret in Zero-Sum Games
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/](https://papernotes.org/NeurIPS2025/learning_theory/optimism_without_regularization_constant_regret_in_zero-sum_games/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16736](https://arxiv.org/abs/2506.16736)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "可信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The ACUTE Protocol: Operationalizing Language Model Activations for Better Calibration, Utility, and Trust
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/](https://papernotes.org/ICML2026/llm_evaluation/the_acute_protocol_operationalizing_language_model_activations_for_better_calibr/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07822](https://arxiv.org/abs/2606.07822)  
 **代码**: 待确认  

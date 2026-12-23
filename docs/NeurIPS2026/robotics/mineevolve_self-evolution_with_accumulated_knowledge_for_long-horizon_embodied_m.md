@@ -13,8 +13,12 @@ tags:
   - "局部计划修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MineEvolve: Self-Evolution with Accumulated Knowledge for Long-Horizon Embodied Minecraft Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/](https://papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13131](https://arxiv.org/abs/2603.13131)  
 **OpenReview**: [https://openreview.net/forum?id=7Szr25wtMg](https://openreview.net/forum?id=7Szr25wtMg)  

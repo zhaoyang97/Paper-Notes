@@ -13,8 +13,12 @@ tags:
   - "黑盒规约"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Switching to Dynamic Regret: A Simple Reduction via Unbiased Random Sequences
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/](https://papernotes.org/ICLR2027/optimization/from_switching_to_dynamic_regret_a_simple_reduction_via_unbiased_random_sequence/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.20968](https://arxiv.org/abs/2609.20968)  
 **OpenReview**: [https://openreview.net/forum?id=WDdONsxZOk](https://openreview.net/forum?id=WDdONsxZOk)  

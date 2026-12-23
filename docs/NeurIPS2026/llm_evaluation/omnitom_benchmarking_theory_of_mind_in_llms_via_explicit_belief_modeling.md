@@ -13,8 +13,12 @@ tags:
   - "递归信念归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniToM: Benchmarking Theory of Mind in LLMs via Explicit Belief Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/](https://papernotes.org/NeurIPS2026/llm_evaluation/omnitom_benchmarking_theory_of_mind_in_llms_via_explicit_belief_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26322](https://arxiv.org/abs/2605.26322)  
 **OpenReview**: [https://openreview.net/forum?id=wm4vgQFJmq](https://openreview.net/forum?id=wm4vgQFJmq)  

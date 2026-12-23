@@ -13,8 +13,12 @@ tags:
   - "弱正样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOSE: Neural Olfactory-Semantic Embedding with Tri-Modal Orthogonal Contrastive Learning
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/](https://papernotes.org/ACL2026/interpretability/nose_neural_olfactory-semantic_embedding_with_tri-modal_orthogonal_contrastive_l/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10452](https://arxiv.org/abs/2604.10452)  
 **代码**: [GitHub](https://github.com/Xianyusyy/NOSE)  

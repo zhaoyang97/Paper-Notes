@@ -13,8 +13,12 @@ tags:
   - "数据划分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PepBenchmark: A Standardized Benchmark for Peptide Machine Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/](https://papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NskQgtSdll](https://openreview.net/forum?id=NskQgtSdll)  
 **代码**: https://github.com/ZGCI-AI4S-Pep/PepBenchmark/  

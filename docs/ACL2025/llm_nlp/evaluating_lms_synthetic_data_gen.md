@@ -13,8 +13,12 @@ tags:
   - "训练数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Language Models as Synthetic Data Generators
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/](https://papernotes.org/ACL2025/llm_nlp/evaluating_lms_synthetic_data_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.03679](https://arxiv.org/abs/2412.03679)  
 **代码**: [https://github.com/neulab/data-agora](https://github.com/neulab/data-agora)  

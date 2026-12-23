@@ -14,8 +14,12 @@ tags:
   - "弥散圆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DoF-Gaussian: Controllable Depth-of-Field for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/dof-gaussian_controllable_depth-of-field_for_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00746](https://arxiv.org/abs/2503.00746)  
 **代码**: [https://dof-gaussian.github.io/](https://dof-gaussian.github.io/)  

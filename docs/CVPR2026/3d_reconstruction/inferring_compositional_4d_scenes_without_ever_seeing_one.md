@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring Compositional 4D Scenes without Ever Seeing One
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/](https://papernotes.org/CVPR2026/3d_reconstruction/inferring_compositional_4d_scenes_without_ever_seeing_one/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gokmen_Inferring_Compositional_4D_Scenes_without_Ever_Seeing_One_CVPR_2026_paper.html)  
 **代码**: https://github.com/insait-institute/COM4D  

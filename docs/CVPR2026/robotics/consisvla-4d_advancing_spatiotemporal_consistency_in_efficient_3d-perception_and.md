@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsisVLA-4D: Advancing Spatiotemporal Consistency in Efficient 3D-Perception and 4D-Reasoning for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/](https://papernotes.org/CVPR2026/robotics/consisvla-4d_advancing_spatiotemporal_consistency_in_efficient_3d-perception_and/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05126](https://arxiv.org/abs/2605.05126)  
 **代码**: https://github.com/JiuTian-VL/ConsisVLA-4D (有)  

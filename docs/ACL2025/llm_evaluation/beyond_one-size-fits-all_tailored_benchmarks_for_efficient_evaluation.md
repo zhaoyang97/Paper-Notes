@@ -14,8 +14,12 @@ tags:
   - "模型排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond One-Size-Fits-All: Tailored Benchmarks for Efficient Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/beyond_one-size-fits-all_tailored_benchmarks_for_efficient_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13576](https://arxiv.org/abs/2502.13576)  
 **代码**: [https://github.com/marvelcell/TailoredBench](https://github.com/marvelcell/TailoredBench)  

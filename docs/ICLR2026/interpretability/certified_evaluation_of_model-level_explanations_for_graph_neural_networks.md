@@ -13,8 +13,12 @@ tags:
   - "覆盖率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified Evaluation of Model-Level Explanations for Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/](https://papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h6VtqCN9m3](https://openreview.net/forum?id=h6VtqCN9m3)  
 **代码**: 待确认  

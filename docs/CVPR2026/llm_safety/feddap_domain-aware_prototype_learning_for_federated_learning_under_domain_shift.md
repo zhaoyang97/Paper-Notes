@@ -13,8 +13,12 @@ tags:
   - "域感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDAP: Domain-Aware Prototype Learning for Federated Learning under Domain Shift
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/](https://papernotes.org/CVPR2026/llm_safety/feddap_domain-aware_prototype_learning_for_federated_learning_under_domain_shift/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06795](https://arxiv.org/abs/2604.06795)  
 **代码**: [GitHub](https://github.com/quanghuy6997/FedDAP)  

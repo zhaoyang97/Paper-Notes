@@ -15,8 +15,12 @@ tags:
   - "得分流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Diffusion Models Memorize: Inductive Biases in Probability Flow of Minimum-Norm Shallow Neural Nets
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/](https://papernotes.org/ICML2025/image_generation/when_diffusion_models_memorize_inductive_biases_in_probability_flow_of_minimum-n/)  
 **会议**: ICML2025  
 **arXiv**: [2506.19031](https://arxiv.org/abs/2506.19031)  
 **代码**: 待确认  

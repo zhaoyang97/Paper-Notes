@@ -13,8 +13,12 @@ tags:
   - "前馈 3D 重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/](https://papernotes.org/ICLR2027/3d_reconstruction/worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16337](https://arxiv.org/abs/2610.16337)  
 **OpenReview**: [https://openreview.net/forum?id=lDfs80UfAL](https://openreview.net/forum?id=lDfs80UfAL)  

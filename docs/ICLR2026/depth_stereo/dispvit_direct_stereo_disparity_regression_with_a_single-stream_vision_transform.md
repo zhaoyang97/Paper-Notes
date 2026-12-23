@@ -13,8 +13,12 @@ tags:
   - "相对位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DispViT: Direct Stereo Disparity Regression with a Single-Stream Vision Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/](https://papernotes.org/ICLR2026/depth_stereo/dispvit_direct_stereo_disparity_regression_with_a_single-stream_vision_transform/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=c21yqwf02V](https://openreview.net/forum?id=c21yqwf02V)  
 **代码**: https://github.com/aeolusguan/DispViT  

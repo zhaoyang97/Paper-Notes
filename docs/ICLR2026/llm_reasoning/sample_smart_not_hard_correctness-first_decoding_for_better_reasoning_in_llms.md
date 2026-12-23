@@ -13,8 +13,12 @@ tags:
   - "推理任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample Smart, Not Hard: Correctness-First Decoding for Better Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/](https://papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pNwCWIBHBC](https://openreview.net/forum?id=pNwCWIBHBC)  
 **代码**: https://github.com/xueyan-lii/Sample-Smart-Not-Hard  

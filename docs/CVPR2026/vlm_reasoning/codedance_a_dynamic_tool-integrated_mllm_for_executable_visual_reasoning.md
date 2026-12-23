@@ -13,8 +13,12 @@ tags:
   - "涌现行为"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeDance: A Dynamic Tool-integrated MLLM for Executable Visual Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/codedance_a_dynamic_tool-integrated_mllm_for_executable_visual_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.17312](https://arxiv.org/abs/2512.17312)  
 **代码**: [https://CodeDance-VL.github.io](https://CodeDance-VL.github.io)  

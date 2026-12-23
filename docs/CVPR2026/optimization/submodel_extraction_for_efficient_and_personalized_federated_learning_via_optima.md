@@ -12,8 +12,12 @@ tags:
   - "模型异构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SubFLOT：基于最优传输的高效个性化联邦学习子模型抽取
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/](https://papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Submodel_Extraction_for_Efficient_and_Personalized_Federated_Learning_via_Optimal_CVPR_2026_paper.html)  
 **代码**: 无  

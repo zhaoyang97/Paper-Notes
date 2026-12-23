@@ -13,8 +13,12 @@ tags:
   - "标签平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partitioning for Intrinsic Model Inversion Resistance in Collaborative Inference
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/](https://papernotes.org/ICML2026/llm_safety/partitioning_for_intrinsic_model_inversion_resistance_in_collaborative_inference/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.15412](https://arxiv.org/abs/2506.15412)  
 **代码**: https://github.com/GoldenPartitionZone/GoldenPartitionZone  

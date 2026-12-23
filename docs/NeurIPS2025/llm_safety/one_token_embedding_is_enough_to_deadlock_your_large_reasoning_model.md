@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token Embedding Is Enough to Deadlock Your Large Reasoning Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/](https://papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.15965](https://arxiv.org/abs/2510.15965)  
 **代码**: [GitHub](https://github.com/UNITES-Lab/Deadlock-Attack)  

@@ -12,8 +12,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETF: An Entity Tracing Framework for Hallucination Detection in Code Summaries
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/](https://papernotes.org/ACL2025/hallucination/etf_an_entity_tracing_framework_for_hallucination_detection_in_code_summaries/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14748](https://arxiv.org/abs/2410.14748)  
 **代码**: 有 (GitHub)  

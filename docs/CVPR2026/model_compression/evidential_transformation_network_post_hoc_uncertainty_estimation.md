@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/](https://papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.08627](https://arxiv.org/abs/2604.08627)  
 **代码**: [GitHub](https://github.com/cyc9805/Evidential-Transformation-Network)  

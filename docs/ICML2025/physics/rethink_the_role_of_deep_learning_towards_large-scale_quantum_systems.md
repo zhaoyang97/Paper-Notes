@@ -14,8 +14,12 @@ tags:
   - "大规模量子系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethink the Role of Deep Learning towards Large-scale Quantum Systems
 
+**网页版**: [https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/](https://papernotes.org/ICML2025/physics/rethink_the_role_of_deep_learning_towards_large-scale_quantum_systems/)  
 **会议**: ICML2025  
 **arXiv**: [2505.13852](https://arxiv.org/abs/2505.13852)  
 **代码**: [GitHub](https://github.com/) (部分数据集生成代码已开源)  

@@ -13,8 +13,12 @@ tags:
   - "社交定位奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRASP: Learning to Ground Social Reasoning in Multi-Person Non-Verbal Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/](https://papernotes.org/NeurIPS2026/human_understanding/grasp_learning_to_ground_social_reasoning_in_multi-person_non-verbal_interaction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15764](https://arxiv.org/abs/2605.15764)  
 **OpenReview**: [https://openreview.net/forum?id=OCToX2DQjz](https://openreview.net/forum?id=OCToX2DQjz)  

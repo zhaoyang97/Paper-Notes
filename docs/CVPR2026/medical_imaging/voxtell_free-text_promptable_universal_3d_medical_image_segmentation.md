@@ -13,8 +13,12 @@ tags:
   - "UNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoxTell: Free-Text Promptable Universal 3D Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/](https://papernotes.org/CVPR2026/medical_imaging/voxtell_free-text_promptable_universal_3d_medical_image_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rokuss_VoxTell_Free-Text_Promptable_Universal_3D_Medical_Image_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/MIC-DKFZ/VoxTell  

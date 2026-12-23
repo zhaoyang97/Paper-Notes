@@ -13,8 +13,12 @@ tags:
   - "Pseudometric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/](https://papernotes.org/NeurIPS2025/learning_theory/improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21939](https://arxiv.org/abs/2505.21939)  
 **代码**: 无  

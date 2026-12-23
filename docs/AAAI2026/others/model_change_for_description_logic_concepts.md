@@ -12,8 +12,12 @@ tags:
   - "可满足性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Change for Description Logic Concepts
 
+**网页版**: [https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/](https://papernotes.org/AAAI2026/others/model_change_for_description_logic_concepts/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.05562](https://arxiv.org/abs/2603.05562)  
 **代码**: 无  

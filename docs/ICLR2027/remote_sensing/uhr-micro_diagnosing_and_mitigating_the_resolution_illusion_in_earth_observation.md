@@ -13,8 +13,12 @@ tags:
   - "诊断基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UHR-Micro: Diagnosing and Mitigating the Resolution Illusion in Earth Observation VLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/](https://papernotes.org/ICLR2027/remote_sensing/uhr-micro_diagnosing_and_mitigating_the_resolution_illusion_in_earth_observation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.12237](https://arxiv.org/abs/2605.12237)  
 **OpenReview**: [https://openreview.net/forum?id=f7PFD39fL5](https://openreview.net/forum?id=f7PFD39fL5)  

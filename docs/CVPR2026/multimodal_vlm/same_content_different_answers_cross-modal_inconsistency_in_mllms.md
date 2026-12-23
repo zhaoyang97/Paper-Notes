@@ -13,8 +13,12 @@ tags:
   - "render text-as-image"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Same Content, Different Answers: Cross-Modal Inconsistency in MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/](https://papernotes.org/CVPR2026/multimodal_vlm/same_content_different_answers_cross-modal_inconsistency_in_mllms/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.08923](https://arxiv.org/abs/2512.08923)  
 **代码**: https://github.com/angelavansprang/Same-Content-Different-Answers  

@@ -13,8 +13,12 @@ tags:
   - "噪声鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniField: Conditioned Neural Fields for Robust Multimodal Spatiotemporal Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/](https://papernotes.org/ICLR2026/remote_sensing/omnifield_conditioned_neural_fields_for_robust_multimodal_spatiotemporal_learnin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpWDZ3yTBn](https://openreview.net/forum?id=VpWDZ3yTBn)  
 **代码**: 待确认  

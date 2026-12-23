@@ -13,8 +13,12 @@ tags:
   - "灵巧手操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/mobilemanibench_simplifying_model_verification_for_mobile_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileManiBench: Simplifying Model Verification for Mobile Manipulation
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/mobilemanibench_simplifying_model_verification_for_mobile_manipulation/](https://papernotes.org/ECCV2026/segmentation/mobilemanibench_simplifying_model_verification_for_mobile_manipulation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.05233](https://arxiv.org/abs/2602.05233)  
 **论文**: [项目网站](https://dexhand.github.io/MobileManiBench/)  

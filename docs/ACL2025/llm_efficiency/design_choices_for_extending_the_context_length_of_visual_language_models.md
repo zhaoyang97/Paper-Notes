@@ -14,8 +14,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Giraffe: Design Choices for Extending the Context Length of Visual Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/](https://papernotes.org/ACL2025/llm_efficiency/design_choices_for_extending_the_context_length_of_visual_language_models/)  
 **会议**: ACL2025  
 **arXiv**: [2412.12735](https://arxiv.org/abs/2412.12735)  
 **代码**: [GitHub](https://github.com/kiaia/GIRAFFE)  

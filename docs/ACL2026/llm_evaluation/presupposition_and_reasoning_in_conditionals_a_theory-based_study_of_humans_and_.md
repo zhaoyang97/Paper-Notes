@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Presupposition and Reasoning in Conditionals: A Theory-Based Study of Humans and LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/](https://papernotes.org/ACL2026/llm_evaluation/presupposition_and_reasoning_in_conditionals_a_theory-based_study_of_humans_and_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.18352](https://arxiv.org/abs/2605.18352)  
 **代码**: https://github.com/proviso-bench/Presupposition-and-Reasoning-in-Conditionals  

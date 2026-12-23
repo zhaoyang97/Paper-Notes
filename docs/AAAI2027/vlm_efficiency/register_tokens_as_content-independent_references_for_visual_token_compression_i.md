@@ -12,8 +12,12 @@ tags:
   - "自适应预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/](https://papernotes.org/AAAI2027/vlm_efficiency/register_tokens_as_content-independent_references_for_visual_token_compression_i/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.08889](https://arxiv.org/abs/2612.08889)  
 **领域**: VLM Efficiency  

@@ -13,8 +13,12 @@ tags:
   - "层级解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rosetta Stone for Unified MLLMs: A Unified Tokenizer to Decipher Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/](https://papernotes.org/CVPR2026/multimodal_vlm/rosetta_stone_for_unified_mllms_a_unified_tokenizer_to_decipher_understanding_an/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Rosetta_Stone_For_Unified_MLLMs_A_Unified_Tokenizer_to_Decipher_CVPR_2026_paper.html)  
 **代码**: 无  

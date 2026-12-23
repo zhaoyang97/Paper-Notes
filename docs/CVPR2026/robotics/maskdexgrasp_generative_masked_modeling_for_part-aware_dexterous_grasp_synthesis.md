@@ -13,8 +13,12 @@ tags:
   - "可控编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskDexGrasp: Generative Masked Modeling for Part-Aware Dexterous Grasp Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/](https://papernotes.org/CVPR2026/robotics/maskdexgrasp_generative_masked_modeling_for_part-aware_dexterous_grasp_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_MaskDexGrasp_Generative_Masked_Modeling_for_Part-Aware_Dexterous_Grasp_Synthesis_CVPR_2026_paper.html)  
 **领域**: 机器人 / 灵巧抓取合成  

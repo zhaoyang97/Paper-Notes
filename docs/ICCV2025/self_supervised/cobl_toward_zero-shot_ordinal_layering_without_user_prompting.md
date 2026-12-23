@@ -14,8 +14,12 @@ tags:
   - "scene decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CObL: Toward Zero-Shot Ordinal Layering without User Prompting
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/](https://papernotes.org/ICCV2025/self_supervised/cobl_toward_zero-shot_ordinal_layering_without_user_prompting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08498](https://arxiv.org/abs/2508.08498)  
 **代码**: [项目页面](https://vision.seas.harvard.edu/cobl/)  

@@ -13,8 +13,12 @@ tags:
   - "伦理框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoralReason: Generalizable Moral Decision Alignment For LLM Agents Using Reasoning-Level Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/](https://papernotes.org/AAAI2026/llm_agent/moralreason_generalizable_moral_decision_alignment_for_llm_agents_using_reasonin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12271](https://arxiv.org/abs/2511.12271)  
 **代码**: [项目页面](https://ryeii.github.io/MoralReason/) / [数据集](https://huggingface.co/datasets/zankjhk/Moral-Reason-QA)  

@@ -13,8 +13,12 @@ tags:
   - "双过程理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Can Model-Free Reinforcement Learning be Enough for Thinking?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/](https://papernotes.org/NeurIPS2025/reinforcement_learning/when_can_model-free_reinforcement_learning_be_enough_for_thinking/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.17124](https://arxiv.org/abs/2506.17124)  
 **代码**: [https://github.com/prediction-action-lab/thinking-as-control](https://github.com/prediction-action-lab/thinking-as-control)  

@@ -14,8 +14,12 @@ tags:
   - "AlphaEvolve"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/](https://papernotes.org/ICLR2026/code_intelligence/llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6L8fgclOTS](https://openreview.net/forum?id=6L8fgclOTS)  
 **代码**: [https://github.com/hockeyguy123/openevolve-star-discrepancy](https://github.com/hockeyguy123/openevolve-star-discrepancy)  

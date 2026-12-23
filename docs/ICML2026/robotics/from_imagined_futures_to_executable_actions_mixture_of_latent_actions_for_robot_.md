@@ -13,8 +13,12 @@ tags:
   - "模态感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Imagined Futures to Executable Actions: Mixture of Latent Actions for Robot Manipulation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/](https://papernotes.org/ICML2026/robotics/from_imagined_futures_to_executable_actions_mixture_of_latent_actions_for_robot_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12167](https://arxiv.org/abs/2605.12167)  
 **代码**: https://logosroboticsgroup.github.io/MoLA (有)  

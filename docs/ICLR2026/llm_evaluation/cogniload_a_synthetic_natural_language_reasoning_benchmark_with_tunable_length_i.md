@@ -13,8 +13,12 @@ tags:
   - "失败归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniLoad: A Synthetic Natural Language Reasoning Benchmark With Tunable Length, Intrinsic Difficulty, and Distractor Density
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/](https://papernotes.org/ICLR2026/llm_evaluation/cogniload_a_synthetic_natural_language_reasoning_benchmark_with_tunable_length_i/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0Sex2H5Jnn](https://openreview.net/forum?id=0Sex2H5Jnn)  
 **代码**: https://cogniload.dk.fo （项目主页，含生成代码）  

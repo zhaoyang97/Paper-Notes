@@ -13,8 +13,12 @@ tags:
   - "PF-ODE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-End Consistency Model
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/](https://papernotes.org/ECCV2026/image_generation/dual-end_consistency_model/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.10764](https://arxiv.org/abs/2602.10764)  
 **代码**: 无  

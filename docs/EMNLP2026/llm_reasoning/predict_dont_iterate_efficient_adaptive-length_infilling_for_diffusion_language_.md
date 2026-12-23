@@ -13,8 +13,12 @@ tags:
   - "多槽并行解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/](https://papernotes.org/EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1053/)  
 **代码**: [https://github.com/Hsu1023/PILL](https://github.com/Hsu1023/PILL)  

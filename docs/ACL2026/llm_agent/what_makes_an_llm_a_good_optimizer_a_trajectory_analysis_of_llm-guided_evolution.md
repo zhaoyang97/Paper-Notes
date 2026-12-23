@@ -13,8 +13,12 @@ tags:
   - "语义几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes an LLM a Good Optimizer? A Trajectory Analysis of LLM-Guided Evolutionary Search
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/](https://papernotes.org/ACL2026/llm_agent/what_makes_an_llm_a_good_optimizer_a_trajectory_analysis_of_llm-guided_evolution/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19440](https://arxiv.org/abs/2604.19440)  
 **代码**: [https://github.io/traj_evo_search](https://github.io/traj_evo_search)  

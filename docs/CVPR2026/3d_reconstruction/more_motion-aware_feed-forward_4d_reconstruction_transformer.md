@@ -13,8 +13,12 @@ tags:
   - "运动解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRe: Motion-aware Feed-forward 4D Reconstruction Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/](https://papernotes.org/CVPR2026/3d_reconstruction/more_motion-aware_feed-forward_4d_reconstruction_transformer/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05078](https://arxiv.org/abs/2603.05078)  
 **代码**: [项目页面](https://hellexf.github.io/MoRe/)  

@@ -13,8 +13,12 @@ tags:
   - "Perfection Gap Factor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Task Transfer in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/understanding_task_transfer_in_vision-language_models/)  
 **会议**: CVPR 2026 Oral  
 **arXiv**: [2511.18787](https://arxiv.org/abs/2511.18787)  
 **代码**: [https://aka.ms/task-transfer-vlms](https://aka.ms/task-transfer-vlms) (项目页)  

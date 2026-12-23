@@ -15,8 +15,12 @@ tags:
   - "多目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/munba_machine_unlearning_via_nash_bargaining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUNBa: Machine Unlearning via Nash Bargaining
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/munba_machine_unlearning_via_nash_bargaining/](https://papernotes.org/ICCV2025/llm_safety/munba_machine_unlearning_via_nash_bargaining/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.15537](https://arxiv.org/abs/2411.15537)  
 **代码**: 未公开  

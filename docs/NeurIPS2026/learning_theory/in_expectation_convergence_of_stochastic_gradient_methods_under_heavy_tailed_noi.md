@@ -13,8 +13,12 @@ tags:
   - "非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Expectation Convergence of Stochastic Gradient Methods under Heavy-Tailed Noise
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/](https://papernotes.org/NeurIPS2026/learning_theory/in_expectation_convergence_of_stochastic_gradient_methods_under_heavy_tailed_noi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.00520](https://arxiv.org/abs/2606.00520)  
 **领域**: 学习理论  

@@ -13,8 +13,12 @@ tags:
   - "MLLM reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRPO: Paragraph-level Policy Optimization for Vision-Language Deepfake Detection
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/](https://papernotes.org/ICML2026/llm_safety/prpo_paragraph-level_policy_optimization_for_vision-language_deepfake_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.26272](https://arxiv.org/abs/2509.26272)  
 **代码**: https://github.com/tuanrpt/PRPO (有)  

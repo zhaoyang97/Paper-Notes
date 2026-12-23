@@ -13,8 +13,12 @@ tags:
   - "层次化指令数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/](https://papernotes.org/CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06171](https://arxiv.org/abs/2412.06171)  
 **代码**: [https://github.com/pipixin321/HolmesVAU](https://github.com/pipixin321/HolmesVAU)  

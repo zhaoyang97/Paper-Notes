@@ -13,8 +13,12 @@ tags:
   - "模型无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptMoE: A Segmentation Refinement Framework Leveraging Mixture of Experts for Improved Prompting
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/](https://papernotes.org/CVPR2026/segmentation/promptmoe_a_segmentation_refinement_framework_leveraging_mixture_of_experts_for_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Price_PromptMoE_A_Segmentation_Refinement_Framework_Leveraging_Mixture_of_Experts_for_CVPR_2026_paper.html)  
 **代码**: 无  

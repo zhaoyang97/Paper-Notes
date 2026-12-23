@@ -13,8 +13,12 @@ tags:
   - "自我进化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTR-Turbo: Merged Checkpoint is Secretly a Free Teacher for Agentic VLM Training
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/](https://papernotes.org/CVPR2026/multimodal_vlm/gtr_turbo_merged_checkpoint_free_teacher/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.13043](https://arxiv.org/abs/2512.13043)  
 **代码**: [https://github.com/TongWei1105/GTR-Turbo](https://github.com/TongWei1105/GTR-Turbo)  

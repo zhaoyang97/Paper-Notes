@@ -13,8 +13,12 @@ tags:
   - "噪声放大"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSVD: Adaptive Orthogonalization for Private Federated Learning with LoRA
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/](https://papernotes.org/NeurIPS2025/llm_safety/fedsvd_adaptive_orthogonalization_for_private_federated_learning_with_lora/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12805](https://arxiv.org/abs/2505.12805)  
 **代码**: [GitHub](https://github.com/seanie12/fed-svd)  

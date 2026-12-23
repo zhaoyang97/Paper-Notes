@@ -13,8 +13,12 @@ tags:
   - "条件掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Free Test-Time Sampling for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/](https://papernotes.org/ICLR2026/robotics/verifier-free_test-time_sampling_for_vision-language-action_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UD4Rw8MOEK](https://openreview.net/forum?id=UD4Rw8MOEK)  
 **领域**: 机器人 / 具身智能  

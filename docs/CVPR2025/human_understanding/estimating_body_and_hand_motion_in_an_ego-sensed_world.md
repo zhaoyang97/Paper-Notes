@@ -13,8 +13,12 @@ tags:
   - "手部估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Body and Hand Motion in an Ego-sensed World
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/](https://papernotes.org/CVPR2025/human_understanding/estimating_body_and_hand_motion_in_an_ego-sensed_world/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.03665](https://arxiv.org/abs/2410.03665)  
 **代码**: 有（项目主页提供代码和模型）  

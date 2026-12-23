@@ -13,8 +13,12 @@ tags:
   - "防御边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hiding in Plain Floats: Steganographic Carriers for Indirect Prompt and Content Injection
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/](https://papernotes.org/ICML2026/llm_safety/hiding_in_plain_floats_steganographic_carriers_for_indirect_prompt_and_content_i/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08403](https://arxiv.org/abs/2606.08403)  
 **代码**: 待确认  

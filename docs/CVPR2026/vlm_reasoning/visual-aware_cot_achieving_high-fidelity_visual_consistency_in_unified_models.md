@@ -13,8 +13,12 @@ tags:
   - "flow-GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/visual-aware_cot_achieving_high-fidelity_visual_consistency_in_unified_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-Aware CoT: Achieving High-Fidelity Visual Consistency in Unified Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/visual-aware_cot_achieving_high-fidelity_visual_consistency_in_unified_models/](https://papernotes.org/CVPR2026/vlm_reasoning/visual-aware_cot_achieving_high-fidelity_visual_consistency_in_unified_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Visual-Aware_CoT_Achieving_High-Fidelity_Visual_Consistency_in_Unified_Models_CVPR_2026_paper.html)  
 **关键词**: 统一模型、多模态CoT、视觉一致性、多参考图生成、flow-GRPO

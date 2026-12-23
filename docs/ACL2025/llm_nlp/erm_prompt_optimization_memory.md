@@ -12,8 +12,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Accurate Prompt Optimization: the Benefit of Memory in Exemplar-Guided Reflection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/](https://papernotes.org/ACL2025/llm_nlp/erm_prompt_optimization_memory/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.07446](https://arxiv.org/abs/2411.07446)  
 **代码**: 无  

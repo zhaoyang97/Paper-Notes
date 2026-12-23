@@ -13,8 +13,12 @@ tags:
   - "快速收率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pessimism: Offline Learning in KL-regularized Games
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/](https://papernotes.org/NeurIPS2026/learning_theory/beyond_pessimism_offline_learning_in_kl_regularized_games/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.06738](https://arxiv.org/abs/2604.06738)  
 **论文**: [https://arxiv.org/abs/2604.06738](https://arxiv.org/abs/2604.06738)  

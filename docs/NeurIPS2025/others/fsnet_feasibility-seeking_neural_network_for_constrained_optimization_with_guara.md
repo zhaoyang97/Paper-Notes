@@ -12,8 +12,12 @@ tags:
   - "收敛保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSNet: Feasibility-Seeking Neural Network for Constrained Optimization with Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/](https://papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.00362](https://arxiv.org/abs/2506.00362)  
 **代码**: [GitHub](https://github.com/MOSSLab-MIT/FSNet)  

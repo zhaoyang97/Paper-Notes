@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing Foundation Model for Generalizable Medical Time Series Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/](https://papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wNEzRYiyZM](https://openreview.net/forum?id=wNEzRYiyZM)  
 **代码**: https://github.com/DL4mHealth/FORMED  

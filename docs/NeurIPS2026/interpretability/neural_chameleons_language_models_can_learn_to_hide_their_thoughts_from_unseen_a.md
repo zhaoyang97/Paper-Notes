@@ -14,8 +14,12 @@ tags:
   - "模型生物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/](https://papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.11949](https://arxiv.org/abs/2512.11949)  
 **代码**: [https://neuralchameleons.com](https://neuralchameleons.com)  

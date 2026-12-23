@@ -13,8 +13,12 @@ tags:
   - "可解释安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety is Not Only About Refusal: Reasoning-Enhanced Fine-tuning for Interpretable LLM Safety
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/](https://papernotes.org/ACL2025/interpretability/safety_is_not_only_about_refusal_reasoning-enhanced_fine-tuning_for_interpretabl/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.05021](https://arxiv.org/abs/2503.05021)  
 **代码**: 无  

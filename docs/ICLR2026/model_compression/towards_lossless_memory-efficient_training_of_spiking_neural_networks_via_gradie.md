@@ -13,8 +13,12 @@ tags:
   - "显存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Lossless Memory-efficient Training of Spiking Neural Networks via Gradient Checkpointing and Spike Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/](https://papernotes.org/ICLR2026/model_compression/towards_lossless_memory-efficient_training_of_spiking_neural_networks_via_gradie/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nrBJ0Uvj7c](https://openreview.net/forum?id=nrBJ0Uvj7c)  
 **代码**: https://github.com/AllenYolk/snn-gradient-checkpointing  

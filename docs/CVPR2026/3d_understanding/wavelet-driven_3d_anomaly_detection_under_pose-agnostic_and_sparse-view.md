@@ -13,8 +13,12 @@ tags:
   - "频域定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wavelet-Driven 3D Anomaly Detection under Pose-Agnostic and Sparse-View
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/](https://papernotes.org/CVPR2026/3d_understanding/wavelet-driven_3d_anomaly_detection_under_pose-agnostic_and_sparse-view/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_Wavelet-Driven_3D_Anomaly_Detection_under_Pose-Agnostic_and_Sparse-View_CVPR_2026_paper.html)  
 **代码**: 待确认  

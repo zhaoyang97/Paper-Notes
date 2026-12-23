@@ -13,8 +13,12 @@ tags:
   - "模型控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Feature Coactivation Reveals Causal Semantic Modules in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/](https://papernotes.org/ACL2026/interpretability/sparse_feature_coactivation_reveals_causal_semantic_modules_in_large_language_mo/)  
 **会议**: ACL2026  
 **arXiv**: [2506.18141](https://arxiv.org/abs/2506.18141)  
 **代码**: https://github.com/shanestorks/SAE-Semantic-Modules  

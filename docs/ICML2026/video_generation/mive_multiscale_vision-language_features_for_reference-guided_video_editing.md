@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MiVE: Multiscale Vision-language features for reference-guided video Editing
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/](https://papernotes.org/ICML2026/video_generation/mive_multiscale_vision-language_features_for_reference-guided_video_editing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14664](https://arxiv.org/abs/2605.14664)  
 **代码**: https://mivepaper.github.io (项目页, 代码未明确开源)  

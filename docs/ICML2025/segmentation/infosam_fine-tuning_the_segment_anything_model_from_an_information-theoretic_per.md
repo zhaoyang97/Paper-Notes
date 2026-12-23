@@ -14,8 +14,12 @@ tags:
   - "域不变关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfoSAM: Fine-Tuning the Segment Anything Model from An Information-Theoretic Perspective
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/](https://papernotes.org/ICML2025/segmentation/infosam_fine-tuning_the_segment_anything_model_from_an_information-theoretic_per/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.21920](https://arxiv.org/abs/2505.21920)  
 **代码**: [InfoSAM project page](https://github.com/zhangyuanhong/InfoSAM)  

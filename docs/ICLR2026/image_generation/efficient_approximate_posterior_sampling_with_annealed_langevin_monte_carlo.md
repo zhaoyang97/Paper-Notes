@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Approximate Posterior Sampling with Annealed Langevin Monte Carlo
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/](https://papernotes.org/ICLR2026/image_generation/efficient_approximate_posterior_sampling_with_annealed_langevin_monte_carlo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7GrUROKDyW](https://openreview.net/forum?id=7GrUROKDyW)  
 **代码**: 暂未开源（以 OpenReview 页面更新为准）  

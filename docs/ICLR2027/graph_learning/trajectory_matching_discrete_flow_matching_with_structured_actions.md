@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Matching: Discrete Flow Matching with Structured Actions
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/](https://papernotes.org/ICLR2027/graph_learning/trajectory_matching_discrete_flow_matching_with_structured_actions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32602](https://arxiv.org/abs/2610.32602)  
 **领域**: 图学习  

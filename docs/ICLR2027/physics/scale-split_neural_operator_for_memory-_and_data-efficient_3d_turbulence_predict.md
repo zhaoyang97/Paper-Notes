@@ -13,8 +13,12 @@ tags:
   - "数据高效学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/](https://papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38977](https://arxiv.org/abs/2609.38977)  
 **OpenReview**: [https://openreview.net/forum?id=PWAAPtzrmu](https://openreview.net/forum?id=PWAAPtzrmu)  

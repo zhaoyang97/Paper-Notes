@@ -13,8 +13,12 @@ tags:
   - "离散扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Score Matching Enables Causal Discovery from Count Data
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/](https://papernotes.org/ICLR2027/causal_inference/discrete_score_matching_enables_causal_discovery_from_count_data/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39326](https://arxiv.org/abs/2609.39326)  
 **OpenReview**: [https://openreview.net/forum?id=5zpTIz2Lly](https://openreview.net/forum?id=5zpTIz2Lly)  

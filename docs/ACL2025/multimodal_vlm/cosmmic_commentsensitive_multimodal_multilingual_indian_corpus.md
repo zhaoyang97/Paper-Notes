@@ -13,8 +13,12 @@ tags:
   - "标题生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMMIC: Comment-Sensitive Multimodal Multilingual Indian Corpus
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/](https://papernotes.org/ACL2025/multimodal_vlm/cosmmic_commentsensitive_multimodal_multilingual_indian_corpus/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15372](https://arxiv.org/abs/2506.15372)  
 **代码**: 无  

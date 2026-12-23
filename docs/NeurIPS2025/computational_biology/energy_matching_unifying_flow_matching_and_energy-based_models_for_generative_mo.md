@@ -14,8 +14,12 @@ tags:
   - "局部内在维度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy Matching: Unifying Flow Matching and Energy-Based Models for Generative Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/](https://papernotes.org/NeurIPS2025/computational_biology/energy_matching_unifying_flow_matching_and_energy-based_models_for_generative_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10612](https://arxiv.org/abs/2504.10612)  
 **代码**: [GitHub](https://github.com/m1balcerak/EnergyMatching)  

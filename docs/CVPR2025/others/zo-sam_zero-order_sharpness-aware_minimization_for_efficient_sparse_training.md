@@ -12,8 +12,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZO-SAM: Zero-Order Sharpness-Aware Minimization for Efficient Sparse Training
 
+**网页版**: [https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/](https://papernotes.org/CVPR2025/others/zo-sam_zero-order_sharpness-aware_minimization_for_efficient_sparse_training/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13115](https://arxiv.org/abs/2603.13115)  
 **代码**: 待确认  

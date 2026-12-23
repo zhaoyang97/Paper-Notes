@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/](https://papernotes.org/ICLR2026/vlm_reasoning/ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2g945Ngc7l](https://openreview.net/forum?id=2g945Ngc7l)  
 **代码**: https://github.com/shawn0728/ARES  

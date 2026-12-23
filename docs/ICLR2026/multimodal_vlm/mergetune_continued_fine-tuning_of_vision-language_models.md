@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeTune: Continued Fine-Tuning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/mergetune_continued_fine-tuning_of_vision-language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MAApSY32Z6](https://openreview.net/forum?id=MAApSY32Z6)  
 **论文**: OpenReview  

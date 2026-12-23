@@ -13,8 +13,12 @@ tags:
   - "执行上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/](https://papernotes.org/ICLR2027/llm_agent/pack_light_carryon_building_object-oriented_context_for_long-horizon_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18784](https://arxiv.org/abs/2610.18784)  
 **OpenReview**: [https://openreview.net/forum?id=ld4BYzroVP](https://openreview.net/forum?id=ld4BYzroVP)  

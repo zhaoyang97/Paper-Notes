@@ -13,9 +13,13 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- 由 src/gen_stubs.py 自动生成 -->
 # Reward Score Matching: Unifying Reward-based Fine-tuning for Flow and Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/](https://papernotes.org/NeurIPS2026/image_generation/reward_score_matching_unifying_reward-based_fine-tuning_for_flow_and_diffusion_m/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.17415](https://arxiv.org/abs/2604.17415)  
 **OpenReview**: [https://openreview.net/forum?id=1kkqc5AcDy](https://openreview.net/forum?id=1kkqc5AcDy)  

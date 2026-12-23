@@ -13,8 +13,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Spurious Correlations: Boosting Moment Retrieval with Dynamic Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/](https://papernotes.org/ICCV2025/object_detection/the_devil_is_in_the_spurious_correlations_boosting_moment_retrieval_with_dynamic/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.07305](https://arxiv.org/abs/2501.07305)  
 **代码**: 即将公开  

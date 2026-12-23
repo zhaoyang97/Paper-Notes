@@ -12,8 +12,12 @@ tags:
   - "Gramian矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scalable Inter-edge Correlation Modeling in CopulaGNN for Link Sign Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/](https://papernotes.org/ICLR2026/others/a_scalable_inter-edge_correlation_modeling_in_copulagnn_for_link_sign_prediction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19175](https://arxiv.org/abs/2601.19175)  
 **代码**: 无  

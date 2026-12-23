@@ -13,8 +13,12 @@ tags:
   - "layout optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diorama: Unleashing Zero-shot Single-view 3D Indoor Scene Modeling
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/](https://papernotes.org/ICCV2025/3d_reconstruction/diorama_unleashing_zeroshot_singleview_3d_indoor_scene_model/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.19492](https://arxiv.org/abs/2411.19492)  
 **代码**: [https://3dlg-hcvc.github.io/diorama/](https://3dlg-hcvc.github.io/diorama/)  

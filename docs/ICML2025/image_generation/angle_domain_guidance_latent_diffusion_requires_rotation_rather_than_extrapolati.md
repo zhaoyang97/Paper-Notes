@@ -13,8 +13,12 @@ tags:
   - "潜空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angle Domain Guidance: Latent Diffusion Requires Rotation Rather Than Extrapolation
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/](https://papernotes.org/ICML2025/image_generation/angle_domain_guidance_latent_diffusion_requires_rotation_rather_than_extrapolati/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.11039](https://arxiv.org/abs/2506.11039)  
 **代码**: [https://github.com/jinc7461/ADG](https://github.com/jinc7461/ADG)  

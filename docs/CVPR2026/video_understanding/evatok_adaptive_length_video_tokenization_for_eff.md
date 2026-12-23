@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVATok: 自适应长度视频Tokenization用于高效视觉自回归生成
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/](https://papernotes.org/CVPR2026/video_understanding/evatok_adaptive_length_video_tokenization_for_eff/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12267](https://arxiv.org/abs/2603.12267)  
 **代码**: [项目页](https://silentview.github.io/EVATok/)  

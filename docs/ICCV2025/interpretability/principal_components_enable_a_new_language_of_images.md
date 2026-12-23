@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Principal Components" Enable A New Language of Images
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/](https://papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08685](https://arxiv.org/abs/2503.08685)  
 **代码**: [https://github.com/visual-gen/semanticist](https://github.com/visual-gen/semanticist)  

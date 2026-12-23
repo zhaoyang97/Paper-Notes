@@ -15,8 +15,12 @@ tags:
   - "库存路径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sequential to Parallel: Reformulating Dynamic Programming as GPU Kernels for Large-Scale Stochastic Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/](https://papernotes.org/ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T9FDmsmoBj](https://openreview.net/forum?id=T9FDmsmoBj)  
 **代码**: [https://github.com/Jingyi-poly/2-stage-IRP-GPU](https://github.com/Jingyi-poly/2-stage-IRP-GPU)  

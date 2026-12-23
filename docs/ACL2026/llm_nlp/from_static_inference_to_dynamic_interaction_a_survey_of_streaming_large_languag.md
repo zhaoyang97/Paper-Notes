@@ -13,8 +13,12 @@ tags:
   - "投机解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Static Inference to Dynamic Interaction: A Survey of Streaming Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/](https://papernotes.org/ACL2026/llm_nlp/from_static_inference_to_dynamic_interaction_a_survey_of_streaming_large_languag/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.04592](https://arxiv.org/abs/2603.04592)  
 **代码**: [GitHub](https://github.com/EIT-NLP/Awesome-Streaming-LLMs)  

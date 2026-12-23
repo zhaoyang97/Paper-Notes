@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiftTailor: Efficient 3D Garment Generation with Geometry Image Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/](https://papernotes.org/CVPR2026/3d_generation/swifttailor_efficient_3d_garment_generation_with_geometry_image_representation/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.19053](https://arxiv.org/abs/2603.19053)  
 **作者**: Phuc Pham, Uy Dieu Tran, Binh-Son Hua, Phong Nguyen

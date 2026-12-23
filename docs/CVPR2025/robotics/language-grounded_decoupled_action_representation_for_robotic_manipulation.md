@@ -14,8 +14,12 @@ tags:
   - "组合泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaDA: Language-Grounded Decoupled Action Representation for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/](https://papernotes.org/CVPR2025/robotics/language-grounded_decoupled_action_representation_for_robotic_manipulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12967](https://arxiv.org/abs/2603.12967)  
 **代码**: 待确认  

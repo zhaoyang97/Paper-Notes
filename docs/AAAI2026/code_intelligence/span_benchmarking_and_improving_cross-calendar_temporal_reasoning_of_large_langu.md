@@ -13,8 +13,12 @@ tags:
   - "评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/](https://papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09993](https://arxiv.org/abs/2511.09993)  
 **代码**: [GitHub](https://github.com/miaozhongjian/span.git)  

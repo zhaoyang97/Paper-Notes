@@ -13,8 +13,12 @@ tags:
   - "记忆检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore with Long-term Memory: A Benchmark and Multimodal LLM-based Reinforcement Learning Framework for Embodied Exploration
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/](https://papernotes.org/CVPR2026/multimodal_vlm/explore_with_long-term_memory_a_benchmark_and_multimodal_llm-based_reinforcement/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.10744](https://arxiv.org/abs/2601.10744)  
 **代码**: [https://wangsen99.github.io/papers/lmee/](https://wangsen99.github.io/papers/lmee/)  

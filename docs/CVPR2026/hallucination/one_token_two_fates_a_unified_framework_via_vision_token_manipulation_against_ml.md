@@ -13,8 +13,12 @@ tags:
   - "对比解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/](https://papernotes.org/CVPR2026/hallucination/one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fa_One_Token_Two_Fates_A_Unified_Framework_via_Vision_Token_CVPR_2026_paper.html)  
 **代码**: https://github.com/Fazhan-cs/OTT  

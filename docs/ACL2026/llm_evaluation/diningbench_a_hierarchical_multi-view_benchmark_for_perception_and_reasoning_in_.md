@@ -13,8 +13,12 @@ tags:
   - "VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiningBench: A Hierarchical Multi-view Benchmark for Perception and Reasoning in the Dietary Domain
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/](https://papernotes.org/ACL2026/llm_evaluation/diningbench_a_hierarchical_multi-view_benchmark_for_perception_and_reasoning_in_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10425](https://arxiv.org/abs/2604.10425)  
 **代码**: https://huggingface.co/datasets/meituan/DiningBench (有)  

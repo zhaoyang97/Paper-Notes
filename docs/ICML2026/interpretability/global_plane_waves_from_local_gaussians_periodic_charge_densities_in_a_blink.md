@@ -13,8 +13,12 @@ tags:
   - "DFT 初猜加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Plane Waves from Local Gaussians: Periodic Charge Densities in a Blink
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/](https://papernotes.org/ICML2026/interpretability/global_plane_waves_from_local_gaussians_periodic_charge_densities_in_a_blink/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.19966](https://arxiv.org/abs/2601.19966)  
 **代码**: https://github.com/Jotels/ELECTRAFI (有)  

@@ -13,8 +13,12 @@ tags:
   - "神经解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain Netflix: Scaling Data to Reconstruct Videos from Brain Signals
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/](https://papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

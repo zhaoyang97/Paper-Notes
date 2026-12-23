@@ -13,8 +13,12 @@ tags:
   - "LLM协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Belief-Calibrated Multi-Agent Consensus Seeking for Complex NLP Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/](https://papernotes.org/NeurIPS2025/llm_agent/belief-calibrated_multi-agent_consensus_seeking_for_complex_nlp_tasks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06307](https://arxiv.org/abs/2510.06307)  
 **代码**: [https://github.com/dengwentao99/BCCS](https://github.com/dengwentao99/BCCS)  

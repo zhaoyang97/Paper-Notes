@@ -13,8 +13,12 @@ tags:
   - "时序冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SP-VLA: A Joint Model Scheduling and Token Pruning Approach for VLA Model Acceleration
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/](https://papernotes.org/ICLR2026/vlm_efficiency/sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RwdGIIjPlC](https://openreview.net/forum?id=RwdGIIjPlC)  
 **代码**: https://github.com/ChildTang/SP-VLA  

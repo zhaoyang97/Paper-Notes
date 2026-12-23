@@ -12,8 +12,12 @@ tags:
   - "DUSt3R"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C4D: 4D Made from 3D through Dual Correspondences
 
+**网页版**: [https://papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/](https://papernotes.org/ICCV2025/others/c4d_4d_made_from_3d_through_dual_correspondences/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.14960](https://arxiv.org/abs/2510.14960)  
 **代码**: [https://littlepure2333.github.io/C4D](https://littlepure2333.github.io/C4D)  

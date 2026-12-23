@@ -13,8 +13,12 @@ tags:
   - "扩散模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Preference Fine-tuning of Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06655](https://arxiv.org/abs/2501.06655)  
 **代码**: 无  

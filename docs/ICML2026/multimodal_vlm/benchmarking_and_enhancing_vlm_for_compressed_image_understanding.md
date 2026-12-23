@@ -13,8 +13,12 @@ tags:
   - "视觉编码器适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking and Enhancing VLM for Compressed Image Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/](https://papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.20901](https://arxiv.org/abs/2512.20901)  
 **代码**: https://github.com/bblgbr/CompressVLMBench  

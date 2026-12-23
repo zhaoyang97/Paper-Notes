@@ -13,8 +13,12 @@ tags:
   - "不确定性引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Think and When to Look: Uncertainty-Guided Lookback
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/](https://papernotes.org/CVPR2026/vlm_reasoning/when_to_think_and_when_to_look_uncertainty-guided_lookback/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.15613](https://arxiv.org/abs/2511.15613)  
 **代码**: 无  

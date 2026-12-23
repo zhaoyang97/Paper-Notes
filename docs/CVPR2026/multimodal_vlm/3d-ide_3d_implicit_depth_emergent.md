@@ -13,8 +13,12 @@ tags:
   - "推理时零开销"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-IDE: 3D Implicit Depth Emergent
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/](https://papernotes.org/CVPR2026/multimodal_vlm/3d-ide_3d_implicit_depth_emergent/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03296](https://arxiv.org/abs/2604.03296)  
 **代码**: [GitHub](https://github.com/ChushanZhang/3D-IDE)  

@@ -13,8 +13,12 @@ tags:
   - "多模态语义遮蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Semantic Mismatch in Brain-to-Text Decoding Through Personalized Multimodal Masking
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/](https://papernotes.org/ICLR2026/medical_imaging/reducing_semantic_mismatch_in_brain-to-text_decoding_through_personalized_multim/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ya00JrKTjp](https://openreview.net/forum?id=ya00JrKTjp)  
 **代码**: 无  

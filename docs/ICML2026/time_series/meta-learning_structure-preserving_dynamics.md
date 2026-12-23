@@ -13,8 +13,12 @@ tags:
   - "SVD modulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-learning Structure-Preserving Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/](https://papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.11205](https://arxiv.org/abs/2508.11205)  
 **代码**: 无  

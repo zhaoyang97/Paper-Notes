@@ -13,8 +13,12 @@ tags:
   - "数据不平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisCO: Reinforcing Large Reasoning Models with Discriminative Constrained Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/](https://papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12366](https://arxiv.org/abs/2505.12366)  
 **代码**: [https://github.com/Optimization-AI/DisCO](https://github.com/Optimization-AI/DisCO)  

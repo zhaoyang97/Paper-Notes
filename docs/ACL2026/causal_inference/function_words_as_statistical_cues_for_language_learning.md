@@ -13,8 +13,12 @@ tags:
   - "Goldilocks 效应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function Words as Statistical Cues for Language Learning
 
+**网页版**: [https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/](https://papernotes.org/ACL2026/causal_inference/function_words_as_statistical_cues_for_language_learning/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.21191](https://arxiv.org/abs/2601.21191)  
 **代码**: <https://github.com/picol-georgetown/function_word>  

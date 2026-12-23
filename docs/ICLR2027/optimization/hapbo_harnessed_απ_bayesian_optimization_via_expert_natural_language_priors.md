@@ -13,8 +13,12 @@ tags:
   - "鲁棒黑盒优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HapBO: Harnessed α–π Bayesian Optimization via Expert Natural Language Priors
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/](https://papernotes.org/ICLR2027/optimization/hapbo_harnessed_απ_bayesian_optimization_via_expert_natural_language_priors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.25100](https://arxiv.org/abs/2611.25100)  
 **OpenReview**: [https://openreview.net/forum?id=45k9l8zWbL](https://openreview.net/forum?id=45k9l8zWbL)  

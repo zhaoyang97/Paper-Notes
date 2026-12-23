@@ -13,8 +13,12 @@ tags:
   - "LiDAR 点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/uavscenes_a_multi-modal_dataset_for_uavs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UAVScenes: A Multi-Modal Dataset for UAVs
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/uavscenes_a_multi-modal_dataset_for_uavs/](https://papernotes.org/ICCV2025/autonomous_driving/uavscenes_a_multi-modal_dataset_for_uavs/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22412](https://arxiv.org/abs/2507.22412)  
 **代码**: [https://github.com/sijieaaa/UAVScenes](https://github.com/sijieaaa/UAVScenes)  

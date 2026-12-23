@@ -13,8 +13,12 @@ tags:
   - "Sample Complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORVIT: Near-Optimal Online Distributionally Robust Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/](https://papernotes.org/AAAI2026/image_generation/orvit_near-optimal_online_distributionally_robust_reinforcement_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.03768](https://arxiv.org/abs/2508.03768)  
 **代码**: 无  

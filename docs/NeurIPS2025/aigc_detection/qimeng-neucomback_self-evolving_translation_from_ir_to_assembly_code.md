@@ -13,8 +13,12 @@ tags:
   - "编译器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/](https://papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01183](https://arxiv.org/abs/2511.01183)  
 **代码**: [https://github.com/](https://github.com/) (未提供)  

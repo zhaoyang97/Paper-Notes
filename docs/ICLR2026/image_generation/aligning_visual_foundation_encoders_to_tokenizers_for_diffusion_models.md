@@ -13,8 +13,12 @@ tags:
   - "语义保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ajnBafpqmE](https://openreview.net/forum?id=ajnBafpqmE)  
 **代码**: [aligntok.github.io](https://aligntok.github.io)  

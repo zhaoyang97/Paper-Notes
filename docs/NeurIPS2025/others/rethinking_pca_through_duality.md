@@ -12,8 +12,12 @@ tags:
   - "QR算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking PCA Through Duality
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/](https://papernotes.org/NeurIPS2025/others/rethinking_pca_through_duality/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.18130](https://arxiv.org/abs/2510.18130)

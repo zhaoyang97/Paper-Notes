@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalluLens: LLM Hallucination Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/](https://papernotes.org/ACL2025/hallucination/hallulens_llm_hallucination_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.17550](https://arxiv.org/abs/2504.17550)  
 **代码**: [github](https://github.com/facebookresearch/HalluLens)  

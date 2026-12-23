@@ -13,8 +13,12 @@ tags:
   - "湍流建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Every Term Adds New Structure: Sobolev Novelty for Symbolic Regression
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/](https://papernotes.org/ICLR2027/physics/not_every_term_adds_new_structure_sobolev_novelty_for_symbolic_regression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32597](https://arxiv.org/abs/2609.32597)  
 **OpenReview**: [https://openreview.net/forum?id=ZHTY2bR0ee](https://openreview.net/forum?id=ZHTY2bR0ee)  

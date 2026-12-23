@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SongEcho: Towards Cover Song Generation via Instance-Adaptive Element-wise Linear Modulation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/](https://papernotes.org/ICLR2026/image_generation/songecho_towards_cover_song_generation_via_instance-adaptive_element-wise_linear/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19976](https://arxiv.org/abs/2602.19976)  
 **代码**: [GitHub](https://github.com/lsfhuihuiff/SongEcho_ICLR2026)  

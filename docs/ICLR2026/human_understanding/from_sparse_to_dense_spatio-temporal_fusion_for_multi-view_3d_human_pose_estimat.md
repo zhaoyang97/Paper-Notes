@@ -14,8 +14,12 @@ tags:
   - "时序补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sparse to Dense: Spatio-Temporal Fusion for Multi-View 3D Human Pose Estimation with DenseWarper
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/](https://papernotes.org/ICLR2026/human_understanding/from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MLs6ThXmcz](https://openreview.net/forum?id=MLs6ThXmcz)  
 **代码**: [https://github.com/lingli1724/DenseWarper-ICLR2026](https://github.com/lingli1724/DenseWarper-ICLR2026)  

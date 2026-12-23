@@ -13,8 +13,12 @@ tags:
   - "training-free message passing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commonality in Few: Few-Shot Multimodal Anomaly Detection via Hypergraph-Enhanced Memory
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/](https://papernotes.org/AAAI2026/object_detection/commonality_in_few_few-shot_multimodal_anomaly_detection_via_hypergraph-enhanced/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.05966](https://arxiv.org/abs/2511.05966)  
 **代码**: [Sunny5250/CIF](https://github.com/Sunny5250/CIF)  

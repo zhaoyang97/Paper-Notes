@@ -13,8 +13,12 @@ tags:
   - "Cross-Domain Generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CasP: Improving Semi-Dense Feature Matching Pipeline Leveraging Cascaded Correspondence Priors for Guidance
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/](https://papernotes.org/ICCV2025/localization_slam/casp_improving_semi-dense_feature_matching_pipeline_leveraging_cascaded_correspo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17312](https://arxiv.org/abs/2507.17312)  
 **代码**: [GitHub](https://github.com/pq-chen/CasP)  

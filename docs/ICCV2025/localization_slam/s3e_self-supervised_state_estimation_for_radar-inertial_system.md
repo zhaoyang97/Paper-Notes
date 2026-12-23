@@ -13,8 +13,12 @@ tags:
   - "雷达频谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3E: Self-Supervised State Estimation for Radar-Inertial System
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/](https://papernotes.org/ICCV2025/localization_slam/s3e_self-supervised_state_estimation_for_radar-inertial_system/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.25984](https://arxiv.org/abs/2509.25984)  
 **代码**: 未公开  

@@ -15,8 +15,12 @@ tags:
   - "偏差分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Practical Estimation of the Optimal Classification Error with Soft Labels and Calibration
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/](https://papernotes.org/ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1Q85tfZaOa](https://openreview.net/forum?id=1Q85tfZaOa)  
 **代码**: https://github.com/RyotaUshio/bayes-error-estimation  

@@ -13,8 +13,12 @@ tags:
   - "fine-grained perception"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.06109](https://arxiv.org/abs/2312.06109)  
 **代码**: [https://github.com/Ucas-HaoranWei/Vary](https://github.com/Ucas-HaoranWei/Vary)  

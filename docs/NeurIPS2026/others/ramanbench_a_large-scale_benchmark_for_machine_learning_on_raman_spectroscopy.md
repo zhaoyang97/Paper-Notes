@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RamanBench: A Large-Scale Benchmark for Machine Learning on Raman Spectroscopy
 
+**网页版**: [https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/](https://papernotes.org/NeurIPS2026/others/ramanbench_a_large-scale_benchmark_for_machine_learning_on_raman_spectroscopy/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02003](https://arxiv.org/abs/2605.02003)  
 **OpenReview**: [https://openreview.net/forum?id=7sQ3RroZKg](https://openreview.net/forum?id=7sQ3RroZKg)  

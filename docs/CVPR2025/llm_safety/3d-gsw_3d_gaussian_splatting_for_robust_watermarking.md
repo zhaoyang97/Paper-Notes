@@ -13,8 +13,12 @@ tags:
   - "DWT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-GSW: 3D Gaussian Splatting for Robust Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/](https://papernotes.org/CVPR2025/llm_safety/3d-gsw_3d_gaussian_splatting_for_robust_watermarking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.13222](https://arxiv.org/abs/2409.13222)  
 **代码**: [https://kuai-lab.github.io/cvpr20253dgsw/](https://kuai-lab.github.io/cvpr20253dgsw/)  

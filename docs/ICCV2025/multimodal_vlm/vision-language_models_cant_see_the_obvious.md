@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Can't See the Obvious
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/](https://papernotes.org/ICCV2025/multimodal_vlm/vision-language_models_cant_see_the_obvious/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04741](https://arxiv.org/abs/2507.04741)  
 **代码**: [SalBench](https://salbench.github.io)  

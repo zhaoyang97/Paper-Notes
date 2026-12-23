@@ -13,8 +13,12 @@ tags:
   - "频率分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeScale: Unleashing the Resolution of Diffusion Models via Tuning-Free Scale Fusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/](https://papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09626](https://arxiv.org/abs/2412.09626)  
 **代码**: [http://haonanqiu.com/projects/FreeScale.html](http://haonanqiu.com/projects/FreeScale.html)  

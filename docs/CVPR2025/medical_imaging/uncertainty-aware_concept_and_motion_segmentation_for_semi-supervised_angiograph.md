@@ -14,8 +14,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Concept and Motion Segmentation for Semi-Supervised Angiography Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/](https://papernotes.org/CVPR2025/medical_imaging/uncertainty-aware_concept_and_motion_segmentation_for_semi-supervised_angiograph/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.00881](https://arxiv.org/abs/2603.00881)  
 **代码**: [GitHub](https://github.com/qimingfan10/SMART)  

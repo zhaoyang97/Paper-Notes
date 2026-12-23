@@ -13,8 +13,12 @@ tags:
   - "多尺度 Boosting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Compositional Reasoning via Curriculum Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/](https://papernotes.org/ICLR2027/learning_theory/provable_compositional_reasoning_via_curriculum_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.27721](https://arxiv.org/abs/2606.27721)  
 **OpenReview**: [https://openreview.net/forum?id=bm3NOmiwlx](https://openreview.net/forum?id=bm3NOmiwlx)  

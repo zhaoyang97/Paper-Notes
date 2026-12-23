@@ -13,8 +13,12 @@ tags:
   - "极端值机理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factual recall in linear associative memories: sharp asymptotics and mechanistic insights
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/](https://papernotes.org/NeurIPS2026/interpretability/factual_recall_in_linear_associative_memories_sharp_asymptotics_and_mechanistic_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10795](https://arxiv.org/abs/2605.10795)  
 **OpenReview**: [https://openreview.net/forum?id=Tv6Zf9bZKi](https://openreview.net/forum?id=Tv6Zf9bZKi)  

@@ -13,8 +13,12 @@ tags:
   - "推理时协作解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Can Be Restored by Correcting a Few Decision Tokens
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/](https://papernotes.org/ICML2026/llm_reasoning/reasoning_can_be_restored_by_correcting_a_few_decision_tokens/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16874](https://arxiv.org/abs/2605.16874)  
 **代码**: https://github.com/AlphaLab-USTC/RRTokenIntervention  

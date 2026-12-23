@@ -12,8 +12,12 @@ tags:
   - "General-Purpose AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Designing Incident Reporting Systems for Harms from General-Purpose AI
 
+**网页版**: [https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/](https://papernotes.org/AAAI2026/others/designing_incident_reporting_systems_for_harms_from_general-purpose_ai/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05914](https://arxiv.org/abs/2511.05914)  
 **代码**: 无  

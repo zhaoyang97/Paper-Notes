@@ -13,8 +13,12 @@ tags:
   - "rate-distortion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Image Compression with Dictionary-based Entropy Model
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/](https://papernotes.org/CVPR2025/model_compression/learned_image_compression_with_dictionary-based_entropy_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00496](https://arxiv.org/abs/2504.00496)  
 **代码**: [GitHub](https://github.com/LabShuHangGU/DCAE)  

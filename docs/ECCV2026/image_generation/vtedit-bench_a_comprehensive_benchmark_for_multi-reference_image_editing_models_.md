@@ -13,8 +13,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/vtedit-bench_a_comprehensive_benchmark_for_multi-reference_image_editing_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTEdit-Bench: A Comprehensive Benchmark for Multi-Reference Image Editing Models in Virtual Try-On
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/vtedit-bench_a_comprehensive_benchmark_for_multi-reference_image_editing_models_/](https://papernotes.org/ECCV2026/image_generation/vtedit-bench_a_comprehensive_benchmark_for_multi-reference_image_editing_models_/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.11734](https://arxiv.org/abs/2603.11734)  
 **代码**: [https://github.com/Hiuyee124/VTEdit-Bench](https://github.com/Hiuyee124/VTEdit-Bench)  

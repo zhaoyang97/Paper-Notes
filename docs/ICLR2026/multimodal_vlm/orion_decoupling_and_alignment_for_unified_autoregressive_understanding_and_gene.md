@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ORION: Decoupling and Alignment for Unified Autoregressive Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/](https://papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PP7j0xvvUB](https://openreview.net/forum?id=PP7j0xvvUB)  
 **代码**: 待确认（作者声明将开源全部代码/数据/模型）  

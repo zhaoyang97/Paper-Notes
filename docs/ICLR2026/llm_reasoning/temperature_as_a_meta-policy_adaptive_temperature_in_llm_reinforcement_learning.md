@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temperature as a Meta-Policy: Adaptive Temperature in LLM Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11779](https://arxiv.org/abs/2602.11779)  
 **代码**: 无  

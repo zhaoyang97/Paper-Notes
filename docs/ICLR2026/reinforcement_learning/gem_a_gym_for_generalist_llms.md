@@ -14,8 +14,12 @@ tags:
   - "tool use"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: A Gym for Agentic LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vsqQ1lG52a](https://openreview.net/forum?id=vsqQ1lG52a)  
 **代码**: [https://github.com/axon-rl/gem](https://github.com/axon-rl/gem)  

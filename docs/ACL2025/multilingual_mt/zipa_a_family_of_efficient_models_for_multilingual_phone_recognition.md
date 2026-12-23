@@ -14,8 +14,12 @@ tags:
   - "社会语音学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZIPA: A Family of Efficient Models for Multilingual Phone Recognition
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/](https://papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23170](https://arxiv.org/abs/2505.23170)  
 **代码**: 有 ([https://github.com/lingjzhu/zipa](https://github.com/lingjzhu/zipa))  

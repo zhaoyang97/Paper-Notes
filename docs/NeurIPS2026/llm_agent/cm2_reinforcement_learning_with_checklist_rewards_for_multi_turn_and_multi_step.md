@@ -13,8 +13,12 @@ tags:
   - "模拟环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/](https://papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.12268](https://arxiv.org/abs/2602.12268)  
 **代码**: [https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent](https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent)  

@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphKeeper: Graph Domain-Incremental Learning via Knowledge Disentanglement and Preservation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/](https://papernotes.org/NeurIPS2025/social_computing/graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00097](https://arxiv.org/abs/2511.00097)  
 **代码**: [GitHub](https://github.com/RingBDStack/GraphKeeper)  

@@ -13,8 +13,12 @@ tags:
   - "域随机化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DragAPart: Learning a Part-Level Motion Prior for Articulated Objects
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/](https://papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.15382](https://arxiv.org/abs/2403.15382)  
 **代码**: 有 (dragapart.github.io)  

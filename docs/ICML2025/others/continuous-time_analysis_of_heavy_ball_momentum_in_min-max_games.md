@@ -14,8 +14,12 @@ tags:
   - "局部收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/continuous-time_analysis_of_heavy_ball_momentum_in_min-max_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Analysis of Heavy Ball Momentum in Min-Max Games
 
+**网页版**: [https://papernotes.org/ICML2025/others/continuous-time_analysis_of_heavy_ball_momentum_in_min-max_games/](https://papernotes.org/ICML2025/others/continuous-time_analysis_of_heavy_ball_momentum_in_min-max_games/)  
 **会议**: ICML2025  
 **arXiv**: [2505.19537](https://arxiv.org/abs/2505.19537)  
 **代码**: 无  

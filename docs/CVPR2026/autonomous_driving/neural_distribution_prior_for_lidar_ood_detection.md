@@ -13,8 +13,12 @@ tags:
   - "分布先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Distribution Prior for LiDAR Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/](https://papernotes.org/CVPR2026/autonomous_driving/neural_distribution_prior_for_lidar_ood_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09232](https://arxiv.org/abs/2604.09232)  
 **代码**: [https://cs-lzz.github.io/ndp-demo](https://cs-lzz.github.io/ndp-demo)  

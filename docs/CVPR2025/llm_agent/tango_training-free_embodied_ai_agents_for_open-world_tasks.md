@@ -13,8 +13,12 @@ tags:
   - "开放世界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TANGO: Training-free Embodied AI Agents for Open-world Tasks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/](https://papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10402](https://arxiv.org/abs/2412.10402)  
 **代码**: 待确认  

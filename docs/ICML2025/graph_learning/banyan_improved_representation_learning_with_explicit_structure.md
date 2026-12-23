@@ -13,8 +13,12 @@ tags:
   - "纠缠树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Banyan: Improved Representation Learning with Explicit Structure
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/](https://papernotes.org/ICML2025/graph_learning/banyan_improved_representation_learning_with_explicit_structure/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.17771](https://arxiv.org/abs/2407.17771)  
 **代码**: [github.com/exlab-research/Banyan](https://github.com/exlab-research/Banyan)  

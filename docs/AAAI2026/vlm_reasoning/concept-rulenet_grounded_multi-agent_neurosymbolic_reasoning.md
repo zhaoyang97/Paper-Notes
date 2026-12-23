@@ -13,8 +13,12 @@ tags:
   - "反事实推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-RuleNet: Grounded Multi-Agent Neurosymbolic Reasoning in Vision Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/](https://papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.11751](https://arxiv.org/abs/2511.11751)  
 **代码**: [https://github.com/sanchit97/Concept-RuleNet](https://github.com/sanchit97/Concept-RuleNet)  

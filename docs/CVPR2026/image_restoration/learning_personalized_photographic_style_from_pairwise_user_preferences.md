@@ -13,8 +13,12 @@ tags:
   - "偏好评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Personalized Photographic Style from Pairwise User Preferences
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/](https://papernotes.org/CVPR2026/image_restoration/learning_personalized_photographic_style_from_pairwise_user_preferences/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Learning_Personalized_Photographic_Style_from_Pairwise_User_Preferences_CVPR_2026_paper.html)  
 **领域**: 图像修复 / 个性化润色  

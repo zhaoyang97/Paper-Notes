@@ -13,8 +13,12 @@ tags:
   - "MR引导放疗"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prospective Dynamic 3D MRI Reconstruction via Latent-Space Motion Tracking from Single Measurement
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/](https://papernotes.org/CVPR2026/medical_imaging/prospective_dynamic_3d_mri_reconstruction_via_latent-space_motion_tracking_from_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Prospective_Dynamic_3D_MRI_Reconstruction_via_Latent-Space_Motion_Tracking_from_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "NLP高效训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling the Roles of Representation and Selection in Data Pruning
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/](https://papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.03648](https://arxiv.org/abs/2507.03648)  
 **代码**: 无  

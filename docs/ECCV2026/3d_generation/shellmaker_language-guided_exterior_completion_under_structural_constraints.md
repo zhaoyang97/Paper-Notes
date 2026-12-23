@@ -13,8 +13,12 @@ tags:
   - "参数化屋顶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShellMaker: Language-Guided Exterior Completion under Structural Constraints
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/](https://papernotes.org/ECCV2026/3d_generation/shellmaker_language-guided_exterior_completion_under_structural_constraints/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31680](https://arxiv.org/abs/2606.31680)  
 **论文**: [项目页](https://ruiqixu37.github.io/ShellMaker_web/)  

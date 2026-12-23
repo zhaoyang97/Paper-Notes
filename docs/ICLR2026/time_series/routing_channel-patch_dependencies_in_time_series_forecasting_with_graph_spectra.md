@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/](https://papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.13702](https://arxiv.org/abs/2603.13702)  
 **代码**: [GitHub](https://github.com/Clearloveyuan/xCPD)  

@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAISI-v2: Accelerated 3D High-Resolution Medical Image Synthesis with Rectified Flow and Region-specific Contrastive Loss
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/](https://papernotes.org/AAAI2026/medical_imaging/maisi-v2_accelerated_3d_high-resolution_medical_image_synthesis_with_rectified_f/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.05772](https://arxiv.org/abs/2508.05772)  
 **代码**: [GitHub](https://github.com/NVIDIA-Medtech/NV-Generate-CTMR/tree/main)  

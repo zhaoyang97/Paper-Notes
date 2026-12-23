@@ -14,8 +14,12 @@ tags:
   - "inductive bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Emulator Superiority: When Machine Learning for PDEs Surpasses its Training Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/](https://papernotes.org/NeurIPS2025/physics/neural_emulator_superiority_when_machine_learning_for_pdes_surpasses_its_trainin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23111](https://arxiv.org/abs/2510.23111)  
 **代码**: [tum-pbs.github.io/emulator-superiority](https://tum-pbs.github.io/emulator-superiority)  

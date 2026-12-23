@@ -13,8 +13,12 @@ tags:
   - "collective opinion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI-Mediated Communication Can Steer Collective Opinion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/](https://papernotes.org/NeurIPS2026/social_computing/ai-mediated_communication_can_steer_collective_opinion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.16245](https://arxiv.org/abs/2605.16245)  
 **OpenReview**: [https://openreview.net/forum?id=2jvTv6EcKS](https://openreview.net/forum?id=2jvTv6EcKS)  

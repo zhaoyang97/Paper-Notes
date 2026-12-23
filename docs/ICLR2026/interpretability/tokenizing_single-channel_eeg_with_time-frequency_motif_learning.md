@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenizing Single-Channel EEG with Time-Frequency Motif Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/](https://papernotes.org/ICLR2026/interpretability/tokenizing_single-channel_eeg_with_time-frequency_motif_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.16060](https://arxiv.org/abs/2502.16060)  
 **代码**: [https://github.com/Jathurshan0330/TFM-Tokenizer](https://github.com/Jathurshan0330/TFM-Tokenizer)  

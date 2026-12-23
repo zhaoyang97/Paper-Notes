@@ -13,8 +13,12 @@ tags:
   - "多视图融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLi3D: Relightable Multi-View 3D Reconstruction with Disentangled Illumination
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/](https://papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BlSKgQb3Vd](https://openreview.net/forum?id=BlSKgQb3Vd)  
 **论文**: [Project Page](https://reli3d.jdihlmann.com/)  

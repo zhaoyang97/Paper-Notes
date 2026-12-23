@@ -13,8 +13,12 @@ tags:
   - "Chatbot Arena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Search Arena: Analyzing Search-Augmented LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/](https://papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05334](https://arxiv.org/abs/2506.05334)  
 **代码**: [项目页](https://github.com/) (开源数据集)  

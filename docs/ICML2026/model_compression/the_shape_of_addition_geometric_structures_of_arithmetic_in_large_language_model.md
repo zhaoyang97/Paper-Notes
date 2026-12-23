@@ -13,8 +13,12 @@ tags:
   - "推理期自校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Shape of Addition: Geometric Structures of Arithmetic in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/](https://papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03645](https://arxiv.org/abs/2606.03645)  
 **代码**: https://github.com/RL-MIND/Shape-of-Addition  

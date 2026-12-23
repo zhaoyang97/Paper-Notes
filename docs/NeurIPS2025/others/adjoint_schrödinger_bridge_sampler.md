@@ -12,8 +12,12 @@ tags:
   - "随机最优控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjoint Schrödinger Bridge Sampler
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/](https://papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2506.22565](https://arxiv.org/abs/2506.22565)  
 **代码**: [https://github.com/facebookresearch/adjoint_samplers](https://github.com/facebookresearch/adjoint_samplers)  

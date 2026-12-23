@@ -14,8 +14,12 @@ tags:
   - "语义漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/](https://papernotes.org/ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.23002](https://arxiv.org/abs/2604.23002)  
 **代码**: https://github.com/jmeadows17/formal-science  

@@ -14,8 +14,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Efficient Algorithm for Best Scoring Rule Identification in Online Principal-Agent Information Acquisition
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/](https://papernotes.org/ICML2025/learning_theory/provably_efficient_algorithm_for_best_scoring_rule_identification_in_online_prin/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.17379](https://arxiv.org/abs/2505.17379)  
 **代码**: 无  

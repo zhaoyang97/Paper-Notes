@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROS: Towards Compute-Efficient RLVR via Rollout Prefix Reuse
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/](https://papernotes.org/ICLR2026/reinforcement_learning/pros_towards_compute-efficient_rlvr_via_rollout_prefix_reuse/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lz1SRTcnUb](https://openreview.net/forum?id=lz1SRTcnUb)  
 **代码**: 待确认  

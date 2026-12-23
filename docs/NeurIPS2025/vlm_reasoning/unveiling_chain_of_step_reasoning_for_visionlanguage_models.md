@@ -13,8 +13,12 @@ tags:
   - "inference-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Chain of Step Reasoning for Vision-Language Models with Fine-grained Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/](https://papernotes.org/NeurIPS2025/vlm_reasoning/unveiling_chain_of_step_reasoning_for_visionlanguage_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19003](https://arxiv.org/abs/2509.19003)  
 **代码**: [https://github.com/baaivision/CoS](https://github.com/baaivision/CoS)  

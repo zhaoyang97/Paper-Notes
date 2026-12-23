@@ -13,8 +13,12 @@ tags:
   - "大规模基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEMeX: A Large-Scale, Groundable, and Explainable Medical VQA Benchmark for Chest X-ray Diagnosis
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/](https://papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16778](https://arxiv.org/abs/2411.16778)  
 **代码**: [www.med-vqa.com/GEMeX](https://www.med-vqa.com/GEMeX)  

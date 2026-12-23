@@ -13,8 +13,12 @@ tags:
   - "内存效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCOPE: Optimizing Key-Value Cache Compression in Long-context Generation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/](https://papernotes.org/ACL2025/model_compression/scope_optimizing_key-value_cache_compression_in_long-context_generation/)  
 **会议**: ACL 2025 (Oral)  
 **arXiv**: [2412.13649](https://arxiv.org/abs/2412.13649)  
 **代码**: [https://github.com/Linking-ai/SCOPE](https://github.com/Linking-ai/SCOPE)  

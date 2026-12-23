@@ -13,8 +13,12 @@ tags:
   - "faithful@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/](https://papernotes.org/ACL2026/llm_reasoning/is_chain-of-thought_really_not_explainability_chain-of-thought_can_be_faithful_w/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.23032](https://arxiv.org/abs/2512.23032)  
 **代码**: https://github.com/KeremZaman/IsCotExplainability (有)  

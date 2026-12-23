@@ -13,8 +13,12 @@ tags:
   - "傅里叶变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frequency-Spatial Entanglement Learning for Camouflaged Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.01686](https://arxiv.org/abs/2409.01686)  
 **代码**: [有](https://github.com/CSYSI/FSEL)  

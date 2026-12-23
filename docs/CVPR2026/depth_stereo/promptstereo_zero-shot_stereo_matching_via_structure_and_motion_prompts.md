@@ -13,8 +13,12 @@ tags:
   - "仿射不变融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptStereo: Zero-Shot Stereo Matching via Structure and Motion Prompts
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/](https://papernotes.org/CVPR2026/depth_stereo/promptstereo_zero-shot_stereo_matching_via_structure_and_motion_prompts/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01650](https://arxiv.org/abs/2603.01650)  
 **代码**: [GitHub](https://github.com/Windsrain/PromptStereo)  

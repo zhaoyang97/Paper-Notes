@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecTok: Reconstruction Distillation along Rectified Flow
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/](https://papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_RecTok_Reconstruction_Distillation_along_Rectified_Flow_CVPR_2026_paper.html)  
 **代码**: https://shi-qingyu.github.io/rectok.github.io/  

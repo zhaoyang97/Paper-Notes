@@ -12,8 +12,12 @@ tags:
   - "领域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sufficient Invariant Learning for Distribution Shift
 
+**网页版**: [https://papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/](https://papernotes.org/CVPR2025/others/sufficient_invariant_learning_for_distribution_shift/)  
 **会议**: CVPR 2025  
 **arXiv**: [2210.13533](https://arxiv.org/abs/2210.13533)  
 **代码**: [https://github.com/MLAI-Yonsei/SIL-ASGDRO](https://github.com/MLAI-Yonsei/SIL-ASGDRO)  

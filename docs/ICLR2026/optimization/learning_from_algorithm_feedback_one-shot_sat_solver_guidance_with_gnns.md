@@ -15,8 +15,12 @@ tags:
   - "one-shot guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Algorithm Feedback: One-Shot SAT Solver Guidance with GNNs
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/](https://papernotes.org/ICLR2026/optimization/learning_from_algorithm_feedback_one-shot_sat_solver_guidance_with_gnns/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NfWrLOKnfk](https://openreview.net/forum?id=NfWrLOKnfk)  
 **代码**: 待确认  

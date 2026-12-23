@@ -13,8 +13,12 @@ tags:
   - "Novel Relation Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a More Generalized Approach in Open Relation Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/](https://papernotes.org/ACL2025/llm_nlp/generalized_open_relation_extract/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22801](https://arxiv.org/abs/2505.22801)  
 **代码**: [https://github.com/qingwang-isu/MixORE](https://github.com/qingwang-isu/MixORE)  

@@ -13,8 +13,12 @@ tags:
   - "序列决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision SpikeFormer: Spike-Driven Transformer for Decision Making
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/](https://papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.03800](https://arxiv.org/abs/2504.03800)  
 **代码**: 项目主页提供（见论文）  

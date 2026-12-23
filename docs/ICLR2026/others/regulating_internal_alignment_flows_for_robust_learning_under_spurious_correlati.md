@@ -12,8 +12,12 @@ tags:
   - "即插即用正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regulating Internal Alignment Flows for Robust Learning Under Spurious Correlations
 
+**网页版**: [https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/](https://papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L2L1hi0FGj](https://openreview.net/forum?id=L2L1hi0FGj)  
 **代码**: 待确认  

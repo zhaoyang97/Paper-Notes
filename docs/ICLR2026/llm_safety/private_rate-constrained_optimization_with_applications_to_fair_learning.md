@@ -13,8 +13,12 @@ tags:
   - "私有直方图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Rate-Constrained Optimization with Applications to Fair Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/](https://papernotes.org/ICLR2026/llm_safety/private_rate-constrained_optimization_with_applications_to_fair_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mex3rvs2KX](https://openreview.net/forum?id=mex3rvs2KX)  
 **代码**: https://github.com/cleverhans-lab/dp-raco  

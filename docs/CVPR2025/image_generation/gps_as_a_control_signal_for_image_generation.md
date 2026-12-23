@@ -14,8 +14,12 @@ tags:
   - "compositional generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPS as a Control Signal for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/](https://papernotes.org/CVPR2025/image_generation/gps_as_a_control_signal_for_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.12390](https://arxiv.org/abs/2501.12390)  
 **代码**: [项目页面](https://cfeng16.github.io/gps-gen/)  

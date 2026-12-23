@@ -14,8 +14,12 @@ tags:
   - "动力系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Policy Imitation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/](https://papernotes.org/ICLR2026/robotics/geometry-aware_policy_imitation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ggofj6tyr3](https://openreview.net/forum?id=ggofj6tyr3)  
 **代码**: [项目主页](https://yimingli1998.github.io/projects/GPI/)  

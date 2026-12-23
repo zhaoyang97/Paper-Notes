@@ -13,8 +13,12 @@ tags:
   - "4K 视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Resolution Neural Video Coding with Bi-directional Confidence-Guided Reference Information Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/](https://papernotes.org/CVPR2026/model_compression/high_resolution_neural_video_coding_with_bi-directional_confidence-guided_refere/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_High_Resolution_Neural_Video_Coding_with_Bi-directional_Confidence-Guided_Reference_Information_CVPR_2026_paper.html)  
 **代码**: 待确认  

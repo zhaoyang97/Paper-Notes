@@ -13,8 +13,12 @@ tags:
   - "感知与推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/](https://papernotes.org/ICLR2026/vlm_reasoning/agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=3kouij8BWi](https://openreview.net/forum?id=3kouij8BWi)  
 **代码**: https://github.com/yuzeng0-0/AGILE  

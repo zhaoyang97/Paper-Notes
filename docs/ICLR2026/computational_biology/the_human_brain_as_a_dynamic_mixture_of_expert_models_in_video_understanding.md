@@ -13,8 +13,12 @@ tags:
   - "表征相似性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Human Brain as a Dynamic Mixture of Expert Models in Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/](https://papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bSsNSfyj8m](https://openreview.net/forum?id=bSsNSfyj8m)  
 **代码**: https://github.com/cvai-roig-lab/Net2Brain （CT-RSA 已并入 Net2Brain 库）  

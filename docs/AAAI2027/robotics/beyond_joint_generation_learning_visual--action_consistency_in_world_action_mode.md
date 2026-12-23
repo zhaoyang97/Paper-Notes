@@ -13,8 +13,12 @@ tags:
   - "轨迹对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/](https://papernotes.org/AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.05977](https://arxiv.org/abs/2612.05977)  
 **领域**: 机器人  

@@ -13,8 +13,12 @@ tags:
   - "best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T1: Tool-Integrated Verification for Test-Time Compute Scaling in Small Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/](https://papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tBkLWfmugI](https://openreview.net/forum?id=tBkLWfmugI)  
 **领域**: LLM推理  

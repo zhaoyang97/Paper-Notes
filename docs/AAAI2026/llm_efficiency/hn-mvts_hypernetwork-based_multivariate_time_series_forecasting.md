@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HN-MVTS: HyperNetwork-based Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/](https://papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08340](https://arxiv.org/abs/2511.08340)  
 **代码**: [github.com/av-savchenko/HN-MVTS](https://github.com/av-savchenko/HN-MVTS)  

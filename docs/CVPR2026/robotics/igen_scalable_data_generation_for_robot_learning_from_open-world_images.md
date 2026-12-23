@@ -13,8 +13,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGen: Scalable Data Generation for Robot Learning from Open-World Images
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/](https://papernotes.org/CVPR2026/robotics/igen_scalable_data_generation_for_robot_learning_from_open-world_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.01773](https://arxiv.org/abs/2512.01773)  
 **代码**: [https://chenghaogu.github.io/IGen/](https://chenghaogu.github.io/IGen/)  

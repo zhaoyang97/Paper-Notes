@@ -13,8 +13,12 @@ tags:
   - "动力系统建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scanpaths: Graph-Based Gaze Simulation in Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/](https://papernotes.org/CVPR2026/human_understanding/beyond_scanpaths_graph-based_gaze_simulation_in_dynamic_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Palmer_Beyond_Scanpaths_Graph-Based_Gaze_Simulation_in_Dynamic_Scenes_CVPR_2026_paper.html)  
 **代码**: 项目页 [glimpse.ml/beyond-scanpaths](https://glimpse.ml/beyond-scanpaths)（未见公开代码仓库）  

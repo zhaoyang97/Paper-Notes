@@ -13,8 +13,12 @@ tags:
   - "观测鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/](https://papernotes.org/AAAI2027/robotics/beyond_visual_saliency_physical_consistency-guided_token_compression_for_robust_/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.06518](https://arxiv.org/abs/2612.06518)  
 **领域**: 机器人  

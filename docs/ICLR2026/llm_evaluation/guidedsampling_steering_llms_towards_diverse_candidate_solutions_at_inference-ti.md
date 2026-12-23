@@ -13,8 +13,12 @@ tags:
   - "pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuidedSampling: Steering LLMs Towards Diverse Candidate Solutions at Inference-Time
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/](https://papernotes.org/ICLR2026/llm_evaluation/guidedsampling_steering_llms_towards_diverse_candidate_solutions_at_inference-ti/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03777](https://arxiv.org/abs/2510.03777)  
 **代码**: [GitHub](https://github.com/DivijH/sampling_inference)  

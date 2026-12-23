@@ -13,8 +13,12 @@ tags:
   - "学术论文演示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlideTailor: Personalized Presentation Slide Generation for Scientific Papers
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/](https://papernotes.org/AAAI2026/recommender/slidetailor_personalized_presentation_slide_generation_for_scientific_papers/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.20292](https://arxiv.org/abs/2512.20292)  
 **代码**: [SlideTailor](https://github.com/nusnlp/SlideTailor)  

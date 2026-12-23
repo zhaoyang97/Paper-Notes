@@ -12,8 +12,12 @@ tags:
   - "多轮交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Constraints-Aware Multi-Agent Collaboration for Real-World Travel Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/](https://papernotes.org/ICLR2026/llm_agent/atlas_constraints-aware_multi-agent_collaboration_for_real-world_travel_planning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mIYGiBf9Pm](https://openreview.net/forum?id=mIYGiBf9Pm)  
 **代码**: 待确认  

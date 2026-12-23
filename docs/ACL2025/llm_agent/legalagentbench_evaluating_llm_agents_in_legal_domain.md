@@ -12,8 +12,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalAgentBench: Evaluating LLM Agents in Legal Domain
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/](https://papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/)  
 **会议**: ACL2025  
 **arXiv**: [2412.17259](https://arxiv.org/abs/2412.17259)  
 **代码**: [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench)  

@@ -12,8 +12,12 @@ tags:
   - "不确定性干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Analysis of Concept Bottleneck Models: Measuring, Understanding, and Mitigating the Impact of Noisy Annotations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/](https://papernotes.org/NeurIPS2025/interpretability/an_analysis_of_concept_bottleneck_models_measuring_understanding_and_mitigating_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16705](https://arxiv.org/abs/2505.16705)  
 **代码**: 无  

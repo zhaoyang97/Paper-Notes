@@ -13,8 +13,12 @@ tags:
   - "constructive interference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Data Statistics to Feature Geometry: How Correlations Shape Superposition
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/](https://papernotes.org/ICLR2026/interpretability/from_data_statistics_to_feature_geometry_how_correlations_shape_superposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7akSRQS5Xh](https://openreview.net/forum?id=7akSRQS5Xh)  
 **代码**: [https://github.com/LucasPrietoAl/correlations-feature-geometry](https://github.com/LucasPrietoAl/correlations-feature-geometry)  

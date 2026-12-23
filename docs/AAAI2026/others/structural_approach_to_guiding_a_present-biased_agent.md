@@ -12,8 +12,12 @@ tags:
   - "委托代理问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Approach to Guiding a Present-Biased Agent
 
+**网页版**: [https://papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/](https://papernotes.org/AAAI2026/others/structural_approach_to_guiding_a_present-biased_agent/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07763](https://arxiv.org/abs/2601.07763)  
 **代码**: 无  

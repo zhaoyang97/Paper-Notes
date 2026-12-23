@@ -13,8 +13,12 @@ tags:
   - "可编辑生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Space as a Scratchpad for Editable Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/](https://papernotes.org/CVPR2026/image_generation/3d_space_as_a_scratchpad_for_editable_text-to-image_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Saha_3D_Space_as_a_Scratchpad_for_Editable_Text-to-Image_Generation_CVPR_2026_paper.html)  
 **代码**: https://oindrilasaha.github.io/3DScratchpad/ （项目主页，有）  

@@ -13,8 +13,12 @@ tags:
   - "ε-greedy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-based Exploration Conduction for Multi-step Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.15848](https://arxiv.org/abs/2503.15848)  
 **代码**: 无  

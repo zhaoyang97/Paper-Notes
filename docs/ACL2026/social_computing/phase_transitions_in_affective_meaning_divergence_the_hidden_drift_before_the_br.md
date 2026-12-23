@@ -13,8 +13,12 @@ tags:
   - "早期预警"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase Transitions in Affective Meaning Divergence: The Hidden Drift Before the Break
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/](https://papernotes.org/ACL2026/social_computing/phase_transitions_in_affective_meaning_divergence_the_hidden_drift_before_the_br/)  
 **会议**: ACL2026  
 **arXiv**: [2605.09043](https://arxiv.org/abs/2605.09043)  
 **代码**: https://github.com/iamdiluxedbutcooler/phase_transition_amd  

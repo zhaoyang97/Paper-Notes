@@ -13,8 +13,12 @@ tags:
   - "跨库推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thucy: An LLM-based Multi-Agent System for Claim Verification across Relational Databases
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/](https://papernotes.org/AAAI2026/llm_agent/thucy_an_llm-based_multi-agent_system_for_claim_verification_across_relational_d/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.03278](https://arxiv.org/abs/2512.03278)  
 **代码**: [GitHub](https://github.com/michaeltheologitis/thucy)  

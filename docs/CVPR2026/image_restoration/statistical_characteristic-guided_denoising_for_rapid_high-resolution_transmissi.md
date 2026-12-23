@@ -13,8 +13,12 @@ tags:
   - "噪声标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical Characteristic-Guided Denoising for Rapid High-Resolution Transmission Electron Microscopy Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/](https://papernotes.org/CVPR2026/image_restoration/statistical_characteristic-guided_denoising_for_rapid_high-resolution_transmissi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18834](https://arxiv.org/abs/2603.18834)  
 **作者**: Hesong Li, Ziqi Wu, Ruiwen Shao, Ying Fu

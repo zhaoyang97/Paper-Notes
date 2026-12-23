@@ -13,8 +13,12 @@ tags:
   - "跨提示词逆向KL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.10674](https://arxiv.org/abs/2604.10674)  
 **OpenReview**: [https://openreview.net/forum?id=ZeThM3k7x0](https://openreview.net/forum?id=ZeThM3k7x0)  

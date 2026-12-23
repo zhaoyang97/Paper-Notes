@@ -13,8 +13,12 @@ tags:
   - "背景偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World in a Frame: Understanding Culture Mixing as a New Challenge for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/](https://papernotes.org/CVPR2026/multimodal_vlm/world_in_a_frame_understanding_culture_mixing_as_a_new_challenge_for_vision-lang/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_World_in_a_Frame_Understanding_Culture_Mixing_as_a_New_CVPR_2026_paper.html)  
 **代码**: https://huggingface.co/datasets/EunsuKim/CultureMix (数据集已开源)  

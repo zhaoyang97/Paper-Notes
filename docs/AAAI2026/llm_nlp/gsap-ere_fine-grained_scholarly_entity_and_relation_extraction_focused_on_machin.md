@@ -14,8 +14,12 @@ tags:
   - "细粒度标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GSAP-ERE: Fine-Grained Scholarly Entity and Relation Extraction Focused on Machine Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/](https://papernotes.org/AAAI2026/llm_nlp/gsap-ere_fine-grained_scholarly_entity_and_relation_extraction_focused_on_machin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09411](https://arxiv.org/abs/2511.09411)  
 **作者**: Wolfgang Otto, Lu Gan, Sharmila Upadhyaya, Saurav Karmakar, Stefan Dietze (GESIS)  

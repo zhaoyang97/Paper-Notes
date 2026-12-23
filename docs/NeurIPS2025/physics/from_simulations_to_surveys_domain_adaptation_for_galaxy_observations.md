@@ -13,8 +13,12 @@ tags:
   - "GeomLoss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Simulations to Surveys: Domain Adaptation for Galaxy Observations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/](https://papernotes.org/NeurIPS2025/physics/from_simulations_to_surveys_domain_adaptation_for_galaxy_observations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18590](https://arxiv.org/abs/2511.18590)  
 **代码**: [GitHub](https://github.com/ahmedsalim3/galaxy-da)  

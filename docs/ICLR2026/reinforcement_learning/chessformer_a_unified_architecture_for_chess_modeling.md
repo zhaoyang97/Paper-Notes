@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chessformer: A Unified Architecture for Chess Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/](https://papernotes.org/ICLR2026/reinforcement_learning/chessformer_a_unified_architecture_for_chess_modeling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2ltBRzEHyd](https://openreview.net/forum?id=2ltBRzEHyd)  
 **代码**: https://github.com/CSSLab/maia3  

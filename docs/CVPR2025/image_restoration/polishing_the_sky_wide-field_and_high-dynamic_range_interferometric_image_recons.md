@@ -14,8 +14,12 @@ tags:
   - "high dynamic range"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLISH'ing the Sky: Wide-Field and High-Dynamic Range Interferometric Image Reconstruction with Application to Strong Lens Discovery
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/](https://papernotes.org/CVPR2025/image_restoration/polishing_the_sky_wide-field_and_high-dynamic_range_interferometric_image_recons/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09162](https://arxiv.org/abs/2603.09162)  
 **代码**: 待确认  

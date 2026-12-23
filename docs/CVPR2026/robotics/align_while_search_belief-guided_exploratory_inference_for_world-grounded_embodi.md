@@ -13,8 +13,12 @@ tags:
   - "物体搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align While Search: Belief-Guided Exploratory Inference for World-Grounded Embodied Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/](https://papernotes.org/CVPR2026/robotics/align_while_search_belief-guided_exploratory_inference_for_world-grounded_embodi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bae_Align_While_Search_Belief-Guided_Exploratory_Inference_for_World-Grounded_Embodied_Agents_CVPR_2026_paper.html)  
 **代码**: https://github.com/LGAI-Research/AWS-agent (有)  

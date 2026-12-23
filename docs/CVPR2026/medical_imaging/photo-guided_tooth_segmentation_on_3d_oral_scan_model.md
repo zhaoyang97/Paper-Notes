@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Photo-Guided Tooth Segmentation on 3D Oral Scan Model
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/](https://papernotes.org/CVPR2026/medical_imaging/photo-guided_tooth_segmentation_on_3d_oral_scan_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhuang_Photo-Guided_Tooth_Segmentation_on_3D_Oral_Scan_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集将公开）  

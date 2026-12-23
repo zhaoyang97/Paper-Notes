@@ -13,8 +13,12 @@ tags:
   - "Picard迭代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Integrate Diffusion ODEs by Averaging the Derivatives
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/](https://papernotes.org/NeurIPS2025/image_generation/learning_to_integrate_diffusion_odes_by_averaging_the_derivatives/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14502](https://arxiv.org/abs/2505.14502)  
 **代码**: [GitHub](https://github.com/poppuppy/secant-expectation)  

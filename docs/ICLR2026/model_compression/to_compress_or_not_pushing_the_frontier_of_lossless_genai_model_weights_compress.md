@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Compress or Not? Pushing the Frontier of Lossless GenAI Model Weights Compression with Exponent Concentration
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/](https://papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XI1CeufywD](https://openreview.net/forum?id=XI1CeufywD)  
 **代码**: https://github.com/zeyuyang8/ecf8  

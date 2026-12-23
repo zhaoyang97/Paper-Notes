@@ -13,8 +13,12 @@ tags:
   - "时间步估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Distribution Gap to Harness Pretrained Diffusion Priors for Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/](https://papernotes.org/ICLR2026/image_generation/bridging_the_distribution_gap_to_harness_pretrained_diffusion_priors_for_super-r/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=66Ad0i78lW](https://openreview.net/forum?id=66Ad0i78lW)  
 **代码**: 待确认  

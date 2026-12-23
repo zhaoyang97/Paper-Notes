@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XDecomposer: Learning Prior-Free Set Decomposition for Multiphase X-ray Diffraction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/](https://papernotes.org/NeurIPS2026/medical_imaging/xdecomposer_learning_prior-free_set_decomposition_for_multiphase_x-ray_diffracti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05866](https://arxiv.org/abs/2605.05866)  
 **OpenReview**: [https://openreview.net/forum?id=2Q4B95mpTf](https://openreview.net/forum?id=2Q4B95mpTf)  

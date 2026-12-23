@@ -13,8 +13,12 @@ tags:
   - "成本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport under Group Fairness Constraints
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/](https://papernotes.org/ICML2026/llm_safety/optimal_transport_under_group_fairness_constraints/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2601.07144](https://arxiv.org/abs/2601.07144)  
 **代码**: https://github.com/LinusBleistein/fair_ot (有)  

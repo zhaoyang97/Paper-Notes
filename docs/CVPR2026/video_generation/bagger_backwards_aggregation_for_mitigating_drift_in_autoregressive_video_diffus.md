@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAgger: Backwards Aggregation for Mitigating Drift in Autoregressive Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/](https://papernotes.org/CVPR2026/video_generation/bagger_backwards_aggregation_for_mitigating_drift_in_autoregressive_video_diffus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Po_BAgger_Backwards_Aggregation_for_Mitigating_Drift_in_Autoregressive_Video_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "subtitle alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment, Embed, and Align: A Universal Recipe for Aligning Subtitles to Signing
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/](https://papernotes.org/ACL2026/multimodal_vlm/segment_embed_and_align_a_universal_recipe_for_aligning_subtitles_to_signing/)  
 **会议**: ACL2026  
 **arXiv**: [2512.08094](https://arxiv.org/abs/2512.08094)  
 **代码**: https://github.com/J22Melody/SEA  

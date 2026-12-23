@@ -14,8 +14,12 @@ tags:
   - "随机零和博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oracle-Efficient Hybrid Online Learning with Constrained Adversaries
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/](https://papernotes.org/ICLR2026/learning_theory/oracle-efficient_hybrid_learning_with_constrained_adversaries/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AKUSUkWj6p](https://openreview.net/forum?id=AKUSUkWj6p)  
 **代码**: 待确认  

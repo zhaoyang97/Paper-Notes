@@ -13,8 +13,12 @@ tags:
   - "序列函数优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tokenized Bandit for LLM Decoding and Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/](https://papernotes.org/ICML2025/llm_pretraining/tokenized_bandit_for_llm_decoding_and_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07276](https://arxiv.org/abs/2506.07276)  
 **代码**: 无  

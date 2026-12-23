@@ -13,8 +13,12 @@ tags:
   - "Path-RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/fidelis_faithful_reasoning_in_large_language_model_for_knowledge_graph_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiDeLiS: Faithful Reasoning in Large Language Model for Knowledge Graph Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/fidelis_faithful_reasoning_in_large_language_model_for_knowledge_graph_question_/](https://papernotes.org/ACL2025/graph_learning/fidelis_faithful_reasoning_in_large_language_model_for_knowledge_graph_question_/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.13873](https://arxiv.org/abs/2405.13873)  
 **代码**: [https://github.com/Y-Sui/FiDeLiS](https://github.com/Y-Sui/FiDeLiS)  

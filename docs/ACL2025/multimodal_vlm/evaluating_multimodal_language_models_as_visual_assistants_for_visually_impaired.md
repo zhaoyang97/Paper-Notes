@@ -15,8 +15,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Multimodal Language Models as Visual Assistants for Visually Impaired Users
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/](https://papernotes.org/ACL2025/multimodal_vlm/evaluating_multimodal_language_models_as_visual_assistants_for_visually_impaired/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.22610](https://arxiv.org/abs/2503.22610)  
 **代码**: [https://github.com/MalvinaNikandrou/visual-assistant-eval](https://github.com/MalvinaNikandrou/visual-assistant-eval)  

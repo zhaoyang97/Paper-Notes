@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: Efficient Keyframe Selection for Long Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/focus_efficient_keyframe_selection_for_long_video_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1OQKqLFcbB](https://openreview.net/forum?id=1OQKqLFcbB)  
 **代码**: 待确认  

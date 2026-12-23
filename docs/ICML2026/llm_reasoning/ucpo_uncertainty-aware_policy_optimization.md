@@ -13,8 +13,12 @@ tags:
   - "过度自信缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UCPO：不确定性感知的策略优化
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/](https://papernotes.org/ICML2026/llm_reasoning/ucpo_uncertainty-aware_policy_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2601.22648](https://arxiv.org/abs/2601.22648)  
 **代码**: https://github.com/xzhouzeng/ucpo  

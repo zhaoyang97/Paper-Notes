@@ -13,8 +13,12 @@ tags:
   - "层选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRUCTURE: With Limited Data for Multimodal Alignment, Let the Structure Guide You
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/](https://papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16895](https://arxiv.org/abs/2506.16895)  
 **代码**: [https://brbiclab.epfl.ch/projects/structure](https://brbiclab.epfl.ch/projects/structure)  

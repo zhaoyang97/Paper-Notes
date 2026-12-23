@@ -13,8 +13,12 @@ tags:
   - "计算神经科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Readout Representation: Redefining Neural Codes by Input Recovery
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/](https://papernotes.org/ICLR2026/computational_biology/readout_representation_redefining_neural_codes_by_input_recovery/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pODHH9DLeA](https://openreview.net/forum?id=pODHH9DLeA)  
 **代码**: 有（supplementary material）  

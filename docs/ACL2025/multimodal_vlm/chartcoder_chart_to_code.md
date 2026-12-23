@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartCoder: Advancing Multimodal Large Language Model for Chart-to-Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/](https://papernotes.org/ACL2025/multimodal_vlm/chartcoder_chart_to_code/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.06598](https://arxiv.org/abs/2501.06598)  
 **代码**: [https://github.com/thunlp/ChartCoder](https://github.com/thunlp/ChartCoder)  

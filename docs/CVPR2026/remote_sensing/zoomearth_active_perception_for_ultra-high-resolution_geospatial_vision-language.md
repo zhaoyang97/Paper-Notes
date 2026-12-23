@@ -13,8 +13,12 @@ tags:
   - "区域引导奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZoomEarth: Active Perception for Ultra-High-Resolution Geospatial Vision-Language Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/](https://papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ZoomEarth_Active_Perception_for_Ultra-High-Resolution_Geospatial_Vision-Language_Tasks_CVPR_2026_paper.html)  
 **代码**: https://earth-insights.github.io/ZoomEarth (有，承诺开源数据与代码)  

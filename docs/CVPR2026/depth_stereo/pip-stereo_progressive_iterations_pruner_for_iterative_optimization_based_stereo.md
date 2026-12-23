@@ -13,8 +13,12 @@ tags:
   - "单目深度先验迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIP-Stereo: Progressive Iterations Pruner for Iterative Optimization based Stereo Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/](https://papernotes.org/CVPR2026/depth_stereo/pip-stereo_progressive_iterations_pruner_for_iterative_optimization_based_stereo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20496](https://arxiv.org/abs/2602.20496)  
 **代码**: [GitHub](https://github.com/XPENG-Aridge-AI)  

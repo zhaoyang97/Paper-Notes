@@ -13,8 +13,12 @@ tags:
   - "隐状态探测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_confident_reaso/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **领域**: LLM推理  

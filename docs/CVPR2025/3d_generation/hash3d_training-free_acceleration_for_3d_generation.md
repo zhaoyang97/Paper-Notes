@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hash3D: Training-free Acceleration for 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/](https://papernotes.org/CVPR2025/3d_generation/hash3d_training-free_acceleration_for_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2404.06091](https://arxiv.org/abs/2404.06091)  
 **代码**: [https://github.com/Adamdad/hash3D](https://github.com/Adamdad/hash3D)  

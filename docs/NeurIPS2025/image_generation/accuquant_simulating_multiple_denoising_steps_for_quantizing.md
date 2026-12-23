@@ -13,8 +13,12 @@ tags:
   - "O(1)内存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AccuQuant: Simulating Multiple Denoising Steps for Quantizing Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/](https://papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20348](https://arxiv.org/abs/2510.20348)  
 **代码**: 无  

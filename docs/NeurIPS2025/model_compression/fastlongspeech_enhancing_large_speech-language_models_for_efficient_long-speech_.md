@@ -13,8 +13,12 @@ tags:
   - "dynamic compression training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastLongSpeech: Enhancing Large Speech-Language Models for Efficient Long-Speech Processing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/](https://papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.14815](https://arxiv.org/abs/2507.14815)  
 **代码**: 有 (github.com/ictnlp/FastLongSpeech)  

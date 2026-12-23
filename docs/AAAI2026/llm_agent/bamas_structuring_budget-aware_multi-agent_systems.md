@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAMAS: Structuring Budget-Aware Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/](https://papernotes.org/AAAI2026/llm_agent/bamas_structuring_budget-aware_multi-agent_systems/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.21572](https://arxiv.org/abs/2511.21572)  
 **代码**: [https://github.com/chunfenri/BAMAS](https://github.com/chunfenri/BAMAS)  

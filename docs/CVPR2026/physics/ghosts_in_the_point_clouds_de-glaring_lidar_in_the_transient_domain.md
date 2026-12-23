@@ -13,8 +13,12 @@ tags:
   - "训练-free 去眩光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghosts in the Point Clouds: De-glaring LiDAR in the Transient Domain
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/](https://papernotes.org/CVPR2026/physics/ghosts_in_the_point_clouds_de-glaring_lidar_in_the_transient_domain/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.24753](https://arxiv.org/abs/2605.24753)  
 **代码**: 无（项目页 wisionlab.com/project/deglaring-LiDAR）  

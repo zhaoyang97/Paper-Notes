@@ -13,8 +13,12 @@ tags:
   - "图层化编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/text-conditioned_background_generation_for_editable_multi-layer_documents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-Conditioned Background Generation for Editable Multi-Layer Documents
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/text-conditioned_background_generation_for_editable_multi-layer_documents/](https://papernotes.org/ECCV2026/image_generation/text-conditioned_background_generation_for_editable_multi-layer_documents/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.17151](https://arxiv.org/abs/2512.17151)  
 **代码**: 未公开  

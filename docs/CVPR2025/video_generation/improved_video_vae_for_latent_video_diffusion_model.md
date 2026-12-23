@@ -13,8 +13,12 @@ tags:
   - "潜空间扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Video VAE for Latent Video Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/](https://papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.06449](https://arxiv.org/abs/2411.06449)  
 **代码**: [https://wpy1999.github.io/IV-VAE](https://wpy1999.github.io/IV-VAE)  

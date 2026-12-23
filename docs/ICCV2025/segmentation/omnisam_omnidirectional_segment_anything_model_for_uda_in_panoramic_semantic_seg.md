@@ -13,8 +13,12 @@ tags:
   - "pseudo label"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/omnisam_omnidirectional_segment_anything_model_for_uda_in_panoramic_semantic_seg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSAM: Omnidirectional Segment Anything Model for UDA in Panoramic Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/omnisam_omnidirectional_segment_anything_model_for_uda_in_panoramic_semantic_seg/](https://papernotes.org/ICCV2025/segmentation/omnisam_omnidirectional_segment_anything_model_for_uda_in_panoramic_semantic_seg/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07098](https://arxiv.org/abs/2503.07098)  
 **代码**: [https://github.com/Ding-Zhong/OmniSAM](https://github.com/Ding-Zhong/OmniSAM)  

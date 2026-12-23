@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CURE: Curriculum-guided Multi-task Training for Reliable Anatomy Grounded Report Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/](https://papernotes.org/CVPR2026/medical_imaging/cure_curriculum-guided_multi-task_training_for_reliable_anatomy_grounded_report_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.15408](https://arxiv.org/abs/2601.15408)  
 **代码**: [有](https://github.com/PabloMessina/CURE)  

@@ -13,8 +13,12 @@ tags:
   - "LLM安全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHSafeEval: Role-Aware Interaction-Level Evaluation of Mental Health Safety in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/](https://papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17730](https://arxiv.org/abs/2604.17730)  
 **代码**: [GitHub](https://github.com/suhyun565/MHSafeEval)  

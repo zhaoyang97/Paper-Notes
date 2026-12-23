@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shopping Companion: A Memory-Augmented LLM Agent for Real-World E-Commerce Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/](https://papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/)  
 **会议**: ACL2026  
 **arXiv**: [2603.14864](https://arxiv.org/abs/2603.14864)  
 **代码**: 未公开  

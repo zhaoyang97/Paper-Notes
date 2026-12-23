@@ -13,8 +13,12 @@ tags:
   - "梯度去相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Plasticity Loss in Continual Reinforcement Learning by Reducing Churn
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/](https://papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/)  
 **会议**: ICML2025  
 **arXiv**: [2506.00592](https://arxiv.org/abs/2506.00592)  
 **代码**: [bluecontra/C-CHAIN](https://github.com/bluecontra/C-CHAIN)  

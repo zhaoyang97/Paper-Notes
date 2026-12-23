@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Continuous Structural Entropy for Hierarchical Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/](https://papernotes.org/AAAI2026/graph_learning/hyperbolic_continuous_structural_entropy_for_hierarchical_clustering/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00524](https://arxiv.org/abs/2512.00524)  
 **代码**: [GitHub](https://github.com/SELGroup/HypCSE)  

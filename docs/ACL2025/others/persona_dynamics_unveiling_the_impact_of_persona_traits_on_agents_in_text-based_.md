@@ -13,7 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona Dynamics: Unveiling the Impact of Personality Traits on Agents in Text-Based Games
+
+**网页版**: [https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/](https://papernotes.org/ACL2025/others/persona_dynamics_unveiling_the_impact_of_persona_traits_on_agents_in_text-based_/)  
 
 ## 基本信息
 

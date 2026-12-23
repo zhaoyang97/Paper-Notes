@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni6D: Large-Vocabulary 3D Object Dataset for Category-Level 6D Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.18261](https://arxiv.org/abs/2409.18261)  
 **代码**: 有（数据集公开）  

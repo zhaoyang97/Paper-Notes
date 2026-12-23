@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Joint Learning Approach to Hardware Caching and Prefetching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/](https://papernotes.org/NeurIPS2025/self_supervised/a_joint_learning_approach_to_hardware_caching_and_prefetching/)  
 **会议**: NeurIPS 2025 (ML for Systems Workshop)  
 **arXiv**: [2510.10862](https://arxiv.org/abs/2510.10862)  
 **代码**: 无  

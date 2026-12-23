@@ -13,8 +13,12 @@ tags:
   - "零样本评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Complexity Measurement as a Noisy Zero-Shot Proxy for Evaluating LLM Performance
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/](https://papernotes.org/ACL2025/llm_evaluation/language_complexity_measurement_as_a_noisy_zero-shot_proxy_for_evaluating_llm_pe/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11578](https://arxiv.org/abs/2502.11578)  
 **代码**: 无  

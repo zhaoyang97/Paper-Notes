@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Not Act on What You Know? Unleashing Safety Potential of LLMs via Self-Aware Guard Enhancement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/](https://papernotes.org/ACL2025/llm_nlp/why_not_act_on_what_you_know_unleashing_safety_potential_of_llms_via_self-aware_/)  
 **会议**: ACL2025  
 **arXiv**: [2505.12060](https://arxiv.org/abs/2505.12060)  
 **代码**: [NJUNLP/SAGE](https://github.com/NJUNLP/SAGE)  

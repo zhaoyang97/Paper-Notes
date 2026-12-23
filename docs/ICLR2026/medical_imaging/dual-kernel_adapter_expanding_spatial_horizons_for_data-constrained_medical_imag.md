@@ -13,8 +13,12 @@ tags:
   - "医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Kernel Adapter: Expanding Spatial Horizons for Data-Constrained Medical Image Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/](https://papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6KGt1veeP](https://openreview.net/forum?id=Z6KGt1veeP)  
 **代码**: https://github.com/misswayguy/DKA  

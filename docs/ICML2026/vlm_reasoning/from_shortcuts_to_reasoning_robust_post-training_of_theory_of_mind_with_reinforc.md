@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Shortcuts to Reasoning: Robust Post-Training of Theory of Mind with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/](https://papernotes.org/ICML2026/vlm_reasoning/from_shortcuts_to_reasoning_robust_post-training_of_theory_of_mind_with_reinforc/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.09092](https://arxiv.org/abs/2606.09092)  
 **代码**: https://github.com/jkz-338/Robust-ToM-RL  

@@ -13,8 +13,12 @@ tags:
   - "生成式世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What if Agents Could Imagine? Reinforcing Open-Vocabulary HOI Comprehension through Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/](https://papernotes.org/NeurIPS2026/llm_pretraining/what_if_agents_could_imagine_reinforcing_open-vocabulary_hoi_comprehension_throu/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.11499](https://arxiv.org/abs/2602.11499)  
 **OpenReview**: [https://openreview.net/forum?id=GHb5Ym3aMu](https://openreview.net/forum?id=GHb5Ym3aMu)  

@@ -14,8 +14,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Code: A Tree-Structured Exploring Framework for End-to-End Code Generation
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/](https://papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15305](https://arxiv.org/abs/2412.15305)  
 **代码**: 未公开  

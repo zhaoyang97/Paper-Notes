@@ -13,8 +13,12 @@ tags:
   - "跨视聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/](https://papernotes.org/ECCV2026/multimodal_vlm/panogrounder_bridging_2d_and_3d_with_panoramic_scene_representations_for_vlm-bas/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.20907](https://arxiv.org/abs/2512.20907)  ⚠️ 疑似占位/未来日期（2025-12），以原文为准  
 **项目页**: https://choiseongho-h.github.io/PanoGrounder  

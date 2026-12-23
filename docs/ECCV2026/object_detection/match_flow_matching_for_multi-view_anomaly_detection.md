@@ -13,8 +13,12 @@ tags:
   - "工业缺陷检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATCH: Flow Matching for Multi-View Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/](https://papernotes.org/ECCV2026/object_detection/match_flow_matching_for_multi-view_anomaly_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24375](https://arxiv.org/abs/2606.24375)  
 **代码**: [https://github.com/m-kruse98/MATCH](https://github.com/m-kruse98/MATCH)  

@@ -13,8 +13,12 @@ tags:
   - "LRM效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merlin's Whisper: Enabling Efficient Reasoning in Large Language Models via Black-box Persuasive Prompting
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/](https://papernotes.org/ACL2026/llm_reasoning/merlin39s_whisper_enabling_efficient_reasoning_in_large_language_models_via_blac/)  
 **会议**: ACL2026  
 **arXiv**: [2510.10528](https://arxiv.org/abs/2510.10528)  
 **代码**: https://github.com/hemingkx/Whisper  

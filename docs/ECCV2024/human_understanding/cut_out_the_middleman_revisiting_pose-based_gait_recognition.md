@@ -13,8 +13,12 @@ tags:
   - "全局-局部网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cut Out the Middleman: Revisiting Pose-Based Gait Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/](https://papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/BNU-IVC/FastPoseGait](https://github.com/BNU-IVC/FastPoseGait)  
 **领域**: 人体理解 / 步态识别  

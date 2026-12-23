@@ -13,8 +13,12 @@ tags:
   - "语义对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Motion Corresponder for 3D Point-Based Scene Interpolation under Large Motion
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/](https://papernotes.org/ICCV2025/localization_slam/global_motion_corresponder_for_3d_point-based_scene_interpolation_under_large_mo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.20136](https://arxiv.org/abs/2508.20136)  
 **代码**: [项目页面](https://junrul.github.io/gmc/)  

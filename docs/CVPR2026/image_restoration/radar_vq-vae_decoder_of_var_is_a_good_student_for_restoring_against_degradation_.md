@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADAR: VQ-VAE Decoder of VAR is a Good Student for Restoring Against Degradation by Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/](https://papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RADAR_VQ-VAE_Decoder_of_VAR_is_a_Good_Student_for_CVPR_2026_paper.html)  
 **代码**: 无  

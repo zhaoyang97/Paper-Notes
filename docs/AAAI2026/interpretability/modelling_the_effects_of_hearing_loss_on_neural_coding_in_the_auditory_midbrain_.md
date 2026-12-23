@@ -13,8 +13,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modelling the Effects of Hearing Loss on Neural Coding in the Auditory Midbrain with Variational Conditioning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/](https://papernotes.org/AAAI2026/interpretability/modelling_the_effects_of_hearing_loss_on_neural_coding_in_the_auditory_midbrain_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.03088](https://arxiv.org/abs/2506.03088)  
 **代码**: 无  

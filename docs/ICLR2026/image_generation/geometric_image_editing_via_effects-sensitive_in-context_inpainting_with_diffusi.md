@@ -13,8 +13,12 @@ tags:
   - "注意力调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Image Editing via Effects-Sensitive In-Context Inpainting with Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/](https://papernotes.org/ICLR2026/image_generation/geometric_image_editing_via_effects-sensitive_in-context_inpainting_with_diffusi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0JfUjV1uIS](https://openreview.net/forum?id=0JfUjV1uIS)  
 **代码**: 待确认  

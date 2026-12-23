@@ -13,8 +13,12 @@ tags:
   - "公平聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RESFL: An Uncertainty-Aware Framework for Responsible Federated Learning by Balancing Privacy, Fairness and Utility
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/](https://papernotes.org/ICLR2026/llm_safety/resfl_an_uncertainty-aware_framework_for_responsible_federated_learning_by_balan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wfz7gpoDSl](https://openreview.net/forum?id=Wfz7gpoDSl)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "元学习聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalized Longitudinal Medical Report Generation via Temporally-Aware Federated Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/](https://papernotes.org/CVPR2026/medical_imaging/personalized_longitudinal_medical_report_generation_via_temporally-aware_federat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Personalized_Longitudinal_Medical_Report_Generation_via_Temporally-Aware_Federated_Adaptation_CVPR_2026_paper.html)  
 **代码**: https://github.com/zhuhe98/FedTAR-MedicalReport-Generation  

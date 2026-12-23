@@ -13,8 +13,12 @@ tags:
   - "预测验证策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HCRE: LLM-based Hierarchical Classification for Cross-Document Relation Extraction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/](https://papernotes.org/ACL2026/llm_nlp/hcre_llm-based_hierarchical_classification_for_cross-document_relation_extractio/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07937](https://arxiv.org/abs/2604.07937)  
 **代码**: [https://github.com/XMUDeepLIT/HCRE](https://github.com/XMUDeepLIT/HCRE)  

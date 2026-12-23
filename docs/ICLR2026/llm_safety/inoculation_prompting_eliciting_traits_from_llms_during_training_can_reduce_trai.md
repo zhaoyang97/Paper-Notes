@@ -14,8 +14,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inoculation Prompting: Eliciting traits from LLMs during training can reduce trait expression at test-time
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/](https://papernotes.org/ICLR2026/llm_safety/inoculation_prompting_eliciting_traits_from_llms_during_training_can_reduce_trai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FiRBNBdaZy](https://openreview.net/forum?id=FiRBNBdaZy)  
 **代码**: 待确认  

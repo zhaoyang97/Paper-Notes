@@ -13,8 +13,12 @@ tags:
   - "Gromov-Wasserstein"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's a (Blind) Match! Towards Vision-Language Correspondence without Parallel Data
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/](https://papernotes.org/CVPR2025/multimodal_vlm/its_a_blind_match_towards_vision-language_correspondence_without_parallel_data/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.24129](https://arxiv.org/abs/2503.24129)  
 **代码**: [https://dominik-schnaus.github.io/itsamatch](https://dominik-schnaus.github.io/itsamatch) (有项目页)  

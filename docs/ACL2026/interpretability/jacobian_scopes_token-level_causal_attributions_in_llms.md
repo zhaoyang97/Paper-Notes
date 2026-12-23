@@ -13,8 +13,12 @@ tags:
   - "token 归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jacobian Scopes: Token-Level Causal Attributions in LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/](https://papernotes.org/ACL2026/interpretability/jacobian_scopes_token-level_causal_attributions_in_llms/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.16407](https://arxiv.org/abs/2601.16407)  
 **代码**: https://huggingface.co/spaces/Typony/JacobianScopes (在线 demo)  

@@ -13,8 +13,12 @@ tags:
   - "多任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # fMRI-LM: Towards a Universal Foundation Model for Language-Aligned fMRI Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/](https://papernotes.org/CVPR2026/medical_imaging/fmri-lm_towards_a_universal_foundation_model_for_language-aligned_fmri_understan/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_fMRI-LM_Towards_a_Universal_Foundation_Model_for_Language-Aligned_fMRI_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

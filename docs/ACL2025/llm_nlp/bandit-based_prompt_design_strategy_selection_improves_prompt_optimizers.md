@@ -12,8 +12,12 @@ tags:
   - "BIG-Bench Hard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPTS: Bandit-Based Prompt Design Strategy Selection Improves Prompt Optimizers
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/](https://papernotes.org/ACL2025/llm_nlp/bandit-based_prompt_design_strategy_selection_improves_prompt_optimizers/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01163](https://arxiv.org/abs/2503.01163)  
 **代码**: [GitHub](https://github.com/shiralab/OPTS)  

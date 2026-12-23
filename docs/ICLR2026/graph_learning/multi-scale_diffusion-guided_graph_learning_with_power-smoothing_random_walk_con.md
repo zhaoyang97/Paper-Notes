@@ -13,8 +13,12 @@ tags:
   - "False Negatives"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Scale Diffusion-Guided Graph Learning with Power-Smoothing Random Walk Contrast for Multi-View Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/](https://papernotes.org/ICLR2026/graph_learning/multi-scale_diffusion-guided_graph_learning_with_power-smoothing_random_walk_con/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ynT6rqo4Lp](https://openreview.net/forum?id=ynT6rqo4Lp)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "动态层选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layer Consistency Matters: Elegant Latent Transition Discrepancy for Generalizable Synthetic Image Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/](https://papernotes.org/CVPR2026/image_generation/layer_consistency_matters_elegant_latent_transition_discrepancy_for_generalizabl/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10598](https://arxiv.org/abs/2603.10598)  
 **代码**: [https://github.com/yywencs/LTD](https://github.com/yywencs/LTD)  

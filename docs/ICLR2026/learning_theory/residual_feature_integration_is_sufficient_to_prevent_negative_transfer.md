@@ -14,8 +14,12 @@ tags:
   - "收敛率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Feature Integration is Sufficient to Prevent Negative Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/](https://papernotes.org/ICLR2026/learning_theory/residual_feature_integration_is_sufficient_to_prevent_negative_transfer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b1ITgc4J4M](https://openreview.net/forum?id=b1ITgc4J4M)  
 **代码**: 待确认  

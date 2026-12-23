@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryAttack: Jailbreaking Aligned Large Language Models Using Structured Non-natural Query Language
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/](https://papernotes.org/ACL2025/llm_alignment/queryattack_jailbreaking_aligned_large_language_models_using_structured_non-natu/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.09723](https://arxiv.org/abs/2502.09723)  
 **代码**: [https://github.com/horizonsinzqs/QueryAttack](https://github.com/horizonsinzqs/QueryAttack)  

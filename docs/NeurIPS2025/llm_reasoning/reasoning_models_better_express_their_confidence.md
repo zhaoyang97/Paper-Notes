@@ -15,8 +15,12 @@ tags:
   - "Brier Score"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Models Better Express Their Confidence
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/](https://papernotes.org/NeurIPS2025/llm_reasoning/reasoning_models_better_express_their_confidence/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14489](https://arxiv.org/abs/2505.14489)  
 **代码**: [GitHub](https://github.com/MattYoon/reasoning-models-confidence)  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mono2Stereo: A Benchmark and Empirical Study for Stereo Conversion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/](https://papernotes.org/CVPR2025/image_generation/mono2stereo_a_benchmark_and_empirical_study_for_stereo_conversion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22262](https://arxiv.org/abs/2503.22262)  
 **代码**: [mono2stereo-bench.github.io](https://mono2stereo-bench.github.io)  

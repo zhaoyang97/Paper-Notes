@@ -13,8 +13,12 @@ tags:
   - "选择性参数编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/](https://papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/)  
 **会议**: ACL 2026 Oral  
 **arXiv**: [2604.20366](https://arxiv.org/abs/2604.20366)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自举目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Use the Online Network If You Can: Towards Fast and Stable Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/use_the_online_network_if_you_can_towards_fast_and_stable_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rFLuaG9Yq6](https://openreview.net/forum?id=rFLuaG9Yq6)  
 **代码**: https://github.com/AhmedMagdyHendawy/MINTO  

@@ -12,8 +12,12 @@ tags:
   - "物理启发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Potential Field Based Deep Metric Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/](https://papernotes.org/CVPR2025/others/potential_field_based_deep_metric_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.18560](https://arxiv.org/abs/2405.18560)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "贝叶斯求积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Conformal Risk Control: Distribution-Free Tail Guarantees via Bayesian Quadrature
 
+**网页版**: [https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/](https://papernotes.org/CVPR2026/others/spectral_conformal_risk_control_distribution-free_tail_guarantees_via_bayesian_q/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Esfeh_Spectral_Conformal_Risk_Control_Distribution-Free_Tail_Guarantees_via_Bayesian_Quadrature_CVPR_2026_paper.html)  
 **代码**: https://github.com/MohammadMahdiKazemi/BQ_SRC (将公开)  

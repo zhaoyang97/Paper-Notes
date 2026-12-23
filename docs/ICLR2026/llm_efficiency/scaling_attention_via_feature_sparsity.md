@@ -13,8 +13,12 @@ tags:
   - "KV-cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Attention via Feature Sparsity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_attention_via_feature_sparsity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UspMJlGusi](https://openreview.net/forum?id=UspMJlGusi)  
 **代码**: https://github.com/YannX1e/Sparse-Feature-Attention  

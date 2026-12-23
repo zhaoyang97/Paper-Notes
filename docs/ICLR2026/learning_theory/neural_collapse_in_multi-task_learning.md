@@ -14,8 +14,12 @@ tags:
   - "Feature Sharing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/](https://papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=M4t2JUMlfI](https://openreview.net/forum?id=M4t2JUMlfI)  
 **代码**: 待确认  

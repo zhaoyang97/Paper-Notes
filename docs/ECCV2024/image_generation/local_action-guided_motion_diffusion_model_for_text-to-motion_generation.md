@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/](https://papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10528](https://arxiv.org/abs/2407.10528)  
 **领域**: 图像生成

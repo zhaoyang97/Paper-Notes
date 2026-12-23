@@ -13,8 +13,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training One Model to Master Cross-Level Agentic Actions via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/](https://papernotes.org/CVPR2026/robotics/training_one_model_to_master_cross-level_agentic_actions_via_reinforcement_learn/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.09706](https://arxiv.org/abs/2512.09706)  
 **代码**: https://github.com/CraftJarvis/OpenHA (有)  

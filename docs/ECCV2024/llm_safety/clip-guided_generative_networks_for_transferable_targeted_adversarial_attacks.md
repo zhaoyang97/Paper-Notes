@@ -14,8 +14,12 @@ tags:
   - "multi-target attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-Guided Generative Networks for Transferable Targeted Adversarial Attacks
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/](https://papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10179](https://arxiv.org/abs/2407.10179)  
 **代码**: [ffhibnese/CGNC_Targeted_Adversarial_Attacks](https://github.com/ffhibnese/CGNC_Targeted_Adversarial_Attacks)  

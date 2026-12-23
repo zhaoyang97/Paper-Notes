@@ -13,9 +13,13 @@ tags:
   - "极端压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- PocketLLM 论文笔记 -->
 # PocketLLM: Ultimate Compression of Large Language Models via Meta Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/](https://papernotes.org/AAAI2026/model_compression/pocketllm_ultimate_compression_of_large_language_models_via_meta_networks/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.17637](https://arxiv.org/abs/2511.17637)  
 **代码**: 待确认  

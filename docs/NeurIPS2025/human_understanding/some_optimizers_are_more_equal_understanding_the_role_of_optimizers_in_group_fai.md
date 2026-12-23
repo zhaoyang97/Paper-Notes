@@ -13,8 +13,12 @@ tags:
   - "深度学习公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Some Optimizers are More Equal: Understanding the Role of Optimizers in Group Fairness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/](https://papernotes.org/NeurIPS2025/human_understanding/some_optimizers_are_more_equal_understanding_the_role_of_optimizers_in_group_fai/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14882](https://arxiv.org/abs/2504.14882)  
 **代码**: [GitHub](https://github.com/Mkolahdoozi/Some-Optimizers-Are-More-Equal)  

@@ -14,8 +14,12 @@ tags:
   - "数据异质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Byzantine-Robust Federated Learning with Learnable Aggregation Weights
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/](https://papernotes.org/ICLR2026/optimization/byzantine-robust_federated_learning_with_learnable_aggregation_weights/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lXSrulux48](https://openreview.net/forum?id=lXSrulux48)  
 **代码**: 待确认  

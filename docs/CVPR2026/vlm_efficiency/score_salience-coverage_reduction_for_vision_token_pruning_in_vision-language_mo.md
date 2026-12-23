@@ -13,8 +13,12 @@ tags:
   - "LVLM 推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCoRe: Salience-Coverage Reduction for Vision Token Pruning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/](https://papernotes.org/CVPR2026/vlm_efficiency/score_salience-coverage_reduction_for_vision_token_pruning_in_vision-language_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SCoRe_Salience-Coverage_Reduction_for_Vision_Token_Pruning_in_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无  

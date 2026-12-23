@@ -13,8 +13,12 @@ tags:
   - "RLHF 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARES: Adaptive Red-Teaming and End-to-End Repair of Policy-Reward System
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/](https://papernotes.org/ACL2026/llm_alignment/ares_adaptive_red-teaming_and_end-to-end_repair_of_policy-reward_system/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18789](https://arxiv.org/abs/2604.18789)  
 **代码**: 无  

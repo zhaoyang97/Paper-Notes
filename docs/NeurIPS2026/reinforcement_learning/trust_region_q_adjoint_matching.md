@@ -12,8 +12,12 @@ tags:
   - "信任域优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust Region Q Adjoint Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/](https://papernotes.org/NeurIPS2026/reinforcement_learning/trust_region_q_adjoint_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.27079](https://arxiv.org/abs/2605.27079)  
 **OpenReview**: [https://openreview.net/forum?id=o0QcqHlW1x](https://openreview.net/forum?id=o0QcqHlW1x)  

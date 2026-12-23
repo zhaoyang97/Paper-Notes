@@ -13,8 +13,12 @@ tags:
   - "GRPO强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnesSuite: A Comprehensive Benchmark and Dataset Suite for Anesthesiology Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/](https://papernotes.org/ICLR2026/llm_evaluation/anessuite_a_comprehensive_benchmark_and_dataset_suite_for_anesthesiology_reasoni/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.02404](https://arxiv.org/abs/2504.02404)  
 **代码**: [MiliLab/AnesSuite](https://github.com/MiliLab/AnesSuite)  

@@ -13,8 +13,12 @@ tags:
   - "动漫角色"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StdGEN: Semantic-Decomposed 3D Character Generation from Single Images
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/](https://papernotes.org/CVPR2025/3d_reconstruction/stdgen_semantic-decomposed_3d_character_generation_from_single_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.05738](https://arxiv.org/abs/2411.05738)  
 **代码**: [https://stdgen.github.io](https://stdgen.github.io)  

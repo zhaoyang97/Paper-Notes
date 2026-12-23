@@ -13,8 +13,12 @@ tags:
   - "VLM奖励优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyCo: Learning Controllable Physical Priors for Generative Motion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/](https://papernotes.org/CVPR2026/image_generation/phyco_learning_controllable_physical_priors_for_generative_motion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.28169](https://arxiv.org/abs/2604.28169)  
 **代码**: https://phyco-video.github.io (项目主页)  

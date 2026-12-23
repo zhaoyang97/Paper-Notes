@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Camera Choice: An Empirical Study on Fisheye Camera Properties in Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/](https://papernotes.org/CVPR2026/robotics/rethinking_camera_choice_an_empirical_study_on_fisheye_camera_properties_in_robo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02139](https://arxiv.org/abs/2603.02139)  
 **作者**: Han Xue, Min Nan, Xiaotong Liu, Wendi Chen, Yuan Fang, Jun Lv, Cewu Lu, Chuan Wen (上海交通大学, 东南大学, 中科大等)

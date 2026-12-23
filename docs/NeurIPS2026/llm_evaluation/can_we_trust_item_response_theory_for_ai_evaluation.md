@@ -13,8 +13,12 @@ tags:
   - "基准测试压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can We Trust Item Response Theory for AI Evaluation?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/](https://papernotes.org/NeurIPS2026/llm_evaluation/can_we_trust_item_response_theory_for_ai_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.15190](https://arxiv.org/abs/2607.15190)  
 **OpenReview**: [https://openreview.net/forum?id=ZKNcOHJwjy](https://openreview.net/forum?id=ZKNcOHJwjy)  

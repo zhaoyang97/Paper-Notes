@@ -13,8 +13,12 @@ tags:
   - "用户研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can You Make It Sound Like You? Post-Editing LLM-Generated Text for Personal Style
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/](https://papernotes.org/ACL2026/llm_nlp/can_you_make_it_sound_like_you_post-editing_llm-generated_text_for_personal_styl/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.24444](https://arxiv.org/abs/2604.24444)  
 **代码**: https://github.com/ctbaumler/personal_style_postedit  

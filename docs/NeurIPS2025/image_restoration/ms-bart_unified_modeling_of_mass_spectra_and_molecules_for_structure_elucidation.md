@@ -13,8 +13,12 @@ tags:
   - "结构解析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MS-BART: Unified Modeling of Mass Spectra and Molecules for Structure Elucidation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/](https://papernotes.org/NeurIPS2025/image_restoration/ms-bart_unified_modeling_of_mass_spectra_and_molecules_for_structure_elucidation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20615](https://arxiv.org/abs/2510.20615)  
 **代码**: [有](https://github.com/OpenDFM/MS-BART)  

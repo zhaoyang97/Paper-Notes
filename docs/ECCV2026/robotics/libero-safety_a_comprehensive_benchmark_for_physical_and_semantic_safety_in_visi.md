@@ -13,8 +13,12 @@ tags:
   - "数据生成管线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/](https://papernotes.org/ECCV2026/robotics/libero-safety_a_comprehensive_benchmark_for_physical_and_semantic_safety_in_visi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23686](https://arxiv.org/abs/2606.23686)  
 **论文**: [Project Page](https://libero-safety.github.io/)  

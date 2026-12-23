@@ -13,8 +13,12 @@ tags:
   - "实体补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Lost-in-Retrieval Problems in RAG Multi-Hop QA
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/](https://papernotes.org/ACL2025/information_retrieval/mitigating_lost-in-retrieval_problems_in_retrieval_augmented_multi-hop_question_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14245](https://arxiv.org/abs/2502.14245)  
 **代码**: [GitHub](https://github.com/nju-websoft/ChainRAG)  

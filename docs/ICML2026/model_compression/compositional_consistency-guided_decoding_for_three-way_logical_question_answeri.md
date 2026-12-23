@@ -13,8 +13,12 @@ tags:
   - "否定映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Consistency-Guided Decoding for Three-Way Logical Question Answering
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/](https://papernotes.org/ICML2026/model_compression/compositional_consistency-guided_decoding_for_three-way_logical_question_answeri/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.06196](https://arxiv.org/abs/2604.06196)  
 **代码**: 无  

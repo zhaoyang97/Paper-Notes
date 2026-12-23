@@ -13,8 +13,12 @@ tags:
   - "可迁移性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/](https://papernotes.org/ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dw034qKrP5](https://openreview.net/forum?id=Dw034qKrP5)  
 **代码**: https://github.com/tsinghua-fib-lab/RL-LLM-Reasoning  

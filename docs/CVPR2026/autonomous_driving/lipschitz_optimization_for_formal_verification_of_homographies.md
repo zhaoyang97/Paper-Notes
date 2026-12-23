@@ -13,8 +13,12 @@ tags:
   - "分段线性界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lipschitz Optimization for Formal Verification of Homographies
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/](https://papernotes.org/CVPR2026/autonomous_driving/lipschitz_optimization_for_formal_verification_of_homographies/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.23203](https://arxiv.org/abs/2605.23203)  
 **代码**: https://github.com/jeangud/homography-verification (有)  

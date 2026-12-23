@@ -14,8 +14,12 @@ tags:
   - "图基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Posterior Predictive Distributions for Node Classification from Synthetic Graph Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/](https://papernotes.org/ICLR2026/graph_learning/learning_posterior_predictive_distributions_for_node_classification_from_synthet/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FmxRzlu0rT](https://openreview.net/forum?id=FmxRzlu0rT)  
 **代码**: [https://github.com/jeongwhanchoi/NodePFN](https://github.com/jeongwhanchoi/NodePFN)  

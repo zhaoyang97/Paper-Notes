@@ -13,8 +13,12 @@ tags:
   - "对抗攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/](https://papernotes.org/ACL2025/llm_safety/llm_watermark_distillation_robustness/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11598](https://arxiv.org/abs/2502.11598)  
 **代码**: 无  

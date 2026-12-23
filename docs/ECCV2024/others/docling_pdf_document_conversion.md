@@ -12,8 +12,12 @@ tags:
   - "DocLayNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/docling_pdf_document_conversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Docling Technical Report
 
+**网页版**: [https://papernotes.org/ECCV2024/others/docling_pdf_document_conversion/](https://papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.09869](https://arxiv.org/abs/2408.09869)  
 **代码**: [GitHub](https://github.com/DS4SD/docling)  

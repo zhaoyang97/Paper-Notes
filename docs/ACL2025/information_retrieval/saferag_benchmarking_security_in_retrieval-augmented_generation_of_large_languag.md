@@ -13,8 +13,12 @@ tags:
   - "white DoS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeRAG: Benchmarking Security in Retrieval-Augmented Generation of Large Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/](https://papernotes.org/ACL2025/information_retrieval/saferag_benchmarking_security_in_retrieval-augmented_generation_of_large_languag/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.18636](https://arxiv.org/abs/2501.18636)  
 **代码**: [GitHub](https://github.com/IAAR-Shanghai/SafeRAG)  

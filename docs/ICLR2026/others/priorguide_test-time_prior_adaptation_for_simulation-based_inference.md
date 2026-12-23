@@ -12,8 +12,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorGuide: Test-Time Prior Adaptation for Simulation-Based Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/](https://papernotes.org/ICLR2026/others/priorguide_test-time_prior_adaptation_for_simulation-based_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G4I23g5Ugh](https://openreview.net/forum?id=G4I23g5Ugh)  
 **代码**: https://github.com/acerbilab/prior-guide  

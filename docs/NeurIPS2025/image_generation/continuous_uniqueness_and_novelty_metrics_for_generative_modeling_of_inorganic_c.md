@@ -15,8 +15,12 @@ tags:
   - "StructureMatcher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Uniqueness and Novelty Metrics for Generative Modeling of Inorganic Crystals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/](https://papernotes.org/NeurIPS2025/image_generation/continuous_uniqueness_and_novelty_metrics_for_generative_modeling_of_inorganic_c/)  
 **会议**: NeurIPS 2025 (AI4Mat Workshop)  
 **arXiv**: [2510.12405](https://arxiv.org/abs/2510.12405)  
 **代码**: [GitHub](https://github.com/WMD-group/xtalmet)  

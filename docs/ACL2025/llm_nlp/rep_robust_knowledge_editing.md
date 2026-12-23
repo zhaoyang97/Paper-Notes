@@ -12,8 +12,12 @@ tags:
   - "locate-and-edit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REP: Keys to Robust Edits — From Theoretical Insights to Practical Advances
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/rep_robust_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.09338](https://arxiv.org/abs/2410.09338)  
 **代码**: [GitHub](https://github.com/ElliottYan/RobustKeyEdit)  

@@ -13,8 +13,12 @@ tags:
   - "视觉文本压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hard to Read, Easy to Jailbreak: How Visual Degradation Bypasses MLLM Safety Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/](https://papernotes.org/ACL2026/llm_safety/hard_to_read_easy_to_jailbreak_how_visual_degradation_bypasses_mllm_safety_align/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.07250](https://arxiv.org/abs/2605.07250)  
 **代码**: https://github.com/Westlake-AGI-Lab/ACZ-Jailbreak  

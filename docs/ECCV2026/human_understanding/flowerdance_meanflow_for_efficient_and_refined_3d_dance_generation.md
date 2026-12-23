@@ -13,8 +13,12 @@ tags:
   - "非自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowerDance: MeanFlow for Efficient and Refined 3D Dance Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/](https://papernotes.org/ECCV2026/human_understanding/flowerdance_meanflow_for_efficient_and_refined_3d_dance_generation/)  
 **会议**: ECCV2026  
 **arXiv**: [2511.21029](https://arxiv.org/abs/2511.21029)  
 **代码**: [https://sun-happy-ykx.github.io/FlowerDance/](https://sun-happy-ykx.github.io/FlowerDance/)（录用后开源）  

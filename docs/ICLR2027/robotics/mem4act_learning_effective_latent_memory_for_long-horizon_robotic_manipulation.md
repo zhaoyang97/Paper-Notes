@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mem4Act: Learning Effective Latent Memory for Long-Horizon Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/](https://papernotes.org/ICLR2027/robotics/mem4act_learning_effective_latent_memory_for_long-horizon_robotic_manipulation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22323](https://arxiv.org/abs/2610.22323)  
 **OpenReview**: [https://openreview.net/forum?id=0pOYfKBTmN](https://openreview.net/forum?id=0pOYfKBTmN)  

@@ -13,8 +13,12 @@ tags:
   - "偏好提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Preference Extraction In LLMs By Identifying Latent Knowledge Through Classifying Probes
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/](https://papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.17755](https://arxiv.org/abs/2503.17755)  
 **代码**: 无（论文声明将公开）  

@@ -13,8 +13,12 @@ tags:
   - "曝光偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Autoregressive Modeling via Multiscale Structure Generation
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/](https://papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2602.04883](https://arxiv.org/abs/2602.04883)  
 **代码**: https://par-protein.github.io (项目主页)  

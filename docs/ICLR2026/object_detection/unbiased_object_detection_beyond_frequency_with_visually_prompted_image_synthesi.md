@@ -13,8 +13,12 @@ tags:
   - "生成对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unbiased Object Detection Beyond Frequency with Visually Prompted Image Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/](https://papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SGSF9t9Vq2](https://openreview.net/forum?id=SGSF9t9Vq2)  
 **代码**: https://github.com/NUST-Machine-Intelligence-Laboratory/Beyond_Freq  

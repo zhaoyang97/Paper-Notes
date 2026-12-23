@@ -13,8 +13,12 @@ tags:
   - "causal pathway"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Easy to Learn, Yet Hard to Forget: Towards Robust Unlearning Under Bias
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/](https://papernotes.org/AAAI2026/llm_safety/easy_to_learn_yet_hard_to_forget_towards_robust_unlearning_under_bias/)  
 **会议**: AAAI2026  
 **arXiv**: [2602.21773](https://arxiv.org/abs/2602.21773)  
 **代码**: 待确认  

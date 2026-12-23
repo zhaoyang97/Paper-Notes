@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Object Re-Identification via Visual In-Context Prompting
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/](https://papernotes.org/ICCV2025/multimodal_vlm/generalizable_object_re-identification_via_visual_in-context_prompting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.21222](https://arxiv.org/abs/2508.21222)  
 **代码**: [https://github.com/Hzzone/VICP](https://github.com/Hzzone/VICP)  

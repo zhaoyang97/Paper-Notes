@@ -14,8 +14,12 @@ tags:
   - "归一化 Sigmoid"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ASMIL: Attention-Stabilized Multiple Instance Learning for Whole-Slide Imaging
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/](https://papernotes.org/ICLR2026/medical_imaging/asmil_attention-stabilized_multiple_instance_learning_for_whole-slide_imaging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CYmjrbQRyM](https://openreview.net/forum?id=CYmjrbQRyM)  
 **代码**: [https://github.com/Linfeng-Ye/ASMIL](https://github.com/Linfeng-Ye/ASMIL)  

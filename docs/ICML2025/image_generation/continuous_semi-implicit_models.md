@@ -13,8 +13,12 @@ tags:
   - "变分推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Semi-Implicit Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/](https://papernotes.org/ICML2025/image_generation/continuous_semi-implicit_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06778](https://arxiv.org/abs/2506.06778)  
 **代码**: 无  

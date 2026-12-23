@@ -14,8 +14,12 @@ tags:
   - "AppWorld"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Verification-based Policy Optimization for Interactive Coding Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/group_verification-based_policy_optimization_for_interactive_coding_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RY47Tq0VsV](https://openreview.net/forum?id=RY47Tq0VsV)  
 **代码**: 待确认  

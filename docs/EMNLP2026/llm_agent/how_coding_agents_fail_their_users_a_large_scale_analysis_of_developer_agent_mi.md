@@ -13,8 +13,12 @@ tags:
   - "交互日志分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Coding Agents Fail Their Users: A Large-Scale Analysis of Developer-Agent Misalignment in 20,574 Real-World Sessions
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/](https://papernotes.org/EMNLP2026/llm_agent/how_coding_agents_fail_their_users_a_large_scale_analysis_of_developer_agent_mi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1011/)  
 **代码**: [https://github.com/ND-SaNDwichLAB/coding-agent-misalignment](https://github.com/ND-SaNDwichLAB/coding-agent-misalignment)  

@@ -13,8 +13,12 @@ tags:
   - "道德推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PapersPlease: A Benchmark for Evaluating Motivational Values of Large Language Models Based on ERG Theory
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/](https://papernotes.org/ACL2025/llm_evaluation/papersplease_a_benchmark_for_evaluating_motivational_values_of_large_language_mo/)  
 **会议**: ACL 2025 (GEM2 Workshop)  
 **arXiv**: [2506.21961](https://arxiv.org/abs/2506.21961)  
 **代码**: [https://github.com/yeonsuuuu28/papers-please](https://github.com/yeonsuuuu28/papers-please)  

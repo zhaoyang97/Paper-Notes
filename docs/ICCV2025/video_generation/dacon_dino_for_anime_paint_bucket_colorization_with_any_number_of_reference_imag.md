@@ -13,8 +13,12 @@ tags:
   - "语义对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DACoN: DINO for Anime Paint Bucket Colorization with Any Number of Reference Images
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/](https://papernotes.org/ICCV2025/video_generation/dacon_dino_for_anime_paint_bucket_colorization_with_any_number_of_reference_imag/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.14685](https://arxiv.org/abs/2509.14685)  
 **代码**: [https://github.com/kzmngt/DACoN](https://github.com/kzmngt/DACoN)  

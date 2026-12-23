@@ -12,8 +12,12 @@ tags:
   - "残差图传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/](https://papernotes.org/AAAI2027/information_retrieval/qs-graph_query-shot_augmentation_and_graph_hyperlink_expansion_for_large-scale_t/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.04768](https://arxiv.org/abs/2612.04768)  
 **领域**: 信息检索/RAG  

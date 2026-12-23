@@ -13,8 +13,12 @@ tags:
   - "掩码松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Nature of Attention Sink that Shapes Decoding Strategy in Omni-LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/](https://papernotes.org/NeurIPS2026/llm_nlp/on_the_nature_of_attention_sink_that_shapes_decoding_strategy_in_omni_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14337](https://arxiv.org/abs/2603.14337)  
 **代码**: [https://github.com/kaistmm/Outro](https://github.com/kaistmm/Outro)  

@@ -13,8 +13,12 @@ tags:
   - "几何监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniLumos: Fast and Unified Image and Video Relighting with Physics-Plausible Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/](https://papernotes.org/NeurIPS2025/image_generation/unilumos_fast_and_unified_image_and_video_relighting_with_physics-plausible_feed/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01678](https://arxiv.org/abs/2511.01678)  
 **代码**: [GitHub](https://github.com/alibaba-damo-academy/Lumos-Custom)  

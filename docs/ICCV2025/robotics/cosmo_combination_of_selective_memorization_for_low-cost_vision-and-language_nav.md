@@ -13,8 +13,12 @@ tags:
   - "低成本导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSMO: Combination of Selective Memorization for Low-cost Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/](https://papernotes.org/ICCV2025/robotics/cosmo_combination_of_selective_memorization_for_low-cost_vision-and-language_nav/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.24065](https://arxiv.org/abs/2503.24065)  
 **代码**: 无  

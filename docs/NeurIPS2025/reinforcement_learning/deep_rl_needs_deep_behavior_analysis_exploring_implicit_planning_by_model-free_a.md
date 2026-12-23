@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep RL Needs Deep Behavior Analysis: Exploring Implicit Planning by Model-Free Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/](https://papernotes.org/NeurIPS2025/reinforcement_learning/deep_rl_needs_deep_behavior_analysis_exploring_implicit_planning_by_model-free_a/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06981](https://arxiv.org/abs/2506.06981)  
 **代码**: [GitHub](https://github.com/RileySE/Craftax-Foraging/tree/foraging)  

@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/](https://papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BrnlCSqO6n](https://openreview.net/forum?id=BrnlCSqO6n)  
 **代码**: https://github.com/Sylvan820/Specbranch  

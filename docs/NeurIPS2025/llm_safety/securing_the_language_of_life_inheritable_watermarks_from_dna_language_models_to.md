@@ -13,8 +13,12 @@ tags:
   - "中心法则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Securing the Language of Life: Inheritable Watermarks from DNA Language Models to Proteins
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/](https://papernotes.org/NeurIPS2025/llm_safety/securing_the_language_of_life_inheritable_watermarks_from_dna_language_models_to/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18207](https://arxiv.org/abs/2509.18207)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "特征归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Understanding Cross-Class Features in Adversarial Training
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/](https://papernotes.org/ICML2025/llm_safety/identifying_and_understanding_cross-class_features_in_adversarial_training/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05032](https://arxiv.org/abs/2506.05032)  
 **代码**: [PKU-ML/Cross-Class-Features-AT](https://github.com/PKU-ML/Cross-Class-Features-AT)  

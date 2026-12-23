@@ -13,8 +13,12 @@ tags:
   - "跨注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DA$^{2}$: Depth Anything in Any Direction
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/](https://papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=323ximYcsk](https://openreview.net/forum?id=323ximYcsk)  
 **代码**: https://depth-any-in-any-dir.github.io/ （有，项目页含代码与数据）  

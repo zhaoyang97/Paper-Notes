@@ -14,8 +14,12 @@ tags:
   - "多数投票"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best-of-Majority: Minimax-Optimal Strategy for Pass@k Inference Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/](https://papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a6CVQpjbXq](https://openreview.net/forum?id=a6CVQpjbXq)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FDP: A Frequency-Decomposition Preprocessing Pipeline for Unsupervised Anomaly Detection in Brain MRI
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/](https://papernotes.org/AAAI2026/object_detection/fdp_a_frequency-decomposition_preprocessing_pipeline_for_unsupervised_anomaly_de/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12899](https://arxiv.org/abs/2511.12899)  
 **代码**: [github](https://github.com/ls1rius/MRI_FDP)  

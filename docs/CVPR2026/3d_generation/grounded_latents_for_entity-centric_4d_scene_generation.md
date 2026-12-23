@@ -13,8 +13,12 @@ tags:
   - "实体中心建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Latents for Entity-Centric 4D Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/](https://papernotes.org/CVPR2026/3d_generation/grounded_latents_for_entity-centric_4d_scene_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_Grounded_Latents_for_Entity-Centric_4D_Scene_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/](https://papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.05444](https://arxiv.org/abs/2602.05444)  
 **OpenReview**: [https://openreview.net/forum?id=Rsl5OMHAGB](https://openreview.net/forum?id=Rsl5OMHAGB)  

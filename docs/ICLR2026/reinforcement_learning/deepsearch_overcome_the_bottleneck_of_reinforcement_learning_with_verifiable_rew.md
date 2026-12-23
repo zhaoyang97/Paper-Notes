@@ -13,8 +13,12 @@ tags:
   - "Tree-GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSearch: Overcome the Bottleneck of Reinforcement Learning with Verifiable Rewards via Tree-based Search
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/](https://papernotes.org/ICLR2026/reinforcement_learning/deepsearch_overcome_the_bottleneck_of_reinforcement_learning_with_verifiable_rew/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Kx0G6v2c2S](https://openreview.net/forum?id=Kx0G6v2c2S)  
 **代码**: https://github.com/smiles724/DeepSearch  

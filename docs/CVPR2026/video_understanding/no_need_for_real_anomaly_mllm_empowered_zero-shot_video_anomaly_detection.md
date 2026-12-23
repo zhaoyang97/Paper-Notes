@@ -13,8 +13,12 @@ tags:
   - "token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Need For Real Anomaly: MLLM Empowered Zero-Shot Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/](https://papernotes.org/CVPR2026/video_understanding/no_need_for_real_anomaly_mllm_empowered_zero-shot_video_anomaly_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19248](https://arxiv.org/abs/2602.19248)  
 **代码**: [https://github.com/VitaminCreed/LAVIDA](https://github.com/VitaminCreed/LAVIDA)  

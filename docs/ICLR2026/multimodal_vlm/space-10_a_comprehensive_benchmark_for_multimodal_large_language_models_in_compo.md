@@ -13,8 +13,12 @@ tags:
   - "多视角融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCE-10: A Comprehensive Benchmark for Multimodal Large Language Models in Compositional Spatial Intelligence
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/](https://papernotes.org/ICLR2026/multimodal_vlm/space-10_a_comprehensive_benchmark_for_multimodal_large_language_models_in_compo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Df7UjwEgIx](https://openreview.net/forum?id=Df7UjwEgIx)  
 **代码**: https://github.com/VisionXLab/SpaCE-10  

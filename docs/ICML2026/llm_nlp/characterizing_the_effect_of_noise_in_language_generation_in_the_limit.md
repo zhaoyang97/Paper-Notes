@@ -13,8 +13,12 @@ tags:
   - "非均匀生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Effect of Noise in Language Generation in the Limit
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/](https://papernotes.org/ICML2026/llm_nlp/characterizing_the_effect_of_noise_in_language_generation_in_the_limit/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21237](https://arxiv.org/abs/2601.21237)  
 **代码**: 无  

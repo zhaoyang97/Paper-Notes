@@ -13,8 +13,12 @@ tags:
   - "文档重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/](https://papernotes.org/ICML2026/information_retrieval/blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/)  
 **会议**: ICML2026 Spotlight  
 **arXiv**: [2602.05448](https://arxiv.org/abs/2602.05448)  
 **代码**: https://github.com/ContextualAI/BlitzRank  

@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Attention Calibration for LVLM Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/](https://papernotes.org/CVPR2026/hallucination/cross-modal_attention_calibration_for_lvlm_hallucination_mitigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Cross-Modal_Attention_Calibration_for_LVLM_Hallucination_Mitigation_CVPR_2026_paper.html)  
 **代码**: https://github.com/lijm48/IMCCD  

@@ -13,8 +13,12 @@ tags:
   - "预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAPRAS: Learning-Augmented PRivate Answering for Linear Query Streams
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/](https://papernotes.org/ICML2026/llm_safety/lapras_learning-augmented_private_answering_for_linear_query_streams/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01960](https://arxiv.org/abs/2605.01960)  
 **代码**: 无  

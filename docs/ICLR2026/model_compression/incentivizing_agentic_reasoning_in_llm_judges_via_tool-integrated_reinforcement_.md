@@ -13,8 +13,12 @@ tags:
   - "评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Agentic Reasoning in LLM Judges via Tool-Integrated Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/](https://papernotes.org/ICLR2026/model_compression/incentivizing_agentic_reasoning_in_llm_judges_via_tool-integrated_reinforcement_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.23038](https://arxiv.org/abs/2510.23038)  
 **代码**: 无  

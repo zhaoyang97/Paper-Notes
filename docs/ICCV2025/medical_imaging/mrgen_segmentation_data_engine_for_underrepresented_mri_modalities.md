@@ -13,8 +13,12 @@ tags:
   - "跨模态生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MRGen: Segmentation Data Engine for Underrepresented MRI Modalities
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/](https://papernotes.org/ICCV2025/medical_imaging/mrgen_segmentation_data_engine_for_underrepresented_mri_modalities/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.04106](https://arxiv.org/abs/2412.04106)  
 **代码**: [haoningwu3639.github.io/MRGen](https://haoningwu3639.github.io/MRGen/)  

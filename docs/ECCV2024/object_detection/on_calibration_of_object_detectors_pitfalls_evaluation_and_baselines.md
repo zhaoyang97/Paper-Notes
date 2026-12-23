@@ -13,8 +13,12 @@ tags:
   - "Isotonic Regression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)  
 **会议**: ECCV 2024 (Oral)  
 **arXiv**: [2405.20459](https://arxiv.org/abs/2405.20459)  
 **代码**: [https://github.com/fiveai/detection_calibration](https://github.com/fiveai/detection_calibration)  

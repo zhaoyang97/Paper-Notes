@@ -13,8 +13,12 @@ tags:
   - "自监督强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Three Steps at a Time: Learning Representations from Action Sequences in Contrastive RL
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/](https://papernotes.org/ICLR2027/reinforcement_learning/three_steps_at_a_time_learning_representations_from_action_sequences_in_contrast/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.30640](https://arxiv.org/abs/2608.30640)  
 **OpenReview**: [https://openreview.net/forum?id=hR6UurFESW](https://openreview.net/forum?id=hR6UurFESW)  

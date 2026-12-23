@@ -13,8 +13,12 @@ tags:
   - "少样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FVG-PT: Adaptive Foreground View-Guided Prompt Tuning for CLIP-based Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/](https://papernotes.org/AAAI2027/multimodal_vlm/fvg-pt_adaptive_foreground_view-guided_prompt_tuning_for_clip-based_vision-langu/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2603.08708](https://arxiv.org/abs/2603.08708)  
 **代码**: [https://github.com/JREion/FVG-PT](https://github.com/JREion/FVG-PT)  

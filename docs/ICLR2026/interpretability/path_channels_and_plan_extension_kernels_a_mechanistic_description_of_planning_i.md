@@ -13,8 +13,12 @@ tags:
   - "双向搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Path Channels and Plan Extension Kernels: A Mechanistic Description of Planning in a Sokoban RNN
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/](https://papernotes.org/ICLR2026/interpretability/path_channels_and_plan_extension_kernels_a_mechanistic_description_of_planning_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aAshH4kQ1v](https://openreview.net/forum?id=aAshH4kQ1v)  
 **代码**: 待确认  

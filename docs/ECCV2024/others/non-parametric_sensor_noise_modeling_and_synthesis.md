@@ -12,8 +12,12 @@ tags:
   - "图像去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-parametric Sensor Noise Modeling and Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 图像处理 / 低层视觉  

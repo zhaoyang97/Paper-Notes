@@ -13,8 +13,12 @@ tags:
   - "安全评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/](https://papernotes.org/ICML2026/recommender/a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/)  
 **会议**: ICML2026  
 **arXiv**: [2605.27763](https://arxiv.org/abs/2605.27763)  
 **代码**: 无公开代码（缓存未提供代码仓库）  

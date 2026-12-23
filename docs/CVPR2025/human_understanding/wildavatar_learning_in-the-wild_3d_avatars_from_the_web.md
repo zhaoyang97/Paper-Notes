@@ -13,8 +13,12 @@ tags:
   - "大规模数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildAvatar: Learning In-the-Wild 3D Avatars from the Web
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/](https://papernotes.org/CVPR2025/human_understanding/wildavatar_learning_in-the-wild_3d_avatars_from_the_web/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.02165](https://arxiv.org/abs/2407.02165)  
 **代码**: [https://wildavatar.github.io/](https://wildavatar.github.io/)  

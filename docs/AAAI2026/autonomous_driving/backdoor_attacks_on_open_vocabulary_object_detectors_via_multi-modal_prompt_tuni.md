@@ -14,8 +14,12 @@ tags:
   - "adversarial security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdoor Attacks on Open Vocabulary Object Detectors via Multi-Modal Prompt Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/](https://papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.12735](https://arxiv.org/abs/2511.12735)  
 **代码**: [rajankita/TrAP](https://github.com/rajankita/TrAP)  

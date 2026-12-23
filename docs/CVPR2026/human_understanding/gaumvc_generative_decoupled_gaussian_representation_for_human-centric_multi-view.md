@@ -13,8 +13,12 @@ tags:
   - "生成式压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GauMVC: Generative Decoupled Gaussian Representation for Human-centric Multi-view Video Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/](https://papernotes.org/CVPR2026/human_understanding/gaumvc_generative_decoupled_gaussian_representation_for_human-centric_multi-view/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_GauMVC_Generative_Decoupled_Gaussian_Representation_for_Human-centric_Multi-view_Video_Compression_CVPR_2026_paper.html)  
 **代码**: 待确认  

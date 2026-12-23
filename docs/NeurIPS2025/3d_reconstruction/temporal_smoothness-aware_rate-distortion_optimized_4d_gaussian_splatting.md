@@ -13,8 +13,12 @@ tags:
   - "动态场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Smoothness-Aware Rate-Distortion Optimized 4D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.17336](https://arxiv.org/abs/2507.17336)  
 **代码**: [https://github.com/HyeongminLEE/RD4DGS](https://github.com/HyeongminLEE/RD4DGS)  

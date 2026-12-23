@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmotiCrafter: Text-to-Emotional-Image Generation based on Valence-Arousal Model
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/](https://papernotes.org/ICCV2025/image_generation/emoticrafter_text-to-emotional-image_generation_based_on_valence-arousal_model/)  
 
 ## 论文信息
 

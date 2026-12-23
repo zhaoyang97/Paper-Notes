@@ -13,8 +13,12 @@ tags:
   - "层间协调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Directions Matter: Towards Structured and Task-Aware Low-Rank Model Adaptation
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/](https://papernotes.org/ACL2026/model_compression/not_all_directions_matter_towards_structured_and_task-aware_low-rank_model_adapt/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.14228](https://arxiv.org/abs/2603.14228)  
 **代码**: https://xixiaouab.github.io/StructLoRA/  

@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KRAMABENCH: A Benchmark for AI Systems on Data-to-Insight Pipelines over Data Lakes
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/](https://papernotes.org/ICLR2026/llm_agent/kramabench_a_benchmark_for_ai_systems_on_data-to-insight_pipelines_over_data_lak/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fZfUdeCC5X](https://openreview.net/forum?id=fZfUdeCC5X)  
 **代码**: https://github.com/mitdbg/Kramabench (有)  

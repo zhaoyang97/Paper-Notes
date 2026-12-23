@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding the Capability Frontier of LLM Agents with ZPD-Guided Data Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/](https://papernotes.org/ICLR2026/llm_agent/expanding_the_capability_frontier_of_llm_agents_with_zpd-guided_data_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5bf47nDx1](https://openreview.net/forum?id=c5bf47nDx1)  
 **代码**: 待确认  

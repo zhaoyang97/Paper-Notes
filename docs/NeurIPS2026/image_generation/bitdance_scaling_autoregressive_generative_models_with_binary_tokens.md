@@ -13,8 +13,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BitDance: Scaling Autoregressive Generative Models with Binary Tokens
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/](https://papernotes.org/NeurIPS2026/image_generation/bitdance_scaling_autoregressive_generative_models_with_binary_tokens/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14041](https://arxiv.org/abs/2602.14041)  
 **代码**: [https://github.com/shallowdream204/BitDance](https://github.com/shallowdream204/BitDance)  

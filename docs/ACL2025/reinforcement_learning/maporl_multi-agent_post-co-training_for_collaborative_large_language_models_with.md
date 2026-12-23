@@ -13,8 +13,12 @@ tags:
   - "协作奖励塑形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/](https://papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18439](https://arxiv.org/abs/2502.18439)  
 **代码**: [https://github.com/chanwoo-park-official/MAPoRL](https://github.com/chanwoo-park-official/MAPoRL)  

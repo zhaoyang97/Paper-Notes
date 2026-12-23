@@ -13,8 +13,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Rectified Flows Leak: Characterising Membership Signals Along the Interpolation Path
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/](https://papernotes.org/ICML2026/llm_safety/where_rectified_flows_leak_characterising_membership_signals_along_the_interpola/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07271](https://arxiv.org/abs/2606.07271)  
 **代码**: 有（论文注明实验代码已公开）  

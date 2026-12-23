@@ -13,8 +13,12 @@ tags:
   - "EMA 教师模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopRPT: Reinforcement Pre-Training for Looped Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/](https://papernotes.org/NeurIPS2026/llm_pretraining/looprpt_reinforcement_pre-training_for_looped_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19714](https://arxiv.org/abs/2603.19714)  
 **OpenReview**: [https://openreview.net/forum?id=h8EZBjmDcp](https://openreview.net/forum?id=h8EZBjmDcp)  

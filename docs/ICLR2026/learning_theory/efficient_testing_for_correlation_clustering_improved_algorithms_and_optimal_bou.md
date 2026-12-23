@@ -15,8 +15,12 @@ tags:
   - "紧界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Testing for Correlation Clustering: Improved Algorithms and Optimal Bounds
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/](https://papernotes.org/ICLR2026/learning_theory/efficient_testing_for_correlation_clustering_improved_algorithms_and_optimal_bou/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3AFchYEwRQ](https://openreview.net/forum?id=3AFchYEwRQ)  
 **代码**: 匿名 GitHub（论文中提供，正式版待确认）  

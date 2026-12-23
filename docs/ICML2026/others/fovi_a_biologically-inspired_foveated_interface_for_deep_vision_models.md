@@ -12,8 +12,12 @@ tags:
   - "LoRA 适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOVI：面向深度视觉模型的生物启发式中心凹接口
 
+**网页版**: [https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/](https://papernotes.org/ICML2026/others/fovi_a_biologically-inspired_foveated_interface_for_deep_vision_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03766](https://arxiv.org/abs/2602.03766)  
 **代码**: https://github.com/nblauch/fovi  

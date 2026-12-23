@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FM-Steer: Enhance Generalist Policies with Value-Guided Cascaded Denoising
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/](https://papernotes.org/CVPR2026/robotics/fm-steer_enhance_generalist_policies_with_value-guided_cascaded_denoising/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_FM-Steer_Enhance_Generalist_Policies_with_Value-Guided_Cascaded_Denoising_CVPR_2026_paper.html)  
 **代码**: https://hume-vla.github.io （项目页）  

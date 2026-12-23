@@ -13,8 +13,12 @@ tags:
   - "视觉语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Masked Compositional Concept Modeling for Enhancing Visio-Linguistic Compositionality
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/](https://papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.13288](https://arxiv.org/abs/2606.13288)  
 **代码**: https://github.com/hiker-lw/MACCO  

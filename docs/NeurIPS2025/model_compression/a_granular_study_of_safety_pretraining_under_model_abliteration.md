@@ -13,8 +13,12 @@ tags:
   - "拒绝行为"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Granular Study of Safety Pretraining under Model Abliteration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/](https://papernotes.org/NeurIPS2025/model_compression/a_granular_study_of_safety_pretraining_under_model_abliteration/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02768](https://arxiv.org/abs/2510.02768)  
 **代码**: [GitHub](https://github.com/shashankskagnihotri/safety_pretraining)  

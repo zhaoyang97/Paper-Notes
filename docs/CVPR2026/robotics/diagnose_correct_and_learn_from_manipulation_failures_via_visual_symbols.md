@@ -13,8 +13,12 @@ tags:
   - "真实世界数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnose, Correct, and Learn from Manipulation Failures via Visual Symbols
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/](https://papernotes.org/CVPR2026/robotics/diagnose_correct_and_learn_from_manipulation_failures_via_visual_symbols/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02787](https://arxiv.org/abs/2512.02787)  
 **代码**: [项目页面](https://vifailback.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "Transferable Attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAMP: Learning Universal Adversarial Perturbations for Multi-Image Tasks via Pre-trained Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/](https://papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.21220](https://arxiv.org/abs/2601.21220)  
 **代码**: 无  

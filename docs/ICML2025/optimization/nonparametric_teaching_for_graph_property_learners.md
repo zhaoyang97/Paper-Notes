@@ -13,8 +13,12 @@ tags:
   - "贪心样本选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Teaching for Graph Property Learners
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/](https://papernotes.org/ICML2025/optimization/nonparametric_teaching_for_graph_property_learners/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.14170](https://arxiv.org/abs/2505.14170)  
 **代码**: [项目主页](https://chen2hang.github.io/_publications/nonparametric_teaching_for_graph_proerty_learners/grant.html)  

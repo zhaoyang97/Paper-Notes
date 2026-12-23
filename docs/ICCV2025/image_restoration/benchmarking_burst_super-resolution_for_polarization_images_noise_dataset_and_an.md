@@ -13,8 +13,12 @@ tags:
   - "噪声传播分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Burst Super-Resolution for Polarization Images: Noise Dataset and Analysis
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/](https://papernotes.org/ICCV2025/image_restoration/benchmarking_burst_super-resolution_for_polarization_images_noise_dataset_and_an/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18705](https://arxiv.org/abs/2503.18705)  
 **代码**: 无  

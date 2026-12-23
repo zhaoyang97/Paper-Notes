@@ -13,8 +13,12 @@ tags:
   - "语言特定资源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Low-Resource NLP Needs More Than Cross-Lingual Transfer: Lessons Learned from Luxembourgish
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/](https://papernotes.org/ACL2026/multilingual_mt/why_low-resource_nlp_needs_more_than_cross-lingual_transfer_lessons_learned_from/)  
 **会议**: ACL2026  
 **arXiv**: [2605.10714](https://arxiv.org/abs/2605.10714)  
 **代码**: 无公开代码（观点与案例综合论文）  

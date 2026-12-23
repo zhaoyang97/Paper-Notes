@@ -13,8 +13,12 @@ tags:
   - "DAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VeriTrail: Closed-Domain Hallucination Detection with Traceability
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/](https://papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.21786](https://arxiv.org/abs/2505.21786)  
 **代码**: [数据集](https://aka.ms/veritrail-datasets)  

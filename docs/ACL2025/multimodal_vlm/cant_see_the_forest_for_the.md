@@ -14,8 +14,12 @@ tags:
   - "helpfulness-harmlessness trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSafeAware: Can't See the Forest for the Trees: Benchmarking Multimodal Safety Awareness for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/](https://papernotes.org/ACL2025/multimodal_vlm/cant_see_the_forest_for_the/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11184](https://arxiv.org/abs/2502.11184)  
 **代码**: [https://github.com/Jarviswang94/MMSafetyAwareness](https://github.com/Jarviswang94/MMSafetyAwareness)  

@@ -7,7 +7,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Level Reasoning Segmentation via Multi-turn Conversations
+
+**网页版**: [https://papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/](https://papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

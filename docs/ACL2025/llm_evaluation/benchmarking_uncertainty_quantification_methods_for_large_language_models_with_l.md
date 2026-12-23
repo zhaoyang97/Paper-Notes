@@ -13,8 +13,12 @@ tags:
   - "文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/benchmarking_uncertainty_quantification_methods_for_large_language_models_with_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/benchmarking_uncertainty_quantification_methods_for_large_language_models_with_l/](https://papernotes.org/ACL2025/llm_evaluation/benchmarking_uncertainty_quantification_methods_for_large_language_models_with_l/)  
 **会议**: ACL 2025 (TACL 2025)  
 **arXiv**: [2406.15627](https://arxiv.org/abs/2406.15627)  
 **代码**: [https://github.com/IINemo/lm-polygraph](https://github.com/IINemo/lm-polygraph)  

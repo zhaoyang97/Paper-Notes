@@ -12,8 +12,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards RAW Object Detection in Diverse Conditions
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/](https://papernotes.org/CVPR2025/object_detection/towards_raw_object_detection_in_diverse_conditions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15678](https://arxiv.org/abs/2411.15678)  
 **代码**: [GitHub](https://github.com/lzyhha/AODRaw)  

@@ -14,8 +14,12 @@ tags:
   - "图直径"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Characterizing the Discrete Geometry of ReLU Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/](https://papernotes.org/ICLR2026/learning_theory/characterizing_the_discrete_geometry_of_relu_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TgLW2DiRDG](https://openreview.net/forum?id=TgLW2DiRDG)  
 **代码**: https://github.com/bl-ake/ICLR-2026  

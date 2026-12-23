@@ -13,8 +13,12 @@ tags:
   - "low latency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hybrid Autoregressive-Diffusion Model for Real-Time Sign Language Production
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/](https://papernotes.org/ACL2026/multimodal_vlm/hybrid_autoregressive-diffusion_model_for_real-time_sign_language_production/)  
 **会议**: ACL2026  
 **arXiv**: [2507.09105](https://arxiv.org/abs/2507.09105)  
 **代码**: 未在缓存中找到  

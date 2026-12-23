@@ -13,8 +13,12 @@ tags:
   - "视觉语言基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation: Do LVLM Judges Generalize Across Languages?
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/](https://papernotes.org/ACL2026/multimodal_vlm/lost_in_translation_do_lvlm_judges_generalize_across_languages/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19405](https://arxiv.org/abs/2604.19405)  
 **代码**: [https://github.com/tahmedge/mm-judgebench](https://github.com/tahmedge/mm-judgebench)  

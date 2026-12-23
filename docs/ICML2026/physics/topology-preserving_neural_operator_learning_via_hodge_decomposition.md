@@ -13,8 +13,12 @@ tags:
   - "谱方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Preserving Neural Operator Learning via Hodge Decomposition
 
+**网页版**: [https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/](https://papernotes.org/ICML2026/physics/topology-preserving_neural_operator_learning_via_hodge_decomposition/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13834](https://arxiv.org/abs/2605.13834)  
 **代码**: https://github.com/ContinuumCoder/Hodge-Spectral-Duality (有)  

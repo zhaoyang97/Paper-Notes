@@ -12,8 +12,12 @@ tags:
   - "KKT条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimized Learned Count-Min Sketch
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/](https://papernotes.org/NeurIPS2025/others/optimized_learned_count-min_sketch/)  
 **会议**: NeurIPS 2025 (Workshop: ML for Systems)  
 **arXiv**: [2512.12252](https://arxiv.org/abs/2512.12252)  
 **代码**: 无  

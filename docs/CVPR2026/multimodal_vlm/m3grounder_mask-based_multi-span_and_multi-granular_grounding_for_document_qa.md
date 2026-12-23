@@ -13,8 +13,12 @@ tags:
   - "数据引擎"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3Grounder: Mask-Based Multi-Span and Multi-Granular Grounding for Document QA
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/](https://papernotes.org/CVPR2026/multimodal_vlm/m3grounder_mask-based_multi-span_and_multi-granular_grounding_for_document_qa/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Venna_M3Grounder_Mask-Based_Multi-Span_and_Multi-Granular_Grounding_for_Document_QA_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源代码 / 数据 / 模型）  

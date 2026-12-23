@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Large Reasoning Models Interruptible?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/](https://papernotes.org/ICML2026/llm_reasoning/are_large_reasoning_models_interruptible/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.11713](https://arxiv.org/abs/2510.11713)  
 **代码**: 作者公开代码与数据，见论文项目页  

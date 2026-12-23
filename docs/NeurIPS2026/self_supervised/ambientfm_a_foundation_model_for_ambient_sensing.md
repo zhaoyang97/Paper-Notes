@@ -12,8 +12,12 @@ tags:
   - "泛化感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AmbientFM: A Foundation Model for Ambient Sensing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/](https://papernotes.org/NeurIPS2026/self_supervised/ambientfm_a_foundation_model_for_ambient_sensing/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.11200](https://arxiv.org/abs/2602.11200)  
 **OpenReview**: [https://openreview.net/forum?id=RxX10wg674](https://openreview.net/forum?id=RxX10wg674)  

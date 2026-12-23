@@ -13,8 +13,12 @@ tags:
   - "minimax 最优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models Are Statistically Optimal for Learning Low-Dimensional Multi-Modal Distributions
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/](https://papernotes.org/ICML2026/image_generation/diffusion_models_are_statistically_optimal_for_learning_low-dimensional_multi-mo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30153](https://arxiv.org/abs/2605.30153)  
 **代码**: 无（理论论文，仅含合成数据数值验证）  

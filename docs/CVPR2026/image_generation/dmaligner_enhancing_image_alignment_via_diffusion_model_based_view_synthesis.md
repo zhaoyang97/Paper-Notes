@@ -13,8 +13,12 @@ tags:
   - "occlusion handling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DMAligner: Enhancing Image Alignment via Diffusion Model Based View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/](https://papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23022](https://arxiv.org/abs/2602.23022)  
 **代码**: [boomluo02/DMAligner](https://github.com/boomluo02/DMAligner)  

@@ -7,8 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcomScriptBench: A Multi-task Benchmark for E-commerce Script Planning via Step-wise Intention-Driven Product Association
 
+- **网页版**: [https://papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/](https://papernotes.org/ACL2025/llm_evaluation/ecomscriptbench/)
 - **会议**: ACL 2025
 - **arXiv**: [2505.15196](https://arxiv.org/abs/2505.15196)
 - **代码**: 未提供

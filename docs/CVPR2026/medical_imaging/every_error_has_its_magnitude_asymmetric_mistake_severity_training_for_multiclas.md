@@ -14,8 +14,12 @@ tags:
   - "病理诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/every_error_has_its_magnitude_asymmetric_mistake_severity_training_for_multiclas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every Error has Its Magnitude: Asymmetric Mistake Severity Training for Multiclass Multiple Instance Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/every_error_has_its_magnitude_asymmetric_mistake_severity_training_for_multiclas/](https://papernotes.org/CVPR2026/medical_imaging/every_error_has_its_magnitude_asymmetric_mistake_severity_training_for_multiclas/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.13682](https://arxiv.org/abs/2603.13682)  
 **代码**: 待确认  

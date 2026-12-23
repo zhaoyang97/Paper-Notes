@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Positional Bias in Multimodal Embedding Models: Do They Favor the Beginning, the Middle, or the End?
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/](https://papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11216](https://arxiv.org/abs/2511.11216)  
 **代码**: [https://github.com/tiiuae/PosBias/](https://github.com/tiiuae/PosBias/)  

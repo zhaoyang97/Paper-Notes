@@ -13,8 +13,12 @@ tags:
   - "由粗到精"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image-Guided Geometric Stylization of 3D Meshes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/](https://papernotes.org/CVPR2026/3d_generation/image-guided_geometric_stylization_of_3d_meshes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Image-Guided_Geometric_Stylization_of_3D_Meshes_CVPR_2026_paper.html)  
 **代码**: [项目页 GeoStyle](https://changwoonchoi.github.io/GeoStyle)  

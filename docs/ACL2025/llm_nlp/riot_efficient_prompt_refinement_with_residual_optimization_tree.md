@@ -13,8 +13,12 @@ tags:
   - "semantic drift"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiOT: Efficient Prompt Refinement with Residual Optimization Tree
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/](https://papernotes.org/ACL2025/llm_nlp/riot_efficient_prompt_refinement_with_residual_optimization_tree/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.16389](https://arxiv.org/abs/2506.16389)  
 **代码**: [github.com/Qing1Zhong/RiOT](https://github.com/Qing1Zhong/RiOT)  

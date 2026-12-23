@@ -13,8 +13,12 @@ tags:
   - "正交投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POUR: A Provably Optimal Method for Unlearning Representations via Neural Collapse
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/](https://papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19339](https://arxiv.org/abs/2511.19339)  
 **代码**: https://github.com/ale256/representation_unlearning (有)  

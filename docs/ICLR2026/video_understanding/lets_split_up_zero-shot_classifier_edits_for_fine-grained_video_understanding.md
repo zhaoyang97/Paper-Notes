@@ -13,8 +13,12 @@ tags:
   - "组合结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/](https://papernotes.org/ICLR2026/video_understanding/lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16545](https://arxiv.org/abs/2602.16545)  
 **代码**: [有](https://kaitingliu.github.io/Category-Splitting/)  

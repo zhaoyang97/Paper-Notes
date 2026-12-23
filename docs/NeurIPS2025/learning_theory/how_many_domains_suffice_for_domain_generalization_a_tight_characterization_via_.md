@@ -13,8 +13,12 @@ tags:
   - "Min-Max ERM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/](https://papernotes.org/NeurIPS2025/learning_theory/how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16704](https://arxiv.org/abs/2506.16704)  
 **代码**: 无  

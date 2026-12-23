@@ -13,8 +13,12 @@ tags:
   - "移动端部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Tiny and High-quality Facial Makeup with Data Amplify Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/](https://papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.15033](https://arxiv.org/abs/2403.15033)  
 **代码**: [有](https://github.com/TinyBeauty)  

@@ -13,8 +13,12 @@ tags:
   - "structure from motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certifiably Optimal Anisotropic Rotation Averaging
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/](https://papernotes.org/ICCV2025/robotics/certifiably_optimal_anisotropic_rotation_averaging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07353](https://arxiv.org/abs/2503.07353)  
 **代码**: 无  

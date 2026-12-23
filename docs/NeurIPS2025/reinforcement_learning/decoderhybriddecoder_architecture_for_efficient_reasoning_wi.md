@@ -13,8 +13,12 @@ tags:
   - "KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoder-Hybrid-Decoder Architecture for Efficient Reasoning with Long Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/](https://papernotes.org/NeurIPS2025/reinforcement_learning/decoderhybriddecoder_architecture_for_efficient_reasoning_wi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06607](https://arxiv.org/abs/2507.06607)  
 **代码**: [github.com/microsoft/ArchScale](https://github.com/microsoft/ArchScale)  

@@ -13,8 +13,12 @@ tags:
   - "双汇聚直线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/](https://papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22310](https://arxiv.org/abs/2604.22310)  
 **代码**: 无  

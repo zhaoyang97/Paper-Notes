@@ -13,8 +13,12 @@ tags:
   - "医疗基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cancer-Myth: Evaluating Large Language Models on Patient Questions with False Presuppositions
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/](https://papernotes.org/ICLR2026/medical_nlp/cancer-myth_evaluating_large_language_models_on_patient_questions_with_false_pre/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fOXLhZIaUj](https://openreview.net/forum?id=fOXLhZIaUj)  
 **代码**: https://github.com/Bill1235813/cancer-myth  

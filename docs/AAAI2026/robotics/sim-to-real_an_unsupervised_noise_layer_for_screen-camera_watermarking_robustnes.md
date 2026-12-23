@@ -14,8 +14,12 @@ tags:
   - "鲁棒水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sim-to-Real: An Unsupervised Noise Layer for Screen-Camera Watermarking Robustness
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/](https://papernotes.org/AAAI2026/robotics/sim-to-real_an_unsupervised_noise_layer_for_screen-camera_watermarking_robustnes/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.18906](https://arxiv.org/abs/2504.18906)  
 **代码**: [GitHub](https://github.com/ttz0523/S2R-main)  

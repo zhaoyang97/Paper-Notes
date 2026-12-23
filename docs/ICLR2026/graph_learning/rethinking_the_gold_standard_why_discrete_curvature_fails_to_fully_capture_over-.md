@@ -13,8 +13,12 @@ tags:
   - "MinHash"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Gold Standard: Why Discrete Curvature Fails to Fully Capture Over-squashing in GNNs?
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/](https://papernotes.org/ICLR2026/graph_learning/rethinking_the_gold_standard_why_discrete_curvature_fails_to_fully_capture_over-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QYtmqCoilk](https://openreview.net/forum?id=QYtmqCoilk)  
 **代码**: 论文附录提供匿名链接（待确认）  

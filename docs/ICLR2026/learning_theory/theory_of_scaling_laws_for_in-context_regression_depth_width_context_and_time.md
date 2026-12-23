@@ -14,8 +14,12 @@ tags:
   - "可解模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Scaling Laws for In-Context Regression: Depth, Width, Context and Time
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/](https://papernotes.org/ICLR2026/learning_theory/theory_of_scaling_laws_for_in-context_regression_depth_width_context_and_time/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qA42mWsnbl](https://openreview.net/forum?id=qA42mWsnbl)  
 **代码**: 待确认  

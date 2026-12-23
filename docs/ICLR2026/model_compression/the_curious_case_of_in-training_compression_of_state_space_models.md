@@ -13,8 +13,12 @@ tags:
   - "模型降阶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Curious Case of In-Training Compression of State Space Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/](https://papernotes.org/ICLR2026/model_compression/the_curious_case_of_in-training_compression_of_state_space_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LtzmeSMBTW](https://openreview.net/forum?id=LtzmeSMBTW)  
 **代码**: https://github.com/camail-official/compressm  

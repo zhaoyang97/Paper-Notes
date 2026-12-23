@@ -13,8 +13,12 @@ tags:
   - "视频基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTV-Bench: Benchmarking MLLM Continuous Perception, Understanding and Reasoning through Real-Time Video
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/](https://papernotes.org/NeurIPS2025/vlm_reasoning/rtv_bench_benchmarking_mllm_continuous_perception_through_realtime_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.02064](https://arxiv.org/abs/2505.02064)  
 **代码**: [https://ljungang.github.io/RTV-Bench](https://ljungang.github.io/RTV-Bench)  

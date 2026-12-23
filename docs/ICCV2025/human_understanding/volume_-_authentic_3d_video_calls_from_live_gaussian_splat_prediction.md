@@ -14,8 +14,12 @@ tags:
   - "视频会议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoluMe: Authentic 3D Video Calls from Live Gaussian Splat Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/](https://papernotes.org/ICCV2025/human_understanding/volume_-_authentic_3d_video_calls_from_live_gaussian_splat_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.21311](https://arxiv.org/abs/2507.21311)  
 **领域**: 人体理解  

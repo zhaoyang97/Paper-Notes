@@ -13,8 +13,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaithLens: Detecting and Explaining Faithfulness Hallucination
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/](https://papernotes.org/ACL2026/hallucination/faithlens_detecting_and_explaining_faithfulness_hallucination/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.20182](https://arxiv.org/abs/2512.20182)  
 **代码**: [https://github.com/S1s-Z/FaithLens](https://github.com/S1s-Z/FaithLens)  

@@ -13,8 +13,12 @@ tags:
   - "脑活动预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaVCa: LLM-assisted Visual Cortex Captioning
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/](https://papernotes.org/ICLR2026/medical_imaging/lavca_llm-assisted_visual_cortex_captioning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.13606](https://arxiv.org/abs/2502.13606)  
 **代码**: [https://github.com/suyamat/LaVCa](https://github.com/suyamat/LaVCa)  

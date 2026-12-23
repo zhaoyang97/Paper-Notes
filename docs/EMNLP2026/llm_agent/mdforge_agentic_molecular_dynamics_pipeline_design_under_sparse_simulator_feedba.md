@@ -14,8 +14,12 @@ tags:
   - "自由能计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDForge: Agentic Molecular Dynamics Pipeline Design under Sparse Simulator Feedback
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/](https://papernotes.org/EMNLP2026/llm_agent/mdforge_agentic_molecular_dynamics_pipeline_design_under_sparse_simulator_feedba/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.672/)  
 **代码**: [https://github.com/Zehong-Wang/MDForge](https://github.com/Zehong-Wang/MDForge)  

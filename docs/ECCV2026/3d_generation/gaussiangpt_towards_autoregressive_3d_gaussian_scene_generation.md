@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianGPT: Towards Autoregressive 3D Gaussian Scene Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/](https://papernotes.org/ECCV2026/3d_generation/gaussiangpt_towards_autoregressive_3d_gaussian_scene_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.26661](https://arxiv.org/abs/2603.26661)  
 **代码**: 无  

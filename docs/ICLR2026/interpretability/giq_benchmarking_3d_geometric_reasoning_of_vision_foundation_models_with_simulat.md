@@ -13,8 +13,12 @@ tags:
   - "VLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIQ: Benchmarking 3D Geometric Reasoning of Vision Foundation Models with Simulated and Real Polyhedra
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/](https://papernotes.org/ICLR2026/interpretability/giq_benchmarking_3d_geometric_reasoning_of_vision_foundation_models_with_simulat/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.08194](https://arxiv.org/abs/2506.08194)  
 **代码**: [有](https://toomanymatts.github.io/giq-benchmark/)  

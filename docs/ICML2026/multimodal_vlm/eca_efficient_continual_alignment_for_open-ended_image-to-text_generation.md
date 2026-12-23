@@ -13,8 +13,12 @@ tags:
   - "Fisher信息矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECA: Efficient Continual Alignment for Open-Ended Image-to-Text Generation
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/](https://papernotes.org/ICML2026/multimodal_vlm/eca_efficient_continual_alignment_for_open-ended_image-to-text_generation/)  
 **会议**: ICML2026  
 **arXiv**: [2606.12633](https://arxiv.org/abs/2606.12633)  
 **代码**: https://github.com/Snowball0823/ECA  

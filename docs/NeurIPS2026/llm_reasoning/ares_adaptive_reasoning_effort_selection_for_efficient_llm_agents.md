@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/](https://papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.07915](https://arxiv.org/abs/2603.07915)  
 **OpenReview**: [https://openreview.net/forum?id=VbY7iyZuyN](https://openreview.net/forum?id=VbY7iyZuyN)  

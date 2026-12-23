@@ -13,8 +13,12 @@ tags:
   - "Barlow Twins"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2-Dreamer: Redundancy-Reduced World Models without Decoders or Augmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/](https://papernotes.org/ICLR2026/reinforcement_learning/r2-dreamer_redundancy-reduced_world_models_without_decoders_or_augmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Je2QqXrcQq](https://openreview.net/forum?id=Je2QqXrcQq)  
 **代码**: https://github.com/NM512/r2dreamer  

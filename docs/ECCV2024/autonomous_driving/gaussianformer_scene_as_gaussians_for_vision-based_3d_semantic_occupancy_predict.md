@@ -13,8 +13,12 @@ tags:
   - "语义占用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianFormer: Scene as Gaussians for Vision-Based 3D Semantic Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/](https://papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.17429](https://arxiv.org/abs/2405.17429)  
 **代码**: [GitHub](https://github.com/huang-yh/GaussianFormer)  

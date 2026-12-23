@@ -13,8 +13,12 @@ tags:
   - "CLIP 适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidPrism: Heterogeneous Mixture of Experts for Image-to-Video Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/](https://papernotes.org/CVPR2026/video_understanding/vidprism_heterogeneous_mixture_of_experts_for_image-to-video_transfer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_VidPrism_Heterogeneous_Mixture_of_Experts_for_Image-to-Video_Transfer_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lrrrr549/VidPrism.git  

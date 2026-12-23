@@ -13,8 +13,12 @@ tags:
   - "特征适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Agent Optimization framework for Cross-Domain Few-Shot Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/](https://papernotes.org/CVPR2025/segmentation/dual-agent_optimization_framework_for_cross-domain_few-shot_segmentation/)  
 **会议**: CVPR 2025  
 **代码**: 待确认  
 **领域**: 图像分割  

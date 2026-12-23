@@ -12,8 +12,12 @@ tags:
   - "烹饪食谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/implicit_arguments_video_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Implicit Arguments in Procedural Video Instructions
 
+**网页版**: [https://papernotes.org/ACL2025/others/implicit_arguments_video_instructions/](https://papernotes.org/ACL2025/others/implicit_arguments_video_instructions/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21068](https://arxiv.org/abs/2505.21068)  
 **代码**: [GitHub](https://github.com/anilbatra2185/implicit-vid-srl)  

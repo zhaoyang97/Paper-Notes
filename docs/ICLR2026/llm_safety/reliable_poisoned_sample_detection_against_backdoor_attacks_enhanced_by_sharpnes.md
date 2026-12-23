@@ -13,8 +13,12 @@ tags:
   - "特征可分性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Poisoned Sample Detection against Backdoor Attacks Enhanced by Sharpness-Aware Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/](https://papernotes.org/ICLR2026/llm_safety/reliable_poisoned_sample_detection_against_backdoor_attacks_enhanced_by_sharpnes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q5ePtZc9N7](https://openreview.net/forum?id=q5ePtZc9N7)  
 **代码**: 待确认  

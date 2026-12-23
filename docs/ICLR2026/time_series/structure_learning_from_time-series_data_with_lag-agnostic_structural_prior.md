@@ -13,8 +13,12 @@ tags:
   - "DYNOTEARS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure Learning from Time-Series Data with Lag-Agnostic Structural Prior
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/](https://papernotes.org/ICLR2026/time_series/structure_learning_from_time-series_data_with_lag-agnostic_structural_prior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kdJsB0J4Ic](https://openreview.net/forum?id=kdJsB0J4Ic)  
 **代码**: 无  

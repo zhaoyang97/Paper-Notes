@@ -13,8 +13,12 @@ tags:
   - "体育分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2501.02771](https://arxiv.org/abs/2501.02771)  
 **代码**: [https://eth-ait.github.io/WorldPoseDataset/](https://eth-ait.github.io/WorldPoseDataset/) (数据集页面)  

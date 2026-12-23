@@ -13,8 +13,12 @@ tags:
   - "fMRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Soft-Matching Distance for Neural Representational Comparison with Partial Unit Correspondence
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/](https://papernotes.org/ICLR2026/interpretability/partial_soft-matching_distance_for_neural_representational_comparison_with_parti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=peMOI4RjmJ](https://openreview.net/forum?id=peMOI4RjmJ)  
 **代码**: https://github.com/NeuroML-Lab/partial-metric/  

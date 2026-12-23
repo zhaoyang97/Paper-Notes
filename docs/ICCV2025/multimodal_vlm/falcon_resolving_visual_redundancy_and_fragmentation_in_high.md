@@ -13,8 +13,12 @@ tags:
   - "高分辨率MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Resolving Visual Redundancy and Fragmentation in High-resolution Multimodal Large Language Models via Visual Registers
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/](https://papernotes.org/ICCV2025/multimodal_vlm/falcon_resolving_visual_redundancy_and_fragmentation_in_high/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.16297](https://arxiv.org/abs/2501.16297)  
 **代码**: [有](https://github.com/JiuTian-VL/JiuTian-FALCON)  

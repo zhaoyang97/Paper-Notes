@@ -13,8 +13,12 @@ tags:
   - "表征崩塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/](https://papernotes.org/ICML2026/robotics/r2r2_robust_representation_for_intensive_experience_reuse_via_redundancy_reducti/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14026](https://arxiv.org/abs/2605.14026)  
 **代码**: 有（github.com/songsang7/R2R2）  

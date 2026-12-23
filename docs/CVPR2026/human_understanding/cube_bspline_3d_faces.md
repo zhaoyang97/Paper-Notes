@@ -13,8 +13,12 @@ tags:
   - "几何编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUBE: Representing 3D Faces with Learnable B-Spline Volumes
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/](https://papernotes.org/CVPR2026/human_understanding/cube_bspline_3d_faces/)  
 **会议**: CVPR 2026 Highlight  
 **arXiv**: [2604.12894](https://arxiv.org/abs/2604.12894)  
 **代码**: 无  

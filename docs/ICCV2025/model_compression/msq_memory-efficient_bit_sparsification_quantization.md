@@ -12,8 +12,12 @@ tags:
   - "Hessian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSQ: Memory-Efficient Bit Sparsification Quantization
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/](https://papernotes.org/ICCV2025/model_compression/msq_memory-efficient_bit_sparsification_quantization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22349](https://arxiv.org/abs/2507.22349)  
 **机构**: Sungkyunkwan University, University of Arizona

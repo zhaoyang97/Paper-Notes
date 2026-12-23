@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniAudio: Generating Spatial Audio from 360-Degree Video
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/](https://papernotes.org/ICML2025/audio_speech/omniaudio_generating_spatial_audio_from_360-degree_video/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.14906](https://arxiv.org/abs/2504.14906)  
 **代码**: [github.com/liuhuadai/OmniAudio](https://github.com/liuhuadai/OmniAudio)  

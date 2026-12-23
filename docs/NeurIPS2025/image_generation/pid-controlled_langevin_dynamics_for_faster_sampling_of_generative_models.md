@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PID-controlled Langevin Dynamics for Faster Sampling of Generative Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/pid-controlled_langevin_dynamics_for_faster_sampling_of_generative_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12603](https://arxiv.org/abs/2511.12603)  
 **代码**: [GitHub](https://github.com/tsinghua-fib-lab/PIDLD)  

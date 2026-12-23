@@ -13,8 +13,12 @@ tags:
   - "静态-动态偏好融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPOT-Trip: Dual-Preference Driven Out-of-Town Trip Recommendation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/](https://papernotes.org/NeurIPS2025/graph_learning/spot-trip_dual-preference_driven_out-of-town_trip_recommendation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01705](https://arxiv.org/abs/2506.01705)  
 **代码**: 暂无  

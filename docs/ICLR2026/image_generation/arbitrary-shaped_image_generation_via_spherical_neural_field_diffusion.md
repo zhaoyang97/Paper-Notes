@@ -13,8 +13,12 @@ tags:
   - "全景/鱼眼生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Shaped Image Generation via Spherical Neural Field Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/](https://papernotes.org/ICLR2026/image_generation/arbitrary-shaped_image_generation_via_spherical_neural_field_diffusion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=UNeL5NdLzc](https://openreview.net/forum?id=UNeL5NdLzc)  
 **代码**: https://github.com/xjyjjy/ASIG  

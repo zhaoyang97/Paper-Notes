@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEAM: Temporal-Spatial Consistency Guided Expert Activation for MoE Diffusion Language Model Acceleration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/](https://papernotes.org/ICML2026/llm_efficiency/team_temporal-spatial_consistency_guided_expert_activation_for_moe_diffusion_lan/)  
 **会议**: ICML2026  
 **arXiv**: [2602.08404](https://arxiv.org/abs/2602.08404)  
 **代码**: https://github.com/PKU-SEC-Lab/TEAM-MoE-dLLM  

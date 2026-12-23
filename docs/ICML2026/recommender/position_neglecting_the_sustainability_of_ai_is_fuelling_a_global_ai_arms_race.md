@@ -13,8 +13,12 @@ tags:
   - "CARAML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/](https://papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.20016](https://arxiv.org/abs/2502.20016)  
 **代码**: 无  

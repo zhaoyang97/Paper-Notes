@@ -12,8 +12,12 @@ tags:
   - "semantic interaction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffRefiner: Coarse to Fine Trajectory Planning via Diffusion Refinement with Semantic Interaction for End to End Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/](https://papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.17150](https://arxiv.org/abs/2511.17150)  
 **代码**: [nullmax-vision/DiffRefiner](https://github.com/nullmax-vision/DiffRefiner)  

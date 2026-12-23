@@ -13,8 +13,12 @@ tags:
   - "无遗憾学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergence of Regret Matching in Potential Games and Constrained Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/](https://papernotes.org/ICLR2026/optimization/convergence_of_regret_matching_in_potential_games_and_constrained_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EOV1q1U23N](https://openreview.net/forum?id=EOV1q1U23N)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "iterative refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future-Aware End-to-End Driving: Bidirectional Modeling of Trajectory Planning and Scene Evolution
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/](https://papernotes.org/NeurIPS2025/autonomous_driving/future-aware_end-to-end_driving_bidirectional_modeling_of_trajectory_planning_an/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.11092](https://arxiv.org/abs/2510.11092)  
 **代码**: [LogosRoboticsGroup/SeerDrive](https://github.com/LogosRoboticsGroup/SeerDrive)  

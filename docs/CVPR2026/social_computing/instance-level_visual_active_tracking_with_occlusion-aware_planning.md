@@ -13,8 +13,12 @@ tags:
   - "原型匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instance-level Visual Active Tracking with Occlusion-Aware Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/](https://papernotes.org/CVPR2026/social_computing/instance-level_visual_active_tracking_with_occlusion-aware_planning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.21453](https://arxiv.org/abs/2604.21453)  
 **代码**: https://github.com/SHWplus/OA-VAT (有)  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/](https://papernotes.org/ICLR2026/code_intelligence/sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jSQPqdoidy](https://openreview.net/forum?id=jSQPqdoidy)  
 **论文**: [OpenReview](https://openreview.net/forum?id=jSQPqdoidy)  

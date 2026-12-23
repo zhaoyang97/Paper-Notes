@@ -13,8 +13,12 @@ tags:
   - "convergence analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unifying View of Linear Function Approximation in Off-Policy RL Through Matrix Splitting and Preconditioning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_unifying_view_of_linear_function_approximation_in_offpolic/)  
 **会议**: NeurIPS 2025 (Spotlight, top 3%)  
 **arXiv**: [2501.01774](https://arxiv.org/abs/2501.01774)  
 **代码**: 无  

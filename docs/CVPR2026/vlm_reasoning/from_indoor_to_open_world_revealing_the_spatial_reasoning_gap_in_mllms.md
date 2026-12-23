@@ -13,8 +13,12 @@ tags:
   - "语言先验诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Indoor to Open World: Revealing the Spatial Reasoning Gap in MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/](https://papernotes.org/CVPR2026/vlm_reasoning/from_indoor_to_open_world_revealing_the_spatial_reasoning_gap_in_mllms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_From_Indoor_to_Open_World_Revealing_the_Spatial_Reasoning_Gap_CVPR_2026_paper.html)  
 **代码**: https://mingrui-wu.github.io/osi-bench/ （项目页，benchmark 待开源）  

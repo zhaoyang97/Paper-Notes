@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Say Cheese! Detail-Preserving Portrait Collection Generation via Natural Language Edits
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/](https://papernotes.org/CVPR2026/image_generation/say_cheese_detail-preserving_portrait_collection_generation_via_natural_language/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Say_Cheese_Detail-Preserving_Portrait_Collection_Generation_via_Natural_Language_Edits_CVPR_2026_paper.html)  
 **代码**: 无  

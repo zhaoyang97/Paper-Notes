@@ -13,8 +13,12 @@ tags:
   - "几何深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDBench: Large-Scale Electron Density Data for Molecular Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/](https://papernotes.org/NeurIPS2025/computational_biology/edbench_large-scale_electron_density_data_for_molecular_modeling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09262](https://arxiv.org/abs/2505.09262)  
 **代码**: 有（见论文主页）  

@@ -13,8 +13,12 @@ tags:
   - "communication efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSL-SAGE: Accelerating Federated Split Learning via Smashed Activation Gradient Estimation
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/](https://papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23182](https://arxiv.org/abs/2505.23182)  
 **代码**: 无  

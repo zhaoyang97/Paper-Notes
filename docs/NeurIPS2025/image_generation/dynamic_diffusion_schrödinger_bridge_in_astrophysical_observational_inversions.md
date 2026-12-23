@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Diffusion Schrödinger Bridge in Astrophysical Observational Inversions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/](https://papernotes.org/NeurIPS2025/image_generation/dynamic_diffusion_schrödinger_bridge_in_astrophysical_observational_inversions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08065](https://arxiv.org/abs/2506.08065)  
 **代码**: [有](https://github.com/L-YeZhu/AstroDSB)  

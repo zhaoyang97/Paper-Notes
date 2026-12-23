@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/](https://papernotes.org/CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.11543](https://arxiv.org/abs/2506.11543)  
 **代码**: [https://github.com/ShiheWang/FIMA-Q](https://github.com/ShiheWang/FIMA-Q)  

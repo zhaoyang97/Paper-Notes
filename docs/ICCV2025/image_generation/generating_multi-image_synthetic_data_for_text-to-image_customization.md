@@ -13,8 +13,12 @@ tags:
   - "3D一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Multi-Image Synthetic Data for Text-to-Image Customization
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/](https://papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.01720](https://arxiv.org/abs/2502.01720)  
 **代码**: [项目页面](https://nupurkmr9.github.io/SynCD/)  

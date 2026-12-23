@@ -13,8 +13,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behaviour Policy Optimization: Provably Lower Variance Return Estimates for Off-Policy Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/](https://papernotes.org/AAAI2026/reinforcement_learning/behaviour_policy_optimization_provably_lower_variance_return_estimates_for_off-p/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.10843](https://arxiv.org/abs/2511.10843)  
 **代码**: [sacktock/BPO](https://github.com/sacktock/BPO)  

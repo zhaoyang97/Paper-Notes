@@ -13,8 +13,12 @@ tags:
   - "flow matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Offline Model-Based RL with Action Chunks
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/](https://papernotes.org/ICLR2026/reinforcement_learning/scalable_offline_model-based_rl_with_action_chunks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WXGb9unEHo](https://openreview.net/forum?id=WXGb9unEHo)  
 **论文**: [项目页](https://kwanyoungpark.github.io/MAC/)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruct, Inpaint, Test-Time Finetune: Dynamic Novel-View Synthesis from Monocular Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/](https://papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.12646](https://arxiv.org/abs/2507.12646)  
 **代码**: [https://cog-nvs.github.io/](https://cog-nvs.github.io/)  

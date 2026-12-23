@@ -13,8 +13,12 @@ tags:
   - "多语言语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scripts Through Time: A Survey of the Evolving Role of Transliteration in NLP
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/](https://papernotes.org/ACL2026/multilingual_mt/scripts_through_time_a_survey_of_the_evolving_role_of_transliteration_in_nlp/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18722](https://arxiv.org/abs/2604.18722)  
 **代码**: 无  

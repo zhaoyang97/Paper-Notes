@@ -13,8 +13,12 @@ tags:
   - "模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOS: Mitigating Optical-SAR Modality Gap for Cross-Modal Ship Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/](https://papernotes.org/CVPR2026/image_generation/mos_mitigating_optical-sar_modality_gap_for_cross-modal_ship_re-identification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03404](https://arxiv.org/abs/2512.03404)  
 **代码**: 即将发布  

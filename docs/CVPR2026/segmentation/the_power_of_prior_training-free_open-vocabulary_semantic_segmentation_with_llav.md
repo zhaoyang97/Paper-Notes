@@ -13,8 +13,12 @@ tags:
   - "SAM 提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Prior: Training-Free Open-Vocabulary Semantic Segmentation with LLaVA
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/](https://papernotes.org/CVPR2026/segmentation/the_power_of_prior_training-free_open-vocabulary_semantic_segmentation_with_llav/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_The_Power_of_Prior_Training-Free_Open-Vocabulary_Semantic_Segmentation_with_LLaVA_CVPR_2026_paper.html)  
 **代码**: https://github.com/zbf1991/FSeg-LLaVA  

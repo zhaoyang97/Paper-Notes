@@ -13,8 +13,12 @@ tags:
   - "个性化蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Find Your Optimal Teacher: Personalized Data Synthesis via Router-Guided Multi-Teacher Distillation
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/](https://papernotes.org/ACL2026/model_compression/find_your_optimal_teacher_personalized_data_synthesis_via_router-guided_multi-te/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.10925](https://arxiv.org/abs/2510.10925)  
 **代码**: 无（但开源 PerSyn-Math 数据集）  

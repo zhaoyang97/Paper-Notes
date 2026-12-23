@@ -14,8 +14,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Molecular Conformer Generation with SO(3)-Averaged Flow Matching and Reflow
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/](https://papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/)  
 **会议**: ICML2025  
 **arXiv**: [2507.09785](https://arxiv.org/abs/2507.09785)  
 **代码**: 未开源  

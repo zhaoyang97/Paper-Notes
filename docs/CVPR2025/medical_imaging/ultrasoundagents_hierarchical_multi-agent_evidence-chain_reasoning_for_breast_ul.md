@@ -14,8 +14,12 @@ tags:
   - "evidence-chain"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltrasoundAgents: Hierarchical Multi-Agent Evidence-Chain Reasoning for Breast Ultrasound Diagnosis
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/](https://papernotes.org/CVPR2025/medical_imaging/ultrasoundagents_hierarchical_multi-agent_evidence-chain_reasoning_for_breast_ul/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.10852](https://arxiv.org/abs/2603.10852)  
 **代码**: 无  

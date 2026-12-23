@@ -13,8 +13,12 @@ tags:
   - "临床评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PulseMind: A Multi-Modal Medical Model for Real-World Clinical Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/](https://papernotes.org/AAAI2026/medical_imaging/pulsemind_a_multi-modal_medical_model_for_real-world_clinical_diagnosis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07344](https://arxiv.org/abs/2601.07344)  
 **代码**: [GitHub](https://github.com/AQ-MedAI/PulseMind)  

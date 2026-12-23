@@ -13,8 +13,12 @@ tags:
   - "滑动窗口策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale Efficient Training for Large Datasets
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/](https://papernotes.org/CVPR2025/segmentation/scale_efficient_training_for_large_datasets/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13385](https://arxiv.org/abs/2503.13385)  
 **代码**: [GitHub](https://github.com/mrazhou/SeTa)  

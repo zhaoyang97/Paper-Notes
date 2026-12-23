@@ -13,8 +13,12 @@ tags:
   - "小型语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentStealth: Reinforcing Large Language Model for Anonymizing User-generated Text
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/](https://papernotes.org/NeurIPS2025/llm_safety/agentstealth_reinforcing_large_language_model_for_anonymizing_user-generated_tex/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.22508](https://arxiv.org/abs/2506.22508)  
 **代码**: [GitHub](https://github.com/tsinghua-fib-lab/AgentStealth)  

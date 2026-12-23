@@ -13,8 +13,12 @@ tags:
   - "互补掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-dLLM v2: Efficient Block-Diffusion LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/](https://papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1NZ3DHF9nT](https://openreview.net/forum?id=1NZ3DHF9nT)  
 **代码**: [https://nvlabs.github.io/Fast-dLLM/v2/](https://nvlabs.github.io/Fast-dLLM/v2/)  

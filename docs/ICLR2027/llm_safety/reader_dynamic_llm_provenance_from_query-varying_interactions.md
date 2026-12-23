@@ -13,8 +13,12 @@ tags:
   - "模型归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # READER: Dynamic LLM Provenance from Query-Varying Interactions
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/](https://papernotes.org/ICLR2027/llm_safety/reader_dynamic_llm_provenance_from_query-varying_interactions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.10794](https://arxiv.org/abs/2606.10794)  
 **OpenReview**: [https://openreview.net/forum?id=qMK7FrCij9](https://openreview.net/forum?id=qMK7FrCij9)  

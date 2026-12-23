@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDMD: Projected Distribution Matching Distillation for Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/](https://papernotes.org/ICLR2027/video_generation/pdmd_projected_distribution_matching_distillation_for_video_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35768](https://arxiv.org/abs/2609.35768)  
 **OpenReview**: [https://openreview.net/forum?id=qOH29wi5Iw](https://openreview.net/forum?id=qOH29wi5Iw)  

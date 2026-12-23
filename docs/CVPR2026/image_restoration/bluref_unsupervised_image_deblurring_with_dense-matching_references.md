@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BluRef: Unsupervised Image Deblurring with Dense-Matching References
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/](https://papernotes.org/CVPR2026/image_restoration/bluref_unsupervised_image_deblurring_with_dense-matching_references/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14176](https://arxiv.org/abs/2603.14176)  
 **代码**: [项目主页](https://qualcomm-ai-research.github.io/BluRef/)  

@@ -13,8 +13,12 @@ tags:
   - "自适应学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncLM: Efficient and Adaptive Async Pre-training of Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/](https://papernotes.org/ACL2025/llm_pretraining/asynclm_efficient_and_adaptive_async_pre-training_of_language_models/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM预训练  

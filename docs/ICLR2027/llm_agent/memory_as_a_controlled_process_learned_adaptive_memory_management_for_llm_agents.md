@@ -13,8 +13,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory as a Controlled Process: Learned Adaptive Memory Management for LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/](https://papernotes.org/ICLR2027/llm_agent/memory_as_a_controlled_process_learned_adaptive_memory_management_for_llm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.13591](https://arxiv.org/abs/2607.13591)  
 **OpenReview**: [https://openreview.net/forum?id=ADB8Hdq0Q6](https://openreview.net/forum?id=ADB8Hdq0Q6)  

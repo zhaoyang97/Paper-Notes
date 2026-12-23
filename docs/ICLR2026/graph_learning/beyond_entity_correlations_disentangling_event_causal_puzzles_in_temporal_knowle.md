@@ -13,8 +13,12 @@ tags:
   - "Structural Causal Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Entity Correlations: Disentangling Event Causal Puzzles in Temporal Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/](https://papernotes.org/ICLR2026/graph_learning/beyond_entity_correlations_disentangling_event_causal_puzzles_in_temporal_knowle/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RdoXks7VmJ](https://openreview.net/forum?id=RdoXks7VmJ)  
 **代码**: 待确认  

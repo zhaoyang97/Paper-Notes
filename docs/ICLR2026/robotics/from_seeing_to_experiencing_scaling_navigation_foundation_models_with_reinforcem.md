@@ -13,8 +13,12 @@ tags:
   - "3DGS 仿真 Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Seeing to Experiencing: Scaling Navigation Foundation Models with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/](https://papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0c7nAZjyr5](https://openreview.net/forum?id=0c7nAZjyr5)  
 **代码**: [https://vail-ucla.github.io/S2E](https://vail-ucla.github.io/S2E)（项目主页，代码待开源）  

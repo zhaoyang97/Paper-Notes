@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making Expert Reasoning Learnable with Self-Distillation
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/](https://papernotes.org/ICML2026/reinforcement_learning/making_expert_reasoning_learnable_with_self-distillation/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02405](https://arxiv.org/abs/2602.02405)  
 **代码**: https://github.com/ethanm88/DAIL  

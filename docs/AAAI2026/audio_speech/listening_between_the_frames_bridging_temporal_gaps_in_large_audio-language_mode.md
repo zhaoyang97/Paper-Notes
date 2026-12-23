@@ -13,8 +13,12 @@ tags:
   - "Token合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/](https://papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11039](https://arxiv.org/abs/2511.11039)  
 **代码**: [github](https://github.com/lysanderism/TimeAudio)  

@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatGen: Automatic Text-to-Image Generation From FreeStyle Chatting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/](https://papernotes.org/CVPR2025/image_generation/chatgen_automatic_text-to-image_generation_from_freestyle_chatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17176](https://arxiv.org/abs/2411.17176)  
 **代码**: [https://chengyou-jia.github.io/ChatGen-Home](https://chengyou-jia.github.io/ChatGen-Home)  

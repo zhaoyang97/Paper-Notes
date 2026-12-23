@@ -13,8 +13,12 @@ tags:
   - "Hadamard 旋转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/](https://papernotes.org/ICLR2026/model_compression/bridging_the_gap_between_promise_and_performance_for_microscaling_fp4_quantizati/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zCBGe9AqJZ](https://openreview.net/forum?id=zCBGe9AqJZ)  
 **代码**: QuTLASS v1.0（论文随附开源库，基于 NVIDIA CUTLASS）  

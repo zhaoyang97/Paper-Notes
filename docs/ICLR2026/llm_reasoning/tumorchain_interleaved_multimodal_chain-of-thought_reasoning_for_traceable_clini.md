@@ -13,8 +13,12 @@ tags:
   - "TNM分期"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TumorChain: Interleaved Multimodal Chain-of-Thought Reasoning for Traceable Clinical Tumor Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/](https://papernotes.org/ICLR2026/llm_reasoning/tumorchain_interleaved_multimodal_chain-of-thought_reasoning_for_traceable_clini/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.05867](https://arxiv.org/abs/2603.05867)  
 **代码**: [GitHub](https://github.com/ZJU4HealthCare/TumorChain)  

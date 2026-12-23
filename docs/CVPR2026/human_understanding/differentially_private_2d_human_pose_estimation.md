@@ -13,8 +13,12 @@ tags:
   - "特征级隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private 2D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/](https://papernotes.org/CVPR2026/human_understanding/differentially_private_2d_human_pose_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sivangi_Differentially_Private_2D_Human_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bhairava2898.github.io/DP2DHPE/)  

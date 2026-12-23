@@ -13,8 +13,12 @@ tags:
   - "NIAH"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMLongBench: Benchmarking Long-Context Vision-Language Models Effectively and Thoroughly
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mmlongbench_benchmarking_longcontext_visionlanguage_models_e/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.10610](https://arxiv.org/abs/2505.10610)  
 **代码**: [GitHub](https://github.com/EdinburghNLP/MMLongBench)  

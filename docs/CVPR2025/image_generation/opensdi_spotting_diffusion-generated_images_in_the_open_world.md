@@ -13,8 +13,12 @@ tags:
   - "CLIP+MAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenSDI: Spotting Diffusion-Generated Images in the Open World
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/](https://papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19653](https://arxiv.org/abs/2503.19653)  
 **代码**: [https://github.com/iamwangyabin/OpenSDI](https://github.com/iamwangyabin/OpenSDI)  

@@ -15,8 +15,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/](https://papernotes.org/NeurIPS2026/code_intelligence/frontiersmith_synthesizing_open_ended_coding_problems_at_scale/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14445](https://arxiv.org/abs/2605.14445)  
 **论文**: [https://arxiv.org/abs/2605.14445](https://arxiv.org/abs/2605.14445)  

@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomy-of-Experts Models (AoE)
 
+**网页版**: [https://papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/](https://papernotes.org/ICML2025/llm_efficiency/autonomy-of-experts_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.13074](https://arxiv.org/abs/2501.13074)  
 **代码**: [https://github.com/trestad/Autonomy-of-Experts](https://github.com/trestad/Autonomy-of-Experts)  

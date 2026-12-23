@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/](https://papernotes.org/NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20414](https://arxiv.org/abs/2509.20414)  
 **代码**: [项目主页](https://scene-weaver.github.io/)  

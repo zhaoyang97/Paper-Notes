@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoPRS: Learning Positional Prior from Chain-of-Thought for Reasoning Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/](https://papernotes.org/ICLR2026/vlm_reasoning/coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcsop01h40](https://openreview.net/forum?id=Fcsop01h40)  
 **代码**: https://github.com/ZhenyuLU-Heliodore/CoPRS  

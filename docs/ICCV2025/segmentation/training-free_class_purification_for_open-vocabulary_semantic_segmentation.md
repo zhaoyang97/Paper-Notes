@@ -14,8 +14,12 @@ tags:
   - "视觉-语言歧义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Class Purification for Open-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/](https://papernotes.org/ICCV2025/segmentation/training-free_class_purification_for_open-vocabulary_semantic_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00557](https://arxiv.org/abs/2508.00557)  
 **代码**: [GitHub](https://github.com/chenqi1126/FreeCP)  

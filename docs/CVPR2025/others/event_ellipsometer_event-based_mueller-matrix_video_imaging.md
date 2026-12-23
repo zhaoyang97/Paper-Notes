@@ -12,8 +12,12 @@ tags:
   - "HDR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event Ellipsometer: Event-based Mueller-Matrix Video Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/](https://papernotes.org/CVPR2025/others/event_ellipsometer_event-based_mueller-matrix_video_imaging/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17313](https://arxiv.org/abs/2411.17313)  
 **代码**: 无  

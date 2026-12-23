@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Instincts: LLMs Learn to Trust Their Internal Compass for Self-Defense
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/](https://papernotes.org/ICLR2026/llm_safety/safety_instincts_llms_learn_to_trust_their_internal_compass_for_self-defense/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LUiqtv6vrd](https://openreview.net/forum?id=LUiqtv6vrd)  
 **代码**: 待发布  

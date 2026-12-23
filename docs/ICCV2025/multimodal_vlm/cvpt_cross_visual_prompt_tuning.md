@@ -13,8 +13,12 @@ tags:
   - "Weight Sharing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVPT: Cross Visual Prompt Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/](https://papernotes.org/ICCV2025/multimodal_vlm/cvpt_cross_visual_prompt_tuning/)  
 **会议**: ICCV2025  
 **arXiv**: [2408.14961](https://arxiv.org/abs/2408.14961)  
 **代码**: [https://github.com/Lingyun0419/CVPT](https://github.com/Lingyun0419/CVPT)  

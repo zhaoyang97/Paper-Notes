@@ -13,8 +13,12 @@ tags:
   - "scientific integrity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Your Paper Being Reviewed by an LLM? Benchmarking AI Text Detection in Peer Review
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/](https://papernotes.org/ICLR2026/aigc_detection/is_your_paper_being_reviewed_by_an_llm_benchmarking_ai_text_detection_in_peer_re/)  
 **会议**: ICLR2026  
 **arXiv**: [2502.19614](https://arxiv.org/abs/2502.19614)  
 **代码**: [IntelLabs/AI-Peer-Review-Detection-Benchmark](https://huggingface.co/datasets/IntelLabs/AI-Peer-Review-Detection-Benchmark)  

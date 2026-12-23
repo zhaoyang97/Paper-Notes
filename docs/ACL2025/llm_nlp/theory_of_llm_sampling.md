@@ -13,8 +13,12 @@ tags:
   - "System-1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Response Sampling in LLMs: Part Descriptive and Part Prescriptive
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/](https://papernotes.org/ACL2025/llm_nlp/theory_of_llm_sampling/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.11005](https://arxiv.org/abs/2402.11005)  
 **代码**: 无  

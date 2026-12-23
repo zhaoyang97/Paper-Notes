@@ -13,8 +13,12 @@ tags:
   - "蛋白质长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying the Role of OpenFold Components in Protein Structure Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/](https://papernotes.org/NeurIPS2025/computational_biology/quantifying_the_role_of_openfold_components_in_protein_structure_prediction/)  
 **会议**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2511.14781](https://arxiv.org/abs/2511.14781)  
 **代码**: 无（基于 OpenFold 开源实现）  

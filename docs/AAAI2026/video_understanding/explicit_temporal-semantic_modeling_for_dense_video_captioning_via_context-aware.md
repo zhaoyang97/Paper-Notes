@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explicit Temporal-Semantic Modeling for Dense Video Captioning via Context-Aware Cross-Modal Interaction
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/](https://papernotes.org/AAAI2026/video_understanding/explicit_temporal-semantic_modeling_for_dense_video_captioning_via_context-aware/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10134](https://arxiv.org/abs/2511.10134)  
 **代码**: 无  

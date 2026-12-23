@@ -12,8 +12,12 @@ tags:
   - "流形变形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNNs Perform Task Computations by Dynamically Warping Neural Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/](https://papernotes.org/NeurIPS2025/others/rnns_perform_task_computations_by_dynamically_warping_neural_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.04310](https://arxiv.org/abs/2512.04310)  
 **代码**: 无  

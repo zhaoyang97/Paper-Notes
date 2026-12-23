@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeMorph: Tuning-Free Generalized Image Morphing with Diffusion Model
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/](https://papernotes.org/ICCV2025/image_generation/freemorph_tuning-free_generalized_image_morphing_with_diffusion_model/)  
 
 ## 元信息
 - **会议**: ICCV 2025

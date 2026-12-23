@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Silence is Golden: Can LLMs Learn to Abstain in Temporal QA and Beyond?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/](https://papernotes.org/ICLR2026/llm_reasoning/when_silence_is_golden_can_llms_learn_to_abstain_in_temporal_qa_and_beyond/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（⚠️ 以原文为准）  
 **代码**: https://github.com/Blackzxy/AbstentionTemporalQA  

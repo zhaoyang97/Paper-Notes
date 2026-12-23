@@ -13,8 +13,12 @@ tags:
   - "节点分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/](https://papernotes.org/ICLR2026/graph_learning/saga_structural_aggregation_guided_alignment_with_dynamic_view_and_neighborhood_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hC9Ny8iMLi](https://openreview.net/forum?id=hC9Ny8iMLi)  
 **代码**: https://github.com/f1shungry/SAGA  

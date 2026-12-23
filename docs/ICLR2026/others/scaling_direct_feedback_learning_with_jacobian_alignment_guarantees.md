@@ -12,8 +12,12 @@ tags:
   - "反向传播替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Direct Feedback Learning with Jacobian Alignment Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/](https://papernotes.org/ICLR2026/others/scaling_direct_feedback_learning_with_jacobian_alignment_guarantees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kasbbmwk3s](https://openreview.net/forum?id=kasbbmwk3s)  
 **领域**: 训练算法 / 生物可塑性学习 / 反向传播替代  

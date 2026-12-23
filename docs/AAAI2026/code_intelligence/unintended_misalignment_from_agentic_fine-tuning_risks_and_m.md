@@ -13,8 +13,12 @@ tags:
   - "线性探针分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation
 
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/](https://papernotes.org/AAAI2026/code_intelligence/unintended_misalignment_from_agentic_fine-tuning_risks_and_m/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.14031](https://arxiv.org/abs/2508.14031)  
 **代码**: [https://github.com/HahmDY/agentic-ft-safety.git](https://github.com/HahmDY/agentic-ft-safety.git)  

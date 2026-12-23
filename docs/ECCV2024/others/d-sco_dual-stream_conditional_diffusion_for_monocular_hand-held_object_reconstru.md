@@ -13,8 +13,12 @@ tags:
   - "质心固定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-SCo: Dual-Stream Conditional Diffusion for Monocular Hand-Held Object Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.14189](https://arxiv.org/abs/2311.14189)  
 **代码**: 待确认  

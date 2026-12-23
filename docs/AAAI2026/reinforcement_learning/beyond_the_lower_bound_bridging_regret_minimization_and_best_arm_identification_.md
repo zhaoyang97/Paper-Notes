@@ -13,8 +13,12 @@ tags:
   - "消除算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Lower Bound: Bridging Regret Minimization and Best Arm Identification in Lexicographic Bandits
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/](https://papernotes.org/AAAI2026/reinforcement_learning/beyond_the_lower_bound_bridging_regret_minimization_and_best_arm_identification_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05802](https://arxiv.org/abs/2511.05802)  
 **代码**: 无  

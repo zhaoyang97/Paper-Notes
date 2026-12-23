@@ -15,8 +15,12 @@ tags:
   - "隐私审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jY7fAo9rfK](https://openreview.net/forum?id=jY7fAo9rfK)  
 **代码**: 待确认  

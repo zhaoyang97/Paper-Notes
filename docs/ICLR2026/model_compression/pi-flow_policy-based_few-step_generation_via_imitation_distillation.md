@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # π-Flow: Policy-Based Few-Step Generation via Imitation Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/](https://papernotes.org/ICLR2026/model_compression/pi-flow_policy-based_few-step_generation_via_imitation_distillation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.14974](https://arxiv.org/abs/2510.14974)  
 **代码**: 有（见论文 Comments）  

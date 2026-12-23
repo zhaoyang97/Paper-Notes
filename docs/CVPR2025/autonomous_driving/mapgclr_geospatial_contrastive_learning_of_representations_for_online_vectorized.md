@@ -13,8 +13,12 @@ tags:
   - "地理空间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapGCLR: Geospatial Contrastive Learning of Representations for Online Vectorized HD Map Construction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/](https://papernotes.org/CVPR2025/autonomous_driving/mapgclr_geospatial_contrastive_learning_of_representations_for_online_vectorized/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10688](https://arxiv.org/abs/2603.10688)  
 **代码**: 无  

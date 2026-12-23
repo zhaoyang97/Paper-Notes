@@ -13,8 +13,12 @@ tags:
   - "排名反转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFT Overtraining Predicts Rank Inversion via Entropy Collapse Under RLVR
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/](https://papernotes.org/ICML2026/llm_alignment/sft_overtraining_predicts_rank_inversion_via_entropy_collapse_under_rlvr/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18487](https://arxiv.org/abs/2606.18487)  
 **代码**: https://github.com/siddharthaphale/entropy-collapse-rlvr  

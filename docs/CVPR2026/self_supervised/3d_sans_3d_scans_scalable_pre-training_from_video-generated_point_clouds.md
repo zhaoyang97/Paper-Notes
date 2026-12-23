@@ -13,8 +13,12 @@ tags:
   - "室内场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D sans 3D Scans: Scalable Pre-training from Video-Generated Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/](https://papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23042](https://arxiv.org/abs/2512.23042)  
 **代码**: [https://github.com/ryosuke-yamada/lam3c](https://github.com/ryosuke-yamada/lam3c)  

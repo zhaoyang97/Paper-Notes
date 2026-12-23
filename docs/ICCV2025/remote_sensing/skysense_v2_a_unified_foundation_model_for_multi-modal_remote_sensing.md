@@ -13,8 +13,12 @@ tags:
   - "Mixture of Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkySense V2: A Unified Foundation Model for Multi-Modal Remote Sensing
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/](https://papernotes.org/ICCV2025/remote_sensing/skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13812](https://arxiv.org/abs/2507.13812)  
 **代码**: 无  

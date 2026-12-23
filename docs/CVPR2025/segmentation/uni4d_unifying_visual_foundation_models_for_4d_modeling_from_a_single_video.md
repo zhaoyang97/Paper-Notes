@@ -13,8 +13,12 @@ tags:
   - "结构运动恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni4D: Unifying Visual Foundation Models for 4D Modeling from a Single Video
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/](https://papernotes.org/CVPR2025/segmentation/uni4d_unifying_visual_foundation_models_for_4d_modeling_from_a_single_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21761](https://arxiv.org/abs/2503.21761)  
 **代码**: [https://davidyao99.github.io/uni4d](https://davidyao99.github.io/uni4d)  

@@ -13,8 +13,12 @@ tags:
   - "反事实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaterDrum: Watermark-based Data-centric Unlearning Metric
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/](https://papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5GVfneFvhq](https://openreview.net/forum?id=5GVfneFvhq)  
 **代码**: https://github.com/lululu008/WaterDrum (有，附 HuggingFace 数据集)  

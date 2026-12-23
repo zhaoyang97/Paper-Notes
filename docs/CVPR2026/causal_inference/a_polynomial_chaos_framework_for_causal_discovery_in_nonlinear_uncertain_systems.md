@@ -13,8 +13,12 @@ tags:
   - "工业过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems
 
+**网页版**: [https://papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/](https://papernotes.org/CVPR2026/causal_inference/a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_A_Polynomial_Chaos_Framework_for_Causal_Discovery_in_Nonlinear_Uncertain_CVPR_2026_paper.html)  
 **代码**: 待确认  

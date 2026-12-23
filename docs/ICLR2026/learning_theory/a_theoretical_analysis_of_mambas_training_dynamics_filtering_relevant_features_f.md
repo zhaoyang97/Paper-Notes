@@ -14,8 +14,12 @@ tags:
   - "门控机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theoretical Analysis of Mamba's Training Dynamics: Filtering Relevant Features for Generalization in State Space Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/](https://papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hvpKqEYJjj](https://openreview.net/forum?id=hvpKqEYJjj)  
 **代码**: 待确认  

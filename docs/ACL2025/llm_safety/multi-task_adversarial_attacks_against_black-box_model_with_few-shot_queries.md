@@ -14,8 +14,12 @@ tags:
   - "few-shot queries"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-task Adversarial Attacks against Black-box Model with Few-shot Queries
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/](https://papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/)  
 **会议**: ACL 2025  
 **代码**: -  
 **领域**: 安全  

@@ -13,8 +13,12 @@ tags:
   - "corruption robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panda: Test-Time Adaptation with Negative Data Augmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/](https://papernotes.org/AAAI2026/multimodal_vlm/panda_test-time_adaptation_with_negative_data_augmentation/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.10481](https://arxiv.org/abs/2511.10481)  
 **代码**: [ruxideng/Panda](https://github.com/ruxideng/Panda)  

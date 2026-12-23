@@ -13,8 +13,12 @@ tags:
   - "多保真搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPTailor: Large Language Model Pruning Through Layer Cutting and Stitching
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/](https://papernotes.org/ICLR2026/model_compression/gptailor_large_language_model_pruning_through_layer_cutting_and_stitching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yCTpYe3UOL](https://openreview.net/forum?id=yCTpYe3UOL)  
 **代码**: https://github.com/Guinan-Su/auto-merge-llm (有)  

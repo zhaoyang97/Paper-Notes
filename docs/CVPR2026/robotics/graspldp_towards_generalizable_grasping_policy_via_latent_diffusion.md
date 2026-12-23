@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraspLDP: Towards Generalizable Grasping Policy via Latent Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/](https://papernotes.org/CVPR2026/robotics/graspldp_towards_generalizable_grasping_policy_via_latent_diffusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22862](https://arxiv.org/abs/2602.22862)  
 **代码**: 有（Project Page）  

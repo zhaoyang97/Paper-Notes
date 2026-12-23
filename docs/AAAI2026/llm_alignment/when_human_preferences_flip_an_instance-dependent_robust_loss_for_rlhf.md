@@ -13,8 +13,12 @@ tags:
   - "噪声标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Human Preferences Flip: An Instance-Dependent Robust Loss for RLHF
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/](https://papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.00709](https://arxiv.org/abs/2512.00709)  
 **代码**: 无  

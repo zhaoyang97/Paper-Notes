@@ -13,8 +13,12 @@ tags:
   - "黑盒防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaShield: Safeguarding Multimodal Large Language Models from Structure-based Attack via Adaptive Shield Prompting
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/](https://papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.09513](https://arxiv.org/abs/2403.09513)  
 **代码**: [https://github.com/rain305f/AdaShield](https://github.com/rain305f/AdaShield)  

@@ -13,8 +13,12 @@ tags:
   - "即插即用损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edit-aware RAW Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/](https://papernotes.org/CVPR2026/image_restoration/edit-aware_raw_reconstruction/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.05859](https://arxiv.org/abs/2512.05859)  
 **代码**: 待确认  

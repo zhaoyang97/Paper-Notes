@@ -13,8 +13,12 @@ tags:
   - "白天夜间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRain: Unified Image Deraining with RAG-based Dataset Distillation and Multi-objective Reweighted Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/](https://papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03967](https://arxiv.org/abs/2603.03967)  
 **代码**: [https://github.com/QianfengY/UniRain](https://github.com/QianfengY/UniRain)  

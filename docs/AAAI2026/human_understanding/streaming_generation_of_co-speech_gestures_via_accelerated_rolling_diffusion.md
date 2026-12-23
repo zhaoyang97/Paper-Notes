@@ -14,8 +14,12 @@ tags:
   - "motion synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Generation of Co-Speech Gestures via Accelerated Rolling Diffusion
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/](https://papernotes.org/AAAI2026/human_understanding/streaming_generation_of_co-speech_gestures_via_accelerated_rolling_diffusion/)  
 **会议**: AAAI2026  
 **arXiv**: [2503.10488](https://arxiv.org/abs/2503.10488)  
 **代码**: [GitHub](https://github.com/andrewbo29/co-speech-gestures-rolling-diffusion)  

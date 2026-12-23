@@ -13,8 +13,12 @@ tags:
   - "Pass@K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRO-MOF: Policy Optimization with Universal Atomistic Models for Controllable MOF Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/](https://papernotes.org/ICLR2026/physics/pro-mof_policy_optimization_with_universal_atomistic_models_for_controllable_mof/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BIzrFlp0hv](https://openreview.net/forum?id=BIzrFlp0hv)  
 **代码**: 无  

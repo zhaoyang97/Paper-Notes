@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Floxels: Fast Unsupervised Voxel Based Scene Flow Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/](https://papernotes.org/CVPR2025/localization_slam/floxels_fast_unsupervised_voxel_based_scene_flow_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04718](https://arxiv.org/abs/2503.04718)  
 **代码**: 无  

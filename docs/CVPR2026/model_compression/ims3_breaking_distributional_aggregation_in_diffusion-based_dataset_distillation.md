@@ -13,8 +13,12 @@ tags:
   - "分布覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMS3: Breaking Distributional Aggregation in Diffusion-Based Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/](https://papernotes.org/CVPR2026/model_compression/ims3_breaking_distributional_aggregation_in_diffusion-based_dataset_distillation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_IMS3_Breaking_Distributional_Aggregation_in_Diffusion-Based_Dataset_Distillation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Westlake-AGI-Lab/IMS3  

@@ -13,8 +13,12 @@ tags:
   - "Alpha映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textured Gaussians for Enhanced 3D Scene Appearance Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/](https://papernotes.org/CVPR2025/3d_reconstruction/textured_gaussians_for_enhanced_3d_scene_appearance_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18625](https://arxiv.org/abs/2411.18625)  
 **代码**: [https://textured-gaussians.github.io](https://textured-gaussians.github.io)  

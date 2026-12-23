@@ -13,8 +13,12 @@ tags:
   - "分布近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialMOIF: Multi-Order Intention Fusion for Pedestrian Trajectory Prediction
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/](https://papernotes.org/CVPR2025/autonomous_driving/socialmoif_multi-order_intention_fusion_for_pedestrian_trajectory_prediction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.15616](https://arxiv.org/abs/2504.15616)  
 **代码**: [https://github.com/XiaodZhao/SocialMOIF](https://github.com/XiaodZhao/SocialMOIF)  

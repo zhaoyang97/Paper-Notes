@@ -13,8 +13,12 @@ tags:
   - "深度压缩 VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/](https://papernotes.org/ICLR2026/video_generation/sana-video_efficient_video_generation_with_block_linear_diffusion_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mzAchylAtf](https://openreview.net/forum?id=mzAchylAtf)  
 **论文**: [Project Page](https://nvlabs.github.io/Sana/Video/)  

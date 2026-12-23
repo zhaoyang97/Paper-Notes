@@ -13,8 +13,12 @@ tags:
   - "常识推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RARE: Retrieval-Augmented Reasoning Enhancement for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/](https://papernotes.org/ACL2025/information_retrieval/rare_retrieval_augmented_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.02830](https://arxiv.org/abs/2412.02830)  
 **代码**: [https://github.com/fatebreaker/RARE](https://github.com/fatebreaker/RARE)  

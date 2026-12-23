@@ -13,8 +13,12 @@ tags:
   - "大五人格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona-E2: A Human-Grounded Dataset for Personality-Shaped Emotional Responses to Textual Events
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/](https://papernotes.org/ACL2026/social_computing/persona-e2_a_human-grounded_dataset_for_personality-shaped_emotional_responses_t/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.09162](https://arxiv.org/abs/2604.09162)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/CRIS-Yang/Persona-E2-Dataset)  

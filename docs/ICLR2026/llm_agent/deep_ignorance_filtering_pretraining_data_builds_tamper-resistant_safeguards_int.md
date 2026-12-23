@@ -13,8 +13,12 @@ tags:
   - "纵深防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/](https://papernotes.org/ICLR2026/llm_agent/deep_ignorance_filtering_pretraining_data_builds_tamper-resistant_safeguards_int/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xcf0QcTcGS](https://openreview.net/forum?id=xcf0QcTcGS)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "零样本不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LATA: Laplacian-Assisted Transductive Adaptation for Conformal Uncertainty in Medical VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/](https://papernotes.org/CVPR2026/medical_imaging/lata_laplacian-assisted_transductive_adaptation_for_conformal_uncertainty_in_med/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bozorgtabar_LATA_Laplacian-Assisted_Transductive_Adaptation_for_Conformal_Uncertainty_in_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  

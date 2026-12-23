@@ -13,8 +13,12 @@ tags:
   - "样本级风险最小化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jacobian Descent for Multi-Objective Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/](https://papernotes.org/NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2406.16232](https://arxiv.org/abs/2406.16232)  
 **代码**: [https://github.com/SimplexLab/TorchJD](https://github.com/SimplexLab/TorchJD)  

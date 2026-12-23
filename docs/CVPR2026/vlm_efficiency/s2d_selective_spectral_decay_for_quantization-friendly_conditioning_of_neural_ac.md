@@ -13,8 +13,12 @@ tags:
   - "SigLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2D: Selective Spectral Decay for Quantization-Friendly Conditioning of Neural Activations
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/](https://papernotes.org/CVPR2026/vlm_efficiency/s2d_selective_spectral_decay_for_quantization-friendly_conditioning_of_neural_ac/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chavan_S2D_Selective_Spectral_Decay_for_Quantization-Friendly_Conditioning_of_Neural_Activations_CVPR_2026_paper.html)  
 **代码**: 无  

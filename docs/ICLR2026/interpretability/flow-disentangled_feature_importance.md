@@ -13,8 +13,12 @@ tags:
   - "相关性失真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-Disentangled Feature Importance
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/](https://papernotes.org/ICLR2026/interpretability/flow-disentangled_feature_importance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Fx8AtzGlTS](https://openreview.net/forum?id=Fx8AtzGlTS)  
 **代码**: 待确认  

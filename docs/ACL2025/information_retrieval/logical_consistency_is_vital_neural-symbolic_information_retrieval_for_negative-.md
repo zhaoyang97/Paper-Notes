@@ -13,8 +13,12 @@ tags:
   - "神经符号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logical Consistency is Vital: Neural-Symbolic Information Retrieval for Negative-Constraint Queries
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/](https://papernotes.org/ACL2025/information_retrieval/logical_consistency_is_vital_neural-symbolic_information_retrieval_for_negative-/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22299](https://arxiv.org/abs/2505.22299)  
 **代码**: [有](https://github.com/xgl-git/NS-IR-main)  

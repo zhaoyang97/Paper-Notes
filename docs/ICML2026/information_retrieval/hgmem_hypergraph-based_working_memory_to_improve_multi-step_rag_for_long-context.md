@@ -13,8 +13,12 @@ tags:
   - "长文档理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/](https://papernotes.org/ICML2026/information_retrieval/hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.23959](https://arxiv.org/abs/2512.23959)  
 **代码**: https://github.com/Encyclomen/HGMem (有)  

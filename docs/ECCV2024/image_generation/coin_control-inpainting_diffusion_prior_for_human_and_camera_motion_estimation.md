@@ -13,8 +13,12 @@ tags:
   - "控制补绘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COIN: Control-Inpainting Diffusion Prior for Human and Camera Motion Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.16426](https://arxiv.org/abs/2408.16426)  
 **代码**: [有](https://nvlabs.github.io/COIN/)  

@@ -13,8 +13,12 @@ tags:
   - "语言-视觉分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSVP: Reasoning Segmentation via Visual Prompting and Multi-modal Chain-of-Thought
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/](https://papernotes.org/ACL2025/llm_reasoning/rsvp_reasoning_segmentation_via_visual_prompting_and_multi-modal_chain-of-though/)  
 **会议**: ACL 2025 (Main)  
 **arXiv**: [2506.04277](https://arxiv.org/abs/2506.04277)  
 **代码**: 无  

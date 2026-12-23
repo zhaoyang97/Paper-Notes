@@ -13,8 +13,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOGR: Towards Versatile Visual Document Grounding and Referring
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/](https://papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17125](https://arxiv.org/abs/2411.17125)  
 **代码**: [https://github.com/zyinan99/DOGR](https://github.com/zyinan99/DOGR)  

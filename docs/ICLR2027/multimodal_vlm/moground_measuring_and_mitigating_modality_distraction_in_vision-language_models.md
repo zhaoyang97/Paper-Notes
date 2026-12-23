@@ -13,8 +13,12 @@ tags:
   - "多模态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGround: Measuring and Mitigating Modality Distraction in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/](https://papernotes.org/ICLR2027/multimodal_vlm/moground_measuring_and_mitigating_modality_distraction_in_vision-language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33431](https://arxiv.org/abs/2609.33431)  
 **OpenReview**: [https://openreview.net/forum?id=aTR4IGyJOr](https://openreview.net/forum?id=aTR4IGyJOr)  

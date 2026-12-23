@@ -13,8 +13,12 @@ tags:
   - "由粗到细"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supercharging Floorplan Localization with Semantic Rays
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/](https://papernotes.org/ICCV2025/llm_evaluation/supercharging_floorplan_localization_with_semantic_rays/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09291](https://arxiv.org/abs/2507.09291)  
 **代码**: [GitHub](https://tau-vailab.github.io/SemRayLoc/)  

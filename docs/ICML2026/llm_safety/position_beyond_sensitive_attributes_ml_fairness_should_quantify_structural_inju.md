@@ -13,8 +13,12 @@ tags:
   - "因果公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Beyond Sensitive Attributes, ML Fairness Should Quantify Structural Injustice via Social Determinants
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/](https://papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.08337](https://arxiv.org/abs/2508.08337)  
 **代码**: 无（立场论文）  

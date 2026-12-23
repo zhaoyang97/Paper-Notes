@@ -13,8 +13,12 @@ tags:
   - "专家可调控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoTS: Learning Hierarchical Prototypes for Explainable Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/](https://papernotes.org/ICLR2026/image_restoration/protots_learning_hierarchical_prototypes_for_explainable_time_series_forecasting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23159](https://arxiv.org/abs/2509.23159)  
 **代码**: [有](https://github.com/SKURA502/ProtoTS)  

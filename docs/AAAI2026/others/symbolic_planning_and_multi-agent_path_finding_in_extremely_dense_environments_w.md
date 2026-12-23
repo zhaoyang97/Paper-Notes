@@ -14,8 +14,12 @@ tags:
   - "仓储机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symbolic Planning and Multi-Agent Path Finding in Extremely Dense Environments with Unassigned Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/](https://papernotes.org/AAAI2026/others/symbolic_planning_and_multi-agent_path_finding_in_extremely_dense_environments_w/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.01022](https://arxiv.org/abs/2509.01022)  
 **代码**: 无  

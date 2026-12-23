@@ -14,8 +14,12 @@ tags:
   - "MIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Pre-Training of LLMs via Topology-Aware Communication Alignment on More Than 9600 GPUs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/](https://papernotes.org/NeurIPS2025/llm_pretraining/efficient_pre-training_of_llms_via_topology-aware_communication_alignment_on_mor/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15940](https://arxiv.org/abs/2509.15940)  
 **代码**: 待确认  

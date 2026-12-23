@@ -14,8 +14,12 @@ tags:
   - "推理感知对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Weighted DPO: A Principled Reasoning Approach to Improve Safety Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/](https://papernotes.org/ICLR2026/llm_alignment/alignment-weighted_dpo_a_principled_reasoning_approach_to_improve_safety_alignme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OuMNJoKJBQ](https://openreview.net/forum?id=OuMNJoKJBQ)  
 **代码**: 待确认  

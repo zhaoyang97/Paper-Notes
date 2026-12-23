@@ -13,8 +13,12 @@ tags:
   - "去噪条件方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Improving Diffusion Models by Estimating the Optimal Loss Value
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/](https://papernotes.org/ICLR2026/image_generation/diagnosing_and_improving_diffusion_models_by_estimating_the_optimal_loss_value/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X7JfjLKKLQ](https://openreview.net/forum?id=X7JfjLKKLQ)  
 **代码**: 论文承诺接收后开源（暂未公开）  

@@ -13,8 +13,12 @@ tags:
   - "Neural Codec"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OZSpeech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/](https://papernotes.org/ACL2025/image_generation/ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/)  
 **会议**: ACL2025  
 **arXiv**: [2505.12800](https://arxiv.org/abs/2505.12800)  
 **代码**: [OZSpeech Demo](https://ozspeech.github.io/OZSpeech_Web/)  

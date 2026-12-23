@@ -13,8 +13,12 @@ tags:
   - "高概率收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clipping Improves Adam-Norm and AdaGrad-Norm when the Noise Is Heavy-Tailed
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/](https://papernotes.org/ICML2025/optimization/clipping_improves_adam-norm_and_adagrad-norm_when_the_noise_is_heavy-tailed/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.04443](https://arxiv.org/abs/2406.04443)  
 **代码**: 无  

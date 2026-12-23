@@ -12,8 +12,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DefMamba: Deformable Visual State Space Model
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/](https://papernotes.org/CVPR2025/segmentation/defmamba_deformable_visual_state_space_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05794](https://arxiv.org/abs/2504.05794)  
 **代码**: [https://github.com/leiyeliu/DefMamba](https://github.com/leiyeliu/DefMamba)  

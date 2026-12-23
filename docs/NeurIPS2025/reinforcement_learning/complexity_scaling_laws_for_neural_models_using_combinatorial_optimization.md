@@ -12,8 +12,12 @@ tags:
   - "问题复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Complexity Scaling Laws for Neural Models using Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/](https://papernotes.org/NeurIPS2025/reinforcement_learning/complexity_scaling_laws_for_neural_models_using_combinatorial_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12932](https://arxiv.org/abs/2506.12932)  
 **代码**: [GitHub](https://github.com/lowellw6/complexity-scaling-laws)  

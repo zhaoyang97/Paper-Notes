@@ -13,8 +13,12 @@ tags:
   - "概率分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/](https://papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.15346](https://arxiv.org/abs/2510.15346)  
 **代码**: [https://github.com/yoon6503/SAFE](https://github.com/yoon6503/SAFE)  

@@ -13,8 +13,12 @@ tags:
   - "视觉-语言交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMamber: Referring Image Segmentation with Mamba Twister
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.17839](https://arxiv.org/abs/2403.17839)  
 **代码**: [https://github.com/yyh-rain-song/ReMamber](https://github.com/yyh-rain-song/ReMamber)  

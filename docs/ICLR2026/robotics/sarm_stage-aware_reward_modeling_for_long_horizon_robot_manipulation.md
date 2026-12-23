@@ -13,8 +13,12 @@ tags:
   - "行为克隆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/](https://papernotes.org/ICLR2026/robotics/sarm_stage-aware_reward_modeling_for_long_horizon_robot_manipulation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aemqAxScl9](https://openreview.net/forum?id=aemqAxScl9)  
 **论文**: [Project Website](https://qianzhong-chen.github.io/sarm.github.io/)  

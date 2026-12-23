@@ -13,8 +13,12 @@ tags:
   - "采样稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RayFlow: Instance-Aware Diffusion Acceleration via Adaptive Flow Trajectories
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/](https://papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07699](https://arxiv.org/abs/2503.07699)  
 **代码**: 无  

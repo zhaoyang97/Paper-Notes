@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Spectral Rectification: Test-Time Defense towards Zero-shot Adversarial Robustness of CLIP
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/](https://papernotes.org/ICML2026/multimodal_vlm/contrastive_spectral_rectification_test-time_defense_towards_zero-shot_adversari/)  
 **会议**: ICML2026  
 **arXiv**: [2601.19210](https://arxiv.org/abs/2601.19210)  
 **代码**: https://github.com/Summu77/CSR  

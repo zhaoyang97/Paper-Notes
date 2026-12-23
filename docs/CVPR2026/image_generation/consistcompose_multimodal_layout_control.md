@@ -13,8 +13,12 @@ tags:
   - "身份保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConsistCompose: Unified Multimodal Layout Control for Image Composition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/](https://papernotes.org/CVPR2026/image_generation/consistcompose_multimodal_layout_control/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18333](https://arxiv.org/abs/2511.18333)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "程序化策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Scalar Rewards: Dense Feedback for LLM Policy Synthesis in Sequential Social Dilemmas
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/](https://papernotes.org/ICML2026/reinforcement_learning/beyond_scalar_rewards_dense_feedback_for_llm_policy_synthesis_in_sequential_soci/)  
 **会议**: ICML2026  
 **arXiv**: [2603.19453](https://arxiv.org/abs/2603.19453)  
 **代码**: https://github.com/vicgalle/llm-policies-social-dilemmas  

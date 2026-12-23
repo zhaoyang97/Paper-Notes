@@ -13,8 +13,12 @@ tags:
   - "手部生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Preference Alignment for Human Image Animation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/](https://papernotes.org/ICML2026/llm_alignment/implicit_preference_alignment_for_human_image_animation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07545](https://arxiv.org/abs/2605.07545)  
 **代码**: https://github.com/mdswyz/IPA (有)  

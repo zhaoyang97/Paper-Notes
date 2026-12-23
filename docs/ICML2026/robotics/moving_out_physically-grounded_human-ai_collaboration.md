@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moving Out: Physically-grounded Human-AI Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/](https://papernotes.org/ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.18623](https://arxiv.org/abs/2507.18623)  
 **代码**: https://live-robotics-uva.github.io/movingout_ai/ （项目页）  

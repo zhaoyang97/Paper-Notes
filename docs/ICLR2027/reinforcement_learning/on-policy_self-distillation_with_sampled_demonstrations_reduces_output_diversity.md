@@ -13,8 +13,12 @@ tags:
   - "pass@k 扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-Policy Self-Distillation with Sampled Demonstrations Reduces Output Diversity
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/](https://papernotes.org/ICLR2027/reinforcement_learning/on-policy_self-distillation_with_sampled_demonstrations_reduces_output_diversity/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.26091](https://arxiv.org/abs/2606.26091)  
 **OpenReview**: [https://openreview.net/forum?id=YrFQfNdCBC](https://openreview.net/forum?id=YrFQfNdCBC)  

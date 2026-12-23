@@ -13,8 +13,12 @@ tags:
   - "扰动 leader"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Decision-Focused Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/](https://papernotes.org/ICLR2026/learning_theory/online_decision-focused_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FJhtHBphCt](https://openreview.net/forum?id=FJhtHBphCt)  
 **代码**: 待确认  

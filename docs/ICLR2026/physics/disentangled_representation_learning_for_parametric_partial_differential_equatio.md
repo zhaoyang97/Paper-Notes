@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Representation Learning for Parametric Partial Differential Equations
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/](https://papernotes.org/ICLR2026/physics/disentangled_representation_learning_for_parametric_partial_differential_equatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xaTJAxZTvV](https://openreview.net/forum?id=xaTJAxZTvV)  
 **代码**: https://github.com/ningliu-iga/DisentangO  

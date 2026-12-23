@@ -13,8 +13,12 @@ tags:
   - "知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Preparation Pays Off: New Classifier Pre-tuning for Class Incremental Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14142](https://arxiv.org/abs/2407.14142)  
 **代码**: [https://github.com/zhengyuan-xie/ECCV24_NeST](https://github.com/zhengyuan-xie/ECCV24_NeST)  

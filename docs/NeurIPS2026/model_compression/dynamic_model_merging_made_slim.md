@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Model Merging Made Slim
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/](https://papernotes.org/NeurIPS2026/model_compression/dynamic_model_merging_made_slim/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18904](https://arxiv.org/abs/2605.18904)  
 **代码**: [https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging](https://github.com/WanyuGroup/NeurIPS2026-DiDi-Merging)  

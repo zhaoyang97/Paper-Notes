@@ -13,8 +13,12 @@ tags:
   - "multi-view geometry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSVR: Taming Sparse Voxels for Geometrically Accurate Surface Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/](https://papernotes.org/NeurIPS2025/3d_reconstruction/geosvr_taming_sparse_voxels_for_geometrically_accurate_surface_reconstruction/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.18090](https://arxiv.org/abs/2509.18090)  
 **代码**: [Fictionarry/GeoSVR](https://github.com/Fictionarry/GeoSVR)  

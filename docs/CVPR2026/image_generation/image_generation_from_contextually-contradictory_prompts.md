@@ -13,8 +13,12 @@ tags:
   - "LLM 引导扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Generation from Contextually-Contradictory Prompts
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/](https://papernotes.org/CVPR2026/image_generation/image_generation_from_contextually-contradictory_prompts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huberman_Image_Generation_from_Contextually-Contradictory_Prompts_CVPR_2026_paper.html)  
 **代码**: 项目页 https://tdpc2025.github.io/SAP/（未见公开代码）  

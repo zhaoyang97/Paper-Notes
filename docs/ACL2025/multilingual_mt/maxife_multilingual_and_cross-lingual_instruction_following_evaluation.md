@@ -13,8 +13,12 @@ tags:
   - "模型评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaXIFE: Multilingual and Cross-lingual Instruction Following Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/](https://papernotes.org/ACL2025/multilingual_mt/maxife_multilingual_and_cross-lingual_instruction_following_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01776](https://arxiv.org/abs/2506.01776)  
 **代码**: 无  

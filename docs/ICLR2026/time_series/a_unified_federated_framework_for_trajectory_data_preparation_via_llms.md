@@ -13,8 +13,12 @@ tags:
   - "LLM 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Federated Framework for Trajectory Data Preparation via LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/](https://papernotes.org/ICLR2026/time_series/a_unified_federated_framework_for_trajectory_data_preparation_via_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MIelckWrEK](https://openreview.net/forum?id=MIelckWrEK)  
 **代码**: https://github.com/ZJU-DAILY/FedTDP  

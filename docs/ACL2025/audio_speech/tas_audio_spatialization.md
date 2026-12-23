@@ -13,8 +13,12 @@ tags:
   - "spatial reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-the-wild Audio Spatialization with Flexible Text-guided Localization
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/](https://papernotes.org/ACL2025/audio_speech/tas_audio_spatialization/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00927](https://arxiv.org/abs/2506.00927)  
 **代码**: [GitHub](https://github.com/Alice01010101/TASU)  

@@ -13,8 +13,12 @@ tags:
   - "文本驱动动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interact2Ar: Full-Body Human-Human Interaction Generation via Autoregressive Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/](https://papernotes.org/CVPR2026/human_understanding/interact2ar_full-body_human-human_interaction_generation_via_autoregressive_diff/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ruiz-Ponce_Interact2Ar_Full-Body_Human-Human_Interaction_Generation_via_Autoregressive_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 项目页 https://pabloruizponce.com/papers/Interact2Ar （代码仓未明确公布）  

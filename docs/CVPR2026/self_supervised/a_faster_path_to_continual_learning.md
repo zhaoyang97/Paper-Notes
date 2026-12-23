@@ -13,8 +13,12 @@ tags:
   - "自适应触发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Faster Path to Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/](https://papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/)  
 **会议**: CVPR 2026  
 **代码**: 暂未公开（基于 PILOT / C-Flat 仓库实现）  
 **领域**: 持续学习 / 优化器 / 平坦极小值  

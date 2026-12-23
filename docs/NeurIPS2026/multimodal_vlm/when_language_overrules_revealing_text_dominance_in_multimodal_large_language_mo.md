@@ -13,8 +13,12 @@ tags:
   - "Token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Language Overrules: Revealing Text Dominance in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/](https://papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.10552](https://arxiv.org/abs/2508.10552)  
 **领域**: 多模态大模型  

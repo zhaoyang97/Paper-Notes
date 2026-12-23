@@ -12,8 +12,12 @@ tags:
   - "DINO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUFASA: A Multi-Layer Framework for Slot Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/](https://papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.html)  
 **代码**: https://visinf.github.io/mufasa/ （项目页，有）  

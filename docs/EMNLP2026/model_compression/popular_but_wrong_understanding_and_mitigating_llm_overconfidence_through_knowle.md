@@ -14,8 +14,12 @@ tags:
   - "实体共现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Popular but Wrong: Understanding and Mitigating LLM Overconfidence through Knowledge Popularity
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/](https://papernotes.org/EMNLP2026/model_compression/popular_but_wrong_understanding_and_mitigating_llm_overconfidence_through_knowle/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1231/)  
 **代码**: [https://github.com/shiyuni2000/PopCalib](https://github.com/shiyuni2000/PopCalib)  

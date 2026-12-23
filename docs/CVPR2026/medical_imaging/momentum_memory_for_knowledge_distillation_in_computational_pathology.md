@@ -13,8 +13,12 @@ tags:
   - "多实例学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Momentum Memory for Knowledge Distillation in Computational Pathology
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/](https://papernotes.org/CVPR2026/medical_imaging/momentum_memory_for_knowledge_distillation_in_computational_pathology/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21395](https://arxiv.org/abs/2602.21395)  
 **代码**: [有](https://github.com/CAIR-LAB-WFUSM/MoMKD)  

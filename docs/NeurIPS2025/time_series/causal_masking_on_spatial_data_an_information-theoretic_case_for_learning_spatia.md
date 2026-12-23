@@ -15,8 +15,12 @@ tags:
   - "unimodal LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Masking on Spatial Data: An Information-Theoretic Case for Learning Spatial Datasets with Unimodal Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/](https://papernotes.org/NeurIPS2025/time_series/causal_masking_on_spatial_data_an_information-theoretic_case_for_learning_spatia/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27009](https://arxiv.org/abs/2510.27009)  
 **代码**: 未开源  

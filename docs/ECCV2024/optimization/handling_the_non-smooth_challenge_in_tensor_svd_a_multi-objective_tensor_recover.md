@@ -13,8 +13,12 @@ tags:
   - "non-smooth tensor recovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Handling the Non-smooth Challenge in Tensor SVD: A Multi-objective Tensor Recovery Framework
 
+**网页版**: [https://papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/](https://papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.13958](https://arxiv.org/abs/2311.13958)  
 **代码**: [jzheng20/MOTC](https://github.com/jzheng20/MOTC)  

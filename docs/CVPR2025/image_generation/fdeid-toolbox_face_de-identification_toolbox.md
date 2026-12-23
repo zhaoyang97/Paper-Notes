@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FDeID-Toolbox: Face De-Identification Toolbox
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/](https://papernotes.org/CVPR2025/image_generation/fdeid-toolbox_face_de-identification_toolbox/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13121](https://arxiv.org/abs/2603.13121)  
 **代码**: 有（Technical Report 附带代码库链接）  

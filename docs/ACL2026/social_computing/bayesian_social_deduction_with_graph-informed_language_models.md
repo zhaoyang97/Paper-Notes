@@ -13,8 +13,12 @@ tags:
   - "人机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Social Deduction with Graph-Informed Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/](https://papernotes.org/ACL2026/social_computing/bayesian_social_deduction_with_graph-informed_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.17788](https://arxiv.org/abs/2506.17788)  
 **代码**: [项目页](https://camp-lab-purdue.github.io/bayesian-social-deduction)  

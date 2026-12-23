@@ -13,8 +13,12 @@ tags:
   - "小波先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrackSSM: Reviving SSMs for Crack Segmentation via Dynamic Scanning
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/](https://papernotes.org/CVPR2026/segmentation/crackssm_reviving_ssms_for_crack_segmentation_via_dynamic_scanning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_CrackSSM_Reviving_SSMs_for_Crack_Segmentation_via_Dynamic_Scanning_CVPR_2026_paper.html)  
 **代码**: https://github.com/hby123123/CrackSSM  

@@ -13,8 +13,12 @@ tags:
   - "TopK SAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Relationship Between Activation Outliers and Feature Death in Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/](https://papernotes.org/ICML2026/interpretability/on_the_relationship_between_activation_outliers_and_feature_death_in_sparse_auto/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31518](https://arxiv.org/abs/2605.31518)  
 **代码**: 无  

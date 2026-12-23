@@ -13,8 +13,12 @@ tags:
   - "PnP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HccePose(BF): Predicting Front & Back Surfaces to Construct Ultra-Dense 2D-3D Correspondences for Pose Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/](https://papernotes.org/ICCV2025/human_understanding/hcceposebf_predicting_front_back_surfaces_to_construct_ultra-dense_2d-3d_corresp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.10177](https://arxiv.org/abs/2510.10177)  
 **代码**: [https://github.com/WangYuLin-SEU/HCCEPose](https://github.com/WangYuLin-SEU/HCCEPose)  

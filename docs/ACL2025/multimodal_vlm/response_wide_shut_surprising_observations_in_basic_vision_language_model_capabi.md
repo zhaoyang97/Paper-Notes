@@ -14,8 +14,12 @@ tags:
   - "信息流失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Response Wide Shut: Surprising Observations in Basic Vision Language Model Capabilities
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/](https://papernotes.org/ACL2025/multimodal_vlm/response_wide_shut_surprising_observations_in_basic_vision_language_model_capabi/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.10442](https://arxiv.org/abs/2507.10442)  
 **作者**: Shivam Chandhok, Wan-Cyuan Fan, Vered Shwartz, Vineeth N Balasubramanian, Leonid Sigal (UBC, Vector Institute, IIT Hyderabad, MSR India)  

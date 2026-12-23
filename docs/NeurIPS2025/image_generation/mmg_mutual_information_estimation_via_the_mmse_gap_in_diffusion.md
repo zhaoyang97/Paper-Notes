@@ -13,8 +13,12 @@ tags:
   - "importance sampling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMG: Mutual Information Estimation via the MMSE Gap in Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/](https://papernotes.org/NeurIPS2025/image_generation/mmg_mutual_information_estimation_via_the_mmse_gap_in_diffusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20609](https://arxiv.org/abs/2509.20609)  
 **代码**: [GitHub](https://github.com/fengsxy/Diffusion_MI)  

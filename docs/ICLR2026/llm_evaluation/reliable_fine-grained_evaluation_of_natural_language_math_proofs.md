@@ -13,8 +13,12 @@ tags:
   - "best-of-n"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Fine-Grained Evaluation of Natural Language Math Proofs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/](https://papernotes.org/ICLR2026/llm_evaluation/reliable_fine-grained_evaluation_of_natural_language_math_proofs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ky5iqwZSXI](https://openreview.net/forum?id=ky5iqwZSXI)  
 **代码**: 数据集 [huggingface.co/datasets/wenjiema02/ProofBench](https://huggingface.co/datasets/wenjiema02/ProofBench)  

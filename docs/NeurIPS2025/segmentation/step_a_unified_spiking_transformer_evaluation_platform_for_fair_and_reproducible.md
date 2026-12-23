@@ -13,8 +13,12 @@ tags:
   - "可复现评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEP: A Unified Spiking Transformer Evaluation Platform for Fair and Reproducible Benchmarking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/](https://papernotes.org/NeurIPS2025/segmentation/step_a_unified_spiking_transformer_evaluation_platform_for_fair_and_reproducible/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11151](https://arxiv.org/abs/2505.11151)  
 **代码**: [GitHub](https://github.com/Fancyssc/STEP)  

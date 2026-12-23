@@ -13,8 +13,12 @@ tags:
   - "黑盒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Silent Leaks: Implicit Knowledge Extraction Attack on RAG Systems through Benign Queries
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/](https://papernotes.org/ICLR2026/llm_safety/silent_leaks_implicit_knowledge_extraction_attack_on_rag_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zfVICPB5Sv](https://openreview.net/forum?id=zfVICPB5Sv)  
 **领域**: AI安全 / RAG / 知识抽取攻击  

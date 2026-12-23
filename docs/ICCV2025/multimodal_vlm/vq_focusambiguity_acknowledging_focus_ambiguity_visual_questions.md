@@ -13,8 +13,12 @@ tags:
   - "VQA基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-FocusAmbiguity: Acknowledging Focus Ambiguity in Visual Questions
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/](https://papernotes.org/ICCV2025/multimodal_vlm/vq_focusambiguity_acknowledging_focus_ambiguity_visual_questions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.02201](https://arxiv.org/abs/2501.02201)  
 **代码**: [https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/](https://vizwiz.org/tasks-and-datasets/focus-ambiguity-in-visual-questions/)  

@@ -12,8 +12,12 @@ tags:
   - "Autonomous Feedback"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Are We Done Yet?": A Vision-Based Judge for Autonomous Task Completion of Computer Use Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/](https://papernotes.org/AAAI2026/multimodal_vlm/are_we_done_yet_a_vision-based_judge_for_autonomous_task_completion_of_computer_/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.20067](https://arxiv.org/abs/2511.20067)  
 **代码**: [martasumyk/vision-based-judge](https://github.com/martasumyk/vision-based-judge)  

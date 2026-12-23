@@ -13,8 +13,12 @@ tags:
   - "连通分量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards High-Quality Image Segmentation: Improving Topology Accuracy by Penalizing Neighbor Pixels
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/](https://papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.18671](https://arxiv.org/abs/2603.18671)  
 **代码**: [SCNP](https://jmlipman.github.io/SCNP-SameClassNeighborPenalization)  

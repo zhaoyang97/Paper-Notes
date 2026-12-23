@@ -13,8 +13,12 @@ tags:
   - "相机感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Spatial-Temporal Consistency for 3D Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/learning_spatial-temporal_consistency_for_3d_semantic_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Learning_Spatial-Temporal_Consistency_for_3D_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 无  

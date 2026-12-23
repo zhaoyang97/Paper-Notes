@@ -13,8 +13,12 @@ tags:
   - "快速推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Sparse MoE in GANs for Text-conditioned Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/](https://papernotes.org/CVPR2025/image_generation/exploring_sparse_moe_in_gans_for_text-conditioned_image_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2309.03904](https://arxiv.org/abs/2309.03904)  
 **代码**: [https://github.com/zhujiapeng/Aurora](https://github.com/zhujiapeng/Aurora)  

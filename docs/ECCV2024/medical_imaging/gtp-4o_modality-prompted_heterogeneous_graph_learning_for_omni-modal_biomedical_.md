@@ -13,8 +13,12 @@ tags:
   - "图提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTP-4o: Modality-Prompted Heterogeneous Graph Learning for Omni-Modal Biomedical Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/](https://papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05540](https://arxiv.org/abs/2407.05540)  
 **代码**: 有 ([https://gtp-4-o.github.io/](https://gtp-4-o.github.io/))  

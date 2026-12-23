@@ -13,8 +13,12 @@ tags:
   - "强化学习冷启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supervised Fine-Tuning for Reasoning Large Language Models: A Survey
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/](https://papernotes.org/EMNLP2026/llm_reasoning/supervised_fine_tuning_for_reasoning_large_language_models_a_s/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1189/)  
 **代码**: [https://github.com/yuyongcan/Awesome-SFT-for-LRMs](https://github.com/yuyongcan/Awesome-SFT-for-LRMs)  

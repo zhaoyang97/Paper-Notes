@@ -13,8 +13,12 @@ tags:
   - "人口统计学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splits! Flexible Sociocultural Linguistic Investigation at Scale
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/](https://papernotes.org/ACL2026/social_computing/splits_flexible_sociocultural_linguistic_investigation_at_scale/)  
 **会议**: ACL 2026  
 **arXiv**: [2504.04640](https://arxiv.org/abs/2504.04640)  
 **代码**: [GitHub](https://github.com/ecaplan/splits) (代码+数据+demo)  

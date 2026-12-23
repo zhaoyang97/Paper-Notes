@@ -13,8 +13,12 @@ tags:
   - "无训练方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Layer Selection for Layer-Wise Token Pruning in LLM Inference
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/](https://papernotes.org/ACL2026/model_compression/adaptive_layer_selection_for_layer-wise_token_pruning_in_llm_inference/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.07667](https://arxiv.org/abs/2601.07667)  
 **代码**: [GitHub](https://github.com/TANIGUCHIREI/ASL)  

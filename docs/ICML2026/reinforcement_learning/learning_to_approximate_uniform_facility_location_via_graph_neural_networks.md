@@ -13,8 +13,12 @@ tags:
   - "JL-style 分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Approximate Uniform Facility Location via Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_approximate_uniform_facility_location_via_graph_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.13155](https://arxiv.org/abs/2602.13155)  
 **代码**: 未提及  

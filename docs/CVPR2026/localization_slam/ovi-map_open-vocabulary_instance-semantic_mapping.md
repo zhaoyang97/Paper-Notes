@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVI-MAP: Open-Vocabulary Instance-Semantic Mapping
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/](https://papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_OVI-MAP_Open-Vocabulary_Instance-Semantic_Mapping_CVPR_2026_paper.html)  
 **代码**: https://ovi-map.github.io  

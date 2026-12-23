@@ -14,8 +14,12 @@ tags:
   - "LLM 数据投毒检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # f-INE: A Hypothesis Testing Framework for Estimating Influence under Training Randomness
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/](https://papernotes.org/ICLR2026/interpretability/f-ine_a_hypothesis_testing_framework_for_estimating_influence_under_training_ran/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TwkcMNACXo](https://openreview.net/forum?id=TwkcMNACXo)  
 **代码**: 待确认  

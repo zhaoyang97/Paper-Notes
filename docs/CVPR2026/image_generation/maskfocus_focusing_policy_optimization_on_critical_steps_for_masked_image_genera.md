@@ -13,8 +13,12 @@ tags:
   - "文生图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaskFocus: Focusing Policy Optimization on Critical Steps for Masked Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/](https://papernotes.org/CVPR2026/image_generation/maskfocus_focusing_policy_optimization_on_critical_steps_for_masked_image_genera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MaskFocus_Focusing_Policy_Optimization_on_Critical_Steps_for_Masked_Image_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "Code is available at here"，具体仓库地址待确认 ⚠️）  

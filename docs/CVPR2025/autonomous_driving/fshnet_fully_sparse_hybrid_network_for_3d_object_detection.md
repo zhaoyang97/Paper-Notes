@@ -13,8 +13,12 @@ tags:
   - "稀疏上采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSHNet: Fully Sparse Hybrid Network for 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/fshnet_fully_sparse_hybrid_network_for_3d_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.03714](https://arxiv.org/abs/2506.03714)  
 **代码**: [https://github.com/Say2L/FSHNet](https://github.com/Say2L/FSHNet)  

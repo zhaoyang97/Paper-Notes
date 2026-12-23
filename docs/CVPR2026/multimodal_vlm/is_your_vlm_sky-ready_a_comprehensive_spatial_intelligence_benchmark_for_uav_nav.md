@@ -13,8 +13,12 @@ tags:
   - "空中视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/](https://papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Is_your_VLM_Sky-Ready_A_Comprehensive_Spatial_Intelligence_Benchmark_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/linglingxiansen/SpatialSKy  

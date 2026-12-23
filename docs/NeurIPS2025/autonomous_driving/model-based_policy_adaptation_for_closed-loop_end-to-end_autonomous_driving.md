@@ -13,8 +13,12 @@ tags:
   - "Q值引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Based Policy Adaptation for Closed-Loop End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/](https://papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.21584](https://arxiv.org/abs/2511.21584)  
 **代码**: [项目主页](https://mpa-drive.github.io/)  

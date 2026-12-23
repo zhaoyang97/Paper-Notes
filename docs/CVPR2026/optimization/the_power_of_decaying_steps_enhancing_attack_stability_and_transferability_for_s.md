@@ -13,8 +13,12 @@ tags:
   - "convergence guarantee"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Power of Decaying Steps: Enhancing Attack Stability and Transferability for Sign-based Optimizers
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/](https://papernotes.org/CVPR2026/optimization/the_power_of_decaying_steps_enhancing_attack_stability_and_transferability_for_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19096](https://arxiv.org/abs/2602.19096)  
 **作者**: Wei Tao, Yang Dai, Jincai Huang, Qing Tao (国防科技大学, 军事科学院, 合肥工业大学)

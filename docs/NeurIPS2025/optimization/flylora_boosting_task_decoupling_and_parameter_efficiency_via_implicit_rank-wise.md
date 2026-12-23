@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlyLoRA: Boosting Task Decoupling and Parameter Efficiency via Implicit Rank-Wise Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/](https://papernotes.org/NeurIPS2025/optimization/flylora_boosting_task_decoupling_and_parameter_efficiency_via_implicit_rank-wise/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08396](https://arxiv.org/abs/2510.08396)  
 **代码**: [https://github.com/gfyddha/FlyLoRA](https://github.com/gfyddha/FlyLoRA)  

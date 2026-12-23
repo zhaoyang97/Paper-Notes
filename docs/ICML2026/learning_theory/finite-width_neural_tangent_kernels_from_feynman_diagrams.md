@@ -14,8 +14,12 @@ tags:
   - "临界初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Width Neural Tangent Kernels from Feynman Diagrams
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/](https://papernotes.org/ICML2026/learning_theory/finite-width_neural_tangent_kernels_from_feynman_diagrams/)  
 **会议**: ICML2026  
 **arXiv**: [2508.11522](https://arxiv.org/abs/2508.11522)  
 **代码**: https://github.com/PhilippMisofCH/ntk-unlimited  

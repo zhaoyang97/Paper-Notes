@@ -13,8 +13,12 @@ tags:
   - "tokenization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on Foundation Language Models for Single-cell Biology
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/](https://papernotes.org/ACL2025/computational_biology/foundation_lm_single_cell_survey/)  
 **会议**: ACL 2025 (Long Paper)  
 **代码**: 无  
 **领域**: 计算生物学 / NLP交叉  

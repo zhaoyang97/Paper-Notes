@@ -14,8 +14,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generate Any Scene: Scene Graph Driven Data Synthesis for Visual Generation Training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/](https://papernotes.org/ICLR2026/image_generation/generate_any_scene_scene_graph_driven_data_synthesis_for_visual_generation_train/)  
 **会议**: ICLR 2026  
 **arXiv**: [2412.08221](https://arxiv.org/abs/2412.08221)  
 **代码**: [GitHub](https://github.com/RAIVNLab/GenerateAnyScene)  

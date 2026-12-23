@@ -13,8 +13,12 @@ tags:
   - "忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bias in the Picture: Benchmarking VLMs with Social-Cue News Images and LLM-as-Judge Assessment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/](https://papernotes.org/NeurIPS2025/llm_safety/bias_in_the_picture_benchmarking_vlms_with_social-cue_news_images_and_llm-as-jud/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19659](https://arxiv.org/abs/2509.19659)  
 **代码**: 无（论文承诺开源 prompts / rubric / code，正文未给出确切仓库地址，⚠️ 以原文为准）  

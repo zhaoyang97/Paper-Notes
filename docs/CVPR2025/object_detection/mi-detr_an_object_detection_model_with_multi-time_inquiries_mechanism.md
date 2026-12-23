@@ -12,8 +12,12 @@ tags:
   - "特征利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MI-DETR: An Object Detection Model with Multi-time Inquiries Mechanism
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/](https://papernotes.org/CVPR2025/object_detection/mi-detr_an_object_detection_model_with_multi-time_inquiries_mechanism/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01463](https://arxiv.org/abs/2503.01463)  
 **代码**: 待公开  

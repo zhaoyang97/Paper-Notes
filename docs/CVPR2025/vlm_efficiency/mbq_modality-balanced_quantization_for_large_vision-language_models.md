@@ -13,8 +13,12 @@ tags:
   - "权重-激活量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MBQ: Modality-Balanced Quantization for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/](https://papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19509](https://arxiv.org/abs/2412.19509)  
 **代码**: [GitHub](https://github.com/thu-nics/MBQ)  

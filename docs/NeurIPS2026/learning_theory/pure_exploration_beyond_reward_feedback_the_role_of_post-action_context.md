@@ -14,8 +14,12 @@ tags:
   - "几何跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pure Exploration Beyond Reward Feedback: The Role of Post-Action Context
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/](https://papernotes.org/NeurIPS2026/learning_theory/pure_exploration_beyond_reward_feedback_the_role_of_post-action_context/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2502.03061](https://arxiv.org/abs/2502.03061)  
 **代码**: [https://github.com/ban-epfl/BAI-with-Post-Action-Context](https://github.com/ban-epfl/BAI-with-Post-Action-Context)  

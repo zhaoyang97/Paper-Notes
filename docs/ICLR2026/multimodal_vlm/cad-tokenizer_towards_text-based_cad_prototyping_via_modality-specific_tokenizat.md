@@ -14,8 +14,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Tokenizer: Towards Text-Based CAD Prototyping via Modality-Specific Tokenization
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/](https://papernotes.org/ICLR2026/multimodal_vlm/cad-tokenizer_towards_text-based_cad_prototyping_via_modality-specific_tokenizat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UKIsnwd1Oz](https://openreview.net/forum?id=UKIsnwd1Oz)  
 **代码**: 待确认  

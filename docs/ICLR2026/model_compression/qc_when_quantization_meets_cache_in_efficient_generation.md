@@ -13,8 +13,12 @@ tags:
   - "曝光偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q&C: When Quantization Meets Cache in Efficient Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/](https://papernotes.org/ICLR2026/model_compression/qc_when_quantization_meets_cache_in_efficient_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AH7hbA7Zkk](https://openreview.net/forum?id=AH7hbA7Zkk)  
 **代码**: 待确认  

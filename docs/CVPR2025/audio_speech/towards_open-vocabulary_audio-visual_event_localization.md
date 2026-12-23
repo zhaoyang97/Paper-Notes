@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open-Vocabulary Audio-Visual Event Localization
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/](https://papernotes.org/CVPR2025/audio_speech/towards_open-vocabulary_audio-visual_event_localization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11278](https://arxiv.org/abs/2411.11278)  
 **代码**: [https://github.com/jasongief/OV-AVEL](https://github.com/jasongief/OV-AVEL)  

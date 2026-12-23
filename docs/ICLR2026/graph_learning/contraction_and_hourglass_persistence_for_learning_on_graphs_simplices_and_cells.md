@@ -14,8 +14,12 @@ tags:
   - "Stability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contraction and Hourglass Persistence for Learning on Graphs, Simplices, and Cells
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/](https://papernotes.org/ICLR2026/graph_learning/contraction_and_hourglass_persistence_for_learning_on_graphs_simplices_and_cells/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mWN6cpA6Wr](https://openreview.net/forum?id=mWN6cpA6Wr)  
 **代码**: [https://github.com/Aalto-QuML/Hourglass](https://github.com/Aalto-QuML/Hourglass)  

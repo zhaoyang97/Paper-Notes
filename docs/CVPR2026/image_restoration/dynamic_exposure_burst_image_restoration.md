@@ -13,8 +13,12 @@ tags:
   - "非均匀曝光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Exposure Burst Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/](https://papernotes.org/CVPR2026/image_restoration/dynamic_exposure_burst_image_restoration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dynamic_Exposure_Burst_Image_Restoration_CVPR_2026_paper.html)  
 **代码**: 无（仅复用 [Burstormer](https://github.com/akshaydudhane16/Burstormer) 作为复原骨干）  

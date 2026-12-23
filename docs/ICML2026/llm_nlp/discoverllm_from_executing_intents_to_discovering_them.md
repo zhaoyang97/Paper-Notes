@@ -13,8 +13,12 @@ tags:
   - "协作创作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoverLLM: From Executing Intents to Discovering Them
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/](https://papernotes.org/ICML2026/llm_nlp/discoverllm_from_executing_intents_to_discovering_them/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03429](https://arxiv.org/abs/2602.03429)  
 **代码**: https://taesookim.com/discoverllm  

@@ -13,8 +13,12 @@ tags:
   - "稠密预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRefiner: Teaching Pre-trained ViTs to Self-Dispose Dross via Contrastive Register
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/](https://papernotes.org/CVPR2026/self_supervised/unirefiner_teaching_pre-trained_vits_to_self-dispose_dross_via_contrastive_regis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19622](https://arxiv.org/abs/2605.19622)  
 **代码**: https://congpeiqiu.github.io/UniRefiner (项目主页)  

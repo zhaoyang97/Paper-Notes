@@ -13,8 +13,12 @@ tags:
   - "interpreter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Reasoning with Hidden Thinking
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/](https://papernotes.org/ICML2026/vlm_reasoning/efficient_reasoning_with_hidden_thinking/)  
 **会议**: ICML 2026  
 **arXiv**: [2501.19201](https://arxiv.org/abs/2501.19201)  
 **代码**: https://github.com/shawnricecake/Heima  

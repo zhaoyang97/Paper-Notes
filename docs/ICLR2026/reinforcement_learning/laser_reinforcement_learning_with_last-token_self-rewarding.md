@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaSeR: Reinforcement Learning with Last-Token Self-Rewarding
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/](https://papernotes.org/ICLR2026/reinforcement_learning/laser_reinforcement_learning_with_last-token_self-rewarding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1OhgEmix20](https://openreview.net/forum?id=1OhgEmix20)  
 **代码**: https://github.com/RUCBM/LaSeR  

@@ -13,8 +13,12 @@ tags:
   - "LLM代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R²-Bench: Benchmarking the Robustness of Referring Perception Models under Perturbations
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/](https://papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: LLM评测  

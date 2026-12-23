@@ -13,8 +13,12 @@ tags:
   - "双流架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflexSplit: Single Image Reflection Separation via Layer Fusion-Separation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/](https://papernotes.org/CVPR2026/image_restoration/reflexsplit_single_image_reflection_separation_via_layer_fusion-separation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.17468](https://arxiv.org/abs/2601.17468)  
 **代码**: [https://github.com/wuw2135/ReflexSplit](https://github.com/wuw2135/ReflexSplit)  

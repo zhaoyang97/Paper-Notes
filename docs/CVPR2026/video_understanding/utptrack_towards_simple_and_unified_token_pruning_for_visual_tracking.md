@@ -14,8 +14,12 @@ tags:
   - "注意力引导剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UTPTrack: Towards Simple and Unified Token Pruning for Visual Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/](https://papernotes.org/CVPR2026/video_understanding/utptrack_towards_simple_and_unified_token_pruning_for_visual_tracking/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23734](https://arxiv.org/abs/2602.23734)  
 **代码**: [EIT-NLP/UTPTrack](https://github.com/EIT-NLP/UTPTrack)  

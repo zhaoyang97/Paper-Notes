@@ -13,8 +13,12 @@ tags:
   - "在线处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Reasoning Video Segmentation with Just-in-Time Digital Twins
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/](https://papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.21056](https://arxiv.org/abs/2503.21056)  
 **代码**: 无  

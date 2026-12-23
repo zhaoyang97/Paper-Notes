@@ -8,8 +8,12 @@ tags:
   - 大语言模型
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/](https://papernotes.org/NeurIPS2026/robotics/sentinel_a_multi-level_formal_framework_for_safety_evaluation_of_foundation_mode/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.12985](https://arxiv.org/abs/2510.12985)  
 **领域**: 机器人  

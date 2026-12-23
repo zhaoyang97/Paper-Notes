@@ -13,8 +13,12 @@ tags:
   - "功能通路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHAMask: Reliable Task Specification for Large Audio Language Models without Instructions
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/](https://papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.01787v3](https://arxiv.org/abs/2509.01787v3)  
 **代码**: [https://github.com/X-LANCE/SALMONN-AHAMask](https://github.com/X-LANCE/SALMONN-AHAMask)  

@@ -14,8 +14,12 @@ tags:
   - "前馈方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenFusion: Feed-forward Human Performance Capture via Progressive Canonical Space Updates
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/](https://papernotes.org/ICLR2026/3d_reconstruction/genfusion_feed-forward_human_performance_capture_via_progressive_canonical_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HlsFKjrHSw](https://openreview.net/forum?id=HlsFKjrHSw)  
 **代码**: 待确认  

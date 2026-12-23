@@ -13,8 +13,12 @@ tags:
   - "视觉问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussianDWM: 3D Gaussian Driving World Model for Unified Scene Understanding and Multi-Modal Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/](https://papernotes.org/CVPR2026/autonomous_driving/gaussiandwm_3d_gaussian_driving_world_model_for_unified_scene_understanding_and_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23180](https://arxiv.org/abs/2512.23180)  
 **代码**: https://github.com/dtc111111/GaussianDWM (有)  

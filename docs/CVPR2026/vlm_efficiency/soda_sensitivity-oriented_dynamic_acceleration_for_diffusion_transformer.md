@@ -14,8 +14,12 @@ tags:
   - "动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SODA: Sensitivity-Oriented Dynamic Acceleration for Diffusion Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/](https://papernotes.org/CVPR2026/vlm_efficiency/soda_sensitivity-oriented_dynamic_acceleration_for_diffusion_transformer/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.07057](https://arxiv.org/abs/2603.07057)  
 **代码**: [leaves162/SODA](https://github.com/leaves162/SODA)  

@@ -12,8 +12,12 @@ tags:
   - "Implicit Correlation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/](https://papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01864](https://arxiv.org/abs/2602.01864)  
 **代码**: [https://github.com/vivoCameraResearch/AdaRefSR](https://github.com/vivoCameraResearch/AdaRefSR)  

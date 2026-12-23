@@ -13,8 +13,12 @@ tags:
   - "对抗补丁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PBCAT: Patch-Based Composite Adversarial Training against Physically Realizable Attacks on Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/](https://papernotes.org/ICCV2025/autonomous_driving/pbcat_patch-based_composite_adversarial_training_against_physically_realizable_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23581](https://arxiv.org/abs/2506.23581)  
 **代码**: [GitHub](https://github.com/LixiaoTHU/oddefense-PatchAT)  

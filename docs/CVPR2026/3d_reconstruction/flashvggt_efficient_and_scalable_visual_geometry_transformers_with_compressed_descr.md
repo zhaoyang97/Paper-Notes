@@ -13,8 +13,12 @@ tags:
   - "多视图几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashVGGT: Efficient and Scalable Visual Geometry Transformers with Compressed Descriptor Attention
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/](https://papernotes.org/CVPR2026/3d_reconstruction/flashvggt_efficient_and_scalable_visual_geometry_transformers_with_compressed_descr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.01540](https://arxiv.org/abs/2512.01540)  
 **代码**: [项目页面](https://wzpscott.github.io/flashvggt_page/)  

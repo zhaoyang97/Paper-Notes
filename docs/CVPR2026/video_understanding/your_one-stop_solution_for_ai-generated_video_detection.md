@@ -13,8 +13,12 @@ tags:
   - "跨生成器泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your One-Stop Solution for AI-Generated Video Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/](https://papernotes.org/CVPR2026/video_understanding/your_one-stop_solution_for_ai-generated_video_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Your_One-Stop_Solution_for_AI-Generated_Video_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/LongMa-2025/AIGVDBench  

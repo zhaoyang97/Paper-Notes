@@ -13,8 +13,12 @@ tags:
   - "吞吐优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning To Draft: Adaptive Speculative Decoding with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/](https://papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IK9cbzzXLt](https://openreview.net/forum?id=IK9cbzzXLt)  
 **代码**: https://github.com/zhzihao/Learning-to-Draft  

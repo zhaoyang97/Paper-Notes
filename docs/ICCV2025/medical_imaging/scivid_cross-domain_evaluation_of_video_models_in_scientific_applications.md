@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciVid: Cross-Domain Evaluation of Video Models in Scientific Applications
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/](https://papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03578](https://arxiv.org/abs/2507.03578)  
 **代码**: [github.com/google-deepmind/scivid](https://github.com/google-deepmind/scivid)  

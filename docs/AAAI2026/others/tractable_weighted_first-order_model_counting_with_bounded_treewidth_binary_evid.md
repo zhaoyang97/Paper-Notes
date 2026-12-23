@@ -12,8 +12,12 @@ tags:
   - "组合计数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tractable Weighted First-Order Model Counting with Bounded Treewidth Binary Evidence
 
+**网页版**: [https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/](https://papernotes.org/AAAI2026/others/tractable_weighted_first-order_model_counting_with_bounded_treewidth_binary_evid/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09174](https://arxiv.org/abs/2511.09174)  
 **代码**: 无  

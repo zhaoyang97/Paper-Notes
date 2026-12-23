@@ -13,8 +13,12 @@ tags:
   - "开放式生成评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMOU: A Massive Multi-Task Omni Understanding and Reasoning Benchmark for Long and Complex Real-World Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/](https://papernotes.org/NeurIPS2026/multimodal_vlm/mmou_a_massive_multi-task_omni_understanding_and_reasoning_benchmark_for_long_an/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.14145](https://arxiv.org/abs/2603.14145)  
 **OpenReview**: [https://openreview.net/forum?id=i7REhEhgfx](https://openreview.net/forum?id=i7REhEhgfx)  

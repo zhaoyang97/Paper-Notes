@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Adaptation of Uni-modal Foundation Models for Multi-modal Alzheimer's Disease Diagnosis
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/](https://papernotes.org/ICLR2026/medical_imaging/joint_adaptation_of_uni-modal_foundation_models_for_multi-modal_alzheimers_disea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gPTjQxC74G](https://openreview.net/forum?id=gPTjQxC74G)  
 **代码**: 待确认  

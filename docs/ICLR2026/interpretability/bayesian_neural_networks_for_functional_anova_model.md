@@ -14,8 +14,12 @@ tags:
   - "后验一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Neural Networks for Functional ANOVA Model
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/](https://papernotes.org/ICLR2026/interpretability/bayesian_neural_networks_for_functional_anova_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cvZhXILRLI](https://openreview.net/forum?id=cvZhXILRLI)  
 **代码**: 补充材料中提供  

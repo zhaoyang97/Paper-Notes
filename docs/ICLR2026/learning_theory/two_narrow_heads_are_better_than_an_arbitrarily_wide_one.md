@@ -14,8 +14,12 @@ tags:
   - "归纳头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two (narrow) heads are better than (an arbitrarily wide) one
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/](https://papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RRmPbbZsvl](https://openreview.net/forum?id=RRmPbbZsvl)  
 **论文**: OpenReview  

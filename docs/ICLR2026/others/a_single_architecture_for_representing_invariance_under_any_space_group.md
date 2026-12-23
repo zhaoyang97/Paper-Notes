@@ -12,8 +12,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Single Architecture for Representing Invariance Under Any Space Group
 
+**网页版**: [https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/](https://papernotes.org/ICLR2026/others/a_single_architecture_for_representing_invariance_under_any_space_group/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.13989](https://arxiv.org/abs/2512.13989)  
 **代码**: 无  

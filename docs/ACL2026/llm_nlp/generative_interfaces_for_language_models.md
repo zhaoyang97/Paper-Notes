@@ -13,8 +13,12 @@ tags:
   - "自适应奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Interfaces for Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/](https://papernotes.org/ACL2026/llm_nlp/generative_interfaces_for_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.19227](https://arxiv.org/abs/2508.19227)  
 **代码**: https://github.com/SALT-NLP/GenUI  

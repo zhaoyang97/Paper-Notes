@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenVoxel: Training-Free Grouping and Captioning Voxels for Open-Vocabulary 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/](https://papernotes.org/CVPR2026/3d_understanding/openvoxel_training-free_grouping_and_captioning_voxels_for_open-vocabulary_3d_sc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_OpenVoxel_Training-Free_Grouping_and_Captioning_Voxels_for_Open-Vocabulary_3D_Scene_CVPR_2026_paper.html)  
 **代码**: 无（论文称将开源，"The code will be open"）  

@@ -13,8 +13,12 @@ tags:
   - "creative sketch"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/vq-sgen_a_vector_quantized_stroke_representation_for_creative_sketch_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQ-SGen: A Vector Quantized Stroke Representation for Creative Sketch Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/vq-sgen_a_vector_quantized_stroke_representation_for_creative_sketch_generation/](https://papernotes.org/ICCV2025/model_compression/vq-sgen_a_vector_quantized_stroke_representation_for_creative_sketch_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16446](https://arxiv.org/abs/2411.16446)  
 **代码**: [项目页面](https://enigma-li.github.io/projects/VQ-SGen/VQ-SGen.html)  

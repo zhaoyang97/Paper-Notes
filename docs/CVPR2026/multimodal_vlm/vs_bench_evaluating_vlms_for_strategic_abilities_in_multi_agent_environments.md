@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VS-Bench: Evaluating VLMs for Strategic Abilities in Multi-Agent Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/](https://papernotes.org/CVPR2026/multimodal_vlm/vs_bench_evaluating_vlms_for_strategic_abilities_in_multi_agent_environments/)  
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2506.02387](https://arxiv.org/abs/2506.02387)  
 **代码**: [GitHub](https://github.com/VS-Bench/VS-Bench)  

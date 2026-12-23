@@ -13,8 +13,12 @@ tags:
   - "plug-in 修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/](https://papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04363](https://arxiv.org/abs/2605.04363)  
 **代码**: https://github.com/seunghan96/DistPFN (有)  

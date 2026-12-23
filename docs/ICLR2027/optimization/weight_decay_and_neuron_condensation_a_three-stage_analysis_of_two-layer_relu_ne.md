@@ -13,8 +13,12 @@ tags:
   - "神经正切核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/](https://papernotes.org/ICLR2027/optimization/weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04533](https://arxiv.org/abs/2610.04533)  
 **OpenReview**: [https://openreview.net/forum?id=Gsk2rxmUh6](https://openreview.net/forum?id=Gsk2rxmUh6)  

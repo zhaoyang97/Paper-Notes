@@ -13,8 +13,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL Makes MLLMs See Better Than SFT
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/](https://papernotes.org/ICLR2026/multimodal_vlm/rl_makes_mllms_see_better_than_sft/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3gM6HwHvnc](https://openreview.net/forum?id=3gM6HwHvnc)  
 **代码**: https://github.com/junha1125/PIVOT  

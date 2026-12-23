@@ -13,8 +13,12 @@ tags:
   - "并行推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Test-Time Scaling for Latent Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/](https://papernotes.org/ACL2026/llm_reasoning/parallel_test-time_scaling_for_latent_reasoning_models/)  
 **会议**: ACL 2026 Main Conference  
 **arXiv**: [2510.07745](https://arxiv.org/abs/2510.07745)  
 **代码**: 无  

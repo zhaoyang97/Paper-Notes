@@ -13,8 +13,12 @@ tags:
   - "少样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes
 
+**网页版**: [https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/](https://papernotes.org/ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.01726](https://arxiv.org/abs/2505.01726)  
 **代码**: [https://jliu4ai.github.io/NPISeg3D_projectpage/](https://jliu4ai.github.io/NPISeg3D_projectpage/)  

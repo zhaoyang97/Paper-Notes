@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReTool: Reinforcement Learning for Strategic Tool Use in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/retool_reinforcement_learning_for_strategic_tool_use_in_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tRk1nofSmz](https://openreview.net/forum?id=tRk1nofSmz)  
 **代码**: 待确认  

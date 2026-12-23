@@ -13,8 +13,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence-Based Decoding is Provably Efficient for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/](https://papernotes.org/NeurIPS2026/llm_nlp/confidence_based_decoding_is_provably_efficient_for_diffusion_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.22248](https://arxiv.org/abs/2603.22248)  
 **领域**: LLM 其他  

@@ -14,8 +14,12 @@ tags:
   - "LLM training efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URLs Help, Topics Guide: Understanding Metadata Utility in LLM Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/](https://papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16570](https://arxiv.org/abs/2505.16570)  
 **代码**: 有（见论文链接）  

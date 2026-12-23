@@ -13,8 +13,12 @@ tags:
   - "自回归 rollout"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Orbital Transformers for Predicting Wavefunctions in Time-Dependent Density Functional Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/](https://papernotes.org/ICLR2026/physics/orbital_transformers_for_predicting_wavefunctions_in_time-dependent_density_func/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=06I7jcrkW2](https://openreview.net/forum?id=06I7jcrkW2)  
 **代码**: https://github.com/divelab/AIRS/ （作为 AIRS 库一部分）  

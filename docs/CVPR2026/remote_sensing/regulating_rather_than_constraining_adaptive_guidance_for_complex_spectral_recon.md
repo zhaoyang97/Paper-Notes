@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regulating Rather than Constraining: Adaptive Guidance for Complex Spectral Reconstruction in Pansharpening
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/](https://papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Regulating_Rather_than_Constraining_Adaptive_Guidance_for_Complex_Spectral_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/Geo-Tell/DANet  

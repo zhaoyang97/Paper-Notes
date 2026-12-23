@@ -13,8 +13,12 @@ tags:
   - "因果生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/](https://papernotes.org/ICLR2026/reinforcement_learning/ada-diffuser_latent-aware_adaptive_diffusion_for_decision-making/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PKifFVXtSR](https://openreview.net/forum?id=PKifFVXtSR)  
 **代码**: 项目页 <https://sites.google.com/view/ada-diffuser>  

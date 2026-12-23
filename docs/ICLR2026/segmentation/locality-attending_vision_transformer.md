@@ -14,8 +14,12 @@ tags:
   - "分割改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-Attending Vision Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/](https://papernotes.org/ICLR2026/segmentation/locality-attending_vision_transformer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04892](https://arxiv.org/abs/2603.04892)  
 **代码**: [GitHub](https://github.com/sinahmr/LocAtViT/)  

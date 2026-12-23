@@ -13,8 +13,12 @@ tags:
   - "组合式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Decompositional Human Motion Generation with Energy-Based Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/](https://papernotes.org/CVPR2026/human_understanding/towards_decompositional_human_motion_generation_with_energy-based_diffusion_mode/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Towards_Decompositional_Human_Motion_Generation_with_Energy-Based_Diffusion_Models_CVPR_2026_paper.html)  
 **项目页**: https://jiro-zhang.github.io/DeMoGen/  

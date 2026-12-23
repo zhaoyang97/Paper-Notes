@@ -12,8 +12,12 @@ tags:
   - "对照评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-Constrained Adaptive Coverage Search for Knowledge Extraction Attacks against Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/](https://papernotes.org/AAAI2027/llm_safety/tree-constrained_adaptive_coverage_search_for_knowledge_extraction_attacks_again/)  
 **会议**: AAAI 2027 批次（仅按作者自报口径，未核验正式录用）  
 **arXiv**: [2612.00801](https://arxiv.org/abs/2612.00801)  
 **领域**: 安全  

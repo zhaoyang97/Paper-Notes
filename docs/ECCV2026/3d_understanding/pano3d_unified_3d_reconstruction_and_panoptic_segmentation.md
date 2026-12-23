@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pano3D: Unified 3D Reconstruction and Panoptic Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/](https://papernotes.org/ECCV2026/3d_understanding/pano3d_unified_3d_reconstruction_and_panoptic_segmentation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.14307](https://arxiv.org/abs/2606.14307)   
 **论文**: [项目主页 victorbbt.github.io/Pano3D](https://victorbbt.github.io/Pano3D)  

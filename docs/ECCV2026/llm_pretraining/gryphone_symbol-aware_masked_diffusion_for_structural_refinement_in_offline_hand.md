@@ -13,8 +13,12 @@ tags:
   - "迭代精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GryphOne: Symbol-Aware Masked Diffusion for Structural Refinement in Offline Handwritten Mathematical Expression Recognition
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/](https://papernotes.org/ECCV2026/llm_pretraining/gryphone_symbol-aware_masked_diffusion_for_structural_refinement_in_offline_hand/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.03370](https://arxiv.org/abs/2602.03370)  
 **代码**: 无  

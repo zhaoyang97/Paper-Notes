@@ -12,8 +12,12 @@ tags:
   - "黑盒防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness via Referencing: Defending against Prompt Injection Attacks by Referencing the Executed Instruction
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/](https://papernotes.org/ACL2026/llm_safety/robustness_via_referencing_defending_against_prompt_injection_attacks_by_referen/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2504.20472](https://arxiv.org/abs/2504.20472)  
 **代码**: [https://github.com/LukeChen-go/robust-via-ref](https://github.com/LukeChen-go/robust-via-ref)  

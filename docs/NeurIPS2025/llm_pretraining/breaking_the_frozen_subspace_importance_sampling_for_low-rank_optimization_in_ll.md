@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Frozen Subspace: Importance Sampling for Low-Rank Optimization in LLM Pretraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/](https://papernotes.org/NeurIPS2025/llm_pretraining/breaking_the_frozen_subspace_importance_sampling_for_low-rank_optimization_in_ll/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05790](https://arxiv.org/abs/2502.05790)  
 **代码**: 无  

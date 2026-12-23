@@ -13,8 +13,12 @@ tags:
   - "类注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Saliency-Driven Token Merging for Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/](https://papernotes.org/CVPR2026/vlm_efficiency/saliency-driven_token_merging_for_vision_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Saliency-Driven_Token_Merging_for_Vision_Transformers_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  

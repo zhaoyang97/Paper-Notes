@@ -13,8 +13,12 @@ tags:
   - "运动学建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Artiverse: A Diverse and Physically Grounded Dataset for Articulated Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/](https://papernotes.org/CVPR2026/3d_understanding/artiverse_a_diverse_and_physically_grounded_dataset_for_articulated_objects/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Iliash_Artiverse_A_Diverse_and_Physically_Grounded_Dataset_for_Articulated_Objects_CVPR_2026_paper.html)  
 **代码**: 项目页 https://3dlg-hcvc.github.io/artiverse/ （数据/代码待发布）  

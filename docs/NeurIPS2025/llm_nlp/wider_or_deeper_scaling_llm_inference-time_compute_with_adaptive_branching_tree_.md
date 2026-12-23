@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wider or Deeper: Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/](https://papernotes.org/NeurIPS2025/llm_nlp/wider_or_deeper_scaling_llm_inference-time_compute_with_adaptive_branching_tree_/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.04412](https://arxiv.org/abs/2503.04412)  
 **代码**: [GitHub](https://github.com/SakanaAI/treequest)  

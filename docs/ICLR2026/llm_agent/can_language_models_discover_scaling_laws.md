@@ -13,8 +13,12 @@ tags:
   - "超人表现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Language Models Discover Scaling Laws?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/](https://papernotes.org/ICLR2026/llm_agent/can_language_models_discover_scaling_laws/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TPTtWC0pGk](https://openreview.net/forum?id=TPTtWC0pGk)  
 **代码**: 已开源（论文提供 Website / HuggingFace / GitHub 链接）  

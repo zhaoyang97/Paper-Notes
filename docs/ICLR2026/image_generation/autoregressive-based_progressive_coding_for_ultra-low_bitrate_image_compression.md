@@ -13,8 +13,12 @@ tags:
   - "无损熵编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive-based Progressive Coding for Ultra-Low Bitrate Image Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/](https://papernotes.org/ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FXu4G5T5QZ](https://openreview.net/forum?id=FXu4G5T5QZ)  
 **代码**: https://github.com/Joanna-0421/ARPC  

@@ -13,8 +13,12 @@ tags:
   - "领域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From IDs to Semantics: A Generative Framework for Cross-Domain Recommendation with Adaptive Semantic Tokenization
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/](https://papernotes.org/AAAI2026/recommender/from_ids_to_semantics_a_generative_framework_for_cross-domain_recommendation_wit/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08006](https://arxiv.org/abs/2511.08006)  
 **代码**: [https://github.com/hupeiyu21/GenCDR](https://github.com/hupeiyu21/GenCDR)  

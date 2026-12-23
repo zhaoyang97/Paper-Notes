@@ -13,8 +13,12 @@ tags:
   - "人-场景交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncMos: Scalable Motion Synchronisation for Multi-Agent Scene Interaction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/](https://papernotes.org/CVPR2026/human_understanding/syncmos_scalable_motion_synchronisation_for_multi-agent_scene_interaction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SyncMos_Scalable_Motion_Synchronisation_for_Multi-Agent_Scene_Interaction_CVPR_2026_paper.html)  
 **代码**: 无  

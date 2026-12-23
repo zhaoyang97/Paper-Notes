@@ -13,8 +13,12 @@ tags:
   - "latent context"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics-Aligned Latent Imagination in Contextual World Models for Zero-Shot Generalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/](https://papernotes.org/NeurIPS2025/reinforcement_learning/dynamics-aligned_latent_imagination_in_contextual_world_models_for_zero-shot_gen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.20294](https://arxiv.org/abs/2508.20294)  
 **代码**: [github.com/frankroeder/DALI](https://github.com/frankroeder/DALI)  

@@ -13,8 +13,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Locomotion and Motion Imitation for Humanoid Policy Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/](https://papernotes.org/NeurIPS2025/robotics/adversarial_locomotion_and_motion_imitation_for_humanoid_policy_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.14305](https://arxiv.org/abs/2504.14305)  
 **代码**: [项目页面](https://almi-humanoid.github.io)  

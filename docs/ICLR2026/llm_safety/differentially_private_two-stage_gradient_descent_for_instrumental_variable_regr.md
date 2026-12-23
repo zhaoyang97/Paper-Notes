@@ -13,8 +13,12 @@ tags:
   - "有限样本收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Two-Stage Gradient Descent for Instrumental Variable Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/](https://papernotes.org/ICLR2026/llm_safety/differentially_private_two-stage_gradient_descent_for_instrumental_variable_regr/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XQDy4obYLZ](https://openreview.net/forum?id=XQDy4obYLZ)  
 **代码**: 待确认  

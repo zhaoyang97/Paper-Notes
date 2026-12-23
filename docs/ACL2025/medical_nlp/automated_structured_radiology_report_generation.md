@@ -13,8 +13,12 @@ tags:
   - "评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Structured Radiology Report Generation
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/](https://papernotes.org/ACL2025/medical_nlp/automated_structured_radiology_report_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24223](https://arxiv.org/abs/2505.24223)  
 **代码**: [huggingface.co/StanfordAIMI](https://huggingface.co/StanfordAIMI)  

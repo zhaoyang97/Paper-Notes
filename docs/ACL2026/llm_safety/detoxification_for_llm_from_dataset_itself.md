@@ -13,8 +13,12 @@ tags:
   - "毒性缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detoxification for LLM from Dataset Itself
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/](https://papernotes.org/ACL2026/llm_safety/detoxification_for_llm_from_dataset_itself/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19124](https://arxiv.org/abs/2604.19124)  
 **代码**: [GitHub](https://github.com/)  

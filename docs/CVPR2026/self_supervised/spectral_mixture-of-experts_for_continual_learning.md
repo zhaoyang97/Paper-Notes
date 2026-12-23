@@ -13,8 +13,12 @@ tags:
   - "一致性投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Mixture-of-Experts for Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/](https://papernotes.org/CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Spectral_Mixture-of-Experts_for_Continual_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/ouycc/Spectral_MoE  

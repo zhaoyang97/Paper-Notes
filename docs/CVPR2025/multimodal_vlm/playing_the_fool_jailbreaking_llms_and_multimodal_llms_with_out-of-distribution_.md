@@ -13,8 +13,12 @@ tags:
   - "数据变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Playing the Fool: Jailbreaking LLMs and Multimodal LLMs with Out-of-Distribution Strategy
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/](https://papernotes.org/CVPR2025/multimodal_vlm/playing_the_fool_jailbreaking_llms_and_multimodal_llms_with_out-of-distribution_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20823](https://arxiv.org/abs/2503.20823)  
 **代码**: [https://github.com/naver-ai/JOOD](https://github.com/naver-ai/JOOD)  

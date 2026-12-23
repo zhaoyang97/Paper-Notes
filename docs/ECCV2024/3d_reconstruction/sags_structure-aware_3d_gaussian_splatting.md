@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGS: Structure-Aware 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19149](https://arxiv.org/abs/2404.19149)  
 **代码**: [有](https://eververas.github.io/SAGS/)  

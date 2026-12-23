@@ -13,8 +13,12 @@ tags:
   - "Langevin 动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithfulness Under the Distribution: A New Look at Attribution Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/](https://papernotes.org/ICLR2026/interpretability/faithfulness_under_the_distribution_a_new_look_at_attribution_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FF14TqjU3e](https://openreview.net/forum?id=FF14TqjU3e)  
 **代码**: [https://github.com/LMBTough/FUD](https://github.com/LMBTough/FUD)  

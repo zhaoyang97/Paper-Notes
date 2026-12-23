@@ -12,8 +12,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Text-Image Interleaved Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/](https://papernotes.org/ACL2025/others/towards_text-image_interleaved_retrieval/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.12799](https://arxiv.org/abs/2502.12799)  
 **代码**: [https://github.com/vec-ai/wikiHow-TIIR](https://github.com/vec-ai/wikiHow-TIIR)  

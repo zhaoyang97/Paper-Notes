@@ -12,8 +12,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Modularity Networks with Diversity-Preserving Regularization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/](https://papernotes.org/NeurIPS2025/interpretability/deep_modularity_networks_with_diversity-preserving_regularization/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2501.13451](https://arxiv.org/abs/2501.13451)  
 **代码**: [YasminSalehi/DMoN-DPR](https://github.com/YasminSalehi/DMoN-DPR)  

@@ -13,8 +13,12 @@ tags:
   - "主观异质性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAREBench: Evaluating LLMs' Emotion Understanding by Assessing Cognitive Appraisal Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/](https://papernotes.org/NeurIPS2026/llm_evaluation/carebench_evaluating_llms_emotion_understanding_by_assessing_cognitive_appraisal/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17176](https://arxiv.org/abs/2605.17176)  
 **OpenReview**: [https://openreview.net/forum?id=WwTZWhjAvk](https://openreview.net/forum?id=WwTZWhjAvk)  

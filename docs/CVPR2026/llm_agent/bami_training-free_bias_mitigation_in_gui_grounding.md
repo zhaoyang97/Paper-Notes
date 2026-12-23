@@ -13,8 +13,12 @@ tags:
   - "由粗到精"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAMI: Training-Free Bias Mitigation in GUI Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/](https://papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06664](https://arxiv.org/abs/2605.06664)  
 **代码**: https://github.com/Neur-IO/BAMI (有)  

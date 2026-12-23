@@ -13,8 +13,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE-VL: Modeling Unified VLM through Semantic Discrete Encoding
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/](https://papernotes.org/ICCV2025/multimodal_vlm/musevl_modeling_unified_vlm_through_semantic_discrete_encodi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17762](https://arxiv.org/abs/2411.17762)  
 **代码**: 无  

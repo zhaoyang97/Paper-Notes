@@ -13,8 +13,12 @@ tags:
   - "协同优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Single Solution: Multi-Hypothesis Collaborative Deep Unfolding Network for Image Compressive Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/](https://papernotes.org/CVPR2026/optimization/beyond_single_solution_multi-hypothesis_collaborative_deep_unfolding_network_for/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.03666](https://arxiv.org/abs/2606.03666)  
 **代码**: 无（论文未提供）  

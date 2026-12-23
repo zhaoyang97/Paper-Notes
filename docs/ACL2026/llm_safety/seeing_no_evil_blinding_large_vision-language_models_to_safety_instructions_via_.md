@@ -13,8 +13,12 @@ tags:
   - "大视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/](https://papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10299](https://arxiv.org/abs/2604.10299)  
 **代码**: [github.com/Landsayy/AttentionJailbreak](https://github.com/Landsayy/AttentionJailbreak)  

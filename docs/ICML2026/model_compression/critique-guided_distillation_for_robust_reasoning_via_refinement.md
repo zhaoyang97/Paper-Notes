@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critique-Guided Distillation for Robust Reasoning via Refinement
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/](https://papernotes.org/ICML2026/model_compression/critique-guided_distillation_for_robust_reasoning_via_refinement/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.11628](https://arxiv.org/abs/2505.11628)  
 **代码**: 论文未公开仓库链接  

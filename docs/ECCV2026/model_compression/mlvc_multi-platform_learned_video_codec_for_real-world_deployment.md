@@ -13,8 +13,12 @@ tags:
   - "DCVC-RT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MLVC: 面向真实部署的多平台学习式视频编解码器
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/](https://papernotes.org/ECCV2026/model_compression/mlvc_multi-platform_learned_video_codec_for_real-world_deployment/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28027](https://arxiv.org/abs/2606.28027)   
 **代码**: 论文声明 "Code will be released"（发表时未放出）  

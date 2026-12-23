@@ -13,8 +13,12 @@ tags:
   - "无人机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TDCNet: Spatio-Temporal Context Learning with Temporal Difference Convolution for Moving IRSTD
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/](https://papernotes.org/AAAI2026/remote_sensing/spatio-temporal_context_learning_with_temporal_difference_convolution_for_moving/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09352](https://arxiv.org/abs/2511.09352)  
 **代码**: [https://github.com/IVPLaboratory/TDCNet](https://github.com/IVPLaboratory/TDCNet)  

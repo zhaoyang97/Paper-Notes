@@ -14,8 +14,12 @@ tags:
   - "个性化联邦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-pass Personalized Subgraph Federated Recommendation
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/](https://papernotes.org/ICLR2026/recommender/low-pass_personalized_subgraph_federated_recommendation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SSd3GENRAU](https://openreview.net/forum?id=SSd3GENRAU)  
 **代码**: 待确认  

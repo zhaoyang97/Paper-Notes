@@ -13,8 +13,12 @@ tags:
   - "英语教学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPT-4 as a Homework Tutor can Improve Student Engagement and Learning Outcomes
 
+**网页版**: [https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/](https://papernotes.org/ACL2025/others/gpt-4_as_a_homework_tutor_can_improve_student_engagement_and_learning_outcomes/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.15981](https://arxiv.org/abs/2409.15981)  
 **代码**: 未公开  

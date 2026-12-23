@@ -14,8 +14,12 @@ tags:
   - "外生变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonnet: Spectral Operator Neural Network for Multivariable Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/](https://papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2505.15312](https://arxiv.org/abs/2505.15312)  
 **代码**: [https://github.com/ClaudiaShu/Sonnet](https://github.com/ClaudiaShu/Sonnet)  

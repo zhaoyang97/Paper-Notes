@@ -14,8 +14,12 @@ tags:
   - "代码辅助推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/ice_cream_doesnt_cause_drowning_benchmarking_llms_against_statistical_pitfalls_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ice Cream Doesn't Cause Drowning: Benchmarking LLMs Against Statistical Pitfalls in Causal Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/ice_cream_doesnt_cause_drowning_benchmarking_llms_against_statistical_pitfalls_i/](https://papernotes.org/ICLR2026/causal_inference/ice_cream_doesnt_cause_drowning_benchmarking_llms_against_statistical_pitfalls_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MGMG7yQ18v](https://openreview.net/forum?id=MGMG7yQ18v)  
 **代码**: CausalPitfalls（论文标注公开，仓库待确认）  

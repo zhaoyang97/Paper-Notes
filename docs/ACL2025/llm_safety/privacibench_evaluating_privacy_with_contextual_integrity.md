@@ -13,8 +13,12 @@ tags:
   - "AI Act"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrivaCI-Bench: Evaluating Privacy with Contextual Integrity and Legal Compliance
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/](https://papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17041](https://arxiv.org/abs/2502.17041)  
 **代码**: [https://github.com/HKUST-KnowComp/PrivaCI-Bench](https://github.com/HKUST-KnowComp/PrivaCI-Bench)  

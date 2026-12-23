@@ -13,8 +13,12 @@ tags:
   - "文本到图像安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erasing More Than Intended? How Concept Erasure Degrades the Generation of Non-Target Concepts
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/](https://papernotes.org/ICCV2025/image_generation/erasing_more_than_intended_how_concept_erasure_degrades_the_generation_of_non-ta/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.09833](https://arxiv.org/abs/2501.09833)  
 **代码**: 无  

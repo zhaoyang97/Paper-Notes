@@ -13,8 +13,12 @@ tags:
   - "奖励塑形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground-Compose-Reinforce: Grounding Language in Agentic Behaviours using Limited Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/](https://papernotes.org/NeurIPS2025/llm_agent/ground-compose-reinforce_grounding_language_in_agentic_behaviours_using_limited_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.10741](https://arxiv.org/abs/2507.10741)  
 **代码**: [github](https://github.com/andrewli77/ground-compose-reinforce)  

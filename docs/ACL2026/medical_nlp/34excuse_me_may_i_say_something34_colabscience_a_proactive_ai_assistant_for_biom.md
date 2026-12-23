@@ -13,8 +13,12 @@ tags:
   - "生物医学对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Excuse Me, May I Say Something…" CoLabScience: A Proactive AI Assistant for Biomedical Discovery
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/](https://papernotes.org/ACL2026/medical_nlp/34excuse_me_may_i_say_something34_colabscience_a_proactive_ai_assistant_for_biom/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15588](https://arxiv.org/abs/2604.15588)  
 **代码**: [https://github.com/YANGWU001/CoLabScience](https://github.com/YANGWU001/CoLabScience)  

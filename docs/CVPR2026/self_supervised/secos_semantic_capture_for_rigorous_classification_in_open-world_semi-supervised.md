@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SECOS: Semantic Capture for Rigorous Classification in Open-World Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/](https://papernotes.org/CVPR2026/self_supervised/secos_semantic_capture_for_rigorous_classification_in_open-world_semi-supervised/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.27596](https://arxiv.org/abs/2604.27596)  
 **代码**: https://github.com/ganchi-huanggua/OSSL-Classification (有)  

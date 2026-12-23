@@ -13,8 +13,12 @@ tags:
   - "语义一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ambiguity-aware Truncated Flow Matching for Ambiguous Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/](https://papernotes.org/AAAI2026/medical_imaging/ambiguity-aware_truncated_flow_matching_for_ambiguous_medica/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06857v2](https://arxiv.org/abs/2511.06857v2)  
 **代码**: [https://github.com/PerceptionComputingLab/ATFM](https://github.com/PerceptionComputingLab/ATFM)  

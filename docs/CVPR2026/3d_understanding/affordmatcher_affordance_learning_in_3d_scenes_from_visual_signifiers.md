@@ -13,8 +13,12 @@ tags:
   - "零样本分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordMatcher: Affordance Learning in 3D Scenes from Visual Signifiers
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/](https://papernotes.org/CVPR2026/3d_understanding/affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27970](https://arxiv.org/abs/2603.27970)  
 **代码**: [Project Page](https://aioz-ai.github.io/AffordMatcher/)  

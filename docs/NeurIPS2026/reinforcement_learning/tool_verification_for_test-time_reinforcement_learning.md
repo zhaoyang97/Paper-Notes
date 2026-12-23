@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tool Verification for Test-Time Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/tool_verification_for_test-time_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02203](https://arxiv.org/abs/2603.02203)  
 **OpenReview**: [https://openreview.net/forum?id=Jd7P3rhNnN](https://openreview.net/forum?id=Jd7P3rhNnN)  

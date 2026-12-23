@@ -12,8 +12,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Capacity Matters: A Proof-of-Concept for Transformer Memorization on Real-World Data
 
+**网页版**: [https://papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/](https://papernotes.org/ACL2025/others/capacity_matters_a_proof-of-concept_for_transformer_memorization_on_real-world_d/)  
 **会议**: ACL 2025 (L2M2 Workshop)  
 **arXiv**: [2506.14704](https://arxiv.org/abs/2506.14704)  
 **代码**: [有](https://github.com/um-dacs-nlp/capacity/)  

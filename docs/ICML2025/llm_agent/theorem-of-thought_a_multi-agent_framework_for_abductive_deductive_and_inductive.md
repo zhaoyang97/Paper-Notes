@@ -14,8 +14,12 @@ tags:
   - "推理图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theorem-of-Thought: A Multi-Agent Framework for Abductive, Deductive, and Inductive Reasoning in Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/](https://papernotes.org/ICML2025/llm_agent/theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07106](https://arxiv.org/abs/2506.07106)  
 **代码**: [https://github.com/KurbanIntelligenceLab/theorem-of-thought](https://github.com/KurbanIntelligenceLab/theorem-of-thought)  

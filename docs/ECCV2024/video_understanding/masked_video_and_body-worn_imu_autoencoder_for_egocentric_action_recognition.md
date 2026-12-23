@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Video and Body-worn IMU Autoencoder for Egocentric Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.06628](https://arxiv.org/abs/2407.06628)  
 **代码**: 无  

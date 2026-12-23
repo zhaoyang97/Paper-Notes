@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Image as Its Own Reward: Reinforcement Learning with Adversarial Reward for Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/](https://papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Image_as_Its_Own_Reward_Reinforcement_Learning_with_Adversarial_CVPR_2026_paper.html)  
 **代码**: https://github.com/showlab/Adv-GRPO  

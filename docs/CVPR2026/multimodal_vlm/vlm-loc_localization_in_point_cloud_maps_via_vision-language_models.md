@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Loc: Localization in Point Cloud Maps via Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-loc_localization_in_point_cloud_maps_via_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09826](https://arxiv.org/abs/2603.09826)  
 **代码**: 有（见论文仓库）  

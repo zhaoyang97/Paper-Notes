@@ -12,8 +12,12 @@ tags:
   - "sensitive embedding indices"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/hallucination_detox_send/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucination Detox: Sensitivity Dropout (SenD) for Large Language Model Training
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/hallucination_detox_send/](https://papernotes.org/ACL2025/hallucination/hallucination_detox_send/)  
 **会议/期刊**: ACL 2025  
 **arXiv**: [2410.15460](https://arxiv.org/abs/2410.15460)  
 **代码**: [GitHub](https://github.com/EMZEDI/SEND)  

@@ -13,8 +13,12 @@ tags:
   - "元学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Combination of Sample Selection Strategies for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/](https://papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2402.03038](https://arxiv.org/abs/2402.03038)  
 **代码**: [https://github.com/kinit-sk/ACSESS](https://github.com/kinit-sk/ACSESS)  

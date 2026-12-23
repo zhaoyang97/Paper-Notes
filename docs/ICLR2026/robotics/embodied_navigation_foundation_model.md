@@ -13,8 +13,12 @@ tags:
   - "多任务联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Navigation Foundation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/](https://papernotes.org/ICLR2026/robotics/embodied_navigation_foundation_model/)  
 **会议**: ICLR 2026  
 **项目主页**: https://pku-epic.github.io/NavFoM-Web/  
 **代码**: 论文接受后开源（pre-trained weights 一并公开）  

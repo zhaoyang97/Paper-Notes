@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Training Targets, Architectures and Data Quality for Universal Speech Enhancement
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/](https://papernotes.org/NeurIPS2026/audio_speech/rethinking_training_targets_architectures_and_data_quality_for_universal_speech_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02641](https://arxiv.org/abs/2603.02641)  
 **OpenReview**: [https://openreview.net/forum?id=RvRtBJQkGQ](https://openreview.net/forum?id=RvRtBJQkGQ)  

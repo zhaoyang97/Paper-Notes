@@ -13,8 +13,12 @@ tags:
   - "弱监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-guided Open-world Video Anomaly Detection under Weak Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/](https://papernotes.org/ICLR2026/video_understanding/language-guided_open-world_video_anomaly_detection_under_weak_supervision/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.13160](https://arxiv.org/abs/2503.13160)  
 **代码**: [GitHub](https://github.com/Kamino666/LaGoVAD-PreVAD)  

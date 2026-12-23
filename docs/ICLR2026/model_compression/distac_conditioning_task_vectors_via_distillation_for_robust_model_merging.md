@@ -14,8 +14,12 @@ tags:
   - "model confidence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DisTaC: Conditioning Task Vectors via Distillation for Robust Model Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/](https://papernotes.org/ICLR2026/model_compression/distac_conditioning_task_vectors_via_distillation_for_robust_model_merging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W70w5JCzdq](https://openreview.net/forum?id=W70w5JCzdq)  
 **代码**: [https://github.com/katoro8989/DisTaC](https://github.com/katoro8989/DisTaC)  

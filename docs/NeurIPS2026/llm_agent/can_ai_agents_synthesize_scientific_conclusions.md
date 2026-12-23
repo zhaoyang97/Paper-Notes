@@ -13,8 +13,12 @@ tags:
   - "循证医学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI Agents Synthesize Scientific Conclusions?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/](https://papernotes.org/NeurIPS2026/llm_agent/can_ai_agents_synthesize_scientific_conclusions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11337](https://arxiv.org/abs/2606.11337)  
 **OpenReview**: [https://openreview.net/forum?id=mWOGkdnMZp](https://openreview.net/forum?id=mWOGkdnMZp)  

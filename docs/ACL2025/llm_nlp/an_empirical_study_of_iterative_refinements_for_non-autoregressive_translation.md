@@ -13,8 +13,12 @@ tags:
   - "解码效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Empirical Study of Iterative Refinements for Non-Autoregressive Translation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/](https://papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/)  
 **会议**: ACL 2025  
 **领域**: 文本生成 / 机器翻译  
 **关键词**: 非自回归翻译, 迭代精修, 掩码语言模型, 翻译质量, 解码效率

@@ -13,8 +13,12 @@ tags:
   - "医学分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Text–Mask Consistency in Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/](https://papernotes.org/ICLR2026/medical_imaging/towards_text-mask_consistency_in_medical_image_segmentation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=riOevy2RwZ](https://openreview.net/forum?id=riOevy2RwZ)  
 **代码**: 无  

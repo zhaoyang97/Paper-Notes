@@ -13,8 +13,12 @@ tags:
   - "拓扑深度学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Simplicial Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/](https://papernotes.org/NeurIPS2025/autonomous_driving/continuous_simplicial_neural_networks/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2503.12919](https://arxiv.org/abs/2503.12919)  
 **代码**: [ArefEinizade2/COSIMO](https://github.com/ArefEinizade2/COSIMO)  

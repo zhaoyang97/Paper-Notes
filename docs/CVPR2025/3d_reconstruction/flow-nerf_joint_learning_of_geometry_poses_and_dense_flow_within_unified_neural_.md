@@ -13,8 +13,12 @@ tags:
   - "新视角流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-NeRF: Joint Learning of Geometry, Poses, and Dense Flow within Unified Neural Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/](https://papernotes.org/CVPR2025/3d_reconstruction/flow-nerf_joint_learning_of_geometry_poses_and_dense_flow_within_unified_neural_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10464](https://arxiv.org/abs/2503.10464)  
 **代码**: [https://zhengxunzhi.github.io/flownerf/](https://zhengxunzhi.github.io/flownerf/)  

@@ -12,8 +12,12 @@ tags:
   - "loss function"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Weak-to-Strong Generalization: Reverse KL vs. Forward KL
 
+**网页版**: [https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/](https://papernotes.org/ACL2025/others/revisiting_weak-to-strong_generalization_in_theory_and_practice_reverse_kl_vs_fo/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2502.11107](https://arxiv.org/abs/2502.11107)  
 **代码**: 无  

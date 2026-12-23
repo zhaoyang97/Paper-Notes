@@ -12,8 +12,12 @@ tags:
   - "神经切线核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Model and Data Sparsification via the Marginal Likelihood
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/](https://papernotes.org/ICML2026/image_restoration/joint_model_and_data_sparsification_via_the_marginal_likelihood/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29107](https://arxiv.org/abs/2605.29107)  
 **代码**: 待确认  

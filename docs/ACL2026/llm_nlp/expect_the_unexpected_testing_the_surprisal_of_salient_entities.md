@@ -13,8 +13,12 @@ tags:
   - "语篇结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expect the Unexpected? Testing the Surprisal of Salient Entities
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/](https://papernotes.org/ACL2026/llm_nlp/expect_the_unexpected_testing_the_surprisal_of_salient_entities/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.10724](https://arxiv.org/abs/2604.10724)  
 **代码**: 无  

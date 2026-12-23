@@ -13,8 +13,12 @@ tags:
   - "视听一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignSep: Temporally-Aligned Video-Queried Sound Separation with Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/](https://papernotes.org/ICLR2026/audio_speech/alignsep_temporally-aligned_video-queried_sound_separation_with_flow_matching/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DVDkFcxU1D](https://openreview.net/forum?id=DVDkFcxU1D)  
 **代码**: https://AlignSep.github.io （项目页，承诺录用后开源）  

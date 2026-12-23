@@ -13,8 +13,12 @@ tags:
   - "软注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/](https://papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=emkvZ7NanK](https://openreview.net/forum?id=emkvZ7NanK)  
 **代码**: https://github.com/AdityaLab/ShifTS  

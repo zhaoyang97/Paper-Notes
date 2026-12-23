@@ -13,8 +13,12 @@ tags:
   - "社交媒体分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparative Analysis of Multilingual Hate Speech Detection
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/](https://papernotes.org/ACL2025/multilingual_mt/comparative_analysis_of_multilingual_hate_speech_detection/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多语言翻译  

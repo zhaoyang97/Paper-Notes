@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-subject Open-set Personalization in Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/](https://papernotes.org/CVPR2025/video_generation/multi-subject_open-set_personalization_in_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.06187](https://arxiv.org/abs/2501.06187)  
 **代码**: [https://github.com/snap-research/MSRVTT-Personalization](https://github.com/snap-research/MSRVTT-Personalization) (有，benchmark 代码)  

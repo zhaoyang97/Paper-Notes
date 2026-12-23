@@ -13,8 +13,12 @@ tags:
   - "自监督表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Label or Not to Label: PALM – A Predictive Model for Evaluating Sample Efficiency in Active Learning Models
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/](https://papernotes.org/ICCV2025/self_supervised/to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15381](https://arxiv.org/abs/2507.15381)  
 **代码**: [github.com/juliamachnio/PALM](https://github.com/juliamachnio/PALM)  

@@ -13,8 +13,12 @@ tags:
   - "视频异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Time in Static Classifiers
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/](https://papernotes.org/AAAI2026/video_understanding/learning_time_in_static_classifiers/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12321](https://arxiv.org/abs/2511.12321)  
 **代码**: [https://github.com/Darcyddx/time-seq](https://github.com/Darcyddx/time-seq)  

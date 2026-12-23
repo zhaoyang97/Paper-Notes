@@ -13,8 +13,12 @@ tags:
   - "LLM训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TawPipe: Topology-Aware Weight Pipeline Parallelism for Accelerating Long-Context Large Models Training
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/](https://papernotes.org/AAAI2026/autonomous_driving/tawpipe_topology-aware_weight_pipeline_parallelism_for_accelerating_long-context/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09741](https://arxiv.org/abs/2511.09741)  
 **代码**: [github.com/wuhouming/TawPipe](https://github.com/wuhouming/TawPipe)  

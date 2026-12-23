@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/](https://papernotes.org/CVPR2026/multimodal_vlm/trivia_self-supervised_fine-tuning_of_vision-language_models_for_table_recogniti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.01248](https://arxiv.org/abs/2512.01248)  
 **代码**: [https://github.com/HKU-TASR/TRivia](https://github.com/HKU-TASR/TRivia)  

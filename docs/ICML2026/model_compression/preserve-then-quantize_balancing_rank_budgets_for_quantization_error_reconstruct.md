@@ -13,8 +13,12 @@ tags:
   - "秩预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve-Then-Quantize: Balancing Rank Budgets for Quantization Error Reconstruction in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/](https://papernotes.org/ICML2026/model_compression/preserve-then-quantize_balancing_rank_budgets_for_quantization_error_reconstruct/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02001](https://arxiv.org/abs/2602.02001)  
 **代码**: https://ai-isl.github.io/srr (项目页)  

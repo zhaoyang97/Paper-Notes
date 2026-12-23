@@ -13,8 +13,12 @@ tags:
   - "任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt2Reward: Adapting Video-Language Models to Generalizable Robotic Rewards via Failure Prompts
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.14872](https://arxiv.org/abs/2407.14872)  
 **代码**: 无  

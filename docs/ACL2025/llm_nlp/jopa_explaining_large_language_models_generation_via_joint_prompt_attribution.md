@@ -13,8 +13,12 @@ tags:
   - "generation explanation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JoPA: Explaining Large Language Model's Generation via Joint Prompt Attribution
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/](https://papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/)  
 **会议**: ACL 2025  
 **arXiv**: [2405.20404](https://arxiv.org/abs/2405.20404)  
 **代码**: [https://github.com/yuruic/JoPA](https://github.com/yuruic/JoPA)  

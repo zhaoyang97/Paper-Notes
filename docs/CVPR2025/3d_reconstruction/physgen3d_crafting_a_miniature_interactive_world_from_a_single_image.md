@@ -13,8 +13,12 @@ tags:
   - "图像到视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysGen3D: Crafting a Miniature Interactive World from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/](https://papernotes.org/CVPR2025/3d_reconstruction/physgen3d_crafting_a_miniature_interactive_world_from_a_single_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20746](https://arxiv.org/abs/2503.20746)  
 **代码**: 无（项目页面: [https://by-luckk.github.io/PhysGen3D](https://by-luckk.github.io/PhysGen3D)）  

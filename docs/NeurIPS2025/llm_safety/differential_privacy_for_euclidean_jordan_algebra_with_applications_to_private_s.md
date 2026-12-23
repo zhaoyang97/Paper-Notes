@@ -13,8 +13,12 @@ tags:
   - "Gaussian Mechanism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differential Privacy for Euclidean Jordan Algebra with Applications to Private Symmetric Cone Programming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/](https://papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.16915](https://arxiv.org/abs/2509.16915)  
 **代码**: 无  

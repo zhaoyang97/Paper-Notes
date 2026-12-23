@@ -13,8 +13,12 @@ tags:
   - "工具编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking LLM Tool-Use in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/](https://papernotes.org/ICLR2026/llm_agent/benchmarking_llm_tool-use_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yz7fL5vfpn](https://openreview.net/forum?id=yz7fL5vfpn)  
 **代码**: https://github.com/yupeijei1997/WildToolBench  

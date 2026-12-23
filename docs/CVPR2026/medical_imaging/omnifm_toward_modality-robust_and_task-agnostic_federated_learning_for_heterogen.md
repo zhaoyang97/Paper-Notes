@@ -13,8 +13,12 @@ tags:
   - "任务无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniFM: Toward Modality-Robust and Task-Agnostic Federated Learning for Heterogeneous Medical Imaging
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/](https://papernotes.org/CVPR2026/medical_imaging/omnifm_toward_modality-robust_and_task-agnostic_federated_learning_for_heterogen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21660](https://arxiv.org/abs/2603.21660)  
 **代码**: 无  

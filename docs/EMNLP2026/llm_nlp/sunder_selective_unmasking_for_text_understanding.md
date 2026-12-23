@@ -13,8 +13,12 @@ tags:
   - "双向注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUNDER: Selective Unmasking for Text Understanding
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/](https://papernotes.org/EMNLP2026/llm_nlp/sunder_selective_unmasking_for_text_understanding/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.825/)  
 **代码**: [https://github.com/alphaeusdm/SUNDER.git](https://github.com/alphaeusdm/SUNDER.git)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHAN: Asymmetric Hierarchical Attention Network for Identical Twin Face Verification
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/](https://papernotes.org/AAAI2026/human_understanding/ahan_asymmetric_hierarchical_attention_network_for_identical/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.21503](https://arxiv.org/abs/2602.21503)  
 **代码**: 暂无  

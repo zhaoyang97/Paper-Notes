@@ -14,8 +14,12 @@ tags:
   - "图核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WILTing Trees: Interpreting the Distance Between MPNN Embeddings
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/](https://papernotes.org/ICML2025/graph_learning/wilting_trees_interpreting_the_distance_between_mpnn_embeddings/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.24642](https://arxiv.org/abs/2505.24642)  
 **代码**: 无  

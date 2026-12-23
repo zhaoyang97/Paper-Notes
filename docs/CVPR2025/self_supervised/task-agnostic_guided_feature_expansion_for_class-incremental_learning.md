@@ -12,8 +12,12 @@ tags:
   - "特征碰撞"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Agnostic Guided Feature Expansion for Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/](https://papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00823](https://arxiv.org/abs/2503.00823)  
 **代码**: [GitHub](https://github.com/bwnzheng/TagFex_CVPR2025)  

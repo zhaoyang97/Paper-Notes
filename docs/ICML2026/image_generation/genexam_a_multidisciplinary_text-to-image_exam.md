@@ -13,8 +13,12 @@ tags:
   - "GPT-Image-1.5"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenExam: A Multidisciplinary Text-to-Image Exam
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/](https://papernotes.org/ICML2026/image_generation/genexam_a_multidisciplinary_text-to-image_exam/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.14232](https://arxiv.org/abs/2509.14232)  
 **代码**: https://github.com/OpenGVLab/GenExam (有)  

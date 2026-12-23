@@ -13,8 +13,12 @@ tags:
   - "等变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Direction Perception via Atomic Dot-Product Operators for Rotation-Invariant Point Clouds Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/](https://papernotes.org/AAAI2026/3d_understanding/hierarchical_direction_perception_via_atomic_dot-product_operators_for_rotation-/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.08240](https://arxiv.org/abs/2511.08240)  
 **代码**: [DiPVNet](https://github.com/wxszreal0/DiPVNet)  

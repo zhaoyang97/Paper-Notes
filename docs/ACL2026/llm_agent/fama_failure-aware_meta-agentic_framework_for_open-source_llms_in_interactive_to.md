@@ -13,8 +13,12 @@ tags:
   - "开源 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAMA: Failure-Aware Meta-Agentic Framework for Open-Source LLMs in Interactive Tool Use Environments
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/](https://papernotes.org/ACL2026/llm_agent/fama_failure-aware_meta-agentic_framework_for_open-source_llms_in_interactive_to/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25135](https://arxiv.org/abs/2604.25135)  
 **代码**: 无（论文未明确公开）  

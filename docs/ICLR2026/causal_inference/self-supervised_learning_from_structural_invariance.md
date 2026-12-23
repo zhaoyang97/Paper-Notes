@@ -13,8 +13,12 @@ tags:
   - "因果表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Learning from Structural Invariance
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/](https://papernotes.org/ICLR2026/causal_inference/self-supervised_learning_from_structural_invariance/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.02381](https://arxiv.org/abs/2602.02381)  
 **代码**: [https://github.com/SkrighYZ/AdaSSL](https://github.com/SkrighYZ/AdaSSL)  

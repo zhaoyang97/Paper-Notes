@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IVEBench: Modern Benchmark Suite for Instruction-Guided Video Editing Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/](https://papernotes.org/ICLR2026/video_generation/ivebench_modern_benchmark_suite_for_instruction-guided_video_editing_assessment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n0wVbCxcob](https://openreview.net/forum?id=n0wVbCxcob)  
 **代码**: 待发布  

@@ -14,8 +14,12 @@ tags:
   - "泛化界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/](https://papernotes.org/ICLR2026/learning_theory/transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2JilrTRyhh](https://openreview.net/forum?id=2JilrTRyhh)  
 **代码**: 待确认  

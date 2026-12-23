@@ -13,8 +13,12 @@ tags:
   - "复杂度提升课程 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Olympia-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/](https://papernotes.org/ICLR2026/llm_nlp/achieving_olympia-level_geometry_large_language_model_agent_via_complexity_boost/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1sffPGGQyT](https://openreview.net/forum?id=1sffPGGQyT)  
 **代码**: 待确认  

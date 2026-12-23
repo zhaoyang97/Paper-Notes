@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Retrieval for Multimodal Trajectory Modeling
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/](https://papernotes.org/ICML2025/multimodal_vlm/universal_retrieval_for_multimodal_trajectory_modeling/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.22056](https://arxiv.org/abs/2506.22056)  
 **代码**: 无  

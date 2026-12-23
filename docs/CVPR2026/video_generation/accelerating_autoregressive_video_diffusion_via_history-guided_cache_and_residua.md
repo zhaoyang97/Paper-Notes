@@ -13,8 +13,12 @@ tags:
   - "残差修正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Autoregressive Video Diffusion via History-Guided Cache and Residual Correction
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/](https://papernotes.org/CVPR2026/video_generation/accelerating_autoregressive_video_diffusion_via_history-guided_cache_and_residua/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nan_Accelerating_Autoregressive_Video_Diffusion_via_History-Guided_Cache_and_Residual_Correction_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaST-Bench: Benchmarking Causal Chain-Grounded Spatio-Temporal Reasoning for Video Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/](https://papernotes.org/CVPR2026/vlm_reasoning/cast-bench_benchmarking_causal_chain-grounded_spatio-temporal_reasoning_for_vide/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.23216](https://arxiv.org/abs/2605.23216)  
 **代码**: 无  

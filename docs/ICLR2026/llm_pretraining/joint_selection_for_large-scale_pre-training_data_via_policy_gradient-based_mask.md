@@ -13,8 +13,12 @@ tags:
   - "FineWeb"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Selection for Large-Scale Pre-Training Data via Policy Gradient-based Mask Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/](https://papernotes.org/ICLR2026/llm_pretraining/joint_selection_for_large-scale_pre-training_data_via_policy_gradient-based_mask/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fs2uDib85s](https://openreview.net/forum?id=fs2uDib85s)  
 **代码**: [https://github.com/ByteDance-Seed/DATAMASK](https://github.com/ByteDance-Seed/DATAMASK)  

@@ -13,8 +13,12 @@ tags:
   - "预训练安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Data Watermarking in Language Models by Injecting Fictitious Knowledge
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/](https://papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04036](https://arxiv.org/abs/2503.04036)  
 **代码**: [GitHub](https://github.com/X-F-Cui/Fictitious_Fact_Watermarks)  

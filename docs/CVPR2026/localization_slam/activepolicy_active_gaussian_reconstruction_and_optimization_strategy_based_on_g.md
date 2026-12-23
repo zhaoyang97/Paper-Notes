@@ -13,8 +13,12 @@ tags:
   - "floater抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActivePolicy: Active Gaussian Reconstruction and Optimization Strategy Based on Global-Local Information Gain
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/](https://papernotes.org/CVPR2026/localization_slam/activepolicy_active_gaussian_reconstruction_and_optimization_strategy_based_on_g/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ActivePolicy_Active_Gaussian_Reconstruction_and_Optimization_Strategy_Based_on_Global-Local_CVPR_2026_paper.html)  
 **代码**: 无  

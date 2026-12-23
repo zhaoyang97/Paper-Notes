@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAR: Refactor the Basis of Autoregressive Visual Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/](https://papernotes.org/ICLR2026/image_generation/bar_refactor_the_basis_of_autoregressive_visual_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2m9XQq4Dc3](https://openreview.net/forum?id=2m9XQq4Dc3)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "动态草稿树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/](https://papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.17942](https://arxiv.org/abs/2603.17942)  
 **代码**: 待确认  

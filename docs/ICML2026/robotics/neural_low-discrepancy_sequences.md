@@ -13,8 +13,12 @@ tags:
   - "路径规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Low-Discrepancy Sequences
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/](https://papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.03745](https://arxiv.org/abs/2510.03745)  
 **代码**: https://github.com/camail-official/neuro-lds  

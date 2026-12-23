@@ -14,8 +14,12 @@ tags:
   - "Neuro-Symbolic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Human Habits with Rule-Guided Active Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_human_habits_with_rule-guided_active_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FZXwkBH6s7](https://openreview.net/forum?id=FZXwkBH6s7)  
 **代码**: [https://github.com/GongZhiren/human-action-active-inference](https://github.com/GongZhiren/human-action-active-inference)  

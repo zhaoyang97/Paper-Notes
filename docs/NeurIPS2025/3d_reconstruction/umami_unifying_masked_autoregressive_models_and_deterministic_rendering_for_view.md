@@ -13,8 +13,12 @@ tags:
   - "混合框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UMAMI: Unifying Masked Autoregressive Models and Deterministic Rendering for View Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/](https://papernotes.org/NeurIPS2025/3d_reconstruction/umami_unifying_masked_autoregressive_models_and_deterministic_rendering_for_view/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.20107](https://arxiv.org/abs/2512.20107)  
 **代码**: 无  

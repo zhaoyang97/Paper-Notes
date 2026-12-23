@@ -13,8 +13,12 @@ tags:
   - "分割预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VINCIE: Unlocking In-context Image Editing from Video
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/](https://papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.10941](https://arxiv.org/abs/2506.10941)  
 **代码**: [vincie2025.github.io](https://vincie2025.github.io/)  

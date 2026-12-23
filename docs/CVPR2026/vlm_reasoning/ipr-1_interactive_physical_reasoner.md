@@ -13,8 +13,12 @@ tags:
   - "PhysCode"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IPR-1: Interactive Physical Reasoner
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/](https://papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.15407](https://arxiv.org/abs/2511.15407)  
 **代码**: 项目主页 https://mybearyzhang.github.io/ipr-1 （未见公开代码库）  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Counterfactual Learning for Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/](https://papernotes.org/ICCV2025/segmentation/implicit_counterfactual_learning_for_audio-visual_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20740](https://arxiv.org/abs/2507.20740)  
 **代码**: 无  

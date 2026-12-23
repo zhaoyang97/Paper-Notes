@@ -13,8 +13,12 @@ tags:
   - "词法分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BERT-like Models for Slavic Morpheme Segmentation
 
+**网页版**: [https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/](https://papernotes.org/ACL2025/segmentation/bert-like_models_for_slavic_morpheme_segmentation/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 分词/形态分析  

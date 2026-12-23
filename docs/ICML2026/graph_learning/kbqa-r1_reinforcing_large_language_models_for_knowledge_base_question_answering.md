@@ -13,8 +13,12 @@ tags:
   - "动作空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBQA-R1: Reinforcing Large Language Models for Knowledge Base Question Answering
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/](https://papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.10999](https://arxiv.org/abs/2512.10999)  
 **代码**: https://github.com/sunxin000/KBQA-R1 (有)  

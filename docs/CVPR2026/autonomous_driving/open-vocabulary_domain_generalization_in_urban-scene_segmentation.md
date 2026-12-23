@@ -13,8 +13,12 @@ tags:
   - "城市场景分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary Domain Generalization in Urban-Scene Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/](https://papernotes.org/CVPR2026/autonomous_driving/open-vocabulary_domain_generalization_in_urban-scene_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18853](https://arxiv.org/abs/2602.18853)  
 **代码**: [DZhaoXd/s2_corr](https://github.com/DZhaoXd/s2_corr)  

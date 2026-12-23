@@ -13,8 +13,12 @@ tags:
   - "重要性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Model Parallel Decoding via Product-of-Experts Bridge
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/](https://papernotes.org/ICML2026/llm_efficiency/diffusion_language_model_parallel_decoding_via_product-of-experts_bridge/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08048](https://arxiv.org/abs/2606.08048)  
 **代码**: https://github.com/juntongshi48/poe-bridge  

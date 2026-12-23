@@ -16,8 +16,12 @@ tags:
   - "Rubik's Cube"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Admissible Heuristics for A*: Theory and Practice
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/](https://papernotes.org/ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WAQIxi7ifb](https://openreview.net/forum?id=WAQIxi7ifb)  
 **代码**: 待确认（PDB 数据来自 HOG2 仓库 nathansttt/hog2）  

@@ -13,8 +13,12 @@ tags:
   - "隐式失配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Implicit Large Language Model Alignment Objectives
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/](https://papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15338](https://arxiv.org/abs/2602.15338)  
 **代码**: 暂未公开  

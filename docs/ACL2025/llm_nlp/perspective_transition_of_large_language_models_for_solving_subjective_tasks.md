@@ -13,8 +13,12 @@ tags:
   - "隐喻/讽刺/立场检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective Transition of Large Language Models for Solving Subjective Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/](https://papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.09265](https://arxiv.org/abs/2501.09265)  
 **代码**: 无  

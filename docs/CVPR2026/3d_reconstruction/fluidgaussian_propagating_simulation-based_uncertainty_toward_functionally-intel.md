@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluidGaussian: Propagating Simulation-Based Uncertainty Toward Functionally-Intelligent 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/](https://papernotes.org/CVPR2026/3d_reconstruction/fluidgaussian_propagating_simulation-based_uncertainty_toward_functionally-intel/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21356](https://arxiv.org/abs/2603.21356)  
 **代码**: [GitHub](https://github.com/delta-lab-ai/FluidGaussian)  

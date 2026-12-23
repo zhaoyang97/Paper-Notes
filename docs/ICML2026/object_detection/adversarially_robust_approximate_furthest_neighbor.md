@@ -13,8 +13,12 @@ tags:
   - "高维几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarially Robust Approximate Furthest Neighbor
 
+**网页版**: [https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/](https://papernotes.org/ICML2026/object_detection/adversarially_robust_approximate_furthest_neighbor/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.16618](https://arxiv.org/abs/2605.16618)  
 **代码**: 无公开代码  

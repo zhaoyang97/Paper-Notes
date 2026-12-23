@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple and Track: Benchmarking and Improving Video Diffusion Transformers for Motion Transfer
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/](https://papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17350](https://arxiv.org/abs/2503.17350)  
 **代码**: [项目页面](https://shi-qingyu.github.io/DeT.github.io)  

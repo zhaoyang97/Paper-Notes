@@ -13,8 +13,12 @@ tags:
   - "无训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/](https://papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.15130](https://arxiv.org/abs/2509.15130)  
 **代码**: [https://worldforge-agi.github.io](https://worldforge-agi.github.io) (项目页)  

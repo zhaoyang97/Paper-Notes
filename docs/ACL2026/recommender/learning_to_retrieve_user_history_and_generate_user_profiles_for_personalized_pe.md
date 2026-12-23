@@ -13,8 +13,12 @@ tags:
   - "个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/](https://papernotes.org/ACL2026/recommender/learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.05654](https://arxiv.org/abs/2601.05654)  
 **代码**: [GitHub](https://github.com/holi-lab/ReCAP)  

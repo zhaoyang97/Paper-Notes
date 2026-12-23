@@ -13,8 +13,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/sparse-pivot_dynamic_correlation_clustering_for_node_insertions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse-Pivot: Dynamic Correlation Clustering for Node Insertions
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/sparse-pivot_dynamic_correlation_clustering_for_node_insertions/](https://papernotes.org/ICML2025/learning_theory/sparse-pivot_dynamic_correlation_clustering_for_node_insertions/)  
 **会议**: ICML2025  
 **arXiv**: [2507.01830](https://arxiv.org/abs/2507.01830)  
 **代码**: 未公开  

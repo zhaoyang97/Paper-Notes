@@ -14,8 +14,12 @@ tags:
   - "方差依赖 regret"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data- and Variance-dependent Regret Bounds for Online Tabular MDPs
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/](https://papernotes.org/ICML2026/reinforcement_learning/data-_and_variance-dependent_regret_bounds_for_online_tabular_mdps/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01903](https://arxiv.org/abs/2602.01903)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "Domain-Dependent Planning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/](https://papernotes.org/NeurIPS2025/aigc_detection/classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.18809](https://arxiv.org/abs/2503.18809)  
 **代码**: [公开可用](https://doi.org/10.5281/zenodo.14964025)  

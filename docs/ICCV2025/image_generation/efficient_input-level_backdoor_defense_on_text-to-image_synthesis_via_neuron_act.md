@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Input-Level Backdoor Defense on Text-to-Image Synthesis via Neuron Activation Variation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/](https://papernotes.org/ICCV2025/image_generation/efficient_input-level_backdoor_defense_on_text-to-image_synthesis_via_neuron_act/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06453](https://arxiv.org/abs/2503.06453)  
 **代码**: [GitHub](https://github.com/zhaisf/NaviT2I)  

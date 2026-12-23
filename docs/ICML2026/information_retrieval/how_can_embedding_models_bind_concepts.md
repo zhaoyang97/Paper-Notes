@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How can embedding models bind concepts?
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/](https://papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/)  
 **会议**: ICML2026  
 **arXiv**: [2605.31503](https://arxiv.org/abs/2605.31503)  
 **代码**: 有（论文文末公开仓库）  

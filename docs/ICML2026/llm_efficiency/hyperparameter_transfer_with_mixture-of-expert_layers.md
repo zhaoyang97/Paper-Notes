@@ -13,8 +13,12 @@ tags:
   - "零样本超参迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperparameter Transfer with Mixture-of-Experts Layers
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/](https://papernotes.org/ICML2026/llm_efficiency/hyperparameter_transfer_with_mixture-of-expert_layers/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.20205](https://arxiv.org/abs/2601.20205)  
 **代码**: 无  

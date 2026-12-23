@@ -13,8 +13,12 @@ tags:
   - "删除检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/](https://papernotes.org/ACL2026/aigc_detection/from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2606.05180](https://arxiv.org/abs/2606.05180)  
 **代码**: 未在 cache 中给出  

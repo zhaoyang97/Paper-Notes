@@ -13,8 +13,12 @@ tags:
   - "GPU并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seele: A Unified Acceleration Framework for Real-Time Gaussian Splatting on Mobile Devices
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/](https://papernotes.org/CVPR2026/3d_reconstruction/seele_a_unified_acceleration_framework_for_real-time_gaussian_splatting_on_mobil/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Seele_A_Unified_Acceleration_Framework_for_Real-Time_Gaussian_Splatting_on_CVPR_2026_paper.html)  
 **代码**: 项目页 http://seele-project.netlify.app（代码声明发表后开源）  

@@ -13,8 +13,12 @@ tags:
   - "KV下采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/](https://papernotes.org/NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18439](https://arxiv.org/abs/2606.18439)  
 **OpenReview**: [https://openreview.net/forum?id=1a4VUxz0sm](https://openreview.net/forum?id=1a4VUxz0sm)  

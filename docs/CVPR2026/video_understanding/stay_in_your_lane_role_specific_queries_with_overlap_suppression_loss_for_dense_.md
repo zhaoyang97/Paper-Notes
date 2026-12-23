@@ -13,8 +13,12 @@ tags:
   - "概念引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stay in your Lane: Role Specific Queries with Overlap Suppression Loss for Dense Video Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/](https://papernotes.org/CVPR2026/video_understanding/stay_in_your_lane_role_specific_queries_with_overlap_suppression_loss_for_dense_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11439](https://arxiv.org/abs/2603.11439)  
 **代码**: [https://github.com/edwardback/ROS-DVC](https://github.com/edwardback/ROS-DVC)  

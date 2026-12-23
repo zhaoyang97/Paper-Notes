@@ -12,8 +12,12 @@ tags:
   - "稀疏训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOS: Efficient Implicit Neural Training via EVOlutionary Selector
 
+**网页版**: [https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/](https://papernotes.org/CVPR2025/others/evos_efficient_implicit_neural_training_via_evolutionary_selector/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.10153](https://arxiv.org/abs/2412.10153)  
 **代码**: [https://weixiang-zhang.github.io/proj-evos/](https://weixiang-zhang.github.io/proj-evos/)  

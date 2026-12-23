@@ -13,8 +13,12 @@ tags:
   - "隐式偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outcome-Based RL Provably Leads Transformers to Reason, but Only With the Right Data
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/](https://papernotes.org/NeurIPS2026/llm_reasoning/outcome-based_rl_provably_leads_transformers_to_reason_but_only_with_the_right_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.15158](https://arxiv.org/abs/2601.15158)  
 **OpenReview**: [https://openreview.net/forum?id=ctcKsexBkZ](https://openreview.net/forum?id=ctcKsexBkZ)  

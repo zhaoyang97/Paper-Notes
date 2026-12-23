@@ -13,8 +13,12 @@ tags:
   - "场景交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIMO: Controllable Character Video Synthesis with Spatial Decomposed Modeling
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/](https://papernotes.org/CVPR2025/video_generation/mimo_controllable_character_video_synthesis_with_spatial_decomposed_modeling/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.16160](https://arxiv.org/abs/2409.16160)  
 **代码**: [https://menyifang.github.io/projects/MIMO/index.html](https://menyifang.github.io/projects/MIMO/index.html)  

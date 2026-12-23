@@ -12,8 +12,12 @@ tags:
   - "离线强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Gradient Guidance of Flow Policies in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/](https://papernotes.org/NeurIPS2026/reinforcement_learning/test-time_gradient_guidance_of_flow_policies_in_reinforcement_learning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11087](https://arxiv.org/abs/2606.11087)  
 **OpenReview**: [https://openreview.net/forum?id=NYzL9idgNU](https://openreview.net/forum?id=NYzL9idgNU)  

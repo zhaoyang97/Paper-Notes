@@ -13,8 +13,12 @@ tags:
   - "收敛加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Better NTK Conditioning: A Free Lunch from ReLU Nonlinear Activation in Wide Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/](https://papernotes.org/NeurIPS2025/optimization/better_ntk_conditioning_a_free_lunch_from_relu_nonlinear_activation_in_wide_neur/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2305.08813](https://arxiv.org/abs/2305.08813)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/lidar_prompted_spatio-temporal_multi-view_stereo_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/Akina2001/DriveMVS.git  

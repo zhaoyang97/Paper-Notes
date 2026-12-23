@@ -13,8 +13,12 @@ tags:
   - "多任务统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/](https://papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.23332](https://arxiv.org/abs/2511.23332)  
 **代码**: https://github.com/MiliLab/UniGeoSeg (有)  

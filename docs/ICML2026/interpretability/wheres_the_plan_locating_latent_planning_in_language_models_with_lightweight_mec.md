@@ -13,8 +13,12 @@ tags:
   - "注意力头定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where's the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/](https://papernotes.org/ICML2026/interpretability/wheres_the_plan_locating_latent_planning_in_language_models_with_lightweight_mec/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.07984](https://arxiv.org/abs/2605.07984)  
 **代码**: 待确认  

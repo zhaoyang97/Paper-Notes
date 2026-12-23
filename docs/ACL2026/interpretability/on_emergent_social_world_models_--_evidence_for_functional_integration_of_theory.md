@@ -13,8 +13,12 @@ tags:
   - "社会世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/](https://papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/)  
 **会议**: ACL2026  
 **arXiv**: [2602.10298](https://arxiv.org/abs/2602.10298)  
 **代码**: https://github.com/polina-tsvilodub/lm-emergent-social-world-models  

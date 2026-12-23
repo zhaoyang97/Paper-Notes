@@ -13,8 +13,12 @@ tags:
   - "表格基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TabArena: A Living Benchmark for Machine Learning on Tabular Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/](https://papernotes.org/NeurIPS2025/self_supervised/tabarena_a_living_benchmark_for_machine_learning_on_tabular_data/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.16791](https://arxiv.org/abs/2506.16791)  
 **代码**: [有 (tabarena.ai)](https://tabarena.ai)  

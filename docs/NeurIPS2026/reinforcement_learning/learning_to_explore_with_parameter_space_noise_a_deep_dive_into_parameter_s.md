@@ -12,8 +12,12 @@ tags:
   - "探索边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Explore with Parameter-Space Noise: A Deep Dive into Parameter-Space Noise for Reinforcement Learning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/](https://papernotes.org/NeurIPS2026/reinforcement_learning/learning_to_explore_with_parameter_space_noise_a_deep_dive_into_parameter_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02555](https://arxiv.org/abs/2602.02555)  
 **代码**: [https://github.com/hkust-nlp/simpleRL-reason](https://github.com/hkust-nlp/simpleRL-reason)  

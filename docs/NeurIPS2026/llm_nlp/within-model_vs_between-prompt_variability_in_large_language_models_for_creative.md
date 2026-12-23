@@ -13,8 +13,12 @@ tags:
   - "方差分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Within-Model vs Between-Prompt Variability in Large Language Models for Creative Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/](https://papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.21339](https://arxiv.org/abs/2601.21339)  
 **OpenReview**: [https://openreview.net/forum?id=d535njwZHX](https://openreview.net/forum?id=d535njwZHX)  

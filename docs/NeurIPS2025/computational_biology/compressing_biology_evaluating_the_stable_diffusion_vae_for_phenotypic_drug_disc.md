@@ -13,8 +13,12 @@ tags:
   - "生物信号保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compressing Biology: Evaluating the Stable Diffusion VAE for Phenotypic Drug Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/](https://papernotes.org/NeurIPS2025/computational_biology/compressing_biology_evaluating_the_stable_diffusion_vae_for_phenotypic_drug_disc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19887](https://arxiv.org/abs/2510.19887)  
 **代码**: [GitHub](https://github.com/cropsal/compressing-biology)  

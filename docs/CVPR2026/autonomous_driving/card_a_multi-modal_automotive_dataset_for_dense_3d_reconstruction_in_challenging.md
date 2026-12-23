@@ -13,8 +13,12 @@ tags:
   - "深度补全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARD: A Multi-Modal Automotive Dataset for Dense 3D Reconstruction in Challenging Road Topography
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/](https://papernotes.org/CVPR2026/autonomous_driving/card_a_multi-modal_automotive_dataset_for_dense_3d_reconstruction_in_challenging/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.05014](https://arxiv.org/abs/2605.05014)  
 **代码**: 数据集主页 https://card.content.cariad.digital ，数据托管于 https://huggingface.co/CARD-Data  

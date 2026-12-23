@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4: Nested Reasoning-Retrieval for Reward Modeling in Role-Playing Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sWQSbVsPEz](https://openreview.net/forum?id=sWQSbVsPEz)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "贝叶斯特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phase Transitions in Attention: A Bayesian Theory of Copy Head Emergence
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/](https://papernotes.org/NeurIPS2026/interpretability/phase_transitions_in_attention_a_bayesian_theory_of_copy_head_emergence/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.12058](https://arxiv.org/abs/2606.12058)  
 **OpenReview**: [https://openreview.net/forum?id=vB716nAsNr](https://openreview.net/forum?id=vB716nAsNr)  

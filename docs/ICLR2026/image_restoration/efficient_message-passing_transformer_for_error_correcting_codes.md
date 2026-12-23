@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Message-Passing Transformer for Error Correcting Codes
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/](https://papernotes.org/ICLR2026/image_restoration/efficient_message-passing_transformer_for_error_correcting_codes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Xk8cwnwu2e](https://openreview.net/forum?id=Xk8cwnwu2e)  
 **代码**: https://github.com/iil-postech/efficientmpt  

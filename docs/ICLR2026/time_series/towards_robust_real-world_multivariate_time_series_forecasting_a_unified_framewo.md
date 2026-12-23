@@ -13,8 +13,12 @@ tags:
   - "ChannelTokenFormer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/](https://papernotes.org/ICLR2026/time_series/towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.08660](https://arxiv.org/abs/2506.08660)  
 **代码**: 有  

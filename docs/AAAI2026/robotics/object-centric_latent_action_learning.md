@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric Latent Action Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/](https://papernotes.org/AAAI2026/robotics/object-centric_latent_action_learning/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2502.09680](https://arxiv.org/abs/2502.09680)  
 **代码**: [https://github.com/dunnolab/object-centric-lapo](https://github.com/dunnolab/object-centric-lapo)  

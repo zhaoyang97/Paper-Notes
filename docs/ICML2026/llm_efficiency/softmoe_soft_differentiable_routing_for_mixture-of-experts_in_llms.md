@@ -14,8 +14,12 @@ tags:
   - "自回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoftMoE: Soft Differentiable Routing for Mixture-of-Experts in LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/](https://papernotes.org/ICML2026/llm_efficiency/softmoe_soft_differentiable_routing_for_mixture-of-experts_in_llms/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17952](https://arxiv.org/abs/2606.17952)  
 **代码**: https://github.com/dlcuda/SoftMoE  

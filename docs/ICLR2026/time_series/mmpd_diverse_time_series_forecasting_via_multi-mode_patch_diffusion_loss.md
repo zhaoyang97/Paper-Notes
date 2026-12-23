@@ -14,8 +14,12 @@ tags:
   - "概率预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMPD: Diverse Time Series Forecasting via Multi-Mode Patch Diffusion Loss
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/](https://papernotes.org/ICLR2026/time_series/mmpd_diverse_time_series_forecasting_via_multi-mode_patch_diffusion_loss/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NEUgHT8dvH](https://openreview.net/forum?id=NEUgHT8dvH)  
 **代码**: [https://github.com/Thinklab-SJTU/MMPD](https://github.com/Thinklab-SJTU/MMPD)  

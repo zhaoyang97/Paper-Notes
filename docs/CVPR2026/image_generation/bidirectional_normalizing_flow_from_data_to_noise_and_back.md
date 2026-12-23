@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Normalizing Flow: From Data to Noise and Back
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/](https://papernotes.org/CVPR2026/image_generation/bidirectional_normalizing_flow_from_data_to_noise_and_back/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Bidirectional_Normalizing_Flow_From_Data_to_Noise_and_Back_CVPR_2026_paper.html)  
 **代码**: 论文未给出链接（MIT / Kaiming He 团队，⚠️ 以官方发布为准）  

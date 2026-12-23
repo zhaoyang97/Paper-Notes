@@ -14,8 +14,12 @@ tags:
   - "点云序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FASTer: Focal Token Acquiring-and-Scaling Transformer for Long-term 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/](https://papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01899](https://arxiv.org/abs/2503.01899)  
 **代码**: [MSunDYY/FASTer](https://github.com/MSunDYY/FASTer)  

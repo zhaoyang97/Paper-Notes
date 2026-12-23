@@ -13,8 +13,12 @@ tags:
   - "频谱偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SALD: Self-Referenced Advantage Learning for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/](https://papernotes.org/ICLR2027/image_generation/sald_self-referenced_advantage_learning_for_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01496](https://arxiv.org/abs/2610.01496)  
 **OpenReview**: [https://openreview.net/forum?id=gIL85FnRcA](https://openreview.net/forum?id=gIL85FnRcA)  

@@ -13,8 +13,12 @@ tags:
   - "安全微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safeguarding Vision-Language Models: Mitigating Vulnerabilities to Gaussian Noise in Perturbation-based Attacks
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/](https://papernotes.org/ICCV2025/multimodal_vlm/safeguarding_vision-language_models_mitigating_vulnerabilities_to_gaussian_noise/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.01308](https://arxiv.org/abs/2504.01308)  
 **代码**: [https://github.com/JarvisUSTC/DiffPure-RobustVLM](https://github.com/JarvisUSTC/DiffPure-RobustVLM)  

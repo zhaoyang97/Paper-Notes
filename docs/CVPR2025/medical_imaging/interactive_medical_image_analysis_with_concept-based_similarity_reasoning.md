@@ -13,8 +13,12 @@ tags:
   - "相似性推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive Medical Image Analysis with Concept-based Similarity Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/](https://papernotes.org/CVPR2025/medical_imaging/interactive_medical_image_analysis_with_concept-based_similarity_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06873](https://arxiv.org/abs/2503.06873)  
 **代码**: [https://github.com/tadeephuy/InteractCSR](https://github.com/tadeephuy/InteractCSR)  

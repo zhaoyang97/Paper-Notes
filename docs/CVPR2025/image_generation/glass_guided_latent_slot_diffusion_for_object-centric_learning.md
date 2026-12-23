@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLASS: Guided Latent Slot Diffusion for Object-Centric Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/](https://papernotes.org/CVPR2025/image_generation/glass_guided_latent_slot_diffusion_for_object-centric_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.17929](https://arxiv.org/abs/2407.17929)  
 **代码**: [https://visinf.github.io/glass/](https://visinf.github.io/glass/)  

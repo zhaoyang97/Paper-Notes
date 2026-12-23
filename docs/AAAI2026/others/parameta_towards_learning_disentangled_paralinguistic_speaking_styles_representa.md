@@ -12,8 +12,12 @@ tags:
   - "text-to-speech"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParaMETA: Towards Learning Disentangled Paralinguistic Speaking Styles Representations
 
+**网页版**: [https://papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/](https://papernotes.org/AAAI2026/others/parameta_towards_learning_disentangled_paralinguistic_speaking_styles_representa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12289](https://arxiv.org/abs/2601.12289)  
 **代码**: [GitHub](https://github.com/haoweilou/ParaMETA)  

@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/](https://papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.18241](https://arxiv.org/abs/2403.18241)  
 **领域**: 图像生成

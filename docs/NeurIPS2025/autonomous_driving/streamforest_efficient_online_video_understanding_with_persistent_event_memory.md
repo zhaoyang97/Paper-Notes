@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamForest: Efficient Online Video Understanding with Persistent Event Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/](https://papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.24871](https://arxiv.org/abs/2509.24871)  
 **代码**: [GitHub](https://github.com/MCG-NJU/StreamForest)  

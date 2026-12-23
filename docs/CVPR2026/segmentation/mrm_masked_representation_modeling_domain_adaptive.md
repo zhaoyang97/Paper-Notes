@@ -12,8 +12,12 @@ tags:
   - "特征重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Representation Modeling for Domain-Adaptive Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/](https://papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.13801](https://arxiv.org/abs/2509.13801)  
 **代码**: 无  

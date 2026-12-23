@@ -14,8 +14,12 @@ tags:
   - "性能分布估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/](https://papernotes.org/ICLR2026/learning_theory/the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=19LHXi9uLw](https://openreview.net/forum?id=19LHXi9uLw)  
 **代码**: https://github.com/AIGNLAI/EDGE  

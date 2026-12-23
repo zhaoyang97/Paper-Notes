@@ -13,8 +13,12 @@ tags:
   - "控制论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Unified Framework for Establishing the Universal Approximation of Transformer-Type Architectures
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/](https://papernotes.org/NeurIPS2025/llm_efficiency/a_unified_framework_for_establishing_the_universal_approxima/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23551](https://arxiv.org/abs/2506.23551)  
 **代码**: 无  

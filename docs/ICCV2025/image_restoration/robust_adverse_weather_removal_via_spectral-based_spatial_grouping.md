@@ -15,8 +15,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Adverse Weather Removal via Spectral-based Spatial Grouping (SSGformer)
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/](https://papernotes.org/ICCV2025/image_restoration/robust_adverse_weather_removal_via_spectral-based_spatial_grouping/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22498](https://arxiv.org/abs/2507.22498)  
 **代码**: [https://github.com/jeongyh98/SSGformer](https://github.com/jeongyh98/SSGformer)  

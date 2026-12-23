@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2V-CoT: Cross-Modal Transfer of Chain-of-Thought Reasoning via Latent Intervention
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/](https://papernotes.org/AAAI2026/llm_reasoning/l2v-cot_cross-modal_transfer_of_chain-of-thought_reasoning_v/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.17910](https://arxiv.org/abs/2511.17910)  
 **代码**: 无  

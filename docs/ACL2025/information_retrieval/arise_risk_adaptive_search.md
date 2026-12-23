@@ -13,8 +13,12 @@ tags:
   - "多跳问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARise: Towards Knowledge-Augmented Reasoning via Risk-Adaptive Search
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/](https://papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.10893](https://arxiv.org/abs/2504.10893)  
 **代码**: [https://opencausalab.github.io/ARise](https://opencausalab.github.io/ARise)  

@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/class-wise_federated_averaging_for_efficient_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Class-Wise Federated Averaging for Efficient Personalization
 
+**网页版**: [https://papernotes.org/ICCV2025/optimization/class-wise_federated_averaging_for_efficient_personalization/](https://papernotes.org/ICCV2025/optimization/class-wise_federated_averaging_for_efficient_personalization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.07800](https://arxiv.org/abs/2406.07800)  
 **代码**: [github.com/regulationLee/cwFedAvg](https://github.com/regulationLee/cwFedAvg)  

@@ -13,8 +13,12 @@ tags:
   - "跨文化理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Capability Boundaries of LLMs in Mastering of Chinese Chouxiang Language
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/](https://papernotes.org/ACL2026/llm_evaluation/exploring_the_capability_boundaries_of_llms_in_mastering_of_chinese_chouxiang_la/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15841](https://arxiv.org/abs/2604.15841)  
 **代码**: [GitHub](https://github.com/csdq777/Mouse)  

@@ -13,8 +13,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrustGen：生成式基础模型可信度的动态评测平台
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/](https://papernotes.org/ICLR2026/llm_safety/trustgen_a_platform_of_dynamic_benchmarking_on_the_trustworthiness_of_generative/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Fcf5fLmaeG](https://openreview.net/forum?id=Fcf5fLmaeG)  
 **数据集**: https://huggingface.co/datasets/TrustGen/Trustgen_dataset  

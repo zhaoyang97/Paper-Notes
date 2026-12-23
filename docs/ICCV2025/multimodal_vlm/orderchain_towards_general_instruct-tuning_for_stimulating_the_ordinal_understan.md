@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrderChain: Towards General Instruct-Tuning for Stimulating the Ordinal Understanding Ability of MLLM
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/](https://papernotes.org/ICCV2025/multimodal_vlm/orderchain_towards_general_instruct-tuning_for_stimulating_the_ordinal_understan/)  
 
 ## 元信息
 - **会议**: ICCV 2025

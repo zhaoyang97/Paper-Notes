@@ -13,8 +13,12 @@ tags:
   - "错误驱动学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-MuMER: Unified Multi-Task Fine-Tuning of Vision-Language Model for Handwritten Mathematical Expression Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/](https://papernotes.org/NeurIPS2025/multimodal_vlm/uni-mumer_unified_multi-task_fine-tuning_of_vision-language_model_for_handwritte/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.23566](https://arxiv.org/abs/2505.23566)  
 **代码**: [https://github.com/BFlameSwift/Uni-MuMER](https://github.com/BFlameSwift/Uni-MuMER)  

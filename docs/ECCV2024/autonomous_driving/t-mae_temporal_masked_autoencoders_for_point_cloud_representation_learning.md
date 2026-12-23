@@ -13,8 +13,12 @@ tags:
   - "3D目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-MAE: Temporal Masked Autoencoders for Point Cloud Representation Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.10217](https://arxiv.org/abs/2312.10217)  
 **代码**: [https://github.com/weijie-wei/T-MAE](https://github.com/weijie-wei/T-MAE)  

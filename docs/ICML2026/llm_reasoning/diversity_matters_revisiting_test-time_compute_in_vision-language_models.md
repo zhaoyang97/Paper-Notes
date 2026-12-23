@@ -13,8 +13,12 @@ tags:
   - "预测多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity Matters: Revisiting Test-Time Compute in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/](https://papernotes.org/ICML2026/llm_reasoning/diversity_matters_revisiting_test-time_compute_in_vision-language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30713](https://arxiv.org/abs/2605.30713)  
 **代码**: https://github.com/nanfang-wuyu/Diversity-Matters  

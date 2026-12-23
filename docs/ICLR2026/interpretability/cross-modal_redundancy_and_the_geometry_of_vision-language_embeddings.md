@@ -13,8 +13,12 @@ tags:
   - "VLM可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Redundancy and the Geometry of Vision-Language Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/](https://papernotes.org/ICLR2026/interpretability/cross-modal_redundancy_and_the_geometry_of_vision-language_embeddings/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06218](https://arxiv.org/abs/2602.06218)  
 **代码**: [https://github.com/Parabrele/IsoEnergy](https://github.com/Parabrele/IsoEnergy)  

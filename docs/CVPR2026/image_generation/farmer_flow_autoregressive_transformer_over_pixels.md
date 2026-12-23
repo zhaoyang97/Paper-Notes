@@ -13,8 +13,12 @@ tags:
   - "维度约简"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARMER: Flow AutoRegressive Transformer over Pixels
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/](https://papernotes.org/CVPR2026/image_generation/farmer_flow_autoregressive_transformer_over_pixels/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_FARMER_Flow_AutoRegressive_Transformer_over_Pixels_CVPR_2026_paper.html)  
 **代码**: 待确认  

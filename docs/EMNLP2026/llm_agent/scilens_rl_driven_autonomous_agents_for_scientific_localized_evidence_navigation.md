@@ -14,8 +14,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SciLENS: RL-Driven Autonomous Agents for Scientific Localized Evidence Navigation and Synthesis
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/](https://papernotes.org/EMNLP2026/llm_agent/scilens_rl_driven_autonomous_agents_for_scientific_localized_evidence_navigation/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.589/)  
 **代码**: [https://github.com/LQgdwind/SciLENS](https://github.com/LQgdwind/SciLENS)  

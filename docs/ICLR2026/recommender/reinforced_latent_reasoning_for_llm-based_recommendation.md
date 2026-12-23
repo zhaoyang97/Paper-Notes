@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Latent Reasoning for LLM-based Recommendation
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/](https://papernotes.org/ICLR2026/recommender/reinforced_latent_reasoning_for_llm-based_recommendation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eUtIZT2ONS](https://openreview.net/forum?id=eUtIZT2ONS)  
 **代码**: [https://github.com/xuwenxinedu/R3](https://github.com/xuwenxinedu/R3)  

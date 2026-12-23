@@ -7,7 +7,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-Verify: Enhancing Multimodal Reasoning with Chain-of-Thought Verification
+
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/](https://papernotes.org/ACL2025/llm_reasoning/mm-verify_enhancing_multimodal_reasoning_with_chain-of-thought_verification/)  
 
 | 属性 | 内容 |
 |------|------|

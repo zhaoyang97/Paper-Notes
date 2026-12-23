@@ -13,8 +13,12 @@ tags:
   - "自回归填充"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/](https://papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LBtWaUc7FE](https://openreview.net/forum?id=LBtWaUc7FE)  
 **代码**: https://github.com/ML-GSAI/ReFusion  

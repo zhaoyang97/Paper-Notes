@@ -14,8 +14,12 @@ tags:
   - "Bernstein-Vazirani circuit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Fitting on a Gate Quantum Computer
 
+**网页版**: [https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)  
 **会议**: ECCV2024  
 **arXiv**: [2409.02006](https://arxiv.org/abs/2409.02006)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "并行生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-CAM: Faithful Visual Explanations for dMLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/](https://papernotes.org/ACL2026/interpretability/diffusion-cam_faithful_visual_explanations_for_dmllms/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11005](https://arxiv.org/abs/2604.11005)  
 **代码**: [GitHub](https://github.com/ZzzzzZhhmm/Diffusion-CAM)  

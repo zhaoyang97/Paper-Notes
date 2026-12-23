@@ -13,8 +13,12 @@ tags:
   - "三元组采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple but Effective Triplet-Based Compression Strategies for Compact Visual Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/](https://papernotes.org/CVPR2026/localization_slam/simple_but_effective_triplet-based_compression_strategies_for_compact_visual_loc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sattler_Simple_but_Effective_Triplet-Based_Compression_Strategies_for_Compact_Visual_Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/tsattler/triplet-based-structure-compression  

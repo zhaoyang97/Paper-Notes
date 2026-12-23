@@ -13,8 +13,12 @@ tags:
   - "纯视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Only Gaussian Splatting for Collaborative Semantic Occupancy Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/](https://papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.10936](https://arxiv.org/abs/2508.10936)  
 **代码**: [GitHub](https://github.com/ChengChen2020/VOGS-CP)  

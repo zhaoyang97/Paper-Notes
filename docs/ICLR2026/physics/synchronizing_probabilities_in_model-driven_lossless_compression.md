@@ -13,8 +13,12 @@ tags:
   - "非确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synchronizing Probabilities in Model-Driven Lossless Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/](https://papernotes.org/ICLR2026/physics/synchronizing_probabilities_in_model-driven_lossless_compression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nGzYkW4FSB](https://openreview.net/forum?id=nGzYkW4FSB)  
 **代码**: 无  

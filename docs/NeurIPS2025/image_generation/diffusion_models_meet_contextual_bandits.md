@@ -13,8 +13,12 @@ tags:
   - "后验近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models Meet Contextual Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/](https://papernotes.org/NeurIPS2025/image_generation/diffusion_models_meet_contextual_bandits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2402.10028](https://arxiv.org/abs/2402.10028)  
 **代码**: 有 (GitHub)  

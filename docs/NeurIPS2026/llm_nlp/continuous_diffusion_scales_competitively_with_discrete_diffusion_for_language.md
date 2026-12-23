@@ -13,8 +13,12 @@ tags:
   - "语言生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Diffusion Scales Competitively with Discrete Diffusion for Language
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/](https://papernotes.org/NeurIPS2026/llm_nlp/continuous_diffusion_scales_competitively_with_discrete_diffusion_for_language/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18530](https://arxiv.org/abs/2605.18530)  
 **代码**: [https://github.com/NVlabs/RePlaid](https://github.com/NVlabs/RePlaid)  

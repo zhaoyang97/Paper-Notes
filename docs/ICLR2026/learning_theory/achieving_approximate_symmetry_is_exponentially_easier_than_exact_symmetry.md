@@ -14,8 +14,12 @@ tags:
   - "傅里叶分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Achieving Approximate Symmetry Is Exponentially Easier than Exact Symmetry
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/](https://papernotes.org/ICLR2026/learning_theory/achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ncOJYFcleS](https://openreview.net/forum?id=ncOJYFcleS)  
 **代码**: 待确认  

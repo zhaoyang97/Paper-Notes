@@ -13,8 +13,12 @@ tags:
   - "ERP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edge-Focused Super-Resolution for Omnidirectional Images with Spherical Geometric Augmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/](https://papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Edge-Focused_Super-Resolution_for_Omnidirectional_Images_with_Spherical_Geometric_Augmentation_CVPR_2026_paper.html)  
 **代码**: 待确认  

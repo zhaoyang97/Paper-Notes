@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/](https://papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PMz29A7Muq](https://openreview.net/forum?id=PMz29A7Muq)  
 **代码**: https://github.com/ByteDance-Seed/m3-agent  

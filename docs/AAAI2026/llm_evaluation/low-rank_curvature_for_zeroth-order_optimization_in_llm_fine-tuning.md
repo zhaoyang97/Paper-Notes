@@ -13,8 +13,12 @@ tags:
   - "内存高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Rank Curvature for Zeroth-Order Optimization in LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/](https://papernotes.org/AAAI2026/llm_evaluation/low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07971](https://arxiv.org/abs/2511.07971)  
 **代码**: [GitHub](https://github.com/hseung88/loren)  

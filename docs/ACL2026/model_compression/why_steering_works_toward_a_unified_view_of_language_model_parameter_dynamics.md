@@ -13,8 +13,12 @@ tags:
   - "SPLIT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/](https://papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/)  
 **会议**: ACL2026  
 **arXiv**: [2602.02343](https://arxiv.org/abs/2602.02343)  
 **代码**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SPLIT.md  

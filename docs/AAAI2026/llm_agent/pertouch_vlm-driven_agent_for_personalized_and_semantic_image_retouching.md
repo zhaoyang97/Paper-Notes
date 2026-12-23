@@ -14,8 +14,12 @@ tags:
   - "场景记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerTouch: VLM-Driven Agent for Personalized and Semantic Image Retouching
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/](https://papernotes.org/AAAI2026/llm_agent/pertouch_vlm-driven_agent_for_personalized_and_semantic_image_retouching/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12998](https://arxiv.org/abs/2511.12998)  
 **代码**: [https://github.com/Auroral703/PerTouch](https://github.com/Auroral703/PerTouch)  

@@ -12,8 +12,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Self-Supervised Foundation Models for Critical Care Time Series
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/](https://papernotes.org/NeurIPS2025/time_series/towards_self-supervised_foundation_models_for_critical_care_time_series/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19885](https://arxiv.org/abs/2509.19885)  
 **代码**: [GitHub](https://github.com/Katja-Jagd/YAIB)  

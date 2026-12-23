@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMO Sampler: Enhancing Text Rendering with Overshooting
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/](https://papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19415](https://arxiv.org/abs/2411.19415)  
 **作者**: Xixi Hu, Keyang Xu, Bo Liu, Qiang Liu, Hongliang Fei

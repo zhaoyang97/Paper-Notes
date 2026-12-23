@@ -13,8 +13,12 @@ tags:
   - "长度正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Long Context Language Model Retrieval with Compression
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/](https://papernotes.org/ACL2025/model_compression/efficient_long_context_language_model_retrieval_with_compression/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18232](https://arxiv.org/abs/2412.18232)  
 **代码**: [GitHub](https://github.com/going-doer/CoLoR)  

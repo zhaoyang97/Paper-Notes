@@ -13,8 +13,12 @@ tags:
   - "可变码率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepRAHT: Learning Predictive RAHT for Point Cloud Attribute Compression
 
+**网页版**: [https://papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/](https://papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.12255](https://arxiv.org/abs/2601.12255)  
 **代码**: [有](https://github.com/zb12138/DeepRAHT)  

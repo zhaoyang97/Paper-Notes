@@ -12,8 +12,12 @@ tags:
   - "McKean-Vlasov动力系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Propagation of Chaos in Contextual Flow Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/](https://papernotes.org/NeurIPS2026/learning_theory/propagation_of_chaos_in_contextual_flow_maps/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.16747](https://arxiv.org/abs/2605.16747)  
 **OpenReview**: [https://openreview.net/forum?id=dQwi4yaHoE](https://openreview.net/forum?id=dQwi4yaHoE)  

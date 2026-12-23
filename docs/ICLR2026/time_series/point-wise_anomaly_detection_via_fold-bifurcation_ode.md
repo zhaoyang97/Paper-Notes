@@ -13,8 +13,12 @@ tags:
   - "临界转变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-wise Anomaly Detection via Fold-bifurcation ODE
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/](https://papernotes.org/ICLR2026/time_series/point-wise_anomaly_detection_via_fold-bifurcation_ode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6dOGGKK0p6](https://openreview.net/forum?id=6dOGGKK0p6)  
 **代码**: 待确认  

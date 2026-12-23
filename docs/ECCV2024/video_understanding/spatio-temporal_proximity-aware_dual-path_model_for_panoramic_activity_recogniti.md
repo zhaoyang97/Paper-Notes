@@ -13,8 +13,12 @@ tags:
   - "多粒度活动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Proximity-Aware Dual-Path Model for Panoramic Activity Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/](https://papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14113](https://arxiv.org/abs/2403.14113)  
 **代码**: 未公开  

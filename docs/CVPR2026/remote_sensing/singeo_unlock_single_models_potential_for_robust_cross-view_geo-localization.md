@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SinGeo: Unlock Single Model's Potential for Robust Cross-View Geo-Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/singeo_unlock_single_models_potential_for_robust_cross-view_geo-localization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SinGeo_Unlock_Single_Models_Potential_for_Robust_Cross-View_Geo-Localization_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yangchen-nudt/SinGeo  

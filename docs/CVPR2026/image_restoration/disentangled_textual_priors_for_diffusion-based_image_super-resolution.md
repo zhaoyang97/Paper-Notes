@@ -13,8 +13,12 @@ tags:
   - "语义控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangled Textual Priors for Diffusion-based Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/disentangled_textual_priors_for_diffusion-based_image_super-resolution/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07430](https://arxiv.org/abs/2603.07430)  
 **代码**: [GitHub](https://github.com/JL6666JL/DTPSR)  

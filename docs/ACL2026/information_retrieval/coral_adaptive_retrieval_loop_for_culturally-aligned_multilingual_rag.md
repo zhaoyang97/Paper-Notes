@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORAL: Adaptive Retrieval Loop for Culturally-Aligned Multilingual RAG
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/](https://papernotes.org/ACL2026/information_retrieval/coral_adaptive_retrieval_loop_for_culturally-aligned_multilingual_rag/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.25676](https://arxiv.org/abs/2604.25676)  
 **代码**: 论文未明确开源链接（实验细节附录提供）  

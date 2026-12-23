@@ -13,8 +13,12 @@ tags:
   - "分层策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Representation Alignment for Offline Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/](https://papernotes.org/ICML2026/reinforcement_learning/latent_representation_alignment_for_offline_goal-conditioned_reinforcement_learn/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25740](https://arxiv.org/abs/2605.25740)  
 **代码**: https://github.com/oh-lab/LAVL.git (有)  

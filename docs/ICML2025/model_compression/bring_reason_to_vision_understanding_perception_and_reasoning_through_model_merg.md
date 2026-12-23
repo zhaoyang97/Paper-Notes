@@ -13,8 +13,12 @@ tags:
   - "层级分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/](https://papernotes.org/ICML2025/model_compression/bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05464](https://arxiv.org/abs/2505.05464)  
 **代码**: [https://github.com/shiqichen17/VLM_Merging](https://github.com/shiqichen17/VLM_Merging)  

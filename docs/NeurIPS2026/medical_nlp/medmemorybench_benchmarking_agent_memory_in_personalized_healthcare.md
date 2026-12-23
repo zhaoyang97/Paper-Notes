@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/](https://papernotes.org/NeurIPS2026/medical_nlp/medmemorybench_benchmarking_agent_memory_in_personalized_healthcare/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11814](https://arxiv.org/abs/2605.11814)  
 **代码**: [https://github.com/AQ-MedAI/MedMemoryBench](https://github.com/AQ-MedAI/MedMemoryBench)  

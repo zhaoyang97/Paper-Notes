@@ -14,8 +14,12 @@ tags:
   - "粗到细检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OMGM: Orchestrate Multiple Granularities and Modalities for Efficient Multimodal Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/](https://papernotes.org/ACL2025/vlm_efficiency/omgm_orchestrate_multiple_granularities_and_modalities_for_efficient_multimodal_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.07879](https://arxiv.org/abs/2505.07879)  
 **作者**: Wei Yang, Jingjing Fu, Rui Wang, Jinyu Wang, Lei Song, Jiang Bian (Microsoft Research Asia)

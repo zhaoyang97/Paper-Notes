@@ -13,8 +13,12 @@ tags:
   - "全局-局部对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Looking Beyond the Window: Global-Local Aligned CLIP for Training-free Open-Vocabulary Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/](https://papernotes.org/CVPR2026/segmentation/looking_beyond_the_window_global-local_aligned_clip_for_training-free_open-vocab/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23030](https://arxiv.org/abs/2603.23030)  
 **代码**: [https://github.com/2btlFe/GLA-CLIP](https://github.com/2btlFe/GLA-CLIP)  

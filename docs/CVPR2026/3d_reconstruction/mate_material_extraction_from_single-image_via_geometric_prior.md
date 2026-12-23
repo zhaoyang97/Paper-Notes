@@ -13,8 +13,12 @@ tags:
   - "单图逆向渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatE: Material Extraction from Single-Image via Geometric Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/](https://papernotes.org/CVPR2026/3d_reconstruction/mate_material_extraction_from_single-image_via_geometric_prior/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MatE_Material_Extraction_from_Single-Image_via_Geometric_Prior_CVPR_2026_paper.html)  
 **代码**: https://tiptoehigherz.github.io/Material-Extraction/ （项目页）  

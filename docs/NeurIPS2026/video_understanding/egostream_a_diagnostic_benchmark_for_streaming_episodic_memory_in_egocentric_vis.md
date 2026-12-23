@@ -13,8 +13,12 @@ tags:
   - "答案有效窗口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoStream: A Diagnostic Benchmark for Streaming Episodic Memory in Egocentric Vision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/](https://papernotes.org/NeurIPS2026/video_understanding/egostream_a_diagnostic_benchmark_for_streaming_episodic_memory_in_egocentric_vis/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31557](https://arxiv.org/abs/2605.31557)  
 **代码**: [https://saroo25.github.io/Egostream/](https://saroo25.github.io/Egostream/)  

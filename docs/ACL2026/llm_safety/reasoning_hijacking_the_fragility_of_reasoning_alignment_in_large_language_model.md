@@ -12,8 +12,12 @@ tags:
   - "对齐脆弱性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Hijacking: The Fragility of Reasoning Alignment in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/](https://papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.10294](https://arxiv.org/abs/2601.10294)  
 **代码**: [GitHub](https://github.com/Yuan-Hou/criteria_attack)  

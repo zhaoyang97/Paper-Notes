@@ -13,8 +13,12 @@ tags:
   - "真实场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/](https://papernotes.org/ICLR2026/vlm_reasoning/spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03916](https://arxiv.org/abs/2602.03916)  
 **代码**: [spatialab-reasoning.github.io](https://spatialab-reasoning.github.io/)  

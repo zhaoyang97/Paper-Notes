@@ -13,8 +13,12 @@ tags:
   - "混合精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOT: Hadamard-based Optimized Training
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/](https://papernotes.org/CVPR2025/model_compression/hot_hadamard-based_optimized_training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21261](https://arxiv.org/abs/2503.21261)  
 **代码**: [https://github.com/sungonuni/HOT](https://github.com/sungonuni/HOT)  

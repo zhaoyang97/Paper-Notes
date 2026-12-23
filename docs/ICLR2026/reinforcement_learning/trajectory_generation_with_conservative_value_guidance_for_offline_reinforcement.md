@@ -13,8 +13,12 @@ tags:
   - "动力学模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Generation with Conservative Value Guidance for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/trajectory_generation_with_conservative_value_guidance_for_offline_reinforcement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eTThjhjzwZ](https://openreview.net/forum?id=eTThjhjzwZ)  
 **代码**: https://github.com/wangtieru2/TGCVG  

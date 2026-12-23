@@ -13,8 +13,12 @@ tags:
   - "矢量图形理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM4SVG: Empowering LLMs to Understand and Generate Complex Vector Graphics
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/](https://papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11102](https://arxiv.org/abs/2412.11102)  
 **代码**: [https://ximinng.github.io/LLM4SVGProject/](https://ximinng.github.io/LLM4SVGProject/)  

@@ -13,8 +13,12 @@ tags:
   - "帧级评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Frames: Generative Video Distortion Evaluation via Frame Reward Model
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/](https://papernotes.org/CVPR2026/llm_alignment/thinking_with_frames_generative_video_distortion_evaluation_via_frame_reward_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Thinking_with_Frames_Generative_Video_Distortion_Evaluation_via_Frame_Reward_CVPR_2026_paper.html)  
 **领域**: 对齐RLHF / 视频奖励模型  

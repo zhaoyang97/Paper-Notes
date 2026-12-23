@@ -15,8 +15,12 @@ tags:
   - "Lattice Estimator"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/](https://papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4F1py5vQXm](https://openreview.net/forum?id=4F1py5vQXm)  
 **代码/主页**: [https://fhe-coder.github.io](https://fhe-coder.github.io)  

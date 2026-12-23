@@ -12,8 +12,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Succeed or Learn Slowly: Sample Efficient Off-Policy Reinforcement Learning for Mobile App Control
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/](https://papernotes.org/NeurIPS2025/reinforcement_learning/succeed_or_learn_slowly_sample_efficient_off-policy_reinforcement_learning_for_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01720](https://arxiv.org/abs/2509.01720)  
 **代码**: 暂无  

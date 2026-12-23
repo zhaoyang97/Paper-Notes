@@ -14,8 +14,12 @@ tags:
   - "偏见放大"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wring Out the Bias: A Rotation-Based Alternative to Projection Debiasing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/](https://papernotes.org/ICLR2026/llm_safety/wring_out_the_bias_a_rotation-based_alternative_to_projection_debiasing/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（缓存未提供）  

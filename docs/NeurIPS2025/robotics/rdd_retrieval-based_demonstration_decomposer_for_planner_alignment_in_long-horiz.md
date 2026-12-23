@@ -13,8 +13,12 @@ tags:
   - "长时域操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDD: Retrieval-Based Demonstration Decomposer for Planner Alignment in Long-Horizon Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/](https://papernotes.org/NeurIPS2025/robotics/rdd_retrieval-based_demonstration_decomposer_for_planner_alignment_in_long-horiz/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14968](https://arxiv.org/abs/2510.14968)  
 **代码**: [rdd-neurips.github.io](https://rdd-neurips.github.io)  

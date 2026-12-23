@@ -13,8 +13,12 @@ tags:
   - "反向 gap 采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/](https://papernotes.org/ICML2026/recommender/incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/)  
 **会议**: ICML 2026  
 **arXiv**: [2406.04374](https://arxiv.org/abs/2406.04374)  
 **代码**: 待确认  

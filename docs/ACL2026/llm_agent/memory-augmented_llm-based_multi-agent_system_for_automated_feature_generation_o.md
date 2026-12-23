@@ -13,8 +13,12 @@ tags:
   - "AutoML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Augmented LLM-based Multi-Agent System for Automated Feature Generation on Tabular Data
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/](https://papernotes.org/ACL2026/llm_agent/memory-augmented_llm-based_multi-agent_system_for_automated_feature_generation_o/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.20261](https://arxiv.org/abs/2604.20261)  
 **代码**: [GitHub](https://github.com/fxdong24/MALMAS)  

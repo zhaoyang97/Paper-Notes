@@ -13,8 +13,12 @@ tags:
   - "湿实验验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ABC-Bench: An Agentic Bio-Capabilities Benchmark for Biosecurity
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/](https://papernotes.org/ICML2026/llm_safety/abc-bench_an_agentic_bio-capabilities_benchmark_for_biosecurity/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11150](https://arxiv.org/abs/2606.11150)  
 **代码**: 待确认（任务以 model card 中的 "Screening Evasion / Fragment Design / Liquid Handling Robot" 形式被多家厂商引用）  

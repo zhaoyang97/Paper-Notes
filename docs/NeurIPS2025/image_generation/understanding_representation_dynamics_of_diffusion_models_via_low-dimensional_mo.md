@@ -13,8 +13,12 @@ tags:
   - "泛化-记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Representation Dynamics of Diffusion Models via Low-Dimensional Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/](https://papernotes.org/NeurIPS2025/image_generation/understanding_representation_dynamics_of_diffusion_models_via_low-dimensional_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.05743](https://arxiv.org/abs/2502.05743)  
 **代码**: 无  

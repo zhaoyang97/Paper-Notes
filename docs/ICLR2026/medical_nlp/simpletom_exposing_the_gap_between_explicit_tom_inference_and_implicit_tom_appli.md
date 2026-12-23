@@ -13,8 +13,12 @@ tags:
   - "信息不对称"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleToM: Exposing the Gap between Explicit ToM Inference and Implicit ToM Application in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/](https://papernotes.org/ICLR2026/medical_nlp/simpletom_exposing_the_gap_between_explicit_tom_inference_and_implicit_tom_appli/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.13648](https://arxiv.org/abs/2410.13648)  
 **代码**: [https://github.com/yulinggu-cs/SimpleToM](https://github.com/yulinggu-cs/SimpleToM)  

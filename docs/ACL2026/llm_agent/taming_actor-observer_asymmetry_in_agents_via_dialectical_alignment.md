@@ -13,8 +13,12 @@ tags:
   - "自我反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Actor-Observer Asymmetry in Agents via Dialectical Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/](https://papernotes.org/ACL2026/llm_agent/taming_actor-observer_asymmetry_in_agents_via_dialectical_alignment/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19548](https://arxiv.org/abs/2604.19548)  
 **代码**: [https://unikcc.github.io/ReTAS/](https://unikcc.github.io/ReTAS/)  

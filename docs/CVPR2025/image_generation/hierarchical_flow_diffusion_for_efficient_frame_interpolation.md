@@ -13,8 +13,12 @@ tags:
   - "端到端训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Flow Diffusion for Efficient Frame Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/](https://papernotes.org/CVPR2025/image_generation/hierarchical_flow_diffusion_for_efficient_frame_interpolation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00380](https://arxiv.org/abs/2504.00380)  
 **代码**: [项目页](https://hfd-interpolation.github.io)  

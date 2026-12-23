@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/](https://papernotes.org/CVPR2026/depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_InfiniDepth_Arbitrary-Resolution_and_Fine-Grained_Depth_Estimation_with_Neural_Implicit_Fields_CVPR_2026_paper.html)  
 **代码**: https://github.com/zju3dv/InfiniDepth  

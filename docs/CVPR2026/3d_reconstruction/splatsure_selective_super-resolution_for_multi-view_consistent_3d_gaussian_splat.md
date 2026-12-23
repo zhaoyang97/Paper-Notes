@@ -13,8 +13,12 @@ tags:
   - "几何感知监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatSuRe: Selective Super-Resolution for Multi-view Consistent 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/](https://papernotes.org/CVPR2026/3d_reconstruction/splatsure_selective_super-resolution_for_multi-view_consistent_3d_gaussian_splat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Asthana_SplatSuRe_Selective_Super-Resolution_for_Multi-view_Consistent_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://splatsure.github.io （项目页）  

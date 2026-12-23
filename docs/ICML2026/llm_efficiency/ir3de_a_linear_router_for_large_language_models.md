@@ -13,8 +13,12 @@ tags:
   - "去中心化训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IR3DE: A Linear Router for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/](https://papernotes.org/ICML2026/llm_efficiency/ir3de_a_linear_router_for_large_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06098](https://arxiv.org/abs/2606.06098)  
 **代码**: https://github.com/gensyn-ai/IR3DE  

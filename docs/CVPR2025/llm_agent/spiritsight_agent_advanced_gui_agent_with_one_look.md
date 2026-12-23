@@ -14,8 +14,12 @@ tags:
   - "UBP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpiritSight Agent: Advanced GUI Agent with One Look
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/](https://papernotes.org/CVPR2025/llm_agent/spiritsight_agent_advanced_gui_agent_with_one_look/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03196](https://arxiv.org/abs/2503.03196)  
 **代码**: [https://hzhiyuan.github.io/SpiritSight-Agent](https://hzhiyuan.github.io/SpiritSight-Agent)  

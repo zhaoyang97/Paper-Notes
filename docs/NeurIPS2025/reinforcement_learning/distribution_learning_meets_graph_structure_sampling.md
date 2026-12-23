@@ -13,8 +13,12 @@ tags:
   - "弦图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distribution Learning Meets Graph Structure Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/](https://papernotes.org/NeurIPS2025/reinforcement_learning/distribution_learning_meets_graph_structure_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2405.07914](https://arxiv.org/abs/2405.07914)  
 **代码**: 无  

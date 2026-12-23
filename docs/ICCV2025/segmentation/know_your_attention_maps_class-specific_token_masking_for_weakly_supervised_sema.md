@@ -13,8 +13,12 @@ tags:
   - "注意力头剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know Your Attention Maps: Class-specific Token Masking for Weakly Supervised Semantic Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/](https://papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.06848](https://arxiv.org/abs/2507.06848)  
 **代码**: [github.com/HSG-AIML/TokenMasking-WSSS](https://github.com/HSG-AIML/TokenMasking-WSSS)  

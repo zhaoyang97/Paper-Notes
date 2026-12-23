@@ -13,8 +13,12 @@ tags:
   - "multilingual"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HUME: Measuring the Human-Model Performance Gap in Text Embedding Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/](https://papernotes.org/ICLR2026/information_retrieval/hume_measuring_the_human-model_performance_gap_in_text_embedding_tasks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.10062](https://arxiv.org/abs/2510.10062)  
 **代码**: [GitHub](https://github.com/embeddings-benchmark/mteb)  

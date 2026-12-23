@@ -13,8 +13,12 @@ tags:
   - "LLM alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/](https://papernotes.org/ICLR2026/causal_inference/flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.05339](https://arxiv.org/abs/2506.05339)  
 **代码**: [GitHub](https://github.com/anirudhb123/preference-model-biases)  

@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/](https://papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T3i7Ifeatk](https://openreview.net/forum?id=T3i7Ifeatk)  
 **代码**: https://github.com/TeleHuman/Align-Then-Steer  

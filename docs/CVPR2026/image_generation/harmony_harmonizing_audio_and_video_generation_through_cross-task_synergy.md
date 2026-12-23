@@ -13,8 +13,12 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/](https://papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Harmony_Harmonizing_Audio_and_Video_Generation_through_Cross-Task_Synergy_CVPR_2026_paper.html)  
 **代码**: [项目页](https://sjtuplayer.github.io/projects/Harmony)（暂未见开源代码）  

@@ -13,8 +13,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Consistency for Accurate and Coherent LLM Answer Aggregation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/](https://papernotes.org/NeurIPS2025/interpretability/representation_consistency_for_accurate_and_coherent_llm_answer_aggregation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21590](https://arxiv.org/abs/2506.21590)  
 **代码**: 无  

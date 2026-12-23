@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pow3R: Empowering Unconstrained 3D Reconstruction with Camera and Scene Priors
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/](https://papernotes.org/CVPR2025/3d_reconstruction/pow3r_empowering_unconstrained_3d_reconstruction_with_camera_and_scene_priors/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17316](https://arxiv.org/abs/2503.17316)  
 **代码**: [项目页面](https://europe.naverlabs.com/pow3r)  

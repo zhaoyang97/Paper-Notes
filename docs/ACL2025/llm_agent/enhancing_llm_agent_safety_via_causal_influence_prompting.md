@@ -13,8 +13,12 @@ tags:
   - "决策推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing LLM Agent Safety via Causal Influence Prompting
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/](https://papernotes.org/ACL2025/llm_agent/enhancing_llm_agent_safety_via_causal_influence_prompting/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2507.00979](https://arxiv.org/abs/2507.00979)  
 **代码**: [GitHub](https://github.com/dongyoon-hahm/CIP)  

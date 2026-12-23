@@ -13,8 +13,12 @@ tags:
   - "property prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Molecular Property Predictions by Learning from Bond Modelling and Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/](https://papernotes.org/ICLR2026/computational_biology/enhancing_molecular_property_predictions_by_learning_from_bond_modelling_and_int/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00568](https://arxiv.org/abs/2603.00568)  
 **代码**: 有  

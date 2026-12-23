@@ -13,8 +13,12 @@ tags:
   - "对手建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discovering Differences in Strategic Behavior Between Humans and LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/](https://papernotes.org/ICML2026/interpretability/discovering_differences_in_strategic_behavior_between_humans_and_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10324](https://arxiv.org/abs/2602.10324)  
 **代码**: 暂未公布  

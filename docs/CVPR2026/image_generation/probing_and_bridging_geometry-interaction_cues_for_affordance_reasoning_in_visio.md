@@ -13,8 +13,12 @@ tags:
   - "零样本融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing and Bridging Geometry–Interaction Cues for Affordance Reasoning in Vision Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/](https://papernotes.org/CVPR2026/image_generation/probing_and_bridging_geometry-interaction_cues_for_affordance_reasoning_in_visio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20501](https://arxiv.org/abs/2602.20501)  
 **代码**: [https://github.com/Probing-and-Bridging-Affordance](https://github.com/Probing-and-Bridging-Affordance) （待公开）  

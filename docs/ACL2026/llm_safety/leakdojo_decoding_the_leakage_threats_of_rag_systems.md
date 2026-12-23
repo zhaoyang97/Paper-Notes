@@ -13,8 +13,12 @@ tags:
   - "隐写攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeakDojo: Decoding the Leakage Threats of RAG Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/](https://papernotes.org/ACL2026/llm_safety/leakdojo_decoding_the_leakage_threats_of_rag_systems/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.05818](https://arxiv.org/abs/2605.05818)  
 **代码**: 已开源（GitHub 链接在论文中）  

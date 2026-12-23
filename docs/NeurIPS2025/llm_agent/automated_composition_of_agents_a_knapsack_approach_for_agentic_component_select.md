@@ -14,8 +14,12 @@ tags:
   - "multi-agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Composition of Agents: A Knapsack Approach for Agentic Component Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/](https://papernotes.org/NeurIPS2025/llm_agent/automated_composition_of_agents_a_knapsack_approach_for_agentic_component_select/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16499](https://arxiv.org/abs/2510.16499)  
 **作者**: Michelle Yuan, Khushbu Pahwa, Shuaichen Chang, Mustafa Kaba, Jiarong Jiang, Xiaofei Ma, Yi Zhang, Monica Sunkara (AWS Agentic AI)

@@ -13,8 +13,12 @@ tags:
   - "定量预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RNED: Rotary Number Encoding and Decoding for Medical VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/](https://papernotes.org/CVPR2026/multimodal_vlm/rned_rotary_number_encoding_and_decoding_for_medical_vlms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_RNED_Rotary_Number_Encoding_and_Decoding_for_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 无  

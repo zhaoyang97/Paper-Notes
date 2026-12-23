@@ -14,8 +14,12 @@ tags:
   - "谱范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Implicit Bias of Adam and Muon on Smooth Homogeneous Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/](https://papernotes.org/ICML2026/optimization/the_implicit_bias_of_adam_and_muon_on_smooth_homogeneous_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.16340](https://arxiv.org/abs/2602.16340)  
 **代码**: 无  

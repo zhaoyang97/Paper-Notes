@@ -13,8 +13,12 @@ tags:
   - "标签精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Prototype Conditioned Focal Region Generation for UAV-Based Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/](https://papernotes.org/CVPR2026/object_detection/visual_prototype_conditioned_focal_region_generation_for_uav-based_object_detect/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Visual_Prototype_Conditioned_Focal_Region_Generation_for_UAV-Based_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/Sirius-Li/UAVGen  

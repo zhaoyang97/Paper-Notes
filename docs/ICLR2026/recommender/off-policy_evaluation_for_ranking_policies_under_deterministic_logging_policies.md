@@ -13,8 +13,12 @@ tags:
   - "双重稳健"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off-Policy Evaluation for Ranking Policies under Deterministic Logging Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/](https://papernotes.org/ICLR2026/recommender/off-policy_evaluation_for_ranking_policies_under_deterministic_logging_policies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0ZkWWxcHKV](https://openreview.net/forum?id=0ZkWWxcHKV)  
 **代码**: 随论文以补充材料形式提供（supplementary material）  

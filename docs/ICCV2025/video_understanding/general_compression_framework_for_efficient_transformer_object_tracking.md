@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Compression Framework for Efficient Transformer Object Tracking
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/](https://papernotes.org/ICCV2025/video_understanding/general_compression_framework_for_efficient_transformer_object_tracking/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.17564](https://arxiv.org/abs/2409.17564)  
 **代码**: [GitHub](https://github.com/honglyhly/CompressTracker)（论文提及 code available）  

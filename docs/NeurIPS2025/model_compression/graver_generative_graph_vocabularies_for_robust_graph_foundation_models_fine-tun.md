@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graver: Generative Graph Vocabularies for Robust Graph Foundation Models Fine-tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/](https://papernotes.org/NeurIPS2025/model_compression/graver_generative_graph_vocabularies_for_robust_graph_foundation_models_fine-tun/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05592](https://arxiv.org/abs/2511.05592)  
 **代码**: [GitHub](https://github.com/RingBDStack/GRAVER)  

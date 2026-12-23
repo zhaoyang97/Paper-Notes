@@ -13,8 +13,12 @@ tags:
   - "气候科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RainAtlas: A Multi-Continental Dataset for Precipitation Downscaling
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/](https://papernotes.org/ICLR2027/physics/rainatlas_a_multi-continental_dataset_for_precipitation_downscaling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39833](https://arxiv.org/abs/2609.39833)  
 **OpenReview**: [https://openreview.net/forum?id=zpBLtZDJlR](https://openreview.net/forum?id=zpBLtZDJlR)  

@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCLR: Progressively Compressed LoRA for Multimodal Continual Instruction Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/](https://papernotes.org/ICLR2026/multimodal_vlm/pclr_progressively_compressed_lora_for_multimodal_continual_instruction_tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WdP1NVSzsz](https://openreview.net/forum?id=WdP1NVSzsz)  
 **代码**: https://github.com/SII-HITclearlove777/PCLR  

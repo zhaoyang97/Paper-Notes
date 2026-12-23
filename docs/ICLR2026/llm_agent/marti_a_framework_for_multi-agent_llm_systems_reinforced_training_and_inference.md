@@ -13,8 +13,12 @@ tags:
   - "Reward Shaping"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/](https://papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E7jZqo0A50](https://openreview.net/forum?id=E7jZqo0A50)  
 **代码**: [https://github.com/TsinghuaC3I/MARTI](https://github.com/TsinghuaC3I/MARTI)  

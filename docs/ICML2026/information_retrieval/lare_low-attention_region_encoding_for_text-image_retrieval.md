@@ -13,8 +13,12 @@ tags:
   - "密集场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LARE: Low-Attention Region Encoding for Text–Image Retrieval
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/](https://papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18885](https://arxiv.org/abs/2606.18885)  
 **代码**: https://github.com/AbdulmalikDS/LARE  

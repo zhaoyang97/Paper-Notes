@@ -13,8 +13,12 @@ tags:
   - "运动词"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skeleton Motion Words for Unsupervised Skeleton-Based Temporal Action Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/](https://papernotes.org/ICCV2025/segmentation/skeleton_motion_words_for_unsupervised_skeleton-based_temporal_action_segmentati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.04513](https://arxiv.org/abs/2508.04513)  
 **代码**: [github.com/bachlab/SMQ](https://github.com/bachlab/SMQ)  

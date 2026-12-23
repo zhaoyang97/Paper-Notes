@@ -14,8 +14,12 @@ tags:
   - "Text-Image Alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Cross-Modal Interaction in Multimodal Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/rethinking_cross-modal_interaction_in_multimodal_diffusion_transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07986](https://arxiv.org/abs/2506.07986)  
 **代码**: [https://github.com/Vchitect/TACA](https://github.com/Vchitect/TACA)  

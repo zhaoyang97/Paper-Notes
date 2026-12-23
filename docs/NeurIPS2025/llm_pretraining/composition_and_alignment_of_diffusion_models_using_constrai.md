@@ -13,8 +13,12 @@ tags:
   - "拉格朗日对偶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition and Alignment of Diffusion Models using Constrained Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/](https://papernotes.org/NeurIPS2025/llm_pretraining/composition_and_alignment_of_diffusion_models_using_constrai/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.19104](https://arxiv.org/abs/2508.19104)  
 **代码**: [GitHub](https://github.com/shervinkhalafi/constrained_comp_align)  

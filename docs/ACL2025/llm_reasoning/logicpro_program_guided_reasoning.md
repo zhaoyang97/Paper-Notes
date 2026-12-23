@@ -13,8 +13,12 @@ tags:
   - "中间变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicPro: Improving Complex Logical Reasoning via Program-Guided Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/logicpro_program_guided_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.12929](https://arxiv.org/abs/2409.12929)  
 **代码**: [https://github.com/jiangjin1999/LogicPro](https://github.com/jiangjin1999/LogicPro)  

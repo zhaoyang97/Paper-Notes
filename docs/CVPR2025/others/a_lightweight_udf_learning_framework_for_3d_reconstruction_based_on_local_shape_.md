@@ -13,8 +13,12 @@ tags:
   - "表面重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Lightweight UDF Learning Framework for 3D Reconstruction Based on Local Shape Functions
 
+**网页版**: [https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/](https://papernotes.org/CVPR2025/others/a_lightweight_udf_learning_framework_for_3d_reconstruction_based_on_local_shape_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.01330](https://arxiv.org/abs/2407.01330)  
 **代码**: [https://jbhu67.github.io/LoSF-UDF.github.io/](https://jbhu67.github.io/LoSF-UDF.github.io/)  

@@ -12,8 +12,12 @@ tags:
   - "尺度空间理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Multi-scale Time-Series Modeling with a Single Operator
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/](https://papernotes.org/ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31129](https://arxiv.org/abs/2605.31129)  
 **代码**: 待确认  

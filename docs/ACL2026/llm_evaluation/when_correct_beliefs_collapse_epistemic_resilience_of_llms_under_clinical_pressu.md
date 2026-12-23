@@ -13,8 +13,12 @@ tags:
   - "知识-鲁棒性差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 正确信念的瓦解：临床压力下 LLM 的认知韧性研究
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/](https://papernotes.org/ACL2026/llm_evaluation/when_correct_beliefs_collapse_epistemic_resilience_of_llms_under_clinical_pressu/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.23932](https://arxiv.org/abs/2605.23932)  
 **代码**: 无  

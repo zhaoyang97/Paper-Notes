@@ -13,8 +13,12 @@ tags:
   - "证据融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Specialist Models Still Matter: A Heterogeneous Multi-Agent Paradigm for Medical Artificial Intelligence
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/](https://papernotes.org/ICML2026/llm_agent/why_specialist_models_still_matter_a_heterogeneous_multi-agent_paradigm_for_medi/)  
 **会议**: ICML2026  
 **arXiv**: [2605.29744](https://arxiv.org/abs/2605.29744)  
 **代码**: 未见公开代码  

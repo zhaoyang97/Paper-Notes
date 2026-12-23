@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Versatile Robust Fine-Tuning of Zero-shot Models
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/](https://papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.05749](https://arxiv.org/abs/2408.05749)  
 **代码**: 有 (cvlab.postech.ac.kr/research/R-Adapter)  

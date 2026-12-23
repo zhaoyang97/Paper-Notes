@@ -13,8 +13,12 @@ tags:
   - "CLIP 模态耦合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking Beyond Labels: Vocabulary-Free Fine-Grained Recognition using Reasoning-Augmented LMMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_beyond_labels_vocabulary-free_fine-grained_recognition_using_reasoning-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Demidov_Thinking_Beyond_Labels_Vocabulary-Free_Fine-Grained_Recognition_using_Reasoning-Augmented_LMMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/demidovd98/FiNDR  

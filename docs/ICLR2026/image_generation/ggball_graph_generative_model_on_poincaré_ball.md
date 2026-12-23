@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GGBall: Graph Generative Model on Poincaré Ball
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/](https://papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.07198](https://arxiv.org/abs/2506.07198)  
 **代码**: [GitHub](https://github.com/AI4Science-WestlakeU/GGBall)  

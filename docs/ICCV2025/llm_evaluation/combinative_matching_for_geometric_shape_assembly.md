@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combinative Matching for Geometric Shape Assembly
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/](https://papernotes.org/ICCV2025/llm_evaluation/combinative_matching_for_geometric_shape_assembly/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09780](https://arxiv.org/abs/2508.09780)  
 **代码**: [https://nahyuklee.github.io/cmnet](https://nahyuklee.github.io/cmnet)  

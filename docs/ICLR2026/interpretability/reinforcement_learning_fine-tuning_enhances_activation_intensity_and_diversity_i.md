@@ -13,8 +13,12 @@ tags:
   - "在线 RL vs DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning Fine-Tuning Enhances Activation Intensity and Diversity in the Internal Circuitry of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/](https://papernotes.org/ICLR2026/interpretability/reinforcement_learning_fine-tuning_enhances_activation_intensity_and_diversity_i/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tzS9roOTdj](https://openreview.net/forum?id=tzS9roOTdj)  
 **代码**: https://github.com/tsinghua-fib-lab/llm_rl_probing_analysis  

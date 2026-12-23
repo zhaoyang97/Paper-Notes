@@ -14,8 +14,12 @@ tags:
   - "分数范围调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring the Effects of Alignment on Numerical Bias in Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/](https://papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.16444](https://arxiv.org/abs/2601.16444)  
 **代码**: 暂无  

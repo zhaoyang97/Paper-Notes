@@ -14,8 +14,12 @@ tags:
   - "DETR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EW-DETR: Evolving World Object Detection via Incremental Low-Rank DEtection TRansformer
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/](https://papernotes.org/CVPR2026/object_detection/ew-detr_evolving_world_object_detection_via_incremental_low-rank_detection_trans/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20985](https://arxiv.org/abs/2602.20985)  
 **代码**: 待确认  

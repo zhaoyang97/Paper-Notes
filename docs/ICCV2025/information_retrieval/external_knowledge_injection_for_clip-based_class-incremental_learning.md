@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # External Knowledge Injection for CLIP-Based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/](https://papernotes.org/ICCV2025/information_retrieval/external_knowledge_injection_for_clip-based_class-incremental_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08510](https://arxiv.org/abs/2503.08510)  
 **代码**: [GitHub](https://github.com/LAMDA-CL/ICCV25-ENGINE)  

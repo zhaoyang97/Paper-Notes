@@ -13,8 +13,12 @@ tags:
   - "efficient deployment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaNav: Dynamic Feature and Layer Selection for Efficient Visual Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/](https://papernotes.org/NeurIPS2025/robotics/dynanav_dynamic_feature_and_layer_selection_for_efficient_visual_navigation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.21930](https://arxiv.org/abs/2509.21930)  
 **代码**: 待确认  

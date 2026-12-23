@@ -14,8 +14,12 @@ tags:
   - "隐式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/](https://papernotes.org/NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.21106](https://arxiv.org/abs/2604.21106)  
 **领域**: 预训练  

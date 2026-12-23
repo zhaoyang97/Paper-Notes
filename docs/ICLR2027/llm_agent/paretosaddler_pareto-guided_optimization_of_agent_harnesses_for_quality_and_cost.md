@@ -13,8 +13,12 @@ tags:
   - "成本优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/](https://papernotes.org/ICLR2027/llm_agent/paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.02079](https://arxiv.org/abs/2611.02079)  
 **OpenReview**: [https://openreview.net/forum?id=pp7E0STAAK](https://openreview.net/forum?id=pp7E0STAAK)  

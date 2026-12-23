@@ -14,8 +14,12 @@ tags:
   - "alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pairwise: Empowering LLM Alignment With Ranked Choice Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/](https://papernotes.org/ICLR2026/llm_alignment/beyond_pairwise_empowering_llm_alignment_with_ranked_choice_modeling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.23631](https://arxiv.org/abs/2510.23631)  
 **代码**: 无  

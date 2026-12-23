@@ -13,8 +13,12 @@ tags:
   - "超网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning an In-Context Transformer Model of Human Higher Visual Cortex
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/](https://papernotes.org/NeurIPS2025/medical_imaging/meta-learning_an_in-context_transformer_model_of_human_higher_visual_cortex/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15813](https://arxiv.org/abs/2505.15813)  
 **代码**: [GitHub](https://github.com/leomqyu/BraInCoRL)  

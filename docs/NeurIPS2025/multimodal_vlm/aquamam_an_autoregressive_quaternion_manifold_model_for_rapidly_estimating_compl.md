@@ -13,8 +13,12 @@ tags:
   - "姿态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AQuaMaM: An Autoregressive, Quaternion Manifold Model for Rapidly Estimating Complex SO(3) Distributions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/](https://papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2301.08838](https://arxiv.org/abs/2301.08838)  
 **代码**: [GitHub](https://github.com/airalcorn2/aquamam)  

@@ -13,8 +13,12 @@ tags:
   - "深度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEV-CAR: Enhancing Monocular Bird's Eye View Segmentation with Context-Aware Rasterization
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/](https://papernotes.org/CVPR2026/autonomous_driving/bev-car_enhancing_monocular_birds_eye_view_segmentation_with_context-aware_raste/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_BEV-CAR_Enhancing_Monocular_Birds_Eye_View_Segmentation_with_Context-Aware_Rasterization_CVPR_2026_paper.html)  
 **代码**: https://github.com/BEV-DAR/BEV-DAR  

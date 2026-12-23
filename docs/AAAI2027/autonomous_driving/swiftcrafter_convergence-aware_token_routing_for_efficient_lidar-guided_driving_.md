@@ -13,8 +13,12 @@ tags:
   - "3D 高斯泼溅"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/](https://papernotes.org/AAAI2027/autonomous_driving/swiftcrafter_convergence-aware_token_routing_for_efficient_lidar-guided_driving_/)  
 **会议**: AAAI 2027（作者自报录用，未独立核实）  
 **arXiv**: [2612.07278](https://arxiv.org/abs/2612.07278)  
 **领域**: 自动驾驶  

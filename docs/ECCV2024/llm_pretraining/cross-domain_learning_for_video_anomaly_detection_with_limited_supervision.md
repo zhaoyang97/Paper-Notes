@@ -13,8 +13,12 @@ tags:
   - "Weakly-Supervised Learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Domain Learning for Video Anomaly Detection with Limited Supervision
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/](https://papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/)  
 **会议**: ECCV2024  
 **arXiv**: [2408.05191](https://arxiv.org/abs/2408.05191)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/](https://papernotes.org/ICLR2026/time_series/are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CNVL194fO5](https://openreview.net/forum?id=CNVL194fO5)  
 **代码**: https://github.com/iuaku/VPNet/  

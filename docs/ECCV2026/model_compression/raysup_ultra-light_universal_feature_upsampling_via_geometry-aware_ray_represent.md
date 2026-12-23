@@ -13,8 +13,12 @@ tags:
   - "VFM无关上采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/model_compression/raysup_ultra-light_universal_feature_upsampling_via_geometry-aware_ray_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RaysUp: Ultra-light Universal Feature Upsampling via Geometry-Aware Ray Representation
 
+**网页版**: [https://papernotes.org/ECCV2026/model_compression/raysup_ultra-light_universal_feature_upsampling_via_geometry-aware_ray_represent/](https://papernotes.org/ECCV2026/model_compression/raysup_ultra-light_universal_feature_upsampling_via_geometry-aware_ray_represent/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22749](https://arxiv.org/abs/2606.22749)  
 **代码**: [https://github.com/MAP-RaysUp/RaysUp](https://github.com/MAP-RaysUp/RaysUp)  

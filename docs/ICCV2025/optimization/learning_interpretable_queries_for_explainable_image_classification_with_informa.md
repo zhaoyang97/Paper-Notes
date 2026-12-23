@@ -13,8 +13,12 @@ tags:
   - "查询字典优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Interpretable Queries for Explainable Image Classification with Information Pursuit
 
+**网页版**: [https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/](https://papernotes.org/ICCV2025/optimization/learning_interpretable_queries_for_explainable_image_classification_with_informa/)  
 **会议**: ICCV 2025  
 **arXiv**: [2312.11548](https://arxiv.org/abs/2312.11548)  
 **代码**: 无  

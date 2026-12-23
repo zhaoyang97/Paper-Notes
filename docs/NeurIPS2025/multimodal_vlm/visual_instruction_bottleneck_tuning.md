@@ -13,8 +13,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Instruction Bottleneck Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/visual_instruction_bottleneck_tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13946](https://arxiv.org/abs/2505.13946)  
 **作者**: Changdae Oh, Jiatong Li, Shawn Im, Sharon Li (University of Wisconsin–Madison)  

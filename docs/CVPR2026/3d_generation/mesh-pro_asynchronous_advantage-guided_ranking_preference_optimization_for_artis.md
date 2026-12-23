@@ -14,8 +14,12 @@ tags:
   - "online RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh-Pro: Asynchronous Advantage-guided Ranking Preference Optimization for Artist-style Quadrilateral Mesh Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/](https://papernotes.org/CVPR2026/3d_generation/mesh-pro_asynchronous_advantage-guided_ranking_preference_optimization_for_artis/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.00526](https://arxiv.org/abs/2603.00526)  
 **代码**: 待确认  

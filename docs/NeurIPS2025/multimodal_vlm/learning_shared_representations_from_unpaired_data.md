@@ -13,8 +13,12 @@ tags:
   - "CCA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Shared Representations from Unpaired Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/](https://papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21524](https://arxiv.org/abs/2505.21524)  
 **代码**: [https://shaham-lab.github.io/SUE_page](https://shaham-lab.github.io/SUE_page)  

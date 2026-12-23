@@ -13,8 +13,12 @@ tags:
   - "潜变量表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Flow Autoencoders: Learning Structured Probabilistic Representations with Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/](https://papernotes.org/ICLR2026/image_generation/structured_flow_autoencoders_learning_structured_probabilistic_representations_w/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KYdfvF2SZN](https://openreview.net/forum?id=KYdfvF2SZN)  
 **代码**: https://github.com/edenx/StructuredFlowAutoencoder  

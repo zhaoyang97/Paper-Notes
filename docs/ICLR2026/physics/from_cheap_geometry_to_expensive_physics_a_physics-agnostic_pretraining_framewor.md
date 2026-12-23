@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Cheap Geometry to Expensive Physics: A Physics-agnostic Pretraining Framework for Neural Operators
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/](https://papernotes.org/ICLR2026/physics/from_cheap_geometry_to_expensive_physics_a_physics-agnostic_pretraining_framewor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iCprPzyrRp](https://openreview.net/forum?id=iCprPzyrRp)  
 **代码**: [https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining](https://github.com/zzzwoniu/Physics-agnostic-Operator-Pretraining)  

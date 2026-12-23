@@ -14,8 +14,12 @@ tags:
   - "In-Context RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FaSTA*: Fast-Slow Toolpath Agent with Subroutine Mining for Efficient Multi-turn Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/](https://papernotes.org/ICLR2026/llm_agent/fasta_fast-slow_toolpath_agent_with_subroutine_mining_for_efficient_multi-turn_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yhhbL9T1QB](https://openreview.net/forum?id=yhhbL9T1QB)  
 **代码**: 论文声明开源（Our code and data can be accessed here）  

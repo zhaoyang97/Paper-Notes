@@ -13,8 +13,12 @@ tags:
   - "因果语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/](https://papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.20816](https://arxiv.org/abs/2602.20816)  
 **代码**: 无  

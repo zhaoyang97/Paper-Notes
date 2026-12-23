@@ -14,8 +14,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think before Recommendation: Autonomous Reasoning-enhanced Recommender
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/](https://papernotes.org/NeurIPS2025/recommender/think_before_recommendation_autonomous_reasoning-enhanced_recommender/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23077](https://arxiv.org/abs/2510.23077)  
 **代码**: [https://github.com/AkaliKong/RecZero](https://github.com/AkaliKong/RecZero)  

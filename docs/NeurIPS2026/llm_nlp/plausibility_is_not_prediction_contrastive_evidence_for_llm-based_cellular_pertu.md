@@ -13,8 +13,12 @@ tags:
   - "生物知识图谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plausibility Is Not Prediction: Contrastive Evidence for LLM-Based Cellular Perturbation Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/](https://papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.01042](https://arxiv.org/abs/2606.01042)  
 **OpenReview**: [https://openreview.net/forum?id=TK0wNbf8IH](https://openreview.net/forum?id=TK0wNbf8IH)  

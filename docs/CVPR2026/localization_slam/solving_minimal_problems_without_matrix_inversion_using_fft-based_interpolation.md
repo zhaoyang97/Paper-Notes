@@ -13,8 +13,12 @@ tags:
   - "Cramer 法则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Minimal Problems Without Matrix Inversion Using FFT-Based Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/](https://papernotes.org/CVPR2026/localization_slam/solving_minimal_problems_without_matrix_inversion_using_fft-based_interpolation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.06572](https://arxiv.org/abs/2605.06572)  
 **代码**: https://github.com/hayden-86/fft-minimal-solvers (有)  

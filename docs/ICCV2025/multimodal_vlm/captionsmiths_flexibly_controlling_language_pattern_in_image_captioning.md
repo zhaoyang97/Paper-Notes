@@ -13,8 +13,12 @@ tags:
   - "语言模式控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionSmiths: Flexibly Controlling Language Pattern in Image Captioning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/](https://papernotes.org/ICCV2025/multimodal_vlm/captionsmiths_flexibly_controlling_language_pattern_in_image_captioning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01409](https://arxiv.org/abs/2507.01409)  
 **代码**: [https://github.com/omron-sinicx/captionsmiths](https://github.com/omron-sinicx/captionsmiths)  

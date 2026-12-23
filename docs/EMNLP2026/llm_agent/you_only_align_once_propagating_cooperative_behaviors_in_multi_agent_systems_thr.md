@@ -13,8 +13,12 @@ tags:
   - "Social Dilemmas"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Only Align Once: Propagating Cooperative Behaviors in Multi-Agent Systems through Seed Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/](https://papernotes.org/EMNLP2026/llm_agent/you_only_align_once_propagating_cooperative_behaviors_in_multi_agent_systems_thr/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.218/)  
 **代码**: [https://github.com/arcarae/YOAO](https://github.com/arcarae/YOAO)  

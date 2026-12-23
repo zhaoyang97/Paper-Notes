@@ -13,8 +13,12 @@ tags:
   - "二阶曲率正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LOTION: Smoothing the Optimization Landscape for Quantized Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/](https://papernotes.org/NeurIPS2026/model_compression/lotion_smoothing_the_optimization_landscape_for_quantized_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.08757](https://arxiv.org/abs/2510.08757)  
 **领域**: 模型压缩  

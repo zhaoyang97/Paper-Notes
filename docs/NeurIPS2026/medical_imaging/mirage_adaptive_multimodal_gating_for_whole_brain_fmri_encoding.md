@@ -13,8 +13,12 @@ tags:
   - "自然主义电影刺激"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/](https://papernotes.org/NeurIPS2026/medical_imaging/mirage_adaptive_multimodal_gating_for_whole_brain_fmri_encoding/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.29850](https://arxiv.org/abs/2605.29850)  
 **代码**: [https://github.com/epflneuroailab/mirage](https://github.com/epflneuroailab/mirage)  

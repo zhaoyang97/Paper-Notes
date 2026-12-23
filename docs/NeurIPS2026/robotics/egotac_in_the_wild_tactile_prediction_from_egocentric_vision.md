@@ -13,8 +13,12 @@ tags:
   - "机器人具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoTac: In-the-wild Tactile Prediction from Egocentric Vision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/](https://papernotes.org/NeurIPS2026/robotics/egotac_in_the_wild_tactile_prediction_from_egocentric_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.15060](https://arxiv.org/abs/2608.15060)  
 **代码**: [https://egotac.github.io/](https://egotac.github.io/)  

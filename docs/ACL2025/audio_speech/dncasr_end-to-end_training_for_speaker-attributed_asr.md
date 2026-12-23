@@ -13,8 +13,12 @@ tags:
   - "overlapping speech"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DNCASR: End-to-End Training for Speaker-Attributed ASR
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/](https://papernotes.org/ACL2025/audio_speech/dncasr_end-to-end_training_for_speaker-attributed_asr/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01916](https://arxiv.org/abs/2506.01916)  
 **代码**: 无  

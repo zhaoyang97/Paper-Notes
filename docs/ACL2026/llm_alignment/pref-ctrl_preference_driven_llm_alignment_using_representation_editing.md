@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pref-CTRL: Preference Driven LLM Alignment using Representation Editing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/](https://papernotes.org/ACL2026/llm_alignment/pref-ctrl_preference_driven_llm_alignment_using_representation_editing/)  
 **会议**: ACL2026  
 **arXiv**: [2604.23543](https://arxiv.org/abs/2604.23543)  
 **代码**: https://github.com/UTS-nlPUG/pref-ctrl  

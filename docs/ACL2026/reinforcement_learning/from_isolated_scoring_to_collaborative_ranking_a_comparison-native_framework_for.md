@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Isolated Scoring to Collaborative Ranking: A Comparison-Native Framework for LLM-Based Paper Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/](https://papernotes.org/ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2603.17588](https://arxiv.org/abs/2603.17588)  
 **代码**: 论文称已开源，但当前 cache 未给出具体 GitHub URL  

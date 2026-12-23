@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlignMMBench: Evaluating Chinese Multimodal Alignment in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/](https://papernotes.org/ACL2025/multimodal_vlm/alignmmbench_evaluating_chinese_multimodal_alignment_in_large_vision-language_mo/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.09295](https://arxiv.org/abs/2406.09295)  
 **代码**: [https://github.com/THUDM/AlignMMBench](https://github.com/THUDM/AlignMMBench)  

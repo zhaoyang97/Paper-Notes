@@ -12,8 +12,12 @@ tags:
   - "学习率调节"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Data Augmentation for Single Domain Generalization via Lyapunov Exponents
 
+**网页版**: [https://papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/](https://papernotes.org/ICCV2025/others/adversarial_data_augmentation_for_single_domain_generalization_via_lyapunov_expo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04302](https://arxiv.org/abs/2507.04302)  
 **代码**: 无  

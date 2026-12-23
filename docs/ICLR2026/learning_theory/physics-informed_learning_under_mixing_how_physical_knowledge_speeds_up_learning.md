@@ -14,8 +14,12 @@ tags:
   - "鞅偏移复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-informed learning under mixing: How physical knowledge speeds up learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/](https://papernotes.org/ICLR2026/learning_theory/physics-informed_learning_under_mixing_how_physical_knowledge_speeds_up_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IvLVPbeoRx](https://openreview.net/forum?id=IvLVPbeoRx)  
 **代码**: 待确认  

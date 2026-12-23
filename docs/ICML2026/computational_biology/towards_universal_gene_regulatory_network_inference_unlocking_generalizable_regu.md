@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Gene Regulatory Network Inference: Unlocking Generalizable Regulatory Knowledge in Single-cell Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/](https://papernotes.org/ICML2026/computational_biology/towards_universal_gene_regulatory_network_inference_unlocking_generalizable_regu/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08128](https://arxiv.org/abs/2605.08128)  
 **代码**: 未公开  

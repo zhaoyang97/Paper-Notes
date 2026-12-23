@@ -13,8 +13,12 @@ tags:
   - "智能体安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can AI Agents Covertly Sabotage the Training of Their Successors?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/](https://papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.27735](https://arxiv.org/abs/2610.27735)  
 **OpenReview**: [https://openreview.net/forum?id=sD4VE6dPBF](https://openreview.net/forum?id=sD4VE6dPBF)  

@@ -13,8 +13,12 @@ tags:
   - "频域融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightCtrl: Training-free Controllable Video Relighting
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/](https://papernotes.org/ICLR2026/video_generation/lightctrl_training-free_controllable_video_relighting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ft8vd9rwc](https://openreview.net/forum?id=5ft8vd9rwc)  
 **代码**: [https://github.com/GVCLab/LightCtrl](https://github.com/GVCLab/LightCtrl)  

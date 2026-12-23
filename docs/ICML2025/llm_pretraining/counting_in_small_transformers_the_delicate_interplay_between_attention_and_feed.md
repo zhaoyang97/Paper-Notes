@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counting in Small Transformers: The Delicate Interplay between Attention and Feed-Forward Layers
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/](https://papernotes.org/ICML2025/llm_pretraining/counting_in_small_transformers_the_delicate_interplay_between_attention_and_feed/)  
 **会议**: ICML2025  
 **arXiv**: [2407.11542](https://arxiv.org/abs/2407.11542)  
 **代码**: [GitHub](https://github.com/SPOC-group/counting-attention)  

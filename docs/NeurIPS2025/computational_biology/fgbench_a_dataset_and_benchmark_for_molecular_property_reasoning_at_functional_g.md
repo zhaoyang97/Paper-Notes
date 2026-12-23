@@ -13,8 +13,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FGBench: A Dataset and Benchmark for Molecular Property Reasoning at Functional Group-Level in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/](https://papernotes.org/NeurIPS2025/computational_biology/fgbench_a_dataset_and_benchmark_for_molecular_property_reasoning_at_functional_g/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.01055](https://arxiv.org/abs/2508.01055)  
 **代码**: [https://github.com/xuanliugit/FGBench](https://github.com/xuanliugit/FGBench)  

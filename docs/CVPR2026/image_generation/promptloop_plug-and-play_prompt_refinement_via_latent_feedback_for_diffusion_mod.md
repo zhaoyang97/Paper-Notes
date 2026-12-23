@@ -13,8 +13,12 @@ tags:
   - "MLLM 策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptLoop: Plug-and-Play Prompt Refinement via Latent Feedback for Diffusion Model Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/](https://papernotes.org/CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_PromptLoop_Plug-and-Play_Prompt_Refinement_via_Latent_Feedback_for_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  

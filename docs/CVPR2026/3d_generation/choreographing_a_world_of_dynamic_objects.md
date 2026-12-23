@@ -13,8 +13,12 @@ tags:
   - "Fenwick 树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Choreographing a World of Dynamic Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/](https://papernotes.org/CVPR2026/3d_generation/choreographing_a_world_of_dynamic_objects/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Choreographing_a_World_of_Dynamic_Objects_CVPR_2026_paper.html)  
 **代码**: 项目主页 https://yanzhelyu.github.io/chord （未明确开源代码，⚠️ 以原文为准）  

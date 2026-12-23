@@ -13,8 +13,12 @@ tags:
   - "超表达激活函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/](https://papernotes.org/ICLR2027/learning_theory/arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35628](https://arxiv.org/abs/2609.35628)  
 **OpenReview**: [https://openreview.net/forum?id=KCMR4XvFWM](https://openreview.net/forum?id=KCMR4XvFWM)  

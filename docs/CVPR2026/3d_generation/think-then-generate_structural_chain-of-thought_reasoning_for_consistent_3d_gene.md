@@ -13,8 +13,12 @@ tags:
   - "结构化CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think-Then-Generate: Structural Chain-of-Thought Reasoning for Consistent 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/](https://papernotes.org/CVPR2026/3d_generation/think-then-generate_structural_chain-of-thought_reasoning_for_consistent_3d_gene/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Think-Then-Generate_Structural_Chain-of-Thought_Reasoning_for_Consistent_3D_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

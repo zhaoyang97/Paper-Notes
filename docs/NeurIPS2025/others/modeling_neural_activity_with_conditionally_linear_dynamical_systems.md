@@ -12,8 +12,12 @@ tags:
   - "环形吸引子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Neural Activity with Conditionally Linear Dynamical Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/](https://papernotes.org/NeurIPS2025/others/modeling_neural_activity_with_conditionally_linear_dynamical_systems/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.18347](https://arxiv.org/abs/2502.18347)  
 **代码**: [GitHub](https://github.com/neurostatslab/clds)  

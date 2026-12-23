@@ -13,8 +13,12 @@ tags:
   - "知识遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invariance Makes LLM Unlearning Resilient Even to Unanticipated Downstream Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/](https://papernotes.org/ICML2025/llm_safety/invariance_makes_llm_unlearning_resilient_even_to_unanticipated_downstream_fine-/)  
 **会议**: ICML2025  
 **arXiv**: [2506.01339](https://arxiv.org/abs/2506.01339)  
 **代码**: [OPTML-Group/Unlearn-ILU](https://github.com/OPTML-Group/Unlearn-ILU)  

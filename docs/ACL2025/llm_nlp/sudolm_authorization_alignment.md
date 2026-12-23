@@ -13,8 +13,12 @@ tags:
   - "backdoor trigger"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SudoLM: Learning Access Control of Parametric Knowledge with Authorization Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/](https://papernotes.org/ACL2025/llm_nlp/sudolm_authorization_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14676](https://arxiv.org/abs/2410.14676)  
 **代码**: [https://github.com/luka-group/SudoLM](https://github.com/luka-group/SudoLM)  

@@ -13,8 +13,12 @@ tags:
   - "orthogonal view"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriOr-Flow: Enhancing Primitive Panoramic Optical Flow with Orthogonal View
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/](https://papernotes.org/ICCV2025/video_understanding/prior-flow_enhancing_primitive_panoramic_optical_flow_with_orthogonal_view/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23897](https://arxiv.org/abs/2506.23897)  
 **代码**: [GitHub](https://github.com/longliangLiu/PriOr-Flow)  

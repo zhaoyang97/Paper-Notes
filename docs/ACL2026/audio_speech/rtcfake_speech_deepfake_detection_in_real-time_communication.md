@@ -13,8 +13,12 @@ tags:
   - "EER"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RTCFake: Speech Deepfake Detection in Real-Time Communication
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/](https://papernotes.org/ACL2026/audio_speech/rtcfake_speech_deepfake_detection_in_real-time_communication/)  
 **会议**: ACL2026  
 **arXiv**: [2604.23742](https://arxiv.org/abs/2604.23742)  
 **代码**: https://huggingface.co/datasets/JunXueTech/RTCFake  

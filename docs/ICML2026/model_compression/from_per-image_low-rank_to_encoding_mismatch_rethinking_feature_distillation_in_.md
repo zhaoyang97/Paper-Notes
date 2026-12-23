@@ -13,8 +13,12 @@ tags:
   - "潜在容量瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Per-Image Low-Rank to Encoding Mismatch: Rethinking Feature Distillation in Vision Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/](https://papernotes.org/ICML2026/model_compression/from_per-image_low-rank_to_encoding_mismatch_rethinking_feature_distillation_in_/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.15572](https://arxiv.org/abs/2511.15572)  
 **代码**: 有（论文 supplementary）  

@@ -13,8 +13,12 @@ tags:
   - "Hindi/Bengali/Marathi"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Pause: Disfluency-Aware Objective Tuning for Multilingual Speech Correction with LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/](https://papernotes.org/ACL2026/audio_speech/mind_the_pause_disfluency-aware_objective_tuning_for_multilingual_speech_correct/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.12242](https://arxiv.org/abs/2605.12242)  
 **代码**: https://github.com/deepak-kumar-98/Mind-the-Pause (有)  

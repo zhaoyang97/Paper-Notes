@@ -13,8 +13,12 @@ tags:
   - "3D数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FullPart: Generating each 3D Part at Full Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/](https://papernotes.org/ICLR2026/3d_generation/fullpart_generating_each_3d_part_at_full_resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QlRlE7a1p4](https://openreview.net/forum?id=QlRlE7a1p4)  
 **论文**: [项目页](https://fullpart3d.github.io)  

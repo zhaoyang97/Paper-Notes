@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainWideBench: Benchmarking large-scale pretraining and across-animal transfer in multi-region neural recordings
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/](https://papernotes.org/ICLR2027/computational_biology/brainwidebench_benchmarking_large-scale_pretraining_and_across-animal_transfer_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.22064](https://arxiv.org/abs/2609.22064)  
 **OpenReview**: [https://openreview.net/forum?id=n4jJegAcQz](https://openreview.net/forum?id=n4jJegAcQz)  

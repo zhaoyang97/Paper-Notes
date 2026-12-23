@@ -13,8 +13,12 @@ tags:
   - "Fairness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Systematic Evaluation of Preference Aggregation in Federated RLHF for Pluralistic Alignment of LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/](https://papernotes.org/NeurIPS2025/llm_safety/a_systematic_evaluation_of_preference_aggregation_in_federated_rlhf_for_pluralis/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2512.08786](https://arxiv.org/abs/2512.08786)  
 **代码**: 待确认  

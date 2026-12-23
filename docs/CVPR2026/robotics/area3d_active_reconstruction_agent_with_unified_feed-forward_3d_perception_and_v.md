@@ -13,8 +13,12 @@ tags:
   - "下一最佳视点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AREA3D: Active Reconstruction Agent with Unified Feed-Forward 3D Perception and Vision-Language Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/](https://papernotes.org/CVPR2026/robotics/area3d_active_reconstruction_agent_with_unified_feed-forward_3d_perception_and_v/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_AREA3D_Active_Reconstruction_Agent_with_Unified_Feed-Forward_3D_Perception_and_CVPR_2026_paper.html)  
 **代码**: 待确认  

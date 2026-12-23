@@ -13,8 +13,12 @@ tags:
   - "零样本检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/](https://papernotes.org/CVPR2026/audio_speech/pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vyas_Pushing_the_Frontier_of_Audiovisual_Perception_with_Large-Scale_Multimodal_Correspondence_CVPR_2026_paper.html)  
 **代码**: https://github.com/facebookresearch/perception_models  

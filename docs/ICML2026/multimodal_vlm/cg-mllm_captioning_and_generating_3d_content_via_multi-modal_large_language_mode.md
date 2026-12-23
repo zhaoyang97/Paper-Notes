@@ -13,8 +13,12 @@ tags:
   - "3D理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CG-MLLM: Captioning and Generating 3D Content via Multi-modal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/](https://papernotes.org/ICML2026/multimodal_vlm/cg-mllm_captioning_and_generating_3d_content_via_multi-modal_large_language_mode/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21798](https://arxiv.org/abs/2601.21798)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "最优控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shortcut Diffusion Training with Cumulative Consistency Loss: An Optimal Control View
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/](https://papernotes.org/ICLR2026/image_generation/shortcut_diffusion_training_with_cumulative_consistency_loss_an_optimal_control_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cZqAk87Lu4](https://openreview.net/forum?id=cZqAk87Lu4)  
 **代码**: https://github.com/paribeshregmi/Shortcut-CSL  

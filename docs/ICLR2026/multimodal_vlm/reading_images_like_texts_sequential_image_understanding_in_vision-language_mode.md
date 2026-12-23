@@ -13,8 +13,12 @@ tags:
   - "token 压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/](https://papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qYcZVezPW7](https://openreview.net/forum?id=qYcZVezPW7)  
 **代码**: https://github.com/Siriuslala/vlm_interp  

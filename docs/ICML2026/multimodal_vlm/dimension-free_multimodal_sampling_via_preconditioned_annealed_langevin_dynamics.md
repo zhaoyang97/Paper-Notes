@@ -12,8 +12,12 @@ tags:
   - "Hessian 预条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dimension-Free Multimodal Sampling via Preconditioned Annealed Langevin Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/](https://papernotes.org/ICML2026/multimodal_vlm/dimension-free_multimodal_sampling_via_preconditioned_annealed_langevin_dynamics/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30396](https://arxiv.org/abs/2605.30396)  
 **代码**: 待确认  

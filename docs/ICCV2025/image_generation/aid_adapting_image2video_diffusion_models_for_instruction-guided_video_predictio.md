@@ -12,8 +12,12 @@ tags:
   - "适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AID: Adapting Image2Video Diffusion Models for Instruction-guided Video Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/](https://papernotes.org/ICCV2025/image_generation/aid_adapting_image2video_diffusion_models_for_instruction-guided_video_predictio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.06465](https://arxiv.org/abs/2406.06465)  
 **代码**: [https://chenhsing.github.io/AID](https://chenhsing.github.io/AID)  

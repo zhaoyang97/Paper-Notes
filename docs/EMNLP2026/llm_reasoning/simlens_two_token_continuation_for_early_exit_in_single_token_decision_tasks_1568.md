@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimLens: Two-Token Continuation for Early Exit in Single-Token Decision Tasks
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/](https://papernotes.org/EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1568/)  
 **领域**: LLM推理 / 早期退出与中间层解码  

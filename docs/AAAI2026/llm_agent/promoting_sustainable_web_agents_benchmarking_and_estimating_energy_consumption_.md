@@ -13,8 +13,12 @@ tags:
   - "可持续部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Promoting Sustainable Web Agents: Benchmarking and Estimating Energy Consumption Through Empirical and Theoretical Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/](https://papernotes.org/AAAI2026/llm_agent/promoting_sustainable_web_agents_benchmarking_and_estimating_energy_consumption_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.04481](https://arxiv.org/abs/2511.04481)  
 **代码**: [GitHub](https://github.com/DFKIEI/WebAgentEnergy)  

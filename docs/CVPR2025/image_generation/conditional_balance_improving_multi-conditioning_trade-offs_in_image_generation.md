@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Balance: Improving Multi-Conditioning Trade-Offs in Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/](https://papernotes.org/CVPR2025/image_generation/conditional_balance_improving_multi-conditioning_trade-offs_in_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19853](https://arxiv.org/abs/2412.19853)  
 **代码**: [https://nadavc220.github.io/conditional-balance.github.io/](https://nadavc220.github.io/conditional-balance.github.io/)  

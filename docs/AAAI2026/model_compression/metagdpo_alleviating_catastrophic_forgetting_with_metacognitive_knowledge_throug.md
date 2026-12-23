@@ -13,8 +13,12 @@ tags:
   - "小模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaGDPO: Alleviating Catastrophic Forgetting with Metacognitive Knowledge through Group Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/](https://papernotes.org/AAAI2026/model_compression/metagdpo_alleviating_catastrophic_forgetting_with_metacognitive_knowledge_throug/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12113](https://arxiv.org/abs/2511.12113)  
 **代码**: [https://github.com/Qlanxue/MetaGDPO](https://github.com/Qlanxue/MetaGDPO)  

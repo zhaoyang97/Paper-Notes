@@ -13,8 +13,12 @@ tags:
   - "网络搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/](https://papernotes.org/ACL2025/llm_agent/emulate_a_multi-agent_framework_for_determining_the_veracity_of_atomic_claims_by/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16576](https://arxiv.org/abs/2505.16576)  
 **代码**: [https://github.com/qqqube/EMULATE](https://github.com/qqqube/EMULATE)  

@@ -13,8 +13,12 @@ tags:
   - "URDF条件引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandEdit: A Unified Benchmark for Egocentric Human-to-Robot Dexterous Hand Image Editing
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/](https://papernotes.org/NeurIPS2026/image_generation/handedit_a_unified_benchmark_for_egocentric_human-to-robot_dexterous_hand_image_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.12122](https://arxiv.org/abs/2608.12122)  
 **OpenReview**: [https://openreview.net/forum?id=rd5iXeQ5SH](https://openreview.net/forum?id=rd5iXeQ5SH)  

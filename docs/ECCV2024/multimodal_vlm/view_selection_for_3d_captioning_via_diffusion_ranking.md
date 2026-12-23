@@ -13,8 +13,12 @@ tags:
   - "Cap3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View Selection for 3D Captioning via Diffusion Ranking
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.07984](https://arxiv.org/abs/2404.07984)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/tiange/Cap3D)  

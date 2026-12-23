@@ -13,8 +13,12 @@ tags:
   - "异步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Stream Diffusion for World-Model Augmented Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/](https://papernotes.org/ICML2026/robotics/dual-stream_diffusion_for_world-model_augmented_vision-language-action_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.27607](https://arxiv.org/abs/2510.27607)  
 **代码**: 项目主页已公开（论文中以"Project page here"形式给出）  

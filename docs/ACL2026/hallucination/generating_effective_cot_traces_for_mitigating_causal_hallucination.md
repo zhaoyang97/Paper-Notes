@@ -13,8 +13,12 @@ tags:
   - "数据生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Effective CoT Traces for Mitigating Causal Hallucination
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/](https://papernotes.org/ACL2026/hallucination/generating_effective_cot_traces_for_mitigating_causal_hallucination/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.12748](https://arxiv.org/abs/2604.12748)  
 **代码**: 无  

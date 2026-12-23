@@ -12,8 +12,12 @@ tags:
   - "可持续 AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Evaluation of ML Resource Utilization Requires Model Life Cycle Assessment
 
+**网页版**: [https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/](https://papernotes.org/ICML2026/others/evaluation_of_ml_resource_utilization_requires_model_life_cycle_assessment/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07632](https://arxiv.org/abs/2606.07632)  
 **代码**: 无（立场论文）  

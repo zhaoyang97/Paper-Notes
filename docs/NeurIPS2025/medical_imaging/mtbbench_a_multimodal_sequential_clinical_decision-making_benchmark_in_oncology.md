@@ -13,8 +13,12 @@ tags:
   - "临床决策Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTBBench: A Multimodal Sequential Clinical Decision-Making Benchmark in Oncology
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/](https://papernotes.org/NeurIPS2025/medical_imaging/mtbbench_a_multimodal_sequential_clinical_decision-making_benchmark_in_oncology/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20490](https://arxiv.org/abs/2511.20490)  
 **代码**: [GitHub](https://github.com/bunnelab/MTBBench) / [HuggingFace](https://huggingface.co/datasets/EeshaanJain/MTBBench)  

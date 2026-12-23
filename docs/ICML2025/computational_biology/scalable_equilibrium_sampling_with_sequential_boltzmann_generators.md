@@ -13,8 +13,12 @@ tags:
   - "蛋白质肽链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Equilibrium Sampling with Sequential Boltzmann Generators
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/](https://papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/)  
 **会议**: ICML2025  
 **arXiv**: [2502.18462](https://arxiv.org/abs/2502.18462)  
 **代码**: [GitHub](https://github.com/transferable-samplers/transferable-samplers)  

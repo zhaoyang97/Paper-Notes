@@ -13,8 +13,12 @@ tags:
   - "嵌入几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealing Split Learning Bottom Models by Recovering Embedding Geometry
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/](https://papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stealing_Split_Learning_Bottom_Models_by_Recovering_Embedding_Geometry_CVPR_2026_paper.html)  
 **代码**: 无  

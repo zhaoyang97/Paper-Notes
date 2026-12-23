@@ -13,8 +13,12 @@ tags:
   - "公共数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locally Optimal Private Sampling: Beyond the Global Minimax
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/](https://papernotes.org/NeurIPS2025/llm_safety/locally_optimal_private_sampling_beyond_the_global_minimax/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09485](https://arxiv.org/abs/2510.09485)  
 **代码**: [GitHub](https://github.com/hradghoukasian/private_sampling)  

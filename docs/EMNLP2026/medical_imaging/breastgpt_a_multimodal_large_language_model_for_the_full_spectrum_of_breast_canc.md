@@ -13,8 +13,12 @@ tags:
   - "BreastStage基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/](https://papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.740/)  
 **代码**: [https://yangyy-liu.github.io/BreastGPT.io](https://yangyy-liu.github.io/BreastGPT.io)  

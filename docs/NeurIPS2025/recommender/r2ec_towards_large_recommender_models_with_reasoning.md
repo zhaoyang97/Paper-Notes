@@ -12,8 +12,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R²ec: Towards Large Recommender Models with Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/](https://papernotes.org/NeurIPS2025/recommender/r2ec_towards_large_recommender_models_with_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16994](https://arxiv.org/abs/2505.16994)  
 **代码**: [GitHub](https://github.com/YRYangang/RRec)  

@@ -13,8 +13,12 @@ tags:
   - "旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDAC: Universal Metric Depth Estimation for Any Camera
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/](https://papernotes.org/CVPR2026/depth_stereo/unidac_universal_metric_depth_estimation_for_any_camera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ganesan_UniDAC_Universal_Metric_Depth_Estimation_for_Any_Camera_CVPR_2026_paper.html)  
 **代码**: https://girish1511.github.io/UniDAC （项目页）  

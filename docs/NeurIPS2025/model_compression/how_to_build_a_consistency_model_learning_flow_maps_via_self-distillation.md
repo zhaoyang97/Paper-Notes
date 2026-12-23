@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Build a Consistency Model: Learning Flow Maps via Self-Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/](https://papernotes.org/NeurIPS2025/model_compression/how_to_build_a_consistency_model_learning_flow_maps_via_self-distillation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18825](https://arxiv.org/abs/2505.18825)  
 **代码**: [nmboffi/flow-maps](https://github.com/nmboffi/flow-maps)  

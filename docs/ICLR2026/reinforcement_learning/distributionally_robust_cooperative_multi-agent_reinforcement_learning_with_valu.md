@@ -13,8 +13,12 @@ tags:
   - "DrIGM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Cooperative Multi-agent Reinforcement Learning with Value Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/](https://papernotes.org/ICLR2026/reinforcement_learning/distributionally_robust_cooperative_multi-agent_reinforcement_learning_with_valu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2T3LOpqIOO](https://openreview.net/forum?id=2T3LOpqIOO)  
 **代码**: https://github.com/crqu/robust-coMARL  

@@ -12,8 +12,12 @@ tags:
   - "变分互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Improving World Modelling with Latent Actions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.06130](https://arxiv.org/abs/2602.06130)  
 **OpenReview**: [https://openreview.net/forum?id=4ow6O2MFtV](https://openreview.net/forum?id=4ow6O2MFtV)  

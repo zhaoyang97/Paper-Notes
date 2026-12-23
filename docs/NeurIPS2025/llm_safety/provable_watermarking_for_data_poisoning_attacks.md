@@ -13,8 +13,12 @@ tags:
   - "provable guarantee"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provable Watermarking for Data Poisoning Attacks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/](https://papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09210](https://arxiv.org/abs/2510.09210)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "涌现能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/](https://papernotes.org/ICLR2026/vlm_reasoning/thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mB3vxfrQZM](https://openreview.net/forum?id=mB3vxfrQZM)  
 **代码**: https://github.com/ThinkMorph/ThinkMorph  

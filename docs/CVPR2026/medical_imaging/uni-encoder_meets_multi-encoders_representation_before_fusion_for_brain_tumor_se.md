@@ -13,8 +13,12 @@ tags:
   - "表征先于融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Encoder Meets Multi-Encoders: Representation Before Fusion for Brain Tumor Segmentation with Missing Modalities
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/](https://papernotes.org/CVPR2026/medical_imaging/uni-encoder_meets_multi-encoders_representation_before_fusion_for_brain_tumor_se/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22177](https://arxiv.org/abs/2604.22177)  
 **代码**: https://github.com/Hooorace-S/UniME (有)  

@@ -13,8 +13,12 @@ tags:
   - "LLM基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniCompliance-100K: A Multi-Domain Rule-Grounded Real-World Safety Compliance Dataset
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/](https://papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.13933](https://arxiv.org/abs/2603.13933)  
 **代码**: [GitHub](https://github.com/HKUST-KnowComp/OmniCompliance-100K)  

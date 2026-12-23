@@ -14,8 +14,12 @@ tags:
   - "语音翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeKo: Cross-Modality Post-Recognition Error Correction with Tasks-Guided Mixture-of-Experts Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/](https://papernotes.org/ACL2025/llm_nlp/neko_cross-modality_post-recognition_error_correction_with_tasks-guided_mixture-/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.05945](https://arxiv.org/abs/2411.05945)  
 **代码**: 计划开源 (CC BY-SA 4.0)  

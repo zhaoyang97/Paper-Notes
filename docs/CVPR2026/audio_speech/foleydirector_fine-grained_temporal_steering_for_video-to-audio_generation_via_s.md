@@ -13,8 +13,12 @@ tags:
   - "画内画外声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/audio_speech/foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoleyDirector: Fine-Grained Temporal Steering for Video-to-Audio Generation via Structured Scripts
 
+**网页版**: [https://papernotes.org/CVPR2026/audio_speech/foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s/](https://papernotes.org/CVPR2026/audio_speech/foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_FoleyDirector_Fine-Grained_Temporal_Steering_for_Video-to-Audio_Generation_via_Structured_Scripts_CVPR_2026_paper.html)  
 **代码**: 待确认  

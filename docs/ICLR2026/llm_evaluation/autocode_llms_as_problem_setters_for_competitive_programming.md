@@ -13,8 +13,12 @@ tags:
   - "一致性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoCode: LLMs as Problem Setters for Competitive Programming
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/](https://papernotes.org/ICLR2026/llm_evaluation/autocode_llms_as_problem_setters_for_competitive_programming/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=F96nsbbhXC](https://openreview.net/forum?id=F96nsbbhXC)  
 **代码**: 待确认  

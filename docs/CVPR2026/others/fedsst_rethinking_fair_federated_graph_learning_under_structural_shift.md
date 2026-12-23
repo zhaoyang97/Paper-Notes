@@ -12,8 +12,12 @@ tags:
   - "探针图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSST: Rethinking Fair Federated Graph Learning under Structural Shift
 
+**网页版**: [https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/](https://papernotes.org/CVPR2026/others/fedsst_rethinking_fair_federated_graph_learning_under_structural_shift/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedSST_Rethinking_Fair_Federated_Graph_Learning_under_Structural_Shift_CVPR_2026_paper.html)  
 **代码**: 未公开  

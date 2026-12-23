@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/](https://papernotes.org/NeurIPS2025/remote_sensing/geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26016](https://arxiv.org/abs/2509.26016)  
 **代码**: [GitHub](https://github.com/bailubin/GeoLink_NeurIPS2025)  

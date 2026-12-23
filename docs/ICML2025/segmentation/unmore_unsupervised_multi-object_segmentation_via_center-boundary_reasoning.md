@@ -13,8 +13,12 @@ tags:
   - "multi-object reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/unmore_unsupervised_multi-object_segmentation_via_center-boundary_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # unMORE: Unsupervised Multi-Object Segmentation via Center-Boundary Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/unmore_unsupervised_multi-object_segmentation_via_center-boundary_reasoning/](https://papernotes.org/ICML2025/segmentation/unmore_unsupervised_multi-object_segmentation_via_center-boundary_reasoning/)  
 **会议**: ICML2025  
 **arXiv**: [2506.01778](https://arxiv.org/abs/2506.01778)  
 **代码**: [GitHub](https://github.com/vLAR-group/unMORE)  

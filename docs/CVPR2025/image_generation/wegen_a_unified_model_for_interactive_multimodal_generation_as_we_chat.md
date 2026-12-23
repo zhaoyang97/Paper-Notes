@@ -13,8 +13,12 @@ tags:
   - "设计助手"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeGen: A Unified Model for Interactive Multimodal Generation as We Chat
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/](https://papernotes.org/CVPR2025/image_generation/wegen_a_unified_model_for_interactive_multimodal_generation_as_we_chat/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01115](https://arxiv.org/abs/2503.01115)  
 **代码**: [GitHub](https://github.com/hzphzp/WeGen)  

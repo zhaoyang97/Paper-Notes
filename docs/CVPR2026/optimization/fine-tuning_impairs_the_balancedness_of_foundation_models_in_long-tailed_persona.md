@@ -13,8 +13,12 @@ tags:
   - "残差学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Tuning Impairs the Balancedness of Foundation Models in Long-tailed Personalized Federated Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/](https://papernotes.org/CVPR2026/optimization/fine-tuning_impairs_the_balancedness_of_foundation_models_in_long-tailed_persona/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.02247](https://arxiv.org/abs/2605.02247)  
 **代码**: https://github.com/shihaohou/FedPuReL (有)  

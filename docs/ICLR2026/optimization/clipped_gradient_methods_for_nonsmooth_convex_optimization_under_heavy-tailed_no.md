@@ -13,8 +13,12 @@ tags:
   - "有效维数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clipped Gradient Methods for Nonsmooth Convex Optimization under Heavy-Tailed Noise: A Refined Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/](https://papernotes.org/ICLR2026/optimization/clipped_gradient_methods_for_nonsmooth_convex_optimization_under_heavy-tailed_no/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2dbLeXDe39](https://openreview.net/forum?id=2dbLeXDe39)  
 **代码**: 无（纯理论论文）  

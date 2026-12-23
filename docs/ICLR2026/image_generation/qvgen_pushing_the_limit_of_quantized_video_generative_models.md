@@ -13,8 +13,12 @@ tags:
   - "辅助模块"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QVGen: Pushing the Limit of Quantized Video Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/](https://papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.11497](https://arxiv.org/abs/2505.11497)  
 **代码**: [https://github.com/ModelTC/QVGen](https://github.com/ModelTC/QVGen)  

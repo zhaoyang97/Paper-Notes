@@ -13,8 +13,12 @@ tags:
   - "长上下文解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # vAttention: Verified Sparse Attention via Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/](https://papernotes.org/ICLR2026/llm_efficiency/vattention_verified_sparse_attention_via_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zzTDulLys0](https://openreview.net/forum?id=zzTDulLys0)  
 **代码**: 待确认  

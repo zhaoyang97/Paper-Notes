@@ -13,8 +13,12 @@ tags:
   - "阈值模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Collapse in Cumulative Link Models for Ordinal Regression: An Analysis with Unconstrained Feature Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/](https://papernotes.org/NeurIPS2025/others/neural_collapse_in_cumulative_link_models_for_ordinal_regression_an_analysis_wit/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05801](https://arxiv.org/abs/2506.05801)  
 **作者**: Chuang Ma, Tomoyuki Obuchi, Toshiyuki Tanaka (Kyoto University, RIKEN AIP)  

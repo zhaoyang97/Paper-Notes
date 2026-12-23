@@ -12,8 +12,12 @@ tags:
   - "网络文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Real to Synthetic: Synthesizing Millions of Diversified and Complicated User Instructions with Attributed Grounding
 
+**网页版**: [https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/](https://papernotes.org/ACL2025/others/from_real_to_synthetic_synthesizing_millions_of_diversified_and_complicated_user/)  
 **会议**: ACL 2025 (Outstanding Paper Award 🏆)  
 **arXiv**: [2506.03968](https://arxiv.org/abs/2506.03968)  
 **代码**: [https://github.com/Ignoramus0817/SynthQuestions](https://github.com/Ignoramus0817/SynthQuestions)  

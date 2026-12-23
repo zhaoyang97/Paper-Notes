@@ -12,8 +12,12 @@ tags:
   - "Reliability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Model Evaluation for Object Detection via Prediction Consistency and Reliability
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/](https://papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.12082](https://arxiv.org/abs/2508.12082)  
 **代码**: [GitHub](https://github.com/YonseiML/autoeval-det)  

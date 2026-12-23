@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperMat: Physically Consistent PBR Material Estimation at Interactive Rates
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/](https://papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "自回归视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-T1: Test-Time Scaling for Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/](https://papernotes.org/ICCV2025/llm_reasoning/video-t1_test-time_scaling_for_video_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18942](https://arxiv.org/abs/2503.18942)  
 **代码**: [liuff19.github.io/Video-T1](https://liuff19.github.io/Video-T1)  

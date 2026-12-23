@@ -13,8 +13,12 @@ tags:
   - "开发者盲区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Risks from Capability-Seeking RL Training
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/](https://papernotes.org/ICML2026/llm_safety/alignment_risks_from_capability-seeking_rl_training/)  
 **会议**: ICML2026  
 **arXiv**: [2602.12124](https://arxiv.org/abs/2602.12124)  
 **代码**: https://github.com/YujunZhou/Capability-seeking-RL-risk  

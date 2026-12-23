@@ -13,8 +13,12 @@ tags:
   - "游戏资产"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldGen: From Text to Traversable and Interactive 3D Worlds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/](https://papernotes.org/CVPR2026/3d_generation/worldgen_from_text_to_traversable_and_interactive_3d_worlds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_WorldGen_From_Text_to_Traversable_and_Interactive_3D_Worlds_CVPR_2026_paper.html)  
 **代码**: 待确认（Reality Labs, Meta）  

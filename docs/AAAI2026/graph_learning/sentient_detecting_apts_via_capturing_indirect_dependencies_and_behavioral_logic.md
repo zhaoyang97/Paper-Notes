@@ -13,8 +13,12 @@ tags:
   - "行为意图分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sentient: Detecting APTs Via Capturing Indirect Dependencies and Behavioral Logic
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/](https://papernotes.org/AAAI2026/graph_learning/sentient_detecting_apts_via_capturing_indirect_dependencies_and_behavioral_logic/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.06521](https://arxiv.org/abs/2502.06521)  
 **代码**: 无  

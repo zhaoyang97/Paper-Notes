@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/](https://papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/)  
 **会议**: CVPR 2025 (Oral)  
 **arXiv**: [2504.08902](https://arxiv.org/abs/2504.08902)  
 **代码**: 无  

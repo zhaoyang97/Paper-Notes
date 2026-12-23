@@ -13,8 +13,12 @@ tags:
   - "α-blending"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PICS: Pairwise Image Compositing with Spatial Interactions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/](https://papernotes.org/ICLR2026/llm_nlp/pics_pairwise_image_compositing_with_spatial_interactions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06873](https://arxiv.org/abs/2603.06873)  
 **代码**: [github.com/RyanHangZhou/PICS](https://github.com/RyanHangZhou/PICS)  

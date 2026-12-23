@@ -12,8 +12,12 @@ tags:
   - "von Mises-Fisher 分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2WTM: Spherical Sliced-Wasserstein Autoencoder for Topic Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/](https://papernotes.org/ACL2025/others/s2wtm_spherical_sliced-wasserstein_autoencoder_for_topic_modeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.12451](https://arxiv.org/abs/2507.12451)  
 **代码**: 有 ([https://github.com/AdhyaSuman/S2WTM](https://github.com/AdhyaSuman/S2WTM))  

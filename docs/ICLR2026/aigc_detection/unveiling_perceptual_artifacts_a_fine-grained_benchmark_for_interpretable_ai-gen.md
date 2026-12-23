@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Perceptual Artifacts: A Fine-Grained Benchmark for Interpretable AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/](https://papernotes.org/ICLR2026/aigc_detection/unveiling_perceptual_artifacts_a_fine-grained_benchmark_for_interpretable_ai-gen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tk8ujiOgHM](https://openreview.net/forum?id=Tk8ujiOgHM)  
 **代码**: https://github.com/Coxy7/X-AIGD  

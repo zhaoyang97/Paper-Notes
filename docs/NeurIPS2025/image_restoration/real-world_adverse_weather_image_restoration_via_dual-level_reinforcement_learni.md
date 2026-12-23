@@ -13,8 +13,12 @@ tags:
   - "无参考图像质量评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-World Adverse Weather Image Restoration via Dual-Level Reinforcement Learning with High-Quality Cold Start
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/](https://papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05095](https://arxiv.org/abs/2511.05095)  
 **代码**: [有](https://github.com/xxclfy/AgentRL-Real-Weather)  

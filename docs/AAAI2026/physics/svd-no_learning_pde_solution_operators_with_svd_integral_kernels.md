@@ -13,8 +13,12 @@ tags:
   - "低秩近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVD-NO: Learning PDE Solution Operators with SVD Integral Kernels
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/](https://papernotes.org/AAAI2026/physics/svd-no_learning_pde_solution_operators_with_svd_integral_kernels/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10025](https://arxiv.org/abs/2511.10025)  
 **代码**: [GitHub](https://github.com/2noamk/SVDNO.git)  

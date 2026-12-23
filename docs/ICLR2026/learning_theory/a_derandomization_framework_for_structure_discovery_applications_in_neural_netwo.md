@@ -13,8 +13,12 @@ tags:
   - "Johnson-Lindenstrauss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/](https://papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dtIf5HsOIn](https://openreview.net/forum?id=dtIf5HsOIn)  
 **代码**: https://github.com/TPMT26/StructureDiscovery  

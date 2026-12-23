@@ -14,8 +14,12 @@ tags:
   - "g-factor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Noise Calculation in Deep Learning-based MRI Reconstructions
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/](https://papernotes.org/ICML2025/medical_imaging/efficient_noise_calculation_in_deep_learning-based_mri_reconstructions/)  
 **会议**: ICML2025  
 **arXiv**: [2505.02007](https://arxiv.org/abs/2505.02007)  
 **代码**: 待发布  

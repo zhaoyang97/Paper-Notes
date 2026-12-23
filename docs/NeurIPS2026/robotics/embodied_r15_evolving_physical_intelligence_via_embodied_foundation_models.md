@@ -13,8 +13,12 @@ tags:
   - "视觉语言动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/](https://papernotes.org/NeurIPS2026/robotics/embodied_r15_evolving_physical_intelligence_via_embodied_foundation_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11324](https://arxiv.org/abs/2606.11324)  
 **代码**: [https://github.com/pickxiguapi/Embodied-R1.5](https://github.com/pickxiguapi/Embodied-R1.5)  

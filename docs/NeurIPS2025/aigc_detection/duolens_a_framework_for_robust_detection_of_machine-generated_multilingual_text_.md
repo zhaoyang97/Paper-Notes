@@ -13,8 +13,12 @@ tags:
   - "BERT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/](https://papernotes.org/NeurIPS2025/aigc_detection/duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18904](https://arxiv.org/abs/2510.18904)  
 **代码**: 有（含训练和评估脚本）  

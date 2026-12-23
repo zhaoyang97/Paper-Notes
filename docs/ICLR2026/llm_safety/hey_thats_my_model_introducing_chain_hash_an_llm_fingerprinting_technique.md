@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hey, That's My Model! Introducing Chain & Hash, An LLM Fingerprinting Technique
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/](https://papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UWi94bRsgm](https://openreview.net/forum?id=UWi94bRsgm)  
 **代码**: [https://github.com/microsoft/Chain-Hash](https://github.com/microsoft/Chain-Hash)  

@@ -14,8 +14,12 @@ tags:
   - "representation separation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Safety Alignment is Divergence Estimation in Disguise
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/](https://papernotes.org/NeurIPS2025/llm_alignment/llm_safety_alignment_is_divergence_estimation_in_disguise/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.00657](https://arxiv.org/abs/2502.00657)  
 **代码**: 无  

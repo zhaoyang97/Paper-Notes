@@ -13,8 +13,12 @@ tags:
   - "几何表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VA-GS: Enhancing the Geometric Representation of Gaussian Splatting via View Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/](https://papernotes.org/NeurIPS2025/3d_reconstruction/va-gs_enhancing_the_geometric_representation_of_gaussian_splatting_via_view_alig/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11473](https://arxiv.org/abs/2510.11473)  
 **代码**: [GitHub](https://github.com/LeoQLi/VA-GS)  

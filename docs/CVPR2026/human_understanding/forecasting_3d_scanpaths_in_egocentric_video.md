@@ -13,8 +13,12 @@ tags:
   - "跨模态注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecasting 3D Scanpaths in Egocentric Video
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/](https://papernotes.org/CVPR2026/human_understanding/forecasting_3d_scanpaths_in_egocentric_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ryan_Forecasting_3D_Scanpaths_in_Egocentric_Video_CVPR_2026_paper.html)  
 **代码**: 无  

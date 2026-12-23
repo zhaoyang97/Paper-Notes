@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rewind-to-Delete: Certified Machine Unlearning for Nonconvex Functions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/](https://papernotes.org/NeurIPS2025/llm_safety/rewind-to-delete_certified_machine_unlearning_for_nonconvex_functions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.09778](https://arxiv.org/abs/2409.09778)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "LLM embedding 分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Tokens to Thoughts: How LLMs and Humans Trade Compression for Meaning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/](https://papernotes.org/ICLR2026/interpretability/from_tokens_to_thoughts_how_llms_and_humans_trade_compression_for_meaning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rkthPeHvAX](https://openreview.net/forum?id=rkthPeHvAX)  
 **代码**: 待确认（作者公开了数字化后的认知科学数据集）  

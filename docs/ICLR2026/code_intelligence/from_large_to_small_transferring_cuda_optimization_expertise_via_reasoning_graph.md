@@ -14,8 +14,12 @@ tags:
   - "隐私友好部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/](https://papernotes.org/ICLR2026/code_intelligence/from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vqESUhcSOG](https://openreview.net/forum?id=vqESUhcSOG)  
 **代码**: [https://github.com/blacknickwield/ReGraphT](https://github.com/blacknickwield/ReGraphT)  

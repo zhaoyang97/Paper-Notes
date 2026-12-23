@@ -14,8 +14,12 @@ tags:
   - "rate-distortion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LALIC: Linear Attention Modeling for Learned Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/](https://papernotes.org/CVPR2025/model_compression/linear_attention_modeling_for_learned_image_compression/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.05741](https://arxiv.org/abs/2502.05741)  
 **代码**: [sjtu-medialab/RwkvCompress](https://github.com/sjtu-medialab/RwkvCompress)  

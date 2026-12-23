@@ -13,8 +13,12 @@ tags:
   - "Lift-Transfer-Lower"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CuBridge: An LLM-Based Framework for Understanding and Reconstructing High-Performance Attention Kernels
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/](https://papernotes.org/ACL2026/code_intelligence/cubridge_an_llm-based_framework_for_understanding_and_reconstructing_high-perfor/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.05023](https://arxiv.org/abs/2605.05023)  
 **代码**: 暂未公开  

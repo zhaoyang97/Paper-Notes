@@ -13,8 +13,12 @@ tags:
   - "跨步一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/](https://papernotes.org/AAAI2027/robotics/from_hesitation_to_decision_guiding_robotic_actions_through_introspective_attent/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.11385](https://arxiv.org/abs/2612.11385)  
 **代码**: [https://github.com/Victor287-gif/IAG](https://github.com/Victor287-gif/IAG)  

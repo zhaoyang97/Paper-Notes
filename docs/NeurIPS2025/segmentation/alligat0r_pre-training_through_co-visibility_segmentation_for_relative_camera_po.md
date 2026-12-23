@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alligat0R: Pre-Training through Covisibility Segmentation for Relative Camera Pose Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/](https://papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.07561](https://arxiv.org/abs/2503.07561)  
 **代码**: [https://github.com/thibautloiseau/alligat0r](https://github.com/thibautloiseau/alligat0r)  

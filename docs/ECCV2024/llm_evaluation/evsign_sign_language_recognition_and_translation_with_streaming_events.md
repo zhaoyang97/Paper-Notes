@@ -13,8 +13,12 @@ tags:
   - "时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvSign: Sign Language Recognition and Translation with Streaming Events
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/](https://papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12593](https://arxiv.org/abs/2407.12593)  
 **代码**: [项目页](https://zhang-pengyu.github.io/EVSign)  

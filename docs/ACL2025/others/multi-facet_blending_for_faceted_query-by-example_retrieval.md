@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Facet Blending for Faceted Query-by-Example Retrieval
+
+**网页版**: [https://papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/](https://papernotes.org/ACL2025/others/multi-facet_blending_for_faceted_query-by-example_retrieval/)  
 
 | 信息 | 内容 |
 |------|------|

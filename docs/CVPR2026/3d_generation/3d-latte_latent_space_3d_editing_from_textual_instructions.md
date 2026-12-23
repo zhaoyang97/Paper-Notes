@@ -13,8 +13,12 @@ tags:
   - "潜空间编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-LATTE: Latent Space 3D Editing from Textual Instructions
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/](https://papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parelli_3D-LATTE_Latent_Space_3D_Editing_from_Textual_Instructions_CVPR_2026_paper.html)  
 **代码**: 项目页 https://mparelli.github.io/3d-latte （未确认开源代码）  

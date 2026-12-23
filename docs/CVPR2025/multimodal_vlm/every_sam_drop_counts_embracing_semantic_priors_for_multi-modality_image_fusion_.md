@@ -13,8 +13,12 @@ tags:
   - "轻量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every SAM Drop Counts: Embracing Semantic Priors for Multi-Modality Image Fusion and Beyond
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/](https://papernotes.org/CVPR2025/multimodal_vlm/every_sam_drop_counts_embracing_semantic_priors_for_multi-modality_image_fusion_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01210](https://arxiv.org/abs/2503.01210)  
 **代码**: [https://github.com/RollingPlain/SAGE_IVIF](https://github.com/RollingPlain/SAGE_IVIF)  

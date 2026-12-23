@@ -13,8 +13,12 @@ tags:
   - "填空生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Speculative Decoding Accelerates Lossless Inference in Any-Order and Any-Subset Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hZnibTOke7](https://openreview.net/forum?id=hZnibTOke7)  
 **代码**: https://github.com/gabeguo/any-order-speculative-decoding （有）  

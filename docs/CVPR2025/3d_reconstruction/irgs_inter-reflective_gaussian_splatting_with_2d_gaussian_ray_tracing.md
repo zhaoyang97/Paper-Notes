@@ -13,8 +13,12 @@ tags:
   - "材质估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRGS: Inter-Reflective Gaussian Splatting with 2D Gaussian Ray Tracing
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/](https://papernotes.org/CVPR2025/3d_reconstruction/irgs_inter-reflective_gaussian_splatting_with_2d_gaussian_ray_tracing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.15867](https://arxiv.org/abs/2412.15867)  
 **代码**: [https://fudan-zvg.github.io/IRGS](https://fudan-zvg.github.io/IRGS)  

@@ -13,8 +13,12 @@ tags:
   - "稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do It for HER: First-Order Temporal Logic Reward Specification in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/](https://papernotes.org/AAAI2026/reinforcement_learning/do_it_for_her_first-order_temporal_logic_reward_specification_in_reinforcement_l/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.06227](https://arxiv.org/abs/2602.06227)  
 **代码**: [github](https://bit.ly/4i20C4Z)  

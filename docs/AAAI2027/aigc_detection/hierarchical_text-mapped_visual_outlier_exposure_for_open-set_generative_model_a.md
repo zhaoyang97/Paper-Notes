@@ -12,8 +12,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Text-mapped Visual Outlier Exposure for Open-Set Generative Model Attribution
 
+**网页版**: [https://papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/](https://papernotes.org/AAAI2027/aigc_detection/hierarchical_text-mapped_visual_outlier_exposure_for_open-set_generative_model_a/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.05358](https://arxiv.org/abs/2612.05358)  
 **领域**: AIGC检测  

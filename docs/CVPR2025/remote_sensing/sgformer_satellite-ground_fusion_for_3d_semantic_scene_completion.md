@@ -13,8 +13,12 @@ tags:
   - "自适应权重"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/](https://papernotes.org/CVPR2025/remote_sensing/sgformer_satellite-ground_fusion_for_3d_semantic_scene_completion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16825](https://arxiv.org/abs/2503.16825)  
 **代码**: [GitHub](https://github.com/gxytcrc/SGFormer)  

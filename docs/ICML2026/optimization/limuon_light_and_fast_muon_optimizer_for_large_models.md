@@ -14,8 +14,12 @@ tags:
   - "Newton-Schulz"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiMuon: Light and Fast Muon Optimizer for Large Models
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/](https://papernotes.org/ICML2026/optimization/limuon_light_and_fast_muon_optimizer_for_large_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.14562](https://arxiv.org/abs/2509.14562)  
 **代码**: 待确认  

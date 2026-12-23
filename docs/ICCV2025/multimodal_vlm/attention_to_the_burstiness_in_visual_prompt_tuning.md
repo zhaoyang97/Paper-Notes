@@ -13,8 +13,12 @@ tags:
   - "parameter-efficient fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention to the Burstiness in Visual Prompt Tuning!
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/](https://papernotes.org/ICCV2025/multimodal_vlm/attention_to_the_burstiness_in_visual_prompt_tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.22908](https://arxiv.org/abs/2506.22908)  
 **代码**: [GitHub](https://github.com/WangYZ1608/BPT)  

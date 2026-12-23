@@ -12,8 +12,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multi-View Subspace Clustering with Tensorized Anchor Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/](https://papernotes.org/CVPR2026/others/scalable_multi-view_subspace_clustering_with_tensorized_anchor_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Scalable_Multi-View_Subspace_Clustering_with_Tensorized_Anchor_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/Jiamiao2024/SMVS-TAG  

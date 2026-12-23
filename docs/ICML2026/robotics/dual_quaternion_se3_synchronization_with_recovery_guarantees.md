@@ -13,8 +13,12 @@ tags:
   - "多扫描点云配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual Quaternion SE(3) Synchronization with Recovery Guarantees
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/](https://papernotes.org/ICML2026/robotics/dual_quaternion_se3_synchronization_with_recovery_guarantees/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.00324](https://arxiv.org/abs/2602.00324)  
 **代码**: https://github.com/jnzhao333/dq_sync  

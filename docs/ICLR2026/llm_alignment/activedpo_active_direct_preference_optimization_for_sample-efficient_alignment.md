@@ -13,8 +13,12 @@ tags:
   - "样本高效对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActiveDPO: Active Direct Preference Optimization for Sample-Efficient Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/](https://papernotes.org/ICLR2026/llm_alignment/activedpo_active_direct_preference_optimization_for_sample-efficient_alignment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RD4XgyVyGh](https://openreview.net/forum?id=RD4XgyVyGh)  
 **代码**: 待确认  

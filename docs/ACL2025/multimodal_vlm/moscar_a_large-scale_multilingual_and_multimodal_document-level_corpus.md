@@ -13,8 +13,12 @@ tags:
   - "few-shot学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mOSCAR: A Large-scale Multilingual and Multimodal Document-level Corpus
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/](https://papernotes.org/ACL2025/multimodal_vlm/moscar_a_large-scale_multilingual_and_multimodal_document-level_corpus/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.08707](https://arxiv.org/abs/2406.08707)  
 **代码**: [oscar-project](https://oscar-project.github.io/documentation/versions/mOSCAR/)  

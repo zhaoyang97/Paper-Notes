@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Safeguarded Ships Run Aground? Aligned Large Language Models' Safety Mechanisms Tend to Be Anchored in The Template Region
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/](https://papernotes.org/ACL2025/llm_nlp/why_safeguarded_ships_run_aground_aligned_large_language_models_safety_mechanism/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13946](https://arxiv.org/abs/2502.13946)  
 **代码**: [GitHub](https://github.com/cooperleong00/TASA)  

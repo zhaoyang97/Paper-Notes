@@ -12,8 +12,12 @@ tags:
   - "实时处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integral Fast Fourier Color Constancy
 
+**网页版**: [https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/](https://papernotes.org/CVPR2025/others/integral_fast_fourier_color_constancy/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.03494](https://arxiv.org/abs/2502.03494)  
 **代码**: 无  

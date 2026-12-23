@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Laws for Looped Mixture of Experts
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/](https://papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40316](https://arxiv.org/abs/2609.40316)  
 **OpenReview**: [https://openreview.net/forum?id=wvQiB7TLyy](https://openreview.net/forum?id=wvQiB7TLyy)  

@@ -13,8 +13,12 @@ tags:
   - "多 LLM 协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy-R1: Privacy-Aware Multi-LLM Agent Collaboration via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/](https://papernotes.org/ACL2026/llm_safety/privacy-r1_privacy-aware_multi-llm_agent_collaboration_via_reinforcement_learnin/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.16054](https://arxiv.org/abs/2510.16054)  
 **代码**: [GitHub](https://github.com/zackhuiiiii/Privacy-R1)  

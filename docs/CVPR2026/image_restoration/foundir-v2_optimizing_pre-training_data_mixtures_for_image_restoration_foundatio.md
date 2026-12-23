@@ -13,8 +13,12 @@ tags:
   - "all-in-one"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundIR-v2: Optimizing Pre-Training Data Mixtures for Image Restoration Foundation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/](https://papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_FoundIR-v2_Optimizing_Pre-Training_Data_Mixtures_for_Image_Restoration_Foundation_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/cschenxiang/FoundIR-v2  

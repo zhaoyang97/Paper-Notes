@@ -14,8 +14,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-tuning Improves Generalizability and Efficiency of Brain Alignment in Speech Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/](https://papernotes.org/NeurIPS2025/audio_speech/brain-tuning_improves_generalizability_and_efficiency_of_brain_alignment_in_spee/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.21520](https://arxiv.org/abs/2510.21520)  
 **代码**: [bridge-ai-neuro/multi-brain-tuning](https://github.com/bridge-ai-neuro/multi-brain-tuning)  

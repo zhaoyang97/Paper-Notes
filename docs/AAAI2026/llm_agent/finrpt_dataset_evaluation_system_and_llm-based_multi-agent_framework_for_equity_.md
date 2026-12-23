@@ -13,8 +13,12 @@ tags:
   - "报告增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinRpt: Dataset, Evaluation System and LLM-based Multi-agent Framework for Equity Research Report Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/](https://papernotes.org/AAAI2026/llm_agent/finrpt_dataset_evaluation_system_and_llm-based_multi-agent_framework_for_equity_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07322](https://arxiv.org/abs/2511.07322)  
 **代码**: [https://github.com/jinsong8/FinRpt](https://github.com/jinsong8/FinRpt)  

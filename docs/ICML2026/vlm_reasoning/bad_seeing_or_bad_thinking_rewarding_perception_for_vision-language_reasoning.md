@@ -13,8 +13,12 @@ tags:
   - "Structured Verbal Verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bad Seeing or Bad Thinking? Rewarding Perception for Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/bad_seeing_or_bad_thinking_rewarding_perception_for_vision-language_reasoning/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2605.14054](https://arxiv.org/abs/2605.14054)  
 **代码**: 待开源（作者承诺 release data/code/models）  

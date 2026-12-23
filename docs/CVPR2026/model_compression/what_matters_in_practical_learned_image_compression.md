@@ -13,8 +13,12 @@ tags:
   - "跨平台确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Matters in Practical Learned Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/](https://papernotes.org/CVPR2026/model_compression/what_matters_in_practical_learned_image_compression/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tatwawadi_What_Matters_in_Practical_Learned_Image_Compression_CVPR_2026_paper.html)  
 **代码**: 无（Apple，论文未公开实现）  

@@ -13,8 +13,12 @@ tags:
   - "生态学多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProM3E: Probabilistic Masked MultiModal Embedding Model for Ecology
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/](https://papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sastry_ProM3E_Probabilistic_Masked_MultiModal_Embedding_Model_for_Ecology_CVPR_2026_paper.html)  
 **代码**: https://vishu26.github.io/prom3e （论文承诺开源）  

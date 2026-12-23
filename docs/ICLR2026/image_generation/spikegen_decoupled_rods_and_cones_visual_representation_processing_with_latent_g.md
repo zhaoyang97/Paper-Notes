@@ -13,8 +13,12 @@ tags:
   - "帧重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeGen：用隐空间生成框架解耦「视杆-视锥」视觉表征
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/](https://papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WEuc8D8sAM](https://openreview.net/forum?id=WEuc8D8sAM)  
 **代码**: 无  

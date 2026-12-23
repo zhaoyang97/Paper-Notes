@@ -13,8 +13,12 @@ tags:
   - "长期记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/](https://papernotes.org/NeurIPS2026/llm_agent/evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18421](https://arxiv.org/abs/2605.18421)  
 **代码**: [https://github.com/DSAIL-Memory/EvoMemBench](https://github.com/DSAIL-Memory/EvoMemBench)  

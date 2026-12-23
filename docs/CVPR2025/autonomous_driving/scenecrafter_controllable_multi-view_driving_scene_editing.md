@@ -13,8 +13,12 @@ tags:
   - "传感器仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneCrafter: Controllable Multi-View Driving Scene Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/](https://papernotes.org/CVPR2025/autonomous_driving/scenecrafter_controllable_multi-view_driving_scene_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.19488](https://arxiv.org/abs/2506.19488)  
 **代码**: 无  

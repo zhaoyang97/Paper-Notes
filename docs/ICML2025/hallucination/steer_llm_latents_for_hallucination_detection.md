@@ -13,8 +13,12 @@ tags:
   - "TSV"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steer LLM Latents for Hallucination Detection
 
+**网页版**: [https://papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/](https://papernotes.org/ICML2025/hallucination/steer_llm_latents_for_hallucination_detection/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.01917](https://arxiv.org/abs/2503.01917)  
 **代码**: -  

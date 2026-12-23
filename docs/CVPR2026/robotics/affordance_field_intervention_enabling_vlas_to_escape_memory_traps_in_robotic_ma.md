@@ -13,8 +13,12 @@ tags:
   - "即插即用干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affordance Field Intervention: Enabling VLAs to Escape Memory Traps in Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/](https://papernotes.org/CVPR2026/robotics/affordance_field_intervention_enabling_vlas_to_escape_memory_traps_in_robotic_ma/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Affordance_Field_Intervention_Enabling_VLAs_to_Escape_Memory_Traps_in_CVPR_2026_paper.html)  
 **代码**: https://vla-afi.github.io/ (项目页)  

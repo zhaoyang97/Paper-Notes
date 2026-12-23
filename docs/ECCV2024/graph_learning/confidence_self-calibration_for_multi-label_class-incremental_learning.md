@@ -13,8 +13,12 @@ tags:
   - "partial label"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confidence Self-Calibration for Multi-Label Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.12559](https://arxiv.org/abs/2403.12559)  
 **作者**: Kaile Du, Yifan Zhou, Fan Lyu, Yuyang Li, Chen Lu, Guangcan Liu (东南大学, 中科院自动化所)  

@@ -13,8 +13,12 @@ tags:
   - "类别原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FD$^2$: A Dedicated Framework for Fine-Grained Dataset Distillation
 
+**网页版**: [https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/](https://papernotes.org/ECCV2026/causal_inference/fd2_a_dedicated_framework_for_fine-grained_dataset_distillation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.25144](https://arxiv.org/abs/2603.25144)  
 **代码**: [https://github.com/Guang000/FD2](https://github.com/Guang000/FD2)  

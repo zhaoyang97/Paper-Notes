@@ -12,8 +12,12 @@ tags:
   - "余弦相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NITP: Next Implicit Token Prediction for LLM Pre-training
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/](https://papernotes.org/ICML2026/self_supervised/nitp_next_implicit_token_prediction_for_llm_pre-training/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24956](https://arxiv.org/abs/2605.24956)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chart Deep Research in LVLMs via Parallel Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/](https://papernotes.org/ICLR2026/self_supervised/chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.06677](https://arxiv.org/abs/2603.06677)  
 **代码**: 待确认  

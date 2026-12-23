@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Master Skill Learning with Policy-Grounded Synergy of LLM-based Reward Shaping and Exploring
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/](https://papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1vXMfIYFZp](https://openreview.net/forum?id=1vXMfIYFZp)  
 **代码**: 待确认  

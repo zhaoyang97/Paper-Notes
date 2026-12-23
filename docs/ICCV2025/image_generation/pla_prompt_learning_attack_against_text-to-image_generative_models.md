@@ -13,8 +13,12 @@ tags:
   - "NSFW内容检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLA: Prompt Learning Attack against Text-to-Image Generative Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/](https://papernotes.org/ICCV2025/image_generation/pla_prompt_learning_attack_against_text-to-image_generative_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03696](https://arxiv.org/abs/2508.03696)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing KV Caches with Cross-Layer Fusion for Enhanced Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/](https://papernotes.org/ICLR2026/llm_efficiency/reconstructing_kv_caches_with_cross-layer_fusion_for_enhanced_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4pivvEJiCl](https://openreview.net/forum?id=4pivvEJiCl)  
 **代码**: https://github.com/LivingFutureLab/FusedKV  

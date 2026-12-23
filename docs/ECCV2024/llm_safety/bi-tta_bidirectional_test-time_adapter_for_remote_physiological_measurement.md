@@ -13,8 +13,12 @@ tags:
   - "域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-TTA: Bidirectional Test-Time Adapter for Remote Physiological Measurement
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/](https://papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)  
 **会议**: ECCV2024  
 **arXiv**: [2409.17316](https://arxiv.org/abs/2409.17316)  
 **代码**: [bi-tta.github.io](https://bi-tta.github.io)  

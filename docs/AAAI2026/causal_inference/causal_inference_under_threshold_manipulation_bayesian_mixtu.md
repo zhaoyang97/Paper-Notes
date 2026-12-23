@@ -13,8 +13,12 @@ tags:
   - "消费行为"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Inference Under Threshold Manipulation: Bayesian Mixture Modeling and Heterogeneous Treatment Effects
 
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/](https://papernotes.org/AAAI2026/causal_inference/causal_inference_under_threshold_manipulation_bayesian_mixtu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.19814](https://arxiv.org/abs/2509.19814)  
 **代码**: 暂无  

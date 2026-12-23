@@ -13,8 +13,12 @@ tags:
   - "信号检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Dimensional Analysis of Single-Layer Attention for Sparse-Token Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/](https://papernotes.org/ICLR2026/learning_theory/high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ae7VWAEIAW](https://openreview.net/forum?id=Ae7VWAEIAW)  
 **代码**: 待确认  

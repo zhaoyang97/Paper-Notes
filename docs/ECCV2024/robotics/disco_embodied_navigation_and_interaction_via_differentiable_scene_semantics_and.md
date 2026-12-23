@@ -14,8 +14,12 @@ tags:
   - "ALFRED"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Embodied Navigation and Interaction via Differentiable Scene Semantics and Dual-Level Control
 
+**网页版**: [https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.14758](https://arxiv.org/abs/2407.14758)  
 **代码**: [AllenXuuu/DISCO](https://github.com/AllenXuuu/DISCO)  

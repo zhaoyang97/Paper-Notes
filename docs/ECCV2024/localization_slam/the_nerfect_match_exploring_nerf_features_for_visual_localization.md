@@ -13,8 +13,12 @@ tags:
   - "场景表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/the_nerfect_match_exploring_nerf_features_for_visual_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The NeRFect Match: Exploring NeRF Features for Visual Localization
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/the_nerfect_match_exploring_nerf_features_for_visual_localization/](https://papernotes.org/ECCV2024/localization_slam/the_nerfect_match_exploring_nerf_features_for_visual_localization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09577](https://arxiv.org/abs/2403.09577)  
 **代码**: [项目页面](https://nerfmatch.github.io)  

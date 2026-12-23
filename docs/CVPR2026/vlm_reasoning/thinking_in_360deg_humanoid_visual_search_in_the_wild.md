@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in 360°: Humanoid Visual Search in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_in_360deg_humanoid_visual_search_in_the_wild/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Thinking_in_360deg_Humanoid_Visual_Search_in_the_Wild_CVPR_2026_paper.html)  
 **代码**: https://humanoid-vstar.github.io  

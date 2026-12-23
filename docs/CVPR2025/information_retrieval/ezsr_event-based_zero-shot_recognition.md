@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EZSR: Event-based Zero-Shot Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/](https://papernotes.org/CVPR2025/information_retrieval/ezsr_event-based_zero-shot_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.21616](https://arxiv.org/abs/2407.21616)  
 **代码**: [https://yan98.github.io/EZSR/](https://yan98.github.io/EZSR/)  

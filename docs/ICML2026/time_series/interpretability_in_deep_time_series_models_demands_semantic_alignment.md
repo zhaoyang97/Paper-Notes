@@ -12,8 +12,12 @@ tags:
   - "神经符号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability in Deep Time Series Models Demands Semantic Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/](https://papernotes.org/ICML2026/time_series/interpretability_in_deep_time_series_models_demands_semantic_alignment/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02239](https://arxiv.org/abs/2602.02239)  
 **代码**: 待确认  

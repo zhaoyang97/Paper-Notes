@@ -13,8 +13,12 @@ tags:
   - "长上下文越狱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDiT-Bench: Evaluating the Dual-Implicit Toxicity in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/](https://papernotes.org/ACL2025/social_computing/mdit-bench_evaluating_the_dual-implicit_toxicity_in_large_multimodal_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.17144](https://arxiv.org/abs/2505.17144)  
 **作者**: Bohan Jin, Shuhan Qi, Kehai Chen, Xinyi Guo, Xuan Wang (HIT Shenzhen, Univ. Barcelona)  

@@ -13,8 +13,12 @@ tags:
   - "度量尺度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon-Stream: Long-Horizon Attention for Streaming 3D Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/horizon-stream_long-horizon_attention_for_streaming_3d_reconstruction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23889](https://arxiv.org/abs/2605.23889)  
 **代码**: [https://3dagentworld.github.io/horizonstream/](https://3dagentworld.github.io/horizonstream/)  

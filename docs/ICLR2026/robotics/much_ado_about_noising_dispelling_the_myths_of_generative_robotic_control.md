@@ -14,8 +14,12 @@ tags:
   - "流形吸附"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Much Ado About Noising: Dispelling the Myths of Generative Robotic Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/](https://papernotes.org/ICLR2026/robotics/much_ado_about_noising_dispelling_the_myths_of_generative_robotic_control/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LzWKuxTKuW](https://openreview.net/forum?id=LzWKuxTKuW)  
 **代码**: 项目主页（论文 abstract 提及，待确认链接）  

@@ -13,8 +13,12 @@ tags:
   - "高维理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretrain–Test Task Alignment Governs Generalization in In-Context Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/](https://papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KZLeg0MQ2r](https://openreview.net/forum?id=KZLeg0MQ2r)  
 **代码**: 待确认  

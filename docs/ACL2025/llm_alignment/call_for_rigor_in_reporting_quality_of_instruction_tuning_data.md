@@ -13,8 +13,12 @@ tags:
   - "可复现性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/call_for_rigor_in_reporting_quality_of_instruction_tuning_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Call for Rigor in Reporting Quality of Instruction Tuning Data
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/call_for_rigor_in_reporting_quality_of_instruction_tuning_data/](https://papernotes.org/ACL2025/llm_alignment/call_for_rigor_in_reporting_quality_of_instruction_tuning_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04807](https://arxiv.org/abs/2503.04807)  
 **代码**: 无  

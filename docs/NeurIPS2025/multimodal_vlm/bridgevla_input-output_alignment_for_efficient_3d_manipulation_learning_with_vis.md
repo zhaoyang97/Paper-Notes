@@ -13,8 +13,12 @@ tags:
   - "sample efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/](https://papernotes.org/NeurIPS2025/multimodal_vlm/bridgevla_input-output_alignment_for_efficient_3d_manipulation_learning_with_vis/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2506.07961](https://arxiv.org/abs/2506.07961)  
 **代码**: [项目主页](https://bridgevla.github.io/)  

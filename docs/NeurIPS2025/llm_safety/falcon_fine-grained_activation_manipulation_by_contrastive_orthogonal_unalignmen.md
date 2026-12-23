@@ -13,8 +13,12 @@ tags:
   - "知识解纠缠"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FALCON: Fine-grained Activation Manipulation by Contrastive Orthogonal Unalignment for Large Language Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/](https://papernotes.org/NeurIPS2025/llm_safety/falcon_fine-grained_activation_manipulation_by_contrastive_orthogonal_unalignmen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01472](https://arxiv.org/abs/2502.01472)  
 **代码**: [FALCON](https://github.com/CharlesJW222/FALCON)  

@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stake the Points: Structure-Faithful Instance Unlearning
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/](https://papernotes.org/CVPR2026/human_understanding/stake_the_points_structure-faithful_instance_unlearning/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.12915](https://arxiv.org/abs/2603.12915)  
 **代码**: 待确认  

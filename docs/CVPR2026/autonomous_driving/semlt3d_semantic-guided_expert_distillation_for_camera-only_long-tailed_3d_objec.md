@@ -13,8 +13,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemLT3D: Semantic-Guided Expert Distillation for Camera-only Long-Tailed 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/](https://papernotes.org/CVPR2026/autonomous_driving/semlt3d_semantic-guided_expert_distillation_for_camera-only_long-tailed_3d_objec/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.18476](https://arxiv.org/abs/2604.18476)  
 **代码**: 无  

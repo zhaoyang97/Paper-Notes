@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SWE-RM: Execution-Free Feedback for Software Engineering Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/](https://papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H9wMe1G76j](https://openreview.net/forum?id=H9wMe1G76j)  
 **代码**: 无  

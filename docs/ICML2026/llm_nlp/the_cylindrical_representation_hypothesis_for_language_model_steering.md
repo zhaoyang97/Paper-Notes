@@ -13,8 +13,12 @@ tags:
   - "概念向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Cylindrical Representation Hypothesis for Language Model Steering
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/](https://papernotes.org/ICML2026/llm_nlp/the_cylindrical_representation_hypothesis_for_language_model_steering/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01844](https://arxiv.org/abs/2605.01844)  
 **代码**: https://github.com/mbzuai-nlp/CRH  

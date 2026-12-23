@@ -13,8 +13,12 @@ tags:
   - "自适应学习率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/](https://papernotes.org/ICLR2026/time_series/cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L7Z5wBMPrW](https://openreview.net/forum?id=L7Z5wBMPrW)  
 **代码**: https://github.com/bigbases/COSA_ICLR2026  

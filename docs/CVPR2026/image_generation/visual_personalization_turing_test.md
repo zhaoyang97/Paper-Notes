@@ -13,8 +13,12 @@ tags:
   - "感知代理指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Personalization Turing Test
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/](https://papernotes.org/CVPR2026/image_generation/visual_personalization_turing_test/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Abdal_Visual_Personalization_Turing_Test_CVPR_2026_paper.html)  
 **代码**: https://snap-research.github.io/vptt (项目页)  

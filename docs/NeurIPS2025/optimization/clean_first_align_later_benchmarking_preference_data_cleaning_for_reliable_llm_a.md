@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clean First, Align Later: Benchmarking Preference Data Cleaning for Reliable LLM Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/](https://papernotes.org/NeurIPS2025/optimization/clean_first_align_later_benchmarking_preference_data_cleaning_for_reliable_llm_a/)  
 **会议**: NeurIPS 2025 (D&B Track)  
 **arXiv**: [2509.23564](https://arxiv.org/abs/2509.23564)  
 **代码**: [https://github.com/deeplearning-wisc/PrefCleanBench](https://github.com/deeplearning-wisc/PrefCleanBench)  

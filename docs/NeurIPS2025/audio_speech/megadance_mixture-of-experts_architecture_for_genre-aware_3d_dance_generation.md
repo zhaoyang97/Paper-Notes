@@ -13,8 +13,12 @@ tags:
   - "风格可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGADance: Mixture-of-Experts Architecture for Genre-Aware 3D Dance Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/](https://papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17543](https://arxiv.org/abs/2505.17543)  
 **代码**: 待发布 (upon acceptance)  

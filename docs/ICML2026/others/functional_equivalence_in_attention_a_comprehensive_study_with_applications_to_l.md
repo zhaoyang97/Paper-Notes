@@ -12,8 +12,12 @@ tags:
   - "权重匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Equivalence in Attention: A Comprehensive Study with Applications to Linear Mode Connectivity
 
+**网页版**: [https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/](https://papernotes.org/ICML2026/others/functional_equivalence_in_attention_a_comprehensive_study_with_applications_to_l/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.17830](https://arxiv.org/abs/2606.17830)  
 **代码**: 未提及  

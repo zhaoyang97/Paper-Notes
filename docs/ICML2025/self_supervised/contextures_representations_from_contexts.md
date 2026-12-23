@@ -14,8 +14,12 @@ tags:
   - "缩放定律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextures: Representations from Contexts
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/](https://papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/)  
 **会议**: ICML 2025
 
 **arXiv**: [2505.01557](https://arxiv.org/abs/2505.01557)

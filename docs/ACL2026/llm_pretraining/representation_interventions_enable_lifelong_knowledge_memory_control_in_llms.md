@@ -12,8 +12,12 @@ tags:
   - "低秩子空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Interventions Enable Lifelong Knowledge Memory Control in LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/](https://papernotes.org/ACL2026/llm_pretraining/representation_interventions_enable_lifelong_knowledge_memory_control_in_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2511.20892](https://arxiv.org/abs/2511.20892)  
 **代码**: 未公开  

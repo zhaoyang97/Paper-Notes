@@ -13,8 +13,12 @@ tags:
   - "模拟器失配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/](https://papernotes.org/ICLR2027/computational_biology/scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36950](https://arxiv.org/abs/2609.36950)  
 **OpenReview**: [https://openreview.net/forum?id=MU3zPRfKjc](https://openreview.net/forum?id=MU3zPRfKjc)  

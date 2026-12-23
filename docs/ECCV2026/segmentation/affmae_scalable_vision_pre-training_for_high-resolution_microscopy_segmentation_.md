@@ -13,8 +13,12 @@ tags:
   - "桌面级预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AFFMAE: Scalable Vision Pre-Training for High-Resolution Microscopy Segmentation on Desktop Hardware
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/](https://papernotes.org/ECCV2026/segmentation/affmae_scalable_vision_pre-training_for_high-resolution_microscopy_segmentation_/)  
 **会议**: ECCV2026  
 **arXiv**: [2602.16249](https://arxiv.org/abs/2602.16249)  
 **代码**: [https://github.com/najafian-lab/affmae](https://github.com/najafian-lab/affmae)  

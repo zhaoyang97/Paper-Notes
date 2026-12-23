@@ -13,8 +13,12 @@ tags:
   - "语义相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Behavioral Phases are Consistent Across Architecture, Training Data, and Scale
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/](https://papernotes.org/NeurIPS2025/llm_pretraining/language_model_behavioral_phases_are_consistent_across_archi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24963](https://arxiv.org/abs/2510.24963)  
 **代码**: [https://github.com/jmichaelov/lm-behavioral-phases](https://github.com/jmichaelov/lm-behavioral-phases)  

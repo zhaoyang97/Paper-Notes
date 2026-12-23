@@ -13,8 +13,12 @@ tags:
   - "统一多模态框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPose: A Unified Multimodal Framework for Human Pose Comprehension, Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/](https://papernotes.org/CVPR2025/human_understanding/unipose_a_unified_multimodal_framework_for_human_pose_comprehension_generation_a/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16781](https://arxiv.org/abs/2411.16781)  
 **代码**: [https://github.com/liyiheng23/UniPose](https://github.com/liyiheng23/UniPose)  

@@ -13,8 +13,12 @@ tags:
   - "分钟级交易"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trade in Minutes! Rationality-driven Agentic System for Quantitative Financial Trading
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/](https://papernotes.org/ICLR2026/llm_agent/trade_in_minutes_rationality-driven_agentic_system_for_quantitative_financial_tr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ROEwZAxqyS](https://openreview.net/forum?id=ROEwZAxqyS)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Difference-in-Difference Approach to Detecting AI-Generated Images
 
+**网页版**: [https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/](https://papernotes.org/CVPR2026/others/a_difference-in-difference_approach_to_detecting_ai-generated_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_A_Difference-in-Difference_Approach_to_Detecting_AI-Generated_Images_CVPR_2026_paper.html)  
 **代码**: https://github.com/Qixinyi1122lucky/DID （有）  

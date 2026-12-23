@@ -13,8 +13,12 @@ tags:
   - "多语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Gender Bias in Large Language Models: An In-depth Dive into the German Language
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/](https://papernotes.org/ACL2025/social_computing/exploring_gender_bias_in_large_language_models_an_in-depth_dive_into_the_german_/)  
 **会议**: ACL 2025 (GeBNLP Workshop)  
 **arXiv**: [2507.16557](https://arxiv.org/abs/2507.16557)  
 **代码**: [https://github.com/rwth-i6/Gender-Bias-in-German-LLMs](https://github.com/rwth-i6/Gender-Bias-in-German-LLMs)  

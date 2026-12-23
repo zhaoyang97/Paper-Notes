@@ -13,8 +13,12 @@ tags:
   - "LP 松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fairness in Aggregation: Optimal Top-$k$ and Improved Full Ranking
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/](https://papernotes.org/ICML2026/llm_safety/fairness_in_aggregation_optimal_top-k_and_improved_full_ranking/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23265](https://arxiv.org/abs/2605.23265)  
 **代码**: https://github.com/Aussiroth/Spearman-FRA  

@@ -13,8 +13,12 @@ tags:
   - "网格引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSplatting: Towards Geometry Guided Gaussian Splatting for Physically-based Inverse Rendering
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/](https://papernotes.org/ICCV2025/3d_reconstruction/geosplatting_towards_geometry_guided_gaussian_splatting_for_physically-based_inv/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.24204](https://arxiv.org/abs/2410.24204)  
 **代码**: [项目页面](https://pku-vcl-geometry.github.io/GeoSplatting/)  

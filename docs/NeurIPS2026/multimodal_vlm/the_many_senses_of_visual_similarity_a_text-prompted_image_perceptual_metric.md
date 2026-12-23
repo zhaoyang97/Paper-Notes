@@ -13,8 +13,12 @@ tags:
   - "多模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/](https://papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.18237](https://arxiv.org/abs/2607.18237)  
 **代码**: [https://peterwang512.github.io/TPIPS](https://peterwang512.github.io/TPIPS)  

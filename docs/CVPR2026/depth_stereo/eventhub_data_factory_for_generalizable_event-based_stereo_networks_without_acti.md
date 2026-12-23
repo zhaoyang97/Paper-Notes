@@ -13,8 +13,12 @@ tags:
   - "跨模态蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EventHub: Data Factory for Generalizable Event-Based Stereo Networks without Active Sensors
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/](https://papernotes.org/CVPR2026/depth_stereo/eventhub_data_factory_for_generalizable_event-based_stereo_networks_without_acti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02331](https://arxiv.org/abs/2604.02331)  
 **代码**: [https://bartn8.github.io/eventhub](https://bartn8.github.io/eventhub)  

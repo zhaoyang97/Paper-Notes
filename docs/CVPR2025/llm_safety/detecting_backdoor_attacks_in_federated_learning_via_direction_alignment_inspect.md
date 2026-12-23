@@ -14,8 +14,12 @@ tags:
   - "anomaly detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Backdoor Attacks in Federated Learning via Direction Alignment Inspection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/](https://papernotes.org/CVPR2025/llm_safety/detecting_backdoor_attacks_in_federated_learning_via_direction_alignment_inspect/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07978](https://arxiv.org/abs/2503.07978)  
 **代码**: [JiiahaoXU/AlignIns](https://github.com/JiiahaoXU/AlignIns)  

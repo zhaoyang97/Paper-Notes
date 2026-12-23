@@ -13,8 +13,12 @@ tags:
   - "Large Concept Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unified_vision-language_modeling_via_concept_space_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Vision-Language Modeling via Concept Space Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unified_vision-language_modeling_via_concept_space_alignment/](https://papernotes.org/ICLR2026/multimodal_vlm/unified_vision-language_modeling_via_concept_space_alignment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01096](https://arxiv.org/abs/2603.01096)  
 **代码**: 无  

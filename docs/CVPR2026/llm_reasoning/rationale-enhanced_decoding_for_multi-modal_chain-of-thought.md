@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/](https://papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.07685](https://arxiv.org/abs/2507.07685)  
 **代码**: 无  

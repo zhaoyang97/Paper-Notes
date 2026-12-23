@@ -13,8 +13,12 @@ tags:
   - "反向缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Incentivizing Consistent, Effective and Scalable Reasoning Capability in Audio LLMs via Reasoning Process Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/](https://papernotes.org/ICLR2026/audio_speech/incentivizing_consistent_effective_and_scalable_reasoning_capability_in_audio_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUr48hxO2h](https://openreview.net/forum?id=DUr48hxO2h)  
 **领域**: 音频语音 / LLM推理  

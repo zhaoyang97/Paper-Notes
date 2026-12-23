@@ -13,8 +13,12 @@ tags:
   - "相机控制视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Proxy2World: Learning to Generate Worlds from Lightweight Proxies without Seeing Them
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/](https://papernotes.org/ICLR2027/video_generation/proxy2world_learning_to_generate_worlds_from_lightweight_proxies_without_seeing_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35023](https://arxiv.org/abs/2609.35023)  
 **OpenReview**: [https://openreview.net/forum?id=O7c0HJVxh3](https://openreview.net/forum?id=O7c0HJVxh3)  

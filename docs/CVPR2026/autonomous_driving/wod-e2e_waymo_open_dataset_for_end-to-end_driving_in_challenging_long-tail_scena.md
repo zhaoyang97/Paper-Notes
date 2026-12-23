@@ -13,8 +13,12 @@ tags:
   - "多模态轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/](https://papernotes.org/CVPR2026/autonomous_driving/wod-e2e_waymo_open_dataset_for_end-to-end_driving_in_challenging_long-tail_scena/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html)  
 **代码**: 待确认（数据集随 2025 WOD-E2E Challenge 公开）  

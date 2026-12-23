@@ -13,8 +13,12 @@ tags:
   - "探索-利用权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Non-Clairvoyant Scheduling with Progress Bars
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/](https://papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19662](https://arxiv.org/abs/2509.19662)  
 **代码**: 暂无  

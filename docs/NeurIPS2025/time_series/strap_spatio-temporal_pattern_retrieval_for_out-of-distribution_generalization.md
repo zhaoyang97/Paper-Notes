@@ -13,8 +13,12 @@ tags:
   - "模式库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StRap: Spatio-Temporal Pattern Retrieval for Out-of-Distribution Generalization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/](https://papernotes.org/NeurIPS2025/time_series/strap_spatio-temporal_pattern_retrieval_for_out-of-distribution_generalization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19547](https://arxiv.org/abs/2505.19547)  
 **代码**: 无  

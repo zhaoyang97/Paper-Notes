@@ -12,8 +12,12 @@ tags:
   - "结构化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TARGA: Targeted Synthetic Data Generation for Practical Reasoning over Structured Data
 
+**网页版**: [https://papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/](https://papernotes.org/ACL2025/others/targa_targeted_synthetic_data_generation_for_practical_reasoning_over_structured/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.19544](https://arxiv.org/abs/2412.19544)  
 **代码**: [https://github.com/cdhx/TARGA](https://github.com/cdhx/TARGA)  

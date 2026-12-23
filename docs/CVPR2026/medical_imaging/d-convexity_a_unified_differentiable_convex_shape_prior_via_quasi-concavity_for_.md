@@ -13,8 +13,12 @@ tags:
   - "水平集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-Convexity: A Unified Differentiable Convex Shape Prior via Quasi-Concavity for Data-driven Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/](https://papernotes.org/CVPR2026/medical_imaging/d-convexity_a_unified_differentiable_convex_shape_prior_via_quasi-concavity_for_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19210](https://arxiv.org/abs/2605.19210)  
 **代码**: https://github.com/ShengzheC/D-Convexity (有)  

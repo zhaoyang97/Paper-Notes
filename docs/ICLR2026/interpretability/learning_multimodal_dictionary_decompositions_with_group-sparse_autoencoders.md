@@ -15,8 +15,12 @@ tags:
   - "概念可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Multimodal Dictionary Decompositions with Group-Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/](https://papernotes.org/ICLR2026/interpretability/learning_multimodal_dictionary_decompositions_with_group-sparse_autoencoders/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZJlVXZ5dmK](https://openreview.net/forum?id=ZJlVXZ5dmK)  
 **代码**: 待确认  

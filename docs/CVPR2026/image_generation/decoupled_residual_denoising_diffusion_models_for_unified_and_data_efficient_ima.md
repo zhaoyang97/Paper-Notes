@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupled Residual Denoising Diffusion Models for Unified and Data Efficient Image-to-Image Translation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/](https://papernotes.org/CVPR2026/image_generation/decoupled_residual_denoising_diffusion_models_for_unified_and_data_efficient_ima/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.01048](https://arxiv.org/abs/2606.01048)  
 **代码**: https://github.com/HKU-HealthAI/DRDD (有)  

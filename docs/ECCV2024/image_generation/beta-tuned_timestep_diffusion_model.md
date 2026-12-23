@@ -13,8 +13,12 @@ tags:
   - "训练策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beta-Tuned Timestep Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/](https://papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  

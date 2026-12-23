@@ -13,8 +13,12 @@ tags:
   - "时间调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Sampler Distillation for Discrete Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/](https://papernotes.org/NeurIPS2025/image_generation/learnable_sampler_distillation_for_discrete_diffusion_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19962](https://arxiv.org/abs/2509.19962)  
 **代码**: [GitHub](https://github.com/feiyangfu/LSD)  

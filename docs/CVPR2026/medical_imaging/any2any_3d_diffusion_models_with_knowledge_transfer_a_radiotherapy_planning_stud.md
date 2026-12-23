@@ -13,8 +13,12 @@ tags:
   - "临床 Scorecard"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any2Any 3D Diffusion Models with Knowledge Transfer: A Radiotherapy Planning Study
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/](https://papernotes.org/CVPR2026/medical_imaging/any2any_3d_diffusion_models_with_knowledge_transfer_a_radiotherapy_planning_stud/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09622](https://arxiv.org/abs/2605.09622)  
 **代码**: 无（论文未公开）  

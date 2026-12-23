@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Motion Turing Test: Evaluating Human-Likeness in Humanoid Robots
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/](https://papernotes.org/CVPR2026/robotics/towards_motion_turing_test_evaluating_human-likeness_in_humanoid_robots/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Towards_Motion_Turing_Test_Evaluating_Human-Likeness_in_Humanoid_Robots_CVPR_2026_paper.html)  
 **代码**: http://www.lidarhumanmotion.net/mtt/ （承诺开源数据集+代码+benchmark）  

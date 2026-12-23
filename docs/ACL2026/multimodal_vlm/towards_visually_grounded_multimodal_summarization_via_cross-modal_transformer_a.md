@@ -13,8 +13,12 @@ tags:
   - "门控交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Visually Grounded Multimodal Summarization via Cross-Modal Transformer and Gated Attention
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/](https://papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.11753](https://arxiv.org/abs/2605.11753)  
 **代码**: https://github.com/abidmeeraj/SPeCTrA-Sum  

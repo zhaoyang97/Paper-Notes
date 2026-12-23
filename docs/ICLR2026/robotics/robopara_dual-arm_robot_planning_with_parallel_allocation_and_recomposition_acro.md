@@ -13,8 +13,12 @@ tags:
   - "多任务调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboPARA: Dual-Arm Robot Planning with Parallel Allocation and Recomposition Across Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/](https://papernotes.org/ICLR2026/robotics/robopara_dual-arm_robot_planning_with_parallel_allocation_and_recomposition_acro/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.06683](https://arxiv.org/abs/2506.06683)  
 **代码**: [https://github.com/AiDuanshiying/RoboPARA](https://github.com/AiDuanshiying/RoboPARA)  

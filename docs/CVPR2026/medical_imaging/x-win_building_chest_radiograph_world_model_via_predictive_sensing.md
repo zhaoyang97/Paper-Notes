@@ -13,8 +13,12 @@ tags:
   - "域自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # X-WIN: Building Chest Radiograph World Model via Predictive Sensing
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/](https://papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.14918](https://arxiv.org/abs/2511.14918)  
 **代码**: 无  

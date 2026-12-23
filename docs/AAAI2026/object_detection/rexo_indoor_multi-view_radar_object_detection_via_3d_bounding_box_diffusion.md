@@ -14,8 +14,12 @@ tags:
   - "跨视图特征关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REXO: Indoor Multi-View Radar Object Detection via 3D Bounding Box Diffusion
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/](https://papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17806](https://arxiv.org/abs/2511.17806)  
 **代码**: [https://github.com/merlresearch/radar-bbox-diffusion](https://github.com/merlresearch/radar-bbox-diffusion)  

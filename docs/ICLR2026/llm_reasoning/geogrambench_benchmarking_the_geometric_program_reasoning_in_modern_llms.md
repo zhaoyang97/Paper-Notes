@@ -13,8 +13,12 @@ tags:
   - "Asymptote代码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoGramBench: Benchmarking the Geometric Program Reasoning in Modern LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/](https://papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.17653](https://arxiv.org/abs/2505.17653)  
 **代码**: [GitHub](https://github.com/LiAuto-DSR/GeoGramBench)  

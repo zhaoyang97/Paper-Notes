@@ -13,8 +13,12 @@ tags:
   - "系统级设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Agents in Production
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/](https://papernotes.org/ICML2026/llm_agent/measuring_agents_in_production/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.04123](https://arxiv.org/abs/2512.04123)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "视频复原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UDC-VIT: A Real-World Video Dataset for Under-Display Cameras
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/](https://papernotes.org/ICCV2025/human_understanding/udc-vit_a_real-world_video_dataset_for_under-display_cameras/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.18545](https://arxiv.org/abs/2501.18545)  
 **代码**: [GitHub](https://github.com/mcrl/UDC-VIT)  

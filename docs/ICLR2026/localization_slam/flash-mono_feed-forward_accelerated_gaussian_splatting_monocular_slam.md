@@ -14,8 +14,12 @@ tags:
   - "Sim(3) 优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flash-Mono: Feed-Forward Accelerated Gaussian Splatting Monocular SLAM
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/](https://papernotes.org/ICLR2026/localization_slam/flash-mono_feed-forward_accelerated_gaussian_splatting_monocular_slam/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nv3q3crc5D](https://openreview.net/forum?id=nv3q3crc5D)  
 **代码**: [https://victkk.github.io/flash-mono](https://victkk.github.io/flash-mono)  

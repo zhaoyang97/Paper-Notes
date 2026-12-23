@@ -12,8 +12,12 @@ tags:
   - "三因子 Hebbian 学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Pseudo-Zeroth-Order Training of Neuromorphic Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/](https://papernotes.org/ICLR2026/others/online_pseudo-zeroth-order_training_of_neuromorphic_spiking_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6ZietpbPoB](https://openreview.net/forum?id=6ZietpbPoB)  
 **代码**: 待确认  

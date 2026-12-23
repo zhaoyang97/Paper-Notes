@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarineInst: A Foundation Model for Marine Image Analysis with Instance Visual Description
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)  
 **会议**: ECCV 2024  
 **代码**: [https://marineinst.hkustvgd.com](https://marineinst.hkustvgd.com)  
 **领域**: 自监督学习 / 基础模型  

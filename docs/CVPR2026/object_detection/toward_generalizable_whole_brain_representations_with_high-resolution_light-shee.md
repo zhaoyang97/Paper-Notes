@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Generalizable Whole Brain Representations with High-Resolution Light-Sheet Data
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/](https://papernotes.org/CVPR2026/object_detection/toward_generalizable_whole_brain_representations_with_high-resolution_light-shee/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29842](https://arxiv.org/abs/2603.29842)  
 **代码**: [https://canvas.lightsheetdata.com](https://canvas.lightsheetdata.com)  

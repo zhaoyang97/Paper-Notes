@@ -13,8 +13,12 @@ tags:
   - "训练自由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/](https://papernotes.org/ICML2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.24024](https://arxiv.org/abs/2605.24024)  
 **代码**: 无  

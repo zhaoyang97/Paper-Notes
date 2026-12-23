@@ -12,8 +12,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCon: Region-Controllable Data Augmentation with Rectification and Alignment for Object Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/](https://papernotes.org/NeurIPS2025/object_detection/recon_region-controllable_data_augmentation_with_rectification_and_alignment_for/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.15783](https://arxiv.org/abs/2510.15783)  
 **代码**: [https://github.com/haoweiz23/ReCon](https://github.com/haoweiz23/ReCon)  

@@ -8,8 +8,12 @@ tags:
   - "图学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/rfkg-cot_relation-driven_adaptive_hop-count_selection_and_few-shot_path_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RFKG-CoT: Relation-Driven Adaptive Hop-count Selection and Few-Shot Path Guidance for Knowledge-Aware QA
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/rfkg-cot_relation-driven_adaptive_hop-count_selection_and_few-shot_path_guidance/](https://papernotes.org/AAAI2026/graph_learning/rfkg-cot_relation-driven_adaptive_hop-count_selection_and_few-shot_path_guidance/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15219](https://arxiv.org/abs/2512.15219)  
 **代码**: 无  

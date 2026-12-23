@@ -13,8 +13,12 @@ tags:
   - "体素网格表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Twinner: Shining Light on Digital Twins in a Few Snaps
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/](https://papernotes.org/CVPR2025/3d_reconstruction/twinner_shining_light_on_digital_twins_in_a_few_snaps/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08382](https://arxiv.org/abs/2503.08382)  
 **代码**: 无  

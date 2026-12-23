@@ -13,8 +13,12 @@ tags:
   - "weakly-supervised learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Fine-Grained Cross-View Localization to Areas without Fine Ground Truth
 
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/](https://papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.00474](https://arxiv.org/abs/2406.00474)  
 **代码**: 无公开代码  

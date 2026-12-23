@@ -13,8 +13,12 @@ tags:
   - "inconsistency detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind-the-Glitch: Visual Correspondence for Detecting Inconsistencies in Subject-Driven Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/](https://papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21989](https://arxiv.org/abs/2509.21989)  
 **代码**: [GitHub](https://github.com/abdo-eldesokey/mind-the-glitch)  

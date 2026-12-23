@@ -13,8 +13,12 @@ tags:
   - "时空扫描"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveMamba: Task-Centric Scalable State Space Model for Efficient End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/](https://papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MY0NHvqzi2](https://openreview.net/forum?id=MY0NHvqzi2)  
 **代码**: 待确认  

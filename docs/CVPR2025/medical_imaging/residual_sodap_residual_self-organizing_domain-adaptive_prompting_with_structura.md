@@ -14,8 +14,12 @@ tags:
   - "sparse selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual SODAP: Residual Self-Organizing Domain-Adaptive Prompting with Structural Knowledge Preservation for Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/](https://papernotes.org/CVPR2025/medical_imaging/residual_sodap_residual_self-organizing_domain-adaptive_prompting_with_structura/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12816](https://arxiv.org/abs/2603.12816)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "约束满足率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-VidCap: Can Video Caption Models Follow Instructions?
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/](https://papernotes.org/ICLR2026/video_understanding/if-vidcap_can_video_caption_models_follow_instructions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lBXJexaC8a](https://openreview.net/forum?id=lBXJexaC8a)  
 **代码**: [https://if-vidcap.github.io/](https://if-vidcap.github.io/)  

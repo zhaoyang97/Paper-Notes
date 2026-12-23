@@ -13,8 +13,12 @@ tags:
   - "代理模型仿真器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoLT: A Benchmark to Democratize Black-box Optimization Research for Expensive LLM Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/](https://papernotes.org/ICLR2027/optimization/bolt_a_benchmark_to_democratize_black-box_optimization_research_for_expensive_ll/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.17000](https://arxiv.org/abs/2605.17000)  
 **OpenReview**: [https://openreview.net/forum?id=jRLlZdU76s](https://openreview.net/forum?id=jRLlZdU76s)  

@@ -13,8 +13,12 @@ tags:
   - "context consistency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/](https://papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22817](https://arxiv.org/abs/2602.22817)  
 **代码**: 待确认  

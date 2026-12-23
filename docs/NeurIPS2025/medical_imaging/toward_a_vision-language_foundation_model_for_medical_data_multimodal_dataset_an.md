@@ -13,8 +13,12 @@ tags:
   - "报告生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward a Vision-Language Foundation Model for Medical Data: Multimodal Dataset and Benchmarks for Vietnamese PET/CT Report Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/](https://papernotes.org/NeurIPS2025/medical_imaging/toward_a_vision-language_foundation_model_for_medical_data_multimodal_dataset_an/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24739](https://arxiv.org/abs/2509.24739)  
 **代码**: 暂无  

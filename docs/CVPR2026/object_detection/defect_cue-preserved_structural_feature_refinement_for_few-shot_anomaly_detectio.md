@@ -13,8 +13,12 @@ tags:
   - "边缘对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defect Cue-Preserved Structural Feature Refinement for Few-Shot Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/](https://papernotes.org/CVPR2026/object_detection/defect_cue-preserved_structural_feature_refinement_for_few-shot_anomaly_detectio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Defect_Cue-Preserved_Structural_Feature_Refinement_for_Few-Shot_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 无  

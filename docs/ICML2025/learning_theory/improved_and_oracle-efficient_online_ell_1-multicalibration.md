@@ -14,8 +14,12 @@ tags:
   - "omniprediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved and Oracle-Efficient Online $\ell_1$-Multicalibration
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/](https://papernotes.org/ICML2025/learning_theory/improved_and_oracle-efficient_online_ell_1-multicalibration/)  
 **会议**: ICML2025  
 **arXiv**: [2505.17365](https://arxiv.org/abs/2505.17365)  
 **代码**: 待确认  

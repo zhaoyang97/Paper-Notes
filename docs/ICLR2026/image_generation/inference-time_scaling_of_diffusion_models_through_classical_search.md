@@ -13,8 +13,12 @@ tags:
   - "verifier guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Scaling of Diffusion Models Through Classical Search
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/](https://papernotes.org/ICLR2026/image_generation/inference-time_scaling_of_diffusion_models_through_classical_search/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b7Ftp6U78i](https://openreview.net/forum?id=b7Ftp6U78i)  
 **代码**: 待确认  

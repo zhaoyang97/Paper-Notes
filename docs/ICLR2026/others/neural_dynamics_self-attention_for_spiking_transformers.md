@@ -13,8 +13,12 @@ tags:
   - "Energy-Efficient Vision"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Dynamics Self-Attention for Spiking Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/](https://papernotes.org/ICLR2026/others/neural_dynamics_self-attention_for_spiking_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jJedqisfOt](https://openreview.net/forum?id=jJedqisfOt)  
 **代码**: 待确认  

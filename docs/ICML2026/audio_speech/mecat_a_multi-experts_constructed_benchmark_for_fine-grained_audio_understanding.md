@@ -13,8 +13,12 @@ tags:
   - "ACAV100M"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MECAT: A Multi-Experts Constructed Benchmark for Fine-Grained Audio Understanding Tasks
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/](https://papernotes.org/ICML2026/audio_speech/mecat_a_multi-experts_constructed_benchmark_for_fine-grained_audio_understanding/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.23511](https://arxiv.org/abs/2507.23511)  
 **代码**: https://github.com/xiaomi-research/mecat  

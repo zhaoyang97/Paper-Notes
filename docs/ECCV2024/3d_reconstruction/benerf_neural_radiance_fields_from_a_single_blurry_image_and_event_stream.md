@@ -14,8 +14,12 @@ tags:
   - "B-Spline"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/](https://papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02174](https://arxiv.org/abs/2407.02174)  
 **代码**: [wu-cvgl/BeNeRF](https://github.com/wu-cvgl/BeNeRF)  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking Motion from Large Vision Models with a Semantic and Kinematic Duality for Gait Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/](https://papernotes.org/CVPR2026/human_understanding/unlocking_motion_from_large_vision_models_with_a_semantic_and_kinematic_duality_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Unlocking_Motion_from_Large_Vision_Models_with_a_Semantic_and_CVPR_2026_paper.html)  
 **代码**: https://zbhuang.com/gait-max  

@@ -12,8 +12,12 @@ tags:
   - "密集接触预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shoe Style-Invariant and Ground-Aware Learning for Dense Foot Contact Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/](https://papernotes.org/CVPR2026/others/shoe_style-invariant_and_ground-aware_learning_for_dense_foot_contact_estimation/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.22184](https://arxiv.org/abs/2511.22184)  
 **代码**: [dqj5182/FECO_RELEASE](https://github.com/dqj5182/FECO_RELEASE)  

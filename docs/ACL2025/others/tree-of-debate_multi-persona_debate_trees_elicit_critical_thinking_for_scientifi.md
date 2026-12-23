@@ -12,8 +12,12 @@ tags:
   - "科学文献摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Debate: Multi-Persona Debate Trees Elicit Critical Thinking for Scientific Comparative Analysis
 
+**网页版**: [https://papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/](https://papernotes.org/ACL2025/others/tree-of-debate_multi-persona_debate_trees_elicit_critical_thinking_for_scientifi/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14767](https://arxiv.org/abs/2502.14767)  
 **作者**: Priyanka Kargupta, Ishika Agarwal, Tal August, Jiawei Han (UIUC)

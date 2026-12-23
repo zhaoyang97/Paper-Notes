@@ -15,8 +15,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Algorithms for Incremental Metric Bipartite Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/](https://papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wnIanx0r0w](https://openreview.net/forum?id=wnIanx0r0w)  
 **代码**: [https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm](https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm)  

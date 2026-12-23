@@ -13,8 +13,12 @@ tags:
   - "智能体安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Internal Safety Collapse in Frontier Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/](https://papernotes.org/NeurIPS2026/llm_safety/internal_safety_collapse_in_frontier_large_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.23509](https://arxiv.org/abs/2603.23509)  
 **OpenReview**: [https://openreview.net/forum?id=w7YzZDE3Ei](https://openreview.net/forum?id=w7YzZDE3Ei)  

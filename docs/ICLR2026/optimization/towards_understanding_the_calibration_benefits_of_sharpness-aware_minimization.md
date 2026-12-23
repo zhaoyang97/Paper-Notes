@@ -13,8 +13,12 @@ tags:
   - "CSAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Calibration Benefits of Sharpness-Aware Minimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/](https://papernotes.org/ICLR2026/optimization/towards_understanding_the_calibration_benefits_of_sharpness-aware_minimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c0ERcCz6lD](https://openreview.net/forum?id=c0ERcCz6lD)  
 **代码**: 无  

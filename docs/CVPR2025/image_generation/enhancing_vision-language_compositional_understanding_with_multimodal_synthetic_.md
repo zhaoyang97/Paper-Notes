@@ -13,8 +13,12 @@ tags:
   - "图像特征注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Vision-Language Compositional Understanding with Multimodal Synthetic Data (SPARCL)
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/](https://papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01167](https://arxiv.org/abs/2503.01167)  
 **代码**: 无  

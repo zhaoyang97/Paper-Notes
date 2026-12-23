@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIX: Cross-Lingual Explanations of Idiomatic Expressions
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/](https://papernotes.org/ACL2025/multilingual_mt/clix_cross-lingual_explanations_of_idiomatic_expressions/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.03191](https://arxiv.org/abs/2501.03191)  
 **代码**: [https://github.com/blast-cu/CLIX](https://github.com/blast-cu/CLIX)  

@@ -13,8 +13,12 @@ tags:
   - "复杂度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strassen Attention, Split VC Dimension and Compositionality in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/](https://papernotes.org/NeurIPS2025/llm_nlp/strassen_attention_split_vc_dimension_and_compositionality_in_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.19215](https://arxiv.org/abs/2501.19215)  
 **代码**: 未公开  

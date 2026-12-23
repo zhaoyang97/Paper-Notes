@@ -13,8 +13,12 @@ tags:
   - "自反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UALM: Unified Audio Language Model for Understanding, Generation and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/](https://papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TsdlOjcQNu](https://openreview.net/forum?id=TsdlOjcQNu)  
 **代码**: https://github.com/NVIDIA/audio-intelligence/tree/main/UALM  

@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera
+
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/](https://papernotes.org/CVPR2025/human_understanding/dyn-hamr_recovering_4d_interacting_hand_motion_from_a_dynamic_camera/)  
 
 ## 一句话总结
 

@@ -13,8 +13,12 @@ tags:
   - "沉没成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Sunk Costs: Boosting LLM Pre-training Efficiency via Orthogonal Growth of Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/](https://papernotes.org/ICML2026/llm_efficiency/beyond_sunk_costs_boosting_llm_pre-training_efficiency_via_orthogonal_growth_of_/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.08008](https://arxiv.org/abs/2510.08008)  
 **代码**: 无  

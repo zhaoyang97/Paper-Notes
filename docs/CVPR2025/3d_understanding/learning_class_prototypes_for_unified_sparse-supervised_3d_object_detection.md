@@ -13,8 +13,12 @@ tags:
   - "self-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Class Prototypes for Unified Sparse-Supervised 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/](https://papernotes.org/CVPR2025/3d_understanding/learning_class_prototypes_for_unified_sparse-supervised_3d_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21099](https://arxiv.org/abs/2503.21099)  
 **代码**: [GitHub](https://github.com/zyrant/CPDet3D)  

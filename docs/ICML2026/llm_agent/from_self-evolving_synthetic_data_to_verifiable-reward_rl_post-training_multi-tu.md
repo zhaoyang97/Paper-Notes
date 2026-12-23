@@ -13,8 +13,12 @@ tags:
   - "用户模拟器微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Self-Evolving Synthetic Data to Verifiable-Reward RL: Post-Training Multi-turn Interactive Tool-Using Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/](https://papernotes.org/ICML2026/llm_agent/from_self-evolving_synthetic_data_to_verifiable-reward_rl_post-training_multi-tu/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22607](https://arxiv.org/abs/2601.22607)  
 **代码**: https://github.com/inclusionAI/AReaL/tree/main/examples/tau2 (有)  

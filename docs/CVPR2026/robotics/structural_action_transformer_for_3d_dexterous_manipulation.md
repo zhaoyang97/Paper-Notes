@@ -13,8 +13,12 @@ tags:
   - "点云策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Action Transformer for 3D Dexterous Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/](https://papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Structural_Action_Transformer_for_3D_Dexterous_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无（仅[项目页](https://xiaohanlei.github.io/projects/SAT)）  

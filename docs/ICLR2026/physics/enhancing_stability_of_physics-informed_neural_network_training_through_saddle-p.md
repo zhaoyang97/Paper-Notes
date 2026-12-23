@@ -13,8 +13,12 @@ tags:
   - "科学机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Stability of Physics-Informed Neural Network Training Through Saddle-Point Reformulation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/](https://papernotes.org/ICLR2026/physics/enhancing_stability_of_physics-informed_neural_network_training_through_saddle-p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EQNp3sFrY3](https://openreview.net/forum?id=EQNp3sFrY3)  
 **代码**: https://anonymous.4open.science/r/pinns-bgda-00D6  

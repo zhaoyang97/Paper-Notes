@@ -7,7 +7,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing
+
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/](https://papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/)  
 
 ## 基本信息
 

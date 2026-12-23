@@ -13,8 +13,12 @@ tags:
   - "细粒度理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoRefer Suite: Advancing Spatial-Temporal Object Understanding with Video LLM
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/](https://papernotes.org/CVPR2025/video_understanding/videorefer_suite_advancing_spatial-temporal_object_understanding_with_video_llm/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.00599](https://arxiv.org/abs/2501.00599)  
 **代码**: 有（Project Page + Code 链接）  

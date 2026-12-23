@@ -13,8 +13,12 @@ tags:
   - "测地线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Midas Touch for Metric Depth
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/](https://papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html)  
 **代码**: https://mias.group/MTD （项目页）  

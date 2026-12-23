@@ -13,8 +13,12 @@ tags:
   - "测试时奖励引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Property-Informed Diffusion-Based Text-to-Microstructure Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/](https://papernotes.org/CVPR2026/image_generation/property-informed_diffusion-based_text-to-microstructure_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Property-Informed_Diffusion-Based_Text-to-Microstructure_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/hongsong-wang/PropDiff-TMG  

@@ -13,8 +13,12 @@ tags:
   - "无回放学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-SSR: How Recursive Least Squares Works in Continual Learning of Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/](https://papernotes.org/ICCV2025/llm_nlp/any-ssr_how_recursive_least_squares_works_in_continual_learning_of_large_languag/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/ZHUANGHP/Any-SSR](https://github.com/ZHUANGHP/Any-SSR)  
 **领域**: LLM/NLP  

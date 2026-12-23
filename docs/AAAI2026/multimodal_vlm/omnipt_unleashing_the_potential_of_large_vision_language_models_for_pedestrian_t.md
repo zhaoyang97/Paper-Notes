@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniPT: Unleashing the Potential of Large Vision Language Models for Pedestrian Tracking and Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/](https://papernotes.org/AAAI2026/multimodal_vlm/omnipt_unleashing_the_potential_of_large_vision_language_models_for_pedestrian_t/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.17053](https://arxiv.org/abs/2511.17053)  
 **代码**: 无  

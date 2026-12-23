@@ -13,8 +13,12 @@ tags:
   - "NSFW内容擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Erasing Undesirable Influence in Diffusion Models (EraseDiff)
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/erasing_undesirable_influence_in_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2401.05779](https://arxiv.org/abs/2401.05779)  
 **代码**: 无  

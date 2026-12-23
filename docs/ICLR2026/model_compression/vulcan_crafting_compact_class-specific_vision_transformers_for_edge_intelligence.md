@@ -13,8 +13,12 @@ tags:
   - "知识解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vulcan: 为边缘智能裁剪紧凑的类特定视觉 Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/](https://papernotes.org/ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0xE0kNdGIz](https://openreview.net/forum?id=0xE0kNdGIz)  
 **代码**: 有（论文标注 Code available，链接见 OpenReview）  

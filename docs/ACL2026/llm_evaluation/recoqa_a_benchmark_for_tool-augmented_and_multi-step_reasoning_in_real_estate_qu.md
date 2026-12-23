@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCoQA: A Benchmark for Tool-Augmented and Multi-Step Reasoning in Real Estate Question and Answering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/](https://papernotes.org/ACL2026/llm_evaluation/recoqa_a_benchmark_for_tool-augmented_and_multi-step_reasoning_in_real_estate_qu/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17944](https://arxiv.org/abs/2604.17944)  
 **代码**: [https://github.com/Husky-989/ReCoQA](https://github.com/Husky-989/ReCoQA)  

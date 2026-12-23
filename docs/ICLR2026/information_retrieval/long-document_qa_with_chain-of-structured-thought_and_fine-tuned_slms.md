@@ -14,8 +14,12 @@ tags:
   - "结构化输出"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Document QA with Chain-of-Structured-Thought and Fine-Tuned SLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/](https://papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=faECRsdRav](https://openreview.net/forum?id=faECRsdRav)  
 **代码**: [https://github.com/HKUSTDial/LiteCoST](https://github.com/HKUSTDial/LiteCoST)  

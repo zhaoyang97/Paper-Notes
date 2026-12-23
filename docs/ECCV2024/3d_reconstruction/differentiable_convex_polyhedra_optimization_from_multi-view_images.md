@@ -13,8 +13,12 @@ tags:
   - "多视角重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentiable Convex Polyhedra Optimization from Multi-view Images
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/](https://papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15686](https://arxiv.org/abs/2407.15686)  
 **代码**: 无  

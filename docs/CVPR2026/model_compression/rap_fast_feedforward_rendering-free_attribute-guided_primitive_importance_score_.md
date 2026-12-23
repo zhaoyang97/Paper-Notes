@@ -13,8 +13,12 @@ tags:
   - "剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAP: Fast Feedforward Rendering-Free Attribute-Guided Primitive Importance Score Prediction for Efficient 3D Gaussian Splatting Processing
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/](https://papernotes.org/CVPR2026/model_compression/rap_fast_feedforward_rendering-free_attribute-guided_primitive_importance_score_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19753](https://arxiv.org/abs/2602.19753)  
 **作者**: Kaifa Yang, Qi Yang, Yiling Xu, Zhu Li (上海交大, UMKC)  

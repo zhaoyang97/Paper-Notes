@@ -13,8 +13,12 @@ tags:
   - "标注成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Weakly-Supervised Oriented Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/](https://papernotes.org/CVPR2026/object_detection/partial_weakly-supervised_oriented_object_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Partial_Weakly-Supervised_Oriented_Object_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/VisionXLab/PWOOD  

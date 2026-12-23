@@ -13,8 +13,12 @@ tags:
   - "privacy-preserving inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InvisibleInk: High-Utility and Low-Cost Text Generation with Differential Privacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/](https://papernotes.org/NeurIPS2025/llm_safety/invisibleink_high-utility_and_low-cost_text_generation_with_differential_privacy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02974](https://arxiv.org/abs/2507.02974)  
 **代码**: [cerai-iitm/invisibleink](https://github.com/cerai-iitm/invisibleink)  

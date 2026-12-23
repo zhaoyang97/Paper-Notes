@@ -13,8 +13,12 @@ tags:
   - "视频超分辨率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeedVR2: One-Step Video Restoration via Diffusion Adversarial Post-Training
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/](https://papernotes.org/ICLR2026/image_restoration/seedvr2_one-step_video_restoration_via_diffusion_adversarial_post-training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x1FRyko9eC](https://openreview.net/forum?id=x1FRyko9eC)  
 **论文**: [Project Page](https://iceclear.github.io/projects/seedvr2/)  

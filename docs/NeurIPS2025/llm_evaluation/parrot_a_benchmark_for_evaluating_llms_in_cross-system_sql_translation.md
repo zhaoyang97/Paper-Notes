@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PARROT: A Benchmark for Evaluating LLMs in Cross-System SQL Translation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/](https://papernotes.org/NeurIPS2025/llm_evaluation/parrot_a_benchmark_for_evaluating_llms_in_cross-system_sql_translation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23338](https://arxiv.org/abs/2509.23338)  
 **代码**: [https://github.com/weAIDB/PARROT](https://github.com/weAIDB/PARROT)  

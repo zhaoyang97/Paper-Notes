@@ -12,8 +12,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAgent: All-in-One Framework for Video Understanding and Editing
 
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/](https://papernotes.org/EMNLP2026/video_understanding/videoagent_all_in_one_framework_for_video_understanding_and_editing/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.949/)  
 **代码**: [https://github.com/HKUDS/VideoAgent](https://github.com/HKUDS/VideoAgent)  

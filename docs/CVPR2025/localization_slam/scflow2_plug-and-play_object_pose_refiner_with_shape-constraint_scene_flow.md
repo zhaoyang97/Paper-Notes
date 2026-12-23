@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCFlow2: Plug-and-Play Object Pose Refiner with Shape-Constraint Scene Flow
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/](https://papernotes.org/CVPR2025/localization_slam/scflow2_plug-and-play_object_pose_refiner_with_shape-constraint_scene_flow/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.09160](https://arxiv.org/abs/2504.09160)  
 **代码**: [https://scflow2.github.io](https://scflow2.github.io)  

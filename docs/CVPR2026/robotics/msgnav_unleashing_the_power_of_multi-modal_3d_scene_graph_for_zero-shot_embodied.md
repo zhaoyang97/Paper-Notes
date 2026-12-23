@@ -14,8 +14,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSGNav: Unleashing the Power of Multi-modal 3D Scene Graph for Zero-Shot Embodied Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/](https://papernotes.org/CVPR2026/robotics/msgnav_unleashing_the_power_of_multi-modal_3d_scene_graph_for_zero-shot_embodied/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.10376](https://arxiv.org/abs/2511.10376)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoChat-M1: Collaborative Policy Planning for Video Understanding via Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/](https://papernotes.org/CVPR2026/video_understanding/videochatm1_collaborative_policy_planning_for_vide/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19524](https://arxiv.org/abs/2511.19524)  
 **代码**: 无  

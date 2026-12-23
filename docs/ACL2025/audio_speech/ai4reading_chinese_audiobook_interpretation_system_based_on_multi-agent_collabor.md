@@ -13,8 +13,12 @@ tags:
   - "MetaGPT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI4Reading: Chinese Audiobook Interpretation System Based on Multi-Agent Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/](https://papernotes.org/ACL2025/audio_speech/ai4reading_chinese_audiobook_interpretation_system_based_on_multi-agent_collabor/)  
 **会议**: ACL 2025  
 **arXiv**: [2512.23300](https://arxiv.org/abs/2512.23300)  
 **代码**: [https://github.com/9624219/AI4reading](https://github.com/9624219/AI4reading)  

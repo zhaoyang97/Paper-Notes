@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Parameters Matter: Masking Diffusion Models for Enhancing Generation Ability
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/](https://papernotes.org/CVPR2025/image_generation/not_all_parameters_matter_masking_diffusion_models_for_enhancing_generation_abil/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.03097](https://arxiv.org/abs/2505.03097)  
 **代码**: [https://gudaochangsheng.github.io/MaskUnet-Page/](https://gudaochangsheng.github.io/MaskUnet-Page/)  

@@ -13,8 +13,12 @@ tags:
   - "多维度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M-MAD: Multidimensional Multi-Agent Debate for Advanced Machine Translation Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/](https://papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/)  
 **会议**: ACL2025  
 **arXiv**: [2412.20127](https://arxiv.org/abs/2412.20127)  
 **代码**: [SU-JIAYUAN/M-MAD](https://github.com/SU-JIAYUAN/M-MAD)  

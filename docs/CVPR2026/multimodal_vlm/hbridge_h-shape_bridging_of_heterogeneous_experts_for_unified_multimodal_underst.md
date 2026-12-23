@@ -13,8 +13,12 @@ tags:
   - "扩散先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HBridge: H-Shape Bridging of Heterogeneous Experts for Unified Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/](https://papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HBridge_H-Shape_Bridging_of_Heterogeneous_Experts_for_Unified_Multimodal_Understanding_CVPR_2026_paper.html)  
 **代码**: 待确认  

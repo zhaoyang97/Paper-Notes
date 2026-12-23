@@ -13,8 +13,12 @@ tags:
   - "可验证强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/](https://papernotes.org/ICLR2027/llm_agent/openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14157](https://arxiv.org/abs/2610.14157)  
 **OpenReview**: [https://openreview.net/forum?id=y9sRfrKe7T](https://openreview.net/forum?id=y9sRfrKe7T)  

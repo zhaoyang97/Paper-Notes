@@ -14,8 +14,12 @@ tags:
   - "知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComPhy: Composing Physical Models with end-to-end Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/](https://papernotes.org/ICLR2026/physics/comphy_composing_physical_models_with_end-to-end_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ER7zDJXtRI](https://openreview.net/forum?id=ER7zDJXtRI)  
 **代码**: [https://github.com/AlexThirty/ComPhy](https://github.com/AlexThirty/ComPhy)  

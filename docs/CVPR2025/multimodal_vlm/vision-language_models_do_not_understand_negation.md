@@ -13,8 +13,12 @@ tags:
   - "数据驱动改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Language Models Do Not Understand Negation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/](https://papernotes.org/CVPR2025/multimodal_vlm/vision-language_models_do_not_understand_negation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09425](https://arxiv.org/abs/2501.09425)  
 **代码**: [https://NegBench.github.io](https://NegBench.github.io)  

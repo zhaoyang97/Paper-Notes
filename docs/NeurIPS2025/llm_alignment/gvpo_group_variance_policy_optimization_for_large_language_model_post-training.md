@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GVPO: Group Variance Policy Optimization for Large Language Model Post-Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/](https://papernotes.org/NeurIPS2025/llm_alignment/gvpo_group_variance_policy_optimization_for_large_language_model_post-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.19599](https://arxiv.org/abs/2504.19599)  
 **代码**: [https://github.com/jszkc/GVPO](https://github.com/jszkc/GVPO)  

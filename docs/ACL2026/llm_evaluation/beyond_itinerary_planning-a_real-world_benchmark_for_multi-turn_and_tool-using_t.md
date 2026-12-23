@@ -13,8 +13,12 @@ tags:
   - "不可解任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Itinerary Planning: A Real-World Benchmark for Multi-Turn and Tool-Using Travel Tasks
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/](https://papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.22673](https://arxiv.org/abs/2512.22673)  
 **代码**: [GitHub](https://github.com/small-xiangcheng/TravelBench)  

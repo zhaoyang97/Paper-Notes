@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVSR-Diff: Scale-Agnostic Diffusion Priors for Temporally Consistent Arbitrary-Scale Video Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/](https://papernotes.org/ECCV2026/image_generation/avsr-diff_scale-agnostic_diffusion_priors_for_temporally_consistent_arbitrary-sc/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00987](https://arxiv.org/abs/2607.00987)  
 **代码**: 无（项目页: [https://kaist-viclab.github.io/AVSR-Diff/](https://kaist-viclab.github.io/AVSR-Diff/)）  

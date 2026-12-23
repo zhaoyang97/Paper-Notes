@@ -13,8 +13,12 @@ tags:
   - "PolyNeXt"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation-Free Backbones for Image Recognition: Polynomial Alternatives within MetaFormer-Style Vision Models
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/](https://papernotes.org/ICML2026/segmentation/activation-free_backbones_for_image_recognition_polynomial_alternatives_within_m/)  
 **会议**: ICML2026  
 **arXiv**: [2605.20839](https://arxiv.org/abs/2605.20839)  
 **代码**: https://github.com/jjwang8/PolyNeXt  

@@ -13,8 +13,12 @@ tags:
   - "improvable tasks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InnoGym: Benchmarking the Innovation Potential of AI Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/](https://papernotes.org/ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.01822](https://arxiv.org/abs/2512.01822)  
 **代码**: [https://github.com/zjunlp/igym](https://github.com/zjunlp/igym)  

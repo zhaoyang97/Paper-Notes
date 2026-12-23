@@ -13,8 +13,12 @@ tags:
   - "differential privacy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient Transformer: Learning to Generate Updates for LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/](https://papernotes.org/ICML2026/llm_safety/gradient_transformer_learning_to_generate_updates_for_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27591](https://arxiv.org/abs/2605.27591)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "跨模型迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP-FTI: Fine-Grained Face Template Inversion via CLIP-Driven Attribute Conditioning
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/](https://papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.15433](https://arxiv.org/abs/2512.15433)  
 **代码**: 无  

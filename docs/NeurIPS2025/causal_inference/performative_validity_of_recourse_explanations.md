@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Performative Validity of Recourse Explanations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/](https://papernotes.org/NeurIPS2025/causal_inference/performative_validity_of_recourse_explanations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15366](https://arxiv.org/abs/2506.15366)  
 **代码**: 无  

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Generated Images by Fitting Natural Image Distributions
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/](https://papernotes.org/NeurIPS2025/image_generation/detecting_generated_images_by_fitting_natural_image_distributions/)  
 
 ## 基本信息
 - **arXiv**: 2511.01293

@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSER: A Foundation Model for Unified Soft Effects Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/](https://papernotes.org/CVPR2026/image_restoration/uniser_a_foundation_model_for_unified_soft_effects_removal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniSER_A_Foundation_Model_for_Unified_Soft_Effects_Removal_CVPR_2026_paper.html)  
 **代码**: https://github.com/Evergreen0929/UniSER-Datasets （仅数据集）  

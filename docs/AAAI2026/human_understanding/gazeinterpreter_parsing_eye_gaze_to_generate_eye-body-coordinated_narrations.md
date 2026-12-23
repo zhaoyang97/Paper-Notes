@@ -13,8 +13,12 @@ tags:
   - "运动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GazeInterpreter: Parsing Eye Gaze to Generate Eye-Body-Coordinated Narrations
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/](https://papernotes.org/AAAI2026/human_understanding/gazeinterpreter_parsing_eye_gaze_to_generate_eye-body-coordinated_narrations/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16245](https://arxiv.org/abs/2511.16245)  
 **代码**: [https://github.com/EvergreenChang/GazeInterpreter](https://github.com/EvergreenChang/GazeInterpreter)  

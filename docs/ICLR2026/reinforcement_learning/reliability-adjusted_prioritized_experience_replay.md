@@ -13,8 +13,12 @@ tags:
   - "离策略 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliability-Adjusted Prioritized Experience Replay
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/](https://papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hmQk2Iwdh0](https://openreview.net/forum?id=hmQk2Iwdh0)  
 **代码**: 论文称将开源（补充材料含源码）  

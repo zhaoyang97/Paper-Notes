@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal 3D Genome Pre-training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/](https://papernotes.org/NeurIPS2025/computational_biology/multimodal_3d_genome_pre-training/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.09060](https://arxiv.org/abs/2504.09060)  
 **代码**: [github.com/myang998/MIX-HIC](https://github.com/myang998/MIX-HIC)  

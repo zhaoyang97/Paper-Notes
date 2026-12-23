@@ -13,8 +13,12 @@ tags:
   - "语言模型监管"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Last Vote: A Multi-Stakeholder Framework for Language Model Governance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/](https://papernotes.org/NeurIPS2025/llm_nlp/the_last_vote_a_multi-stakeholder_framework_for_language_model_governance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.13432](https://arxiv.org/abs/2511.13432)  
 **代码**: 暂无  

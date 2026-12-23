@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointThinker: Point-Incentivized Parallel Thinking for Multimodal Large Language Model
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/](https://papernotes.org/CVPR2026/vlm_reasoning/pointthinker_point-incentivized_parallel_thinking_for_multimodal_large_language_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_PointThinker_Point-Incentivized_Parallel_Thinking_for_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **代码**: 待确认（缓存未给出仓库地址，⚠️ 以原文为准）  

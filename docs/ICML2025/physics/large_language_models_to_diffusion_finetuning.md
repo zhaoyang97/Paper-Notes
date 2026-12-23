@@ -13,8 +13,12 @@ tags:
   - "Classifier-free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2D: Large Language Models to Diffusion Finetuning
 
+**网页版**: [https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/](https://papernotes.org/ICML2025/physics/large_language_models_to_diffusion_finetuning/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15781](https://arxiv.org/abs/2501.15781)  
 **代码**: [github.com/SakanaAI/L2D](https://github.com/SakanaAI/L2D)  

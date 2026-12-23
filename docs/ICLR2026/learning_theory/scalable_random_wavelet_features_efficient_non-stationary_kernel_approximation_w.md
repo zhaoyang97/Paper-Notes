@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees
+
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/](https://papernotes.org/ICLR2026/learning_theory/scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/)  
 
 ## 元信息
 - **会议**: ICLR 2026

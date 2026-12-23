@@ -14,8 +14,12 @@ tags:
   - "大模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/](https://papernotes.org/ICLR2026/llm_efficiency/cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lpUIkCAy9p](https://openreview.net/forum?id=lpUIkCAy9p)  
 **代码**: [https://github.com/MANGA-UOFA/Cactus](https://github.com/MANGA-UOFA/Cactus)  

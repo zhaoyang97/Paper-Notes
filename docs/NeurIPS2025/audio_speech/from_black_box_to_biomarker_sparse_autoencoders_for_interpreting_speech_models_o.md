@@ -15,8 +15,12 @@ tags:
   - "壳核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Black Box to Biomarker: Sparse Autoencoders for Interpreting Speech Models of Parkinson's Disease
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/](https://papernotes.org/NeurIPS2025/audio_speech/from_black_box_to_biomarker_sparse_autoencoders_for_interpreting_speech_models_o/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.16836](https://arxiv.org/abs/2507.16836)  
 **代码**: 未提供  

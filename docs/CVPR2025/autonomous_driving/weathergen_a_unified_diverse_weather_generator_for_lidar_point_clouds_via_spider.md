@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeatherGen: A Unified Diverse Weather Generator for LiDAR Point Clouds via Spider Mamba Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/](https://papernotes.org/CVPR2025/autonomous_driving/weathergen_a_unified_diverse_weather_generator_for_lidar_point_clouds_via_spider/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.13561](https://arxiv.org/abs/2504.13561)  
 **代码**: [https://github.com/wuyang98/weathergen](https://github.com/wuyang98/weathergen)  

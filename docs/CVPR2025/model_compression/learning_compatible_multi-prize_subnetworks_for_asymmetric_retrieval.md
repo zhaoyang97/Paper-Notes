@@ -13,8 +13,12 @@ tags:
   - "训练后剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrunNet: Learning Compatible Multi-Prize Subnetworks for Asymmetric Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/](https://papernotes.org/CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.11879](https://arxiv.org/abs/2504.11879)  
 **代码**: [https://github.com/Bunny-Black/PrunNet](https://github.com/Bunny-Black/PrunNet)  

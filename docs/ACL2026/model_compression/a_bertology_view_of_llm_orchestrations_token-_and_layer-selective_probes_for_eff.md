@@ -13,8 +13,12 @@ tags:
   - "BERTology"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A BERTology View of LLM Orchestrations: Token- and Layer-Selective Probes for Efficient Single-Pass Classification
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/](https://papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.13288](https://arxiv.org/abs/2601.13288)  
 **代码**: 无公开仓库  

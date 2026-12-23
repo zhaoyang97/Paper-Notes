@@ -7,8 +7,12 @@ tags:
   - "计算生物"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protein Structure Tokenization: Benchmarking and New Recipe
 
+> **网页版**: [https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/](https://papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/)  
 > **会议**: ICML 2025
 > **arXiv**: [2503.00089](https://arxiv.org/abs/2503.00089)
 > **代码**: [GitHub](https://github.com/KatarinaYuan/StructTokenBench)

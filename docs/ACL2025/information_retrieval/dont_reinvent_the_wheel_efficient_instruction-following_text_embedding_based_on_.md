@@ -13,8 +13,12 @@ tags:
   - "效率优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Reinvent the Wheel: Efficient Instruction-Following Text Embedding based on Guided Space Transformation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/](https://papernotes.org/ACL2025/information_retrieval/dont_reinvent_the_wheel_efficient_instruction-following_text_embedding_based_on_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24754](https://arxiv.org/abs/2505.24754)  
 **代码**: [有](https://github.com/YingchaojieFeng/GSTransform)  

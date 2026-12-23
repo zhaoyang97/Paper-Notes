@@ -14,8 +14,12 @@ tags:
   - "device-specific calibration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAW-Domain Degradation Models for Realistic Smartphone Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/](https://papernotes.org/CVPR2026/image_restoration/rawdomain_degradation_models_smartphone_sr/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12493](https://arxiv.org/abs/2603.12493)  
 **代码**: 无  

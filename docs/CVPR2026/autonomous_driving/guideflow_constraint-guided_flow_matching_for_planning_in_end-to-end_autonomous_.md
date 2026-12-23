@@ -13,8 +13,12 @@ tags:
   - "模式崩塌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideFlow: Constraint-Guided Flow Matching for Planning in End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/](https://papernotes.org/CVPR2026/autonomous_driving/guideflow_constraint-guided_flow_matching_for_planning_in_end-to-end_autonomous_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_GuideFlow_Constraint-Guided_Flow_Matching_for_Planning_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/adept-thu/GuideFlow （待开源）  

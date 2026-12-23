@@ -13,8 +13,12 @@ tags:
   - "detector-agnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot HOI Detection with MLLM-based Detector-agnostic Interaction Recognition
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/](https://papernotes.org/ICLR2026/multimodal_vlm/zero-shot_hoi_detection_with_mllm-based_detector-agnostic_interaction_recognitio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.15124](https://arxiv.org/abs/2602.15124)  
 **代码**: [https://github.com/SY-Xuan/DA-HOI](https://github.com/SY-Xuan/DA-HOI)  

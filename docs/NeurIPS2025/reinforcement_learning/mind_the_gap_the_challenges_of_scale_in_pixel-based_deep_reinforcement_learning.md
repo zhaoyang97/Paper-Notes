@@ -13,8 +13,12 @@ tags:
   - "Atari"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the GAP! The Challenges of Scale in Pixel-based Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/mind_the_gap_the_challenges_of_scale_in_pixel-based_deep_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17749](https://arxiv.org/abs/2505.17749)  
 **代码**: [Dopamine](https://github.com/google/dopamine)  

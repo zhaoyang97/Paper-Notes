@@ -13,8 +13,12 @@ tags:
   - "领域对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCTSr-Zero: Self-Reflective Psychological Counseling Dialogues Generation via Principles and Adaptive Exploration
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/](https://papernotes.org/AAAI2026/medical_imaging/mctsr-zero_self-reflective_psychological_counseling_dialogues_generation_via_pri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.23229](https://arxiv.org/abs/2505.23229)  
 **代码**: [github](https://github.com/JianChengXingYun/Mctsr-Zero)  

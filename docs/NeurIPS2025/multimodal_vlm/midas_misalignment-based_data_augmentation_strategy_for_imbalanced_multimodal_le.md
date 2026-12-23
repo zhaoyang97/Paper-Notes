@@ -13,8 +13,12 @@ tags:
   - "hard-sample weighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIDAS: Misalignment-based Data Augmentation Strategy for Imbalanced Multimodal Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/](https://papernotes.org/NeurIPS2025/multimodal_vlm/midas_misalignment-based_data_augmentation_strategy_for_imbalanced_multimodal_le/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25831](https://arxiv.org/abs/2509.25831)  
 **代码**: 待确认  

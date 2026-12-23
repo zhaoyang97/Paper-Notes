@@ -13,8 +13,12 @@ tags:
   - "无梯度微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Learn Weight Generation via Local Consistency Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/](https://papernotes.org/CVPR2026/optimization/learning_to_learn_weight_generation_via_local_consistency_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Learning_to_Learn_Weight_Generation_via_Local_Consistency_Diffusion_CVPR_2026_paper.html)  
 **代码**: 待确认  

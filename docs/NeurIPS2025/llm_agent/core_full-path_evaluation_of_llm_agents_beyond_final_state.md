@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Full-Path Evaluation of LLM Agents Beyond Final State
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/](https://papernotes.org/NeurIPS2025/llm_agent/core_full-path_evaluation_of_llm_agents_beyond_final_state/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20998](https://arxiv.org/abs/2509.20998)  
 **代码**: [https://github.com/Synkrasis-Labs/CORE](https://github.com/Synkrasis-Labs/CORE)  

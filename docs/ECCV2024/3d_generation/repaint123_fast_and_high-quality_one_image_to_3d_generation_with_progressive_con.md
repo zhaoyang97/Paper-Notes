@@ -13,8 +13,12 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repaint123: Fast and High-Quality One Image to 3D Generation with Progressive Controllable Repainting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.13271](https://arxiv.org/abs/2312.13271)  
 **代码**: [https://pku-yuangroup.github.io/repaint123/](https://pku-yuangroup.github.io/repaint123/)  

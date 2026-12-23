@@ -13,8 +13,12 @@ tags:
   - "generative model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Prompt Generation for Domain Generalization
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/](https://papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19286](https://arxiv.org/abs/2404.19286)  
 **代码**: [https://github.com/renytek13/Soft-Prompt-Generation-with-CGAN](https://github.com/renytek13/Soft-Prompt-Generation-with-CGAN)  

@@ -13,8 +13,12 @@ tags:
   - "异质噪声调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Collapse of Generative Paths: A Criterion and Correction for Diffusion Steering
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/](https://papernotes.org/ICML2026/computational_biology/on_the_collapse_of_generative_paths_a_criterion_and_correction_for_diffusion_ste/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.10339](https://arxiv.org/abs/2512.10339)  
 **代码**: https://ziseoklee.github.io/projects/ACE/ （有，项目页）  

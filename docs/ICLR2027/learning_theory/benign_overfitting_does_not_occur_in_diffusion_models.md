@@ -13,8 +13,12 @@ tags:
   - "隐式正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benign Overfitting Does Not Occur in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/](https://papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.02671](https://arxiv.org/abs/2607.02671)  
 **OpenReview**: [https://openreview.net/forum?id=CogAa0mqHD](https://openreview.net/forum?id=CogAa0mqHD)  

@@ -13,8 +13,12 @@ tags:
   - "编辑泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditMGT: Unleashing Potentials of Masked Generative Transformers in Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/](https://papernotes.org/CVPR2026/image_generation/editmgt_unleashing_potentials_of_masked_generative_transformers_in_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chow_EditMGT_Unleashing_Potentials_of_Masked_Generative_Transformers_in_Image_Editing_CVPR_2026_paper.html)  
 **代码**: https://weichow23.github.io/EditMGT （项目页 / 代码 / 数据集）  

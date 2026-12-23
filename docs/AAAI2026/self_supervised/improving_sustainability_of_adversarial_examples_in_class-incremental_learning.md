@@ -13,8 +13,12 @@ tags:
   - "CLIP语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Sustainability of Adversarial Examples in Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/](https://papernotes.org/AAAI2026/self_supervised/improving_sustainability_of_adversarial_examples_in_class-incremental_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09088](https://arxiv.org/abs/2511.09088)  
 **代码**: 无  

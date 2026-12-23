@@ -13,8 +13,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust-U1: Can MLLMs Self-Recover Corrupted Visual Content for Robust Understanding?
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/](https://papernotes.org/ICML2026/multimodal_vlm/robust-u1_can_mllms_self-recover_corrupted_visual_content_for_robust_understandi/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08063](https://arxiv.org/abs/2606.08063)  
 **代码**: https://github.com/jqtangust/Robust-U1  

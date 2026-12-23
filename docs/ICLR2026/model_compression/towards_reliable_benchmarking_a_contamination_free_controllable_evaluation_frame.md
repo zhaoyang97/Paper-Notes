@@ -13,8 +13,12 @@ tags:
   - "DAG图遍历"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Reliable Benchmarking: A Contamination Free, Controllable Evaluation Framework for Multi-step LLM Function Calling
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/](https://papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26553](https://arxiv.org/abs/2509.26553)  
 **领域**: 视频理解  

@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSSD: Vision Mamba with Non-Causal State Space Duality
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/](https://papernotes.org/ICCV2025/segmentation/vssd_vision_mamba_with_non-causal_state_space_duality/)  
 **会议**: ICCV 2025  
 **arXiv**: [2407.18559](https://arxiv.org/abs/2407.18559)  
 **代码**: [GitHub](https://github.com/YuHengsss/VSSD)  

@@ -13,8 +13,12 @@ tags:
   - "半成对训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured Diffusion Bridges: Inductive Bias for Denoising Diffusion Bridges
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/](https://papernotes.org/ICML2026/image_restoration/structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02973](https://arxiv.org/abs/2605.02973)  
 **代码**: 无  

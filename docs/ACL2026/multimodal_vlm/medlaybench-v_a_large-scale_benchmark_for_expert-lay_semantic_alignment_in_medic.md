@@ -13,8 +13,12 @@ tags:
   - "多模态基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/](https://papernotes.org/ACL2026/multimodal_vlm/medlaybench-v_a_large-scale_benchmark_for_expert-lay_semantic_alignment_in_medic/)  
 **会议**: ACL 2026 Oral Findings  
 **arXiv**: [2604.05738](https://arxiv.org/abs/2604.05738)  
 **代码**: [GitHub](https://github.com/) (Project Page 提供)  

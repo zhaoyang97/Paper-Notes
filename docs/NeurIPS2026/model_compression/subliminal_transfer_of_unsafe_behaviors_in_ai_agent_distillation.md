@@ -13,8 +13,12 @@ tags:
   - "轨迹动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/](https://papernotes.org/NeurIPS2026/model_compression/subliminal_transfer_of_unsafe_behaviors_in_ai_agent_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.15559](https://arxiv.org/abs/2604.15559)  
 **OpenReview**: [https://openreview.net/forum?id=Jk4Gr2aX9Y](https://openreview.net/forum?id=Jk4Gr2aX9Y)  

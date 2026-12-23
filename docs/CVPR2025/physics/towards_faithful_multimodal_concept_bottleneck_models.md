@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Faithful Multimodal Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/](https://papernotes.org/CVPR2025/physics/towards_faithful_multimodal_concept_bottleneck_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13163](https://arxiv.org/abs/2603.13163)  
 **代码**: 待确认  

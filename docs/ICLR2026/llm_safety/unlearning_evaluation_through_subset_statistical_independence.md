@@ -7,7 +7,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning Evaluation through Subset Statistical Independence
+
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/](https://papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/)  
 
 ## 论文信息
 - **会议**: ICLR 2026

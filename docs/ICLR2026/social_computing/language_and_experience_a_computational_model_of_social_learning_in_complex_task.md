@@ -13,8 +13,12 @@ tags:
   - "文化传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language and Experience: A Computational Model of Social Learning in Complex Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/](https://papernotes.org/ICLR2026/social_computing/language_and_experience_a_computational_model_of_social_learning_in_complex_task/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxDu3RFuDV](https://openreview.net/forum?id=UxDu3RFuDV)  
 **代码**: https://github.com/ccolas/language_and_experience  

@@ -13,8 +13,12 @@ tags:
   - "结构化标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Structured, Tagged, and Localized Visual Question Answering Dataset with Full Sentence Answers and Scene Graphs for Chest X-ray Images
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/](https://papernotes.org/ICLR2026/medical_imaging/a_structured_tagged_and_localized_visual_question_answering_dataset_with_full_se/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LrmyW9JLYq](https://openreview.net/forum?id=LrmyW9JLYq)  
 **代码**: https://github.com/philip-mueller/mimic-ext-cxr-qba/  

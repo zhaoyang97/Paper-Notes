@@ -13,8 +13,12 @@ tags:
   - "极速采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiLaDiff: Distilled Latent-Augmented Diffusion for Language Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/](https://papernotes.org/NeurIPS2026/model_compression/diladiff_distilled_latent_augmented_diffusion_for_language_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23605](https://arxiv.org/abs/2605.23605)  
 **代码**: [https://jmlemercier.github.io/diladiff/](https://jmlemercier.github.io/diladiff/)  

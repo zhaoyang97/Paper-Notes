@@ -13,8 +13,12 @@ tags:
   - "熵模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallax to Align Them All: An OmniParallax Attention Mechanism for Distributed Multi-View Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/](https://papernotes.org/CVPR2026/model_compression/parallax_to_align_them_all_an_omniparallax_attention_mechanism_for_distributed_m/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03615](https://arxiv.org/abs/2603.03615)  
 **代码**: 无  

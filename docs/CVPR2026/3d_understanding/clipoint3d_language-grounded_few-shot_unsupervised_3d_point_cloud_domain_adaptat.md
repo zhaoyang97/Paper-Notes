@@ -15,8 +15,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIPoint3D: Language-Grounded Few-Shot Unsupervised 3D Point Cloud Domain Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/](https://papernotes.org/CVPR2026/3d_understanding/clipoint3d_language-grounded_few-shot_unsupervised_3d_point_cloud_domain_adaptat/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20409](https://arxiv.org/abs/2602.20409)  
 **代码**: [SarthakM320/CLIPoint3D](https://github.com/SarthakM320/CLIPoint3D)  

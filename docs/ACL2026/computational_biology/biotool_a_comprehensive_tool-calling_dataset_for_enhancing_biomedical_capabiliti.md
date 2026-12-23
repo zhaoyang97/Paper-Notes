@@ -12,8 +12,12 @@ tags:
   - "小模型超越商业大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioTool: A Comprehensive Tool-Calling Dataset for Enhancing Biomedical Capabilities of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/](https://papernotes.org/ACL2026/computational_biology/biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.05758](https://arxiv.org/abs/2605.05758)  
 **代码**: https://github.com/gxx27/BioTool  

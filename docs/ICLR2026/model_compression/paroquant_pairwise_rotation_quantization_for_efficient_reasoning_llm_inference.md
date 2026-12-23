@@ -13,8 +13,12 @@ tags:
   - "算法-系统协同设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParoQuant: Pairwise Rotation Quantization for Efficient Reasoning LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/](https://papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.10645](https://arxiv.org/abs/2511.10645)  
 **代码**: [项目页](https://paroquant.z-lab.ai)  

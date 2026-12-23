@@ -13,8 +13,12 @@ tags:
   - "图像重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIR: Learning Semantic-aware Implicit Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/](https://papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.09285](https://arxiv.org/abs/2310.09285)  
 **代码**: 无  

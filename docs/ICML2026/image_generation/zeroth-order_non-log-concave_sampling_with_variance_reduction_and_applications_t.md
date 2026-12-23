@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zeroth-Order Non-Log-Concave Sampling with Variance Reduction and Applications to Inverse Problems
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/](https://papernotes.org/ICML2026/image_generation/zeroth-order_non-log-concave_sampling_with_variance_reduction_and_applications_t/)  
 **会议**: ICML2026  
 **arXiv**: [2605.30573](https://arxiv.org/abs/2605.30573)  
 **代码**: 无  

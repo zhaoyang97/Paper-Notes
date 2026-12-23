@@ -13,8 +13,12 @@ tags:
   - "零推理开销"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEAL: Scaling to Emphasize Attention for Long-Context Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/](https://papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.15225](https://arxiv.org/abs/2501.15225)  
 **代码**: 无  

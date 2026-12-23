@@ -14,8 +14,12 @@ tags:
   - "Bradley-Terry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IOPO: Empowering LLMs with Complex Instruction Following via Input-Output Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/](https://papernotes.org/ACL2025/llm_alignment/iopo_input_output_preference/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.06208](https://arxiv.org/abs/2411.06208)  
 **代码**: [GitHub](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/IOPO)  

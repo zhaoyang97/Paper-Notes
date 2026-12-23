@@ -13,8 +13,12 @@ tags:
   - "特征稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Modal Image Fusion via Intervention-Stable Feature Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-modal_image_fusion_via_intervention-stable_feature_learning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23272](https://arxiv.org/abs/2603.23272)  
 **代码**: 即将公开  

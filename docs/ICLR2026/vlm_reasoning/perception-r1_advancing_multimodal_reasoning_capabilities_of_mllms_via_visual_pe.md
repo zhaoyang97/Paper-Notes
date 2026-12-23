@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perception-R1: Advancing Multimodal Reasoning Capabilities of MLLMs via Visual Perception Reward
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/](https://papernotes.org/ICLR2026/vlm_reasoning/perception-r1_advancing_multimodal_reasoning_capabilities_of_mllms_via_visual_pe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KttCXdjj4w](https://openreview.net/forum?id=KttCXdjj4w)  
 **代码**: https://github.com/tongxiao2002/Perception-R1  

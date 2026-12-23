@@ -12,8 +12,12 @@ tags:
   - "Schatten准范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Persistence of Neural Collapse Despite Low-Rank Bias
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/](https://papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.23169](https://arxiv.org/abs/2410.23169)  
 **代码**: 无  

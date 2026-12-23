@@ -13,8 +13,12 @@ tags:
   - "自适应选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive High-Frequency Transformer for Diverse Wildlife Re-Identification
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.06977](https://arxiv.org/abs/2410.06977)  
 **代码**: [https://github.com/JigglypuffStitch/AdaFreq.git](https://github.com/JigglypuffStitch/AdaFreq.git)  

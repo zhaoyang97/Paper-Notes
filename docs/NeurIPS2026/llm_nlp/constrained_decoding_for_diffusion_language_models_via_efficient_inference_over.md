@@ -13,8 +13,12 @@ tags:
   - "对数深度树采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/](https://papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.07026](https://arxiv.org/abs/2607.07026)  
 **领域**: LLM 其他  

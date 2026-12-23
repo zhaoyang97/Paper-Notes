@@ -13,8 +13,12 @@ tags:
   - "关联噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Privacy-Utility Trade-off in Decentralized Federated Learning via f-Differential Privacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/](https://papernotes.org/NeurIPS2025/llm_safety/mitigating_privacy-utility_trade-off_in_decentralized_federated_learning_via_f-d/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.19934](https://arxiv.org/abs/2510.19934)  
 **代码**: [https://github.com/lx10077/PN-f-DP](https://github.com/lx10077/PN-f-DP)  

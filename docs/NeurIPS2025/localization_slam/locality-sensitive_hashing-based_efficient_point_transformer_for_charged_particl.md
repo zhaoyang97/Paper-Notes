@@ -12,8 +12,12 @@ tags:
   - "端到端学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locality-Sensitive Hashing-Based Efficient Point Transformer for Charged Particle Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/](https://papernotes.org/NeurIPS2025/localization_slam/locality-sensitive_hashing-based_efficient_point_transformer_for_charged_particl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07594](https://arxiv.org/abs/2510.07594)  
 **代码**: 有  

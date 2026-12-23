@@ -13,8 +13,12 @@ tags:
   - "稀疏正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Photometric Ambiguity for Accurate Gaussian-Splatting Surface Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/](https://papernotes.org/ICML2026/3d_reconstruction/revisiting_photometric_ambiguity_for_accurate_gaussian-splatting_surface_reconst/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12494](https://arxiv.org/abs/2605.12494)  
 **代码**: 项目主页 https://fictionarry.github.io/AmbiSuR-Proj/  

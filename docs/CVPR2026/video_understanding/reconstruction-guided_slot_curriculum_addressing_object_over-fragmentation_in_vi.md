@@ -13,8 +13,12 @@ tags:
   - "视频分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction-Guided Slot Curriculum: Addressing Object Over-Fragmentation in Video Object-Centric Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/](https://papernotes.org/CVPR2026/video_understanding/reconstruction-guided_slot_curriculum_addressing_object_over-fragmentation_in_vi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22758](https://arxiv.org/abs/2603.22758)  
 **代码**: [GitHub](https://github.com/wjun0830/SlotCurri)  

@@ -13,8 +13,12 @@ tags:
   - "去毒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Repeat Curse in Large Language Models from a Feature Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/](https://papernotes.org/ACL2025/llm_nlp/understanding_the_repeat_curse_in_large_language_models_from_a_feature_perspecti/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.14218](https://arxiv.org/abs/2504.14218)  
 **代码**: [https://github.com/kaustpradalab/repeat-curse-llm](https://github.com/kaustpradalab/repeat-curse-llm)  

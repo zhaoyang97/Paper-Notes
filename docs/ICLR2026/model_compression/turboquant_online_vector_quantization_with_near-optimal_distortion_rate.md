@@ -13,8 +13,12 @@ tags:
   - "失真-码率界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TurboQuant: Online Vector Quantization with Near-Optimal Distortion Rate
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/](https://papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tO3ASKZlok](https://openreview.net/forum?id=tO3ASKZlok)  
 **代码**: 无  

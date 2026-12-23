@@ -13,8 +13,12 @@ tags:
   - "低光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deblur e-NeRF: NeRF from Motion-Blurred Events under High-speed or Low-light Conditions
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/](https://papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.17988](https://arxiv.org/abs/2409.17988)  
 **代码**: [https://github.com/wengflow/deblur-e-nerf](https://github.com/wengflow/deblur-e-nerf)  

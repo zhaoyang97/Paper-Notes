@@ -13,8 +13,12 @@ tags:
   - "反思数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recovering Policy-Induced Errors: Benchmarking and Trajectory Synthesis for Robust GUI Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/](https://papernotes.org/ICML2026/llm_agent/recovering_policy-induced_errors_benchmarking_and_trajectory_synthesis_for_robus/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.29447](https://arxiv.org/abs/2605.29447)  
 **代码**: https://github.com/AlibabaResearch/RoTS (有)  

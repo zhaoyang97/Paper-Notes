@@ -13,8 +13,12 @@ tags:
   - "几何校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Gaussian Splatting with Localized Points Management
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/](https://papernotes.org/CVPR2025/3d_reconstruction/improving_gaussian_splatting_with_localized_points_management/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.04251](https://arxiv.org/abs/2406.04251)  
 **代码**: [https://happy-hsy.github.io/projects/LPM/](https://happy-hsy.github.io/projects/LPM/)  

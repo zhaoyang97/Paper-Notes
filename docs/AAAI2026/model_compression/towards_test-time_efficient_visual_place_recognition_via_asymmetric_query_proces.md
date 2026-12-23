@@ -13,8 +13,12 @@ tags:
   - "轻量级部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Test-time Efficient Visual Place Recognition via Asymmetric Query Processing
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/](https://papernotes.org/AAAI2026/model_compression/towards_test-time_efficient_visual_place_recognition_via_asymmetric_query_proces/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13055](https://arxiv.org/abs/2512.13055)  
 **代码**: [github.com/jaeyoon1603/AsymVPR](https://github.com/jaeyoon1603/AsymVPR)  

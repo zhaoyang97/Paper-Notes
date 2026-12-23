@@ -13,8 +13,12 @@ tags:
   - "遮挡补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoRF: Exploring Orthogonality in Object-Centric Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/](https://papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GjQ5JXpRQF](https://openreview.net/forum?id=GjQ5JXpRQF)  
 **代码**: 待确认  

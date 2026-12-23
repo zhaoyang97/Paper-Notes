@@ -13,8 +13,12 @@ tags:
   - "评估框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unanswerability Evaluation for Retrieval Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12300](https://arxiv.org/abs/2412.12300)  
 **代码**: [https://github.com/SalesforceAIResearch/Unanswerability_RAGE](https://github.com/SalesforceAIResearch/Unanswerability_RAGE)  

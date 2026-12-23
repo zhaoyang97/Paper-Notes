@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Driving World Model as Synthetic Data Generator for Perception Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/](https://papernotes.org/ICLR2026/autonomous_driving/rethinking_driving_world_model_as_synthetic_data_generator_for_perception_tasks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z3cFADf6zZ](https://openreview.net/forum?id=z3cFADf6zZ)  
 **代码**: https://wm-research.github.io/Dream4Drive/ (项目页)  

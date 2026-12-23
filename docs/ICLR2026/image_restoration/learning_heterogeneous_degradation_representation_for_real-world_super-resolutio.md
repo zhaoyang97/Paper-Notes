@@ -13,8 +13,12 @@ tags:
   - "空间异质退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Heterogeneous Degradation Representation for Real-World Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/](https://papernotes.org/ICLR2026/image_restoration/learning_heterogeneous_degradation_representation_for_real-world_super-resolutio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IOmPy7P1y4](https://openreview.net/forum?id=IOmPy7P1y4)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "噪声模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenoiSplit: A Method for Joint Microscopy Image Splitting and Unsupervised Denoising
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11854](https://arxiv.org/abs/2403.11854)  
 **代码**: [有 (GitHub)](https://github.com/juglab/denoiSplit)  

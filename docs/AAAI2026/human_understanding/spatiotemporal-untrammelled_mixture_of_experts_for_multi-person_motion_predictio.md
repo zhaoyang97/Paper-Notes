@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal-Untrammelled Mixture of Experts for Multi-Person Motion Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/](https://papernotes.org/AAAI2026/human_understanding/spatiotemporal-untrammelled_mixture_of_experts_for_multi-person_motion_predictio/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.21707](https://arxiv.org/abs/2512.21707)  
 **代码**: [https://github.com/alanyz106/ST-MoE](https://github.com/alanyz106/ST-MoE)  

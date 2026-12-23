@@ -14,8 +14,12 @@ tags:
   - "LLaMA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faithful Summarization of Consumer Health Queries: A Cross-Lingual Framework with LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/](https://papernotes.org/NeurIPS2025/medical_nlp/faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10768](https://arxiv.org/abs/2511.10768)  
 **代码**: 未公开  

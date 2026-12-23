@@ -13,8 +13,12 @@ tags:
   - "跨语言奖励校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Route Languages for Multilingual Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/](https://papernotes.org/ICML2026/reinforcement_learning/learning_to_route_languages_for_multilingual_policy_optimization/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25360](https://arxiv.org/abs/2605.25360)  
 **代码**: https://github.com/Guochry/LRPO (有)  

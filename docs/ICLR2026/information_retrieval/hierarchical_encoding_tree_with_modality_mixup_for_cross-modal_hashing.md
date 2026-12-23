@@ -14,8 +14,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Encoding Tree with Modality Mixup for Cross-modal Hashing
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_encoding_tree_with_modality_mixup_for_cross-modal_hashing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Gq7mjFEoDm](https://openreview.net/forum?id=Gq7mjFEoDm)  
 **代码**: 待确认  

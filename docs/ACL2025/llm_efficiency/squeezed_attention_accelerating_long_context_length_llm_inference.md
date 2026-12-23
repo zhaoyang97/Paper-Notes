@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Squeezed Attention: Accelerating Long Context Length LLM Inference
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/](https://papernotes.org/ACL2025/llm_efficiency/squeezed_attention_accelerating_long_context_length_llm_inference/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.09688](https://arxiv.org/abs/2411.09688)  
 **代码**: [GitHub](https://github.com/SqueezeAILab/SqueezedAttention)  

@@ -13,8 +13,12 @@ tags:
   - "无位姿重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selfi: Self-improving Reconstruction Engine via 3D Geometric Feature Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/](https://papernotes.org/CVPR2026/3d_reconstruction/selfi_self-improving_reconstruction_engine_via_3d_geometric_feature_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_Selfi_Self-improving_Reconstruction_Engine_via_3D_Geometric_Feature_Alignment_CVPR_2026_paper.html)  
 **代码**: 项目页 https://denghilbert.github.io/selfi  

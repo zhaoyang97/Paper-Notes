@@ -13,8 +13,12 @@ tags:
   - "通道均值偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TKG-DM: Training-Free Chroma Key Content Generation Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/tkg-dm_training-free_chroma_key_content_generation_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15580](https://arxiv.org/abs/2411.15580)  
 **代码**: 无  

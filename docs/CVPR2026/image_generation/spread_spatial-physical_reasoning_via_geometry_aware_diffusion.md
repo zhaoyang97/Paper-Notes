@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPREAD: Spatial-Physical REasoning via geometry Aware Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/](https://papernotes.org/CVPR2026/image_generation/spread_spatial-physical_reasoning_via_geometry_aware_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SPREAD_Spatial-Physical_REasoning_via_geometry_Aware_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/L-avenir/SPREAD  

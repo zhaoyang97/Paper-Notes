@@ -13,8 +13,12 @@ tags:
   - "决策边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your AI-Generated Image Detector Can Secretly Achieve SOTA Accuracy, If Calibrated
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/](https://papernotes.org/AAAI2026/model_compression/your_ai-generated_image_detector_can_secretly_achieve_sota_accuracy_if_calibrate/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.01973](https://arxiv.org/abs/2602.01973)  
 **代码**: [github.com/muliyangm/AIGI-Det-Calib](https://github.com/muliyangm/AIGI-Det-Calib)  

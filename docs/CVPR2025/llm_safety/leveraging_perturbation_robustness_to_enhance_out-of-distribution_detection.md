@@ -13,8 +13,12 @@ tags:
   - "得分函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Perturbation Robustness to Enhance Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/](https://papernotes.org/CVPR2025/llm_safety/leveraging_perturbation_robustness_to_enhance_out-of-distribution_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18784](https://arxiv.org/abs/2503.18784)  
 **代码**: [https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection](https://github.com/wenxichen2746/Perturbation-Rectified-OOD-Detection)  

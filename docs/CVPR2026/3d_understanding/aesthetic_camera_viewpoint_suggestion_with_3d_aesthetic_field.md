@@ -13,8 +13,12 @@ tags:
   - "构图美学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aesthetic Camera Viewpoint Suggestion with 3D Aesthetic Field
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/](https://papernotes.org/CVPR2026/3d_understanding/aesthetic_camera_viewpoint_suggestion_with_3d_aesthetic_field/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Aesthetic_Camera_Viewpoint_Suggestion_with_3D_Aesthetic_Field_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "ASR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dial HEALTHDIAL for Advice: A Multilingual and Multi-Parallel Spoken Dialogue Dataset for Knowledge-Grounded Information Seeking
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/](https://papernotes.org/ACL2026/audio_speech/dial_healthdial_for_advice_a_multilingual_and_multi-parallel_spoken_dialogue_dat/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.30107](https://arxiv.org/abs/2605.30107)  
 **代码**: https://github.com/cambridgeltl/healthdial  

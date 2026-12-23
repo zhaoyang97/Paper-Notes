@@ -13,8 +13,12 @@ tags:
   - "variational inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Hash Embeddings for Online Learning of Categorical Features
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/](https://papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.20893](https://arxiv.org/abs/2511.20893)  
 **代码**: [github](https://github.com/aodongli/probabilistic-hash-embeddings)  

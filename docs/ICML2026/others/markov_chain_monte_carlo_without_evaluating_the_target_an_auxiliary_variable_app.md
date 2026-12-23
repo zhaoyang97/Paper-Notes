@@ -12,8 +12,12 @@ tags:
   - "Peskun 序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Markov Chain Monte Carlo without Evaluating the Target: An Auxiliary Variable Approach
 
+**网页版**: [https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/](https://papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/)  
 **会议**: ICML 2026 Oral  
 **arXiv**: [2406.05242](https://arxiv.org/abs/2406.05242)  
 **代码**: https://github.com/ywwes26/Auxiliary-MCMC  

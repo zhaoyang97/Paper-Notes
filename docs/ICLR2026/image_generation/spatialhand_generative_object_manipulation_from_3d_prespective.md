@@ -13,8 +13,12 @@ tags:
   - "遮挡关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpatialHand: Generative Object Manipulation from 3D Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/](https://papernotes.org/ICLR2026/image_generation/spatialhand_generative_object_manipulation_from_3d_prespective/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpsqfCac2B](https://openreview.net/forum?id=VpsqfCac2B)  
 **项目页**: [https://spatialhand.github.io/](https://spatialhand.github.io/)  

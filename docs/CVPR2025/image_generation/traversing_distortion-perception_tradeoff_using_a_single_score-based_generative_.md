@@ -13,8 +13,12 @@ tags:
   - "MMSE估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traversing Distortion-Perception Tradeoff Using a Single Score-Based Generative Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/](https://papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20297](https://arxiv.org/abs/2503.20297)  
 **代码**: 无  

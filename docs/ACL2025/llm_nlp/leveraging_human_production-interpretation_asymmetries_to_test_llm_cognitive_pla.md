@@ -13,8 +13,12 @@ tags:
   - "产出-解读不对称"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Human Production-Interpretation Asymmetries to Test LLM Cognitive Plausibility
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/](https://papernotes.org/ACL2025/llm_nlp/leveraging_human_production-interpretation_asymmetries_to_test_llm_cognitive_pla/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.17579](https://arxiv.org/abs/2503.17579)  
 **代码**: [GitHub](https://github.com/LingMechLab/Production-Interpretation_Asymmetries_ACL2025)  

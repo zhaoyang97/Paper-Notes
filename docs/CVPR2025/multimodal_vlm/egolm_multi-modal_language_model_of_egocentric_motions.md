@@ -13,8 +13,12 @@ tags:
   - "多模态统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoLM: Multi-Modal Language Model of Egocentric Motions
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/](https://papernotes.org/CVPR2025/multimodal_vlm/egolm_multi-modal_language_model_of_egocentric_motions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.18127](https://arxiv.org/abs/2409.18127)  
 **代码**: [https://hongfz16.github.io/projects/EgoLM](https://hongfz16.github.io/projects/EgoLM)  

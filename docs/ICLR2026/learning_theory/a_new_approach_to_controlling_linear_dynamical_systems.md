@@ -14,8 +14,12 @@ tags:
   - "凸松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A New Approach to Controlling Linear Dynamical Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/](https://papernotes.org/ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BQIzu1T6F0](https://openreview.net/forum?id=BQIzu1T6F0)  
 **代码**: 待确认  

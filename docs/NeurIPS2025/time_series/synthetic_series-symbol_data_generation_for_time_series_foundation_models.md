@@ -13,8 +13,12 @@ tags:
   - "pre-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Series-Symbol Data Generation for Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/](https://papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08445](https://arxiv.org/abs/2510.08445)  
 **代码**: [GitHub](https://github.com/wwhenxuan/SymTime)  

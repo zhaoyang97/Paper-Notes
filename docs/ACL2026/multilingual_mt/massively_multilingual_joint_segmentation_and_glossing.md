@@ -13,8 +13,12 @@ tags:
   - "语言文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Massively Multilingual Joint Segmentation and Glossing
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/](https://papernotes.org/ACL2026/multilingual_mt/massively_multilingual_joint_segmentation_and_glossing/)  
 **会议**: ACL2026  
 **arXiv**: [2601.10925](https://arxiv.org/abs/2601.10925)  
 **代码**: https://github.com/lecs-lab/polygloss  

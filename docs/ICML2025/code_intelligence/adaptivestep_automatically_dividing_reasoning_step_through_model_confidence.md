@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveStep: Automatically Dividing Reasoning Step through Model Confidence
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/](https://papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.13943](https://arxiv.org/abs/2502.13943)  
 **代码**: [https://github.com/Lux0926/ASPRM](https://github.com/Lux0926/ASPRM)  

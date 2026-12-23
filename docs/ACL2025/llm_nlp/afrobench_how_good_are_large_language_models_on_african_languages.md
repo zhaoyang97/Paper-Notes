@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AfroBench: How Good are Large Language Models on African Languages?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/](https://papernotes.org/ACL2025/llm_nlp/afrobench_how_good_are_large_language_models_on_african_languages/)  
 **会议**: ACL 2025  
 **arXiv**: [2311.07978](https://arxiv.org/abs/2311.07978)  
 **代码**: [GitHub](https://mcgill-nlp.github.io/AfroBench/)  

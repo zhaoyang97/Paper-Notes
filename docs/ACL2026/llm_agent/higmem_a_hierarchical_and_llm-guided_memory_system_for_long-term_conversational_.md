@@ -13,8 +13,12 @@ tags:
   - "事件-对话轮架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiGMem: A Hierarchical and LLM-Guided Memory System for Long-Term Conversational Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/](https://papernotes.org/ACL2026/llm_agent/higmem_a_hierarchical_and_llm-guided_memory_system_for_long-term_conversational_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18349](https://arxiv.org/abs/2604.18349)  
 **代码**: [https://github.com/ZeroLoss-Lab/HiGMem](https://github.com/ZeroLoss-Lab/HiGMem)  

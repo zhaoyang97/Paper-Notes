@@ -13,8 +13,12 @@ tags:
   - "通用抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexGrasp Anything: Towards Universal Robotic Dexterous Grasping with Physics Awareness
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/](https://papernotes.org/CVPR2025/robotics/dexgrasp_anything_towards_universal_robotic_dexterous_grasping_with_physics_awar/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08257](https://arxiv.org/abs/2503.08257)  
 **代码**: [https://github.com/4DVLab/DexGrasp-Anything](https://github.com/4DVLab/DexGrasp-Anything)  

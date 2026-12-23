@@ -13,8 +13,12 @@ tags:
   - "跨模态一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Modal Unlearning via Influential Neuron Path Editing in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/](https://papernotes.org/AAAI2026/llm_safety/cross-modal_unlearning_via_influential_neuron_path_editing_i/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.06793](https://arxiv.org/abs/2511.06793)  
 **代码**: [https://github.com/PreckLi/MIP-Editor](https://github.com/PreckLi/MIP-Editor)  

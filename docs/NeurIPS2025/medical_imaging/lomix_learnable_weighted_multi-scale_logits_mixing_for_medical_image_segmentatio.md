@@ -13,8 +13,12 @@ tags:
   - "U-Net"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoMix: Learnable Weighted Multi-Scale Logits Mixing for Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/](https://papernotes.org/NeurIPS2025/medical_imaging/lomix_learnable_weighted_multi-scale_logits_mixing_for_medical_image_segmentatio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22995](https://arxiv.org/abs/2510.22995)  
 **代码**: [https://github.com/SLDGroup/LoMix](https://github.com/SLDGroup/LoMix)  

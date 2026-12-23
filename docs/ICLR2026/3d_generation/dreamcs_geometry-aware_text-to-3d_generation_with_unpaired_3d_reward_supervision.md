@@ -13,8 +13,12 @@ tags:
   - "Cauchy-Schwarz 散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamCS: Geometry-Aware Text-to-3D Generation with Unpaired 3D Reward Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/](https://papernotes.org/ICLR2026/3d_generation/dreamcs_geometry-aware_text-to-3d_generation_with_unpaired_3d_reward_supervision/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PoU33ZdtCP](https://openreview.net/forum?id=PoU33ZdtCP)  
 **代码**: 待确认  

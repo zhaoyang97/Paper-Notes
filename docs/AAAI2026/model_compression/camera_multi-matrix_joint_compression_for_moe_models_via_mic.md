@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMERA: Multi-Matrix Joint Compression for MoE Models via Micro-Expert Redundancy Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/](https://papernotes.org/AAAI2026/model_compression/camera_multi-matrix_joint_compression_for_moe_models_via_mic/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.02322](https://arxiv.org/abs/2508.02322)  
 **代码**: [https://github.com/xuyuzhuang11/CAMERA](https://github.com/xuyuzhuang11/CAMERA)  

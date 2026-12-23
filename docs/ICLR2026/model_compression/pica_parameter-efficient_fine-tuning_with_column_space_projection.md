@@ -13,8 +13,12 @@ tags:
   - "权重共享"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiCa: Parameter-Efficient Fine-Tuning with Column Space Projection
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/](https://papernotes.org/ICLR2026/model_compression/pica_parameter-efficient_fine-tuning_with_column_space_projection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=32G5SjCAMV](https://openreview.net/forum?id=32G5SjCAMV)  
 **代码**: https://github.com/hjunseoh/PiCa  

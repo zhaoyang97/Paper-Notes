@@ -13,8 +13,12 @@ tags:
   - "SMILES/SELFIES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMA: Semantic Identifier Grouping for Molecular Autoregression
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/](https://papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **OpenReview**: [https://openreview.net/forum?id=LItgrMuRr8](https://openreview.net/forum?id=LItgrMuRr8)  

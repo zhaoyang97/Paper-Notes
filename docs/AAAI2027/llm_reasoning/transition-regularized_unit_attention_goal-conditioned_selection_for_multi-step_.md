@@ -13,8 +13,12 @@ tags:
   - "前提覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transition-Regularized Unit Attention: Goal-Conditioned Selection for Multi-Step Reasoning over Text
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/](https://papernotes.org/AAAI2027/llm_reasoning/transition-regularized_unit_attention_goal-conditioned_selection_for_multi-step_/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.07618](https://arxiv.org/abs/2612.07618)  
 **代码**: [https://github.com/JavisOS/TRUA-AAAI27](https://github.com/JavisOS/TRUA-AAAI27)  

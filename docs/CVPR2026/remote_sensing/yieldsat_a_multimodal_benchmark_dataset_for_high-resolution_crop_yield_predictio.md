@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YieldSAT: A Multimodal Benchmark Dataset for High-Resolution Crop Yield Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/](https://papernotes.org/CVPR2026/remote_sensing/yieldsat_a_multimodal_benchmark_dataset_for_high-resolution_crop_yield_predictio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Miranda_YieldSAT_A_Multimodal_Benchmark_Dataset_for_High-Resolution_Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **代码**: https://yieldsat.github.io/ (有)  

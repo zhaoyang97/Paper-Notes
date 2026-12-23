@@ -14,8 +14,12 @@ tags:
   - "variance-guided"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiT-IC: Aligned Diffusion Transformer for Efficient Image Compression
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/](https://papernotes.org/CVPR2026/image_generation/ditic_aligned_diffusion_transformer_for_efficient/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.13162](https://arxiv.org/abs/2603.13162)  
 **代码**: [项目页](https://njuvision.github.io/DiT-IC/)  

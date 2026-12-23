@@ -13,8 +13,12 @@ tags:
   - "特征空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/post-pre-training_for_modality_alignment_in_vision-language_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-pre-training for Modality Alignment in Vision-Language Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/post-pre-training_for_modality_alignment_in_vision-language_foundation_models/](https://papernotes.org/CVPR2025/multimodal_vlm/post-pre-training_for_modality_alignment_in_vision-language_foundation_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.12717](https://arxiv.org/abs/2504.12717)  
 **代码**: [https://github.com/yshinya6/clip-refine](https://github.com/yshinya6/clip-refine)  

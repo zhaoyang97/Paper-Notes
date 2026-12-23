@@ -13,8 +13,12 @@ tags:
   - "伪词汇表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Translation, Found in Context: Sign Language Translation with Contextual Cues
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/](https://papernotes.org/CVPR2025/human_understanding/lost_in_translation_found_in_context_sign_language_translation_with_contextual_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09754](https://arxiv.org/abs/2501.09754)  
 **代码**: [https://www.robots.ox.ac.uk/~vgg/research/litfic/](https://www.robots.ox.ac.uk/~vgg/research/litfic/)  

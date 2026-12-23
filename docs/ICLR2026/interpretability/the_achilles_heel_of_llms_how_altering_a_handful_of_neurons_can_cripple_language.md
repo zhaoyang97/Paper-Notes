@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Achilles' Heel of LLMs: How Altering a Handful of Neurons Can Cripple Language Abilities
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/](https://papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pJoSE7Cvj0](https://openreview.net/forum?id=pJoSE7Cvj0)  
 **代码**: https://github.com/qqqqqqqzx/The-Achilles-Heel-of-LLMs  

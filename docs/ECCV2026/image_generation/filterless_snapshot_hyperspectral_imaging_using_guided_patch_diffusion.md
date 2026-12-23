@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/filterless_snapshot_hyperspectral_imaging_using_guided_patch_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 无滤波快照高光谱成像：基于引导Patch扩散模型
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/filterless_snapshot_hyperspectral_imaging_using_guided_patch_diffusion/](https://papernotes.org/ECCV2026/image_generation/filterless_snapshot_hyperspectral_imaging_using_guided_patch_diffusion/)  
 **会议**: ECCV 2026  
 **arXiv**: [2412.02798](https://arxiv.org/abs/2412.02798)  
 **代码**: 无  

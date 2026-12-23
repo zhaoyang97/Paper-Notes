@@ -13,8 +13,12 @@ tags:
   - "Teacher-Student"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Key Factors for Distilling Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18001](https://arxiv.org/abs/2502.18001)  
 **代码**: [https://github.com/EIT-NLP/Distilling-CoT-Reasoning](https://github.com/EIT-NLP/Distilling-CoT-Reasoning)  

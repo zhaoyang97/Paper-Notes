@@ -14,8 +14,12 @@ tags:
   - "normal estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-2DGS: Geometrically Supervised 2DGS for Reflective Object Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/gs-2dgs_geometrically_supervised_2dgs_for_reflective_object_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.13110](https://arxiv.org/abs/2506.13110)  
 **代码**: [GitHub](https://github.com/hirotong/GS2DGS)  

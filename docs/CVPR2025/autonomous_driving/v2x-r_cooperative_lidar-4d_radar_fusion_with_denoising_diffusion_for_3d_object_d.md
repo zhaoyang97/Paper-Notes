@@ -13,8 +13,12 @@ tags:
   - "恶劣天气"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2X-R: Cooperative LiDAR-4D Radar Fusion with Denoising Diffusion for 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/](https://papernotes.org/CVPR2025/autonomous_driving/v2x-r_cooperative_lidar-4d_radar_fusion_with_denoising_diffusion_for_3d_object_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.08402](https://arxiv.org/abs/2411.08402)  
 **代码**: [https://github.com/ylwhxht/V2X-R](https://github.com/ylwhxht/V2X-R)  

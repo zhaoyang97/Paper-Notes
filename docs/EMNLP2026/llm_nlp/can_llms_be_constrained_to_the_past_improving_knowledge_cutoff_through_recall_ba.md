@@ -13,8 +13,12 @@ tags:
   - "机器遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Be Constrained to the Past? Improving Knowledge Cutoff through Recall-Based Prompting
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/](https://papernotes.org/EMNLP2026/llm_nlp/can_llms_be_constrained_to_the_past_improving_knowledge_cutoff_through_recall_ba/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.895/)  
 **代码**: [https://github.com/isct-lrlab/MHEB](https://github.com/isct-lrlab/MHEB)  

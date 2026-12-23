@@ -13,8 +13,12 @@ tags:
   - "局部色调映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GaussHDR: High Dynamic Range Gaussian Splatting via Learning Unified 3D and 2D Local Tone Mapping
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/](https://papernotes.org/CVPR2025/3d_reconstruction/gausshdr_high_dynamic_range_gaussian_splatting_via_learning_unified_3d_and_2d_lo/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10143](https://arxiv.org/abs/2503.10143)  
 **代码**: [https://liujf1226.github.io/GaussHDR](https://liujf1226.github.io/GaussHDR) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "VLM生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/](https://papernotes.org/CVPR2026/video_generation/omnilottie_generating_vector_animations_via_parameterized_lottie_tokens/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02138](https://arxiv.org/abs/2603.02138)  
 **代码**: 待确认（论文提到 Project Page）  

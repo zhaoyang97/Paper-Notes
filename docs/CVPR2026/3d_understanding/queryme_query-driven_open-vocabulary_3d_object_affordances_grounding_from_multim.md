@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryMe: Query-Driven Open-Vocabulary 3D Object Affordances Grounding from Multimodal Evidence
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/](https://papernotes.org/CVPR2026/3d_understanding/queryme_query-driven_open-vocabulary_3d_object_affordances_grounding_from_multim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_QueryMe_Query-Driven_Open-Vocabulary_3D_Object_Affordances_Grounding_from_Multimodal_Evidence_CVPR_2026_paper.html)  
 **代码**: 待确认  

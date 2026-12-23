@@ -13,8 +13,12 @@ tags:
   - "BVH加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hermite Radial Basis Function for Surface Reconstruction via Differentiable Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/](https://papernotes.org/CVPR2026/3d_reconstruction/hermite_radial_basis_function_for_surface_reconstruction_via_differentiable_rend/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Blanc_Hermite_Radial_Basis_Function_for_Surface_Reconstruction_via_Differentiable_Rendering_CVPR_2026_paper.html)  
 **代码**: 无  

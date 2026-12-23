@@ -13,8 +13,12 @@ tags:
   - "稀疏视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skullptor: High Fidelity 3D Head Reconstruction in Seconds with Multi-View Normal Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/](https://papernotes.org/CVPR2026/human_understanding/skullptor_high_fidelity_3d_head_reconstruction_in_seconds_with_multi-view_normal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Artru_Skullptor_High_Fidelity_3D_Head_Reconstruction_in_Seconds_with_Multi-View_CVPR_2026_paper.html)  
 **代码**: 项目页 https://skullptor.github.io （论文称将开源代码与模型）  

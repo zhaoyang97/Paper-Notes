@@ -13,8 +13,12 @@ tags:
   - "ReLU网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Recovery Guarantee for Sparse Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/](https://papernotes.org/ICLR2026/model_compression/a_recovery_guarantee_for_sparse_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20323](https://arxiv.org/abs/2509.20323)  
 **代码**: [https://github.com/voilalab/MLP-IHT](https://github.com/voilalab/MLP-IHT)  

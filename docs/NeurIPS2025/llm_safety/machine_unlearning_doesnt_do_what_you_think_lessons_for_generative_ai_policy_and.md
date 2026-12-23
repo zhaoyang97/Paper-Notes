@@ -13,8 +13,12 @@ tags:
   - "安全治理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Unlearning Doesn't Do What You Think: Lessons for Generative AI Policy and Research
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/](https://papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2412.06966](https://arxiv.org/abs/2412.06966)  
 **代码**: 无  

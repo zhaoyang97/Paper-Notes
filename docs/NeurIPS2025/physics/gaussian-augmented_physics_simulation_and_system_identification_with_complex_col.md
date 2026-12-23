@@ -13,8 +13,12 @@ tags:
   - "碰撞处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian-Augmented Physics Simulation and System Identification with Complex Colliders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/](https://papernotes.org/NeurIPS2025/physics/gaussian-augmented_physics_simulation_and_system_identification_with_complex_col/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06846](https://arxiv.org/abs/2511.06846)  
 **代码**: [有](https://as-diffmpm.github.io)  

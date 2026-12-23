@@ -13,8 +13,12 @@ tags:
   - "PBR 网格重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/](https://papernotes.org/NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23888](https://arxiv.org/abs/2605.23888)  
 **OpenReview**: [https://openreview.net/forum?id=eUqP4liWTd](https://openreview.net/forum?id=eUqP4liWTd)  

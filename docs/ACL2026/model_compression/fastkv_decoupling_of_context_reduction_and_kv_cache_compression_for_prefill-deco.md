@@ -13,8 +13,12 @@ tags:
   - "解码加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastKV: Decoupling of Context Reduction and KV Cache Compression for Prefill-Decoding Acceleration
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/](https://papernotes.org/ACL2026/model_compression/fastkv_decoupling_of_context_reduction_and_kv_cache_compression_for_prefill-deco/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2502.01068](https://arxiv.org/abs/2502.01068)  
 **代码**: [GitHub](https://github.com/dongwonjo/FastKV)  

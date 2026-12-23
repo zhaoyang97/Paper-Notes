@@ -13,8 +13,12 @@ tags:
   - "条件互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Good GRACES: Principled Teacher Selection for Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/](https://papernotes.org/ICLR2026/model_compression/in_good_graces_principled_teacher_selection_for_knowledge_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m276fke38H](https://openreview.net/forum?id=m276fke38H)  
 **代码**: [https://github.com/abhishekpanigrahi1996/GRACE](https://github.com/abhishekpanigrahi1996/GRACE)  

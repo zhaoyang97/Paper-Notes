@@ -13,8 +13,12 @@ tags:
   - "评估安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Laundering: Artificially Boosting Benchmark Results through Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/](https://papernotes.org/ACL2025/model_compression/data_laundering_artificially_boosting_benchmark_results_through_knowledge_distil/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15255](https://arxiv.org/abs/2412.15255)  
 **代码**: [https://github.com/mbzuai-nlp/data_laundering](https://github.com/mbzuai-nlp/data_laundering)  

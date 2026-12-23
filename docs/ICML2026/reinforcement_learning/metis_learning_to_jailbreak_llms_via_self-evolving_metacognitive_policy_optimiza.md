@@ -13,8 +13,12 @@ tags:
   - "语义梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metis: Learning to Jailbreak LLMs via Self-Evolving Metacognitive Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/](https://papernotes.org/ICML2026/reinforcement_learning/metis_learning_to_jailbreak_llms_via_self-evolving_metacognitive_policy_optimiza/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10067](https://arxiv.org/abs/2605.10067)  
 **代码**: 无  

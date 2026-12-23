@@ -13,8 +13,12 @@ tags:
   - "模拟退火"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asymptotic and Finite-Time Guarantees for Langevin-Based Temperature Annealing in InfoNCE
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/](https://papernotes.org/NeurIPS2025/self_supervised/asymptotic_and_finite-time_guarantees_for_langevin-based_temperature_annealing_i/)  
 **会议**: NeurIPS 2025 (Optimization for Machine Learning Workshop)  
 **arXiv**: [2603.12552](https://arxiv.org/abs/2603.12552)  
 **代码**: 无  

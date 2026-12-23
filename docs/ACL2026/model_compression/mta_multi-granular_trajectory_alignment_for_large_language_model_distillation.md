@@ -13,8 +13,12 @@ tags:
   - "隐藏状态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTA: Multi-Granular Trajectory Alignment for Large Language Model Distillation
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/](https://papernotes.org/ACL2026/model_compression/mta_multi-granular_trajectory_alignment_for_large_language_model_distillation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.01374](https://arxiv.org/abs/2605.01374)  
 **代码**: 无公开代码（论文未给出仓库链接）  

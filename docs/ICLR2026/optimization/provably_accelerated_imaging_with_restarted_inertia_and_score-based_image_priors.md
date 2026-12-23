@@ -13,8 +13,12 @@ tags:
   - "score-based 先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Accelerated Imaging with Restarted Inertia and Score-based Image Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/](https://papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8pQsiFyTQi](https://openreview.net/forum?id=8pQsiFyTQi)  
 **代码**: https://github.com/Hopkins-CIG/RISP  

@@ -13,8 +13,12 @@ tags:
   - "粗到细"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curriculum Coarse-to-Fine Selection for High-IPC Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/](https://papernotes.org/CVPR2025/model_compression/curriculum_coarse-to-fine_selection_for_high-ipc_dataset_distillation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18872](https://arxiv.org/abs/2503.18872)  
 **代码**: [https://github.com/CYDaaa30/CCFS](https://github.com/CYDaaa30/CCFS)  

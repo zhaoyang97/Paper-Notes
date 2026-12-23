@@ -13,8 +13,12 @@ tags:
   - "动作预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynBridge: Bridging Imagination and Control through Interaction Dynamics for Robot Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/](https://papernotes.org/CVPR2026/robotics/dynbridge_bridging_imagination_and_control_through_interaction_dynamics_for_robo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_DynBridge_Bridging_Imagination_and_Control_through_Interaction_Dynamics_for_Robot_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wang-Alexz/DynBridge  

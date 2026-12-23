@@ -13,8 +13,12 @@ tags:
   - "inference acceleration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VocabTrim: Vocabulary Pruning for Efficient Speculative Decoding in LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/](https://papernotes.org/ICML2025/model_compression/vocabtrim_vocabulary_pruning_for_efficient_speculative_decoding_in_llms/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.22694](https://arxiv.org/abs/2506.22694)  
 **代码**: -  

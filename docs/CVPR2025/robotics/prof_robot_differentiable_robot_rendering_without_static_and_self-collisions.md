@@ -13,8 +13,12 @@ tags:
   - "3DGS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prof. Robot: Differentiable Robot Rendering without Static and Self-Collisions
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/](https://papernotes.org/CVPR2025/robotics/prof_robot_differentiable_robot_rendering_without_static_and_self-collisions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.11269](https://arxiv.org/abs/2503.11269)  
 **代码**: 有  

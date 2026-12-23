@@ -13,8 +13,12 @@ tags:
   - "模型归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Self-Recognition: Steering and Retrieving Activation Signatures
 
+**网页版**: [https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/](https://papernotes.org/ICML2026/aigc_detection/llm_self-recognition_steering_and_retrieving_activation_signatures/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.06315](https://arxiv.org/abs/2606.06315)  
 **代码**: https://github.com/Thibaud-Ardoin/LLM-Self-Recognition  

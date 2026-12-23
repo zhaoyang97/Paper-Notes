@@ -13,8 +13,12 @@ tags:
   - "副语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Fine-Grained and Multi-Granular Contrastive Language-Speech Pre-training
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/](https://papernotes.org/ACL2026/audio_speech/towards_fine-grained_and_multi-granular_contrastive_language-speech_pre-training/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03065](https://arxiv.org/abs/2601.03065)  
 **代码**: [GitHub](https://github.com/yfyeung/CLSP)  

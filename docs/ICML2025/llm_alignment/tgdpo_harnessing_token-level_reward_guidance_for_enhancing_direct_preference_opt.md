@@ -13,8 +13,12 @@ tags:
   - "细粒度奖励引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGDPO: Harnessing Token-Level Reward Guidance for Enhancing Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/](https://papernotes.org/ICML2025/llm_alignment/tgdpo_harnessing_token-level_reward_guidance_for_enhancing_direct_preference_opt/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.14574](https://arxiv.org/abs/2506.14574)  
 **代码**: [dvlab-research/TGDPO](https://github.com/dvlab-research/TGDPO)  

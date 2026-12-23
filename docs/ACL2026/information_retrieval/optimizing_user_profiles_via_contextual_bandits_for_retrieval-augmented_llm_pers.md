@@ -13,8 +13,12 @@ tags:
   - "策略梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/](https://papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.12078](https://arxiv.org/abs/2601.12078)  
 **代码**: [GitHub](https://github.com/LinfengDu/PURPLE)  

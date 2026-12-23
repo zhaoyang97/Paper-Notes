@@ -13,8 +13,12 @@ tags:
   - "动作跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do You Have Freestyle? Expressive Humanoid Locomotion via Audio Control
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/](https://papernotes.org/CVPR2026/robotics/do_you_have_freestyle_expressive_humanoid_locomotion_via_audio_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Do_You_Have_Freestyle_Expressive_Humanoid_Locomotion_via_Audio_Control_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  

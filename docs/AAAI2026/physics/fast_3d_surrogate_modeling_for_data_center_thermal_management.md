@@ -13,8 +13,12 @@ tags:
   - "温度预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast 3D Surrogate Modeling for Data Center Thermal Management
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/](https://papernotes.org/AAAI2026/physics/fast_3d_surrogate_modeling_for_data_center_thermal_management/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11722](https://arxiv.org/abs/2511.11722)  
 **代码**: 无  

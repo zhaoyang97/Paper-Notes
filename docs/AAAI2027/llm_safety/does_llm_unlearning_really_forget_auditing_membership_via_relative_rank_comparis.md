@@ -12,8 +12,12 @@ tags:
   - "仅保留集重训"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/](https://papernotes.org/AAAI2027/llm_safety/does_llm_unlearning_really_forget_auditing_membership_via_relative_rank_comparis/)  
 **会议**: AAAI 2027（录用仅据作者稿，未经独立核验）  
 **arXiv**: [2612.10811](https://arxiv.org/abs/2612.10811)  
 **领域**: 安全  

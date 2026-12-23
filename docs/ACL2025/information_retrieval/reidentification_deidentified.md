@@ -7,8 +7,12 @@ tags:
   - "信息检索/RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-identification of De-identified Documents with Autoregressive Infilling
 
+- **网页版**: [https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/](https://papernotes.org/ACL2025/information_retrieval/reidentification_deidentified/)
 - **会议**: ACL 2025
 - **arXiv**: [2505.12859](https://arxiv.org/abs/2505.12859)
 - **代码**: 未开源

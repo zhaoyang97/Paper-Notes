@@ -13,8 +13,12 @@ tags:
   - "GRPO 偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point Cloud as a Foreign Language for Multi-modal Large Language Model
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/](https://papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paul_Point_Cloud_as_a_Foreign_Language_for_Multi-modal_Large_Language_CVPR_2026_paper.html)  
 **代码**: https://github.com/snehaputul/SAGE3D  

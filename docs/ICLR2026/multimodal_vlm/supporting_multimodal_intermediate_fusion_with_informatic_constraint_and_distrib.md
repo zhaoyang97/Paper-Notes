@@ -13,8 +13,12 @@ tags:
   - "多模态泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supporting Multimodal Intermediate Fusion with Informatic Constraint and Distribution Coherence
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/](https://papernotes.org/ICLR2026/multimodal_vlm/supporting_multimodal_intermediate_fusion_with_informatic_constraint_and_distrib/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5bxmmuRhO6](https://openreview.net/forum?id=5bxmmuRhO6)  
 **代码**: 随 supplementary 提供，未见公开仓库  

@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/](https://papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21492](https://arxiv.org/abs/2610.21492)  
 **OpenReview**: [https://openreview.net/forum?id=ZJIqqHVTnE](https://openreview.net/forum?id=ZJIqqHVTnE)  

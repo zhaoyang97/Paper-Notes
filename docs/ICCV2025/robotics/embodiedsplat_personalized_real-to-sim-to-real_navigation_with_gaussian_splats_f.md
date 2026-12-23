@@ -14,8 +14,12 @@ tags:
   - "ImageNav"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmbodiedSplat: Personalized Real-to-Sim-to-Real Navigation with Gaussian Splats from a Mobile Device
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/](https://papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/)  
 **会议**: ICCV 2025  
 **代码**: [https://gchhablani.github.io/embodied-splat](https://gchhablani.github.io/embodied-splat) (项目页面)  
 **领域**: 机器人  

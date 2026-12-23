@@ -13,8 +13,12 @@ tags:
   - "feedforward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Monocular View Synthesis in Less Than a Second
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/](https://papernotes.org/ICLR2026/3d_reconstruction/sharp_monocular_view_synthesis_in_less_than_a_second/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.10685](https://arxiv.org/abs/2512.10685)  
 **代码**: [github.com/apple/ml-sharp](https://github.com/apple/ml-sharp)  

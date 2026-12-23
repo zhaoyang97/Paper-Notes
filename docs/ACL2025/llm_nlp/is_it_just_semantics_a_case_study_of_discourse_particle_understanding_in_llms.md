@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is It JUST Semantics? A Case Study of Discourse Particle Understanding in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/](https://papernotes.org/ACL2025/llm_nlp/is_it_just_semantics_a_case_study_of_discourse_particle_understanding_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04534](https://arxiv.org/abs/2506.04534)  
 **代码**: [GitHub](https://github.com/sheffwb/IsItJUSTSemantics)  

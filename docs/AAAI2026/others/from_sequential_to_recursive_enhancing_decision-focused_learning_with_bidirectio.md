@@ -12,8 +12,12 @@ tags:
   - "双向反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sequential to Recursive: Enhancing Decision-Focused Learning with Bidirectional Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/](https://papernotes.org/AAAI2026/others/from_sequential_to_recursive_enhancing_decision-focused_learning_with_bidirectio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08035](https://arxiv.org/abs/2511.08035)  
 **代码**: 无  

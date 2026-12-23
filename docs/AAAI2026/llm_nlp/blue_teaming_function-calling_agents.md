@@ -13,8 +13,12 @@ tags:
   - "开源LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blue Teaming Function-Calling Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/](https://papernotes.org/AAAI2026/llm_nlp/blue_teaming_function-calling_agents/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09292](https://arxiv.org/abs/2601.09292)  
 **代码**: 无  

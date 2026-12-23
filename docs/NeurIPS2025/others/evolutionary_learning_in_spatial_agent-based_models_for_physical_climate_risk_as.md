@@ -13,8 +13,12 @@ tags:
   - "洪水损害函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary Learning in Spatial Agent-Based Models for Physical Climate Risk Assessment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/](https://papernotes.org/NeurIPS2025/others/evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18633](https://arxiv.org/abs/2509.18633)  
 **代码**: [GitHub](https://github.com/yaramohajerani/spatial-climate-ABM)（开源）  

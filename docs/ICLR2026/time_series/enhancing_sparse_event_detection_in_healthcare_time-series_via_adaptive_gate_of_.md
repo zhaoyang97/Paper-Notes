@@ -13,8 +13,12 @@ tags:
   - "医疗生物信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Sparse Event Detection in Healthcare Time-Series via Adaptive Gate of Context–Detail Interaction
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/](https://papernotes.org/ICLR2026/time_series/enhancing_sparse_event_detection_in_healthcare_time-series_via_adaptive_gate_of_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DulnZ7Dv82](https://openreview.net/forum?id=DulnZ7Dv82)  
 **代码**: 待确认  

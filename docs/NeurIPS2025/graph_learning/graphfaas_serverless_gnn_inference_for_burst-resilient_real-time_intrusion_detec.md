@@ -13,8 +13,12 @@ tags:
   - "图分区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphFaaS: Serverless GNN Inference for Burst-Resilient, Real-Time Intrusion Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/](https://papernotes.org/NeurIPS2025/graph_learning/graphfaas_serverless_gnn_inference_for_burst-resilient_real-time_intrusion_detec/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10554](https://arxiv.org/abs/2511.10554)  
 **代码**: 无  

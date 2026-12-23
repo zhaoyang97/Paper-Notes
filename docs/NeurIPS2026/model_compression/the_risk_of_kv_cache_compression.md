@@ -13,8 +13,12 @@ tags:
   - "理论下界与算法设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The risk of KV cache compression
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/](https://papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01520](https://arxiv.org/abs/2607.01520)  
 **领域**: 模型压缩  

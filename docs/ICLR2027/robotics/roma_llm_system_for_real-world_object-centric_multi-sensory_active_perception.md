@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/](https://papernotes.org/ICLR2027/robotics/roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06955](https://arxiv.org/abs/2610.06955)  
 **OpenReview**: [https://openreview.net/forum?id=ha1E1bva10](https://openreview.net/forum?id=ha1E1bva10)  

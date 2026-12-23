@@ -13,8 +13,12 @@ tags:
   - "实体-动作-场景分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Transformation Reasoning for Composed Video Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/](https://papernotes.org/CVPR2026/vlm_reasoning/compositional_transformation_reasoning_for_composed_video_retrieval/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Compositional_Transformation_Reasoning_for_Composed_Video_Retrieval_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  

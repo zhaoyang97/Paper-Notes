@@ -13,8 +13,12 @@ tags:
   - "自动驾驶安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Dataset for Semantic Segmentation in the Presence of Unknowns
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/](https://papernotes.org/CVPR2025/autonomous_driving/a_dataset_for_semantic_segmentation_in_the_presence_of_unknowns/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22309](https://arxiv.org/abs/2503.22309)  
 **代码**: 暂无公开代码  

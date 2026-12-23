@@ -13,8 +13,12 @@ tags:
   - "2D-to-3D lifting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FMPose3D: monocular 3D pose estimation via flow matching
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/](https://papernotes.org/CVPR2026/human_understanding/fmpose3d_monocular_3d_pose_estimation_via_flow_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FMPose3D_monocular_3D_pose_estimation_via_flow_matching_CVPR_2026_paper.html)  
 **代码**: https://github.com/AdaptiveMotorControlLab/FMPose3D  

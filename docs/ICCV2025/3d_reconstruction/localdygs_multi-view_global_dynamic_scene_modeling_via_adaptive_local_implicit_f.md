@@ -14,8 +14,12 @@ tags:
   - "时序高斯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocalDyGS: Multi-view Global Dynamic Scene Modeling via Adaptive Local Implicit Feature Decoupling
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/](https://papernotes.org/ICCV2025/3d_reconstruction/localdygs_multi-view_global_dynamic_scene_modeling_via_adaptive_local_implicit_f/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.02363](https://arxiv.org/abs/2507.02363)  
 **领域**: 重建与渲染  

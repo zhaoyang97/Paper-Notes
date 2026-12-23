@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KORE: Enhancing Knowledge Injection for Large Multimodal Models via Knowledge-Oriented Controls
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/](https://papernotes.org/ICML2026/llm_nlp/kore_enhancing_knowledge_injection_for_large_multimodal_models_via_knowledge-ori/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.19316](https://arxiv.org/abs/2510.19316)  
 **代码**: 未明确（论文提及"接受后公开"）  

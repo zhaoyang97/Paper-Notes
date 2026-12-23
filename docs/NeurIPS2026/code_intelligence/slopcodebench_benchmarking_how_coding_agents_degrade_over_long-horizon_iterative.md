@@ -12,8 +12,12 @@ tags:
   - "冗余代码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/](https://papernotes.org/NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.24755](https://arxiv.org/abs/2603.24755)  
 **OpenReview**: [https://openreview.net/forum?id=xxD8UZjGl8](https://openreview.net/forum?id=xxD8UZjGl8)  

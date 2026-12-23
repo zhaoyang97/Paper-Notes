@@ -13,8 +13,12 @@ tags:
   - "物体查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Salient Object Ranking via Cyclical Perception-Viewing Interaction Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/](https://papernotes.org/ICLR2026/segmentation/salient_object_ranking_via_cyclical_perception-viewing_interaction_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RDOlvzwSyF](https://openreview.net/forum?id=RDOlvzwSyF)  
 **代码**: 有（论文中标注 "Codes are available here"，具体仓库地址以原文为准）  

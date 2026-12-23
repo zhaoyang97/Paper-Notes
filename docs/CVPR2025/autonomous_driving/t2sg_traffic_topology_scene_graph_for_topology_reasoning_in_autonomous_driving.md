@@ -13,8 +13,12 @@ tags:
   - "HD地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T²SG: Traffic Topology Scene Graph for Topology Reasoning in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/](https://papernotes.org/CVPR2025/autonomous_driving/t2sg_traffic_topology_scene_graph_for_topology_reasoning_in_autonomous_driving/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18894](https://arxiv.org/abs/2411.18894)  
 **代码**: [https://github.com/MICLAB-BUPT/T2SG](https://github.com/MICLAB-BUPT/T2SG)  

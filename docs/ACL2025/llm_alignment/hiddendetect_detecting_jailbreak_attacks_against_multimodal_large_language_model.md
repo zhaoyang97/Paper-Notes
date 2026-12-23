@@ -14,8 +14,12 @@ tags:
   - "拒绝语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiddenDetect: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Hidden States
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/](https://papernotes.org/ACL2025/llm_alignment/hiddendetect_detecting_jailbreak_attacks_against_multimodal_large_language_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14744](https://arxiv.org/abs/2502.14744)  
 **代码**: [GitHub](https://github.com/leigest519/HiddenDetect)  

@@ -13,8 +13,12 @@ tags:
   - "sample efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Machine Unlearning via Selective Data Removal
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/](https://papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/ysfalh/unlearning-distribution](https://github.com/ysfalh/unlearning-distribution)  
 **领域**: 安全  

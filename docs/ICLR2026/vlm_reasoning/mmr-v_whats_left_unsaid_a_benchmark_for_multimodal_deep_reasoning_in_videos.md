@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/)  
 **会议**: ICLR 2026  
 **项目主页**: [https://mmr-v.github.io/](https://mmr-v.github.io/)  
 **数据集**: [https://huggingface.co/datasets/JokerJan/MMR-VBench](https://huggingface.co/datasets/JokerJan/MMR-VBench)  

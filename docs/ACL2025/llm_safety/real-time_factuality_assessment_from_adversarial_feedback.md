@@ -13,8 +13,12 @@ tags:
   - "虚假信息检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-time Factuality Assessment from Adversarial Feedback
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/](https://papernotes.org/ACL2025/llm_safety/real-time_factuality_assessment_from_adversarial_feedback/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14651](https://arxiv.org/abs/2410.14651)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "长时域稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Reinforcement Learning with Targeted Causal Interventions
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/](https://papernotes.org/ICML2025/reinforcement_learning/hierarchical_reinforcement_learning_with_targeted_causal_interventions/)  
 **会议**: ICML2025  
 **arXiv**: [2507.04373](https://arxiv.org/abs/2507.04373)  
 **代码**: [GitHub](https://github.com/sadegh16/HRC)  

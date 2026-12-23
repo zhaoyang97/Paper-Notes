@@ -13,8 +13,12 @@ tags:
   - "隐私泄露风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rep2Text: Decoding Full Text from a Single LLM Token Representation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/](https://papernotes.org/NeurIPS2026/interpretability/rep2text_decoding_full_text_from_a_single_llm_token_representation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.06571](https://arxiv.org/abs/2511.06571)  
 **代码**: [https://github.com/hy-zhao23/Rep2Text](https://github.com/hy-zhao23/Rep2Text)  

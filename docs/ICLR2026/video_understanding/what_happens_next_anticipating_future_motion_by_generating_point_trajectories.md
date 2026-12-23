@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Happens Next? Anticipating Future Motion by Generating Point Trajectories
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/](https://papernotes.org/ICLR2026/video_understanding/what_happens_next_anticipating_future_motion_by_generating_point_trajectories/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 未在正文给出  

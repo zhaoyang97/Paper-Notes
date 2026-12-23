@@ -13,8 +13,12 @@ tags:
   - "训练环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/](https://papernotes.org/CVPR2026/llm_reasoning/scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Scaling_Agentic_Reinforcement_Learning_for_Tool-Integrated_Reasoning_in_VLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/Lucanyc/VISTA-Gym  

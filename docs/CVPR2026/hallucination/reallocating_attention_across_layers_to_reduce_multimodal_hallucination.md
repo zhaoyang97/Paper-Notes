@@ -13,8 +13,12 @@ tags:
   - "注意力重分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reallocating Attention Across Layers to Reduce Multimodal Hallucination
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/](https://papernotes.org/CVPR2026/hallucination/reallocating_attention_across_layers_to_reduce_multimodal_hallucination/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.10285](https://arxiv.org/abs/2510.10285)  
 **代码**: 无  

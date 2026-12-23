@@ -13,8 +13,12 @@ tags:
   - "稳定-可塑性权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decouple Your Discovery and Memory in Continual Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/](https://papernotes.org/CVPR2026/self_supervised/decouple_your_discovery_and_memory_in_continual_generalized_category_discovery/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Decouple_Your_Discovery_and_Memory_in_Continual_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **代码**: 论文未提供  

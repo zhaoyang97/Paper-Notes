@@ -13,8 +13,12 @@ tags:
   - "自动标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/](https://papernotes.org/ICLR2026/human_understanding/clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=W7YRskO47j](https://openreview.net/forum?id=W7YRskO47j)  
 **代码**: 项目页 https://balamuruganthambiraja.github.io/CLUTCH （承诺开源代码、数据、模型）  

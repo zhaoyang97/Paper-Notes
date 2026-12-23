@@ -13,8 +13,12 @@ tags:
   - "思维链一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoAgent: Learning to Geolocate Everywhere with Reinforced Geographic Characteristics
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/](https://papernotes.org/CVPR2026/multimodal_vlm/geoagent_learning_to_geolocate_everywhere_with_reinforced_geographic_characteris/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jin_GeoAgent_Learning_to_Geolocate_Everywhere_with_Reinforced_Geographic_Characteristics_CVPR_2026_paper.html)  
 **代码**: 有（论文称 Code and data are available，未给出具体 URL ⚠️ 以原文为准）  

@@ -13,8 +13,12 @@ tags:
   - "线性注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/](https://papernotes.org/ICLR2027/computational_biology/few-shot_bioactivity_prediction_with_meta-learning_under_assay_heterogeneity/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07079](https://arxiv.org/abs/2610.07079)  
 **OpenReview**: [https://openreview.net/forum?id=1kO8b2U6Uj](https://openreview.net/forum?id=1kO8b2U6Uj)  

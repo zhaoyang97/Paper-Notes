@@ -13,8 +13,12 @@ tags:
   - "实例分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Grouping: Segment and Edit Anything in 3D Scenes
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)  
 **会议**: ECCV2024  
 **arXiv**: [2312.00732](https://arxiv.org/abs/2312.00732)  
 **代码**: [https://github.com/lkeab/gaussian-grouping](https://github.com/lkeab/gaussian-grouping)  

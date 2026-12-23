@@ -13,8 +13,12 @@ tags:
   - "GPU kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse–Linear Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/](https://papernotes.org/ICLR2026/model_compression/sla_beyond_sparsity_in_diffusion_transformers_via_fine-tunable_sparselinear_atte/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eD8IPvNoZB](https://openreview.net/forum?id=eD8IPvNoZB)  
 **代码**: https://github.com/thu-ml/SLA  

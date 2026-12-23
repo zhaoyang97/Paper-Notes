@@ -13,8 +13,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D-Aware GANs from Unposed Images with Template Feature Field
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/](https://papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.05705](https://arxiv.org/abs/2404.05705)  
 **代码**: [有](https://XDimlab.github.io/TeFF)  

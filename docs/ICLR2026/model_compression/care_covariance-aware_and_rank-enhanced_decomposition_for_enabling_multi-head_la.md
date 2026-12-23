@@ -13,8 +13,12 @@ tags:
   - "注意力转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE: Covariance-Aware and Rank-Enhanced Decomposition for Enabling Multi-Head Latent Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/](https://papernotes.org/ICLR2026/model_compression/care_covariance-aware_and_rank-enhanced_decomposition_for_enabling_multi-head_la/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.17946](https://arxiv.org/abs/2603.17946)  
 **代码**: [FutureMLS-Lab/CARE](https://github.com/FutureMLS-Lab/CARE)  

@@ -13,8 +13,12 @@ tags:
   - "透视变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/](https://papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.17207](https://arxiv.org/abs/2504.17207)  
 **代码**: [https://github.com/KAIST-Visual-AI-Group/APC-VLM](https://github.com/KAIST-Visual-AI-Group/APC-VLM)  

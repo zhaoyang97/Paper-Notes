@@ -13,8 +13,12 @@ tags:
   - "规则-车道关联推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/](https://papernotes.org/CVPR2025/autonomous_driving/driving_by_the_rules_a_benchmark_for_integrating_traffic_sign_regulations_into_v/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.23780](https://arxiv.org/abs/2410.23780)  
 **代码**: [MIV-XJTU/MapDR](https://github.com/MIV-XJTU/MapDR)  

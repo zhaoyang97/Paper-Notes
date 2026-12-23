@@ -14,8 +14,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroBridge: Bio-Inspired Self-Supervised EEG-to-Image Decoding via Cognitive Priors and Bidirectional Semantic Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/](https://papernotes.org/AAAI2026/medical_imaging/neurobridge_bio-inspired_self-supervised_eeg-to-image_decoding_via_cognitive_pri/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06836](https://arxiv.org/abs/2511.06836)  
 **作者**: Wenjiang Zhang, Sifeng Wang, Yuwei Su, Xinyu Li, Chen Zhang, Suyu Zhong  

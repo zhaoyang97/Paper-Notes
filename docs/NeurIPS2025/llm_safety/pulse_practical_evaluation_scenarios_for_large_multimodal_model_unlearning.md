@@ -13,8 +13,12 @@ tags:
   - "评估基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PULSE: Practical Evaluation Scenarios for Large Multimodal Model Unlearning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/pulse_practical_evaluation_scenarios_for_large_multimodal_model_unlearning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.01271](https://arxiv.org/abs/2507.01271)  
 **代码**: 无  

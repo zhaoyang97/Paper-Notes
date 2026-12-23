@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScAle: Attention Head Scaling as a Minimal Adapter for Spatial Reasoning in Vision–Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/](https://papernotes.org/ECCV2026/vlm_reasoning/scale_attention_head_scaling_as_a_minimal_adapter_for_spatial_reasoning_in_visio/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29579](https://arxiv.org/abs/2606.29579)  
 **代码**: [https://github.com/rchowdhubnor/ScAle.git](https://github.com/rchowdhubnor/ScAle.git)  

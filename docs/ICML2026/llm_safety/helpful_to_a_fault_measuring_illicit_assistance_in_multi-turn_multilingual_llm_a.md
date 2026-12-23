@@ -13,8 +13,12 @@ tags:
   - "安全评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helpful to a Fault: Measuring Illicit Assistance in Multi-Turn, Multilingual LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/](https://papernotes.org/ICML2026/llm_safety/helpful_to_a_fault_measuring_illicit_assistance_in_multi-turn_multilingual_llm_a/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.16346](https://arxiv.org/abs/2602.16346)  
 **代码**: https://github.com/epfl-nlp/helpful-to-a-fault  

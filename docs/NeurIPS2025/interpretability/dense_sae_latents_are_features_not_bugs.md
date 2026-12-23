@@ -13,8 +13,12 @@ tags:
   - "Gemma 2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense SAE Latents Are Features, Not Bugs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/](https://papernotes.org/NeurIPS2025/interpretability/dense_sae_latents_are_features_not_bugs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15679](https://arxiv.org/abs/2506.15679)  
 **代码**: 无  

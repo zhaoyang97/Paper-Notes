@@ -13,8 +13,12 @@ tags:
   - "偏好反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robustness in the Face of Partial Identifiability in Reward Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/robustness_in_the_face_of_partial_identifiability_in_reward_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e4xANXjA9W](https://openreview.net/forum?id=e4xANXjA9W)  
 **代码**: https://github.com/filippolazzati/Rob-ReL  

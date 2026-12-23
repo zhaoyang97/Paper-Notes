@@ -13,8 +13,12 @@ tags:
   - "LLM-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAComp: Benchmarking Data Agents across the Full Data Intelligence Lifecycle
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/](https://papernotes.org/ICLR2026/llm_evaluation/dacomp_benchmarking_data_agents_across_the_full_data_intelligence_lifecycle/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EtzJy9yI5J](https://openreview.net/forum?id=EtzJy9yI5J)  
 **代码**: https://da-comp.github.io  

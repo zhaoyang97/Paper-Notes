@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/](https://papernotes.org/ICLR2027/multimodal_vlm/which_negatives_matter_ask_your_text_encoder_adaptive_similarity_margins_for_den/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.18521](https://arxiv.org/abs/2608.18521)  
 **OpenReview**: [https://openreview.net/forum?id=l6yQeN0R8j](https://openreview.net/forum?id=l6yQeN0R8j)  

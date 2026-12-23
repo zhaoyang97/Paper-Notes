@@ -13,8 +13,12 @@ tags:
   - "显存可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERG3R: A Divide-and-Conquer Approach to Large-Scale Neural Visual Geometry
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/](https://papernotes.org/CVPR2026/localization_slam/merg3r_a_divide-and-conquer_approach_to_large-scale_neural_visual_geometry/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_MERG3R_A_Divide-and-Conquer_Approach_to_Large-Scale_Neural_Visual_Geometry_CVPR_2026_paper.html)  
 **代码**: 待确认  

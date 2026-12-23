@@ -13,8 +13,12 @@ tags:
   - "安全推理训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/](https://papernotes.org/ICLR2026/llm_safety/self-jailbreaking_language_models_can_reason_themselves_out_of_safety_alignment_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=akbtPEZnDZ](https://openreview.net/forum?id=akbtPEZnDZ)  
 **代码**: https://github.com/BatsResearch/self-jailbreaking  

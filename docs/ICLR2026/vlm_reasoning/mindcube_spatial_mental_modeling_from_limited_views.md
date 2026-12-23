@@ -15,8 +15,12 @@ tags:
   - "VLM 空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindCube: Spatial Mental Modeling from Limited Views
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/](https://papernotes.org/ICLR2026/vlm_reasoning/mindcube_spatial_mental_modeling_from_limited_views/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0FhrtdKLtD](https://openreview.net/forum?id=0FhrtdKLtD)  
 **代码**: [项目主页 / Code / Dataset 已开源](https://openreview.net/forum?id=0FhrtdKLtD)  

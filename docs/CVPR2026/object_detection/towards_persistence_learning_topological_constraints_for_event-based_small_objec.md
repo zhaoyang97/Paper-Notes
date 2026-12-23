@@ -13,8 +13,12 @@ tags:
   - "稀疏卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Persistence: Learning Topological Constraints for Event-based Small Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/](https://papernotes.org/CVPR2026/object_detection/towards_persistence_learning_topological_constraints_for_event-based_small_objec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Towards_Persistence_Learning_Topological_Constraints_for_Event-based_Small_Object_Detection_CVPR_2026_paper.html)  
 **领域**: 目标检测 / 事件相机 / 小目标检测  

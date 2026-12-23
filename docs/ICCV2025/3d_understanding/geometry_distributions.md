@@ -13,8 +13,12 @@ tags:
   - "非水密网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/geometry_distributions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Distributions
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/geometry_distributions/](https://papernotes.org/ICCV2025/3d_understanding/geometry_distributions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16076](https://arxiv.org/abs/2411.16076)  
 **代码**: 未公开  

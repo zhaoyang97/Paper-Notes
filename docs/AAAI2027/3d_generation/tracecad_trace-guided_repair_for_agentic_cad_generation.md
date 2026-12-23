@@ -13,8 +13,12 @@ tags:
   - "修复技能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceCAD: Trace-Guided Repair for Agentic CAD Generation
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/](https://papernotes.org/AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2608.03062](https://arxiv.org/abs/2608.03062)  
 **领域**: 3D生成与编辑  

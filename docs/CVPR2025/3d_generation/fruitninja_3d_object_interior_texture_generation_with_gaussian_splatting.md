@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FruitNinja: 3D Object Interior Texture Generation with Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_generation/fruitninja_3d_object_interior_texture_generation_with_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12089](https://arxiv.org/abs/2411.12089)  
 **代码**: 无（计划发布）  

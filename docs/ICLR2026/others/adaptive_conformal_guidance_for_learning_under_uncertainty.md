@@ -12,8 +12,12 @@ tags:
   - "模仿引导强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Conformal Guidance for Learning under Uncertainty
 
+**网页版**: [https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/](https://papernotes.org/ICLR2026/others/adaptive_conformal_guidance_for_learning_under_uncertainty/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1gxP0WtOoO](https://openreview.net/forum?id=1gxP0WtOoO)  
 **代码**: 待确认  

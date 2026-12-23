@@ -13,8 +13,12 @@ tags:
   - "位置服务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tool4POI: A Tool-Augmented LLM Framework for Next POI Recommendation
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/](https://papernotes.org/AAAI2026/recommender/tool4poi_a_tool-augmented_llm_framework_for_next_poi_recommendation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06405](https://arxiv.org/abs/2511.06405)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Interventions on Continuous Variables: A Case Study on Verb Bias in Steering LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/](https://papernotes.org/EMNLP2026/interpretability/causal_interventions_on_continuous_variables_a_case_study_on_verb_bias_in_steeri/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.989/)  
 **代码**: [https://github.com/herbert-zhou/contVar_intervention_ICL.git](https://github.com/herbert-zhou/contVar_intervention_ICL.git)  

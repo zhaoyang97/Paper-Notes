@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TP-MDDN: Task-Preferenced Multi-Demand-Driven Navigation with Autonomous Decision-Making
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/](https://papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.17225](https://arxiv.org/abs/2511.17225)  
 **代码**: 暂无  

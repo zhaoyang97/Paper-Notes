@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModuSeg: Decoupling Object Discovery and Semantic Retrieval for Training-Free Weakly Supervised Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/](https://papernotes.org/ECCV2026/segmentation/moduseg_decoupling_object_discovery_and_semantic_retrieval_for_training-free_wea/)  
 **会议**: ECCV2026  
 **arXiv**: [2604.07021](https://arxiv.org/abs/2604.07021)  
 **代码**: [https://github.com/Autumnair007/ModuSeg](https://github.com/Autumnair007/ModuSeg)  

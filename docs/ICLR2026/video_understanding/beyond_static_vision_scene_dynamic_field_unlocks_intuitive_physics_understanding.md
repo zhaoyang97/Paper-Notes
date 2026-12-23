@@ -13,8 +13,12 @@ tags:
   - "多任务微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Static Vision: Scene Dynamic Field Unlocks Intuitive Physics Understanding in Multi-modal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/](https://papernotes.org/ICLR2026/video_understanding/beyond_static_vision_scene_dynamic_field_unlocks_intuitive_physics_understanding/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Ax02eR2c3d](https://openreview.net/forum?id=Ax02eR2c3d)  
 **代码**: https://github.com/andylinx/Scene-Dynamic-Field  

@@ -14,8 +14,12 @@ tags:
   - "triplet loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperEdit: Rectifying and Facilitating Supervision for Instruction-Based Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/](https://papernotes.org/ICCV2025/image_generation/superedit_rectifying_and_facilitating_supervision_for_instruction-based_image_ed/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.02370](https://arxiv.org/abs/2505.02370)  
 **领域**: 扩散模型·图像编辑  

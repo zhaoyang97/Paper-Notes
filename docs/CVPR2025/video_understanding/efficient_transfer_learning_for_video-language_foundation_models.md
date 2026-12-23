@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Transfer Learning for Video-language Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/](https://papernotes.org/CVPR2025/video_understanding/efficient_transfer_learning_for_video-language_foundation_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11223](https://arxiv.org/abs/2411.11223)  
 **代码**: [https://github.com/chenhaoxing/ETL4Video](https://github.com/chenhaoxing/ETL4Video)  

@@ -12,8 +12,12 @@ tags:
   - "数据效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Little Human Data Goes A Long Way
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/](https://papernotes.org/ACL2025/others/a_little_human_data_goes_a_long_way/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.13098](https://arxiv.org/abs/2410.13098)  
 **代码**: [GitHub](https://github.com/DhananjayAshok/LittleHumanData)  

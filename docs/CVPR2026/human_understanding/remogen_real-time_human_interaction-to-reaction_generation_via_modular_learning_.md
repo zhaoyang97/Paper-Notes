@@ -13,8 +13,12 @@ tags:
   - "人人/人场景交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoGen: Real-time Human Interaction-to-Reaction Generation via Modular Learning from Diverse Data
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/](https://papernotes.org/CVPR2026/human_understanding/remogen_real-time_human_interaction-to-reaction_generation_via_modular_learning_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01082](https://arxiv.org/abs/2604.01082)  
 **代码**: 无  

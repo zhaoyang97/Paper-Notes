@@ -13,8 +13,12 @@ tags:
   - "IoU评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSite: The First Cross-Structure Dataset and Learning Framework for End-to-End Ligand Binding Site Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/](https://papernotes.org/NeurIPS2025/computational_biology/unisite_the_first_cross-structure_dataset_and_learning_framework_for_end-to-end_/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.03237](https://arxiv.org/abs/2506.03237)  
 **代码**: [GitHub](https://github.com/quanlin-wu/unisite)  

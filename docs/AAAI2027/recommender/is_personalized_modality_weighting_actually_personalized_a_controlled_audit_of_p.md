@@ -12,8 +12,12 @@ tags:
   - "排序评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Personalized Modality Weighting Actually Personalized? A Controlled Audit of Personalization Claims in Multimodal Recommenders
 
+**网页版**: [https://papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/](https://papernotes.org/AAAI2027/recommender/is_personalized_modality_weighting_actually_personalized_a_controlled_audit_of_p/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2608.05655](https://arxiv.org/abs/2608.05655)  
 **代码**: [https://github.com/ziyi0227/personalized-modality-weighting-audit](https://github.com/ziyi0227/personalized-modality-weighting-audit)  

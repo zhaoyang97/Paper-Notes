@@ -13,8 +13,12 @@ tags:
   - "跨embodiment迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLZero: Direct Policy Inference from Language Without In-Domain Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/](https://papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.05718](https://arxiv.org/abs/2412.05718)  
 **代码**: 无  

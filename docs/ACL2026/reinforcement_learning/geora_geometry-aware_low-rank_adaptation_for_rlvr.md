@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoRA: Geometry-Aware Low-Rank Adaptation for RLVR
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/](https://papernotes.org/ACL2026/reinforcement_learning/geora_geometry-aware_low-rank_adaptation_for_rlvr/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.09361](https://arxiv.org/abs/2601.09361)  
 **代码**: 无  

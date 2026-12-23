@@ -13,8 +13,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Commonsense Knowledge with Negation: A Resource to Enhance Negation Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/](https://papernotes.org/ACL2026/llm_nlp/commonsense_knowledge_with_negation_a_resource_to_enhance_negation_understanding/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19921](https://arxiv.org/abs/2604.19921)  
 **代码**: [https://github.com/wang-zijie/commonsense_with_negation](https://github.com/wang-zijie/commonsense_with_negation)  

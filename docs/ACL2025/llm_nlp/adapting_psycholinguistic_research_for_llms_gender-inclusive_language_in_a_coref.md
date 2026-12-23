@@ -13,8 +13,12 @@ tags:
   - "德语"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Psycholinguistic Research for LLMs: Gender-Inclusive Language in a Coreference Context
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/](https://papernotes.org/ACL2025/llm_nlp/adapting_psycholinguistic_research_for_llms_gender-inclusive_language_in_a_coref/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13120](https://arxiv.org/abs/2502.13120)  
 **代码**: [https://github.com/marionbartl/GIL-coref-context](https://github.com/marionbartl/GIL-coref-context)  

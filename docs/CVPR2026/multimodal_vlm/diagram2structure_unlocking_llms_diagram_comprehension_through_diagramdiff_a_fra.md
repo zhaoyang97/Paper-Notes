@@ -13,8 +13,12 @@ tags:
   - "LLM图表问答与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagram2Structure: Unlocking LLMs' Diagram Comprehension through DiagramDiff, a Framework for Structuring Offline Diagrams
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/](https://papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Diagram2Structure_Unlocking_LLMs_Diagram_Comprehension_through_DiagramDiff_a_Framework_for_CVPR_2026_paper.html)  
 **代码**: 待确认  

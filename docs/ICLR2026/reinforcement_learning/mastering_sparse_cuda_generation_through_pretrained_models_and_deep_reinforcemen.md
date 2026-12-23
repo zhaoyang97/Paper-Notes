@@ -14,8 +14,12 @@ tags:
   - "稀疏矩阵嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mastering Sparse CUDA Generation through Pretrained Models and Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/](https://papernotes.org/ICLR2026/reinforcement_learning/mastering_sparse_cuda_generation_through_pretrained_models_and_deep_reinforcemen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VdLEaGPYWT](https://openreview.net/forum?id=VdLEaGPYWT)  
 **代码**: [https://github.com/QiWu-NCIC/SparseRL](https://github.com/QiWu-NCIC/SparseRL)  

@@ -13,8 +13,12 @@ tags:
   - "困惑度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Linguistic Acceptability Judgments of Autoregressive Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/](https://papernotes.org/ACL2025/llm_nlp/comparing_linguistic_acceptability_judgments_of_autoregressive_language_models/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM/NLP  

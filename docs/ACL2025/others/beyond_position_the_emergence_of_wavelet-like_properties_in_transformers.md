@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Position: the emergence of wavelet-like properties in Transformers
 
+**网页版**: [https://papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/](https://papernotes.org/ACL2025/others/beyond_position_the_emergence_of_wavelet-like_properties_in_transformers/)  
 **会议**: ACL2025  
 **arXiv**: [2410.18067](https://arxiv.org/abs/2410.18067)  
 **代码**: -  

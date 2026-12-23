@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point-SRA: Self-Representation Alignment for 3D Representation Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/](https://papernotes.org/AAAI2026/3d_understanding/point-sra_self-representation_alignment_for_3d_representation_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.01746](https://arxiv.org/abs/2601.01746)  
 **代码**: 待确认  

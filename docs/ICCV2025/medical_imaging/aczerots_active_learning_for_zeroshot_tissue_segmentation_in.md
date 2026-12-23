@@ -13,8 +13,12 @@ tags:
   - "原型引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AcZeroTS: Active Learning for Zero-shot Tissue Segmentation in Pathology Images
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/](https://papernotes.org/ICCV2025/medical_imaging/aczerots_active_learning_for_zeroshot_tissue_segmentation_in/)  
 **会议**: ICCV 2025 (pp. 23508-23518)  
 **CVF**: [链接](https://openaccess.thecvf.com/content/ICCV2025/html/Tang_AcZeroTS_Active_Learning_for_Zero-shot_Tissue_Segmentation_in_Pathology_Images_ICCV_2025_paper.html)  
 **作者**: Jiao Tang, Junjie Zhou, Bo Qian, Peng Wan, Yingli Zuo, Wei Shao, Daoqiang Zhang  

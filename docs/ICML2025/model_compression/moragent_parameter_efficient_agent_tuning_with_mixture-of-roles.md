@@ -13,8 +13,12 @@ tags:
   - "Function Calling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRAgent: Parameter Efficient Agent Tuning with Mixture-of-Roles
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/](https://papernotes.org/ICML2025/model_compression/moragent_parameter_efficient_agent_tuning_with_mixture-of-roles/)  
 **会议**: ICML2025  
 **arXiv**: [2512.21708](https://arxiv.org/abs/2512.21708)  
 **代码**: [https://mor-agent.github.io/](https://mor-agent.github.io/)  

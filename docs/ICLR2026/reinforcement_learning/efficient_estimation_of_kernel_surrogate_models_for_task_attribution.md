@@ -13,8 +13,12 @@ tags:
   - "kernel ridge regression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Estimation of Kernel Surrogate Models for Task Attribution
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/](https://papernotes.org/ICLR2026/reinforcement_learning/efficient_estimation_of_kernel_surrogate_models_for_task_attribution/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03783](https://arxiv.org/abs/2602.03783)  
 **代码**: [https://github.com/VirtuosoResearch/Kernel-surrogate-models](https://github.com/VirtuosoResearch/Kernel-surrogate-models)  

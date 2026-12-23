@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SlotLifter: Slot-guided Feature Lifting for Learning Object-centric Radiance Fields
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/](https://papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.06697](https://arxiv.org/abs/2408.06697)  
 **代码**: [项目页面](https://slotlifter.github.io)  

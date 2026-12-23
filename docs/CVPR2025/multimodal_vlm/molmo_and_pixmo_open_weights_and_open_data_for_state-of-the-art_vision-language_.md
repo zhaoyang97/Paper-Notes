@@ -13,8 +13,12 @@ tags:
   - "多模态预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/](https://papernotes.org/CVPR2025/multimodal_vlm/molmo_and_pixmo_open_weights_and_open_data_for_state-of-the-art_vision-language_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.17146](https://arxiv.org/abs/2409.17146)  
 **代码**: [https://github.com/allenai/molmo](https://github.com/allenai/molmo)  

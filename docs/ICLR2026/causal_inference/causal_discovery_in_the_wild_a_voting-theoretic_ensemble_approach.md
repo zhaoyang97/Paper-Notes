@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery in the Wild: A Voting-Theoretic Ensemble Approach
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/](https://papernotes.org/ICLR2026/causal_inference/causal_discovery_in_the_wild_a_voting-theoretic_ensemble_approach/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WtbPaWO8lH](https://openreview.net/forum?id=WtbPaWO8lH)  
 **代码**: https://github.com/isVy08/Causal-Bayes-Ensemble  

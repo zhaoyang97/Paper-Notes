@@ -12,8 +12,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Kernel Regression Learning Curves from Only Raw Data Statistics
 
+**网页版**: [https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/](https://papernotes.org/ICLR2026/others/predicting_kernel_regression_learning_curves_from_only_raw_data_statistics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.14878](https://arxiv.org/abs/2510.14878)  
 **代码**: [https://github.com/JoeyTurn/hermite-eigenstructure-ansatz](https://github.com/JoeyTurn/hermite-eigenstructure-ansatz)  

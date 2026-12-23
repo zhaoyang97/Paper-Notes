@@ -13,8 +13,12 @@ tags:
   - "医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing SAM with Efficient Prompting and Preference Optimization for Semi-supervised Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/](https://papernotes.org/CVPR2025/medical_imaging/sam_dpo_semi_supervised/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04639](https://arxiv.org/abs/2503.04639)  
 **代码**: 无  

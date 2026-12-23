@@ -15,8 +15,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/](https://papernotes.org/AAAI2026/computational_biology/spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2603.06186](https://arxiv.org/abs/2603.06186)  
 **代码**: [github.com/wenwenmin/SpaCRD](https://github.com/wenwenmin/SpaCRD)  

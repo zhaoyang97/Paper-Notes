@@ -13,8 +13,12 @@ tags:
   - "DRL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Policy-Space Response Oracles for Two-Player Zero-Sum Games
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/](https://papernotes.org/ICML2026/reinforcement_learning/global_policy-space_response_oracles_for_two-player_zero-sum_games/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28273](https://arxiv.org/abs/2605.28273)  
 **代码**: https://github.com/Zhangjy1997/GlobalPSRO (有)  

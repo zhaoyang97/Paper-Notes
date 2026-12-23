@@ -7,7 +7,12 @@ tags:
   - "医疗NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models
+
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/](https://papernotes.org/NeurIPS2025/medical_nlp/position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/)  
 
 ## 元信息
 - **会议**: NeurIPS 2025

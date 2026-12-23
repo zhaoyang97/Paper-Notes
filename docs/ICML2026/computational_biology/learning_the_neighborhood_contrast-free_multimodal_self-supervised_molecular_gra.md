@@ -13,8 +13,12 @@ tags:
   - "3D 构象"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Neighborhood: Contrast-Free Multimodal Self-Supervised Molecular Graph Pretraining
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/](https://papernotes.org/ICML2026/computational_biology/learning_the_neighborhood_contrast-free_multimodal_self-supervised_molecular_gra/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.22468](https://arxiv.org/abs/2509.22468)  
 **代码**: https://github.com/ariguiba/C-FREE  

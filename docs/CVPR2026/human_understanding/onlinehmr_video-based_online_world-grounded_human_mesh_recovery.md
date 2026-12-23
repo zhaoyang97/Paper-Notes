@@ -14,8 +14,12 @@ tags:
   - "KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OnlineHMR: Video-based Online World-Grounded Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/](https://papernotes.org/CVPR2026/human_understanding/onlinehmr_video-based_online_world-grounded_human_mesh_recovery/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17355](https://arxiv.org/abs/2603.17355)  
 **代码**: [GitHub](https://tsukasane.github.io/Video-OnlineHMR/)  

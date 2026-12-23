@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smoothed Preference Optimization via ReNoise Inversion for Aligning Diffusion Models with Varied Human Preferences
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/](https://papernotes.org/ICML2025/image_generation/smoothed_preference_optimization_via_renoise_inversion_for_aligning_diffusion_mo/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.02698](https://arxiv.org/abs/2506.02698)  
 **代码**: [项目页面](https://jaydenlyh.github.io/SmPO-project-page/)  

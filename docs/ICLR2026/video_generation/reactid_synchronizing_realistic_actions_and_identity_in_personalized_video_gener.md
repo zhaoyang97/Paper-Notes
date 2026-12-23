@@ -13,8 +13,12 @@ tags:
   - "RoPE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReactID: Synchronizing Realistic Actions and Identity in Personalized Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/](https://papernotes.org/ICLR2026/video_generation/reactid_synchronizing_realistic_actions_and_identity_in_personalized_video_gener/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yn0Wu7NsTa](https://openreview.net/forum?id=yn0Wu7NsTa)  
 **代码**: 无  

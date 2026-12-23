@@ -13,8 +13,12 @@ tags:
   - "text-to-image"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conjuring Semantic Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/](https://papernotes.org/ICLR2026/interpretability/conjuring_semantic_similarity/)  
 **会议**: ICLR2026  
 **arXiv**: [2410.16431](https://arxiv.org/abs/2410.16431)  
 **代码**: 待确认  

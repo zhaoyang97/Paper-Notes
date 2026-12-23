@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Minimax Theory for Strictly Feasible Reinforcement Learning in Factored CMDPs
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/](https://papernotes.org/AAAI2027/reinforcement_learning/a_minimax_theory_for_strictly_feasible_reinforcement_learning_in_factored_cmdps/)  
 **会议**: AAAI 2027（录用为作者声明）  
 **arXiv**: [2612.09261](https://arxiv.org/abs/2612.09261)  
 **领域**: 强化学习  

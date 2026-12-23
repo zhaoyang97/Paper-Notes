@@ -12,8 +12,12 @@ tags:
   - "prior generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BlurDM: A Blur Diffusion Model for Image Deblurring
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/](https://papernotes.org/NeurIPS2025/image_generation/blurdm_a_blur_diffusion_model_for_image_deblurring/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.03979](https://arxiv.org/abs/2512.03979)  
 **代码**: [https://jin-ting-he.github.io/BlurDM/](https://jin-ting-he.github.io/BlurDM/)  

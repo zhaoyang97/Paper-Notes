@@ -13,8 +13,12 @@ tags:
   - "LLM-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/](https://papernotes.org/NeurIPS2026/medical_nlp/medmarks_a_comprehensive_open_source_llm_benchmark_suite_for_medical_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.01417](https://arxiv.org/abs/2605.01417)  
 **代码**: [https://github.com/MedARC-AI/Medmarks](https://github.com/MedARC-AI/Medmarks)  

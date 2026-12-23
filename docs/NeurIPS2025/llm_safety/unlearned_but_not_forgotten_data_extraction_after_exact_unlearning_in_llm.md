@@ -13,8 +13,12 @@ tags:
   - "精确遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearned but Not Forgotten: Data Extraction after Exact Unlearning in LLM
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/](https://papernotes.org/NeurIPS2025/llm_safety/unlearned_but_not_forgotten_data_extraction_after_exact_unlearning_in_llm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24379](https://arxiv.org/abs/2505.24379)  
 **代码**: [GitHub](https://github.com/Nicholas0228/unlearned_data_extraction_llm)  

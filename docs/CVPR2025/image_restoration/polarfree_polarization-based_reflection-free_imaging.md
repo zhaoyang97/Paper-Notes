@@ -13,8 +13,12 @@ tags:
   - "频域损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolarFree: Polarization-based Reflection-Free Imaging
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/](https://papernotes.org/CVPR2025/image_restoration/polarfree_polarization-based_reflection-free_imaging/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18055](https://arxiv.org/abs/2503.18055)  
 **代码**: [https://github.com/mdyao/PolarFree](https://github.com/mdyao/PolarFree)  

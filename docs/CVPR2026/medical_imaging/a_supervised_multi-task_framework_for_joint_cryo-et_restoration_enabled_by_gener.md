@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Supervised Multi-task Framework for Joint cryo-ET Restoration Enabled by Generative Physical Simulation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/](https://papernotes.org/CVPR2026/medical_imaging/a_supervised_multi-task_framework_for_joint_cryo-et_restoration_enabled_by_gener/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_A_Supervised_Multi-task_Framework_for_Joint_cryo-ET_Restoration_Enabled_by_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZhidongYang/CryoDeRec  

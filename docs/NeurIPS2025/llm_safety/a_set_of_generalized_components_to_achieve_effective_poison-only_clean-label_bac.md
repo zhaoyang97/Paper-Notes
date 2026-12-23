@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Set of Generalized Components to Achieve Effective Poison-only Clean-label Backdoor Attacks with Collaborative Sample Selection and Triggers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/](https://papernotes.org/NeurIPS2025/llm_safety/a_set_of_generalized_components_to_achieve_effective_poison-only_clean-label_bac/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19947](https://arxiv.org/abs/2509.19947)  
 **代码**: [https://github.com/HITSZ-wzx/GeneralComponents](https://github.com/HITSZ-wzx/GeneralComponents)  

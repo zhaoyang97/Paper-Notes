@@ -15,8 +15,12 @@ tags:
   - "单样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/](https://papernotes.org/ICLR2026/learning_theory/learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DyDTtBUBEd](https://openreview.net/forum?id=DyDTtBUBEd)  
 **论文**: [OpenReview](https://openreview.net/forum?id=DyDTtBUBEd)  

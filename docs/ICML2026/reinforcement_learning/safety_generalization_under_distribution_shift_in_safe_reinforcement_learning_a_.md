@@ -13,8 +13,12 @@ tags:
   - "糖尿病决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Generalization Under Distribution Shift in Safe Reinforcement Learning: A Diabetes Testbed
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/](https://papernotes.org/ICML2026/reinforcement_learning/safety_generalization_under_distribution_shift_in_safe_reinforcement_learning_a_/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21094](https://arxiv.org/abs/2601.21094)  
 **代码**: GlucoSim + GlucoAlg (GitHub, safe-autonomy-lab)  

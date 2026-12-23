@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPixel: Unified Object Referring and Segmentation for Pixel-Level Visual Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/](https://papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18094](https://arxiv.org/abs/2509.18094)  
 **代码**: [项目主页](https://polyu-chenlab.github.io/unipixel/)  

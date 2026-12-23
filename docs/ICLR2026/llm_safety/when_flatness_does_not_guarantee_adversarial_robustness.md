@@ -13,8 +13,12 @@ tags:
   - "梯度遮蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Flatness Does (Not) Guarantee Adversarial Robustness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/](https://papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sptCQnKS9X](https://openreview.net/forum?id=sptCQnKS9X)  
 **代码**: 未公开  

@@ -15,8 +15,12 @@ tags:
   - "规划能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Models, Graph Searching, and Supervision Adulteration: When More Supervision is Less and How to Make More More
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/](https://papernotes.org/ACL2025/llm_nlp/lm_graph_search_supervision/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10542](https://arxiv.org/abs/2503.10542)  
 **代码**: 无  

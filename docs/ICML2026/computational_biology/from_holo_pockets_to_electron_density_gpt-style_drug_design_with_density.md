@@ -13,8 +13,12 @@ tags:
   - "GPT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Holo Pockets to Electron Density: GPT-style Drug Design with Density
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/](https://papernotes.org/ICML2026/computational_biology/from_holo_pockets_to_electron_density_gpt-style_drug_design_with_density/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08767](https://arxiv.org/abs/2605.08767)  
 **代码**: https://jiahaochen1.github.io/EDMolGPT_Page/ (有项目页)  

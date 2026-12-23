@@ -13,8 +13,12 @@ tags:
   - "重尾生成建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Noise to Data: Generative Flows from Learned 1D Processes
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/](https://papernotes.org/ICML2026/image_generation/adapting_noise_to_data_generative_flows_from_1d_processes/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.12636](https://arxiv.org/abs/2510.12636)  
 **代码**: https://github.com/TUB-Angewandte-Mathematik/Adapting-Noise  

@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReManNet: A Riemannian Manifold Network for Monocular 3D Lane Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/](https://papernotes.org/CVPR2026/autonomous_driving/remannet_a_riemannian_manifold_network_for_monocular_3d_lane_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hong_ReManNet_A_Riemannian_Manifold_Network_for_Monocular_3D_Lane_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/changehome717/ReManNet  

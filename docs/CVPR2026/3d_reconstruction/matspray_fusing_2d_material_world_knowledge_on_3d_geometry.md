@@ -13,8 +13,12 @@ tags:
   - "可重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatSpray: Fusing 2D Material World Knowledge on 3D Geometry
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/](https://papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Langsteiner_MatSpray_Fusing_2D_Material_World_Knowledge_on_3D_Geometry_CVPR_2026_paper.html)  
 **代码**: 项目页 https://matspray.jdihlmann.com/  

@@ -13,8 +13,12 @@ tags:
   - "闭环反应式控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/](https://papernotes.org/ICLR2027/robotics/revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.15938](https://arxiv.org/abs/2608.15938)  
 **OpenReview**: [https://openreview.net/forum?id=E8kCaahqbf](https://openreview.net/forum?id=E8kCaahqbf)  

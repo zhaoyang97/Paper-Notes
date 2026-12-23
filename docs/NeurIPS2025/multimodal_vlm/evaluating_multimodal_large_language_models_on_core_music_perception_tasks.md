@@ -13,8 +13,12 @@ tags:
   - "LogicLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Multimodal Large Language Models on Core Music Perception Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/](https://papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22455](https://arxiv.org/abs/2510.22455)  
 **代码**: 无（数据来源于 The MUSE Benchmark）  

@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quadratic Direct Forecast for Training Multi-Step Time-Series Forecast Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/](https://papernotes.org/ICLR2026/time_series/quadratic_direct_forecast_for_training_multi-step_time-series_forecast_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vpO8n9AqEG](https://openreview.net/forum?id=vpO8n9AqEG)  
 **代码**: https://github.com/Master-PLC/QDF  

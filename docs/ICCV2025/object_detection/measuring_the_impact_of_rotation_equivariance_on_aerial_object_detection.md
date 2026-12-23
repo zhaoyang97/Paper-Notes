@@ -13,8 +13,12 @@ tags:
   - "多分支检测头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring the Impact of Rotation Equivariance on Aerial Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/](https://papernotes.org/ICCV2025/object_detection/measuring_the_impact_of_rotation_equivariance_on_aerial_object_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.09896](https://arxiv.org/abs/2507.09896)  
 **代码**: [GitHub](https://github.com/Nu1sance/MessDet)  

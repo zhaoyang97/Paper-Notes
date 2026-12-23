@@ -13,8 +13,12 @@ tags:
   - "文本-图像对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagine and Seek: Improving Composed Image Retrieval with an Imagined Proxy
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/](https://papernotes.org/CVPR2025/llm_nlp/imagine_and_seek_improving_composed_image_retrieval_with_an_imagined_proxy/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16752](https://arxiv.org/abs/2411.16752)  
 **代码**: 待确认  

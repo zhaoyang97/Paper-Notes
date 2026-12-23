@@ -13,8 +13,12 @@ tags:
   - "高分辨率表面重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High Resolution UDF Meshing via Iterative Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/](https://papernotes.org/NeurIPS2025/3d_reconstruction/high_resolution_udf_meshing_via_iterative_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17212](https://arxiv.org/abs/2509.17212)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "长时一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamActor-M1: Holistic, Expressive and Robust Human Image Animation with Hybrid Guidance
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/](https://papernotes.org/ICCV2025/human_understanding/dreamactor-m1_holistic_expressive_and_robust_human_image_animation_with_hybrid_g/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.01724](https://arxiv.org/abs/2504.01724)  
 **代码**: 无（项目页面: [https://grisoon.github.io/DreamActor-M1/](https://grisoon.github.io/DreamActor-M1/)）  

@@ -13,8 +13,12 @@ tags:
   - "Coconut"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning by Superposition: A Theoretical Perspective on Chain of Continuous Thought
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/](https://papernotes.org/NeurIPS2025/interpretability/reasoning_by_superposition_a_theoretical_perspective_on_chain_of_continuous_thou/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12514](https://arxiv.org/abs/2505.12514)  
 **代码**: [GitHub](https://github.com/Ber666/reasoning-by-superposition)  

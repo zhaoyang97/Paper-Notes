@@ -13,8 +13,12 @@ tags:
   - "可学习几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Normalize on the SPD Manifold under Bures-Wasserstein Geometry
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/](https://papernotes.org/CVPR2025/self_supervised/learning_to_normalize_on_the_spd_manifold_under_bures-wasserstein_geometry/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00660](https://arxiv.org/abs/2504.00660)  
 **代码**: [https://github.com/jjscc/GBWBN](https://github.com/jjscc/GBWBN)  

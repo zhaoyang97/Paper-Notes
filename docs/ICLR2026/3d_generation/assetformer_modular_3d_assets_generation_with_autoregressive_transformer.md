@@ -14,8 +14,12 @@ tags:
   - "text-to-3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssetFormer: Modular 3D Assets Generation with Autoregressive Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/](https://papernotes.org/ICLR2026/3d_generation/assetformer_modular_3d_assets_generation_with_autoregressive_transformer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.12100](https://arxiv.org/abs/2602.12100)  
 **代码**: [https://github.com/Advocate99/AssetFormer](https://github.com/Advocate99/AssetFormer)  

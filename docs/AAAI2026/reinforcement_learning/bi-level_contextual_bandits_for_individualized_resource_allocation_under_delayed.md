@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Level Contextual Bandits for Individualized Resource Allocation under Delayed Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/](https://papernotes.org/AAAI2026/reinforcement_learning/bi-level_contextual_bandits_for_individualized_resource_allocation_under_delayed/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10572](https://arxiv.org/abs/2511.10572)  
 **代码**: [GitHub](https://github.com/sinatorrr/MAB)  

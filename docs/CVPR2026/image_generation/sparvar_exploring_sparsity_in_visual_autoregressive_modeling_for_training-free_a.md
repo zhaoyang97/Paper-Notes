@@ -13,8 +13,12 @@ tags:
   - "KV Cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparVAR: Exploring Sparsity in Visual Autoregressive Modeling for Training-Free Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/](https://papernotes.org/CVPR2026/image_generation/sparvar_exploring_sparsity_in_visual_autoregressive_modeling_for_training-free_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.04361](https://arxiv.org/abs/2602.04361)  
 **代码**: [SparVAR](https://github.com/AnyLLM/SparVAR)  

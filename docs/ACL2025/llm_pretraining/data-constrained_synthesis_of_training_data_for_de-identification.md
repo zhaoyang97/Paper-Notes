@@ -13,8 +13,12 @@ tags:
   - "PII检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Constrained Synthesis of Training Data for De-Identification
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/](https://papernotes.org/ACL2025/llm_pretraining/data-constrained_synthesis_of_training_data_for_de-identification/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14677](https://arxiv.org/abs/2502.14677)  
 **代码**: 无  

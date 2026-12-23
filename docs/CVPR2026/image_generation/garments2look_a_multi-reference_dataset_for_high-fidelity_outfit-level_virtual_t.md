@@ -12,8 +12,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Garments2Look: A Multi-Reference Dataset for High-Fidelity Outfit-Level Virtual Try-On with Clothing and Accessories
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/](https://papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14153](https://arxiv.org/abs/2603.14153)  
 **代码**: [GitHub](https://github.com/ArtmeScienceLab/Garments2Look)  

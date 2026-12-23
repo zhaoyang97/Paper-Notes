@@ -12,8 +12,12 @@ tags:
   - "轻量探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICR Probe: Tracking Hidden State Dynamics for Reliable Hallucination Detection in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/](https://papernotes.org/ACL2025/hallucination/icr_probe_tracking_hidden_state_dynamics_for_reliable_hallucination_detection_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.16488](https://arxiv.org/abs/2507.16488)  
 **代码**: [https://github.com/XavierZhang2002/ICR_Probe](https://github.com/XavierZhang2002/ICR_Probe)  

@@ -7,7 +7,12 @@ tags:
   - "医疗NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation
+
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/](https://papernotes.org/NeurIPS2025/medical_nlp/llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/)  
 
 ## 元信息
 - **会议**: NeurIPS 2025

@@ -14,8 +14,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SQL-R1: Training Natural Language to SQL Reasoning Model By Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/](https://papernotes.org/NeurIPS2025/llm_reasoning/sql-r1_training_natural_language_to_sql_reasoning_model_by_reinforcement_learnin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.08600](https://arxiv.org/abs/2504.08600)  
 **代码**: [https://github.com/IDEA-FinAI/SQL-R1](https://github.com/IDEA-FinAI/SQL-R1)  

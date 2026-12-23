@@ -13,8 +13,12 @@ tags:
   - "线性最大化预言机 (LMO)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Muon: Spectral Optimization on Riemannian Matrix Manifolds
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/](https://papernotes.org/NeurIPS2026/optimization/intrinsic_muon_spectral_optimization_on_riemannian_matrix_manifolds/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09238](https://arxiv.org/abs/2605.09238)  
 **代码**: [https://github.com/1bang118/manifold-intrinsic-muon](https://github.com/1bang118/manifold-intrinsic-muon)  

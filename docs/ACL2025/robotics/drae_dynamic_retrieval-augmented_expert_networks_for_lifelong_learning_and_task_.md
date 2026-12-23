@@ -14,8 +14,12 @@ tags:
   - "DPMM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics
 
+**网页版**: [https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/](https://papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.04661](https://arxiv.org/abs/2507.04661)  
 **代码**: 无  

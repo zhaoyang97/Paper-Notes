@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/](https://papernotes.org/ICLR2026/llm_efficiency/xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.02228](https://arxiv.org/abs/2510.02228)  
 **代码**: [NX-AI/xlstm_scaling_laws](https://github.com/NX-AI/xlstm_scaling_laws)  

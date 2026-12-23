@@ -13,8 +13,12 @@ tags:
   - "动态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMIT-ADM+S at the MMU-RAG NeurIPS 2025 Competition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/](https://papernotes.org/NeurIPS2025/information_retrieval/rmit-adms_at_the_mmu-rag_neurips_2025_competition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.20735](https://arxiv.org/abs/2602.20735)  
 **代码**: [GitHub](https://github.com/rmit-ir/NeurIPS-MMU-RAG)  

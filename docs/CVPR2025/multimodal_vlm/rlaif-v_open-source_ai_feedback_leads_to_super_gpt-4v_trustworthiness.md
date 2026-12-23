@@ -13,8 +13,12 @@ tags:
   - "推理时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLAIF-V: Open-Source AI Feedback Leads to Super GPT-4V Trustworthiness
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/](https://papernotes.org/CVPR2025/multimodal_vlm/rlaif-v_open-source_ai_feedback_leads_to_super_gpt-4v_trustworthiness/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.17220](https://arxiv.org/abs/2405.17220)  
 **代码**: [https://github.com/RLHF-V/RLAIF-V](https://github.com/RLHF-V/RLAIF-V)  

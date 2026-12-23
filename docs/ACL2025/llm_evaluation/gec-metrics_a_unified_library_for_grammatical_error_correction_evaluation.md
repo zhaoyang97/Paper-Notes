@@ -13,8 +13,12 @@ tags:
   - "评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # gec-metrics: A Unified Library for Grammatical Error Correction Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/gec-metrics_a_unified_library_for_grammatical_error_correction_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19388](https://arxiv.org/abs/2505.19388)  
 **代码**: [GitHub](https://github.com/gotutiyan/gec-metrics)  

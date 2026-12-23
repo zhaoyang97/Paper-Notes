@@ -13,8 +13,12 @@ tags:
   - "跨模态时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoTwin: Dreaming Body and View in First Person
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/](https://papernotes.org/ICLR2026/video_generation/egotwin_dreaming_body_and_view_in_first_person/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFJkvv3zMi](https://openreview.net/forum?id=QFJkvv3zMi)  
 **代码**: https://egotwin.pages.dev/（项目页，代码仓库未明确公开）  

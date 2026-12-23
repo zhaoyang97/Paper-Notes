@@ -13,8 +13,12 @@ tags:
   - "Mass Spectrometry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Imputation before Prediction: A New Computational Paradigm for De Novo Peptide Sequencing
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/](https://papernotes.org/ICML2025/computational_biology/latent_imputation_before_prediction_a_new_computational_paradigm_for_de_novo_pep/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.17524](https://arxiv.org/abs/2505.17524)  
 **代码**: [https://github.com/usr922/LIPNovo](https://github.com/usr922/LIPNovo)  

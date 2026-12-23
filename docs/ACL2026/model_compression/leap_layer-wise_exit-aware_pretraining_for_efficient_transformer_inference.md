@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAP: Layer-wise Exit-Aware Pretraining for Efficient Transformer Inference
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/](https://papernotes.org/ACL2026/model_compression/leap_layer-wise_exit-aware_pretraining_for_efficient_transformer_inference/)  
 **会议**: ACL 2026 (Industry Track · Emerging)  
 **arXiv**: [2605.01058](https://arxiv.org/abs/2605.01058)  
 **代码**: 待确认  

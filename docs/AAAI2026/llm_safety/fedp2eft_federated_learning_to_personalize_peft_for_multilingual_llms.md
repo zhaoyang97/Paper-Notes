@@ -13,8 +13,12 @@ tags:
   - "Bayesian稀疏选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedP²EFT: Federated Learning to Personalize PEFT for Multilingual LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/](https://papernotes.org/AAAI2026/llm_safety/fedp2eft_federated_learning_to_personalize_peft_for_multilingual_llms/)  
 **会议**: AAAI2026  
 **arXiv**: [2502.04387](https://arxiv.org/abs/2502.04387)  
 **作者**: Royson Lee, Minyoung Kim, Fady Rezk, Rui Li, Stylianos I. Venieris, Timothy Hospedales (Samsung AI / Univ. of Edinburgh)  

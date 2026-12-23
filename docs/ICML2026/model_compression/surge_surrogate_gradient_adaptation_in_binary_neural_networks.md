@@ -13,8 +13,12 @@ tags:
   - "自适应梯度缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SURGE: Surrogate Gradient Adaptation in Binary Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/](https://papernotes.org/ICML2026/model_compression/surge_surrogate_gradient_adaptation_in_binary_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10989](https://arxiv.org/abs/2605.10989)  
 **代码**: 暂未公开  

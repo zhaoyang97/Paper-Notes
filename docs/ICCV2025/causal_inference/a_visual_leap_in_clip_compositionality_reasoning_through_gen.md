@@ -13,8 +13,12 @@ tags:
   - "对比学习损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets
 
+**网页版**: [https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/](https://papernotes.org/ICCV2025/causal_inference/a_visual_leap_in_clip_compositionality_reasoning_through_gen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04699](https://arxiv.org/abs/2507.04699)  
 **代码**: 无（未公开）  

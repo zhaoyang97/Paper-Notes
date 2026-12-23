@@ -13,8 +13,12 @@ tags:
   - "数据引擎"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-SpatialMLLM: Multi-Frame Spatial Understanding with Multi-Modal Large Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/](https://papernotes.org/CVPR2026/multimodal_vlm/multi-spatialmllm_multi-frame_spatial_understanding_with_multi-modal_large_langu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.17015](https://arxiv.org/abs/2505.17015)  
 **代码**: 无（FAIR, Meta；项目提供数据/benchmark，论文未明确开源仓库，⚠️ 以官方为准）  

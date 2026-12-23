@@ -13,8 +13,12 @@ tags:
   - "无参考评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MovieRecapsQA: A Multimodal Open-Ended Video Question-Answering Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/](https://papernotes.org/CVPR2026/video_understanding/movierecapsqa_a_multimodal_open-ended_video_question-answering_benchmark/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.02536](https://arxiv.org/abs/2601.02536)  
 **代码**: [MovieRecapsQA](https://github.com/MovieRecapsQA) (已开源)  

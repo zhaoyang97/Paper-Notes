@@ -13,8 +13,12 @@ tags:
   - "MusicGen"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Autoregressive Music Generation with Recursive Feature Machines
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/](https://papernotes.org/ICLR2026/audio_speech/steering_autoregressive_music_generation_with_recursive_feature_machines/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NaHzPMaCY9](https://openreview.net/forum?id=NaHzPMaCY9)  
 **代码**: https://github.com/astradzhao/music-rfm  

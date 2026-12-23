@@ -13,8 +13,12 @@ tags:
   - "4D 场景生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyra: Generative 3D Scene Reconstruction via Video Diffusion Model Self-Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/](https://papernotes.org/ICLR2026/3d_reconstruction/lyra_generative_3d_scene_reconstruction_via_video_diffusion_model_self-distillat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tIVCfVnIHo](https://openreview.net/forum?id=tIVCfVnIHo)  
 **项目主页**: [https://research.nvidia.com/labs/toronto-ai/lyra](https://research.nvidia.com/labs/toronto-ai/lyra)  

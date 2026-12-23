@@ -13,8 +13,12 @@ tags:
   - "不确定性校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonized Feature Conditioning and Frequency-Prompt Personalization for Multi-Rater Medical Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/](https://papernotes.org/CVPR2026/medical_imaging/harmonized_feature_conditioning_and_frequency-prompt_personalization_for_multi-r/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.08210](https://arxiv.org/abs/2605.08210)  
 **代码**: GitHub（原文提及，链接未给出）  

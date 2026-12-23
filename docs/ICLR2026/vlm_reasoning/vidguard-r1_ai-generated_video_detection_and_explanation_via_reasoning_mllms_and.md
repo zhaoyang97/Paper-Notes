@@ -13,8 +13,12 @@ tags:
   - "可解释取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and/](https://papernotes.org/ICLR2026/vlm_reasoning/vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02282](https://arxiv.org/abs/2510.02282)  
 **代码**: [项目页面](https://vidguard-r1.github.io/)  

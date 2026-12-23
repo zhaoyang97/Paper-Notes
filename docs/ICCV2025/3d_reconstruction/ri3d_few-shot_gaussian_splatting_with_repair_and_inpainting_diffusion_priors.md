@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RI3D: Few-Shot Gaussian Splatting With Repair and Inpainting Diffusion Priors
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/](https://papernotes.org/ICCV2025/3d_reconstruction/ri3d_few-shot_gaussian_splatting_with_repair_and_inpainting_diffusion_priors/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

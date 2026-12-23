@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Assignment-Driven Hash Learning in a Hyper-Semantic Space for On-the-Fly Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/](https://papernotes.org/CVPR2026/self_supervised/assignment-driven_hash_learning_in_a_hyper-semantic_space_for_on-the-fly_categor/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Assignment-Driven_Hash_Learning_in_a_Hyper-Semantic_Space_for_On-the-Fly_Category_CVPR_2026_paper.html)  
 **代码**: 论文声明开源（CVF 页标注 Code，未给出明确仓库链接，⚠️ 以原文为准）  

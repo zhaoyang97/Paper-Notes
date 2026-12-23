@@ -13,8 +13,12 @@ tags:
   - "双策略竞争"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoIRL-AD: Collaborative-Competitive Imitation-Reinforcement Learning in Latent World Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/](https://papernotes.org/ICML2026/autonomous_driving/coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/)  
 **会议**: ICML2026  
 **arXiv**: [2510.12560](https://arxiv.org/abs/2510.12560)  
 **代码**: https://github.com/SEU-zxj/CoIRL-AD  

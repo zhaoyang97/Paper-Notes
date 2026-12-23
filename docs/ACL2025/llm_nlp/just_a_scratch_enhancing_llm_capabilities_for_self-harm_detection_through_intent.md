@@ -13,8 +13,12 @@ tags:
   - "multitask learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just a Scratch: Enhancing LLM Capabilities for Self-Harm Detection through Intent Refinement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/](https://papernotes.org/ACL2025/llm_nlp/just_a_scratch_enhancing_llm_capabilities_for_self-harm_detection_through_intent/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05073](https://arxiv.org/abs/2506.05073)  
 **代码**: [资源页面](https://www.iitp.ac.in/%7eai-nlp-ml/resources.html#SHINES)  

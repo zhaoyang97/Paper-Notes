@@ -13,8 +13,12 @@ tags:
   - "Symmetry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.06683](https://arxiv.org/abs/2409.06683)  
 **代码**: [https://github.com/Shishir-reddy/Alignist](https://github.com/Shishir-reddy/Alignist)  

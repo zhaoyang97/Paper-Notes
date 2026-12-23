@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Aware Instance Consistency Learning for Micro-Expression Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/](https://papernotes.org/CVPR2026/human_understanding/region-aware_instance_consistency_learning_for_micro-expression_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Region-Aware_Instance_Consistency_Learning_for_Micro-Expression_Recognition_CVPR_2026_paper.html)  
 **代码**: 无  

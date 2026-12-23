@@ -13,8 +13,12 @@ tags:
   - "单细胞轨迹推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delay Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/](https://papernotes.org/ICLR2026/image_generation/delay_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6lH1XblLpo](https://openreview.net/forum?id=6lH1XblLpo)  
 **代码**: 待确认  

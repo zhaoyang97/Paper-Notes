@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing Diffusion Models by Direct Group Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/](https://papernotes.org/ICLR2026/image_generation/reinforcing_diffusion_models_by_direct_group_preference_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jymuXl8GYi](https://openreview.net/forum?id=jymuXl8GYi)  
 **代码**: https://github.com/Luo-Yihong/DGPO  

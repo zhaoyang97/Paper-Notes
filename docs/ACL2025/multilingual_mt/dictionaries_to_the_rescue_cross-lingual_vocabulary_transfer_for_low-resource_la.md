@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dictionaries to the Rescue: Cross-Lingual Vocabulary Transfer for Low-Resource Languages Using Bilingual Dictionaries
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/](https://papernotes.org/ACL2025/multilingual_mt/dictionaries_to_the_rescue_cross-lingual_vocabulary_transfer_for_low-resource_la/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01535](https://arxiv.org/abs/2506.01535)  
 **代码**: [GitHub](https://github.com/sj-h4/dict_trans_tokenizer)  

@@ -13,8 +13,12 @@ tags:
   - "PINN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretability and Generalization Bounds for Learning Spatial Physics
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/](https://papernotes.org/ICML2026/optimization/interpretability_and_generalization_bounds_for_learning_spatial_physics/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.15199](https://arxiv.org/abs/2506.15199)  
 **代码**: 待确认  

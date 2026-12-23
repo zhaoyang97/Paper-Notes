@@ -13,8 +13,12 @@ tags:
   - "推理一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Break the Block: Dynamic-size Reasoning Blocks for Diffusion Large Language Models via Monotonic Entropy Descent with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/](https://papernotes.org/ICML2026/reinforcement_learning/break_the_block_dynamic-size_reasoning_blocks_for_diffusion_large_language_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02263](https://arxiv.org/abs/2605.02263)  
 **代码**: https://github.com/YanJiangJerry/Block-R1 (有)  

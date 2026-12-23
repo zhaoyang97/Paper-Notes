@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction-Oriented Preference Alignment for Enhancing Multi-Modal Comprehension Capability of MLLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/](https://papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/)  
 **会议**: ICCV 2025  
 **代码**: [数据集](https://huggingface.co/datasets/wangzt-kghl/IPA)  
 **领域**: 多模态VLM  

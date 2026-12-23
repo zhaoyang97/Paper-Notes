@@ -13,8 +13,12 @@ tags:
   - "Bradley-Terry模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Greedy Sampling Is Provably Efficient for RLHF
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/](https://papernotes.org/NeurIPS2025/llm_alignment/greedy_sampling_is_provably_efficient_for_rlhf/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24700](https://arxiv.org/abs/2510.24700)  
 **代码**: 无  

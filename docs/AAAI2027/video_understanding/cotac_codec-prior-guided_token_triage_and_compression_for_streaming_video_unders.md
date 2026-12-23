@@ -13,8 +13,12 @@ tags:
   - "KV 缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding
 
+**网页版**: [https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/](https://papernotes.org/AAAI2027/video_understanding/cotac_codec-prior-guided_token_triage_and_compression_for_streaming_video_unders/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.05248](https://arxiv.org/abs/2612.05248)  
 **代码**: [https://github.com/Yinghao-Pro/CoTAC](https://github.com/Yinghao-Pro/CoTAC)  

@@ -7,7 +7,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastVID: Dynamic Density Pruning for Fast Video Large Language Models
+
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/](https://papernotes.org/NeurIPS2025/video_understanding/fastvid_dynamic_density_pruning_for_fast_video_large_languag/)  
 
 ## 基本信息
 - **arXiv**: 2503.11187

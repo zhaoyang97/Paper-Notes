@@ -13,8 +13,12 @@ tags:
   - "可驱动头像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UIKA: Fast Universal Head Avatar from Pose-Free Images
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/](https://papernotes.org/CVPR2026/human_understanding/uika_fast_universal_head_avatar_from_pose-free_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.07603](https://arxiv.org/abs/2601.07603)  
 **代码**: https://zijian-wu.github.io/uika-page/ (项目主页)  

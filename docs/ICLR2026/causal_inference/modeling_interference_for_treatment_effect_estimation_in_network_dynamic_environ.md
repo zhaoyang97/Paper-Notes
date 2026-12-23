@@ -13,8 +13,12 @@ tags:
   - "因果可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Interference for Treatment Effect Estimation in Network Dynamic Environment
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/](https://papernotes.org/ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EnVaI6s64d](https://openreview.net/forum?id=EnVaI6s64d)  
 **代码**: 待确认  

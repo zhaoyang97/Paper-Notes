@@ -13,8 +13,12 @@ tags:
   - "chain-of-thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Test-Time Scaling of o1-like Models: Do they Truly Possess Test-Time Scaling Capabilities?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/](https://papernotes.org/ACL2025/llm_reasoning/revisiting_the_test-time_scaling_of_o1-like_models_do_they_truly_possess_test-ti/)  
 **会议**: ACL2025  
 **arXiv**: [2502.12215](https://arxiv.org/abs/2502.12215)  
 **代码**: [GitHub](https://github.com/ZhiYuanZeng/test-time-scaling-eval)  

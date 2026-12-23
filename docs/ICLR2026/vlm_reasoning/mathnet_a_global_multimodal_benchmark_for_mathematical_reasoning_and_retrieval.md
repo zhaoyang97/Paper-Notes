@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/](https://papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zPvdG1Va5Q](https://openreview.net/forum?id=zPvdG1Va5Q)  
 **代码/主页**: [mathnet.mit.edu](https://mathnet.mit.edu)  

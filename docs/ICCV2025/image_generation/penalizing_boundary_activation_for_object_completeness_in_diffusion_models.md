@@ -13,8 +13,12 @@ tags:
   - "边界惩罚"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Penalizing Boundary Activation for Object Completeness in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/](https://papernotes.org/ICCV2025/image_generation/penalizing_boundary_activation_for_object_completeness_in_diffusion_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.16968](https://arxiv.org/abs/2509.16968)  
 **代码**: [https://github.com/HaoyXu7/Object_Completeness](https://github.com/HaoyXu7/Object_Completeness)  

@@ -13,8 +13,12 @@ tags:
   - "渐进式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedSIGHT: Towards Grounded Visual Comprehension in Medical Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/](https://papernotes.org/ICML2026/multimodal_vlm/medsight_towards_grounded_visual_comprehension_in_medical_large_vision-language_/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06760](https://arxiv.org/abs/2606.06760)  
 **代码**: 公开（论文称 Code and model available at GitHub，具体链接 ⚠️ 以原文为准）  

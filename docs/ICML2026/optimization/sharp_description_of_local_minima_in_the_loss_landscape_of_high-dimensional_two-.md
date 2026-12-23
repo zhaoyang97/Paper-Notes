@@ -13,8 +13,12 @@ tags:
   - "不动点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Description of Local Minima in the Loss Landscape of High-Dimensional Two-Layer ReLU Networks
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/](https://papernotes.org/ICML2026/optimization/sharp_description_of_local_minima_in_the_loss_landscape_of_high-dimensional_two-/)  
 **会议**: ICML2026  
 **arXiv**: [2604.09412](https://arxiv.org/abs/2604.09412)  
 **代码**: 待确认  

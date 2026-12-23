@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Model Activations Inhabit Privileged Error-Correcting Basins
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/](https://papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04183](https://arxiv.org/abs/2610.04183)  
 **OpenReview**: [https://openreview.net/forum?id=5hAlvsyzZh](https://openreview.net/forum?id=5hAlvsyzZh)  

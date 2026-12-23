@@ -13,8 +13,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single Index Bandits: Generalized Linear Contextual Bandits with Unknown Reward Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/](https://papernotes.org/ICLR2026/reinforcement_learning/single_index_bandits_generalized_linear_contextual_bandits_with_unknown_reward_f/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.12751](https://arxiv.org/abs/2506.12751)  
 **代码**: 无  

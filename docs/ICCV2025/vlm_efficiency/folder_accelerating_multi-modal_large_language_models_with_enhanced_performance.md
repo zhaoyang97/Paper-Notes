@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOLDER: Accelerating Multi-modal Large Language Models with Enhanced Performance
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/](https://papernotes.org/ICCV2025/vlm_efficiency/folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.02430](https://arxiv.org/abs/2501.02430)  
 **代码**: [GitHub](https://github.com/anakin-skywalker-Joseph/Folder)  

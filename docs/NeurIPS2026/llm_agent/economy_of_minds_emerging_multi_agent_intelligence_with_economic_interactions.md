@@ -13,8 +13,12 @@ tags:
   - "演化适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/](https://papernotes.org/NeurIPS2026/llm_agent/economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02859](https://arxiv.org/abs/2606.02859)  
 **代码**: [https://github.com/zhentingqi/Economy-of-Minds](https://github.com/zhentingqi/Economy-of-Minds)  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards On-Policy Data Evolution for Visual-Native Multimodal Deep Search Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/](https://papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10832](https://arxiv.org/abs/2605.10832)  
 **代码**: [https://github.com/JoeYing1019/ODE](https://github.com/JoeYing1019/ODE)  

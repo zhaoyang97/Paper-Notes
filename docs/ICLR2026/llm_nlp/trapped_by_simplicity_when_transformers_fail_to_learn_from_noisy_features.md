@@ -13,8 +13,12 @@ tags:
   - "敏感度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trapped by simplicity: When Transformers fail to learn from noisy features
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/](https://papernotes.org/ICLR2026/llm_nlp/trapped_by_simplicity_when_transformers_fail_to_learn_from_noisy_features/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08695](https://arxiv.org/abs/2602.08695)  
 **代码**: [https://github.com/peterse/noise-robust-boolean-learning/](https://github.com/peterse/noise-robust-boolean-learning/)  

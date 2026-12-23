@@ -14,8 +14,12 @@ tags:
   - "MIMIC-III"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IGC-Net for Conditional Average Potential Outcome Estimation Over Time
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/](https://papernotes.org/ICLR2026/causal_inference/igc-net_for_conditional_average_potential_outcome_estimation_over_time/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZmhpqpKzAT](https://openreview.net/forum?id=ZmhpqpKzAT)  
 **代码**: [https://github.com/konstantinhess/IGC_net](https://github.com/konstantinhess/IGC_net)  

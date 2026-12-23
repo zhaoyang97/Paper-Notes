@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLIME: A Distribution-Aligned and Evidence-Supported Framework for Medical Saliency Explanations
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/](https://papernotes.org/CVPR2026/interpretability/medlime_a_distribution-aligned_and_evidence-supported_framework_for_medical_sali/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magazine_MedLIME_A_Distribution-Aligned_and_Evidence-Supported_Framework_for_Medical_Saliency_Explanations_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "后门检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Factor(U,T): Controlling Untrusted AI by Monitoring their Plans
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/](https://papernotes.org/AAAI2026/audio_speech/factorut_controlling_untrusted_ai_by_monitoring_their_plans/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14745](https://arxiv.org/abs/2512.14745)  
 **代码**: [https://github.com/edward-lcl/factor-ut-untrusted-decomposer](https://github.com/edward-lcl/factor-ut-untrusted-decomposer)  

@@ -13,8 +13,12 @@ tags:
   - "数据筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token Alignment Heads: Unveiling Attention's Role in LLM Multilingual Translation
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/](https://papernotes.org/ICLR2026/interpretability/token_alignment_heads_unveiling_attentions_role_in_llm_multilingual_translation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8fTgw8e5E](https://openreview.net/forum?id=q8fTgw8e5E)  
 **代码**: 待确认  

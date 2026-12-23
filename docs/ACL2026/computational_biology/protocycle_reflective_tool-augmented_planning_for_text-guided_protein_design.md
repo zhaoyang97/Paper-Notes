@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design
 
+**网页版**: [https://papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/](https://papernotes.org/ACL2026/computational_biology/protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.16896](https://arxiv.org/abs/2604.16896)  
 **代码**: [https://github.com/huggggoooooo/ProtoCycle](https://github.com/huggggoooooo/ProtoCycle)  

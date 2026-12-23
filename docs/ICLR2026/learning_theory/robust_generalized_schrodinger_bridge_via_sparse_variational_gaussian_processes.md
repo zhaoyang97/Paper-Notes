@@ -15,8 +15,12 @@ tags:
   - "贝叶斯推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Generalized Schrödinger Bridge via Sparse Variational Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/robust_generalized_schrodinger_bridge_via_sparse_variational_gaussian_processes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3a2QuEzveq](https://openreview.net/forum?id=3a2QuEzveq)  
 **代码**: 无  

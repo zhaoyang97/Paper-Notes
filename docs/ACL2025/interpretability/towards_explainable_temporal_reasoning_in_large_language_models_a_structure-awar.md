@@ -12,8 +12,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/](https://papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/)  
 **会议**: ACL2025  
 **arXiv**: [2505.15245](https://arxiv.org/abs/2505.15245)  
 **代码**: [carryTatum/GETER](https://github.com/carryTatum/GETER)  

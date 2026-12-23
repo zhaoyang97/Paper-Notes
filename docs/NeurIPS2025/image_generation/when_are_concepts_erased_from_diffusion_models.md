@@ -13,8 +13,12 @@ tags:
   - "破坏式移除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Are Concepts Erased From Diffusion Models?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/](https://papernotes.org/NeurIPS2025/image_generation/when_are_concepts_erased_from_diffusion_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17013](https://arxiv.org/abs/2505.17013)  
 **代码**: [https://github.com/kevinlu4588/WhenAreConceptsErased](https://github.com/kevinlu4588/WhenAreConceptsErased)  

@@ -13,8 +13,12 @@ tags:
   - "分位数回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AERO: A Redirection-Based Optimization Framework Inspired by Judo for Robust Probabilistic Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/](https://papernotes.org/NeurIPS2025/time_series/aero_a_redirection-based_optimization_framework_inspired_by_judo_for_robust_prob/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02415](https://arxiv.org/abs/2506.02415)  
 **代码**: 无  

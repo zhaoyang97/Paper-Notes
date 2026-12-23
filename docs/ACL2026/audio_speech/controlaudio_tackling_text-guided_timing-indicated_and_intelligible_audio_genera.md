@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlAudio: Tackling Text-Guided, Timing-Indicated and Intelligible Audio Generation via Progressive Diffusion Modeling
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/](https://papernotes.org/ACL2026/audio_speech/controlaudio_tackling_text-guided_timing-indicated_and_intelligible_audio_genera/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.08878](https://arxiv.org/abs/2510.08878)  
 **代码**: [项目页面](https://control-audio.github.io/Control-Audio/)  

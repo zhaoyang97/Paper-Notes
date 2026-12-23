@@ -13,8 +13,12 @@ tags:
   - "SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NormalCrafter: Learning Temporally Consistent Normals from Video Diffusion Priors
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/](https://papernotes.org/ICCV2025/video_generation/normalcrafter_learning_temporally_consistent_normals_from_video_diffusion_priors/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.11427](https://arxiv.org/abs/2504.11427)  
 **代码**: [https://github.com/NormalCrafter](https://github.com/NormalCrafter)  

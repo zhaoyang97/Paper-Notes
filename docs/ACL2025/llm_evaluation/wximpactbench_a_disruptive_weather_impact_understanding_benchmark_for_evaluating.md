@@ -12,8 +12,12 @@ tags:
   - "question answering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WXImpactBench: A Disruptive Weather Impact Understanding Benchmark for Evaluating Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/](https://papernotes.org/ACL2025/llm_evaluation/wximpactbench_a_disruptive_weather_impact_understanding_benchmark_for_evaluating/)  
 **会议/期刊**: ACL 2025  
 **arXiv**: [2505.20249](https://arxiv.org/abs/2505.20249)  
 **代码**: [GitHub](https://github.com/Michaelyya/WXImpactBench)  

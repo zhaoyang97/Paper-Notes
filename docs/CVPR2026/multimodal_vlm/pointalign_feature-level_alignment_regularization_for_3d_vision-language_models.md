@@ -13,8 +13,12 @@ tags:
   - "正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointAlign: Feature-Level Alignment Regularization for 3D Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/](https://papernotes.org/CVPR2026/multimodal_vlm/pointalign_feature-level_alignment_regularization_for_3d_vision-language_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00412](https://arxiv.org/abs/2603.00412)  
 **代码**: [https://github.com/yharoldsu0627/PointAlign](https://github.com/yharoldsu0627/PointAlign)  

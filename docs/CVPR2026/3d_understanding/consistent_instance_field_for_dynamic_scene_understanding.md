@@ -13,8 +13,12 @@ tags:
   - "可见性偏差校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Instance Field for Dynamic Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/consistent_instance_field_for_dynamic_scene_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Consistent_Instance_Field_for_Dynamic_Scene_Understanding_CVPR_2026_paper.html)  
 **代码**: 未公开  

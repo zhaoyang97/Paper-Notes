@@ -12,8 +12,12 @@ tags:
   - "循环架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recurrent Self-Attention Dynamics: An Energy-Agnostic Perspective from Jacobians
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/](https://papernotes.org/NeurIPS2025/others/recurrent_self-attention_dynamics_an_energy-agnostic_perspective_from_jacobians/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19458](https://arxiv.org/abs/2505.19458)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Action Modeling with Progressive Visual Planning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/](https://papernotes.org/ICLR2027/robotics/world_action_modeling_with_progressive_visual_planning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02508](https://arxiv.org/abs/2610.02508)  
 **OpenReview**: [https://openreview.net/forum?id=HdtDzNLZoY](https://openreview.net/forum?id=HdtDzNLZoY)  

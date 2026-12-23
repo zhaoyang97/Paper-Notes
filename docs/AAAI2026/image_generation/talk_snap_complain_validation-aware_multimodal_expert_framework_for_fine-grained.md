@@ -13,8 +13,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Talk, Snap, Complain: Validation-Aware Multimodal Expert Framework for Fine-Grained Customer Grievances
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/](https://papernotes.org/AAAI2026/image_generation/talk_snap_complain_validation-aware_multimodal_expert_framework_for_fine-grained/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.14693](https://arxiv.org/abs/2511.14693)  
 **作者**: Rishu Kumar Singh, Navneet Shreya, Sarmistha Das, Apoorva Singh, Sriparna Saha  

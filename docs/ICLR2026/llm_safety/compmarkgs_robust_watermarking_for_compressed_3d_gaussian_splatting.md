@@ -13,8 +13,12 @@ tags:
   - "量化失真层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/llm_safety/compmarkgs_robust_watermarking_for_compressed_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NXQvejGBFx](https://openreview.net/forum?id=NXQvejGBFx)  
 **领域**: 安全  

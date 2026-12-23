@@ -13,8 +13,12 @@ tags:
   - "视频目标分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/](https://papernotes.org/ICLR2027/video_understanding/sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.19931](https://arxiv.org/abs/2610.19931)  
 **OpenReview**: [https://openreview.net/forum?id=cImYuw3mTU](https://openreview.net/forum?id=cImYuw3mTU)  

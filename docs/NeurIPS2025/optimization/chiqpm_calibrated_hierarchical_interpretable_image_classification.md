@@ -13,8 +13,12 @@ tags:
   - "人机互补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHiQPM: Calibrated Hierarchical Interpretable Image Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/](https://papernotes.org/NeurIPS2025/optimization/chiqpm_calibrated_hierarchical_interpretable_image_classification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20779](https://arxiv.org/abs/2511.20779)  
 **代码**: 无  

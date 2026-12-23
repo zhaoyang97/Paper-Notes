@@ -13,8 +13,12 @@ tags:
   - "自适应阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/](https://papernotes.org/ICLR2026/llm_efficiency/dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SdnkB5pGbq](https://openreview.net/forum?id=SdnkB5pGbq)  
 **代码**: https://github.com/TianyiWu233/DYNAMIC-DLLM  

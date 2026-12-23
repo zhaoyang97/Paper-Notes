@@ -13,8 +13,12 @@ tags:
   - "经济学框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-of-Pass: An Economic Framework for Evaluating Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/](https://papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vC9S20zsgN](https://openreview.net/forum?id=vC9S20zsgN)  
 **代码**: https://github.com/mhamzaerol/Cost-of-Pass  

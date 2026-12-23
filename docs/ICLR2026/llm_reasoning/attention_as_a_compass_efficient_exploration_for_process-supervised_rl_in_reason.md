@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention as a Compass: Efficient Exploration for Process-Supervised RL in Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/](https://papernotes.org/ICLR2026/llm_reasoning/attention_as_a_compass_efficient_exploration_for_process-supervised_rl_in_reason/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NCN8oUsiNf](https://openreview.net/forum?id=NCN8oUsiNf)  
 **代码**: https://github.com/RyanLiu112/AttnRL  

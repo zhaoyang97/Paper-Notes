@@ -13,8 +13,12 @@ tags:
   - "跨类别泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AffordGen: Generating Diverse Demonstrations for Generalizable Object Manipulation with Affordance Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/](https://papernotes.org/CVPR2026/robotics/affordgen_generating_diverse_demonstrations_for_generalizable_object_manipulatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_AffordGen_Generating_Diverse_Demonstrations_for_Generalizable_Object_Manipulation_with_Affordance_CVPR_2026_paper.html)  
 **代码**: 无  

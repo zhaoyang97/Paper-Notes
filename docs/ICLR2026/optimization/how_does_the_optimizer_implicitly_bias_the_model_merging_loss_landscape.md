@@ -14,8 +14,12 @@ tags:
   - "任务算术"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How does the optimizer implicitly bias the model merging loss landscape?
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/](https://papernotes.org/ICLR2026/optimization/how_does_the_optimizer_implicitly_bias_the_model_merging_loss_landscape/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RU76KTF1Da](https://openreview.net/forum?id=RU76KTF1Da)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Flow Fields in Attention for Controllable Person Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/](https://papernotes.org/CVPR2025/image_generation/learning_flow_fields_in_attention_for_controllable_person_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08486](https://arxiv.org/abs/2412.08486)  
 **代码**: 待确认（Meta AI）  

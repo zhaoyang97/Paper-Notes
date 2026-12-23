@@ -14,8 +14,12 @@ tags:
   - "双混合流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panel-by-Panel Souls: A Performative Workflow for Expressive Faces in AI-Assisted Manga Creation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/](https://papernotes.org/NeurIPS2025/image_generation/panel-by-panel_souls_a_performative_workflow_for_expressive_faces_in_ai-assisted/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16038](https://arxiv.org/abs/2511.16038)  
 **代码**: 无  

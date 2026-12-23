@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VK-Det: Visual Knowledge Guided Prototype Learning for Open-Vocabulary Aerial Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/](https://papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18075](https://arxiv.org/abs/2511.18075)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "全局收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/](https://papernotes.org/ICLR2027/optimization/global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.19876](https://arxiv.org/abs/2606.19876)  
 **OpenReview**: [https://openreview.net/forum?id=WynVXMD98I](https://openreview.net/forum?id=WynVXMD98I)  

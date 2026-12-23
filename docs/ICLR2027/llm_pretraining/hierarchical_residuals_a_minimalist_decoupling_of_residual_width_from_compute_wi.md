@@ -13,8 +13,12 @@ tags:
   - "PostNorm 边界归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/](https://papernotes.org/ICLR2027/llm_pretraining/hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.41711](https://arxiv.org/abs/2610.41711)  
 **OpenReview**: [https://openreview.net/forum?id=LNuSGjmfwK](https://openreview.net/forum?id=LNuSGjmfwK)  

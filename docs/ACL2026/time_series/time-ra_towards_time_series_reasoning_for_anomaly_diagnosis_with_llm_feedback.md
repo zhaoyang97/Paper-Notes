@@ -13,8 +13,12 @@ tags:
   - "AI反馈标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-RA: Towards Time Series Reasoning for Anomaly Diagnosis with LLM Feedback
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/](https://papernotes.org/ACL2026/time_series/time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.15066](https://arxiv.org/abs/2507.15066)  
 **代码**: [yyysjz1997/Time-RA](https://github.com/yyysjz1997/Time-RA)  

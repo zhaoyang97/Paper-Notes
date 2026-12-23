@@ -14,8 +14,12 @@ tags:
   - "符号推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Lattice Representation Hypothesis of Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/the_lattice_representation_hypothesis_of_large_language_models/)  
 **会议**: ICLR2026  
 **arXiv**: [2603.01227](https://arxiv.org/abs/2603.01227)  
 **作者**: Bo Xiong (Stanford University)  

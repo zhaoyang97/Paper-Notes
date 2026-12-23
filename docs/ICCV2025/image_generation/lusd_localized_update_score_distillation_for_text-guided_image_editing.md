@@ -13,8 +13,12 @@ tags:
   - "扩散先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUSD: Localized Update Score Distillation for Text-Guided Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/](https://papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11054](https://arxiv.org/abs/2503.11054)  
 **代码**: 无  

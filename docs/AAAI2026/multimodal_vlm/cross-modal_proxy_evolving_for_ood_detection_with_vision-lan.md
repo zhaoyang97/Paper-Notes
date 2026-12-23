@@ -15,8 +15,12 @@ tags:
   - "负标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Proxy Evolving for OOD Detection with Vision-Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/](https://papernotes.org/AAAI2026/multimodal_vlm/cross-modal_proxy_evolving_for_ood_detection_with_vision-lan/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08476](https://arxiv.org/abs/2601.08476)  
 **代码**: 未公开  

@@ -14,8 +14,12 @@ tags:
   - "VAE替换攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/fedot_ownership_verification_and_leakage_tracing_via_watermarks_for_federated_ld/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedOT: Ownership Verification and Leakage Tracing via Watermarks for Federated LDMs
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/fedot_ownership_verification_and_leakage_tracing_via_watermarks_for_federated_ld/](https://papernotes.org/ECCV2026/image_generation/fedot_ownership_verification_and_leakage_tracing_via_watermarks_for_federated_ld/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22875](https://arxiv.org/abs/2606.22875)  
 **代码**: 有（项目页 [https://spyzixuan.github.io/FedOT/](https://spyzixuan.github.io/FedOT/)）  

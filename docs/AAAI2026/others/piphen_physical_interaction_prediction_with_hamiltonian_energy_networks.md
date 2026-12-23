@@ -12,8 +12,12 @@ tags:
   - "物理交互预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIPHEN: Physical Interaction Prediction with Hamiltonian Energy Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/](https://papernotes.org/AAAI2026/others/piphen_physical_interaction_prediction_with_hamiltonian_energy_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16200](https://arxiv.org/abs/2511.16200)  
 **代码**: 无  

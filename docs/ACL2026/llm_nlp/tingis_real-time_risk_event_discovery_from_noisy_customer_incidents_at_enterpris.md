@@ -13,8 +13,12 @@ tags:
   - "信噪比优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TingIS: Real-time Risk Event Discovery from Noisy Customer Incidents at Enterprise Scale
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/](https://papernotes.org/ACL2026/llm_nlp/tingis_real-time_risk_event_discovery_from_noisy_customer_incidents_at_enterpris/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21889](https://arxiv.org/abs/2604.21889)  
 **代码**: 无  

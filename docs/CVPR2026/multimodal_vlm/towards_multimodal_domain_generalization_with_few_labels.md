@@ -13,8 +13,12 @@ tags:
   - "跨模态原型对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multimodal Domain Generalization with Few Labels
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_multimodal_domain_generalization_with_few_labels/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22917](https://arxiv.org/abs/2602.22917)  
 **代码**: [https://github.com/lihongzhao99/SSMDG](https://github.com/lihongzhao99/SSMDG)  

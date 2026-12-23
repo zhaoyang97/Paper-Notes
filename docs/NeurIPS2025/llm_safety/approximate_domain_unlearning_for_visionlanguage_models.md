@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximate Domain Unlearning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/](https://papernotes.org/NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.08132](https://arxiv.org/abs/2510.08132)  
 **代码**: [https://kodaikawamura.github.io/Domain_Unlearning/](https://kodaikawamura.github.io/Domain_Unlearning/)  

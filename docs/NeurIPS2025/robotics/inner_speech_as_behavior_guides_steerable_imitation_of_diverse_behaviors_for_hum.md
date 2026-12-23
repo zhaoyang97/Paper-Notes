@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inner Speech as Behavior Guides: Steerable Imitation of Diverse Behaviors for Human-AI Coordination
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/](https://papernotes.org/NeurIPS2025/robotics/inner_speech_as_behavior_guides_steerable_imitation_of_diverse_behaviors_for_hum/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2602.20517](https://arxiv.org/abs/2602.20517)  
 **代码**: [项目主页](https://mimic-research.github.io)  

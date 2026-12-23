@@ -13,8 +13,12 @@ tags:
   - "人体感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sapiens: Foundation for Human Vision Models
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.12569](https://arxiv.org/abs/2408.12569)  
 **代码**: [https://github.com/facebookresearch/sapiens](https://github.com/facebookresearch/sapiens)  

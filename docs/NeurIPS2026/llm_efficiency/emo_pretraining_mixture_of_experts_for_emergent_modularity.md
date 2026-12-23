@@ -13,8 +13,12 @@ tags:
   - "自涌现特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emo: Pretraining Mixture of Experts for Emergent Modularity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/](https://papernotes.org/NeurIPS2026/llm_efficiency/emo_pretraining_mixture_of_experts_for_emergent_modularity/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06663](https://arxiv.org/abs/2605.06663)  
 **OpenReview**: [https://openreview.net/forum?id=YavQQZ3cUM](https://openreview.net/forum?id=YavQQZ3cUM)  

@@ -13,8 +13,12 @@ tags:
   - "偏微分方程泛函推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Neural Operators
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/debiased_neural_operators/](https://papernotes.org/ICLR2027/physics/debiased_neural_operators/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.19296](https://arxiv.org/abs/2604.19296)  
 **OpenReview**: [https://openreview.net/forum?id=mQdVK1aZXM](https://openreview.net/forum?id=mQdVK1aZXM)  

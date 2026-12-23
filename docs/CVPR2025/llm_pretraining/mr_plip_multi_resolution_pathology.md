@@ -13,8 +13,12 @@ tags:
   - "全切片图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/](https://papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.18856](https://arxiv.org/abs/2504.18856)  
 **代码**: [https://github.com/BasitAlawode/MR-PLIP](https://github.com/BasitAlawode/MR-PLIP)  

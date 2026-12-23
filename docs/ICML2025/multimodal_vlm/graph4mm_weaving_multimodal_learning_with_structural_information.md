@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph4MM: Weaving Multimodal Learning with Structural Information
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/](https://papernotes.org/ICML2025/multimodal_vlm/graph4mm_weaving_multimodal_learning_with_structural_information/)  
 **会议**: ICML2025  
 **arXiv**: [2510.16990](https://arxiv.org/abs/2510.16990)  
 **代码**: [GitHub](https://github.com/YennNing/Graph4MM)  

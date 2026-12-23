@@ -14,8 +14,12 @@ tags:
   - "交叉协方差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frozen Cores Need Task Signal: Fisher-Whitened Cross-Covariance for Parameter-Efficient Adaptation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/](https://papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1538/)  
 **领域**: LLM 推理  

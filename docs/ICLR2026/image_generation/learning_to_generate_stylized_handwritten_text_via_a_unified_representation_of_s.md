@@ -15,8 +15,12 @@ tags:
   - "双语手写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Generate Stylized Handwritten Text via a Unified Representation of Style, Content, and Noise
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/](https://papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FBPuLChGNX](https://openreview.net/forum?id=FBPuLChGNX)  
 **代码**: 待确认  

@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lay-Your-Scene: Natural Scene Layout Generation with Diffusion Transformers
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/](https://papernotes.org/ICCV2025/image_generation/lay-your-scene_natural_scene_layout_generation_with_diffusion_transformers/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2505.04718](https://arxiv.org/abs/2505.04718)
 > **领域**: 布局生成·扩散模型·可控图像生成

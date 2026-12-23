@@ -13,8 +13,12 @@ tags:
   - "两阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target Speaker Extraction Through Comparing Noisy Positive and Negative Audio Enrollments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/](https://papernotes.org/NeurIPS2025/audio_speech/target_speaker_extraction_through_comparing_noisy_positive_and_negative_audio_en/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16611](https://arxiv.org/abs/2502.16611)  
 **代码**: [有](https://github.com/xu-shitong/TSE-through-Positive-Negative-Enroll)  

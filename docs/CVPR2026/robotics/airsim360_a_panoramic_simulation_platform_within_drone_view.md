@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirSim360: A Panoramic Simulation Platform within Drone View
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/](https://papernotes.org/CVPR2026/robotics/airsim360_a_panoramic_simulation_platform_within_drone_view/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_AirSim360_A_Panoramic_Simulation_Platform_within_Drone_View_CVPR_2026_paper.html)  
 **代码**: 待开源（作者承诺公开工具包、插件与数据集）  

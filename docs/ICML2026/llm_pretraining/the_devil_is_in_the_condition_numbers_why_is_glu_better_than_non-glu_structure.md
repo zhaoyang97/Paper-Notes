@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/](https://papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20749](https://arxiv.org/abs/2605.20749)  
 **代码**: https://github.com/Zemdalk/GLU-NTK (有)  

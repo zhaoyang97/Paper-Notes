@@ -13,8 +13,12 @@ tags:
   - "子网络组合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Compositions: Exploring Modular Structures in Transformer-Based Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/](https://papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.01434](https://arxiv.org/abs/2410.01434)  
 **代码**: [https://github.com/mainlp/circuit-compositions](https://github.com/mainlp/circuit-compositions)  

@@ -13,8 +13,12 @@ tags:
   - "子空间恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Orthogonal Multi-Index Models: A Fine-Grained Information Exponent Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/](https://papernotes.org/NeurIPS2025/optimization/learning_orthogonal_multi-index_models_a_fine-grained_information_exponent_analy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.09678](https://arxiv.org/abs/2410.09678)  
 **代码**: 待确认  

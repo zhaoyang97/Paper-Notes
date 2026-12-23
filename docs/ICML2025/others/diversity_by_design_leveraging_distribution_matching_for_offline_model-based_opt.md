@@ -12,8 +12,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/](https://papernotes.org/ICML2025/others/diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.18768](https://arxiv.org/abs/2501.18768)  
 **代码**: 无  

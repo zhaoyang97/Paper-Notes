@@ -13,8 +13,12 @@ tags:
   - "空间音频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BinauralFlow: A Causal and Streamable Approach for High-Quality Binaural Speech Synthesis with Flow Matching Models
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/](https://papernotes.org/ICML2025/audio_speech/binauralflow_a_causal_and_streamable_approach_for_high-quality_binaural_speech_s/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.22865](https://arxiv.org/abs/2505.22865)  
 **代码**: [项目页面](https://liangsusan-git.github.io/project/binauralflow/)  

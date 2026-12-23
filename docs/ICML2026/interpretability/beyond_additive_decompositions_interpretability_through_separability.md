@@ -13,8 +13,12 @@ tags:
   - "玻璃盒模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Additive Decompositions: Interpretability Through Separability
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/](https://papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/)  
 **会议**: ICML2026  
 **arXiv**: [2605.31200](https://arxiv.org/abs/2605.31200)  
 **代码**: https://github.com/jyliuu/TSL  

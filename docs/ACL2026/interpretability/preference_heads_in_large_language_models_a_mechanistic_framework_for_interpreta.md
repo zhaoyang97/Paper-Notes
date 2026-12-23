@@ -13,8 +13,12 @@ tags:
   - "用户偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/](https://papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22345](https://arxiv.org/abs/2604.22345)  
 **代码**: https://github.com/weixuzhang/DPS  

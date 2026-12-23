@@ -13,8 +13,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Rich and the Simple: On the Implicit Bias of Adam and SGD
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/](https://papernotes.org/NeurIPS2025/optimization/the_rich_and_the_simple_on_the_implicit_bias_of_adam_and_sgd/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24022](https://arxiv.org/abs/2505.24022)  
 **代码**: 暂无  

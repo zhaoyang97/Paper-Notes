@@ -13,8 +13,12 @@ tags:
   - "双模态修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Repairing Unsafe Channels in Vision-Language Models via Causal Discovery and Dual-Modal Safety Subspace Projection
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/](https://papernotes.org/CVPR2026/multimodal_vlm/diagnosing_and_repairing_unsafe_channels_in_vision-language_models_via_causal_di/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27240](https://arxiv.org/abs/2603.27240)  
 **代码**: 无  

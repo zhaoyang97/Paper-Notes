@@ -13,8 +13,12 @@ tags:
   - "时空建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simple and Efficient Heterogeneous Temporal Graph Neural Network
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/](https://papernotes.org/NeurIPS2025/time_series/simple_and_efficient_heterogeneous_temporal_graph_neural_network/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.18467](https://arxiv.org/abs/2510.18467)  
 **代码**: 暂无  

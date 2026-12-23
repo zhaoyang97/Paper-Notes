@@ -13,8 +13,12 @@ tags:
   - "预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align-Pro: Align Protein Representations Through Multi-Modal Learning
 
+**网页版**: [https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/](https://papernotes.org/ACL2025/computational_biology/align-pro_align_protein_representations_through_multi-modal_learning/)  
 **会议**: ACL 2025  
 **领域**: 计算生物  
 **关键词**: 蛋白质表示学习、多模态对齐、序列-结构-功能、对比学习、预训练

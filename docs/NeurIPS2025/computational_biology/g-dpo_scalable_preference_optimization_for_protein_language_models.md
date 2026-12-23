@@ -13,8 +13,12 @@ tags:
   - "突变景观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # g-DPO: Scalable Preference Optimization for Protein Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/](https://papernotes.org/NeurIPS2025/computational_biology/g-dpo_scalable_preference_optimization_for_protein_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19474](https://arxiv.org/abs/2510.19474)  
 **代码**: 有  

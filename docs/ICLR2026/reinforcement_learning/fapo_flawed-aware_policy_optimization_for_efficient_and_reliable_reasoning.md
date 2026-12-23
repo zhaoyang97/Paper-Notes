@@ -14,8 +14,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAPO: Flawed-Aware Policy Optimization for Efficient and Reliable Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/fapo_flawed-aware_policy_optimization_for_efficient_and_reliable_reasoning/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.22543](https://arxiv.org/abs/2510.22543)  
 **代码**: [fapo-rl.github.io](https://fapo-rl.github.io)  

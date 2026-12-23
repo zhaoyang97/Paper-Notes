@@ -13,8 +13,12 @@ tags:
   - "通信效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseAlign: A Fully Sparse Framework for Cooperative Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/](https://papernotes.org/CVPR2025/autonomous_driving/sparsealign_a_fully_sparse_framework_for_cooperative_object_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12982](https://arxiv.org/abs/2503.12982)  
 **代码**: 无  

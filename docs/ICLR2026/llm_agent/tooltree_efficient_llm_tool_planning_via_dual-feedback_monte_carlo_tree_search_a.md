@@ -12,8 +12,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolTree: Efficient LLM Agent Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/](https://papernotes.org/ICLR2026/llm_agent/tooltree_efficient_llm_tool_planning_via_dual-feedback_monte_carlo_tree_search_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ef5O9gNNLE](https://openreview.net/forum?id=Ef5O9gNNLE)  
 **代码**: https://github.com/SYang2000/ICLR_2026_ToolTree  

@@ -13,8 +13,12 @@ tags:
   - "高斯分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COB-GS: Clear Object Boundaries in 3DGS Segmentation Based on Boundary-Adaptive Gaussian Splitting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/](https://papernotes.org/CVPR2025/3d_understanding/cob-gs_clear_object_boundaries_in_3dgs_segmentation_based_on_boundary-adaptive_g/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19443](https://arxiv.org/abs/2503.19443)  
 **代码**: [https://github.com/ZestfulJX/COB-GS](https://github.com/ZestfulJX/COB-GS)  

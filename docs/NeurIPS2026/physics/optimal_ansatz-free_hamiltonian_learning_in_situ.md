@@ -12,8 +12,12 @@ tags:
   - "带限核采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Ansatz-free Hamiltonian Learning In Situ
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/](https://papernotes.org/NeurIPS2026/physics/optimal_ansatz-free_hamiltonian_learning_in_situ/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.19486](https://arxiv.org/abs/2606.19486)  
 **OpenReview**: [https://openreview.net/forum?id=ZYCtg2pJYn](https://openreview.net/forum?id=ZYCtg2pJYn)  

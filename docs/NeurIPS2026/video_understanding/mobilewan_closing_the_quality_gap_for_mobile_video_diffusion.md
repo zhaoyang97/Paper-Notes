@@ -13,8 +13,12 @@ tags:
   - "步骤蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileWan: Closing the Quality Gap for Mobile Video Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/](https://papernotes.org/NeurIPS2026/video_understanding/mobilewan_closing_the_quality_gap_for_mobile_video_diffusion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.06173](https://arxiv.org/abs/2607.06173)  
 **代码**: [https://qualcomm-ai-research.github.io/MobileWan](https://qualcomm-ai-research.github.io/MobileWan)  

@@ -13,8 +13,12 @@ tags:
   - "Reasoning-Process"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCode: Reinforcing Code Generation with Reasoning-Process Rewards
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/](https://papernotes.org/ACL2026/code_intelligence/recode_reinforcing_code_generation_with_reasoning-process_rewards/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.05170](https://arxiv.org/abs/2508.05170)  
 **代码**: https://github.com/ZJU-CTAG/ReCode  

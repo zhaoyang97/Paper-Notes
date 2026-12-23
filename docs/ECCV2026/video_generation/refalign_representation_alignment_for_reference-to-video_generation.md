@@ -13,8 +13,12 @@ tags:
   - "多模态条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefAlign: Representation Alignment for Reference-to-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/](https://papernotes.org/ECCV2026/video_generation/refalign_representation_alignment_for_reference-to-video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.25743](https://arxiv.org/abs/2603.25743)  
 **代码**: [https://github.com/gudaochangsheng/RefAlign](https://github.com/gudaochangsheng/RefAlign) (有)  

@@ -13,8 +13,12 @@ tags:
   - "spontaneous alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/](https://papernotes.org/AAAI2026/multilingual_mt/how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.21505](https://arxiv.org/abs/2505.21505)  
 **代码**: [https://github.com/NJUNLP/Language-Neurons-Alignment](https://github.com/NJUNLP/Language-Neurons-Alignment)  

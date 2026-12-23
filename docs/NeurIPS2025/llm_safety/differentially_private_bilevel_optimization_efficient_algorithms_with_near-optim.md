@@ -13,8 +13,12 @@ tags:
   - "非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Bilevel Optimization: Efficient Algorithms with Near-Optimal Rates
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/](https://papernotes.org/NeurIPS2025/llm_safety/differentially_private_bilevel_optimization_efficient_algorithms_with_near-optim/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.12994](https://arxiv.org/abs/2506.12994)  
 **代码**: 无  

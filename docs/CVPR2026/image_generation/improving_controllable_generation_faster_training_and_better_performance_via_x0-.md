@@ -13,8 +13,12 @@ tags:
   - "收敛加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Controllable Generation: Faster Training and Better Performance via x0-Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/](https://papernotes.org/CVPR2026/image_generation/improving_controllable_generation_faster_training_and_better_performance_via_x0-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sangare_Improving_Controllable_Generation_Faster_Training_and_Better_Performance_via_x0-Supervision_CVPR_2026_paper.html)  
 **代码**: https://github.com/CEA-LIST/x0-supervision  

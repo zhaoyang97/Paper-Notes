@@ -13,8 +13,12 @@ tags:
   - "光流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combining Generative and Geometry Priors for Wide-Angle Portrait Correction
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)  
 **会议**: ECCV2024  
 **arXiv**: [2410.09911](https://arxiv.org/abs/2410.09911)  
 **代码**: [Dev-Mrha/DualPriorsCorrection](https://github.com/Dev-Mrha/DualPriorsCorrection)  

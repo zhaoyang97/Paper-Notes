@@ -14,8 +14,12 @@ tags:
   - "视觉文本识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARTEN: Visual Question Answering with Mask Generation for Multi-Modal Document Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/](https://papernotes.org/CVPR2025/multimodal_vlm/marten_visual_question_answering_with_mask_generation_for_multi-modal_document_u/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14140](https://arxiv.org/abs/2503.14140)  
 **代码**: [GitHub](https://github.com/PriNing/Marten)  

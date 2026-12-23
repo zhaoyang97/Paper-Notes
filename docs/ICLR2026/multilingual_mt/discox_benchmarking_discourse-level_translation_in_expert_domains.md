@@ -14,8 +14,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoX: Benchmarking Discourse-Level Translation in Expert Domains
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/](https://papernotes.org/ICLR2026/multilingual_mt/discox_benchmarking_discourse-level_translation_in_expert_domains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OTCfZ6h8Pe](https://openreview.net/forum?id=OTCfZ6h8Pe)  
 **代码**: [https://github.com/ByteDance-Seed/DiscoX](https://github.com/ByteDance-Seed/DiscoX)  

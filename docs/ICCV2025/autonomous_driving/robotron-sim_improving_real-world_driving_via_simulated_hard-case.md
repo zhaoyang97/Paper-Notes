@@ -13,8 +13,12 @@ tags:
   - "困难场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboTron-Sim: Improving Real-World Driving via Simulated Hard-Case
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/](https://papernotes.org/ICCV2025/autonomous_driving/robotron-sim_improving_real-world_driving_via_simulated_hard-case/)  
 **会议**: ICCV2025  
 **arXiv**: [2508.04642](https://arxiv.org/abs/2508.04642)  
 **代码**: [项目页面](https://stars79689.github.io/RoboTron-Sim)  

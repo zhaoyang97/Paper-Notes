@@ -13,8 +13,12 @@ tags:
   - "指代表达理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthetic Visual Genome
 
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/](https://papernotes.org/CVPR2025/computational_biology/synthetic_visual_genome/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.07643](https://arxiv.org/abs/2506.07643)  
 **代码**: [https://synthetic-visual-genome.github.io/](https://synthetic-visual-genome.github.io/)  

@@ -12,8 +12,12 @@ tags:
   - "AUROC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceDet: Hallucination Detection from the Decoding Trace of Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/](https://papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4puxTouUSV](https://openreview.net/forum?id=4puxTouUSV)  
 **代码**: https://github.com/chang-sx/TraceDet  

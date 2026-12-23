@@ -13,8 +13,12 @@ tags:
   - "分布偏移鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SignNet-1M: Large-Scale Multilingual Sign Language Video Dataset with Downstream Benchmarks
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/](https://papernotes.org/ECCV2026/human_understanding/signnet-1m_large-scale_multilingual_sign_language_video_dataset_with_downstream_/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24361](https://arxiv.org/abs/2606.24361)  
 **代码**: [https://signnet.chatsign.ai/](https://signnet.chatsign.ai/)  

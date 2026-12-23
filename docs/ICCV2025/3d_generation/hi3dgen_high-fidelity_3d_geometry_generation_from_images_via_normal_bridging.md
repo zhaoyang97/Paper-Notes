@@ -14,8 +14,12 @@ tags:
   - "高保真几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hi3DGen: High-fidelity 3D Geometry Generation from Images via Normal Bridging
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/](https://papernotes.org/ICCV2025/3d_generation/hi3dgen_high-fidelity_3d_geometry_generation_from_images_via_normal_bridging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.22236](https://arxiv.org/abs/2503.22236)  
 **领域**: 3D生成与编辑  

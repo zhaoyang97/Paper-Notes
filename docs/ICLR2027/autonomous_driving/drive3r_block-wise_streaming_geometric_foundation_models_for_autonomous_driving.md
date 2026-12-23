@@ -13,8 +13,12 @@ tags:
   - "自动驾驶仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/](https://papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.15112](https://arxiv.org/abs/2610.15112)  
 **OpenReview**: [https://openreview.net/forum?id=4hJ82iauw9](https://openreview.net/forum?id=4hJ82iauw9)  

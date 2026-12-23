@@ -13,8 +13,12 @@ tags:
   - "手写识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoOpt: A Dataset and a Unified Framework for Automating Optimization Problem Solving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/](https://papernotes.org/NeurIPS2025/optimization/autoopt_a_dataset_and_a_unified_framework_for_automating_optimization_problem_so/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21436](https://arxiv.org/abs/2510.21436)  
 **代码**: [https://github.com/Shobhit1201/AutoOpt](https://github.com/Shobhit1201/AutoOpt)  

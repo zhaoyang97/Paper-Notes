@@ -14,8 +14,12 @@ tags:
   - "SFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mis-prompt: Benchmarking Large Language Models for Proactive Error Handling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/](https://papernotes.org/ACL2025/llm_evaluation/mis-prompt_benchmarking_large_language_models_for_proactive_error_handling/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00064](https://arxiv.org/abs/2506.00064)  
 **代码**: 未公开（数据集将公开）  

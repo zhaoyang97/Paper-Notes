@@ -13,8 +13,12 @@ tags:
   - "概念瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-of-Evidence: Efficient "System 2" Search for Faithful Multimodal Grounding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/](https://papernotes.org/ACL2026/multimodal_vlm/tree-of-evidence_efficient_34system_234_search_for_faithful_multimodal_grounding/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.07692](https://arxiv.org/abs/2604.07692)  
 **代码**: 无  

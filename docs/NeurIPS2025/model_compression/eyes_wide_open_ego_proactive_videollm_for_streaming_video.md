@@ -14,8 +14,12 @@ tags:
   - "ESTP-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Eyes Wide Open: Ego Proactive Video-LLM for Streaming Video
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/](https://papernotes.org/NeurIPS2025/model_compression/eyes_wide_open_ego_proactive_videollm_for_streaming_video/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14560](https://arxiv.org/abs/2510.14560)  
 **代码**: [https://zhangyl4.github.io/publications/eyes-wide-open/](https://zhangyl4.github.io/publications/eyes-wide-open/)  

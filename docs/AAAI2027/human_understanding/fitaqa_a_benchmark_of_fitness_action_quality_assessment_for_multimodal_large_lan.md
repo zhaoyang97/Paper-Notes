@@ -12,8 +12,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/](https://papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/)  
 **会议**: AAAI2027（录用仅据作者自报）  
 **arXiv**: [2608.08736](https://arxiv.org/abs/2608.08736)  
 **领域**: 人体理解  

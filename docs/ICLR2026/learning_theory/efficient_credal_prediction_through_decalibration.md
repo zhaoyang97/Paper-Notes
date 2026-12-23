@@ -15,8 +15,12 @@ tags:
   - "post-hoc"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Credal Prediction through Decalibration
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/](https://papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqOmsYIe7M](https://openreview.net/forum?id=BqOmsYIe7M)  
 **代码**: https://github.com/pwhofman/efficient-credal-prediction  

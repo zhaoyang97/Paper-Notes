@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realistic Human Motion Generation with Cross-Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/](https://papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.10993](https://arxiv.org/abs/2312.10993)  
 **领域**: 图像生成

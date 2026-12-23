@@ -12,8 +12,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Graph Prompting via Semantic Low-Rank Decomposition
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/](https://papernotes.org/ICML2025/multimodal_vlm/vision_graph_prompting_via_semantic_low-rank_decomposition/)  
 **会议**: ICML2025  
 **arXiv**: [2505.04121](https://arxiv.org/abs/2505.04121)  
 **作者**: Zixiang Ai, Zichen Liu, Jiahuan Zhou

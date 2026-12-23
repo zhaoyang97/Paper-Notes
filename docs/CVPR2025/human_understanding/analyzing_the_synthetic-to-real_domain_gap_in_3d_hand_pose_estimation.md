@@ -13,8 +13,12 @@ tags:
   - "遮挡分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Synthetic-to-Real Domain Gap in 3D Hand Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/analyzing_the_synthetic-to-real_domain_gap_in_3d_hand_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19307](https://arxiv.org/abs/2503.19307)  
 **代码**: [https://github.com/delaprada/HandSynthesis](https://github.com/delaprada/HandSynthesis)  

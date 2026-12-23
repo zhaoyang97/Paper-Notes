@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation (VITA)
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/](https://papernotes.org/CVPR2026/robotics/unifying_perception_and_action_a_hybrid-modality_pipeline_with_implicit_visual_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Unifying_Perception_and_Action_A_Hybrid-Modality_Pipeline_with_Implicit_Visual_CVPR_2026_paper.html)  
 **代码**: https://vita-cvpr26.github.io/ （项目页）  

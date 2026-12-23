@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionVOS: Actions as Prompts for Video Object Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07402](https://arxiv.org/abs/2407.07402)  
 **代码**: [https://github.com/ut-vision/ActionVOS](https://github.com/ut-vision/ActionVOS)  

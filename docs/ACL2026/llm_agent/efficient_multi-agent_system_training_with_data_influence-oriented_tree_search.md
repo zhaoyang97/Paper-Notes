@@ -13,8 +13,12 @@ tags:
   - "自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multi-Agent System Training with Data Influence-Oriented Tree Search
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/](https://papernotes.org/ACL2026/llm_agent/efficient_multi-agent_system_training_with_data_influence-oriented_tree_search/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.00955](https://arxiv.org/abs/2502.00955)  
 **代码**: https://github.com/swt-user/DITS  

@@ -13,8 +13,12 @@ tags:
   - "保真度-真实感权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-Aware One Step Diffusion Network for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/time-aware_one_step_diffusion_network_for_real-world_image_super-resolution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Time-Aware_One_Step_Diffusion_Network_for_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/zty557/TADSR  

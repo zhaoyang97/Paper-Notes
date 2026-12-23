@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Distillation of Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/](https://papernotes.org/CVPR2025/image_generation/autoregressive_distillation_of_diffusion_transformers/)  
 **会议**: CVPR 2025 (Oral)  
 **arXiv**: [2504.11295](https://arxiv.org/abs/2504.11295)  
 **代码**: 无  

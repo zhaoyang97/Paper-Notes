@@ -13,8 +13,12 @@ tags:
   - "多模态生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriDi: Trilateral Diffusion of 3D Humans, Objects, and Interactions
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/](https://papernotes.org/ICCV2025/3d_generation/tridi_trilateral_diffusion_of_3d_humans_objects_and_interactions/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.06334](https://arxiv.org/abs/2412.06334)  
 **代码**: [https://virtualhumans.mpi-inf.mpg.de/tridi/](https://virtualhumans.mpi-inf.mpg.de/tridi/)  

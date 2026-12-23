@@ -13,8 +13,12 @@ tags:
   - "光流引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TLB-VFI: Temporal-Aware Latent Brownian Bridge Diffusion for Video Frame Interpolation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/](https://papernotes.org/ICCV2025/image_generation/tlb-vfi_temporal-aware_latent_brownian_bridge_diffusion_for_video_frame_interpol/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04984](https://arxiv.org/abs/2507.04984)  
 **代码**: [项目页面](https://github.com/)  

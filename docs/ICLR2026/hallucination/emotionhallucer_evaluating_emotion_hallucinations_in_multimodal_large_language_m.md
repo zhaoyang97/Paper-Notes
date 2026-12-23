@@ -13,8 +13,12 @@ tags:
   - "对抗式问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmotionHallucer: Evaluating Emotion Hallucinations in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/](https://papernotes.org/ICLR2026/hallucination/emotionhallucer_evaluating_emotion_hallucinations_in_multimodal_large_language_m/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ahWmeQG3K2](https://openreview.net/forum?id=ahWmeQG3K2)  
 **代码**: https://github.com/xxtars/EmotionHallucer  

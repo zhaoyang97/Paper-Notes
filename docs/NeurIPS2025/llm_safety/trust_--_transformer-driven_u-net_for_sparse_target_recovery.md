@@ -13,8 +13,12 @@ tags:
   - "感知矩阵学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRUST -- Transformer-Driven U-Net for Sparse Target Recovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/](https://papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01112](https://arxiv.org/abs/2506.01112)  
 **代码**: 无  

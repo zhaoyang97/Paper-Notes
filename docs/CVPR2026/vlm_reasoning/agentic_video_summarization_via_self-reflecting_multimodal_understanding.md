@@ -13,8 +13,12 @@ tags:
   - "重要性打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Video Summarization via Self-Reflecting Multimodal Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/](https://papernotes.org/CVPR2026/vlm_reasoning/agentic_video_summarization_via_self-reflecting_multimodal_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Agentic_Video_Summarization_via_Self-Reflecting_Multimodal_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

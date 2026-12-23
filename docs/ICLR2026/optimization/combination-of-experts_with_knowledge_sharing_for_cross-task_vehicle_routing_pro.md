@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combination-of-Experts with Knowledge Sharing for Cross-Task Vehicle Routing Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/](https://papernotes.org/ICLR2026/optimization/combination-of-experts_with_knowledge_sharing_for_cross-task_vehicle_routing_pro/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lHBs9mbgwp](https://openreview.net/forum?id=lHBs9mbgwp)  
 **代码**: https://github.com/yuzikang0/CoEKS  

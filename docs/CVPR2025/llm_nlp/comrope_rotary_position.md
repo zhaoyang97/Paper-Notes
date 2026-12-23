@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComRoPE: Scalable and Robust Rotary Position Embedding Parameterized by Trainable Commuting Angle Matrices
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/](https://papernotes.org/CVPR2025/llm_nlp/comrope_rotary_position/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.03737](https://arxiv.org/abs/2506.03737)  
 **代码**: [https://github.com/Longin-Yu/ComRoPE](https://github.com/Longin-Yu/ComRoPE)  

@@ -13,8 +13,12 @@ tags:
   - "意图阶段标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12925](https://arxiv.org/abs/2605.12925)  
 **OpenReview**: [https://openreview.net/forum?id=uHjkDW1QfY](https://openreview.net/forum?id=uHjkDW1QfY)  

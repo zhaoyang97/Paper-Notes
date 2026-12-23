@@ -13,8 +13,12 @@ tags:
   - "differentiable rendering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radiative Gaussian Splatting for Efficient X-ray Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/](https://papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04116](https://arxiv.org/abs/2403.04116)  
 **代码**: [caiyuanhao1998/X-Gaussian](https://github.com/caiyuanhao1998/X-Gaussian)  

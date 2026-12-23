@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OnlinePG: Online Open-Vocabulary Panoptic Mapping with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/onlinepg_online_open-vocabulary_panoptic_mapping_with_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18510](https://arxiv.org/abs/2603.18510)  
 **机构**: 浙江大学 CAD&CG 国家重点实验室, VIVO BlueImage Lab, HKUST

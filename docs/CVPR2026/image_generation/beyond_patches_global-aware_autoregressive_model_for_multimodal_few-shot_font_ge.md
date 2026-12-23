@@ -13,8 +13,12 @@ tags:
   - "GRPO 后精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Patches: Global-aware Autoregressive Model for Multimodal Few-Shot Font Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/](https://papernotes.org/CVPR2026/image_generation/beyond_patches_global-aware_autoregressive_model_for_multimodal_few-shot_font_ge/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.01593](https://arxiv.org/abs/2601.01593)  
 **代码**: https://xtryer-s.github.io/projects_pages/GAR_Font (项目主页)  

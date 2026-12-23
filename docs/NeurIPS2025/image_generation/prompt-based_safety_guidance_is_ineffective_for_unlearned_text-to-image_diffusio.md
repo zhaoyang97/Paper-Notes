@@ -13,8 +13,12 @@ tags:
   - "文生图安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-Based Safety Guidance Is Ineffective for Unlearned Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/](https://papernotes.org/NeurIPS2025/image_generation/prompt-based_safety_guidance_is_ineffective_for_unlearned_text-to-image_diffusio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04834](https://arxiv.org/abs/2511.04834)  
 **代码**: 无  

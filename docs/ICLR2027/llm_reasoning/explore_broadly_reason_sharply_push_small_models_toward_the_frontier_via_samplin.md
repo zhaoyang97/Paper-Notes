@@ -13,8 +13,12 @@ tags:
   - "马尔可夫链蒙特卡洛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explore Broadly, Reason Sharply: Push Small Models Toward the Frontier via Sampling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/](https://papernotes.org/ICLR2027/llm_reasoning/explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.38104](https://arxiv.org/abs/2609.38104)  
 **OpenReview**: [https://openreview.net/forum?id=SkFyGhpyIr](https://openreview.net/forum?id=SkFyGhpyIr)  

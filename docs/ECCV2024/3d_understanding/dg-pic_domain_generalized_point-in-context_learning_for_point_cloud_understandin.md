@@ -13,8 +13,12 @@ tags:
   - "测试时自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08801](https://arxiv.org/abs/2407.08801)  
 **代码**: [https://github.com/Jinec98/DG-PIC](https://github.com/Jinec98/DG-PIC)  

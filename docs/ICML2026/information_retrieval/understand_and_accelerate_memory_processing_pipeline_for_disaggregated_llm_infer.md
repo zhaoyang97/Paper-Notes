@@ -13,8 +13,12 @@ tags:
   - "GPU-FPGA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/](https://papernotes.org/ICML2026/information_retrieval/understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.29002](https://arxiv.org/abs/2603.29002)  
 **代码**: https://github.com/OswaldHe/HeteroLLM (有)  

@@ -12,8 +12,12 @@ tags:
   - "维度剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Rotary Position Embeddings through Frequency Entropy
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/](https://papernotes.org/ICLR2026/interpretability/probing_rotary_position_embeddings_through_frequency_entropy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1JZuEDq62N](https://openreview.net/forum?id=1JZuEDq62N)  
 **代码**: 待确认  

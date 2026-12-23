@@ -13,8 +13,12 @@ tags:
   - "缓存预取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttentionPredictor: Temporal Patterns Matter for KV Cache Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/](https://papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04077](https://arxiv.org/abs/2502.04077)  
 **代码**: [GitHub](https://github.com/MIRALab-USTC/LLM-AttentionPredictor)  

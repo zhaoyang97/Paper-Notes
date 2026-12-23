@@ -13,8 +13,12 @@ tags:
   - "多镜头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVBench: Towards Unified Evaluation for Video Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/](https://papernotes.org/CVPR2026/video_understanding/univbench_towards_unified_evaluation_for_video_foundation_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_UniVBench_Towards_Unified_Evaluation_for_Video_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/JianhuiWei7/UniVBench  

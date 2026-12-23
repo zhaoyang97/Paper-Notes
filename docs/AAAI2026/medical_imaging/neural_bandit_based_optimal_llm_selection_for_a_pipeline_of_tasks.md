@@ -14,8 +14,12 @@ tags:
   - "成本感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Bandit Based Optimal LLM Selection for a Pipeline of Tasks
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/](https://papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.09958](https://arxiv.org/abs/2508.09958)  
 **代码**: 有（含自建数据集）  

@@ -13,8 +13,12 @@ tags:
   - "自适应重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/](https://papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.21465](https://arxiv.org/abs/2407.21465)  
 **代码**: [https://github.com/wkfdb/MarvelOVD](https://github.com/wkfdb/MarvelOVD)  

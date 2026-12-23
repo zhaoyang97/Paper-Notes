@@ -13,8 +13,12 @@ tags:
   - "前馈生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVCus: Feedforward Subject-driven Video Customization with Multimodal Control Conditions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/](https://papernotes.org/NeurIPS2025/image_generation/omnivcus_feedforward_subject-driven_video_customization_with_multimodal_control_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23361](https://arxiv.org/abs/2506.23361)  
 **代码**: [https://caiyuanhao1998.github.io/project/OmniVCus/](https://caiyuanhao1998.github.io/project/OmniVCus/) (项目页面)  

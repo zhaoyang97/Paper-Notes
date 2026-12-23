@@ -13,8 +13,12 @@ tags:
   - "Big Five"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-based Personality Profiling: Reinforcement Learning for Relevance Filtering
 
+**网页版**: [https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/](https://papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.04122](https://arxiv.org/abs/2409.04122)  
 **代码**: [GitHub](https://github.com/bluzukk/rl-profiler)  

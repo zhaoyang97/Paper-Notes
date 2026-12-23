@@ -13,8 +13,12 @@ tags:
   - "纹理特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleMaster: Stylize Your Video with Artistic Generation and Translation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/](https://papernotes.org/CVPR2025/image_generation/stylemaster_stylize_your_video_with_artistic_generation_and_translation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.07744](https://arxiv.org/abs/2412.07744)  
 **代码**: [项目页面](https://zixuan-ye.github.io/stylemaster)  

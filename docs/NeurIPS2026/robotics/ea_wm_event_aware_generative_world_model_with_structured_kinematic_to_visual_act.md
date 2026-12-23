@@ -13,8 +13,12 @@ tags:
   - "事件感知双向融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA-WM: Event-Aware Generative World Model with Structured Kinematic-to-Visual Action Fields
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/](https://papernotes.org/NeurIPS2026/robotics/ea_wm_event_aware_generative_world_model_with_structured_kinematic_to_visual_act/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06192](https://arxiv.org/abs/2605.06192)  
 **代码**: [https://github.com/Shownx-c/EA-WM](https://github.com/Shownx-c/EA-WM)  

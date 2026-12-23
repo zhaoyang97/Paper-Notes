@@ -13,8 +13,12 @@ tags:
   - "零样本/少样本预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEMPO: Lightweight Foundation Models for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/](https://papernotes.org/NeurIPS2025/time_series/sempo_lightweight_foundation_models_for_time_series_forecasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19710](https://arxiv.org/abs/2510.19710)  
 **代码**: [https://github.com/mala-lab/SEMPO](https://github.com/mala-lab/SEMPO)  

@@ -13,8 +13,12 @@ tags:
   - "物理一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation
 
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/](https://papernotes.org/ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01649](https://arxiv.org/abs/2606.01649)  
 **代码**: 待确认  

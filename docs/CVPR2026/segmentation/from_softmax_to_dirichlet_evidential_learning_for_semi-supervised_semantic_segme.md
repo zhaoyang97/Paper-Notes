@@ -13,8 +13,12 @@ tags:
   - "教师-学生框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Softmax to Dirichlet: Evidential Learning for Semi-supervised Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/](https://papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_From_Softmax_to_Dirichlet_Evidential_Learning_for_Semi-supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **代码**: 无  

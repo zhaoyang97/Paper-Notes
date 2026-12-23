@@ -13,8 +13,12 @@ tags:
   - "跨模态注意力融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Difference Guided Motion Deblurring with the Complementary Vision Sensor
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/](https://papernotes.org/CVPR2026/image_restoration/spatio-temporal_difference_guided_motion_deblurring_with_the_complementary_visio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_Spatio-Temporal_Difference_Guided_Motion_Deblurring_with_the_Complementary_Vision_Sensor_CVPR_2026_paper.html)  
 **代码**: https://tmcDeblur.github.io/ （项目页）  

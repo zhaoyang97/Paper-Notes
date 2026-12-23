@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniComp: Rethinking Video Compression Through Informational Uniqueness
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/](https://papernotes.org/CVPR2026/model_compression/unicomp_rethinking_video_compression_through_informational_uniqueness/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03575](https://arxiv.org/abs/2512.03575)  
 **代码**: [TimeMarker-LLM/UniComp](https://github.com/TimeMarker-LLM/UniComp)  

@@ -12,8 +12,12 @@ tags:
   - "data recipes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoneyBee: Data Recipes for Vision-Language Reasoners
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/](https://papernotes.org/CVPR2026/vlm_reasoning/honeybee_data_recipes_for_vision-language_reasoners/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.12225](https://arxiv.org/abs/2510.12225)  
 **作者**: Hritik Bansal, Devendra Singh Sachan, Kai-Wei Chang, Aditya Grover, Gargi Ghosh, Wen-tau Yih, Ramakanth Pasunuru (Meta AI, UCLA)

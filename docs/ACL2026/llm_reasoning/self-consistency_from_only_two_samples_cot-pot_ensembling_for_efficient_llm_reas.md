@@ -13,8 +13,12 @@ tags:
   - "贝叶斯早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Consistency from Only Two Samples: CoT-PoT Ensembling for Efficient LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/](https://papernotes.org/ACL2026/llm_reasoning/self-consistency_from_only_two_samples_cot-pot_ensembling_for_efficient_llm_reas/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17433](https://arxiv.org/abs/2604.17433)  
 **代码**: 无  

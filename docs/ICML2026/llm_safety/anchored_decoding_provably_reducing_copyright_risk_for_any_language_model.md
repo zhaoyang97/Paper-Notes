@@ -13,8 +13,12 @@ tags:
   - "ByteSampler"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchored Decoding: Provably Reducing Copyright Risk for Any Language Model
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/](https://papernotes.org/ICML2026/llm_safety/anchored_decoding_provably_reducing_copyright_risk_for_any_language_model/)  
 **会议**: ICML2026  
 **arXiv**: [2602.07120](https://arxiv.org/abs/2602.07120)  
 **代码**: 无公开代码链接（本地缓存未包含代码仓库）  

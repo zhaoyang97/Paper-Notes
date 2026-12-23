@@ -13,8 +13,12 @@ tags:
   - "评测可复现性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Adversarial ML for LLMs Is Not Making Any Progress
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/](https://papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.02260](https://arxiv.org/abs/2502.02260)  
 **代码**: 无（立场论文）  

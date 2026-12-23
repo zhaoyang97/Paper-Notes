@@ -12,8 +12,12 @@ tags:
   - "长视频一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/](https://papernotes.org/ICML2026/video_generation/aad-1_asymmetric_adversarial_distillation_for_one-step_autoregressive_video_gene/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03972](https://arxiv.org/abs/2606.03972)  
 **代码**: https://aad-1.github.io/  

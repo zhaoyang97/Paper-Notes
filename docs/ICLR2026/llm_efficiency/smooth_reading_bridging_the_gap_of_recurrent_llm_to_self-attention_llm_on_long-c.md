@@ -13,8 +13,12 @@ tags:
   - "滑动窗口注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smooth Reading: Bridging the Gap of Recurrent LLM to Self-Attention LLM on Long-Context Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/](https://papernotes.org/ICLR2026/llm_efficiency/smooth_reading_bridging_the_gap_of_recurrent_llm_to_self-attention_llm_on_long-c/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GoaWSQWtOE](https://openreview.net/forum?id=GoaWSQWtOE)  
 **代码**: 待确认  

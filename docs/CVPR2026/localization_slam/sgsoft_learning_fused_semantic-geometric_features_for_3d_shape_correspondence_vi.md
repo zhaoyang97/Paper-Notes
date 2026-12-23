@@ -13,8 +13,12 @@ tags:
   - "对称消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGSoft: Learning Fused Semantic-Geometric Features for 3D Shape Correspondence via Template-Guided Soft Signals
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/](https://papernotes.org/CVPR2026/localization_slam/sgsoft_learning_fused_semantic-geometric_features_for_3d_shape_correspondence_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_SGSoft_Learning_Fused_Semantic-Geometric_Features_for_3D_Shape_Correspondence_via_CVPR_2026_paper.html)  
 **代码**: 无  

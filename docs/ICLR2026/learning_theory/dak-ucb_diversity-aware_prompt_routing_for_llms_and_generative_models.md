@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAK-UCB: Diversity-Aware Prompt Routing for LLMs and Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/](https://papernotes.org/ICLR2026/learning_theory/dak-ucb_diversity-aware_prompt_routing_for_llms_and_generative_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nnN2TKlS5C](https://openreview.net/forum?id=nnN2TKlS5C)  
 **代码**: https://github.com/Donya-Jafari/DAK-UCB  

@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniConv: Unifying Retrieval and Response Generation for Large Language Models in Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/](https://papernotes.org/ACL2025/llm_nlp/uniconv_retrieval_response_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.07030](https://arxiv.org/abs/2507.07030)  
 **代码**: 无 (Amazon)  

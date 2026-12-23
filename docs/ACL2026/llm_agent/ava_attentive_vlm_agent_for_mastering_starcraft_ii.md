@@ -13,8 +13,12 @@ tags:
   - "优先级推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVA: Attentive VLM Agent for Mastering StarCraft II
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/](https://papernotes.org/ACL2026/llm_agent/ava_attentive_vlm_agent_for_mastering_starcraft_ii/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.05383](https://arxiv.org/abs/2503.05383)  
 **代码**: https://github.com/camel-ai/VLM-Play-StarCraft2  

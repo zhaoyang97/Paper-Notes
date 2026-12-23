@@ -13,8 +13,12 @@ tags:
   - "轨迹拼接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Offline Reinforcement Learning with Adaptive Feature Fusion
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/](https://papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uD9UT0gHLH](https://openreview.net/forum?id=uD9UT0gHLH)  
 **代码**: https://github.com/wangtieru2/QDFFDT (有)  

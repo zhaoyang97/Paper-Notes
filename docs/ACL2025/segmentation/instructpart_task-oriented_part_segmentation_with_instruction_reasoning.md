@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/](https://papernotes.org/ACL2025/segmentation/instructpart_task-oriented_part_segmentation_with_instruction_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18291](https://arxiv.org/abs/2505.18291)  
 **代码**: [https://zifuwan.github.io/InstructPart/](https://zifuwan.github.io/InstructPart/)  

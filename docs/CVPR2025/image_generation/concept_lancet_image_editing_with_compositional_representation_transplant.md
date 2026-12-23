@@ -13,8 +13,12 @@ tags:
   - "编辑强度校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept Lancet: Image Editing with Compositional Representation Transplant
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/](https://papernotes.org/CVPR2025/image_generation/concept_lancet_image_editing_with_compositional_representation_transplant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02828](https://arxiv.org/abs/2504.02828)  
 **代码**: [https://peterljq.github.io/project/colan](https://peterljq.github.io/project/colan) (项目页 + CoLan-150K 数据集)  

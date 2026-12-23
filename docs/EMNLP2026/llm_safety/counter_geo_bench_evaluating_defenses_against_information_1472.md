@@ -13,8 +13,12 @@ tags:
   - "对比检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Counter-GEO-Bench: Evaluating Defenses Against Information-Distorting Generative Engine Optimization
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/](https://papernotes.org/EMNLP2026/llm_safety/counter_geo_bench_evaluating_defenses_against_information_1472/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1472/)  
 **代码**: [https://huggingface.co/datasets/counter-geo/counter-geo-bench](https://huggingface.co/datasets/counter-geo/counter-geo-bench)  

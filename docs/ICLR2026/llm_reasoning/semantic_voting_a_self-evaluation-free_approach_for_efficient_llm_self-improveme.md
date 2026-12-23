@@ -13,8 +13,12 @@ tags:
   - "开放式任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Voting: A Self-Evaluation-Free Approach for Efficient LLM Self-Improvement on Unverifiable Open-ended Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/](https://papernotes.org/ICLR2026/llm_reasoning/semantic_voting_a_self-evaluation-free_approach_for_efficient_llm_self-improveme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7AlPbFkcs3](https://openreview.net/forum?id=7AlPbFkcs3)  
 **代码**: https://github.com/rubickkcibur/Semantic-Voting  

@@ -13,8 +13,12 @@ tags:
   - "overconfidence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADVICE: Answer-Dependent Verbalized Confidence Estimation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/](https://papernotes.org/ACL2026/llm_safety/advice_answer-dependent_verbalized_confidence_estimation/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.10913](https://arxiv.org/abs/2510.10913)  
 **代码**: 无  

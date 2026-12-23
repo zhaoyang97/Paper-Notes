@@ -13,8 +13,12 @@ tags:
   - "稀疏信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KineST: A Kinematics-guided Spatiotemporal State Space Model for Human Motion Tracking from Sparse Signals
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/](https://papernotes.org/AAAI2026/human_understanding/kinest_a_kinematics-guided_spatiotemporal_state_space_model_for_human_motion_tra/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.16791](https://arxiv.org/abs/2512.16791)  
 **代码**: [项目页](https://kaka-1314.github.io/KineST/)  

@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Efficient Training with In-Place FFT Implementation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/](https://papernotes.org/NeurIPS2025/model_compression/memory-efficient_training_with_in-place_fft_implementation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01385](https://arxiv.org/abs/2511.01385)  
 **代码**: [PyTorch Issue #171022](https://github.com/pytorch/pytorch/issues/171022) (讨论上游合并中)  

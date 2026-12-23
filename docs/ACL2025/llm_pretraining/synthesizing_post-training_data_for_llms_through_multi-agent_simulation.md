@@ -13,8 +13,12 @@ tags:
   - "场景驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synthesizing Post-Training Data for LLMs through Multi-Agent Simulation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/](https://papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14251](https://arxiv.org/abs/2410.14251)  
 **代码**: 无  

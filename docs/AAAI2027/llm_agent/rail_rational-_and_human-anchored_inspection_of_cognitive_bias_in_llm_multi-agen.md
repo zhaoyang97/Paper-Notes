@@ -13,8 +13,12 @@ tags:
   - "交互轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/](https://papernotes.org/AAAI2027/llm_agent/rail_rational-_and_human-anchored_inspection_of_cognitive_bias_in_llm_multi-agen/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.10404](https://arxiv.org/abs/2612.10404)  
 **代码**: [https://warren118.github.io/rail-project/](https://warren118.github.io/rail-project/)  

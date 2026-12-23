@@ -13,8 +13,12 @@ tags:
   - "联合训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ET-SAM: Efficient Point Prompt Prediction in SAM for Unified Scene Text Detection and Layout Analysis
 
+**网页版**: [https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/](https://papernotes.org/ECCV2026/segmentation/et-sam_efficient_point_prompt_prediction_in_sam_for_unified_scene_text_detection/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.25168](https://arxiv.org/abs/2603.25168)  
 **代码**: 无 (论文称将开源)  

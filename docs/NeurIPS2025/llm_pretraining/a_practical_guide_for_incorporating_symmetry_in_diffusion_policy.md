@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Practical Guide for Incorporating Symmetry in Diffusion Policy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/](https://papernotes.org/NeurIPS2025/llm_pretraining/a_practical_guide_for_incorporating_symmetry_in_diffusion_policy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13431](https://arxiv.org/abs/2505.13431)  
 **代码**: [https://sym-in-dp.github.io](https://sym-in-dp.github.io) (项目页)  

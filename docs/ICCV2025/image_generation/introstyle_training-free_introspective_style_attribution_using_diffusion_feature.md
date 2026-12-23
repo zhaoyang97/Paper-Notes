@@ -14,8 +14,12 @@ tags:
   - "风格检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntroStyle: Training-Free Introspective Style Attribution using Diffusion Features
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/](https://papernotes.org/ICCV2025/image_generation/introstyle_training-free_introspective_style_attribution_using_diffusion_feature/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.14432](https://arxiv.org/abs/2412.14432)  
 **代码**: [GitHub](https://anandk27.github.io/IntroStyle)  

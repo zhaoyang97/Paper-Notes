@@ -13,8 +13,12 @@ tags:
   - "生存分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HEPA: A Self-Supervised Horizon-Conditioned Event Predictive Architecture for Time Series
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/](https://papernotes.org/ICML2026/time_series/hepa_a_self-supervised_horizon-conditioned_event_predictive_architecture_for_tim/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.11130](https://arxiv.org/abs/2605.11130)  
 **代码**: 待确认  

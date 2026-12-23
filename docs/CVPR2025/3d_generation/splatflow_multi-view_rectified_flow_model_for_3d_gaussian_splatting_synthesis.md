@@ -13,8 +13,12 @@ tags:
   - "多视图生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplatFlow: Multi-View Rectified Flow Model for 3D Gaussian Splatting Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/](https://papernotes.org/CVPR2025/3d_generation/splatflow_multi-view_rectified_flow_model_for_3d_gaussian_splatting_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16443](https://arxiv.org/abs/2411.16443)  
 **代码**: [项目主页](https://gohyojun15.github.io/SplatFlow/)  

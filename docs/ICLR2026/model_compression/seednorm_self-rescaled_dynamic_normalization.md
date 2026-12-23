@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeDNorm: Self-Rescaled Dynamic Normalization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/](https://papernotes.org/ICLR2026/model_compression/seednorm_self-rescaled_dynamic_normalization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.22777](https://arxiv.org/abs/2510.22777)  
 **代码**: 无  

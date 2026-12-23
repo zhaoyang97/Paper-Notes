@@ -13,8 +13,12 @@ tags:
   - "失败模式分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Terminal-Bench：在命令行界面上对智能体进行困难、真实任务的基准测试
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/](https://papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a7Qa4CcHak](https://openreview.net/forum?id=a7Qa4CcHak)  
 **代码**: https://www.tbench.ai （数据与评测 harness 开源，实验配置见 github.com/laude-institute/terminal-bench-experiments）  

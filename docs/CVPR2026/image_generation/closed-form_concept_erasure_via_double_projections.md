@@ -13,8 +13,12 @@ tags:
   - "模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Form Concept Erasure via Double Projections
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/](https://papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Closed-Form_Concept_Erasure_via_Double_Projections_CVPR_2026_paper.html)  
 **代码**: 有（论文摘要给出链接）  

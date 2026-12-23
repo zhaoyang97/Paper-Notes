@@ -13,8 +13,12 @@ tags:
   - "Conformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/](https://papernotes.org/ICLR2026/human_understanding/event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04292](https://arxiv.org/abs/2602.04292)  
 **代码**: 有 (项目页面)  

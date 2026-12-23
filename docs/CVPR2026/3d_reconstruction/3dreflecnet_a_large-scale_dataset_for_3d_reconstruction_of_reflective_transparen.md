@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DReflecNet: A Large-Scale Dataset for 3D Reconstruction of Reflective, Transparent, and Low-Texture Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/](https://papernotes.org/CVPR2026/3d_reconstruction/3dreflecnet_a_large-scale_dataset_for_3d_reconstruction_of_reflective_transparen/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.10204](https://arxiv.org/abs/2605.10204)  
 **代码**: 无（论文称将随数据集与基线一起发布，仓库地址未在正文给出）  

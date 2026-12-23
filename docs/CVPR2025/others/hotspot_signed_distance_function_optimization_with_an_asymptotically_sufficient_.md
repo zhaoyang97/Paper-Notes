@@ -12,8 +12,12 @@ tags:
   - "表面重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HotSpot: Signed Distance Function Optimization with an Asymptotically Sufficient Condition
 
+**网页版**: [https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/](https://papernotes.org/CVPR2025/others/hotspot_signed_distance_function_optimization_with_an_asymptotically_sufficient_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14628](https://arxiv.org/abs/2411.14628)  
 **代码**: [https://github.com/zimo-wang/HotSpot](https://github.com/zimo-wang/HotSpot)  

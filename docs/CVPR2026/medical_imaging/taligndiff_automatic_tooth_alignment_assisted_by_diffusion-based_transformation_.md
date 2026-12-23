@@ -13,8 +13,12 @@ tags:
   - "变换矩阵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAlignDiff: Automatic Tooth Alignment assisted by Diffusion-based Transformation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/](https://papernotes.org/CVPR2026/medical_imaging/taligndiff_automatic_tooth_alignment_assisted_by_diffusion-based_transformation_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_TAlignDiff_Automatic_Tooth_Alignment_assisted_by_Diffusion-based_Transformation_Learning_CVPR_2026_paper.html)  
 **代码**: 无（论文称录用后开源）  

@@ -13,8 +13,12 @@ tags:
   - "rank-one 局限"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Task Vectors in In-Context Learning: Emergence, Functionality, and Limitations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/](https://papernotes.org/ICLR2026/interpretability/understanding_task_vectors_in_in-context_learning_emergence_functionality_and_li/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CLBVilFk7N](https://openreview.net/forum?id=CLBVilFk7N)  
 **代码**: https://github.com/Yuxin-Dong/ICL-TaskVector  

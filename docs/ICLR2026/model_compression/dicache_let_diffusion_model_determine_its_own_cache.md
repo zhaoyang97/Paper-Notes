@@ -13,8 +13,12 @@ tags:
   - "特征复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiCache: Let Diffusion Model Determine Its Own Cache
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/](https://papernotes.org/ICLR2026/model_compression/dicache_let_diffusion_model_determine_its_own_cache/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kflYZjGumW](https://openreview.net/forum?id=kflYZjGumW)  
 **论文**: [项目页](https://bujiazi.github.io/dicache.github.io/)  

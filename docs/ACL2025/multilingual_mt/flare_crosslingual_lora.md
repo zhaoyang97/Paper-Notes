@@ -13,8 +13,12 @@ tags:
   - "multilingual NLU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Fusion for Parameter-Efficient Cross-lingual Transfer (FLARE)
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/](https://papernotes.org/ACL2025/multilingual_mt/flare_crosslingual_lora/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.06892](https://arxiv.org/abs/2501.06892)  
 **代码**: [https://github.com/pnborchert/FLARE](https://github.com/pnborchert/FLARE)  

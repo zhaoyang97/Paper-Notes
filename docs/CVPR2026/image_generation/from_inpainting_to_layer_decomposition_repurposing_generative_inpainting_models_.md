@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Inpainting to Layer Decomposition: Repurposing Generative Inpainting Models for Image Layer Decomposition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/](https://papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.20996](https://arxiv.org/abs/2511.20996)  
 **代码**: [https://inpaintinglayerdecomp.github.io/](https://inpaintinglayerdecomp.github.io/)  

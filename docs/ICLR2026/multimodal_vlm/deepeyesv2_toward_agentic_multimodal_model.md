@@ -14,8 +14,12 @@ tags:
   - "网页搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepEyesV2: Toward Agentic Multimodal Model
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/](https://papernotes.org/ICLR2026/multimodal_vlm/deepeyesv2_toward_agentic_multimodal_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDKawwfJ5O](https://openreview.net/forum?id=yDKawwfJ5O)  
 **代码**: 项目页 https://visual-agent.github.io/  

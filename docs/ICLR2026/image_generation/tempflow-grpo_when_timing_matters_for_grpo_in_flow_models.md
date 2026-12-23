@@ -13,8 +13,12 @@ tags:
   - "时间感知优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempFlow-GRPO: When Timing Matters for GRPO in Flow Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/](https://papernotes.org/ICLR2026/image_generation/tempflow-grpo_when_timing_matters_for_grpo_in_flow_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7mCo3R3Wyn](https://openreview.net/forum?id=7mCo3R3Wyn)  
 **代码**: 待确认  

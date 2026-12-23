@@ -13,8 +13,12 @@ tags:
   - "RVQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open the Motion Door: Atomic Motion Decomposition and Recomposition for Open-Vocabulary Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/](https://papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Open_the_Motion_Door_Atomic_Motion_Decomposition_and_Recomposition_for_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vankouf.github.io/OpenTheMotionDoor/  

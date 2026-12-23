@@ -13,8 +13,12 @@ tags:
   - "训练-推理解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RepSpec: Structural Re-parameterized Draft Model Training for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/](https://papernotes.org/ICLR2026/llm_efficiency/repspec_structural_re-parameterized_draft_model_training_for_speculative_decodin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bqEi97qzzz](https://openreview.net/forum?id=bqEi97qzzz)  
 **代码**: 待确认  

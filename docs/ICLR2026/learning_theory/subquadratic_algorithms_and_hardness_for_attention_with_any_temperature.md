@@ -14,8 +14,12 @@ tags:
   - "SETH"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subquadratic Algorithms and Hardness for Attention with Any Temperature
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/](https://papernotes.org/ICLR2026/learning_theory/subquadratic_algorithms_and_hardness_for_attention_with_any_temperature/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSaJZktut7](https://openreview.net/forum?id=PSaJZktut7)  
 **代码**: 无（理论论文）  

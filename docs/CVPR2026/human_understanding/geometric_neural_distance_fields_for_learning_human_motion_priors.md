@@ -13,8 +13,12 @@ tags:
   - "测试时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Neural Distance Fields for Learning Human Motion Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/](https://papernotes.org/CVPR2026/human_understanding/geometric_neural_distance_fields_for_learning_human_motion_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Geometric_Neural_Distance_Fields_for_Learning_Human_Motion_Priors_CVPR_2026_paper.html)  
 **代码**: 待开源（作者承诺 publish 后释出）  

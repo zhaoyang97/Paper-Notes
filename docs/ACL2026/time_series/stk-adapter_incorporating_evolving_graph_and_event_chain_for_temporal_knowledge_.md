@@ -13,8 +13,12 @@ tags:
   - "图结构演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation
 
+**网页版**: [https://papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/](https://papernotes.org/ACL2026/time_series/stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19042](https://arxiv.org/abs/2604.19042)  
 **代码**: [GitHub](https://github.com/Zhaoshuyuan0246/STK-Adapter)  

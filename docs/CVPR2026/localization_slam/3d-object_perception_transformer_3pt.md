@@ -13,8 +13,12 @@ tags:
   - "工业机器人抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Object Perception Transformer (3PT)
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/](https://papernotes.org/CVPR2026/localization_slam/3d-object_perception_transformer_3pt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kalra_3D-Object_Perception_Transformer_3PT_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://www.intrinsic.ai/publications/3pt-cvpr2026）  

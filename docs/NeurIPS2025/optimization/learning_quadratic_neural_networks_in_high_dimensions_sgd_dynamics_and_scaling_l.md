@@ -13,8 +13,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Quadratic Neural Networks in High Dimensions: SGD Dynamics and Scaling Laws
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/](https://papernotes.org/NeurIPS2025/optimization/learning_quadratic_neural_networks_in_high_dimensions_sgd_dynamics_and_scaling_l/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2508.03688](https://arxiv.org/abs/2508.03688)

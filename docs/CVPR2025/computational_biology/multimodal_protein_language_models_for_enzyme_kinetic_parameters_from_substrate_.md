@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/](https://papernotes.org/CVPR2025/computational_biology/multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12845](https://arxiv.org/abs/2603.12845)  
 **代码**: 待确认  

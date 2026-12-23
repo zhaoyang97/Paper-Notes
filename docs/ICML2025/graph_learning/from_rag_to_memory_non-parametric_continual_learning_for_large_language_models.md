@@ -13,8 +13,12 @@ tags:
   - "长期记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/from_rag_to_memory_non-parametric_continual_learning_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From RAG to Memory: Non-Parametric Continual Learning for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/from_rag_to_memory_non-parametric_continual_learning_for_large_language_models/](https://papernotes.org/ICML2025/graph_learning/from_rag_to_memory_non-parametric_continual_learning_for_large_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.14802](https://arxiv.org/abs/2502.14802)  
 **代码**: [OSU-NLP-Group/HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG)  

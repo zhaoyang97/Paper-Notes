@@ -14,8 +14,12 @@ tags:
   - "无记忆缓冲"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-Free Continual Learning with Null Space Adaptation for Zero-Shot Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/](https://papernotes.org/ICLR2026/multimodal_vlm/memory-free_continual_learning_with_null_space_adaptation_for_zero-shot_vision-l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tucuU4sQ3s](https://openreview.net/forum?id=tucuU4sQ3s)  
 **代码**: 待确认  

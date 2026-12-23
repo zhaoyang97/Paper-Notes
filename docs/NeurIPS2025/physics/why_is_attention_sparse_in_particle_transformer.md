@@ -13,8 +13,12 @@ tags:
   - "interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Is Attention Sparse in Particle Transformer?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/](https://papernotes.org/NeurIPS2025/physics/why_is_attention_sparse_in_particle_transformer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00210](https://arxiv.org/abs/2512.00210)  
 **代码**: [有](https://github.com/)  

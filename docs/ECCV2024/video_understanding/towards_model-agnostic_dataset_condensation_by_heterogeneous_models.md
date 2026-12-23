@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Model-Agnostic Dataset Condensation by Heterogeneous Models
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/](https://papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.14538](https://arxiv.org/abs/2409.14538)  
 **代码**: [有](https://github.com/KHU-AGI/HMDC)  

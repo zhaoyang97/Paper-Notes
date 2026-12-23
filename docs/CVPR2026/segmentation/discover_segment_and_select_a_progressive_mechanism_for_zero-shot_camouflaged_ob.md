@@ -14,8 +14,12 @@ tags:
   - "聚类定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DSS: Discover, Segment, and Select for Zero-shot Camouflaged Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/](https://papernotes.org/CVPR2026/segmentation/discover_segment_and_select_a_progressive_mechanism_for_zero-shot_camouflaged_ob/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19944](https://arxiv.org/abs/2602.19944)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/](https://papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZGJJF1e2u0](https://openreview.net/forum?id=ZGJJF1e2u0)  
 **代码**: https://github.com/kaderxon/MPS-Tuning  

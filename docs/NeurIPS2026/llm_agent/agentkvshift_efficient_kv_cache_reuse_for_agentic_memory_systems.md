@@ -13,8 +13,12 @@ tags:
   - "上下文漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/](https://papernotes.org/NeurIPS2026/llm_agent/agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.21604](https://arxiv.org/abs/2607.21604)  
 **OpenReview**: [https://openreview.net/forum?id=5uRXWGrFvm](https://openreview.net/forum?id=5uRXWGrFvm)  

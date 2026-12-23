@@ -13,8 +13,12 @@ tags:
   - "PatchTST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Geometry Attention for Time Series Forecasting under Realistic Corruptions
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/](https://papernotes.org/ICLR2026/time_series/local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NCQPCxN7ds](https://openreview.net/forum?id=NCQPCxN7ds)  
 **代码**: [https://github.com/dongbeank/LGA](https://github.com/dongbeank/LGA)  

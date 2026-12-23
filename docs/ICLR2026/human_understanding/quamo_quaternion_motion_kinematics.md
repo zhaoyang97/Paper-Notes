@@ -13,8 +13,12 @@ tags:
   - "加速度增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuaMo: Quaternion Motions for Vision-based 3D Human Kinematics Capture
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/](https://papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19580](https://arxiv.org/abs/2601.19580)  
 **代码**: 有（论文中提到 available，具体链接待公开）  

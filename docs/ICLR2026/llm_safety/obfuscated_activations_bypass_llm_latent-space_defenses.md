@@ -13,8 +13,12 @@ tags:
   - "OOD 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Obfuscated Activations Bypass LLM Latent-Space Defenses
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/](https://papernotes.org/ICLR2026/llm_safety/obfuscated_activations_bypass_llm_latent-space_defenses/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktGmDGoWnB](https://openreview.net/forum?id=ktGmDGoWnB)  
 **代码**: https://github.com/LukeBailey181/obfuscated-activations  

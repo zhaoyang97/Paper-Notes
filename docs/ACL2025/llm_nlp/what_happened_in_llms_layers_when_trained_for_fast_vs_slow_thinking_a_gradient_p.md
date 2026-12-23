@@ -13,8 +13,12 @@ tags:
   - "LLM训练动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Happened in LLM Layers when Trained for Fast vs. Slow Thinking: A Gradient Perspective
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/](https://papernotes.org/ACL2025/llm_nlp/what_happened_in_llms_layers_when_trained_for_fast_vs_slow_thinking_a_gradient_p/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.23743](https://arxiv.org/abs/2410.23743)  
 **代码**: [https://github.com/MingLiiii/Layer_Gradient](https://github.com/MingLiiii/Layer_Gradient)  

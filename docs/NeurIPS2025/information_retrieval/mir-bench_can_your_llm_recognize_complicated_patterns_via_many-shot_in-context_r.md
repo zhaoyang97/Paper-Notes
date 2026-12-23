@@ -13,8 +13,12 @@ tags:
   - "长上下文评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIR-Bench: Can Your LLM Recognize Complicated Patterns via Many-Shot In-Context Reasoning?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/](https://papernotes.org/NeurIPS2025/information_retrieval/mir-bench_can_your_llm_recognize_complicated_patterns_via_many-shot_in-context_r/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.09933](https://arxiv.org/abs/2502.09933)  
 **代码**: [https://github.com/KaiYan289/MIR-Bench](https://github.com/KaiYan289/MIR-Bench)  

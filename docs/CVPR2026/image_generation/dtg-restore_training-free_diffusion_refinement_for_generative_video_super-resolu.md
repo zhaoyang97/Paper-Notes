@@ -13,8 +13,12 @@ tags:
   - "时间解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTG-Restore: Training-Free Diffusion Refinement for Generative Video Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/](https://papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yesiltepe_DTG-Restore_Training-Free_Diffusion_Refinement_for_Generative_Video_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context Generalization with Sparse Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/](https://papernotes.org/ICLR2026/object_detection/long-context_generalization_with_sparse_attention/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.16640](https://arxiv.org/abs/2506.16640)  
 **代码**: [deep-spin/asentmax](https://github.com/deep-spin/asentmax)  

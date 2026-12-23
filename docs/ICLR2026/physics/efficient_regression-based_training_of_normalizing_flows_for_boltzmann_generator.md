@@ -13,8 +13,12 @@ tags:
   - "reflow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Regression-based Training of Normalizing Flows for Boltzmann Generators
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/](https://papernotes.org/ICLR2026/physics/efficient_regression-based_training_of_normalizing_flows_for_boltzmann_generator/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ctdnzPxDI3](https://openreview.net/forum?id=ctdnzPxDI3)  
 **代码**: https://github.com/danyalrehman/RegFlow  

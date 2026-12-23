@@ -12,8 +12,12 @@ tags:
   - "语义漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interference-Isolated Elastic Weight Consolidation and Knowledge Calibration for Incremental Object Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/](https://papernotes.org/ICLR2026/object_detection/interference-isolated_elastic_weight_consolidation_and_knowledge_calibration_for/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VrXdmCjni4](https://openreview.net/forum?id=VrXdmCjni4)  
 **代码**: 待确认  

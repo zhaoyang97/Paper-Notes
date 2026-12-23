@@ -14,8 +14,12 @@ tags:
   - "AC-DC 去噪器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://papernotes.org/CVPR2025/image_generation/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10281](https://arxiv.org/abs/2603.10281)  
 **代码**: 补充材料提供  

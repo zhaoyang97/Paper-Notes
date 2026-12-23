@@ -15,8 +15,12 @@ tags:
   - "噪声尺度分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise Tolerance of Distributionally Robust Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/](https://papernotes.org/ICLR2026/learning_theory/noise_tolerance_of_distributionally_robust_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mf35JXqWHS](https://openreview.net/forum?id=mf35JXqWHS)  
 **代码**: 论文称已开源（正文 "Code available"，未给出具体链接）  

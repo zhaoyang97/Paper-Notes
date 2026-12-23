@@ -14,8 +14,12 @@ tags:
   - "LSTM 编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LD-EnSF: Synergizing Latent Dynamics with Ensemble Score Filters for Fast Data Assimilation with Sparse Observations
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/](https://papernotes.org/ICLR2026/physics/ld-ensf_synergizing_latent_dynamics_with_ensemble_score_filters_for_fast_data_as/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AWSVzzhbr7](https://openreview.net/forum?id=AWSVzzhbr7)  
 **代码**: [https://github.com/pengpeng-xiao/ld-ensf](https://github.com/pengpeng-xiao/ld-ensf)  

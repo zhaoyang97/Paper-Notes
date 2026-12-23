@@ -13,8 +13,12 @@ tags:
   - "原型学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport-Guided Source-Free Adaptation for Face Anti-Spoofing
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/](https://papernotes.org/CVPR2025/human_understanding/optimal_transport-guided_source-free_adaptation_for_face_anti-spoofing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22984](https://arxiv.org/abs/2503.22984)  
 **代码**: 无  

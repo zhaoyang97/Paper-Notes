@@ -13,8 +13,12 @@ tags:
   - "相变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeGAS: Thermomechanical Dynamic Gaussian Splatting for Thermophysical Scene Editing
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/](https://papernotes.org/ECCV2026/3d_reconstruction/megas_thermomechanical_dynamic_gaussian_splatting_for_thermophysical_scene_editi/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.23455](https://arxiv.org/abs/2606.23455)  
 **代码**: 待确认  

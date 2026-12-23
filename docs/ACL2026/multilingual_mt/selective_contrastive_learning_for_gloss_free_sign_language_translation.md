@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Contrastive Learning For Gloss Free Sign Language Translation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/](https://papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22374](https://arxiv.org/abs/2604.22374)  
 **代码**: 未公开  

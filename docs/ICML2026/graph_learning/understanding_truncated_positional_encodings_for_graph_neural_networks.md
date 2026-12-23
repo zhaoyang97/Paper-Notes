@@ -13,8 +13,12 @@ tags:
   - "WL 测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Truncated Positional Encodings for Graph Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/](https://papernotes.org/ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.13671](https://arxiv.org/abs/2606.13671)  
 **代码**: 待确认  

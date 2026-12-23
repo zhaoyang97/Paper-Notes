@@ -13,8 +13,12 @@ tags:
   - "PPA 预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology Matters in RTL Circuit Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/](https://papernotes.org/ICLR2026/graph_learning/topology_matters_in_rtl_circuit_representation_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bn6bD7TowO](https://openreview.net/forum?id=bn6bD7TowO)  
 **代码**: https://github.com/BUPT-GAMMA/TopoRTL.git  

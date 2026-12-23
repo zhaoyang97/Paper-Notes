@@ -14,8 +14,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveX: Driving View Synthesis on Free-form Trajectories with Generative Prior
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/](https://papernotes.org/ICCV2025/autonomous_driving/driving_view_synthesis_on_free-form_trajectories_with_generative_prior/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01717](https://arxiv.org/abs/2412.01717)  
 **代码**: [https://fudan-zvg.github.io/DriveX](https://fudan-zvg.github.io/DriveX)  

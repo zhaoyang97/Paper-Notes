@@ -13,8 +13,12 @@ tags:
   - "细节增强/抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/](https://papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17769](https://arxiv.org/abs/2411.17769)  
 **代码**: [https://github.com/itsmag11/Omegance](https://github.com/itsmag11/Omegance)  

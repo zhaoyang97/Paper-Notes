@@ -13,8 +13,12 @@ tags:
   - "信息检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstractive Snippet Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/](https://papernotes.org/ACL2025/llm_nlp/abstractive_snippet_generation/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM 其他  

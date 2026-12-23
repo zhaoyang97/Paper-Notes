@@ -14,8 +14,12 @@ tags:
   - "1-Wasserstein 稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persistence Spheres: Bi-Continuous Representations of Persistence Diagrams
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/](https://papernotes.org/ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eITU6vjnIa](https://openreview.net/forum?id=eITU6vjnIa)  
 **领域**: 学习理论 / 拓扑数据分析  

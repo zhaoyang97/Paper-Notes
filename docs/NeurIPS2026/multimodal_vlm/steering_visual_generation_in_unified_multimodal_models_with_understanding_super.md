@@ -12,8 +12,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Visual Generation in Unified Multimodal Models with Understanding Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/](https://papernotes.org/NeurIPS2026/multimodal_vlm/steering_visual_generation_in_unified_multimodal_models_with_understanding_super/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05781](https://arxiv.org/abs/2605.05781)  
 **OpenReview**: [https://openreview.net/forum?id=3K0MBUbZGh](https://openreview.net/forum?id=3K0MBUbZGh)  

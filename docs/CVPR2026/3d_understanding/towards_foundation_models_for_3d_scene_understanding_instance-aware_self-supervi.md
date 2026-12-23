@@ -13,8 +13,12 @@ tags:
   - "3D基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Foundation Models for 3D Scene Understanding: Instance-Aware Self-Supervised Learning for Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/](https://papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Towards_Foundation_Models_for_3D_Scene_Understanding_Instance-Aware_Self-Supervised_Learning_CVPR_2026_paper.html)  
 **领域**: 3D表示与场景理解  

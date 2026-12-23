@@ -13,8 +13,12 @@ tags:
   - "LLM Fine-Tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLA: Collaborative Low-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/](https://papernotes.org/ACL2025/model_compression/cola_collaborative_low-rank_adaptation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.15471](https://arxiv.org/abs/2505.15471)  
 **代码**: [https://github.com/zyy-2001/CoLA](https://github.com/zyy-2001/CoLA)  

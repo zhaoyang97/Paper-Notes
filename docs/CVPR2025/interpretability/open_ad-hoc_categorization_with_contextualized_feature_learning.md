@@ -12,8 +12,12 @@ tags:
   - "广义类别发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Ad-Hoc Categorization with Contextualized Feature Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/](https://papernotes.org/CVPR2025/interpretability/open_ad-hoc_categorization_with_contextualized_feature_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2512.16202](https://arxiv.org/abs/2512.16202)  
 **代码**: [https://github.com/Wayne2Wang/OAK](https://github.com/Wayne2Wang/OAK)  

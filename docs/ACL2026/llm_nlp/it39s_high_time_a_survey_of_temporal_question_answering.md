@@ -13,8 +13,12 @@ tags:
   - "综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's High Time: A Survey of Temporal Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/](https://papernotes.org/ACL2026/llm_nlp/it39s_high_time_a_survey_of_temporal_question_answering/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.20243](https://arxiv.org/abs/2505.20243)  
 **代码**: [https://github.com/DataScienceUIBK/TemporalQA-Survey](https://github.com/DataScienceUIBK/TemporalQA-Survey)  

@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITAL: A New Dataset for Benchmarking Pluralistic Alignment in Healthcare
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/](https://papernotes.org/ACL2025/medical_nlp/vital_pluralistic_alignment_healthcare/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13775](https://arxiv.org/abs/2502.13775)  
 **代码**: [https://github.com/anudeex/VITAL.git](https://github.com/anudeex/VITAL.git)  

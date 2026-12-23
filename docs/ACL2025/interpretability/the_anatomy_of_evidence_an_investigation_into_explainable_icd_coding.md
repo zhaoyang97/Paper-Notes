@@ -12,8 +12,12 @@ tags:
   - "特征归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Anatomy of Evidence: An Investigation Into Explainable ICD Coding
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/](https://papernotes.org/ACL2025/interpretability/the_anatomy_of_evidence_an_investigation_into_explainable_icd_coding/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.01802](https://arxiv.org/abs/2507.01802)  
 **代码**: 有 ([https://github.com/lamarr-xai-group/anatomy-of-evidence](https://github.com/lamarr-xai-group/anatomy-of-evidence))  

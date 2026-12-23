@@ -13,8 +13,12 @@ tags:
   - "预测精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relational Feature Caching for Accelerating Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/](https://papernotes.org/ICLR2026/time_series/relational_feature_caching_for_accelerating_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19506](https://arxiv.org/abs/2602.19506)  
 **代码**: [项目页面](https://cvlab.yonsei.ac.kr/projects/RFC)  

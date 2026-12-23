@@ -15,8 +15,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inference-Time Scaling for Flow Models via Stochastic Generation and Rollover Budget Forcing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/](https://papernotes.org/NeurIPS2025/image_generation/inference-time_scaling_for_flow_models_via_stochastic_generation_and_rollover_bu/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2503.19385](https://arxiv.org/abs/2503.19385)  
 **代码**: [flow-inference-time-scaling](https://flow-inference-time-scaling.github.io/)  

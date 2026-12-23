@@ -12,8 +12,12 @@ tags:
   - "鲁棒学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Attention Prototypical Network for Robust Few-Shot Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/](https://papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Graph_Attention_Prototypical_Network_for_Robust_Few-Shot_Classification_CVPR_2026_paper.html)  
 **代码**: 未开源（论文未提供代码链接）  

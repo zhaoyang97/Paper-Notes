@@ -13,8 +13,12 @@ tags:
   - "无偏估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Logit Sampling: Accelerating Knowledge Distillation in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/](https://papernotes.org/ACL2025/model_compression/sparse_logit_sampling_accelerating_knowledge_distillation_in_llms/)  
 **会议**: ACL 2025 (Oral)  
 **arXiv**: [2503.16870](https://arxiv.org/abs/2503.16870)  
 **代码**: [GitHub](https://github.com/SamsungLabs/RSKD)  

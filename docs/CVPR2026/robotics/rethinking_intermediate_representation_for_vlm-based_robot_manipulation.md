@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Intermediate Representation for VLM-based Robot Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/](https://papernotes.org/CVPR2026/robotics/rethinking_intermediate_representation_for_vlm-based_robot_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Rethinking_Intermediate_Representation_for_VLM-based_Robot_Manipulation_CVPR_2026_paper.html)  
 **代码**: 无  

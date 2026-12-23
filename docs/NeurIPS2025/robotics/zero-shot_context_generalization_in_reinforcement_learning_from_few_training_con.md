@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Context Generalization in Reinforcement Learning from Few Training Contexts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/](https://papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07348](https://arxiv.org/abs/2507.07348)  
 **代码**: [https://github.com/chapman20j/ZeroShotGeneralization-CMDPs](https://github.com/chapman20j/ZeroShotGeneralization-CMDPs)  

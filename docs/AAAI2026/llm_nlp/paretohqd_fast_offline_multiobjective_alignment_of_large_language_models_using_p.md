@@ -13,8 +13,12 @@ tags:
   - "数据选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ParetoHqD: Fast Offline Multiobjective Alignment of Large Language Models Using Pareto High-Quality Data
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/](https://papernotes.org/AAAI2026/llm_nlp/paretohqd_fast_offline_multiobjective_alignment_of_large_language_models_using_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.16628](https://arxiv.org/abs/2504.16628)  
 **代码**: 无  

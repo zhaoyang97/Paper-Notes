@@ -13,8 +13,12 @@ tags:
   - "曝光偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDFlow: Similarity-Driven Flow Matching for Time Series Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/](https://papernotes.org/NeurIPS2026/time_series/sdflow_similarity_driven_flow_matching_for_time_series_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05736](https://arxiv.org/abs/2605.05736)  
 **OpenReview**: [https://openreview.net/forum?id=kVQQScjr8o](https://openreview.net/forum?id=kVQQScjr8o)  

@@ -13,8 +13,12 @@ tags:
   - "Generative Surrogate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/](https://papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jP3HnYXoIp](https://openreview.net/forum?id=jP3HnYXoIp)  
 **代码**: [https://github.com/valence-labs/mars-fm](https://github.com/valence-labs/mars-fm)  

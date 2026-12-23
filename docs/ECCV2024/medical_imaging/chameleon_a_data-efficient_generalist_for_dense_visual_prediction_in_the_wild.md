@@ -13,8 +13,12 @@ tags:
   - "token matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chameleon: A Data-Efficient Generalist for Dense Visual Prediction in the Wild
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)  
 **会议**: ECCV2024  
 **arXiv**: [2404.18459](https://arxiv.org/abs/2404.18459)  
 **代码**: [GitGyun/chameleon](https://github.com/GitGyun/chameleon)  

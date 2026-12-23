@@ -13,8 +13,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SePO: Self-Evolving Prompt Agent for System Prompt Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/](https://papernotes.org/NeurIPS2026/llm_agent/sepo_self_evolving_prompt_agent_for_system_prompt_optimization/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.04465](https://arxiv.org/abs/2606.04465)  
 **OpenReview**: [https://openreview.net/forum?id=cJX1IpMwgF](https://openreview.net/forum?id=cJX1IpMwgF)  

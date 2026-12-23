@@ -13,8 +13,12 @@ tags:
   - "locate-then-edit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Knowledge Editing via Minimal Precomputation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/efficient_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04226](https://arxiv.org/abs/2506.04226)  
 **代码**: [https://github.com/scalable-model-editing/efficient-model-editing](https://github.com/scalable-model-editing/efficient-model-editing)  

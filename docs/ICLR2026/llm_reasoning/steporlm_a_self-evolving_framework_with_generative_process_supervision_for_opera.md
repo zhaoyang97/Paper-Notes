@@ -13,8 +13,12 @@ tags:
   - "求解器验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StepORLM: A Self-Evolving Framework with Generative Process Supervision for Operations Research Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/](https://papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrgxU8WMmG](https://openreview.net/forum?id=ZrgxU8WMmG)  
 **代码**: https://github.com/0xzhouchenyu/StepORLM (有)  

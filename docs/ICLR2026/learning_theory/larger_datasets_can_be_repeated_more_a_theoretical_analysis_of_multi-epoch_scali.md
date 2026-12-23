@@ -16,8 +16,12 @@ tags:
   - "Zipf 分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/](https://papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0CXjpAxHUE](https://openreview.net/forum?id=0CXjpAxHUE)  
 **代码**: 待确认  

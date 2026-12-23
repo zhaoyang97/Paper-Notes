@@ -13,8 +13,12 @@ tags:
   - "特征匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/](https://papernotes.org/CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20630](https://arxiv.org/abs/2602.20630)  
 **代码**: 无  

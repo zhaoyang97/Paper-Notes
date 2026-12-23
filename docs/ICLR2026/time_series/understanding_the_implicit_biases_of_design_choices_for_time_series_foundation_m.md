@@ -13,8 +13,12 @@ tags:
   - "损失函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Implicit Biases of Design Choices for Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/](https://papernotes.org/ICLR2026/time_series/understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5jkzTzV5Ao](https://openreview.net/forum?id=5jkzTzV5Ao)  
 **代码**: https://github.com/amazon-science/TSFM-Biases (有)  

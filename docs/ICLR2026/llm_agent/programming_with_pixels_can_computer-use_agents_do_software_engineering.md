@@ -13,8 +13,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Programming with Pixels: Can Computer-Use Agents do Software Engineering?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/](https://papernotes.org/ICLR2026/llm_agent/programming_with_pixels_can_computer-use_agents_do_software_engineering/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9N4Ps9Psfr](https://openreview.net/forum?id=9N4Ps9Psfr)  
 **代码**: https://programmingwithpixels.com  

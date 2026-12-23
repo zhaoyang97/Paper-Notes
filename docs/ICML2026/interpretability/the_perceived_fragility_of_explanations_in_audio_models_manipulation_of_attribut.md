@@ -13,8 +13,12 @@ tags:
   - "可解释性脆弱性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/](https://papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14466](https://arxiv.org/abs/2606.14466)  
 **代码**: https://github.com/cncPomper/Audio-XAI  

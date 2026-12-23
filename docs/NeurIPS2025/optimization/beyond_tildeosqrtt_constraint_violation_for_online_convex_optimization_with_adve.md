@@ -13,8 +13,12 @@ tags:
   - "安全约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Õ(√T) Constraint Violation for Online Convex Optimization with Adversarial Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/](https://papernotes.org/NeurIPS2025/optimization/beyond_tildeosqrtt_constraint_violation_for_online_convex_optimization_with_adve/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.06709](https://arxiv.org/abs/2505.06709)  
 **代码**: 无  

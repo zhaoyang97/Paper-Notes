@@ -13,8 +13,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/](https://papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.00141](https://arxiv.org/abs/2511.00141)  
 **代码**: 无  

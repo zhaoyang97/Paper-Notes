@@ -13,8 +13,12 @@ tags:
   - "图像增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lightweight and Fast Real-time Image Enhancement via Decomposition of the Spatial-aware Lookup Tables
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/](https://papernotes.org/ICCV2025/image_restoration/lightweight_and_fast_real-time_image_enhancement_via_decomposition_of_the_spatia/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.16121](https://arxiv.org/abs/2508.16121)  
 **代码**: [https://github.com/WontaeaeKim/SVDLUT](https://github.com/WontaeaeKim/SVDLUT)  

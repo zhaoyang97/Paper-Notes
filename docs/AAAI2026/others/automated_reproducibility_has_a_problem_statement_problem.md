@@ -12,8 +12,12 @@ tags:
   - "经验研究"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Reproducibility Has a Problem Statement Problem
 
+**网页版**: [https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/](https://papernotes.org/AAAI2026/others/automated_reproducibility_has_a_problem_statement_problem/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.04226](https://arxiv.org/abs/2601.04226)  
 **代码**: [有](https://github.com/thijssnelleman/automated-reproducibility)  

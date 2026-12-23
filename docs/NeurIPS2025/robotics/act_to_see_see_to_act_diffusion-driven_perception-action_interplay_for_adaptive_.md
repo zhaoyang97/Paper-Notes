@@ -13,8 +13,12 @@ tags:
   - "imitation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/](https://papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25822](https://arxiv.org/abs/2509.25822)  
 **代码**: [项目主页](https://jingwang18.github.io/dp-ag.github.io/)  

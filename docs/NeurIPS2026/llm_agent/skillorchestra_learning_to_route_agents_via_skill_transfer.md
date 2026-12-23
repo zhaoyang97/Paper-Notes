@@ -13,8 +13,12 @@ tags:
   - "帕累托优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillOrchestra: Learning to Route Agents via Skill Transfer
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/](https://papernotes.org/NeurIPS2026/llm_agent/skillorchestra_learning_to_route_agents_via_skill_transfer/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.19672](https://arxiv.org/abs/2602.19672)  
 **OpenReview**: [https://openreview.net/forum?id=5B5fOqwuhG](https://openreview.net/forum?id=5B5fOqwuhG)  

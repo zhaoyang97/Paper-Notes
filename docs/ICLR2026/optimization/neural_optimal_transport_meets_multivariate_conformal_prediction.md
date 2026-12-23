@@ -13,8 +13,12 @@ tags:
   - "摊销优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Optimal Transport Meets Multivariate Conformal Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/](https://papernotes.org/ICLR2026/optimization/neural_optimal_transport_meets_multivariate_conformal_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ylaKpd7tmA](https://openreview.net/forum?id=ylaKpd7tmA)  
 **代码**: 待确认（作者承诺接收后开源）  

@@ -12,8 +12,12 @@ tags:
   - "残差连接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIDE: Attribute-Guided Multi-Hop Data Expansion for Data Scarcity in Task-Specific Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/](https://papernotes.org/ACL2025/others/aide_attribute-guided_multi-hop_data_expansion_for_data_scarcity_in_task-specifi/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.06136](https://arxiv.org/abs/2412.06136)  
 **代码**: [GitHub](https://github.com/Code4Graph/AIDE)  

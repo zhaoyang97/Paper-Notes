@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Explicit Continuous Motion Representation for Dynamic Gaussian Splatting from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/](https://papernotes.org/CVPR2026/3d_reconstruction/learning_explicit_continuous_motion_representation_for_dynamic_gaussian_splattin/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25058](https://arxiv.org/abs/2603.25058)  
 **代码**: [https://github.com/hhhddddddd/se3bsplinegs](https://github.com/hhhddddddd/se3bsplinegs)  

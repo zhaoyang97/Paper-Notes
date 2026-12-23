@@ -13,8 +13,12 @@ tags:
   - "预训练视觉模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Form Linear-Probe Dataset Distillation for Pre-Trained Vision Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/](https://papernotes.org/NeurIPS2026/model_compression/closed_form_linear_probe_dataset_distillation_for_pre_trained_vision_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07194](https://arxiv.org/abs/2605.07194)  
 **领域**: 模型压缩  

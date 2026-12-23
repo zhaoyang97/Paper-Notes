@@ -13,8 +13,12 @@ tags:
   - "多模态 agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Web Agent Safety under E-commerce Deceptive Interfaces
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/](https://papernotes.org/ACL2026/llm_agent/benchmarking_web_agent_safety_under_e-commerce_deceptive_interfaces/)  
 **会议**: ACL2026  
 **arXiv**: [2606.13686](https://arxiv.org/abs/2606.13686)  
 **代码**: [项目主页 webdecept.github.io](https://webdecept.github.io)  

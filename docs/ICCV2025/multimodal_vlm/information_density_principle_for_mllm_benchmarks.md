@@ -13,8 +13,12 @@ tags:
   - "元评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information Density Principle for MLLM Benchmarks
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/](https://papernotes.org/ICCV2025/multimodal_vlm/information_density_principle_for_mllm_benchmarks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10079](https://arxiv.org/abs/2503.10079)  
 **代码**: [GitHub](https://github.com/lcysyzxdxc/bench4bench)  

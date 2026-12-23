@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/](https://papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06529](https://arxiv.org/abs/2606.06529)  
 **OpenReview**: [https://openreview.net/forum?id=epUTu7x3Fj](https://openreview.net/forum?id=epUTu7x3Fj)  

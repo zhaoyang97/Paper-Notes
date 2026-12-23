@@ -13,8 +13,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShredBench: Evaluating the Semantic Reasoning Capabilities of Multimodal LLMs in Document Reconstruction
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/](https://papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.23813](https://arxiv.org/abs/2604.23813)  
 **代码**: https://github.com/ythere-y/ShredBench  

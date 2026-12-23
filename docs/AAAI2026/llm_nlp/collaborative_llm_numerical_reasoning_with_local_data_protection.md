@@ -13,8 +13,12 @@ tags:
   - "代码即工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Collaborative LLM Numerical Reasoning with Local Data Protection
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/](https://papernotes.org/AAAI2026/llm_nlp/collaborative_llm_numerical_reasoning_with_local_data_protection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.00299](https://arxiv.org/abs/2504.00299)  
 **领域**: LLM/NLP  

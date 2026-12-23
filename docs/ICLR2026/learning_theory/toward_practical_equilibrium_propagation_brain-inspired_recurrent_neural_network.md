@@ -14,8 +14,12 @@ tags:
   - "收敛性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Practical Equilibrium Propagation: Brain-Inspired Recurrent Neural Network with Feedback Regulation and Residual Connections
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/](https://papernotes.org/ICLR2026/learning_theory/toward_practical_equilibrium_propagation_brain-inspired_recurrent_neural_network/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e5l1sD0nk2](https://openreview.net/forum?id=e5l1sD0nk2)  
 **领域**: 类脑学习 / 生物可塑学习算法  

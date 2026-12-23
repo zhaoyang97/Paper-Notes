@@ -14,8 +14,12 @@ tags:
   - "efficient inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MobileMamba: Lightweight Multi-Receptive Visual Mamba Network
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/](https://papernotes.org/CVPR2025/model_compression/mobilemamba_lightweight_multi-receptive_visual_mamba_network/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15941](https://arxiv.org/abs/2411.15941)  
 **代码**: [GitHub](https://github.com/lewandofskee/MobileMamba)  

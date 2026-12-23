@@ -14,8 +14,12 @@ tags:
   - "位置编码压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CC-VQA: Conflict- and Correlation-Aware Method for Mitigating Knowledge Conflict in Knowledge-Based Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/](https://papernotes.org/CVPR2026/multimodal_vlm/cc-vqa_conflict-_and_correlation-aware_method_for_mitigating_knowledge_conflict_/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.23952](https://arxiv.org/abs/2602.23952)  
 **代码**: [github.com/cqu-student/CC-VQA](https://github.com/cqu-student/CC-VQA)  

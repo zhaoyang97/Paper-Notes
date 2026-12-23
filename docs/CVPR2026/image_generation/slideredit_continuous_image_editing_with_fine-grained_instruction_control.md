@@ -13,8 +13,12 @@ tags:
   - "MMDiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/](https://papernotes.org/CVPR2026/image_generation/slideredit_continuous_image_editing_with_fine-grained_instruction_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarei_SliderEdit_Continuous_Image_Editing_with_Fine-Grained_Instruction_Control_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://armanzarei.github.io/SliderEdit ）  

@@ -13,8 +13,12 @@ tags:
   - "BERTScore目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph of Records: Boosting Retrieval Augmented Generation for Long-context Summarization with Graphs
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/](https://papernotes.org/ACL2025/information_retrieval/gor_rag_long_context_summary/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.11001](https://arxiv.org/abs/2410.11001)  
 **代码**: [https://github.com/ulab-uiuc/GoR](https://github.com/ulab-uiuc/GoR)  

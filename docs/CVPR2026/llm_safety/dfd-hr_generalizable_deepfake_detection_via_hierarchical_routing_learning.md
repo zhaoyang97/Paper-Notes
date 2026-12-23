@@ -13,8 +13,12 @@ tags:
   - "Mixture-of-Experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFD-HR: Generalizable Deepfake Detection via Hierarchical Routing Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/](https://papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.html)  
 **代码**: https://dfd-hr.github.io/ (项目页)  

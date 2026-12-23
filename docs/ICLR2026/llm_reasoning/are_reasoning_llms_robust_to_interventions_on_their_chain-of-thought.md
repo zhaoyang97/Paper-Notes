@@ -13,8 +13,12 @@ tags:
   - "doubt mechanism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Reasoning LLMs Robust to Interventions on Their Chain-of-Thought?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/](https://papernotes.org/ICLR2026/llm_reasoning/are_reasoning_llms_robust_to_interventions_on_their_chain-of-thought/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07470](https://arxiv.org/abs/2602.07470)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "元认知分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Estimate Cognitive Complexity of Reading Comprehension Items?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/](https://papernotes.org/ACL2026/llm_nlp/can_llms_estimate_cognitive_complexity_of_reading_comprehension_items/)  
 **会议**: ACL2026  
 **arXiv**: [2510.25064](https://arxiv.org/abs/2510.25064)  
 **代码**: https://github.com/SeonjeongHwang/ReCo  

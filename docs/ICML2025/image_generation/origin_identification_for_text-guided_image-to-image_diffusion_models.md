@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Origin Identification for Text-Guided Image-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/](https://papernotes.org/ICML2025/image_generation/origin_identification_for_text-guided_image-to-image_diffusion_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.02376](https://arxiv.org/abs/2501.02376)  
 **代码**: 有（OriPID 数据集）  

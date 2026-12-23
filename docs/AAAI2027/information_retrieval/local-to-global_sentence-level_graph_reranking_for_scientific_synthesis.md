@@ -12,8 +12,12 @@ tags:
   - "证据组织"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local-to-Global Sentence-Level Graph Reranking for Scientific Synthesis
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/](https://papernotes.org/AAAI2027/information_retrieval/local-to-global_sentence-level_graph_reranking_for_scientific_synthesis/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2608.30525](https://arxiv.org/abs/2608.30525)  
 **领域**: 信息检索/RAG  

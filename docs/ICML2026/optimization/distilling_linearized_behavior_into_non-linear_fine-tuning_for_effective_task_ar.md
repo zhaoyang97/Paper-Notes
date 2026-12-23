@@ -13,8 +13,12 @@ tags:
   - "EK-FAC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Linearized Behavior into Non-Linear Fine-Tuning for Effective Task Arithmetic
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/](https://papernotes.org/ICML2026/optimization/distilling_linearized_behavior_into_non-linear_fine-tuning_for_effective_task_ar/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18993](https://arxiv.org/abs/2605.18993)  
 **代码**: https://github.com/apanariello4/merge-and-rebase  

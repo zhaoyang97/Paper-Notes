@@ -13,8 +13,12 @@ tags:
   - "误用风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Large Language Models Know What They Are Capable Of?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/](https://papernotes.org/ICLR2026/llm_agent/do_large_language_models_know_what_they_are_capable_of/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EO6WtJ0q6G](https://openreview.net/forum?id=EO6WtJ0q6G)  
 **代码**: https://github.com/cbarkan1/do-llms-know-what-theyre-capable-of  

@@ -13,8 +13,12 @@ tags:
   - "Galerkin注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial-Spectral Residuals Informed Diffusion Neural Operator for Pan-sharpening
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/](https://papernotes.org/CVPR2026/physics/spatial-spectral_residuals_informed_diffusion_neural_operator_for_pan-sharpening/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Spatial-Spectral_Residuals_Informed_Diffusion_Neural_Operator_for_Pan-sharpening_CVPR_2026_paper.html)  
 **代码**: 有（论文称 code is available，具体仓库待确认）  

@@ -13,8 +13,12 @@ tags:
   - "混合高斯密度网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlSpeech: Towards Simultaneous and Independent Zero-shot Speaker Cloning and Zero-shot Language Style Control
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/](https://papernotes.org/ACL2025/audio_speech/controlspeech_zero_shot/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.01205](https://arxiv.org/abs/2406.01205)  
 **领域**: LLM NLP / 语音合成  

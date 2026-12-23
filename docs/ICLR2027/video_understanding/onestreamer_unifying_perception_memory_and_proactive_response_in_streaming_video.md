@@ -13,8 +13,12 @@ tags:
   - "响应时机校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/](https://papernotes.org/ICLR2027/video_understanding/onestreamer_unifying_perception_memory_and_proactive_response_in_streaming_video/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01762](https://arxiv.org/abs/2610.01762)  
 **OpenReview**: [https://openreview.net/forum?id=K9GXRUMM70](https://openreview.net/forum?id=K9GXRUMM70)  

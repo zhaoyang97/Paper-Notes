@@ -13,8 +13,12 @@ tags:
   - "自适应掩膜"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DroneSplat: 3D Gaussian Splatting for Robust 3D Reconstruction from In-the-Wild Drone Imagery
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/](https://papernotes.org/CVPR2025/3d_reconstruction/dronesplat_3d_gaussian_splatting_for_robust_3d_reconstruction_from_in-the-wild_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16964](https://arxiv.org/abs/2503.16964)  
 **代码**: [https://bityia.github.io/DroneSplat/](https://bityia.github.io/DroneSplat/)  

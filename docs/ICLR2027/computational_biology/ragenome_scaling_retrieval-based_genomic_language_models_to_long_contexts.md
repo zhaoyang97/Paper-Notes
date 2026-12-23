@@ -13,8 +13,12 @@ tags:
   - "变异效应预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/](https://papernotes.org/ICLR2027/computational_biology/ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11761](https://arxiv.org/abs/2610.11761)  
 **OpenReview**: [https://openreview.net/forum?id=jIYf5Wz8b4](https://openreview.net/forum?id=jIYf5Wz8b4)  

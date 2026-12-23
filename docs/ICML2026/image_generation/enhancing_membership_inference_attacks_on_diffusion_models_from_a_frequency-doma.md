@@ -13,8 +13,12 @@ tags:
   - "即插即用滤波器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Membership Inference Attacks on Diffusion Models from a Frequency-Domain Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/](https://papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.20955](https://arxiv.org/abs/2505.20955)  
 **代码**: https://github.com/poetic2/FreMIA  

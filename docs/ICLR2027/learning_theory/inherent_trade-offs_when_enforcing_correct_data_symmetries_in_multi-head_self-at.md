@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/](https://papernotes.org/ICLR2027/learning_theory/inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.30417](https://arxiv.org/abs/2608.30417)  
 **OpenReview**: [https://openreview.net/forum?id=rGUbthevD0](https://openreview.net/forum?id=rGUbthevD0)  

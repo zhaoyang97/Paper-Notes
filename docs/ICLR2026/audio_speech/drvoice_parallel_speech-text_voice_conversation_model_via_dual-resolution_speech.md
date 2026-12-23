@@ -13,8 +13,12 @@ tags:
   - "并行解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrVoice: Parallel Speech-Text Voice Conversation Model via Dual-Resolution Speech Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/](https://papernotes.org/ICLR2026/audio_speech/drvoice_parallel_speech-text_voice_conversation_model_via_dual-resolution_speech/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h5AiVx0Aiv](https://openreview.net/forum?id=h5AiVx0Aiv)  
 **代码**: https://github.com/FunAudioLLM/Fun-Audio-Chat  

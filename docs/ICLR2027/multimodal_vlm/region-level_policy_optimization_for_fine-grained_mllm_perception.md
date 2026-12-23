@@ -13,8 +13,12 @@ tags:
   - "视觉 Token 效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Level Policy Optimization for Fine-grained MLLM Perception
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/](https://papernotes.org/ICLR2027/multimodal_vlm/region-level_policy_optimization_for_fine-grained_mllm_perception/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.19745](https://arxiv.org/abs/2609.19745)  
 **OpenReview**: [https://openreview.net/forum?id=YoY3Gk7Syu](https://openreview.net/forum?id=YoY3Gk7Syu)  

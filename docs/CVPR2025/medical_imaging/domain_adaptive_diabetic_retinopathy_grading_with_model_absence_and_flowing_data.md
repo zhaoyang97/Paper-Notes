@@ -13,8 +13,12 @@ tags:
   - "在线适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Adaptive Diabetic Retinopathy Grading with Model Absence and Flowing Data
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/](https://papernotes.org/CVPR2025/medical_imaging/domain_adaptive_diabetic_retinopathy_grading_with_model_absence_and_flowing_data/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01203](https://arxiv.org/abs/2412.01203)  
 **代码**: 无  

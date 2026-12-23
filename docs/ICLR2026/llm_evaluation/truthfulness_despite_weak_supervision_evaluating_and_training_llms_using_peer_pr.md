@@ -13,8 +13,12 @@ tags:
   - "弱监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/](https://papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20299](https://arxiv.org/abs/2601.20299)  
 **代码**: GitHub仓库（论文中提及）  

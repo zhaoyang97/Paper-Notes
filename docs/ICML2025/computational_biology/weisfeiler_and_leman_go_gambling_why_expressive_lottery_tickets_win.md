@@ -14,8 +14,12 @@ tags:
   - "图剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weisfeiler and Leman Go Gambling: Why Expressive Lottery Tickets Win
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/](https://papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/)  
 **会议**: ICML2025  
 **arXiv**: [2506.03919](https://arxiv.org/abs/2506.03919)  
 **作者**: Lorenz Kummer, Samir Moustafa, Anatol Ehrlich, Franka Bause, Nikolaus Suess, Wilfried N. Gansterer, Nils M. Kriege (University of Vienna)

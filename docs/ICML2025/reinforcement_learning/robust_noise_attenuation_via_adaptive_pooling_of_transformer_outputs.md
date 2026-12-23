@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/](https://papernotes.org/ICML2025/reinforcement_learning/robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2506.09215](https://arxiv.org/abs/2506.09215)  
 **代码**: [agbrothers/pooling](https://github.com/agbrothers/pooling)  

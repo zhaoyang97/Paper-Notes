@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizing Verifiable Instruction Following
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/](https://papernotes.org/NeurIPS2025/reinforcement_learning/generalizing_verifiable_instruction_following/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02833](https://arxiv.org/abs/2507.02833)  
 **代码**: [有](https://github.com/allenai/IFBench)  

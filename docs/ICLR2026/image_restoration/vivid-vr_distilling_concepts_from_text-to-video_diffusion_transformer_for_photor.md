@@ -13,8 +13,12 @@ tags:
   - "概念蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vivid-VR: Distilling Concepts from Text-to-Video Diffusion Transformer for Photorealistic Video Restoration
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/](https://papernotes.org/ICLR2026/image_restoration/vivid-vr_distilling_concepts_from_text-to-video_diffusion_transformer_for_photor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YV5Zgv8pdg](https://openreview.net/forum?id=YV5Zgv8pdg)  
 **代码**: https://github.com/csbhr/Vivid-VR  

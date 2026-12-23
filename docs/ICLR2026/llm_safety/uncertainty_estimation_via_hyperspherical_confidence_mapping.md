@@ -13,8 +13,12 @@ tags:
   - "无采样推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Estimation via Hyperspherical Confidence Mapping
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/](https://papernotes.org/ICLR2026/llm_safety/uncertainty_estimation_via_hyperspherical_confidence_mapping/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G4JYxxI23T](https://openreview.net/forum?id=G4JYxxI23T)  
 **代码**: https://github.com/Abandoned-Puppy/HCM （CIFAR-10 / Two-Moons / 1D 回归）  

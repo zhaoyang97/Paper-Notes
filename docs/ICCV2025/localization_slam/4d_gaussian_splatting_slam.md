@@ -13,8 +13,12 @@ tags:
   - "RGB-D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4D Gaussian Splatting SLAM
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/](https://papernotes.org/ICCV2025/localization_slam/4d_gaussian_splatting_slam/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16710](https://arxiv.org/abs/2503.16710)  
 **代码**: [https://github.com/yanyan-li/4DGS-SLAM](https://github.com/yanyan-li/4DGS-SLAM)  

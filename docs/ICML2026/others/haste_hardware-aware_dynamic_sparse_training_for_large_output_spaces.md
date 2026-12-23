@@ -12,8 +12,12 @@ tags:
   - "长尾头尾分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HASTE: Hardware-Aware Dynamic Sparse Training for Large Output Spaces
 
+**网页版**: [https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/](https://papernotes.org/ICML2026/others/haste_hardware-aware_dynamic_sparse_training_for_large_output_spaces/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01117](https://arxiv.org/abs/2606.01117)  
 **代码**: https://github.com/xmc-aalto/haste  

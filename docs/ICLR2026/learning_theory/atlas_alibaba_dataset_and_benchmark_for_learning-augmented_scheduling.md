@@ -14,8 +14,12 @@ tags:
   - "竞争比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATLAS: Alibaba Dataset and Benchmark for Learning-Augmented Scheduling
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/](https://papernotes.org/ICLR2026/learning_theory/atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QBvxXzHdZx](https://openreview.net/forum?id=QBvxXzHdZx)  
 **代码**: https://github.com/zhiyunjiang0810/non-clairvoyant-with-predictions  

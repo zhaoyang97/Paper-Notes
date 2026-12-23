@@ -13,8 +13,12 @@ tags:
   - "cultural analytics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tell, Don't Show: Leveraging Language Models' Abstractive Retellings to Model Literary Themes
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/](https://papernotes.org/ACL2025/llm_nlp/tell_dont_show_leveraging_language_models_abstractive_retellings_to_model_litera/)  
 **会议**: ACL2025  
 **arXiv**: [2505.23166](https://arxiv.org/abs/2505.23166)  
 **代码**: [lucy3/tell_dont_show](https://github.com/lucy3/tell_dont_show)  

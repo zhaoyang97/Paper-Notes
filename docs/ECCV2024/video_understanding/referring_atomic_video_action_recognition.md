@@ -12,8 +12,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Referring Atomic Video Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.01872](https://arxiv.org/abs/2407.01872)  
 **代码**: [https://ravar-dataset.github.io/](https://ravar-dataset.github.io/)  

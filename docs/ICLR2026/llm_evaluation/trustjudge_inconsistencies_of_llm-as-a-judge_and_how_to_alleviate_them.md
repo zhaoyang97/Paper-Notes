@@ -13,8 +13,12 @@ tags:
   - "困惑度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrustJudge: Inconsistencies of LLM-as-a-Judge and How to Alleviate Them
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/](https://papernotes.org/ICLR2026/llm_evaluation/trustjudge_inconsistencies_of_llm-as-a-judge_and_how_to_alleviate_them/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4uPyOCeN6U](https://openreview.net/forum?id=4uPyOCeN6U)  
 **代码**: https://github.com/TrustJudge/TrustJudge  

@@ -16,8 +16,12 @@ tags:
   - "有效维度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/](https://papernotes.org/ICLR2026/learning_theory/flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fF6n8gDCZH](https://openreview.net/forum?id=fF6n8gDCZH)  
 **代码**: [https://github.com/Kowsher/BidiVsUniLM](https://github.com/Kowsher/BidiVsUniLM)  

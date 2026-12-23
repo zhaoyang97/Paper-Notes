@@ -13,8 +13,12 @@ tags:
   - "自适应剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanGS：面向几何精确的大规模城市高斯泼溅的高效可扩展架构
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/](https://papernotes.org/ICLR2026/3d_reconstruction/urbangs_efficient_and_scalable_architecture_for_geometrically_accurate_large-sce/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L3utaw6SD9](https://openreview.net/forum?id=L3utaw6SD9)  
 **代码**: 暂未公开（论文承诺接收后在 GitHub 发布）  

@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Moments are Surprisingly Effective for Plug-and-Play Diffusion Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/](https://papernotes.org/ICLR2026/image_restoration/adaptive_moments_are_surprisingly_effective_for_plug-and-play_diffusion_sampling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qYDObsHldZ](https://openreview.net/forum?id=qYDObsHldZ)  
 **代码**: https://github.com/christianbelardi/adam-guidance  

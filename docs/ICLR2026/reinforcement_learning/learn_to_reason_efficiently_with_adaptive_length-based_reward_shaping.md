@@ -14,8 +14,12 @@ tags:
   - "动态目标长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn to Reason Efficiently with Adaptive Length-based Reward Shaping
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/](https://papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.15612](https://arxiv.org/abs/2505.15612)  
 **代码**: [hkust-nlp/Laser](https://github.com/hkust-nlp/Laser)  

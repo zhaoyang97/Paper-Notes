@@ -13,8 +13,12 @@ tags:
   - "蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Select to Think: Unlocking SLM Potential with Local Sufficiency
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/](https://papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.26940](https://arxiv.org/abs/2604.26940)  
 **代码**: https://github.com/YeRona/Select-to-Think  

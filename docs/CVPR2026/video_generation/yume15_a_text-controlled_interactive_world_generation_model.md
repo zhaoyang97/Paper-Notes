@@ -13,8 +13,12 @@ tags:
   - "文本控制事件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Yume1.5: A Text-Controlled Interactive World Generation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/](https://papernotes.org/CVPR2026/video_generation/yume15_a_text-controlled_interactive_world_generation_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_Yume1.5_A_Text-Controlled_Interactive_World_Generation_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/stdstu12/YUME  

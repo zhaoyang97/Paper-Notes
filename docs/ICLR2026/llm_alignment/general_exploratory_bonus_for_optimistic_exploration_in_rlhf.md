@@ -13,8 +13,12 @@ tags:
   - "sample efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Exploratory Bonus for Optimistic Exploration in RLHF
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/](https://papernotes.org/ICLR2026/llm_alignment/general_exploratory_bonus_for_optimistic_exploration_in_rlhf/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03269](https://arxiv.org/abs/2510.03269)  
 **代码**: 有（见论文链接）  

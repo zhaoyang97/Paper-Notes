@@ -13,8 +13,12 @@ tags:
   - "SDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ManifoldNeuS: Manifold-aware View Optimizability for Pose-Free Neural Surface Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/](https://papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ManifoldNeuS_Manifold-aware_View_Optimizability_for_Pose-Free_Neural_Surface_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开链接）  

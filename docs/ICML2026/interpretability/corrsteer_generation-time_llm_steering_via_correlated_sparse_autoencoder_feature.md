@@ -13,8 +13,12 @@ tags:
   - "副作用率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CorrSteer: Generation-Time LLM Steering via Correlated Sparse Autoencoder Features
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/](https://papernotes.org/ICML2026/interpretability/corrsteer_generation-time_llm_steering_via_correlated_sparse_autoencoder_feature/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.12535](https://arxiv.org/abs/2508.12535)  
 **代码**: https://github.com/seonglae/CorrSteer  

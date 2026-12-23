@@ -13,8 +13,12 @@ tags:
   - "隐私保护推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ULD-Net: Enabling Ultra-Low-Degree Fully Polynomial Networks for Homomorphically Encrypted Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/](https://papernotes.org/ICLR2026/llm_safety/uld-net_enabling_ultra-low-degree_fully_polynomial_networks_for_homomorphically_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Jngc6oTe8R](https://openreview.net/forum?id=Jngc6oTe8R)  
 **代码**: https://github.com/xiexi51/ULD-Net  

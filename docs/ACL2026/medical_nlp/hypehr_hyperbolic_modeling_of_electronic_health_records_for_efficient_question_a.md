@@ -13,8 +13,12 @@ tags:
   - "轻量化临床模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HypEHR: Hyperbolic Modeling of Electronic Health Records for Efficient Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/](https://papernotes.org/ACL2026/medical_nlp/hypehr_hyperbolic_modeling_of_electronic_health_records_for_efficient_question_a/)  
 **会议**: ACL 2026 (Findings)  
 **arXiv**: [2604.21027](https://arxiv.org/abs/2604.21027)  
 **代码**: [https://github.com/yuyuliu11037/HypEHR](https://github.com/yuyuliu11037/HypEHR)  

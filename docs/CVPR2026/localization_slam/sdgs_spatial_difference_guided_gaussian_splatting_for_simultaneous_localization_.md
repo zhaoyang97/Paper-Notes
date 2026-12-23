@@ -13,8 +13,12 @@ tags:
   - "运动去模糊"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDGS: Spatial Difference Guided Gaussian Splatting for Simultaneous Localization and 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/](https://papernotes.org/CVPR2026/localization_slam/sdgs_spatial_difference_guided_gaussian_splatting_for_simultaneous_localization_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_SDGS_Spatial_Difference_Guided_Gaussian_Splatting_for_Simultaneous_Localization_and_CVPR_2026_paper.html)  
 **代码**: 待确认  

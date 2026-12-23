@@ -13,8 +13,12 @@ tags:
   - "相关性评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAIN-RAG: Multi-Agent Filtering Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/](https://papernotes.org/ACL2025/information_retrieval/main-rag_multi-agent_filtering_retrieval-augmented_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.00332](https://arxiv.org/abs/2501.00332)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "双系统策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatially Guided Training for Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/](https://papernotes.org/ICLR2026/robotics/spatially_guided_training_for_vision-language-action_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eKhOrQWAVJ](https://openreview.net/forum?id=eKhOrQWAVJ)  
 **代码**: https://internrobotics.github.io/internvla-m1.github.io  

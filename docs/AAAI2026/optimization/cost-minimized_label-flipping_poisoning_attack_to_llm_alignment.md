@@ -13,8 +13,12 @@ tags:
   - "LLM 对齐安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost-Minimized Label-Flipping Poisoning Attack to LLM Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/](https://papernotes.org/AAAI2026/optimization/cost-minimized_label-flipping_poisoning_attack_to_llm_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09105](https://arxiv.org/abs/2511.09105)  
 **代码**: [https://github.com/akimotolab/PoisoningCostMinimization](https://github.com/akimotolab/PoisoningCostMinimization)  

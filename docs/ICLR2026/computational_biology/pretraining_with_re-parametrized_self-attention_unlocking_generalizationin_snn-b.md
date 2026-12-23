@@ -13,8 +13,12 @@ tags:
   - "低功耗解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining with Re-parametrized Self-Attention: Unlocking Generalization in SNN-Based Neural Decoding Across Time, Brains, and Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/](https://papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZsvGCzpaVD](https://openreview.net/forum?id=ZsvGCzpaVD)  
 **代码**: https://github.com (论文称 "RAT SNN GitHub"，具体地址待确认 ⚠️ 以原文为准)  

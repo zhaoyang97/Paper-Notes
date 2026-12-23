@@ -12,8 +12,12 @@ tags:
   - "计算复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Complexity of Querying Description Logic Knowledge Bases under Cost-Based Semantics
 
+**网页版**: [https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/](https://papernotes.org/AAAI2026/others/data_complexity_of_querying_description_logic_knowledge_bases_under_cost-based_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07095](https://arxiv.org/abs/2511.07095)  
 **代码**: 无  

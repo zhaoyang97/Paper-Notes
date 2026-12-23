@@ -13,8 +13,12 @@ tags:
   - "代价体过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundationStereo: Zero-Shot Stereo Matching
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/](https://papernotes.org/CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09898](https://arxiv.org/abs/2501.09898)  
 **代码**: [https://nvlabs.github.io/FoundationStereo/](https://nvlabs.github.io/FoundationStereo/)  

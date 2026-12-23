@@ -12,8 +12,12 @@ tags:
   - "VLM动作评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill
 
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/](https://papernotes.org/CVPR2025/reinforcement_learning/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04191](https://arxiv.org/abs/2504.04191)  
 **代码**: 无  

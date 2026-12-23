@@ -13,8 +13,12 @@ tags:
   - "层次化条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegTune: Structured and Fine-Grained Control for Song Generation
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/](https://papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/)  
 **会议**: ACL 2026 Best Paper Oral  
 **arXiv**: [2606.02638](https://arxiv.org/abs/2606.02638)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "置信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Easy, the Hard, and the Learnable: Confidence and Difficulty-Adaptive Policy Optimization for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/](https://papernotes.org/ICML2026/llm_reasoning/the_easy_the_hard_and_the_learnable_confidence_and_difficulty-adaptive_policy_op/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07950](https://arxiv.org/abs/2606.07950)  
 **代码**: https://github.com/tmlr-group/CoDaPO  

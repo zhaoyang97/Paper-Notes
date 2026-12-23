@@ -13,8 +13,12 @@ tags:
   - "采集函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/](https://papernotes.org/AAAI2027/optimization/limbo_llm-guided_interpretable_mechanism-calibrated_bayesian_optimization/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.06880](https://arxiv.org/abs/2612.06880)  
 **代码**: [https://github.com/MingyuanHou/LIMBO](https://github.com/MingyuanHou/LIMBO)  

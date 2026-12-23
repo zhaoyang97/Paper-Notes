@@ -13,8 +13,12 @@ tags:
   - "层次结构学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relation-Rich Visual Document Generator for Visual Information Extraction
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/](https://papernotes.org/CVPR2025/multimodal_vlm/relation-rich_visual_document_generator_for_visual_information_extraction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.10659](https://arxiv.org/abs/2504.10659)  
 **代码**: 无  

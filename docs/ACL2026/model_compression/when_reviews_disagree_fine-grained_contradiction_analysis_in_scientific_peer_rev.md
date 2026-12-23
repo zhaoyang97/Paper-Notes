@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Reviews Disagree: Fine-Grained Contradiction Analysis in Scientific Peer Reviews
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/](https://papernotes.org/ACL2026/model_compression/when_reviews_disagree_fine-grained_contradiction_analysis_in_scientific_peer_rev/)  
 **会议**: ACL2026  
 **arXiv**: [2605.10171](https://arxiv.org/abs/2605.10171)  
 **代码**: https://github.com/sandeep82945/Contradiction-Intensity.git  

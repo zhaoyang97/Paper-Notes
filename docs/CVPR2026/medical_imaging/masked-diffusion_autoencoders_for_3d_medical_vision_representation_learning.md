@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked-Diffusion Autoencoders for 3D Medical Vision Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/](https://papernotes.org/CVPR2026/medical_imaging/masked-diffusion_autoencoders_for_3d_medical_vision_representation_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Masked-Diffusion_Autoencoders_for_3D_Medical_Vision_Representation_Learning_CVPR_2026_paper.html)  
 **代码**: 项目页 https://jiachentu.github.io/MDAE/ （以原文为准）  

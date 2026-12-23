@@ -13,8 +13,12 @@ tags:
   - "MathLens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What MLLMs Learn about When they Learn about Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/](https://papernotes.org/NeurIPS2026/vlm_reasoning/what_mllms_learn_about_when_they_learn_about_multimodal_reasoning/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.01719](https://arxiv.org/abs/2510.01719)  
 **领域**: VLM 推理  

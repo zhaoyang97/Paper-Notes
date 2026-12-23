@@ -13,8 +13,12 @@ tags:
   - "激活引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Reasoning as Trajectories: Step-Specific Representation Geometry and Correctness Signals
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/](https://papernotes.org/ACL2026/llm_reasoning/llm_reasoning_as_trajectories_step-specific_representation_geometry_and_correctn/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05655](https://arxiv.org/abs/2604.05655)  
 **代码**: https://github.com/slhleosun/reasoning-trajectory  

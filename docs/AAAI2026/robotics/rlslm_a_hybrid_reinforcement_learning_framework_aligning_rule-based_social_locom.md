@@ -13,8 +13,12 @@ tags:
   - "人机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLSLM: A Hybrid Reinforcement Learning Framework Aligning Rule-Based Social Locomotion Model with Human Social Norms
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/](https://papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11323](https://arxiv.org/abs/2511.11323)  
 **代码**: [github.com/kouyitian/RLSLM](https://github.com/kouyitian/RLSLM)  

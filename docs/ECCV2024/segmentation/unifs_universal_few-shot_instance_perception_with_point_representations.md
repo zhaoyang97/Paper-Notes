@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniFS: Universal Few-Shot Instance Perception with Point Representations
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/](https://papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.19401](https://arxiv.org/abs/2404.19401)  
 **代码**: [https://github.com/jin-s13/UniFS](https://github.com/jin-s13/UniFS)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Glove2Hand: Synthesizing Natural Hand-Object Interaction from Multi-Modal Sensing Gloves
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/](https://papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20850](https://arxiv.org/abs/2603.20850)  
 **代码**: [https://mlzxy.github.io/glove2hand](https://mlzxy.github.io/glove2hand)  

@@ -13,8 +13,12 @@ tags:
   - "LiDAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # I Can't Believe It's Not Scene Flow!
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04739](https://arxiv.org/abs/2403.04739)  
 **代码**: [https://github.com/kylevedder/BucketedSceneFlowEval](https://github.com/kylevedder/BucketedSceneFlowEval)  

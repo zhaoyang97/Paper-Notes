@@ -13,8 +13,12 @@ tags:
   - "知识图谱补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertain Knowledge Graph Completion via Semi-Supervised Confidence Distribution Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/](https://papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16601](https://arxiv.org/abs/2510.16601)  
 **代码**: [https://github.com/seucoin/unKR/tree/main/unKR_ssCDL](https://github.com/seucoin/unKR/tree/main/unKR_ssCDL)  

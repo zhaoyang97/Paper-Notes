@@ -13,8 +13,12 @@ tags:
   - "Channel-wise Interpolation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Global-sense Hard-negative Discriminative Generation Hashing for Cross-modal Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/](https://papernotes.org/ICLR2026/information_retrieval/deep_global-sense_hard-negative_discriminative_generation_hashing_for_cross-moda/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GAQEsnnQtG](https://openreview.net/forum?id=GAQEsnnQtG)  
 **代码**: [https://github.com/QinLab-WFU/DGHDGH](https://github.com/QinLab-WFU/DGHDGH)  

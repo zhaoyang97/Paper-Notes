@@ -14,8 +14,12 @@ tags:
   - "推测执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Libra: Effective yet Efficient Load Balancing for Large-scale MoE Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/](https://papernotes.org/ICLR2026/llm_efficiency/libra_effective_yet_efficient_load_balancing_for_large-scale_moe_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WhxNwgGkAS](https://openreview.net/forum?id=WhxNwgGkAS)  
 **代码**: [https://github.com/SNU-ARC/Libra](https://github.com/SNU-ARC/Libra)  

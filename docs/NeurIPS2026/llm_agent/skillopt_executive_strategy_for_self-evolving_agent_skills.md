@@ -14,8 +14,12 @@ tags:
   - "验证门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SkillOpt: Executive Strategy for Self-Evolving Agent Skills
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/](https://papernotes.org/NeurIPS2026/llm_agent/skillopt_executive_strategy_for_self-evolving_agent_skills/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.23904](https://arxiv.org/abs/2605.23904)  
 **OpenReview**: [https://openreview.net/forum?id=bgUar0JP5t](https://openreview.net/forum?id=bgUar0JP5t)  

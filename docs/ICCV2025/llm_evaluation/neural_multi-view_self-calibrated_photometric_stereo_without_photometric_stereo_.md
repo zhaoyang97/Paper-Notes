@@ -14,8 +14,12 @@ tags:
   - "阴影感知体渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/](https://papernotes.org/ICCV2025/llm_evaluation/neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.23162](https://arxiv.org/abs/2507.23162)  
 **领域**: 3D Reconstruction / Inverse Rendering / Photometric Stereo  

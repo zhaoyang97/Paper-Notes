@@ -14,8 +14,12 @@ tags:
   - "自演化数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on Efficient Large Language Model Training: From Data-centric Perspectives
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/](https://papernotes.org/ACL2025/llm_nlp/a_survey_on_efficient_large_language/)  
 **会议**: ACL 2025  
 **arXiv**: [2510.25817](https://arxiv.org/abs/2510.25817)  
 **代码**: [GitHub](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM)  

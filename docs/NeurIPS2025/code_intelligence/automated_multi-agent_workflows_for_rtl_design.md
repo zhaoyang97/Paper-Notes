@@ -13,8 +13,12 @@ tags:
   - "自动化工作流编排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Multi-Agent Workflows for RTL Design
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/](https://papernotes.org/NeurIPS2025/code_intelligence/automated_multi-agent_workflows_for_rtl_design/)  
 **会议**: NeurIPS 2025 (ML for Systems Workshop)  
 **arXiv**: [2509.20182](https://arxiv.org/abs/2509.20182)  
 **代码**: 有（[GitHub](https://github.com/dstamoulis/maas/tree/verimaas/verithoughts)）  

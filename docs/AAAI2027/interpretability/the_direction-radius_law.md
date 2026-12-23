@@ -12,8 +12,12 @@ tags:
   - "激活替换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Direction-Radius Law
 
+**网页版**: [https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/](https://papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.09733](https://arxiv.org/abs/2612.09733)  
 **代码**: [https://github.com/NessimBenA/direction-radius-law](https://github.com/NessimBenA/direction-radius-law)  

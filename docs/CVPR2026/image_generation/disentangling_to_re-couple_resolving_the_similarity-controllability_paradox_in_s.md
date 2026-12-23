@@ -13,8 +13,12 @@ tags:
   - "Textual-Visual Decoupling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling to Re-couple: Resolving the Similarity-Controllability Paradox in Subject-Driven Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/](https://papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00849](https://arxiv.org/abs/2604.00849)  
 **代码**: 无（计划开源）  

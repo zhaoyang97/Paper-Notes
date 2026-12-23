@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObjectMover: Generative Object Movement with Video Prior
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/](https://papernotes.org/CVPR2025/image_generation/objectmover_generative_object_movement_with_video_prior/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08037](https://arxiv.org/abs/2503.08037)  
 **代码**: 无（Todo）  

@@ -13,8 +13,12 @@ tags:
   - "robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Caution for the Environment: Multimodal LLM Agents are Susceptible to Environmental Distractions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/](https://papernotes.org/ACL2025/llm_agent/caution_environment_gui_agent_distractions/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.02544](https://arxiv.org/abs/2408.02544)  
 **代码**: [https://github.com/xbmxb/EnvDistraction](https://github.com/xbmxb/EnvDistraction)  

@@ -13,8 +13,12 @@ tags:
   - "时间条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Phase-Stable Prefix Anchoring with Compensatory Suffix Diffusion for Time-Conditioned DCE-MRI Synthesis
 
+**网页版**: [https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/](https://papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/)  
 **会议**: AAAI2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.03773](https://arxiv.org/abs/2612.03773)  
 **领域**: 医学图像  

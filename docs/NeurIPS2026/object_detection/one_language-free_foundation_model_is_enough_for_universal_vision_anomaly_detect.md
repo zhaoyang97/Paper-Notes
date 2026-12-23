@@ -12,8 +12,12 @@ tags:
 date: 2026-10-31
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Language-Free Foundation Model Is Enough for Universal Vision Anomaly Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/](https://papernotes.org/NeurIPS2026/object_detection/one_language-free_foundation_model_is_enough_for_universal_vision_anomaly_detect/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.05552](https://arxiv.org/abs/2601.05552)  
 **OpenReview**: [https://openreview.net/forum?id=tLTO6bWhaB](https://openreview.net/forum?id=tLTO6bWhaB)  

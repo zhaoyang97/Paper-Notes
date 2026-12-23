@@ -13,8 +13,12 @@ tags:
   - "error detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AskQE: Question Answering as Automatic Evaluation for Machine Translation
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/](https://papernotes.org/ACL2025/multilingual_mt/askqe_question_answering_as_automatic_evaluation_for_machine_translation/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.11582](https://arxiv.org/abs/2504.11582)  
 **代码**: [GitHub](https://github.com/dayeonki/askqe)  

@@ -13,8 +13,12 @@ tags:
   - "多温度回火"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/](https://papernotes.org/ICLR2027/physics/vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00401](https://arxiv.org/abs/2611.00401)  
 **OpenReview**: [https://openreview.net/forum?id=0zKvHiBU5l](https://openreview.net/forum?id=0zKvHiBU5l)  

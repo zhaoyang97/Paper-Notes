@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoRL: Reinforcement Learning via Rollout Echoing
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/](https://papernotes.org/ICML2026/reinforcement_learning/echorl_reinforcement_learning_via_rollout_echoing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31228](https://arxiv.org/abs/2605.31228)  
 **代码**: 论文中提及但仓库链接未明示  

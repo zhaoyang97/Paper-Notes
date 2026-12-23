@@ -13,8 +13,12 @@ tags:
   - "形变估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neu-PiG: Neural Preconditioned Grids for Fast Dynamic Surface Reconstruction on Long Sequences
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/](https://papernotes.org/CVPR2026/3d_reconstruction/neu-pig_neural_preconditioned_grids_for_fast_dynamic_surface_reconstruction_on_l/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22212](https://arxiv.org/abs/2602.22212)  
 **领域**: 重建与渲染  

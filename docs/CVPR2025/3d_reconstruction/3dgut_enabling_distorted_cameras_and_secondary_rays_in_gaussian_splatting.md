@@ -9,7 +9,12 @@ arxiv: "2412.12507"
 code: "https://github.com/nv-tlabs/3dgrut"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting
+
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/3dgut_enabling_distorted_cameras_and_secondary_rays_in_gaussian_splatting/)  
 
 ## 一句话总结
 

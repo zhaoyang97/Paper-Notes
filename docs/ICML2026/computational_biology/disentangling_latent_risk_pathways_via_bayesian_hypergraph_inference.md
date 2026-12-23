@@ -13,8 +13,12 @@ tags:
   - "电子健康档案"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Latent Risk Pathways via Bayesian Hypergraph Inference
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/](https://papernotes.org/ICML2026/computational_biology/disentangling_latent_risk_pathways_via_bayesian_hypergraph_inference/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07677](https://arxiv.org/abs/2606.07677)  
 **代码**: [github.com/Naomi-Ding/BHPI](https://github.com/Naomi-Ding/BHPI)  

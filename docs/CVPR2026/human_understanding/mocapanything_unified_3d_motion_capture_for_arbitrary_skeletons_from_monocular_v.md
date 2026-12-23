@@ -13,8 +13,12 @@ tags:
   - "跨物种重定向"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoCapAnything: Unified 3D Motion Capture for Arbitrary Skeletons from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/](https://papernotes.org/CVPR2026/human_understanding/mocapanything_unified_3d_motion_capture_for_arbitrary_skeletons_from_monocular_v/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.10881](https://arxiv.org/abs/2512.10881)  
 **代码**: https://animotionlab.github.io/MoCapAnything/ (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "特权信息泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Distilled RLVR
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/](https://papernotes.org/NeurIPS2026/reinforcement_learning/self-distilled_rlvr/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.03128](https://arxiv.org/abs/2604.03128)  
 **OpenReview**: [https://openreview.net/forum?id=TAt6jrbMb8](https://openreview.net/forum?id=TAt6jrbMb8)  

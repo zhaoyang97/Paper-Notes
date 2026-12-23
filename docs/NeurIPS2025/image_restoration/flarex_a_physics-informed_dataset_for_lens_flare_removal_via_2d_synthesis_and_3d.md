@@ -13,8 +13,12 @@ tags:
   - "3D渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlareX: A Physics-Informed Dataset for Lens Flare Removal via 2D Synthesis and 3D Rendering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/](https://papernotes.org/NeurIPS2025/image_restoration/flarex_a_physics-informed_dataset_for_lens_flare_removal_via_2d_synthesis_and_3d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.09995](https://arxiv.org/abs/2510.09995)  
 **代码**: [https://github.com/qulishen/FlareX](https://github.com/qulishen/FlareX)  

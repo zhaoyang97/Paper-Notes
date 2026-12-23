@@ -13,8 +13,12 @@ tags:
   - "时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniRoute: Learning to Route Social Evidence in Omni-Modal Models
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/](https://papernotes.org/ICLR2027/video_understanding/cogniroute_learning_to_route_social_evidence_in_omni-modal_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.20970](https://arxiv.org/abs/2606.20970)  
 **论文**: [Project Page](https://plan-lab.github.io/cogniroute)  

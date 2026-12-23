@@ -13,8 +13,12 @@ tags:
   - "隐蔽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Batman: Benign Knowledge Alignment Through Malicious Null Space in Federated Backdoor Attack
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/](https://papernotes.org/CVPR2026/llm_safety/batman_benign_knowledge_alignment_through_malicious_null_space_in_federated_back/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Batman_Benign_Knowledge_Alignment_Through_Malicious_Null_Space_in_Federated_CVPR_2026_paper.html)  
 **代码**: https://github.com/WenddHe0119/Batman  

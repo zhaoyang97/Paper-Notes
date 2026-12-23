@@ -12,8 +12,12 @@ tags:
   - "解码引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Primal-Dual Guided Decoding for Constrained Discrete Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/](https://papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09749](https://arxiv.org/abs/2605.09749)  
 **OpenReview**: [https://openreview.net/forum?id=RdcJpbmm7F](https://openreview.net/forum?id=RdcJpbmm7F)  

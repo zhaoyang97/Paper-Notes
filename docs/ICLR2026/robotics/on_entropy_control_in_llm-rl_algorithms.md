@@ -13,8 +13,12 @@ tags:
   - "探索-利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Entropy Control in LLM-RL Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/](https://papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.03493](https://arxiv.org/abs/2509.03493)  
 **代码**: [antgroup/AEnt](https://github.com/antgroup/AEnt)  

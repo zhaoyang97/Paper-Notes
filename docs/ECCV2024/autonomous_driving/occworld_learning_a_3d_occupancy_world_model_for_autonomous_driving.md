@@ -12,8 +12,12 @@ tags:
   - "轨迹规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/](https://papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.16038](https://arxiv.org/abs/2311.16038)  
 **代码**: [https://github.com/wzzheng/OccWorld](https://github.com/wzzheng/OccWorld)  

@@ -13,8 +13,12 @@ tags:
   - "REVIVE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Characterization and Mitigation of Sequential Knowledge Editing Collapse
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/](https://papernotes.org/ACL2026/llm_nlp/spectral_characterization_and_mitigation_of_sequential_knowledge_editing_collaps/)  
 **会议**: ACL2026  
 **arXiv**: [2601.11042](https://arxiv.org/abs/2601.11042)  
 **代码**: 无公开代码  

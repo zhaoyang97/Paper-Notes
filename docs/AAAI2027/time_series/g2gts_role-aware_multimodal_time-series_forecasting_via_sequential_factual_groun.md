@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/](https://papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.05442](https://arxiv.org/abs/2612.05442)  
 **领域**: 时间序列  

@@ -14,8 +14,12 @@ tags:
   - "多层次解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MExGen: Multi-Level Explanations for Generative Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/](https://papernotes.org/ACL2025/llm_nlp/mexgen_multi_level_explanations/)  
 **会议**: ACL 2025  
 **arXiv**: [2403.14459](https://arxiv.org/abs/2403.14459)  
 **代码**: [GitHub (ICX360)](https://github.com/IBM/ICX360)  

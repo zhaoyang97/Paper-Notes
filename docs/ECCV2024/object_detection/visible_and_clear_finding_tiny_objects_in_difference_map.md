@@ -13,8 +13,12 @@ tags:
   - "反无人机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visible and Clear: Finding Tiny Objects in Difference Map
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/](https://papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.11276](https://arxiv.org/abs/2405.11276)  
 **代码**: [https://github.com/Hiyuur/SR-TOD](https://github.com/Hiyuur/SR-TOD)  

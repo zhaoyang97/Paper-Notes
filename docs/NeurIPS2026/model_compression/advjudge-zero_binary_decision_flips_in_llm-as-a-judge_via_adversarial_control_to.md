@@ -13,8 +13,12 @@ tags:
   - "判别器加固"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvJudge-Zero: Binary Decision Flips in LLM-as-a-Judge via Adversarial Control Tokens
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/](https://papernotes.org/NeurIPS2026/model_compression/advjudge-zero_binary_decision_flips_in_llm-as-a-judge_via_adversarial_control_to/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.17375](https://arxiv.org/abs/2512.17375)  
 **领域**: 模型压缩  

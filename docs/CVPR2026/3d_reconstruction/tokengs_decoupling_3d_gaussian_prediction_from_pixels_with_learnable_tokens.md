@@ -13,8 +13,12 @@ tags:
   - "测试时优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TokenGS: Decoupling 3D Gaussian Prediction from Pixels with Learnable Tokens
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/](https://papernotes.org/CVPR2026/3d_reconstruction/tokengs_decoupling_3d_gaussian_prediction_from_pixels_with_learnable_tokens/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_TokenGS_Decoupling_3D_Gaussian_Prediction_from_Pixels_with_Learnable_Tokens_CVPR_2026_paper.html)  
 **代码**: 无  

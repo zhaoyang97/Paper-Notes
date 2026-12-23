@@ -13,8 +13,12 @@ tags:
   - "状态接地交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross from Left to Right Brain: Adaptive Text Dreamer for Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/](https://papernotes.org/CVPR2026/robotics/cross_from_left_to_right_brain_adaptive_text_dreamer_for_vision-and-language_nav/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Cross_from_Left_to_Right_Brain_Adaptive_Text_Dreamer_for_CVPR_2026_paper.html)  
 **代码**: 待开源（原文称 "The code will be available"）  

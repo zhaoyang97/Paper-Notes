@@ -13,8 +13,12 @@ tags:
   - "多跳问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2G-RAG: Structured Sufficiency and Gap Judging for Iterative Retrieval-Augmented QA
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/](https://papernotes.org/ACL2026/information_retrieval/s2g-rag_structured_sufficiency_and_gap_judging_for_iterative_retrieval-augmented/)  
 **会议**: ACL2026  
 **arXiv**: [2604.23783](https://arxiv.org/abs/2604.23783)  
 **代码**: 未在论文中声明  

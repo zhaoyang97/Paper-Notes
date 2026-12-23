@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Computation Lives Inside TabPFN: Causal Localisation of Attention Head Function
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/](https://papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12917](https://arxiv.org/abs/2606.12917)  
 **代码**: 待确认  

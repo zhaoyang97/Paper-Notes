@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning the True Semantics: Constrained Decoupling and Distribution Sampling for Cross-Modal Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/](https://papernotes.org/AAAI2026/multimodal_vlm/aligning_the_true_semantics_constrained_decoupling_and_distr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.05566v1](https://arxiv.org/abs/2603.05566v1)  
 **代码**: 无  

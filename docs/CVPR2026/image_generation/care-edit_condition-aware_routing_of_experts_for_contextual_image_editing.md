@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/](https://papernotes.org/CVPR2026/image_generation/care-edit_condition-aware_routing_of_experts_for_contextual_image_editing/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.08589](https://arxiv.org/abs/2603.08589)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Limits of Sparse Autoencoders: A Theoretical Framework and Reweighted Remedy
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/](https://papernotes.org/ICLR2026/interpretability/on_the_limits_of_sparse_autoencoders_a_theoretical_framework_and_reweighted_reme/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DSOTgzeH3w](https://openreview.net/forum?id=DSOTgzeH3w)  
 **代码**: 待确认  

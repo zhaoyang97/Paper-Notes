@@ -13,8 +13,12 @@ tags:
   - "视觉问答VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialGesture: Delving into Multi-Person Gesture Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/](https://papernotes.org/CVPR2025/human_understanding/socialgesture_delving_into_multi-person_gesture_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02244](https://arxiv.org/abs/2504.02244)  
 **代码**: [huggingface.co/datasets/IrohXu/SocialGesture](https://huggingface.co/datasets/IrohXu/SocialGesture)  

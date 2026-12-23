@@ -13,8 +13,12 @@ tags:
   - "循环网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AllTracker: Efficient Dense Point Tracking at High Resolution
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/](https://papernotes.org/ICCV2025/video_understanding/alltracker_efficient_dense_point_tracking_at_high_resolution/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.07310](https://arxiv.org/abs/2506.07310)  
 **代码**: [https://alltracker.github.io](https://alltracker.github.io)  

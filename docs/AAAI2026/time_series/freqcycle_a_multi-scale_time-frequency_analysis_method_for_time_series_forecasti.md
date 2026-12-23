@@ -13,8 +13,12 @@ tags:
   - "多尺度分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqCycle: A Multi-Scale Time-Frequency Analysis Method for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/](https://papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.09661](https://arxiv.org/abs/2603.09661)  
 **代码**: [github.com/boya-zhang-ai/FreqCycle](https://github.com/boya-zhang-ai/FreqCycle)  

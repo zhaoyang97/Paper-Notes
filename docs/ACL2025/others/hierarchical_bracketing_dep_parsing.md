@@ -12,8 +12,12 @@ tags:
   - "非投射性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Bracketing Encodings for Dependency Parsing as Tagging
 
+**网页版**: [https://papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/](https://papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11693](https://arxiv.org/abs/2505.11693)  
 **代码**: 无  

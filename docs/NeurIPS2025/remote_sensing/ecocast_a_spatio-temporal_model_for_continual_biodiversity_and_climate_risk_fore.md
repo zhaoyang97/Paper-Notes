@@ -13,8 +13,12 @@ tags:
   - "EWC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/](https://papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02260](https://arxiv.org/abs/2512.02260)  
 **代码**: 无  

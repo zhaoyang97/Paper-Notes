@@ -13,8 +13,12 @@ tags:
   - "eigenspace"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning for Subspace Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/](https://papernotes.org/ICLR2026/physics/deep_learning_for_subspace_regression/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.23249](https://arxiv.org/abs/2509.23249)  
 **代码**: [GitHub](https://github.com/VLSF/subreg)  

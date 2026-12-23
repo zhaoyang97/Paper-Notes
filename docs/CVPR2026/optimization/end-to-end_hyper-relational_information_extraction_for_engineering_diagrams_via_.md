@@ -13,8 +13,12 @@ tags:
   - "P&ID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # End-to-End Hyper-Relational Information Extraction for Engineering Diagrams via Dynamically Tokenized Relation Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/](https://papernotes.org/CVPR2026/optimization/end-to-end_hyper-relational_information_extraction_for_engineering_diagrams_via_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_End-to-End_Hyper-Relational_Information_Extraction_for_Engineering_Diagrams_via_Dynamically_Tokenized_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tianyou-Bai/DTRT-Diagram-Parsing-in-Scene-Graph  

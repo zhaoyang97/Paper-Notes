@@ -13,8 +13,12 @@ tags:
   - "ColBERT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimized Text Embedding Models and Benchmarks for Amharic Passage Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/](https://papernotes.org/ACL2025/information_retrieval/optimized_text_embedding_models_and_benchmarks_for_amharic_passage_retrieval/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19356](https://arxiv.org/abs/2505.19356)  
 **代码**: [有](https://github.com/kidist-amde/amharic-ir-benchmarks)  

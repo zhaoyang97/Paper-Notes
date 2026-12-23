@@ -13,8 +13,12 @@ tags:
   - "动态RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval Heads are Dynamic
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/](https://papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/)  
 **会议**: ACL2026  
 **arXiv**: [2602.11162](https://arxiv.org/abs/2602.11162)  
 **代码**: 无公开代码  

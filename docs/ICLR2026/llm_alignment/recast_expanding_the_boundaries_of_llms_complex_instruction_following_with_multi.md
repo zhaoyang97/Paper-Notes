@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/](https://papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=90tCp2KszA](https://openreview.net/forum?id=90tCp2KszA)  
 **代码**: https://github.com/Thekey756/RECAST  

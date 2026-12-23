@@ -13,8 +13,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Numeric Rewards: In-Context Dueling Bandits with LLM Agents
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/](https://papernotes.org/ACL2025/llm_agent/beyond_numeric_rewards_in-context_dueling_bandits_with_llm_agents/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.01887](https://arxiv.org/abs/2407.01887)  
 **代码**: 待确认  

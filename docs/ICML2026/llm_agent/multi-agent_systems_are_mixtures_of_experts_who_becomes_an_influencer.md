@@ -13,8 +13,12 @@ tags:
   - "影响力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/](https://papernotes.org/ICML2026/llm_agent/multi-agent_systems_are_mixtures_of_experts_who_becomes_an_influencer/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25929](https://arxiv.org/abs/2605.25929)  
 **代码**: 待确认  

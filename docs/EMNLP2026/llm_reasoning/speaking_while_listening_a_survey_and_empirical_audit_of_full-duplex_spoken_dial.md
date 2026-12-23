@@ -13,8 +13,12 @@ tags:
   - "认知差距"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speaking While Listening: A Survey and Empirical Audit of Full-Duplex Spoken Dialogue Systems
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/](https://papernotes.org/EMNLP2026/llm_reasoning/speaking_while_listening_a_survey_and_empirical_audit_of_full-duplex_spoken_dial/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1126/)  
 **代码**: [https://github.com/MM-Speech/DuplexSurvey](https://github.com/MM-Speech/DuplexSurvey)  

@@ -14,8 +14,12 @@ tags:
   - "融合学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference-Based 3D-Aware Image Editing with Triplanes
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/](https://papernotes.org/CVPR2025/image_generation/reference-based_3d-aware_image_editing_with_triplanes/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2404.03632](https://arxiv.org/abs/2404.03632)  
 **代码**: 无（待公开）  

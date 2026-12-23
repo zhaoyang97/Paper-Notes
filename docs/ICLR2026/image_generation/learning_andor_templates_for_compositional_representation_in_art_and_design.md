@@ -13,8 +13,12 @@ tags:
   - "AIGC结构控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning AND-OR Templates for Compositional Representation in Art and Design
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/](https://papernotes.org/ICLR2026/image_generation/learning_andor_templates_for_compositional_representation_in_art_and_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cJ4h1FhChe](https://openreview.net/forum?id=cJ4h1FhChe)  
 **代码**: 无  

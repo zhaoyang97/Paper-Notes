@@ -13,8 +13,12 @@ tags:
   - "AR/VR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling and Driving Human Body Soundfields through Acoustic Primitives
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/](https://papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13083](https://arxiv.org/abs/2407.13083)  
 **代码**: 有 ([https://wikichao.github.io/Acoustic-Primitives/](https://wikichao.github.io/Acoustic-Primitives/))  

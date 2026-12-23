@@ -12,8 +12,12 @@ tags:
   - "permutation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection
 
+**网页版**: [https://papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/](https://papernotes.org/ICML2025/others/lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/)  
 **会议**: ICML2025  
 **arXiv**: [2503.06242](https://arxiv.org/abs/2503.06242)  
 **代码**: [github.com/gmum/LapSum](https://github.com/gmum/LapSum)  

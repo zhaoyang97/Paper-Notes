@@ -13,8 +13,12 @@ tags:
   - "群体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pairwise is Not Enough: Hypergraph Neural Networks for Multi-Agent Pathfinding
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/](https://papernotes.org/ICLR2026/graph_learning/pairwise_is_not_enough_hypergraph_neural_networks_for_multi-agent_pathfinding/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.06733](https://arxiv.org/abs/2602.06733)  
 **代码**: [GitHub](https://github.com/proroklab/HMAGAT)  

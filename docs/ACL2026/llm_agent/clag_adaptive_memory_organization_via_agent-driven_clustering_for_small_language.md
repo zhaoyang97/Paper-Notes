@@ -13,8 +13,12 @@ tags:
   - "两阶段检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLAG: Adaptive Memory Organization via Agent-Driven Clustering for Small Language Model Agents
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/](https://papernotes.org/ACL2026/llm_agent/clag_adaptive_memory_organization_via_agent-driven_clustering_for_small_language/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.15421](https://arxiv.org/abs/2603.15421)  
 **代码**: [https://github.com/dmis-lab/CLAG](https://github.com/dmis-lab/CLAG)  

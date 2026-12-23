@@ -12,8 +12,12 @@ tags:
   - "马基雅维利智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning Machiavellian Agents: Behavior Steering via Test-Time Policy Shaping
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/](https://papernotes.org/AAAI2026/reinforcement_learning/aligning_machiavellian_agents_behavior_steering_via_test-tim/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11551v3](https://arxiv.org/abs/2511.11551v3)  
 **代码**: [GitHub](https://github.com/ITM-Kitware/machiavelli-ttps)  

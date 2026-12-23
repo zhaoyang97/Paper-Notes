@@ -13,8 +13,12 @@ tags:
   - "信用分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISD: Enhancing Video Reasoning via Structured Self-Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/](https://papernotes.org/NeurIPS2026/vlm_reasoning/visd_enhancing_video_reasoning_via_structured_self-distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06094](https://arxiv.org/abs/2605.06094)  
 **OpenReview**: [https://openreview.net/forum?id=DjpDYAkt81](https://openreview.net/forum?id=DjpDYAkt81)  

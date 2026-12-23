@@ -13,8 +13,12 @@ tags:
   - "营养生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/](https://papernotes.org/ACL2025/recommender/kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14629](https://arxiv.org/abs/2505.14629)  
 **代码**: [https://github.com/mohbattharani/KERL](https://github.com/mohbattharani/KERL)  

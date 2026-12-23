@@ -13,8 +13,12 @@ tags:
   - "SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance
 
+**网页版**: [https://papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/](https://papernotes.org/ICML2025/video_generation/mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/)  
 **会议**: ICML 2025  
 **arXiv**: [2406.19680](https://arxiv.org/abs/2406.19680)  
 **代码**: [https://tencent.github.io/MimicMotion](https://tencent.github.io/MimicMotion)  

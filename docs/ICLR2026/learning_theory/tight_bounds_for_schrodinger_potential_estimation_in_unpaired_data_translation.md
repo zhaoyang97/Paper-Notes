@@ -14,8 +14,12 @@ tags:
   - "非配对数据翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tight Bounds for Schrödinger Potential Estimation in Unpaired Data Translation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/](https://papernotes.org/ICLR2026/learning_theory/tight_bounds_for_schrodinger_potential_estimation_in_unpaired_data_translation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2I4a6qsesO](https://openreview.net/forum?id=2I4a6qsesO)  
 **代码**: https://github.com/denvar15/Tight-Bounds-for-Schrodinger-Potential-Estimation-in-Unpaired-Data-Translation  

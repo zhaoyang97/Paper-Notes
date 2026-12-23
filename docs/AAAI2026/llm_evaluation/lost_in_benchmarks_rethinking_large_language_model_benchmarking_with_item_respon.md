@@ -13,8 +13,12 @@ tags:
   - "PSN-IRT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/](https://papernotes.org/AAAI2026/llm_evaluation/lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.15055](https://arxiv.org/abs/2505.15055)  
 **代码**: [https://github.com/Joe-Hall-Lee/PSN-IRT](https://github.com/Joe-Hall-Lee/PSN-IRT)  

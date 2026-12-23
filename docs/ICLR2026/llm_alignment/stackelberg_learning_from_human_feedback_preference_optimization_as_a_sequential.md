@@ -13,8 +13,12 @@ tags:
   - "序贯博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/](https://papernotes.org/ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vc9Tj11LNE](https://openreview.net/forum?id=vc9Tj11LNE)  
 **代码**: 无  

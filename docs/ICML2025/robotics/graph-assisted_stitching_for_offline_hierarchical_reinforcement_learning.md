@@ -14,8 +14,12 @@ tags:
   - "子目标选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Assisted Stitching for Offline Hierarchical Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/](https://papernotes.org/ICML2025/robotics/graph-assisted_stitching_for_offline_hierarchical_reinforcement_learning/)  
 **会议**: ICML2025  
 **arXiv**: [2506.07744](https://arxiv.org/abs/2506.07744)  
 **代码**: [GitHub](https://github.com/qortmdgh4141/GAS)  

@@ -13,8 +13,12 @@ tags:
   - "线性函数逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Regret Lower Bounds for Decentralized Multi-Agent Stochastic Shortest Path Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/](https://papernotes.org/NeurIPS2025/autonomous_driving/regret_lower_bounds_for_decentralized_multi-agent_stochastic_shortest_path_probl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04594](https://arxiv.org/abs/2511.04594)  
 **代码**: 无  

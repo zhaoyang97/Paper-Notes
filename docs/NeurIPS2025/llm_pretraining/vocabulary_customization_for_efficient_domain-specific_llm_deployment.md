@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vocabulary Customization for Efficient Domain-Specific LLM Deployment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/](https://papernotes.org/NeurIPS2025/llm_pretraining/vocabulary_customization_for_efficient_domain-specific_llm_deployment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26124](https://arxiv.org/abs/2509.26124)  
 **代码**: 无  

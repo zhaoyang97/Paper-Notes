@@ -12,8 +12,12 @@ tags:
   - "标签消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Sparsity Constraint Under High-Rank Property in Partial Multi-Label Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/](https://papernotes.org/CVPR2026/others/revisiting_sparsity_constraint_under_high-rank_property_in_partial_multi-label_l/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Si_Revisiting_Sparsity_Constraint_Under_High-Rank_Property_in_Partial_Multi-Label_Learning_CVPR_2026_paper.html)  
 **代码**: 无  

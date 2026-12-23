@@ -13,8 +13,12 @@ tags:
   - "Max@R"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Semantic Proximity in Information Retrieval through Cross-Lingual Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/](https://papernotes.org/ICLR2026/information_retrieval/improving_semantic_proximity_in_information_retrieval_through_cross-lingual_alig/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NvKvW5k6Kk](https://openreview.net/forum?id=NvKvW5k6Kk)  
 **代码**: 待确认  

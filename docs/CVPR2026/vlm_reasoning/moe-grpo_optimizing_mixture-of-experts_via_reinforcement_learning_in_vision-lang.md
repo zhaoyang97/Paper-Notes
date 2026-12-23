@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-GRPO: Optimizing Mixture-of-Experts via Reinforcement Learning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/](https://papernotes.org/CVPR2026/vlm_reasoning/moe-grpo_optimizing_mixture-of-experts_via_reinforcement_learning_in_vision-lang/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24984](https://arxiv.org/abs/2603.24984)  
 **代码**: 无  

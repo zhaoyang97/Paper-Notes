@@ -14,8 +14,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CubeBench: Diagnosing Interactive, Long-Horizon Spatial Reasoning under Partial Observations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/](https://papernotes.org/ICLR2026/llm_evaluation/cubebench_diagnosing_interactive_long-horizon_physical_intelligence_under_partia/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MCmQyZ9Gxa](https://openreview.net/forum?id=MCmQyZ9Gxa)  
 **代码**: [https://cubebench.c7w.tech/](https://cubebench.c7w.tech/)  

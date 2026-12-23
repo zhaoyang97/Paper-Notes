@@ -13,8 +13,12 @@ tags:
   - "标注预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Space Discrepancy Sampling for Explainable Federated Active Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/](https://papernotes.org/AAAI2027/optimization/dual-space_discrepancy_sampling_for_explainable_federated_active_learning/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09536](https://arxiv.org/abs/2612.09536)  
 **领域**: 优化/理论  

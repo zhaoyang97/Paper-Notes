@@ -12,8 +12,12 @@ tags:
   - "多层治理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive AI Governance Requires Addressing Non-Model Gains
 
+**网页版**: [https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/](https://papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00047](https://arxiv.org/abs/2606.00047)  
 **代码**: 无  

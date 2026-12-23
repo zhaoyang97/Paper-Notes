@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeGrad: An Explainability Method for Vision Transformers via Feature Formation Sensitivity
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/](https://papernotes.org/ICCV2025/segmentation/legrad_an_explainability_method_for_vision_transformers_via_feature_formation_se/)  
 **会议**: ICCV 2025  
 **arXiv**: [2404.03214](https://arxiv.org/abs/2404.03214)  
 **代码**: 无  

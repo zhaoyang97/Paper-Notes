@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Transformer-Based Aligned Generation with Self-Coherence Guidance
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/](https://papernotes.org/CVPR2025/image_generation/towards_transformer-based_aligned_generation_with_self-coherence_guidance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17675](https://arxiv.org/abs/2503.17675)  
 **代码**: [项目页面](https://scg-diffusion.github.io/scg-diffusion)  

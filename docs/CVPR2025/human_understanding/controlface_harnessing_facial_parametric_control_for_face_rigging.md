@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ControlFace: Harnessing Facial Parametric Control for Face Rigging
+
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/](https://papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/)  
 
 | 属性 | 值 |
 |------|------|

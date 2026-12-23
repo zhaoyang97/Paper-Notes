@@ -12,8 +12,12 @@ tags:
   - "个体理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deviation Dynamics in Cardinal Hedonic Games
 
+**网页版**: [https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/](https://papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11531](https://arxiv.org/abs/2511.11531)  
 **代码**: 无  

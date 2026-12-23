@@ -13,8 +13,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KinemaDiff: Towards Diffusion for Coherent and Physically Plausible Human Motion Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/](https://papernotes.org/ICLR2026/human_understanding/kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uxTQeKAUh5](https://openreview.net/forum?id=uxTQeKAUh5)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "零样本检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-Rex-Omni: Integrating Negative Visual Prompt in Generic Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/](https://papernotes.org/AAAI2026/object_detection/t-rex-omni_integrating_negative_visual_prompt_in_generic_object_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08997](https://arxiv.org/abs/2511.08997)  
 **代码**: 无（基于T-Rex2架构）  

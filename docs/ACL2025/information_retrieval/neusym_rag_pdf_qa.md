@@ -13,8 +13,12 @@ tags:
   - "multiview chunking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuSym-RAG: Hybrid Neural Symbolic Retrieval with Multiview Structuring for PDF Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/](https://papernotes.org/ACL2025/information_retrieval/neusym_rag_pdf_qa/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19754](https://arxiv.org/abs/2505.19754)  
 **代码**: [https://github.com/X-LANCE/NeuSym-RAG](https://github.com/X-LANCE/NeuSym-RAG)  

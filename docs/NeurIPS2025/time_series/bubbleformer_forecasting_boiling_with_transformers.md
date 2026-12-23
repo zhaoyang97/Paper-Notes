@@ -13,8 +13,12 @@ tags:
   - "自主成核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BubbleFormer: Forecasting Boiling with Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/](https://papernotes.org/NeurIPS2025/time_series/bubbleformer_forecasting_boiling_with_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.21244](https://arxiv.org/abs/2507.21244)  
 **代码**: 有  

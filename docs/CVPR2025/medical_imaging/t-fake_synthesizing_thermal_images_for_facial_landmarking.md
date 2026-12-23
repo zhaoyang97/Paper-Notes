@@ -13,8 +13,12 @@ tags:
   - "Wasserstein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-FAKE: Synthesizing Thermal Images for Facial Landmarking
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/](https://papernotes.org/CVPR2025/medical_imaging/t-fake_synthesizing_thermal_images_for_facial_landmarking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.15127](https://arxiv.org/abs/2408.15127)  
 **代码**: [github.com/phflot/tfake](https://github.com/phflot/tfake)  

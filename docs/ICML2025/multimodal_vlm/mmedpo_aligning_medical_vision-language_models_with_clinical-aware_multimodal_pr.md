@@ -13,8 +13,12 @@ tags:
   - "幻觉缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/](https://papernotes.org/ICML2025/multimodal_vlm/mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.06141](https://arxiv.org/abs/2412.06141)  
 **代码**: [https://github.com/aiming-lab/MMedPO](https://github.com/aiming-lab/MMedPO)  

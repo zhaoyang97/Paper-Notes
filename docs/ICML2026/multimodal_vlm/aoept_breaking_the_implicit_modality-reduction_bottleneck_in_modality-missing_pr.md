@@ -13,8 +13,12 @@ tags:
   - "NM2I"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/aoept_breaking_the_implicit_modality-reduction_bottleneck_in_modality-missing_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AOEPT: Breaking the Implicit Modality-Reduction Bottleneck in Modality-Missing Prompt Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/aoept_breaking_the_implicit_modality-reduction_bottleneck_in_modality-missing_pr/](https://papernotes.org/ICML2026/multimodal_vlm/aoept_breaking_the_implicit_modality-reduction_bottleneck_in_modality-missing_pr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24816](https://arxiv.org/abs/2605.24816)  
 **代码**: https://github.com/Jian-Lang/AOEPT  

@@ -13,8 +13,12 @@ tags:
   - "小样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adv-SSL: Adversarial Self-Supervised Representation Learning with Theoretical Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/](https://papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.08533](https://arxiv.org/abs/2408.08533)  
 **代码**: [GitHub](https://github.com/vincen-github/Adv-SSL)  

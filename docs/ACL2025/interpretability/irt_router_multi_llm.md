@@ -13,8 +13,12 @@ tags:
   - "cost optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRT-Router: Effective and Interpretable Multi-LLM Routing via Item Response Theory
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/](https://papernotes.org/ACL2025/interpretability/irt_router_multi_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01048](https://arxiv.org/abs/2506.01048)  
 **代码**: [https://github.com/Mercidaiha/IRT-Router](https://github.com/Mercidaiha/IRT-Router)  

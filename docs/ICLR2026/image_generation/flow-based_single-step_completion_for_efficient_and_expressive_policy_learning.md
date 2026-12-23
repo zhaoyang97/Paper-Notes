@@ -14,8 +14,12 @@ tags:
   - "D4RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSCP: Flow-Based Single-Step Completion for Efficient and Expressive Policy Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/](https://papernotes.org/ICLR2026/image_generation/flow-based_single-step_completion_for_efficient_and_expressive_policy_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.21427](https://arxiv.org/abs/2506.21427)  
 **代码**: [GitHub](https://github.com/PrajwalKoirala/SSCP-Single-Step-Completion-Policy)  

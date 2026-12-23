@@ -13,8 +13,12 @@ tags:
   - "动作条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Markovian Drifts: Action-Biased Geometric Walks with Memory for Personalized Summarization
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/](https://papernotes.org/ICLR2026/recommender/beyond_markovian_drifts_action-biased_geometric_walks_with_memory_for_personaliz/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HvOKarTubb](https://openreview.net/forum?id=HvOKarTubb)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "Sim2Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/](https://papernotes.org/ICLR2026/robotics/hwc-loco_a_hierarchical_whole-body_control_approach_to_robust_humanoid_locomotio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3UE3Aatcjy](https://openreview.net/forum?id=3UE3Aatcjy)  
 **代码**: 待确认  

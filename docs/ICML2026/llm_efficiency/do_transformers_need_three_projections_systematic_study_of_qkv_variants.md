@@ -13,8 +13,12 @@ tags:
   - "weight tying"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Transformers Need Three Projections？三选一/二的 QKV 共享系统研究
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/](https://papernotes.org/ICML2026/llm_efficiency/do_transformers_need_three_projections_systematic_study_of_qkv_variants/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04032](https://arxiv.org/abs/2606.04032)  
 **代码**: https://github.com/anushamadan02/Do-Transformers-Need-3-Projections  

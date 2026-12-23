@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/](https://papernotes.org/AAAI2026/video_generation/mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22310](https://arxiv.org/abs/2512.22310)  
 **代码**: 无  

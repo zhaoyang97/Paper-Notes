@@ -13,8 +13,12 @@ tags:
   - "潜空间扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchingReality: 从手绘场景草图到照片级真实图像
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/](https://papernotes.org/ICLR2026/image_generation/sketchingreality_from_freehand_scene_sketches_to_photorealistic_images/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g5QqkCLbog](https://openreview.net/forum?id=g5QqkCLbog)  
 **代码**: 项目主页提供（论文未给出仓库地址）  

@@ -13,8 +13,12 @@ tags:
   - "安全生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mass Concept Erasure in Diffusion Models with Concept Hierarchy
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/](https://papernotes.org/AAAI2026/image_generation/mass_concept_erasure_in_diffusion_models_with_concept_hierarchy/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.03305](https://arxiv.org/abs/2601.03305)  
 **作者**: Jiahang Tu, Ye Li, Yiming Wu, Hanbin Zhao, Chao Zhang, Hui Qian (浙江大学)  

@@ -13,8 +13,12 @@ tags:
   - "伪监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interaction-Centric Knowledge Infusion and Transfer for Open-Vocabulary Scene Graph Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/](https://papernotes.org/NeurIPS2025/graph_learning/interaction-centric_knowledge_infusion_and_transfer_for_open-vocabulary_scene_gr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05935](https://arxiv.org/abs/2511.05935)  
 **代码**: [GitHub](https://github.com/HKUST-LongGroup/ACC)  

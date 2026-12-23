@@ -13,8 +13,12 @@ tags:
   - "贝叶斯优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/](https://papernotes.org/ICLR2026/time_series/adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00629](https://arxiv.org/abs/2603.00629)  
 **代码**: [https://github.com/thulab/TATO](https://github.com/thulab/TATO)  

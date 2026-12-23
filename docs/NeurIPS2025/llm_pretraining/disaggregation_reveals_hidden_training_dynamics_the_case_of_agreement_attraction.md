@@ -13,8 +13,12 @@ tags:
   - "心理语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disaggregation Reveals Hidden Training Dynamics: The Case of Agreement Attraction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/](https://papernotes.org/NeurIPS2025/llm_pretraining/disaggregation_reveals_hidden_training_dynamics_the_case_of_agreement_attraction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.24934](https://arxiv.org/abs/2510.24934)  
 **代码**: [GitHub](https://github.com/jmichaelov/sv-disaggregation-cognitive-interpretability)  

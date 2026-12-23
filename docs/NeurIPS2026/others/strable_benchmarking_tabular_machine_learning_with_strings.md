@@ -12,8 +12,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STRABLE: Benchmarking Tabular Machine Learning with Strings
 
+**网页版**: [https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/](https://papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12292](https://arxiv.org/abs/2605.12292)  
 **OpenReview**: [https://openreview.net/forum?id=RIVxz1UYR5](https://openreview.net/forum?id=RIVxz1UYR5)  

@@ -13,8 +13,12 @@ tags:
   - "异步并行框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEX: A Decoupled Memory-based Explorer for Asynchronous Aerial Object Goal Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/](https://papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_APEX_A_Decoupled_Memory-based_Explorer_for_Asynchronous_Aerial_Object_Goal_CVPR_2026_paper.html)  
 **代码**: 有（论文称源码已开源于 GitHub，未给出具体地址）  

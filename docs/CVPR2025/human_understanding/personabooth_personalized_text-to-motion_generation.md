@@ -13,8 +13,12 @@ tags:
   - "上下文感知融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaBooth: Personalized Text-to-Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/](https://papernotes.org/CVPR2025/human_understanding/personabooth_personalized_text-to-motion_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07390](https://arxiv.org/abs/2503.07390)  
 **代码**: 无  

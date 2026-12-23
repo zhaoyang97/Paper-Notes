@@ -12,8 +12,12 @@ tags:
   - "知识边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two Pathways to Truthfulness: On the Intrinsic Encoding of LLM Hallucinations
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/](https://papernotes.org/ACL2026/hallucination/two_pathways_to_truthfulness_on_the_intrinsic_encoding_of_llm_hallucinations/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.07422](https://arxiv.org/abs/2601.07422)  
 **代码**: [https://github.com/RowanWenLuo/llm-truthfulness-pathways](https://github.com/RowanWenLuo/llm-truthfulness-pathways)  

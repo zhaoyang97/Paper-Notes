@@ -13,8 +13,12 @@ tags:
   - "Confidence Weighting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Topic Modeling with Large Language Models in the Loop
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/](https://papernotes.org/ACL2025/llm_nlp/neural_topic_modeling_with_large_language_models_in_the_loop/)  
 **会议**: ACL2025  
 **arXiv**: [2411.08534](https://arxiv.org/abs/2411.08534)  
 **代码**: [GitHub](https://github.com/Xiaohao-Yang/LLM-ITL)  

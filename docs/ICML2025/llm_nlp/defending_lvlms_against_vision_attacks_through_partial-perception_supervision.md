@@ -14,8 +14,12 @@ tags:
   - "越狱防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defending LVLMs Against Vision Attacks through Partial-Perception Supervision
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/](https://papernotes.org/ICML2025/llm_nlp/defending_lvlms_against_vision_attacks_through_partial-perception_supervision/)  
 **会议**: ICML2025  
 **arXiv**: [2412.12722](https://arxiv.org/abs/2412.12722)  
 **代码**: [GitHub](https://github.com/tools-only/DPS)  

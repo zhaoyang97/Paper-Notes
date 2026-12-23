@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Local Entropy Where It Matters: Prefix-Aware Localized LLM Unlearning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/](https://papernotes.org/ACL2026/llm_safety/maximizing_local_entropy_where_it_matters_prefix-aware_localized_llm_unlearning/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03190](https://arxiv.org/abs/2601.03190)  
 **代码**: [GitHub](https://github.com/nxZhai/PALU)  

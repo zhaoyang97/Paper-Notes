@@ -13,8 +13,12 @@ tags:
   - "PKU-SafeRLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeDPO: A Simple Approach to Direct Preference Optimization with Enhanced Safety
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/](https://papernotes.org/ICLR2026/llm_alignment/safedpo_preference_optimization_safety/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2505.20065](https://arxiv.org/abs/2505.20065)  
 **代码**: 无  

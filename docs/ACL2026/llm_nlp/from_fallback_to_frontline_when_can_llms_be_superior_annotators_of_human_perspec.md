@@ -13,8 +13,12 @@ tags:
   - "反直觉发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fallback to Frontline: When Can LLMs be Superior Annotators of Human Perspectives?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/](https://papernotes.org/ACL2026/llm_nlp/from_fallback_to_frontline_when_can_llms_be_superior_annotators_of_human_perspec/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17968](https://arxiv.org/abs/2604.17968)  
 **代码**: https://github.com/shasanamin/llm-perspective-taking  

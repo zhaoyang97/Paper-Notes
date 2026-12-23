@@ -13,8 +13,12 @@ tags:
   - "跨帧一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAPo: Motion-Aware Partitioning of Deformable 3D Gaussian Splatting for High-Fidelity Dynamic Scene Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/](https://papernotes.org/CVPR2026/3d_reconstruction/mapo_motion-aware_partitioning_of_deformable_3d_gaussian_splatting_for_high-fide/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiao_MAPo_Motion-Aware_Partitioning_of_Deformable_3D_Gaussian_Splatting_for_High-Fidelity_CVPR_2026_paper.html)  
 **代码**: 无  

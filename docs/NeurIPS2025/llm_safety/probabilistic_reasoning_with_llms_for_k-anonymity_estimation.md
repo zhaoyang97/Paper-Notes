@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Reasoning with LLMs for K-Anonymity Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/](https://papernotes.org/NeurIPS2025/llm_safety/probabilistic_reasoning_with_llms_for_k-anonymity_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09674](https://arxiv.org/abs/2503.09674)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "匈牙利匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Autoencoders Trained on the Same Data Learn Different Features
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/](https://papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EjInprGpk9](https://openreview.net/forum?id=EjInprGpk9)  
 **代码**: 有（论文 Code Availability 提供 Hungarian 对齐与分析脚本，及全部 SAE checkpoint）  

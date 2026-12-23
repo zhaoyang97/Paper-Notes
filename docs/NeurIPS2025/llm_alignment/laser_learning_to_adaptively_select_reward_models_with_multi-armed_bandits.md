@@ -13,8 +13,12 @@ tags:
   - "多RM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LASeR: Learning to Adaptively Select Reward Models with Multi-Armed Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/](https://papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.01735](https://arxiv.org/abs/2410.01735)  
 **代码**: [https://github.com/duykhuongnguyen/LASeR-MAB](https://github.com/duykhuongnguyen/LASeR-MAB)  

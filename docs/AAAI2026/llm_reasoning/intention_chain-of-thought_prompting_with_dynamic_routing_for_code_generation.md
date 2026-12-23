@@ -13,8 +13,12 @@ tags:
   - "难度感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intention Chain-of-Thought Prompting with Dynamic Routing for Code Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/](https://papernotes.org/AAAI2026/llm_reasoning/intention_chain-of-thought_prompting_with_dynamic_routing_for_code_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.14048](https://arxiv.org/abs/2512.14048)  
 **代码**: [https://github.com/Guai001/RoutingGen](https://github.com/Guai001/RoutingGen)  

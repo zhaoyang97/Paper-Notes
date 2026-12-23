@@ -12,8 +12,12 @@ tags:
   - "无噪声优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaussian Process Upper Confidence Bound Achieves Nearly-Optimal Regret in Noise-Free Gaussian Process Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/](https://papernotes.org/NeurIPS2025/others/gaussian_process_upper_confidence_bound_achieves_nearly-optimal_regret_in_noise-/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.19006](https://arxiv.org/abs/2502.19006)  
 **代码**: 无  

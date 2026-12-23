@@ -13,8 +13,12 @@ tags:
   - "robotics transfer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2E: Scaling Vision-Action Pretraining on Desktop Data for Transfer to Embodied AI
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/](https://papernotes.org/ICLR2026/robotics/d2e_scaling_vision-action_pretraining_on_desktop_data_for_transfer_to_embodied_a/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.05684](https://arxiv.org/abs/2510.05684)  
 **代码**: [项目页](https://worv-ai.github.io/d2e/)  

@@ -13,8 +13,12 @@ tags:
   - "LLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-to-Code Generation for Modular Building Layouts in Building Information Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/](https://papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23713](https://arxiv.org/abs/2509.23713)  
 **代码**: [GitHub](https://github.com/CI3LAB/Text2MBL)  

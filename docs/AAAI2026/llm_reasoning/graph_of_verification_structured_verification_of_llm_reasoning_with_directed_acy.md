@@ -13,8 +13,12 @@ tags:
   - "免训练方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph of Verification: Structured Verification of LLM Reasoning with Directed Acyclic Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/](https://papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.12509](https://arxiv.org/abs/2506.12509)  
 **代码**: [Frevor/Graph-of-Verification](https://github.com/Frevor/Graph-of-Verification)  

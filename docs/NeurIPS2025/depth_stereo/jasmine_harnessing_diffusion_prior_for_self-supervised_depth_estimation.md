@@ -13,8 +13,12 @@ tags:
   - "Scale-Shift GRU"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jasmine: Harnessing Diffusion Prior for Self-Supervised Depth Estimation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/](https://papernotes.org/NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.15905](https://arxiv.org/abs/2503.15905)  
 **代码**: 有（Project Page）  

@@ -13,8 +13,12 @@ tags:
   - "自监督辅助任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Invert4TVG: A Temporal Video Grounding Framework with Inversion Tasks Preserving Action Understanding Ability
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/](https://papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QQCrZXWG9s](https://openreview.net/forum?id=QQCrZXWG9s)  
 **代码**: 随补充材料附带（待确认开源）  

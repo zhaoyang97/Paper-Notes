@@ -13,8 +13,12 @@ tags:
   - "扩散模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identity-Preserving Image-to-Video Generation via Reward-Guided Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/](https://papernotes.org/CVPR2026/image_generation/identity-preserving_image-to-video_generation_via_reward-guided_optimization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.14255](https://arxiv.org/abs/2510.14255)  
 **代码**: [https://ipro-alimama.github.io/](https://ipro-alimama.github.io/) (项目页)  

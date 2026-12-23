@@ -13,8 +13,12 @@ tags:
   - "可微属性搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Advancing Textual Prompt Learning with Anchored Attributes
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/](https://papernotes.org/ICCV2025/multimodal_vlm/advancing_textual_prompt_learning_with_anchored_attributes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09442](https://arxiv.org/abs/2412.09442)  
 **代码**: [https://github.com/zhengli97/ATPrompt](https://github.com/zhengli97/ATPrompt)  

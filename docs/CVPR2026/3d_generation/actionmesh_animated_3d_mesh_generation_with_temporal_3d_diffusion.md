@@ -13,8 +13,12 @@ tags:
   - "前馈式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ActionMesh: Animated 3D Mesh Generation with Temporal 3D Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/](https://papernotes.org/CVPR2026/3d_generation/actionmesh_animated_3d_mesh_generation_with_temporal_3d_diffusion/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.16148](https://arxiv.org/abs/2601.16148)  
 **代码**: [项目页](https://remysabathier.github.io/actionmesh/)  

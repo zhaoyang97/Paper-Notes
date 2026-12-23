@@ -12,8 +12,12 @@ tags:
   - "推理时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Transformer Energy-Based Models for High Quality Image Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/](https://papernotes.org/ICLR2027/image_generation/scaling_transformer_energy-based_models_for_high_quality_image_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31889](https://arxiv.org/abs/2610.31889)  
 **OpenReview**: [https://openreview.net/forum?id=ujTYHWhC7t](https://openreview.net/forum?id=ujTYHWhC7t)  

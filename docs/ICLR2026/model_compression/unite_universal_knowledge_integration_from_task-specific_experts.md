@@ -13,8 +13,12 @@ tags:
   - "learngene"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNITE: Universal Knowledge Integration from Task-Specific Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/](https://papernotes.org/ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WnW0zndglL](https://openreview.net/forum?id=WnW0zndglL)  
 **代码**: 无  

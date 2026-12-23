@@ -13,8 +13,12 @@ tags:
   - "不确定性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEC: Linear Expectation Constraints for Selection-Conditioned Risk Control in Selective Prediction and Routing Systems
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/](https://papernotes.org/ICML2026/self_supervised/lec_linear_expectation_constraints_for_selection-conditioned_risk_control_in_sel/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.01556](https://arxiv.org/abs/2512.01556)  
 **代码**: 论文 Figure 1 caption 标注 "Code is available here"（开源链接未在正文给出）  

@@ -13,8 +13,12 @@ tags:
   - "Ego-Exo对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exo2Ego: Exocentric Knowledge Guided MLLM for Egocentric Video Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/](https://papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.09143](https://arxiv.org/abs/2503.09143)  
 **代码**: [https://reurl.cc/Ebpyrm](https://reurl.cc/Ebpyrm)  

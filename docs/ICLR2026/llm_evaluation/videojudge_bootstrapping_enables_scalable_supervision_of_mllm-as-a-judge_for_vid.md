@@ -13,8 +13,12 @@ tags:
   - "实例级评分准则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoJudge: Bootstrapping Enables Scalable Supervision of MLLM-as-a-Judge for Video Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/](https://papernotes.org/ICLR2026/llm_evaluation/videojudge_bootstrapping_enables_scalable_supervision_of_mllm-as-a-judge_for_vid/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=31CznLfRIS](https://openreview.net/forum?id=31CznLfRIS)  
 **代码**: 有（论文提供 Code / Models & Data 链接，具体 URL ⚠️ 以原文为准）  

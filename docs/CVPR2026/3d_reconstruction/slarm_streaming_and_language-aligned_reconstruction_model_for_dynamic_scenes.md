@@ -13,8 +13,12 @@ tags:
   - "流式推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLARM: Streaming and Language-Aligned Reconstruction Model for Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/slarm_streaming_and_language-aligned_reconstruction_model_for_dynamic_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_SLARM_Streaming_and_Language-Aligned_Reconstruction_Model_for_Dynamic_Scenes_CVPR_2026_paper.html)  
 **代码**: 无  

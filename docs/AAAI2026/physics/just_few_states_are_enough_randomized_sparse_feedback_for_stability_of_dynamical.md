@@ -13,8 +13,12 @@ tags:
   - "large-scale systems"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/](https://papernotes.org/AAAI2026/physics/just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.13870](https://arxiv.org/abs/2511.13870)  
 **代码**: 无  

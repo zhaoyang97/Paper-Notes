@@ -13,8 +13,12 @@ tags:
   - "叙事拆分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreaking on Text-to-Video Models via Scene Splitting Strategy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/](https://papernotes.org/ICLR2026/llm_safety/jailbreaking_on_text-to-video_models_via_scene_splitting_strategy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iFGFW3sF2M](https://openreview.net/forum?id=iFGFW3sF2M)  
 **代码**: 未开源  

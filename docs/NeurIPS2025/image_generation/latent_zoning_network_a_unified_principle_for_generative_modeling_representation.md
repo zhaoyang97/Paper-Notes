@@ -13,8 +13,12 @@ tags:
   - "生成-分类联合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Zoning Network: A Unified Principle for Generative Modeling, Representation Learning, and Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/](https://papernotes.org/NeurIPS2025/image_generation/latent_zoning_network_a_unified_principle_for_generative_modeling_representation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15591](https://arxiv.org/abs/2509.15591)  
 **代码**: [GitHub](https://github.com/microsoft/latent-zoning-networks)  

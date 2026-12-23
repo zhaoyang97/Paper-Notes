@@ -13,8 +13,12 @@ tags:
   - "无训练引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoiseTilt: Noise-Tilted Reverse Kernels for Diffusion Reward Alignment
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/](https://papernotes.org/ECCV2026/image_generation/noisetilt_noise-tilted_reverse_kernels_for_diffusion_reward_alignment/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.18066](https://arxiv.org/abs/2606.18066)  
 **代码**: 无（原文未给出 NTRK 的官方代码仓库，仅引用了 FLUX / Wan2.1 等 base 模型链接）  

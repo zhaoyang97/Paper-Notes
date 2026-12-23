@@ -13,8 +13,12 @@ tags:
   - "非凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Nonconvex Optimization under Heavy-Tailed Noise: Normalization and Optimal Convergence
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/](https://papernotes.org/ICLR2026/optimization/decentralized_nonconvex_optimization_under_heavy-tailed_noise_normalization_and_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B0qUqxBOT6](https://openreview.net/forum?id=B0qUqxBOT6)  
 **代码**: 待确认  

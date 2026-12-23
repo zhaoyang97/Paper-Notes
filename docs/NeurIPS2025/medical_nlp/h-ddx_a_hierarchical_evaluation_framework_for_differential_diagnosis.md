@@ -13,8 +13,12 @@ tags:
   - "近似正确"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-DDx: A Hierarchical Evaluation Framework for Differential Diagnosis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/](https://papernotes.org/NeurIPS2025/medical_nlp/h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03700](https://arxiv.org/abs/2510.03700)  
 **代码**: 待确认  

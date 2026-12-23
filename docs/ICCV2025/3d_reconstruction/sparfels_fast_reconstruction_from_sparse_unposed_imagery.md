@@ -13,8 +13,12 @@ tags:
   - "色彩方差正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparfels: Fast Reconstruction from Sparse Unposed Imagery
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/](https://papernotes.org/ICCV2025/3d_reconstruction/sparfels_fast_reconstruction_from_sparse_unposed_imagery/)  
 **会议**: ICCV 2025  
 **arXiv**: [2505.02178](https://arxiv.org/abs/2505.02178)  
 **代码**: [有](https://shubhendu-jena.github.io/Sparfels-web/)  

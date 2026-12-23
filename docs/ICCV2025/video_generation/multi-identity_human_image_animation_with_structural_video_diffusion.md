@@ -13,8 +13,12 @@ tags:
   - "人物交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-identity Human Image Animation with Structural Video Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/](https://papernotes.org/ICCV2025/video_generation/multi-identity_human_image_animation_with_structural_video_diffusion/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.04126](https://arxiv.org/abs/2504.04126)  
 **代码**: [GitHub](https://github.com/AvatarAnything/StructuralVideoDiffusion)  

@@ -13,8 +13,12 @@ tags:
   - "discrete prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Establishing Linear Surrogate Regret Bounds for Convex Smooth Losses via Convolutional Fenchel–Young Losses
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/](https://papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.09432](https://arxiv.org/abs/2505.09432)  
 **代码**: 无  

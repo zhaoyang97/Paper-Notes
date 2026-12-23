@@ -13,8 +13,12 @@ tags:
   - "结构特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open Your Eyes: Vision Enhances Message Passing Neural Networks in Link Prediction
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/](https://papernotes.org/ICML2025/graph_learning/open_your_eyes_vision_enhances_message_passing_neural_networks_in_link_predictio/)  
 **会议**: ICML2025  
 **arXiv**: [2505.08266](https://arxiv.org/abs/2505.08266)  
 **代码**: [WEIYanbin1999/EGVN](https://github.com/WEIYanbin1999/EGVN)  

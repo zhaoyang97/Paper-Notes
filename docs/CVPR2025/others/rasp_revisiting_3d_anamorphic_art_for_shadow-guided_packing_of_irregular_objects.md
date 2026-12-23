@@ -13,8 +13,12 @@ tags:
   - "SDF碰撞检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RASP: Revisiting 3D Anamorphic Art for Shadow-Guided Packing of Irregular Objects
 
+**网页版**: [https://papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/](https://papernotes.org/CVPR2025/others/rasp_revisiting_3d_anamorphic_art_for_shadow-guided_packing_of_irregular_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02465](https://arxiv.org/abs/2504.02465)  
 **代码**: 无（有 Project Page）  

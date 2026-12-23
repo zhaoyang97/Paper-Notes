@@ -13,8 +13,12 @@ tags:
   - "ComCO数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP Under the Microscope: A Fine-Grained Analysis of Multi-Object Representation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/](https://papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19842](https://arxiv.org/abs/2502.19842)  
 **代码**: [https://clip-oscope.github.io/](https://clip-oscope.github.io/)  

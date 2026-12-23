@@ -13,8 +13,12 @@ tags:
   - "状态化防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Detecting Black-box Adversarial Attacks in the Making through Query Update Analysis
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/](https://papernotes.org/CVPR2025/llm_safety/mind_the_gap_detecting_black-box_adversarial_attacks_in_the_making_through_query/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02986](https://arxiv.org/abs/2503.02986)  
 **代码**: [https://github.com/jpark04-qub/GWAD](https://github.com/jpark04-qub/GWAD)  

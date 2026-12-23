@@ -13,8 +13,12 @@ tags:
   - "结构化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chain-of-Thought as a Lens: Evaluating Structured Reasoning Alignment between Human Preferences and Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/](https://papernotes.org/ACL2026/llm_reasoning/chain-of-thought_as_a_lens_evaluating_structured_reasoning_alignment_between_hum/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.06168](https://arxiv.org/abs/2511.06168)  
 **代码**: [https://github.com/boxuanwang28/CoT-Lens](https://github.com/boxuanwang28/CoT-Lens)  

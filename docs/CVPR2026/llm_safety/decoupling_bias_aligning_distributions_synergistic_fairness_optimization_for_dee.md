@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Bias, Aligning Distributions: Synergistic Fairness Optimization for Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/](https://papernotes.org/CVPR2026/llm_safety/decoupling_bias_aligning_distributions_synergistic_fairness_optimization_for_dee/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_Decoupling_Bias_Aligning_Distributions_Synergistic_Fairness_Optimization_for_Deepfake_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/ywh1093/Fairness-Optimization  

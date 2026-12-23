@@ -13,8 +13,12 @@ tags:
   - "鲁棒学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neighbor-aware Instance Refining with Noisy Labels for Cross-Modal Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/](https://papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24064](https://arxiv.org/abs/2512.24064)  
 **代码**: [GitHub](https://github.com/perquisite/NIRNL)  

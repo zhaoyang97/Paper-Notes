@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Unveiled: Can Exposure to More In-context Examples Mitigate Uncertainty for Large Language Models?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/](https://papernotes.org/ACL2025/llm_nlp/uncertainty_unveiled_can_exposure_to_more_in-context_examples_mitigate_uncertain/)  
 **会议**: ACL2025  
 **arXiv**: [2505.21003](https://arxiv.org/abs/2505.21003)  
 **代码**: 未公开  

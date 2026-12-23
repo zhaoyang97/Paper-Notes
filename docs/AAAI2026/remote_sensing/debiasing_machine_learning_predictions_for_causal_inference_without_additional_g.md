@@ -13,8 +13,12 @@ tags:
   - "衰减偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiasing Machine Learning Predictions for Causal Inference Without Additional Ground Truth Data
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/](https://papernotes.org/AAAI2026/remote_sensing/debiasing_machine_learning_predictions_for_causal_inference_without_additional_g/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01341](https://arxiv.org/abs/2508.01341)  
 **代码**: [unshrink package](https://arxiv.org/abs/2508.01341)  

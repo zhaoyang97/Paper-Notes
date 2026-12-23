@@ -13,8 +13,12 @@ tags:
   - "LLM 适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Robust Multilingual Adaptation of LLMs for Low-Resource Languages
 
+**网页版**: [https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/](https://papernotes.org/ICML2026/multilingual_mt/toward_robust_multilingual_adaptation_of_llms_for_low-resource_languages/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.14466](https://arxiv.org/abs/2510.14466)  
 **代码**: 论文承诺将开源，目前仓库待发布  

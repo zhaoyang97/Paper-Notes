@@ -13,8 +13,12 @@ tags:
   - "一阶近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Extrapolation Expedites Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/](https://papernotes.org/ACL2025/llm_alignment/expo_model_extrapolation/)  
 **会议**: ACL 2025  
 **arXiv**: [2404.16792](https://arxiv.org/abs/2404.16792)  
 **代码**: [https://github.com/chujiezheng/LLM-Extrapolation](https://github.com/chujiezheng/LLM-Extrapolation)  

@@ -13,8 +13,12 @@ tags:
   - "神经元调控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Debiasing of Vision-Language Models for Social Fairness
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/](https://papernotes.org/CVPR2026/multimodal_vlm/interpretable_debiasing_of_vision-language_models_for_social_fairness/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.24014](https://arxiv.org/abs/2602.24014)  
 **代码**: 待确认  

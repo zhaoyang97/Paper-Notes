@@ -12,8 +12,12 @@ tags:
   - "自适应计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning with Neural Cellular Automata
 
+**网页版**: [https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/](https://papernotes.org/ICLR2027/others/reasoning_with_neural_cellular_automata/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36126](https://arxiv.org/abs/2609.36126)  
 **OpenReview**: [https://openreview.net/forum?id=WW3DRigdv3](https://openreview.net/forum?id=WW3DRigdv3)  

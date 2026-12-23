@@ -12,8 +12,12 @@ tags:
   - "内存约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFDT: Dynamic Fast Decision Tree for IoT Data Stream Mining on Edge Devices
 
+**网页版**: [https://papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/](https://papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.14011](https://arxiv.org/abs/2502.14011)  
 **代码**: [github.com/vturrisi/pystream](https://github.com/vturrisi/pystream)（基于 pystream 框架）  

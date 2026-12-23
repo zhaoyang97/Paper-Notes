@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLMgineer: Vision-Language Models as Robotic Toolsmiths
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/](https://papernotes.org/ICLR2026/robotics/vlmgineer_vision-language_models_as_robotic_toolsmiths/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nESyz4PvJL](https://openreview.net/forum?id=nESyz4PvJL)  
 **论文**: [Project Website](https://vlmgineer.github.io/)  

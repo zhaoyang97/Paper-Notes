@@ -13,8 +13,12 @@ tags:
   - "adversarial ML"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective, Stealthy, and Persistent Backdoor Attacks Targeting Graph Foundation Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/](https://papernotes.org/AAAI2026/llm_safety/towards_effective_stealthy_and_persistent_backdoor_attacks_targeting_graph_found/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.17982](https://arxiv.org/abs/2511.17982)  
 **代码**: [RingBDStack/GFM-BA](https://github.com/RingBDStack/GFM-BA)  

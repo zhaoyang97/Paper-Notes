@@ -13,8 +13,12 @@ tags:
   - "镶嵌表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # URICA: A Uniformity Region Affine Identifier Capture Algorithm for Arbitrary Region Retrieval in Pathology Images
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/](https://papernotes.org/CVPR2026/medical_imaging/urica_a_uniformity_region_affine_identifier_capture_algorithm_for_arbitrary_regi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_URICA_A_Uniformity_Region_Affine_Identifier_Capture_Algorithm_for_Arbitrary_CVPR_2026_paper.html)  
 **代码**: https://github.com/HKUSTMDI/URICA-CVPR26  

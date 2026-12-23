@@ -12,8 +12,12 @@ tags:
   - "High-Dimensional Measure Space"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discount Model Search for Quality Diversity Optimization in High-Dimensional Measure Spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/](https://papernotes.org/ICLR2026/others/discount_model_search_for_quality_diversity_optimization_in_high-dimensional_mea/)  
 **会议**: ICLR2026 Oral  
 **arXiv**: [2601.01082](https://arxiv.org/abs/2601.01082)  
 **代码**: [discount-models.github.io](https://discount-models.github.io)  

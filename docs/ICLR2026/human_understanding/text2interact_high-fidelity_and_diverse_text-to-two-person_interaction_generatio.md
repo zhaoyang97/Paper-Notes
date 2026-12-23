@@ -13,8 +13,12 @@ tags:
   - "合成数据扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2Interact: High-Fidelity and Diverse Text-to-Two-Person Interaction Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/](https://papernotes.org/ICLR2026/human_understanding/text2interact_high-fidelity_and_diverse_text-to-two-person_interaction_generatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cthzUgBUn7](https://openreview.net/forum?id=cthzUgBUn7)  
 **代码**: https://github.com/Qingxuan-Wu/Text2Interact  

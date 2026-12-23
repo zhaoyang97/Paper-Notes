@@ -12,8 +12,12 @@ tags:
   - "Mask2Former"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Open-Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/](https://papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13642](https://arxiv.org/abs/2407.13642)  
 **代码**: 无  

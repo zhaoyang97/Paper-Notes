@@ -13,8 +13,12 @@ tags:
   - "即插即用分类头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning the Interaction Prior for Protein-Protein Interaction Prediction: A Model-Agnostic Approach
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/](https://papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09964](https://arxiv.org/abs/2605.09964)  
 **代码**: 未提及  

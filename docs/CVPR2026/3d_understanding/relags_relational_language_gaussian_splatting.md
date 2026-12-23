@@ -14,8 +14,12 @@ tags:
   - "无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaGS: Relational Language Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_understanding/relags_relational_language_gaussian_splatting/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.17605](https://arxiv.org/abs/2603.17605)  
 **代码**: [项目主页](https://dfki-av.github.io/ReLaGS/)  

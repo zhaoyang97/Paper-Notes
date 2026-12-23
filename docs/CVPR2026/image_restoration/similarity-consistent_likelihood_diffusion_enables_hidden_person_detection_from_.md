@@ -13,8 +13,12 @@ tags:
   - "角落相机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-Consistent Likelihood Diffusion enables Hidden Person Detection from Wall Reflections
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/](https://papernotes.org/CVPR2026/image_restoration/similarity-consistent_likelihood_diffusion_enables_hidden_person_detection_from_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_Similarity-Consistent_Likelihood_Diffusion_enables_Hidden_Person_Detection_from_Wall_Reflections_CVPR_2026_paper.html)  
 **代码**: 无  

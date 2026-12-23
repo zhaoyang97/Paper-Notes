@@ -13,8 +13,12 @@ tags:
   - "端侧推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDraft: A Cross-Vocabulary Online Adaptive Drafter for On-Device Speculative Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/](https://papernotes.org/NeurIPS2025/llm_efficiency/omnidraft_a_cross-vocabulary_online_adaptive_drafter_for_on-device_speculative_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02659](https://arxiv.org/abs/2507.02659)  
 **代码**: 暂无  

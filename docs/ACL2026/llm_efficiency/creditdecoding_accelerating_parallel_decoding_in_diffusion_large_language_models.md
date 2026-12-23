@@ -13,8 +13,12 @@ tags:
   - "置信度增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/creditdecoding_accelerating_parallel_decoding_in_diffusion_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CreditDecoding: Accelerating Parallel Decoding in Diffusion Large Language Models with Trace Credit
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/creditdecoding_accelerating_parallel_decoding_in_diffusion_large_language_models/](https://papernotes.org/ACL2026/llm_efficiency/creditdecoding_accelerating_parallel_decoding_in_diffusion_large_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.06133](https://arxiv.org/abs/2510.06133)  
 **代码**: 无  

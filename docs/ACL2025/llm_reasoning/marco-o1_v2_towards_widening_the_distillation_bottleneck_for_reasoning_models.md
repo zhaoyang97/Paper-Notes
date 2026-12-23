@@ -13,8 +13,12 @@ tags:
   - "Formalistic Thinking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Marco-o1 v2: Towards Widening The Distillation Bottleneck for Reasoning Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/](https://papernotes.org/ACL2025/llm_reasoning/marco-o1_v2_towards_widening_the_distillation_bottleneck_for_reasoning_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01461](https://arxiv.org/abs/2503.01461)  
 **代码**: [AIDC-AI/Marco-o1](https://github.com/AIDC-AI/Marco-o1)  

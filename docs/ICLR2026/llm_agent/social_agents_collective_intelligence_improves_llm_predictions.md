@@ -13,8 +13,12 @@ tags:
   - "集体决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Social Agents: Collective Intelligence Improves LLM Predictions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/](https://papernotes.org/ICLR2026/llm_agent/social_agents_collective_intelligence_improves_llm_predictions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=73J3hsato3](https://openreview.net/forum?id=73J3hsato3)  
 **项目主页**: [https://behavior-in-the-wild.github.io/social-agents](https://behavior-in-the-wild.github.io/social-agents)  

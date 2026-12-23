@@ -13,8 +13,12 @@ tags:
   - "奇偶博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/](https://papernotes.org/ICLR2027/reinforcement_learning/solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24986](https://arxiv.org/abs/2608.24986)  
 **OpenReview**: [https://openreview.net/forum?id=PMq14jTY5H](https://openreview.net/forum?id=PMq14jTY5H)  

@@ -13,8 +13,12 @@ tags:
   - "篇章分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/](https://papernotes.org/ACL2026/aigc_detection/beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.04932](https://arxiv.org/abs/2604.04932)  
 **代码**: [https://race.yang-li.cn](https://race.yang-li.cn)  

@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMooDi: Stylized Motion Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/](https://papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12783](https://arxiv.org/abs/2407.12783)  
 **领域**: 图像生成

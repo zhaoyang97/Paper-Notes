@@ -13,8 +13,12 @@ tags:
   - "无阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H2ST: Hierarchical Two-Sample Tests for Continual Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/](https://papernotes.org/CVPR2025/llm_safety/h2st_hierarchical_two-sample_tests_for_continual_out-of-distribution_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14832](https://arxiv.org/abs/2503.14832)  
 **代码**: [https://github.com/YuhangLiuu/H2ST](https://github.com/YuhangLiuu/H2ST)  

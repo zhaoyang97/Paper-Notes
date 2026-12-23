@@ -13,8 +13,12 @@ tags:
   - "语义属性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Emergence of Linear Analogies in Word Embeddings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/](https://papernotes.org/NeurIPS2025/image_generation/on_the_emergence_of_linear_analogies_in_word_embeddings/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18651](https://arxiv.org/abs/2505.18651)  
 **代码**: [GitHub](https://github.com/DJKorchinski/linear-analogies-word-embedding-reproduction)  

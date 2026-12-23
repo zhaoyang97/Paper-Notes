@@ -13,8 +13,12 @@ tags:
   - "大规模动作数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MimiCAT: Mimic with Correspondence-Aware Cascade-Transformer for Category-Free 3D Pose Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/](https://papernotes.org/CVPR2026/human_understanding/mimicat_mimic_with_correspondence-aware_cascade-transformer_for_category-free_3d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18370](https://arxiv.org/abs/2511.18370)  
 **代码**: [https://mimicat3d.github.io/](https://mimicat3d.github.io/) (项目页)  

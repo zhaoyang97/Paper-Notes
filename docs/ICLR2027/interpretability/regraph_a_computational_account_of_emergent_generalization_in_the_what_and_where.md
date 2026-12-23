@@ -13,8 +13,12 @@ tags:
   - "关系基元分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/](https://papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07962](https://arxiv.org/abs/2610.07962)  
 **OpenReview**: [https://openreview.net/forum?id=wYnpdJ6D4c](https://openreview.net/forum?id=wYnpdJ6D4c)  

@@ -13,8 +13,12 @@ tags:
   - "多平台操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUI Agents: A Survey
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/](https://papernotes.org/ACL2025/llm_agent/gui_agents_a_survey/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2412.13501](https://arxiv.org/abs/2412.13501)  
 **代码**: 无  

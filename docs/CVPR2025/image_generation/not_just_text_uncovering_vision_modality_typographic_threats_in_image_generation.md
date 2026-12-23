@@ -12,8 +12,12 @@ tags:
   - "安全防御评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not Just Text: Uncovering Vision Modality Typographic Threats in Image Generation Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/](https://papernotes.org/CVPR2025/image_generation/not_just_text_uncovering_vision_modality_typographic_threats_in_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05538](https://arxiv.org/abs/2412.05538)  
 **代码**: 无  

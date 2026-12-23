@@ -13,8 +13,12 @@ tags:
   - "稠密过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking with Programming Vision: Towards a Unified View for Thinking with Images
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/](https://papernotes.org/CVPR2026/vlm_reasoning/thinking_with_programming_vision_towards_a_unified_view_for_thinking_with_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Thinking_with_Programming_Vision_Towards_a_Unified_View_for_Thinking_CVPR_2026_paper.html)  
 **代码**: https://github.com/ByteDance-BandAI/CodeVision  

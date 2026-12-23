@@ -12,8 +12,12 @@ tags:
   - "旋转位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RigidFormer: Learning Rigid Dynamics using Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/](https://papernotes.org/NeurIPS2026/physics/rigidformer_learning_rigid_dynamics_using_transformers/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.09196](https://arxiv.org/abs/2605.09196)  
 **OpenReview**: [https://openreview.net/forum?id=QWRZoUcNGH](https://openreview.net/forum?id=QWRZoUcNGH)  

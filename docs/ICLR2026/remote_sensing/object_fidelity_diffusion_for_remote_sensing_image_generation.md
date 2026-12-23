@@ -12,8 +12,12 @@ tags:
   - "DDPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object Fidelity Diffusion for Remote Sensing Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/](https://papernotes.org/ICLR2026/remote_sensing/object_fidelity_diffusion_for_remote_sensing_image_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ngfIm9aPsH](https://openreview.net/forum?id=ngfIm9aPsH)  
 **代码**: https://github.com/VisionXLab/OF-Diff  

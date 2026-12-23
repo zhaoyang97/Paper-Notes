@@ -13,8 +13,12 @@ tags:
   - "合成指令数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured and Abstractive Reasoning on Multi-modal Relational Knowledge Images
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/](https://papernotes.org/ACL2026/vlm_reasoning/structured_and_abstractive_reasoning_on_multi-modal_relational_knowledge_images/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2510.21828](https://arxiv.org/abs/2510.21828)  
 **代码**: https://github.com/zjukg/STAR  

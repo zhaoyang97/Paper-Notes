@@ -13,8 +13,12 @@ tags:
   - "HDR 环境光"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POLAR: A Portrait OLAT Dataset and Generative Framework for Illumination-Aware Face Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/](https://papernotes.org/CVPR2026/image_generation/polar_a_portrait_olat_dataset_and_generative_framework_for_illumination-aware_fa/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_POLAR_A_Portrait_OLAT_Dataset_and_Generative_Framework_for_Illumination-Aware_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://rex0191.github.io/POLAR/）  

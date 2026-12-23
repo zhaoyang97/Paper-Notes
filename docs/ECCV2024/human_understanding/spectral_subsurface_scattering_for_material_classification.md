@@ -13,8 +13,12 @@ tags:
   - "计算摄影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Subsurface Scattering for Material Classification
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/](https://papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)  
 **会议**: ECCV 2024  
 **机构**: Carnegie Mellon University
 **代码**: 无  

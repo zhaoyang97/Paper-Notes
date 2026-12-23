@@ -13,8 +13,12 @@ tags:
   - "自适应规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking Dual Bottlenecks: Evolving Unified Multimodal Models into Self-Adaptive Interleaved Visual Reasoners
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/](https://papernotes.org/ICML2026/vlm_reasoning/breaking_dual_bottlenecks_evolving_unified_multimodal_models_into_self-adaptive_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14709](https://arxiv.org/abs/2605.14709)  
 **代码**: GitHub (有，论文中标注 "released at GitHub" 但未给具体 URL)  

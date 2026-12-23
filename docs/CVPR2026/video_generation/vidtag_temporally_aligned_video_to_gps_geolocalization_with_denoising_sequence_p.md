@@ -13,8 +13,12 @@ tags:
   - "跨模态对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VidTAG: Temporally Aligned Video to GPS Geolocalization with Denoising Sequence Prediction at a Global Scale
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/](https://papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kulkarni_VidTAG_Temporally_Aligned_Video_to_GPS_Geolocalization_with_Denoising_Sequence_CVPR_2026_paper.html)  
 **关键词**: 视频地理定位, 帧到GPS检索, 时序一致性, 轨迹去噪, 跨模态对比学习

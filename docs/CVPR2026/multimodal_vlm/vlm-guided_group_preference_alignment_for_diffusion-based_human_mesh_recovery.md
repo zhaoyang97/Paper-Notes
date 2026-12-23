@@ -14,8 +14,12 @@ tags:
   - "Critique Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLM-Guided Group Preference Alignment for Diffusion-based Human Mesh Recovery
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/](https://papernotes.org/CVPR2026/multimodal_vlm/vlm-guided_group_preference_alignment_for_diffusion-based_human_mesh_recovery/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.19180](https://arxiv.org/abs/2602.19180)  
 **机构**: Nanyang Technological University, HKUST(GZ), SenseTime Research, A*STAR

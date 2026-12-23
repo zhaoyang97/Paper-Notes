@@ -13,8 +13,12 @@ tags:
   - "可数字母表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Prediction of Stochastic Sequences with High Probability Regret Bounds
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/](https://papernotes.org/ICLR2026/reinforcement_learning/online_prediction_of_stochastic_sequences_with_high_probability_regret_bounds/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16236](https://arxiv.org/abs/2602.16236)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Probe-based Steering for Robust LLM Jailbreaking
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/](https://papernotes.org/ICML2026/llm_alignment/adaptive_probe-based_steering_for_robust_llm_jailbreaking/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20286](https://arxiv.org/abs/2605.20286)  
 **代码**: https://github.com/fhdnskfbeuv/adaptiveSteering  

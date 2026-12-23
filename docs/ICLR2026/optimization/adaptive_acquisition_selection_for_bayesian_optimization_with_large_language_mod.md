@@ -13,8 +13,12 @@ tags:
   - "状态序列化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Acquisition Selection for Bayesian Optimization with Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/](https://papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPKmSgXvRe](https://openreview.net/forum?id=EPKmSgXvRe)  
 **代码**: 待确认  

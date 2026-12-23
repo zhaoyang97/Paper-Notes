@@ -13,8 +13,12 @@ tags:
   - "少步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous-Time Distribution Matching for Few-Step Diffusion Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/](https://papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06376](https://arxiv.org/abs/2605.06376)  
 **代码**: [https://github.com/byliutao/cdm](https://github.com/byliutao/cdm)  

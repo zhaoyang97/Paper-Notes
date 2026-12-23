@@ -13,8 +13,12 @@ tags:
   - "多粒度过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Adaptive Memory-Based Optimization for Enhanced Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/](https://papernotes.org/ACL2025/information_retrieval/towards_adaptive_memory-based_optimization_for_enhanced_retrieval-augmented_gene/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.05312](https://arxiv.org/abs/2504.05312)  
 **代码**: 有 ([https://anonymous.4open.science/r/Amber-B203/](https://anonymous.4open.science/r/Amber-B203/))  

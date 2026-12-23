@@ -13,8 +13,12 @@ tags:
   - "对话模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment Drift in CEFR-prompted LLMs for Interactive Spanish Tutoring
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/](https://papernotes.org/ACL2025/llm_nlp/alignment_drift_in_cefr-prompted_llms_for_interactive_spanish_tutoring/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.08351](https://arxiv.org/abs/2505.08351)  
 **代码**: [https://github.com/INTERACT-LLM/alignment-drift-llms](https://github.com/INTERACT-LLM/alignment-drift-llms)  

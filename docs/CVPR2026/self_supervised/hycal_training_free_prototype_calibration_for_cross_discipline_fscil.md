@@ -13,8 +13,12 @@ tags:
   - "域引力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/](https://papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15678](https://arxiv.org/abs/2604.15678)  
 **代码**: 无  

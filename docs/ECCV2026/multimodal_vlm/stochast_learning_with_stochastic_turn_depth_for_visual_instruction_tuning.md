@@ -13,8 +13,12 @@ tags:
   - "训练-评估不匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StochasT: Learning with Stochastic Turn Depth for Visual Instruction Tuning
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/](https://papernotes.org/ECCV2026/multimodal_vlm/stochast_learning_with_stochastic_turn_depth_for_visual_instruction_tuning/)  
 **会议**: ECCV2026  
 **arXiv**: [2607.00465](https://arxiv.org/abs/2607.00465)  
 **代码**: [https://yuanqing-ai.github.io/StochasT](https://yuanqing-ai.github.io/StochasT)  

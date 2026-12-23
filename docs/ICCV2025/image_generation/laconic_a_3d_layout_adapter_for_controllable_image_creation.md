@@ -13,8 +13,12 @@ tags:
   - "场景编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LACONIC: A 3D Layout Adapter for Controllable Image Creation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/](https://papernotes.org/ICCV2025/image_generation/laconic_a_3d_layout_adapter_for_controllable_image_creation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03257](https://arxiv.org/abs/2507.03257)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "结构注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Makes a Desired Graph for Relational Deep Learning?
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/](https://papernotes.org/ICML2026/graph_learning/what_makes_a_desired_graph_for_relational_deep_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.08491](https://arxiv.org/abs/2606.08491)  
 **代码**: https://github.com/cy623/Structural_Optimizer_RDL.git  

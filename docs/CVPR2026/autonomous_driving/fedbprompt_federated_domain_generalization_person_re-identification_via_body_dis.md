@@ -14,8 +14,12 @@ tags:
   - "联邦聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/](https://papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12912](https://arxiv.org/abs/2603.12912)  
 **代码**: [leavlong/FedBPrompt](https://github.com/leavlong/FedBPrompt)  

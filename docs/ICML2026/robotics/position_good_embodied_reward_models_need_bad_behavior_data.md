@@ -13,8 +13,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Good Embodied Reward Models Need Bad Behavior Data
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/](https://papernotes.org/ICML2026/robotics/position_good_embodied_reward_models_need_bad_behavior_data/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2606.01036](https://arxiv.org/abs/2606.01036)  
 **代码**: 无  

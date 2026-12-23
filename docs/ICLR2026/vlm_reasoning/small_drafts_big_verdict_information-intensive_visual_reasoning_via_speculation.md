@@ -13,8 +13,12 @@ tags:
   - "consensus expert selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/](https://papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.20812](https://arxiv.org/abs/2510.20812)  
 **代码**: [https://github.com/Tinaliu0123/speculative-verdict](https://github.com/Tinaliu0123/speculative-verdict)  

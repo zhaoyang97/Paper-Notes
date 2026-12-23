@@ -13,8 +13,12 @@ tags:
   - "分辨率自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/](https://papernotes.org/AAAI2026/physics/pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.15110](https://arxiv.org/abs/2601.15110)  
 **代码**: [github.com/adam-lau709/PB4U-GNet](https://github.com/adam-lau709/PB4U-GNet)  

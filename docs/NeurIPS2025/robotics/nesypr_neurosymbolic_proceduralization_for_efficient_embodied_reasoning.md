@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeSyPr: Neurosymbolic Proceduralization For Efficient Embodied Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/](https://papernotes.org/NeurIPS2025/robotics/nesypr_neurosymbolic_proceduralization_for_efficient_embodied_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.19429](https://arxiv.org/abs/2510.19429)  
 **代码**: 无  

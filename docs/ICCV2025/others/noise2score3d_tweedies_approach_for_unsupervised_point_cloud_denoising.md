@@ -13,8 +13,12 @@ tags:
   - "全变分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise2Score3D: Tweedie's Approach for Unsupervised Point Cloud Denoising
 
+**网页版**: [https://papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/](https://papernotes.org/ICCV2025/others/noise2score3d_tweedies_approach_for_unsupervised_point_cloud_denoising/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09283](https://arxiv.org/abs/2503.09283)  
 **代码**: [GitHub](https://github.com/)  

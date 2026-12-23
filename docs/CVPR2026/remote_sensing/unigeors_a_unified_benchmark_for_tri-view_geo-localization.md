@@ -13,8 +13,12 @@ tags:
   - "真实+合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGeoRS: A Unified Benchmark for Tri-view Geo-Localization
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/](https://papernotes.org/CVPR2026/remote_sensing/unigeors_a_unified_benchmark_for_tri-view_geo-localization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniGeoRS_A_Unified_Benchmark_for_Tri-view_Geo-Localization_CVPR_2026_paper.html)  
 **领域**: 遥感 / 跨视角地理定位  

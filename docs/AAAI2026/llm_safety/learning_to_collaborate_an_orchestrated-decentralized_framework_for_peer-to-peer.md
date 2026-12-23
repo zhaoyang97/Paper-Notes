@@ -7,8 +7,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Collaborate: An Orchestrated-Decentralized Framework for Peer-to-Peer Collaborative Learning
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/](https://papernotes.org/AAAI2026/llm_safety/learning_to_collaborate_an_orchestrated-decentralized_framework_for_peer-to-peer/)
 - **会议**: AAAI 2026
 - **arXiv**: [2601.17133](https://arxiv.org/abs/2601.17133)
 - **代码**: [FujitsuResearch/knexa-fl](https://github.com/FujitsuResearch/knexa-fl)

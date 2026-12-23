@@ -13,8 +13,12 @@ tags:
   - "自动化数据构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Process-Level Trajectory Evaluation for Environment Configuration in Software Engineering Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/](https://papernotes.org/ICLR2026/code_intelligence/process-level_trajectory_evaluation_for_environment_configuration_in_software_en/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q8qgloDKUO](https://openreview.net/forum?id=Q8qgloDKUO)  
 **代码**: https://github.com/TencentYoutuResearch/EnConda-Bench  

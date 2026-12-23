@@ -13,8 +13,12 @@ tags:
   - "几何归纳偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Outperforming 1000 Euclidean Layers With Hyperbolic Contrastive RL
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/](https://papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20009](https://arxiv.org/abs/2610.20009)  
 **OpenReview**: [https://openreview.net/forum?id=ldn229Iy07](https://openreview.net/forum?id=ldn229Iy07)  

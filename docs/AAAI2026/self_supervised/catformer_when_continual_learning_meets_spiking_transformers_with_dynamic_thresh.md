@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/](https://papernotes.org/AAAI2026/self_supervised/catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/)  
 **会议**: AAAI 2026 (Neuro for AI & AI for Neuro Workshop, PMLR)  
 **arXiv**: [2603.15184](https://arxiv.org/abs/2603.15184)  
 **代码**: 无  

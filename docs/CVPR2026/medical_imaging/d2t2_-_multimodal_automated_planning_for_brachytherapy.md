@@ -13,8 +13,12 @@ tags:
   - "可微Gamma损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D2T2 - Multimodal Automated Planning for Brachytherapy
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/](https://papernotes.org/CVPR2026/medical_imaging/d2t2_-_multimodal_automated_planning_for_brachytherapy/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Moore_D2T2_-_Multimodal_Automated_Planning_for_Brachytherapy_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开，数据集为院内私有）  

@@ -14,8 +14,12 @@ tags:
   - "特征 warp"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AsyncBEV: Cross-modal Flow Alignment in Asynchronous 3D Object Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/](https://papernotes.org/ICLR2026/autonomous_driving/asyncbev_cross-modal_flow_alignment_in_asynchronous_3d_object_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JINemP2BQP](https://openreview.net/forum?id=JINemP2BQP)  
 **代码**: [https://github.com/tudelft-iv/AsyncBEV](https://github.com/tudelft-iv/AsyncBEV)  

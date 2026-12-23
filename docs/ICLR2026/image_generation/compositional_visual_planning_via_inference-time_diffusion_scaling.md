@@ -13,8 +13,12 @@ tags:
   - "推理时引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compositional Visual Planning via Inference-Time Diffusion Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/](https://papernotes.org/ICLR2026/image_generation/compositional_visual_planning_via_inference-time_diffusion_scaling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EEONns7ae4](https://openreview.net/forum?id=EEONns7ae4)  
 **项目页**: https://comp-visual-planning.github.io/  

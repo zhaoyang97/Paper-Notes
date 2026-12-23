@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.12139](https://arxiv.org/abs/2404.12139)  
 **代码**: 无  

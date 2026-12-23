@@ -13,8 +13,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TowerMind: A Tower Defence Game Learning Environment and Benchmark for LLM as Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/](https://papernotes.org/AAAI2026/reinforcement_learning/towermind_a_tower_defence_game_learning_environment_and_benchmark_for_llm_as_age/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.05899](https://arxiv.org/abs/2601.05899)  
 **代码**: [https://github.com/tb6147877/TowerMind](https://github.com/tb6147877/TowerMind)  

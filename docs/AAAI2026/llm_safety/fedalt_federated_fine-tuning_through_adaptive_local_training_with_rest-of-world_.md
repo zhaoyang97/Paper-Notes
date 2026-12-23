@@ -13,8 +13,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedALT: Federated Fine-Tuning through Adaptive Local Training with Rest-of-World LoRA
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/](https://papernotes.org/AAAI2026/llm_safety/fedalt_federated_fine-tuning_through_adaptive_local_training_with_rest-of-world_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.11880](https://arxiv.org/abs/2503.11880)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "信息通道模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bits Leaked per Query: Information-Theoretic Bounds on Adversarial Attacks Against LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/](https://papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17000](https://arxiv.org/abs/2510.17000)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "constrained planning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Bayesian Experimental Design via Online Planning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/](https://papernotes.org/ICML2026/llm_pretraining/constrained_bayesian_experimental_design_via_online_planning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26990](https://arxiv.org/abs/2605.26990)  
 **代码**: https://github.com/yujiag21/COPEx  

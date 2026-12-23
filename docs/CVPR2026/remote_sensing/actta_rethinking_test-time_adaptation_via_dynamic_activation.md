@@ -13,8 +13,12 @@ tags:
   - "动态激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AcTTA: Rethinking Test-Time Adaptation via Dynamic Activation
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/](https://papernotes.org/CVPR2026/remote_sensing/actta_rethinking_test-time_adaptation_via_dynamic_activation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26096](https://arxiv.org/abs/2603.26096)  
 **代码**: [https://hyeongyu-kim.github.io/actta/](https://hyeongyu-kim.github.io/actta/)  

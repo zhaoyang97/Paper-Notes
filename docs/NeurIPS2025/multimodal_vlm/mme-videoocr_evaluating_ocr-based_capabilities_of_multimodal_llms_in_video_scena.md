@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-VideoOCR: Evaluating OCR-Based Capabilities of Multimodal LLMs in Video Scenarios
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/](https://papernotes.org/NeurIPS2025/multimodal_vlm/mme-videoocr_evaluating_ocr-based_capabilities_of_multimodal_llms_in_video_scena/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21333](https://arxiv.org/abs/2505.21333)  
 **代码**: [https://mme-videoocr.github.io/](https://mme-videoocr.github.io/)  

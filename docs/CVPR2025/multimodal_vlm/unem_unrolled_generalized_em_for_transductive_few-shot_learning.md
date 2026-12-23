@@ -13,8 +13,12 @@ tags:
   - "Dirichlet分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNEM: UNrolled Generalized EM for Transductive Few-Shot Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.16739](https://arxiv.org/abs/2412.16739)  
 **代码**: [https://github.com/ZhouLong0/UNEM-Transductive](https://github.com/ZhouLong0/UNEM-Transductive)  

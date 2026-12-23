@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PetFace: A Large-Scale Dataset and Benchmark for Animal Identification
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/](https://papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13555](https://arxiv.org/abs/2407.13555)  
 **代码**: 有 ([https://dahlian00.github.io/PetFacePage/](https://dahlian00.github.io/PetFacePage/))  

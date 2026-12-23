@@ -13,8 +13,12 @@ tags:
   - "困惑度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train-before-Test Harmonizes Language Model Rankings
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/](https://papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ORv3SAzus1](https://openreview.net/forum?id=ORv3SAzus1)  
 **代码**: https://github.com/socialfoundations/lm-harmony  

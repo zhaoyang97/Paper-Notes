@@ -13,8 +13,12 @@ tags:
   - "adapters"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modular Sentence Encoders: Separating Language Specialization from Cross-Lingual Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/](https://papernotes.org/ACL2025/multilingual_mt/modular_sentence_encoders/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.14878](https://arxiv.org/abs/2407.14878)  
 **领域**: 多语言翻译  

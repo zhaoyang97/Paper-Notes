@@ -13,8 +13,12 @@ tags:
   - "文化遗产数字化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCalli: A Unified Diffusion Framework for Column-Level Generation and Recognition of Chinese Calligraphy
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/](https://papernotes.org/ICLR2026/image_generation/unicalli_a_unified_diffusion_framework_for_column-level_generation_and_recogniti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OSIPdrw56X](https://openreview.net/forum?id=OSIPdrw56X)  
 **代码**: 作者承诺在论文发表后公开代码、数据集与预训练权重  

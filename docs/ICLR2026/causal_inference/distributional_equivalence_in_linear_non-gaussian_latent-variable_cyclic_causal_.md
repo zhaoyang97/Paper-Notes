@@ -14,8 +14,12 @@ tags:
   - "非高斯模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/](https://papernotes.org/ICLR2026/causal_inference/distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/)  
 **会议**: ICLR 2026 (Oral)  
 **arXiv**: [2603.04780](https://arxiv.org/abs/2603.04780)  
 **代码**: [MarkDana/Equiv-LiNG-Latent](https://github.com/MarkDana/Equiv-LiNG-Latent) / [在线演示](https://equiv.cc/)  

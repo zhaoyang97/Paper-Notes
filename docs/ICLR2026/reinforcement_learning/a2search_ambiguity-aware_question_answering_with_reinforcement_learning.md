@@ -13,8 +13,12 @@ tags:
   - "AnsF1 Reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A$^2$Search: Ambiguity-Aware Question Answering with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/a2search_ambiguity-aware_question_answering_with_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3CPzUWIoNf](https://openreview.net/forum?id=3CPzUWIoNf)  
 **代码**: [https://github.com/zfj1998/A2Search](https://github.com/zfj1998/A2Search)  

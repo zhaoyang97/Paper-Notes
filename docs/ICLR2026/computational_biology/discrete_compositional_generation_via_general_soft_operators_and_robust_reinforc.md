@@ -14,8 +14,12 @@ tags:
   - "科学发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Compositional Generation via General Soft Operators and Robust Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/](https://papernotes.org/ICLR2026/computational_biology/discrete_compositional_generation_via_general_soft_operators_and_robust_reinforc/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MGWk2tEgLW](https://openreview.net/forum?id=MGWk2tEgLW)  
 **代码**: https://github.com/marcojira/tgm  

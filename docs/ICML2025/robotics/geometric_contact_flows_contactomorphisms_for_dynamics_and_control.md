@@ -15,8 +15,12 @@ tags:
   - "机器人交互控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Contact Flows: Contactomorphisms for Dynamics and Control
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/](https://papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/)  
 **会议**: ICML2025  
 **arXiv**: [2506.17868](https://arxiv.org/abs/2506.17868)  
 **代码**: [项目主页](https://sites.google.com/view/geometric-contact-flows)  

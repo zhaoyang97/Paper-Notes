@@ -13,8 +13,12 @@ tags:
   - "探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QeRL: Quantization-enhanced Low-rank Reinforcement Learning for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/qerl_beyond_efficiency_-_quantization-enhanced_reinforcement_learning_for_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zw8zxMJJlm](https://openreview.net/forum?id=zw8zxMJJlm)  
 **代码**: https://github.com/NVlabs/QeRL  

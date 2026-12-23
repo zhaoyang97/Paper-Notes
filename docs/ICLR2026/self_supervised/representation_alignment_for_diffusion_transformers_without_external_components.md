@@ -13,8 +13,12 @@ tags:
   - "生成加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representation Alignment for Diffusion Transformers without External Components
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/](https://papernotes.org/ICLR2026/self_supervised/representation_alignment_for_diffusion_transformers_without_external_components/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ds5w2xth93](https://openreview.net/forum?id=ds5w2xth93)  
 **代码**: https://github.com/vvvvvjdy/SRA  

@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Steering Decoding: Mitigating Hallucination in Large Vision-Language Models through Bidirectional Hidden State Intervention
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/](https://papernotes.org/ACL2025/hallucination/activation_steering_decoding_mitigating_hallucination_in_large_vision-language_m/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 幻觉检测  

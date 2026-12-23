@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Patches Matter, More Patches Better: Enhance AI-Generated Image Detection via Panoptic Patch Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/](https://papernotes.org/ICLR2026/aigc_detection/all_patches_matter_more_patches_better_enhance_ai-generated_image_detection_via_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ob7PJs8kPU](https://openreview.net/forum?id=ob7PJs8kPU)  
 **代码**: 待确认  

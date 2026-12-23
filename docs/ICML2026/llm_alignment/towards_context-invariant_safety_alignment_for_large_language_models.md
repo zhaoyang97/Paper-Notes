@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Context-Invariant Safety Alignment for Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/](https://papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20994](https://arxiv.org/abs/2605.20994)  
 **代码**: 未公开  

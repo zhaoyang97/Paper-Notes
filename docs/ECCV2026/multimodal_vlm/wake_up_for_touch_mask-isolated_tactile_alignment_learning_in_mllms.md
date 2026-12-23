@@ -13,8 +13,12 @@ tags:
   - "掩码微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/wake_up_for_touch_mask-isolated_tactile_alignment_learning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wake up for Touch! Mask-isolated Tactile Alignment Learning in MLLMs
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/wake_up_for_touch_mask-isolated_tactile_alignment_learning_in_mllms/](https://papernotes.org/ECCV2026/multimodal_vlm/wake_up_for_touch_mask-isolated_tactile_alignment_learning_in_mllms/)  
 **会议**: ECCV2026  
 **arXiv**: [2607.00302](https://arxiv.org/abs/2607.00302)  
 **代码**: [https://github.com/xxx](https://github.com/xxx) (有)  

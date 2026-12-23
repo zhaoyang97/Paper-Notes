@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Synthetic Goldmine: Hand Joint Angle-Driven EMG Data Generation Framework for Micro-Gesture Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/](https://papernotes.org/AAAI2026/human_understanding/new_synthetic_goldmine_hand_joint_angle-driven_emg_data_generation_framework_for/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.23359](https://arxiv.org/abs/2509.23359)  
 **代码**: 无  

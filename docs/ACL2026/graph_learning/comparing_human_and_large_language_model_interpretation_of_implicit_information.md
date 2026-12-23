@@ -13,8 +13,12 @@ tags:
   - "时序分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing Human and Large Language Model Interpretation of Implicit Information
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/](https://papernotes.org/ACL2026/graph_learning/comparing_human_and_large_language_model_interpretation_of_implicit_information/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17085](https://arxiv.org/abs/2604.17085)  
 **代码**: 有（论文中提供链接）  

@@ -12,8 +12,12 @@ tags:
   - "in-context generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniVideo: Unified Understanding, Generation, and Editing for Videos
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/](https://papernotes.org/ICLR2026/video_generation/univideo_unified_understanding_generation_and_editing_for_videos/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EDCJTaR9bk](https://openreview.net/forum?id=EDCJTaR9bk)  
 **代码**: https://github.com/KlingTeam/UniVideo  

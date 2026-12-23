@@ -13,8 +13,12 @@ tags:
   - "双指数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Exactly Does Guidance Do in Masked Discrete Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/what_exactly_does_guidance_do_in_masked_discrete_diffusion_models/)  
 **会议**: ICLR 2026  
 **代码**: 无  
 **领域**: 扩散模型 / 离散扩散 / 理论分析  

@@ -13,8 +13,12 @@ tags:
   - "渐进式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViRC: Enhancing Visual Interleaved Mathematical CoT with Reason Chunking
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/](https://papernotes.org/CVPR2026/vlm_reasoning/virc_enhancing_visual_interleaved_mathematical_cot_with_reason_chunking/)  
 **会议**: CVPR 2026 (Main Track)  
 **arXiv**: [2512.14654](https://arxiv.org/abs/2512.14654)  
 **代码**: [https://github.com/Leon-LihongWang/ViRC](https://github.com/Leon-LihongWang/ViRC)  

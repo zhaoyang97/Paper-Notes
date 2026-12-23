@@ -13,8 +13,12 @@ tags:
   - "医疗AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReflecTool: Towards Reflection-Aware Tool-Augmented Clinical Agents
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/](https://papernotes.org/ACL2025/medical_nlp/reflectool_clinical_agent/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.17657](https://arxiv.org/abs/2410.17657)  
 **代码**: [https://github.com/BlueZeros/ReflecTool](https://github.com/BlueZeros/ReflecTool)  

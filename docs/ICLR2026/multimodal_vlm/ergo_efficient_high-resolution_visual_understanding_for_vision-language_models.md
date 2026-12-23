@@ -13,8 +13,12 @@ tags:
   - "视觉token效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERGO: Efficient High-Resolution Visual Understanding for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/ergo_efficient_high-resolution_visual_understanding_for_vision-language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ehKzPoOReW](https://openreview.net/forum?id=ehKzPoOReW)  
 **代码**: [github.com/nota-github/ERGO](https://github.com/nota-github/ERGO)  

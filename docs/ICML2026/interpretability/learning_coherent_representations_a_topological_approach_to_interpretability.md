@@ -13,8 +13,12 @@ tags:
   - "稀疏自编码器替代"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Coherent Representations: A Topological Approach to Interpretability
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/](https://papernotes.org/ICML2026/interpretability/learning_coherent_representations_a_topological_approach_to_interpretability/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02841](https://arxiv.org/abs/2606.02841)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "长描述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITRIX-CLIPIN: Enhancing Fine-Grained Visual Understanding in CLIP via Instruction Editing Data and Long Captions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/](https://papernotes.org/NeurIPS2025/multimodal_vlm/vitrix-clipin_enhancing_fine-grained_visual_understanding_in_clip_via_instructio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.02329](https://arxiv.org/abs/2508.02329)  
 **代码**: 无  

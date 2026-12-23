@@ -12,8 +12,12 @@ tags:
   - "minimax优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/](https://papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10489](https://arxiv.org/abs/2602.10489)  
 **代码**: [https://github.com/gxingyu/ADAlign](https://github.com/gxingyu/ADAlign)  

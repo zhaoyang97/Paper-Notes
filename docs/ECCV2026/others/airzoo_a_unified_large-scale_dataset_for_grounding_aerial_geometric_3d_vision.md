@@ -13,8 +13,12 @@ tags:
   - "无人机定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AirZoo: A Unified Large-Scale Dataset for Grounding Aerial Geometric 3D Vision
 
+**网页版**: [https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/](https://papernotes.org/ECCV2026/others/airzoo_a_unified_large-scale_dataset_for_grounding_aerial_geometric_3d_vision/)  
 **会议**: ECCV 2026  
 **arXiv**: [2604.26567](https://arxiv.org/abs/2604.26567)  
 **代码**: 无  

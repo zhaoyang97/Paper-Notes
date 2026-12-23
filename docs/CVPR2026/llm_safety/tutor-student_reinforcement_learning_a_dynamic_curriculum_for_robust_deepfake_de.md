@@ -13,8 +13,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tutor-Student Reinforcement Learning: A Dynamic Curriculum for Robust Deepfake Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/](https://papernotes.org/CVPR2026/llm_safety/tutor-student_reinforcement_learning_a_dynamic_curriculum_for_robust_deepfake_de/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24139](https://arxiv.org/abs/2603.24139)  
 **代码**: [https://github.com/wannac1/TSRL](https://github.com/wannac1/TSRL)  

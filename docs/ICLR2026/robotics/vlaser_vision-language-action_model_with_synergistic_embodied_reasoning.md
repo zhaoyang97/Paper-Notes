@@ -13,8 +13,12 @@ tags:
   - "域偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/](https://papernotes.org/ICLR2026/robotics/vlaser_vision-language-action_model_with_synergistic_embodied_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8xTDnj39Ti](https://openreview.net/forum?id=8xTDnj39Ti)  
 **代码**: https://github.com/OpenGVLab/Vlaser/ (有)  

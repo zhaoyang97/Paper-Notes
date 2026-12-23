@@ -13,8 +13,12 @@ tags:
   - "自动评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/](https://papernotes.org/NeurIPS2026/llm_agent/autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.10356](https://arxiv.org/abs/2602.10356)  
 **OpenReview**: [https://openreview.net/forum?id=FHgXFf6vU1](https://openreview.net/forum?id=FHgXFf6vU1)  

@@ -13,8 +13,12 @@ tags:
   - "修复指令优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Scattered Forest Search: A Version-Space Perspective on Multi-Turn Program Correction
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/](https://papernotes.org/ICLR2027/code_intelligence/understanding_scattered_forest_search_a_version-space_perspective_on_multi-turn_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.23989](https://arxiv.org/abs/2604.23989)  
 **OpenReview**: [https://openreview.net/forum?id=4VMmxO5eLl](https://openreview.net/forum?id=4VMmxO5eLl)  

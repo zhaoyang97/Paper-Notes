@@ -13,8 +13,12 @@ tags:
   - "Frequency Domain Regularization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balanced Image Stylization with Style Matching Score
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/](https://papernotes.org/ICCV2025/image_generation/balanced_image_stylization_with_style_matching_score/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07601](https://arxiv.org/abs/2503.07601)  
 **代码**: [https://github.com/showlab/SMS](https://github.com/showlab/SMS)  

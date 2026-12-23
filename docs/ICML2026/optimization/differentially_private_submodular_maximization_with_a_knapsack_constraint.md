@@ -13,8 +13,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Differentially Private Submodular Maximization with a Knapsack Constraint
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/](https://papernotes.org/ICML2026/optimization/differentially_private_submodular_maximization_with_a_knapsack_constraint/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14951](https://arxiv.org/abs/2606.14951)  
 **代码**: 待确认  

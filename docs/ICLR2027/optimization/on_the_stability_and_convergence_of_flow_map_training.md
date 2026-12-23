@@ -13,8 +13,12 @@ tags:
   - "自适应归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Stability and Convergence of Flow Map Training
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/](https://papernotes.org/ICLR2027/optimization/on_the_stability_and_convergence_of_flow_map_training/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20674](https://arxiv.org/abs/2610.20674)  
 **OpenReview**: [https://openreview.net/forum?id=YDa8hCw653](https://openreview.net/forum?id=YDa8hCw653)  

@@ -13,8 +13,12 @@ tags:
   - "人机协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Factorized Full-Song Generation on Symbolic Piano Music
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/](https://papernotes.org/NeurIPS2025/audio_speech/segment-factorized_full-song_generation_on_symbolic_piano_music/)  
 **会议**: NeurIPS 2025 (AI for Music Workshop)  
 **arXiv**: [2510.05881](https://arxiv.org/abs/2510.05881)  
 **代码**: [有](https://github.com/eri24816/segmented-full-song-gen)  

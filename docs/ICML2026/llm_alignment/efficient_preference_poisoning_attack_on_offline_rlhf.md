@@ -13,8 +13,12 @@ tags:
   - "格基约化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Preference Poisoning Attack on Offline RLHF
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/](https://papernotes.org/ICML2026/llm_alignment/efficient_preference_poisoning_attack_on_offline_rlhf/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02495](https://arxiv.org/abs/2605.02495)  
 **代码**: 无  

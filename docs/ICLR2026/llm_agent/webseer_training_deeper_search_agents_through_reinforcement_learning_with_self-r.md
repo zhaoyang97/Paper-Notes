@@ -13,8 +13,12 @@ tags:
   - "拒绝采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebSeer: Training Deeper Search Agents through Reinforcement Learning with Self-Reflection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/](https://papernotes.org/ICLR2026/llm_agent/webseer_training_deeper_search_agents_through_reinforcement_learning_with_self-r/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YCXWIfVakj](https://openreview.net/forum?id=YCXWIfVakj)  
 **代码**: https://github.com/（论文称 Github/WebSeer，具体链接以原文为准）  

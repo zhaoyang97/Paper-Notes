@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Vision Pre-Training to 4K Resolution
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/](https://papernotes.org/CVPR2025/interpretability/scaling_vision_pre-training_to_4k_resolution/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19903](https://arxiv.org/abs/2503.19903)  
 **代码**: [https://nvlabs.github.io/PS3](https://nvlabs.github.io/PS3)  

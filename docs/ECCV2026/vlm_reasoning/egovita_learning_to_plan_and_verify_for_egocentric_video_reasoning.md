@@ -13,8 +13,12 @@ tags:
   - "密集奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoVITA: Learning to Plan and Verify for Egocentric Video Reasoning
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/egovita_learning_to_plan_and_verify_for_egocentric_video_reasoning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.18242](https://arxiv.org/abs/2511.18242)  
 **项目页**: [https://people-robots.github.io/EgoVITA/](https://people-robots.github.io/EgoVITA/)  

@@ -13,8 +13,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An analysis of Mirror-Descent Soft Actor-Critic
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/](https://papernotes.org/ICLR2027/reinforcement_learning/an_analysis_of_mirror-descent_soft_actor-critic/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35466](https://arxiv.org/abs/2609.35466)  
 **OpenReview**: [https://openreview.net/forum?id=QIsLeS9PxV](https://openreview.net/forum?id=QIsLeS9PxV)  

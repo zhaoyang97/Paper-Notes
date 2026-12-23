@@ -13,8 +13,12 @@ tags:
   - "对比损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Robust Multimodal Large Language Models Against Jailbreak Attacks
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/](https://papernotes.org/CVPR2026/llm_safety/towards_robust_multimodal_large_language_models_against_jailbreak_attacks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_Towards_Robust_Multimodal_Large_Language_Models_Against_Jailbreak_Attacks_CVPR_2026_paper.html)  
 **代码**: https://github.com/ericyinyzy/SafeMLLM （论文称将开源）  

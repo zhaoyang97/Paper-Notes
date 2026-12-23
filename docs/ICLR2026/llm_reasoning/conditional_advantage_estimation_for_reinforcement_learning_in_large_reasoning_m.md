@@ -15,8 +15,12 @@ tags:
   - "推理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Advantage Estimation for Reinforcement Learning in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/](https://papernotes.org/ICLR2026/llm_reasoning/conditional_advantage_estimation_for_reinforcement_learning_in_large_reasoning_m/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CTEXdHB1BB](https://openreview.net/forum?id=CTEXdHB1BB)  
 **代码**: [https://github.com/the-secret-key/CANON](https://github.com/the-secret-key/CANON)（论文标注 §CANON，以仓库为准）  

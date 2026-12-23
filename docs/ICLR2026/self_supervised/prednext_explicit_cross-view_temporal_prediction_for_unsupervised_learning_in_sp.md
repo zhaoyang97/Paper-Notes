@@ -12,8 +12,12 @@ tags:
   - "特征一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PredNext: Explicit Cross-View Temporal Prediction for Unsupervised Learning in Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/](https://papernotes.org/ICLR2026/self_supervised/prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LjugJFmItY](https://openreview.net/forum?id=LjugJFmItY)  
 **代码**: 待确认  

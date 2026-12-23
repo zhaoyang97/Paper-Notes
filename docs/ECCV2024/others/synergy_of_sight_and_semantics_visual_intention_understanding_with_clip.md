@@ -12,8 +12,12 @@ tags:
   - "视觉语义融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Synergy of Sight and Semantics: Visual Intention Understanding with CLIP
 
+**网页版**: [https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)  
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/01721.pdf) / [作者版](https://marswhu.github.io/publications/files/ECCV24_IntCLIP.pdf)
 **代码**: [https://github.com/yan9qu/IntCLIP](https://github.com/yan9qu/IntCLIP)  

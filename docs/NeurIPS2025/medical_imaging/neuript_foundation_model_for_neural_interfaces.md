@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeurIPT: Foundation Model for Neural Interfaces
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/](https://papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16548](https://arxiv.org/abs/2510.16548)  
 **代码**: [https://github.com/](https://github.com/) (有，项目页面已提供)  

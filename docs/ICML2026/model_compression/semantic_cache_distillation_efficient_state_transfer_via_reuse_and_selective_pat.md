@@ -13,8 +13,12 @@ tags:
   - "语义对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Cache Distillation: Efficient State Transfer via Reuse and Selective Patching
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/](https://papernotes.org/ICML2026/model_compression/semantic_cache_distillation_efficient_state_transfer_via_reuse_and_selective_pat/)  
 **会议**: ICML2026  
 **arXiv**: [2606.07684](https://arxiv.org/abs/2606.07684)  
 **代码**: 待确认  

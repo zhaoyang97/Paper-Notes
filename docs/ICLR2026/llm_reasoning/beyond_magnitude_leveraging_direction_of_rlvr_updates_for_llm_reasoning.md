@@ -15,8 +15,12 @@ tags:
   - "优势重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Magnitude: Leveraging Direction of RLVR Updates for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r6Pw3RiMYL](https://openreview.net/forum?id=r6Pw3RiMYL)  
 **代码**: [https://github.com/Hesse73/RLVR-Directions](https://github.com/Hesse73/RLVR-Directions)  

@@ -13,8 +13,12 @@ tags:
   - "位姿估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations
 
+**网页版**: [https://papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/](https://papernotes.org/AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.11085](https://arxiv.org/abs/2612.11085)  
 **代码**: [https://ea510chan.github.io/PRISM](https://ea510chan.github.io/PRISM)  

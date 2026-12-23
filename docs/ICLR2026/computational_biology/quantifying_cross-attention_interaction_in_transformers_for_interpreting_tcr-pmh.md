@@ -13,8 +13,12 @@ tags:
   - "免疫学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Cross-Attention Interaction in Transformers for Interpreting TCR-pMHC Binding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/](https://papernotes.org/ICLR2026/computational_biology/quantifying_cross-attention_interaction_in_transformers_for_interpreting_tcr-pmh/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S3kSOFhs5m](https://openreview.net/forum?id=S3kSOFhs5m)  
 **项目页**: [https://qcai.jiarui.li/](https://qcai.jiarui.li/)  

@@ -13,8 +13,12 @@ tags:
   - "多轮查询优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenIR: Generative Visual Feedback for Mental Image Retrieval
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/](https://papernotes.org/NeurIPS2025/image_generation/genir_generative_visual_feedback_for_mental_image_retrieval/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06220](https://arxiv.org/abs/2506.06220)  
 **代码**: [mikelmh025/generative_ir](https://github.com/mikelmh025/generative_ir)  

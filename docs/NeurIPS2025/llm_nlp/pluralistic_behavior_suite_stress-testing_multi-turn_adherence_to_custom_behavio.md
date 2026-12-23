@@ -13,8 +13,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PluralisticBehaviorSuite: Stress-Testing Multi-Turn Adherence to Custom Behavioral Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/](https://papernotes.org/NeurIPS2025/llm_nlp/pluralistic_behavior_suite_stress-testing_multi-turn_adherence_to_custom_behavio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05018](https://arxiv.org/abs/2511.05018)  
 **代码**: 待确认  

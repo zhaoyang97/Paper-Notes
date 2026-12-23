@@ -13,8 +13,12 @@ tags:
   - "诊断基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSense: Decoupling Modality Learning for Robust Time Series Reasoning
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/](https://papernotes.org/EMNLP2026/multimodal_vlm/timesense_decoupling_modality_learning_for_robust_temporal_grounding_in_vid/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1216/)  
 **代码**: [https://github.com/NetManAIOps/TimeSense](https://github.com/NetManAIOps/TimeSense)  

@@ -7,7 +7,12 @@ tags:
   - "深度、法线与立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diving into the Fusion of Monocular Priors for Generalized Stereo Matching
+
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/](https://papernotes.org/ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching/)  
 
 ## 论文信息
 

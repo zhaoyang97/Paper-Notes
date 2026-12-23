@@ -12,8 +12,12 @@ tags:
   - "少数群体偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Spurious Correlation via Distributionally Robust Learning with Hierarchical Ambiguity Sets
 
+**网页版**: [https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/](https://papernotes.org/ICLR2026/others/mitigating_spurious_correlation_via_distributionally_robust_learning_with_hierar/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02818](https://arxiv.org/abs/2510.02818)  
 **代码**: 无  

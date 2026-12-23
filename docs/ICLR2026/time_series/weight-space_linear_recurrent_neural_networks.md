@@ -13,8 +13,12 @@ tags:
   - "无梯度适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight-Space Linear Recurrent Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/](https://papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.01153](https://arxiv.org/abs/2506.01153)  
 **领域**: 时间序列  

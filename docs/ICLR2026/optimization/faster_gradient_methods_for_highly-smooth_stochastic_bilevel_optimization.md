@@ -13,8 +13,12 @@ tags:
   - "complexity lower bound"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Faster Gradient Methods for Highly-Smooth Stochastic Bilevel Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/](https://papernotes.org/ICLR2026/optimization/faster_gradient_methods_for_highly-smooth_stochastic_bilevel_optimization/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.02937](https://arxiv.org/abs/2509.02937)  
 **代码**: [GitHub](https://github.com/TrueNobility303/F2BA)  

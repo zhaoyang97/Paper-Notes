@@ -7,7 +7,12 @@ tags:
   - "3D表示与场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling Instance and Scene Contexts for 3D Semantic Scene Completion
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/](https://papernotes.org/ICCV2025/3d_understanding/disentangling_instance_and_scene_contexts_for_3d_semantic_scene_completion/)  
 
 ## 论文信息
 

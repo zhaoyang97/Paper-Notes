@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/](https://papernotes.org/ICML2025/robotics/star_learning_diverse_robot_skill_abstractions_through_rotation-augmented_vector/)  
 **会议**: ICML 2025 Spotlight  
 **arXiv**: [2506.03863](https://arxiv.org/abs/2506.03863)  
 **代码**: [有](https://STAR.github.io)  

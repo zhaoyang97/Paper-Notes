@@ -13,8 +13,12 @@ tags:
   - "LLM-Human混合框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Global AI Inclusivity: A Large-Scale Multilingual Terminology Dataset (GIST)
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/](https://papernotes.org/ACL2025/multilingual_mt/towards_global_ai_inclusivity_a_large-scale_multilingual_terminology_dataset_gis/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18367](https://arxiv.org/abs/2412.18367)  
 **代码**: [GitHub](https://github.com/jiarui-liu/MultilingualAITerminology)  

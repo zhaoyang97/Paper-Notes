@@ -13,8 +13,12 @@ tags:
   - "质量-多样性权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-training Large Language Models for Diverse High-Quality Responses
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/](https://papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.04784](https://arxiv.org/abs/2509.04784)  
 **代码**: [https://github.com/fairytale9/diversity-quality-optimization](https://github.com/fairytale9/diversity-quality-optimization)  

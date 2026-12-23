@@ -14,8 +14,12 @@ tags:
   - "多模态表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainWorld: A Structural-Prior-Conditioned Generative Model for Whole-Brain 4D fMRI Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/](https://papernotes.org/NeurIPS2026/medical_imaging/brainworld_a_structural_prior_conditioned_generative_model_for_whole_brain_4d_fm/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.17742](https://arxiv.org/abs/2606.17742)  
 **代码**: [https://github.com/braindynamics-lab/BrainWorld](https://github.com/braindynamics-lab/BrainWorld)  

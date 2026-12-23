@@ -13,8 +13,12 @@ tags:
   - "训练高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lumos-Nexus: Efficient Frequency Bridging with Homogeneous Latent Space for Video Unified Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/](https://papernotes.org/ECCV2026/video_generation/lumos-nexus_efficient_frequency_bridging_with_homogeneous_latent_space_for_video/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.31603](https://arxiv.org/abs/2605.31603)  
 **项目**: [https://jiazheng-xing.github.io/nexus-lumos-home/](https://jiazheng-xing.github.io/nexus-lumos-home/)  

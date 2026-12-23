@@ -12,8 +12,12 @@ tags:
   - "单样本无训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Out-of-Distribution Detection to Hallucination Detection: A Geometric View
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/](https://papernotes.org/ICML2026/hallucination/from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.07253](https://arxiv.org/abs/2602.07253)  
 **代码**: 待确认  

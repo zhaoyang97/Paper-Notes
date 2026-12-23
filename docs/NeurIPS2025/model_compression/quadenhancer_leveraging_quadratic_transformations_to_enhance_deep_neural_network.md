@@ -13,8 +13,12 @@ tags:
   - "权重共享"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuadEnhancer: Leveraging Quadratic Transformations to Enhance Deep Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/](https://papernotes.org/NeurIPS2025/model_compression/quadenhancer_leveraging_quadratic_transformations_to_enhance_deep_neural_network/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03276](https://arxiv.org/abs/2510.03276)  
 **代码**: [GitHub](https://github.com/chitar/QuadEnhancer)  

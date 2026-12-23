@@ -13,8 +13,12 @@ tags:
   - "结构化报告"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RadGPT: Constructing 3D Image-Text Tumor Datasets
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/](https://papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.04678](https://arxiv.org/abs/2501.04678)  
 **代码**: [https://github.com/MrGiovanni/RadGPT](https://github.com/MrGiovanni/RadGPT)  

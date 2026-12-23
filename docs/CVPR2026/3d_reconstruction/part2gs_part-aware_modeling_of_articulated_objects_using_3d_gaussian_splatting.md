@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Part$^{2}$GS: Part-aware Modeling of Articulated Objects using 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/](https://papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_Part2GS_Part-aware_Modeling_of_Articulated_Objects_using_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://plan-lab.github.io/part2gs （项目页）  

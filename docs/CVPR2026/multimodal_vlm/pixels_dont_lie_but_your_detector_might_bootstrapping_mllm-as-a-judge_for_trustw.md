@@ -14,8 +14,12 @@ tags:
   - "VLM Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixels Don't Lie (But Your Detector Might): Bootstrapping MLLM-as-a-Judge for Trustworthy Deepfake Detection and Reasoning Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/](https://papernotes.org/CVPR2026/multimodal_vlm/pixels_dont_lie_but_your_detector_might_bootstrapping_mllm-as-a-judge_for_trustw/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19715](https://arxiv.org/abs/2602.19715)  
 **代码**: 有（数据集、模型、代码均已开源）  

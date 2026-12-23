@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning in Stackelberg Mean Field Games: A Non-Asymptotic Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15392](https://arxiv.org/abs/2509.15392)  
 **代码**: 有（补充材料中提供）  

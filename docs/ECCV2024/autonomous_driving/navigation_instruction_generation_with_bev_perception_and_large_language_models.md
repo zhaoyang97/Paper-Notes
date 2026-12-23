@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigation Instruction Generation with BEV Perception and Large Language Models
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/](https://papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15087](https://arxiv.org/abs/2407.15087)  
 **代码**: [有](https://github.com/FanScy/BEVInstructor)  

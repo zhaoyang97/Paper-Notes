@@ -14,8 +14,12 @@ tags:
   - "神经效应搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Causal Inference in SAEnce
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/](https://papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ml8t8kQMUP](https://openreview.net/forum?id=Ml8t8kQMUP)  
 **代码**: 待确认  

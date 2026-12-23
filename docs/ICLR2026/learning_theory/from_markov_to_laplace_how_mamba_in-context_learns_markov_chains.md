@@ -15,8 +15,12 @@ tags:
   - "表示能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Markov to Laplace: How Mamba In-Context Learns Markov Chains
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/](https://papernotes.org/ICLR2026/learning_theory/from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kmK3WSCOCT](https://openreview.net/forum?id=kmK3WSCOCT)  
 **代码**: https://github.com/Bond1995/Markov-Mamba  

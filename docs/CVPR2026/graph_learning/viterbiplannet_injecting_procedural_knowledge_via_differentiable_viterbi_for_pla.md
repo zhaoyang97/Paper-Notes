@@ -13,8 +13,12 @@ tags:
   - "结构感知训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViterbiPlanNet: Injecting Procedural Knowledge via Differentiable Viterbi for Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/](https://papernotes.org/CVPR2026/graph_learning/viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04265](https://arxiv.org/abs/2603.04265)  
 **代码**: [Project Page](https://gigi-g.github.io/ViterbiPlanNet/)  

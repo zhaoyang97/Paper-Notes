@@ -13,8 +13,12 @@ tags:
   - "regret bound"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-informed Decoding: Adaptive Information-Driven Branching
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/](https://papernotes.org/ICML2026/code_intelligence/entropy-informed_decoding_adaptive_information-driven_branching/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09745](https://arxiv.org/abs/2605.09745)  
 **代码**: 无  

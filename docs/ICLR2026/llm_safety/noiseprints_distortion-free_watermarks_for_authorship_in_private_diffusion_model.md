@@ -13,8 +13,12 @@ tags:
   - "版权保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoisePrints: Distortion-Free Watermarks for Authorship in Private Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/](https://papernotes.org/ICLR2026/llm_safety/noiseprints_distortion-free_watermarks_for_authorship_in_private_diffusion_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gwHCXvPDBd](https://openreview.net/forum?id=gwHCXvPDBd)  
 **代码**: 待确认  

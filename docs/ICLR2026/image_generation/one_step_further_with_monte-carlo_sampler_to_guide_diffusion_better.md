@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Step Further with Monte-Carlo Sampler to Guide Diffusion Better
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/](https://papernotes.org/ICLR2026/image_generation/one_step_further_with_monte-carlo_sampler_to_guide_diffusion_better/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cpdHmRtx7d](https://openreview.net/forum?id=cpdHmRtx7d)  
 **代码**: https://github.com/AI4Science-WestlakeU/ABMS  

@@ -13,8 +13,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tools Are Under-Documented: Simple Document Expansion Boosts Tool Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/](https://papernotes.org/ICLR2026/information_retrieval/tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g9D9MgG7iW](https://openreview.net/forum?id=g9D9MgG7iW)  
 **代码**: https://github.com/EIT-NLP/Tool-REX  

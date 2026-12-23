@@ -13,8 +13,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Logits to Hierarchies: Hierarchical Clustering made Simple
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/](https://papernotes.org/ICML2025/model_compression/from_logits_to_hierarchies_hierarchical_clustering_made_simple/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.07858](https://arxiv.org/abs/2410.07858)  
 **代码**: 论文附录提供完整 Python 实现（NumPy + SciPy）  

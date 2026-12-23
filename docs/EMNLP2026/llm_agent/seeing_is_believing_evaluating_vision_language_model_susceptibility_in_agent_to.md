@@ -13,8 +13,12 @@ tags:
   - "MMPERSUADE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing is Believing? Evaluating Vision-Language Model Susceptibility in Agent-to-Agent Multimodal Persuasion
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/](https://papernotes.org/EMNLP2026/llm_agent/seeing_is_believing_evaluating_vision_language_model_susceptibility_in_agent_to/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1064/)  
 **领域**: 大语言模型智能体  

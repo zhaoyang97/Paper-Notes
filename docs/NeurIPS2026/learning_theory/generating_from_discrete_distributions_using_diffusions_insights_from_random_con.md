@@ -5,8 +5,12 @@ tags: [diffusion-models, discrete-diffusion, random-csp, belief-propagation, pha
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating from Discrete Distributions Using Diffusions: Insights from Random Constraint Satisfaction Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/](https://papernotes.org/NeurIPS2026/learning_theory/generating_from_discrete_distributions_using_diffusions_insights_from_random_con/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.20589](https://arxiv.org/abs/2603.20589)  
 **OpenReview**: [https://openreview.net/forum?id=iGHKaEN77P](https://openreview.net/forum?id=iGHKaEN77P)  

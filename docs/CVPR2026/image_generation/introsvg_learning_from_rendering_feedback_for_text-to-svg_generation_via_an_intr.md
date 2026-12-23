@@ -13,8 +13,12 @@ tags:
   - "从错误中学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/](https://papernotes.org/CVPR2026/image_generation/introsvg_learning_from_rendering_feedback_for_text-to-svg_generation_via_an_intr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_IntroSVG_Learning_from_Rendering_Feedback_for_Text-to-SVG_Generation_via_an_CVPR_2026_paper.html)  
 **代码**: https://gitcat-404.github.io/IntroSVGProject/ （项目页）  

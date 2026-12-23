@@ -13,8 +13,12 @@ tags:
   - "defense taxonomy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Survey on the Safety and Security Threats of Computer-Using Agents: JARVIS or Ultron?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/](https://papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.10924](https://arxiv.org/abs/2505.10924)  
 **代码**: 无  

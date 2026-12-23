@@ -13,8 +13,12 @@ tags:
   - "模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Centric Lessons To Improve Speech-Language Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/](https://papernotes.org/ICLR2026/audio_speech/data-centric_lessons_to_improve_speech-language_pretraining/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4amNkYCDqX](https://openreview.net/forum?id=4amNkYCDqX)  
 **代码**: 无  

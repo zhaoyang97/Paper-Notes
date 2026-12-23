@@ -13,8 +13,12 @@ tags:
   - "真实机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-World Reinforcement Learning of Active Perception Behaviors
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/](https://papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01188](https://arxiv.org/abs/2512.01188)  
 **代码**: [https://penn-pal-lab.github.io/aawr/](https://penn-pal-lab.github.io/aawr/)  

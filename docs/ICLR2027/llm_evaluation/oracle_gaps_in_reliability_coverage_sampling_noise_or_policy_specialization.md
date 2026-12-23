@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Oracle Gaps in Reliability Coverage: Sampling Noise or Policy Specialization?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/](https://papernotes.org/ICLR2027/llm_evaluation/oracle_gaps_in_reliability_coverage_sampling_noise_or_policy_specialization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32996](https://arxiv.org/abs/2609.32996)  
 **OpenReview**: [https://openreview.net/forum?id=CX1Xxj5mJ8](https://openreview.net/forum?id=CX1Xxj5mJ8)  

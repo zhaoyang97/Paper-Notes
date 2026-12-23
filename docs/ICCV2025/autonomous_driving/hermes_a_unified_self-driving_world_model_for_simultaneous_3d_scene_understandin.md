@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hermes: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/](https://papernotes.org/ICCV2025/autonomous_driving/hermes_a_unified_self-driving_world_model_for_simultaneous_3d_scene_understandin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.14729](https://arxiv.org/abs/2501.14729)  
 **代码**: [https://github.com/LMD0311/HERMES](https://github.com/LMD0311/HERMES)  

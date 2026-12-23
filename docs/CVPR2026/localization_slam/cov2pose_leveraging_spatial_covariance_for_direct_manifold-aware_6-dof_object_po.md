@@ -13,8 +13,12 @@ tags:
   - "直接位姿回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cov2Pose: Leveraging Spatial Covariance for Direct Manifold-aware 6-DoF Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/](https://papernotes.org/CVPR2026/localization_slam/cov2pose_leveraging_spatial_covariance_for_direct_manifold-aware_6-dof_object_po/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ousalah_Cov2Pose_Leveraging_Spatial_Covariance_for_Direct_Manifold-aware_6-DoF_Object_Pose_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

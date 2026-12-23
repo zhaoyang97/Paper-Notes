@@ -13,8 +13,12 @@ tags:
   - "贝叶斯归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSF: Black-box Fingerprinting via Compositional Semantics for Text-to-Image Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/](https://papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.16363](https://arxiv.org/abs/2604.16363)  
 **代码**: 无  

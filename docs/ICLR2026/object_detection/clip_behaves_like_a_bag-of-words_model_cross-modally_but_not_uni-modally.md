@@ -13,8 +13,12 @@ tags:
   - "跨模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP Behaves like a Bag-of-Words Model Cross-modally but not Uni-modally
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/](https://papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.03566](https://arxiv.org/abs/2502.03566)  
 **代码**: [GitHub](https://github.com/kdariina/CLIP-not-BoW-unimodally)  

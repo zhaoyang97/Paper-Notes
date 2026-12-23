@@ -13,8 +13,12 @@ tags:
   - "red-teaming"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evo-Attacker: Memory-Augmented Reinforcement Learning for Long-Horizon Tool Attacks on LLM-MAS
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/](https://papernotes.org/ACL2026/llm_reasoning/evo-attacker_memory-augmented_reinforcement_learning_for_long-horizon_tool_attac/)  
 **会议**: ACL2026  
 **arXiv**: [2605.25389](https://arxiv.org/abs/2605.25389)  
 **代码**: 未在缓存中看到公开代码链接  

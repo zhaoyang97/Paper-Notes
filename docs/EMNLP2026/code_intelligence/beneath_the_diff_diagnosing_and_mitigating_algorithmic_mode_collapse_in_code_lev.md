@@ -12,8 +12,12 @@ tags:
   - "忠实度审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
+**网页版**: [https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/](https://papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **领域**: 代码智能  

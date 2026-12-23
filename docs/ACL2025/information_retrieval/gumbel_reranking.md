@@ -13,8 +13,12 @@ tags:
   - "注意力掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/gumbel_reranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gumbel Reranking: Differentiable End-to-End Reranker Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/gumbel_reranking/](https://papernotes.org/ACL2025/information_retrieval/gumbel_reranking/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11116](https://arxiv.org/abs/2502.11116)  
 **领域**: 信息检索  

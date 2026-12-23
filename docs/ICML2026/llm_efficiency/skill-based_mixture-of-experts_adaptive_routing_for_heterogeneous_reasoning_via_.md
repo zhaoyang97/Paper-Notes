@@ -13,8 +13,12 @@ tags:
   - "批量推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill-Based Mixture-of-Experts: Adaptive Routing for Heterogeneous Reasoning via Inferred Skills
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/](https://papernotes.org/ICML2026/llm_efficiency/skill-based_mixture-of-experts_adaptive_routing_for_heterogeneous_reasoning_via_/)  
 **会议**: ICML2026  
 **arXiv**: [2503.05641](https://arxiv.org/abs/2503.05641)  
 **代码**: https://github.com/dinobby/Skill-MoE (有)  

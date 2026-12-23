@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSeq: High-Throughput Single-Cell RNA Sequencing Data Labeling via Web Search-Augmented Agentic Generative AI Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/](https://papernotes.org/ICML2025/computational_biology/deepseq_high-throughput_single-cell_rna_sequencing_data_labeling_via_web_search-/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.13817](https://arxiv.org/abs/2506.13817)  
 **代码**: [有](https://github.com/saleemaldajani/deepseq)  

@@ -13,8 +13,12 @@ tags:
   - "无监督分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linearly Controllable GAN: Unsupervised Feature Categorization and Decomposition for Image Generation and Manipulation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 图像生成  

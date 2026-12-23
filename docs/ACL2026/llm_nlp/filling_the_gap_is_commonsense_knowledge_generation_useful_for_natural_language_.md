@@ -13,8 +13,12 @@ tags:
   - "选择性知识注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Filling the Gap: Is Commonsense Knowledge Generation useful for Natural Language Inference?
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/](https://papernotes.org/ACL2026/llm_nlp/filling_the_gap_is_commonsense_knowledge_generation_useful_for_natural_language_/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.15100](https://arxiv.org/abs/2507.15100)  
 **代码**: 无（论文未提供链接）  

@@ -13,8 +13,12 @@ tags:
   - "长期自主性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSCD：无对齐场景的视频场景变化检测
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/](https://papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20821](https://arxiv.org/abs/2605.20821)  
 **代码**: https://github.com/AutoCompSysLab/VSCD  

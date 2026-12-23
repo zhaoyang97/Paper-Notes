@@ -12,8 +12,12 @@ tags:
   - "Triton算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/](https://papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17170](https://arxiv.org/abs/2605.17170)  
 **论文**: [arXiv 2605.17170](https://arxiv.org/abs/2605.17170)  

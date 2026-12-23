@@ -12,8 +12,12 @@ tags:
   - "子网公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/subnet-aware_dynamic_supernet_training_for_neural_architecture_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subnet-Aware Dynamic Supernet Training for Neural Architecture Search
 
+**网页版**: [https://papernotes.org/CVPR2025/others/subnet-aware_dynamic_supernet_training_for_neural_architecture_search/](https://papernotes.org/CVPR2025/others/subnet-aware_dynamic_supernet_training_for_neural_architecture_search/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10740](https://arxiv.org/abs/2503.10740)  
 **代码**: [项目页面](https://cvlab.yonsei.ac.kr/projects/DYNAS/)  

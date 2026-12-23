@@ -13,8 +13,12 @@ tags:
   - "神经编解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/](https://papernotes.org/ICLR2026/robotics/taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogeneous_tactile_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1PYXFkS6Hy](https://openreview.net/forum?id=1PYXFkS6Hy)  
 **代码**: https://github.com/sjtu-medialab/RwkvCompress （TaCo-L 基于 LALIC，复用该仓库设置）  

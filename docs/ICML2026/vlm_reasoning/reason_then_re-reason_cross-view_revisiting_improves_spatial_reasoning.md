@@ -13,8 +13,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reason, Then Re-reason: Cross-view Revisiting Improves Spatial Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/](https://papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11683](https://arxiv.org/abs/2606.11683)  
 **代码**: https://zhenjiemao.github.io/ReRe/ (项目页)  

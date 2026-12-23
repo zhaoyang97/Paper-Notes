@@ -13,8 +13,12 @@ tags:
   - "序列到序列模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/](https://papernotes.org/AAAI2026/multilingual_mt/vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.10211](https://arxiv.org/abs/2603.10211)  
 **代码**: [GitHub](https://github.com/biuinvincible/ViDia2Std.git)  

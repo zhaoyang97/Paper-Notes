@@ -13,8 +13,12 @@ tags:
   - "语音理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeakerLM: End-to-End Versatile Speaker Diarization and Recognition with Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/](https://papernotes.org/AAAI2026/multimodal_vlm/speakerlm_end-to-end_versatile_speaker_diarization_and_recognition_with_multimod/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.06372](https://arxiv.org/abs/2508.06372)  
 **代码**: [项目页面](https://sites.google.com/view/speakerlm/overview)  

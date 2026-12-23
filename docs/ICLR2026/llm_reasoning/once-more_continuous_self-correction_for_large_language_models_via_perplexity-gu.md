@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Once-More: Continuous Self-Correction for Large Language Models via Perplexity-Guided Intervention
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/](https://papernotes.org/ICLR2026/llm_reasoning/once-more_continuous_self-correction_for_large_language_models_via_perplexity-gu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3CKdjb5SuH](https://openreview.net/forum?id=3CKdjb5SuH)  
 **代码**: 待开源（论文承诺发表后放出 GitHub）  

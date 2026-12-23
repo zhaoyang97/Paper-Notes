@@ -13,8 +13,12 @@ tags:
   - "层定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinguaMap: Which Layers of LLMs Speak Your Language and How to Tune Them?
 
+**网页版**: [https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/](https://papernotes.org/ICLR2026/multilingual_mt/linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r00UxTl8El](https://openreview.net/forum?id=r00UxTl8El)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "多视角融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARSS: Radar Semantic Segmentation via Modular Attention and State Space Models
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/](https://papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MARSS_Radar_Semantic_Segmentation_via_Modular_Attention_and_State_Space_CVPR_2026_paper.html)  
 **领域**: 语义分割  

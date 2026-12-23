@@ -13,8 +13,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sat3DGen: Comprehensive Street-level 3D Scene Generation from Single Satellite Image
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/](https://papernotes.org/ICLR2026/3d_reconstruction/sat3dgen_comprehensive_street-level_3d_scene_generation_from_single_satellite_im/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E7JzkZCofa](https://openreview.net/forum?id=E7JzkZCofa)  
 **代码**: https://github.com/qianmingduowan/Sat3DGen  

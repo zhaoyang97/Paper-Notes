@@ -13,8 +13,12 @@ tags:
   - "世界知识一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ref4D-VideoBench: Four-Dimensional Reference-Based Evaluation of Text-to-Video Generative Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/](https://papernotes.org/CVPR2026/video_generation/ref4d-videobench_four-dimensional_reference-based_evaluation_of_text-to-video_ge/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Ref4D-VideoBench_Four-Dimensional_Reference-Based_Evaluation_of_Text-to-Video_Generative_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/TAILab-W/Ref4D-VideoBench  

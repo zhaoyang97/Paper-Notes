@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DarkShake-DVS: Event-based Human Action Recognition under Low-light and Shaking Camera Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/](https://papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_DarkShake-DVS_Event-based_Human_Action_Recognition_under_Low-light_and_Shaking_Camera_CVPR_2026_paper.html)  
 **代码**: 承诺开源（论文标注 [Code]，待确认仓库地址）  

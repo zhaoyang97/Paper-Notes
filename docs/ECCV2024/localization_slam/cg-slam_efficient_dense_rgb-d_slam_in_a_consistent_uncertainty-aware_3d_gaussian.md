@@ -13,8 +13,12 @@ tags:
   - "各向同性正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-Aware 3D Gaussian Field
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.16095](https://arxiv.org/abs/2403.16095)  
 **代码**: [有](https://zju3dv.github.io/cg-slam)  

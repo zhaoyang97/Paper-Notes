@@ -13,8 +13,12 @@ tags:
   - "关键路径延迟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Era of Agentic Organization: Learning to Organize with Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/](https://papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.26658](https://arxiv.org/abs/2510.26658)  
 **代码**: [https://aka.ms/GeneralAI](https://aka.ms/GeneralAI)  

@@ -14,8 +14,12 @@ tags:
   - "马尔可夫采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Analysis of Actor-Critic Methods with Deep Neural Network Approximation
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/](https://papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V05qqNqBpY](https://openreview.net/forum?id=V05qqNqBpY)  
 **代码**: 待确认  

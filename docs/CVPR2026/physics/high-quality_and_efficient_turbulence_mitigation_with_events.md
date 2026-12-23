@@ -13,8 +13,12 @@ tags:
   - "运动解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EHETM: High-Quality and Efficient Turbulence Mitigation with Events
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/](https://papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20708](https://arxiv.org/abs/2603.20708)  
 **代码**: [https://github.com/Xavier667/EHETM](https://github.com/Xavier667/EHETM)  

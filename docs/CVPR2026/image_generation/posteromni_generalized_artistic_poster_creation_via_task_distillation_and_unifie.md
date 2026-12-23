@@ -13,8 +13,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterOmni: Generalized Artistic Poster Creation via Task Distillation and Unified Reward Feedback
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/](https://papernotes.org/CVPR2026/image_generation/posteromni_generalized_artistic_poster_creation_via_task_distillation_and_unifie/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PosterOmni_Generalized_Artistic_Poster_Creation_via_Task_Distillation_and_Unified_CVPR_2026_paper.html)  
 **代码**: 项目页 https://ephemeral182.github.io/PosterOmni/  

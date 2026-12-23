@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reducing Contextual Stochastic Bilevel Optimization via Structured Function Approximation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/](https://papernotes.org/ICLR2026/optimization/reducing_contextual_stochastic_bilevel_optimization_via_structured_function_appr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3qzgB7QIDl](https://openreview.net/forum?id=3qzgB7QIDl)  
 **代码**: https://github.com/mbscry/CSBO-reduction  

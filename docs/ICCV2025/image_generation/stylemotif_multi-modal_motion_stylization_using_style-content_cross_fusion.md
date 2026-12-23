@@ -13,8 +13,12 @@ tags:
   - "运动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleMotif: Multi-Modal Motion Stylization using Style-Content Cross Fusion
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/](https://papernotes.org/ICCV2025/image_generation/stylemotif_multi-modal_motion_stylization_using_style-content_cross_fusion/)  
 **会议**: ICCV 2025  
 **代码**: [https://stylemotif.github.io](https://stylemotif.github.io)  
 **领域**: 图像生成  

@@ -13,8 +13,12 @@ tags:
   - "不可迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authorize-on-Demand: Dynamic Authorization with Legality-Aware Intellectual Property Protection for VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/](https://papernotes.org/CVPR2026/multimodal_vlm/authorize-on-demand_dynamic_authorization_with_legality-aware_intellectual_prope/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Authorize-on-Demand_Dynamic_Authorization_with_Legality-Aware_Intellectual_Property_Protection_for_VLMs_CVPR_2026_paper.html)  
 **代码**: https://github.com/LyWang12/AoD-IP  

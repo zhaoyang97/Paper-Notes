@@ -12,8 +12,12 @@ tags:
   - "model-agnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoR: A Unified and Extensible Generative Framework for Ordinal Regression
 
+**网页版**: [https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/](https://papernotes.org/ICLR2026/others/gor_a_unified_and_extensible_generative_framework_for_ordinal_regression/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ys80cc2N5M](https://openreview.net/forum?id=ys80cc2N5M)  
 **代码**: [https://github.com/snailma0229/GoR.git](https://github.com/snailma0229/GoR.git)  

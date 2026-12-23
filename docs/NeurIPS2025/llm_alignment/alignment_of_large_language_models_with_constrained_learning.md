@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment of Large Language Models with Constrained Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/](https://papernotes.org/NeurIPS2025/llm_alignment/alignment_of_large_language_models_with_constrained_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19387](https://arxiv.org/abs/2505.19387)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "分层记忆系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APEx: Distillation of Agent Procedural Experience for Adaptive Deep Research Question Answering
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/](https://papernotes.org/EMNLP2026/llm_agent/apex_distillation_of_agent_procedural_experience_for_adaptive_deep_research_q/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1105/)  
 **代码**: [https://github.com/J-Ding519/APEx](https://github.com/J-Ding519/APEx)  

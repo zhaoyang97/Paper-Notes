@@ -13,8 +13,12 @@ tags:
   - "虚假相关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COPO: Causal-Oriented Policy Optimization for Hallucinations of MLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/](https://papernotes.org/CVPR2026/hallucination/copo_causal-oriented_policy_optimization_for_hallucinations_of_mllms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_COPO_Causal-Oriented_Policy_Optimization_for_Hallucinations_of_MLLMs_CVPR_2026_paper.html)  
 **代码**: 待开源（原文称 "The code will be available at COPO"，未给出实际链接）  

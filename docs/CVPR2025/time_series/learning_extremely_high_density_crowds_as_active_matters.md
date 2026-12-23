@@ -13,8 +13,12 @@ tags:
   - "光流预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Extremely High Density Crowds as Active Matters
 
+**网页版**: [https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/](https://papernotes.org/CVPR2025/time_series/learning_extremely_high_density_crowds_as_active_matters/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12168](https://arxiv.org/abs/2503.12168)  
 **代码**: 无  

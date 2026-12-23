@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Through the Brain: New Insights from Decoding Visual Stimuli with fMRI
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/](https://papernotes.org/ICLR2026/medical_imaging/seeing_through_the_brain_new_insights_from_decoding_visual_stimuli_with_fmri/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=88ZLp7xYxw](https://openreview.net/forum?id=88ZLp7xYxw)  
 **代码**: https://github.com/GraphmindDartmouth/PRISM  

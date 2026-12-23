@@ -13,8 +13,12 @@ tags:
   - "密码学下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limitations on Autoregressive Token Generation via Sequential Sampling
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/](https://papernotes.org/ICLR2027/learning_theory/limitations_on_autoregressive_token_generation_via_sequential_sampling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14615](https://arxiv.org/abs/2610.14615)  
 **OpenReview**: [https://openreview.net/forum?id=uMSfj7qk4w](https://openreview.net/forum?id=uMSfj7qk4w)  

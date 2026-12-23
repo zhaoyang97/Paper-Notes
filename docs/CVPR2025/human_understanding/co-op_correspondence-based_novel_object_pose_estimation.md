@@ -13,8 +13,12 @@ tags:
   - "概率流回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Co-op: Correspondence-based Novel Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/](https://papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17731](https://arxiv.org/abs/2503.17731)  
 **代码**: 有（推断，NAVER LABS）  

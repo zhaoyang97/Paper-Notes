@@ -13,8 +13,12 @@ tags:
   - "机器人策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViPRA: Video Prediction for Robot Actions
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/](https://papernotes.org/ICLR2026/robotics/vipra_video_prediction_for_robot_actions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w3Ik8HUyTT](https://openreview.net/forum?id=w3Ik8HUyTT)  
 **论文**: [vipra-project.github.io](https://vipra-project.github.io)  

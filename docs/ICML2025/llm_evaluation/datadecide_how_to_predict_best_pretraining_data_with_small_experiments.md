@@ -7,7 +7,12 @@ tags:
   - "LLM评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataDecide: How to Predict Best Pretraining Data with Small Experiments
+
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/](https://papernotes.org/ICML2025/llm_evaluation/datadecide_how_to_predict_best_pretraining_data_with_small_experiments/)  
 
 | 属性 | 内容 |
 |------|------|

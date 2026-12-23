@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Action Chunking at Inference-time for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/](https://papernotes.org/CVPR2026/robotics/adaptive_action_chunking_at_inference-time_for_vision-language-action_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04161](https://arxiv.org/abs/2604.04161)  
 **代码**: [https://lance-lot.github.io/adaptive-chunking.github.io/](https://lance-lot.github.io/adaptive-chunking.github.io/)  

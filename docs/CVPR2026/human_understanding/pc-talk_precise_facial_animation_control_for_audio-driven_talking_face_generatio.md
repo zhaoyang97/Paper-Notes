@@ -13,8 +13,12 @@ tags:
   - "说话风格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PC-Talk: Precise Facial Animation Control for Audio-Driven Talking Face Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/](https://papernotes.org/CVPR2026/human_understanding/pc-talk_precise_facial_animation_control_for_audio-driven_talking_face_generatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PC-Talk_Precise_Facial_Animation_Control_for_Audio-Driven_Talking_Face_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bq-wang0511.github.io/PC-Talk/)  

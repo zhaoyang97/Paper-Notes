@@ -13,8 +13,12 @@ tags:
   - "训练与采样加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAGA: Gaussianity-Aware Gaussian Approximation for Efficient 3D Molecular Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/](https://papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q9gz8lVyAi](https://openreview.net/forum?id=Q9gz8lVyAi)  
 **代码**: [https://github.com/QuJX/GAGA](https://github.com/QuJX/GAGA)  

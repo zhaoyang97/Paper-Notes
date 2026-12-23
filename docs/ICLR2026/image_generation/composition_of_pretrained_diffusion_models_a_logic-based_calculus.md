@@ -13,8 +13,12 @@ tags:
   - "概念规避"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Composition of Pretrained Diffusion Models: A Logic-Based Calculus
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/](https://papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ADLiUSC7Qm](https://openreview.net/forum?id=ADLiUSC7Qm)  
 **代码**: https://github.com/Aalto-QuML/logic-diffusion-composition  

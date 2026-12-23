@@ -13,8 +13,12 @@ tags:
   - "文本假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExtrinSplat: Decoupling Geometry and Semantics for Open-Vocabulary Understanding in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/](https://papernotes.org/CVPR2026/3d_understanding/extrinsplat_decoupling_geometry_and_semantics_for_open-vocabulary_understanding_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.22225](https://arxiv.org/abs/2509.22225)  
 **代码**: 无  

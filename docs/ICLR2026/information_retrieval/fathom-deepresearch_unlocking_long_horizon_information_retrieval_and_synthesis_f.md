@@ -14,8 +14,12 @@ tags:
   - "报告合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/](https://papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FS1KoskTtD](https://openreview.net/forum?id=FS1KoskTtD)  
 **代码**: [https://github.com/FractalAIResearchLabs/Fathom-DeepResearch](https://github.com/FractalAIResearchLabs/Fathom-DeepResearch)  

@@ -13,8 +13,12 @@ tags:
   - "开放集检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Show, Don't Tell: Detecting Novel Objects by Watching Human Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/](https://papernotes.org/CVPR2025/object_detection/show_dont_tell_detecting_novel_objects_by_watching_human_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12751](https://arxiv.org/abs/2603.12751)  
 **代码**: 无  

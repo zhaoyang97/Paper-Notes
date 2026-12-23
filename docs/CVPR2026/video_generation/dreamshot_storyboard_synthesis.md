@@ -13,8 +13,12 @@ tags:
   - "注意力约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamShot: Personalized Storyboard Synthesis with Video Diffusion Prior
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/](https://papernotes.org/CVPR2026/video_generation/dreamshot_storyboard_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.17195](https://arxiv.org/abs/2604.17195)  
 **代码**: [https://ll3rd.github.io/DreamShot/](https://ll3rd.github.io/DreamShot/)  

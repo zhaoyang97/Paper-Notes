@@ -14,8 +14,12 @@ tags:
   - "无监督跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Inference for Cyclic Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/](https://papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1jWNZ1Zqg](https://openreview.net/forum?id=c1jWNZ1Zqg)  
 **代码**: 有（CycleGN 与 CycleTrack 源码公开，论文未给具体链接）  

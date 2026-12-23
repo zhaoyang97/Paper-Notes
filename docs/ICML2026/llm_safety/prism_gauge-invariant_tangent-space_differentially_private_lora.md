@@ -13,8 +13,12 @@ tags:
   - "DP-SGD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Gauge-Invariant Tangent-Space Differentially Private LoRA
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/](https://papernotes.org/ICML2026/llm_safety/prism_gauge-invariant_tangent-space_differentially_private_lora/)  
 **会议**: ICML2026 Oral  
 **arXiv**: [2606.00944](https://arxiv.org/abs/2606.00944)  
 **代码**: https://github.com/osu-srml/PRISM-DP-LoRA  

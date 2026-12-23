@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Quality-Utility Paradox: Why High-Reward Data Impairs Small Model Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/](https://papernotes.org/ICML2026/llm_reasoning/the_quality-utility_paradox_why_high-reward_data_impairs_small_model_mathematica/)  
 **会议**: ICML2026  
 **arXiv**: [2606.16152](https://arxiv.org/abs/2606.16152)  
 **代码**: https://github.com/Dracoqhl/Quality-Utility-Paradox  

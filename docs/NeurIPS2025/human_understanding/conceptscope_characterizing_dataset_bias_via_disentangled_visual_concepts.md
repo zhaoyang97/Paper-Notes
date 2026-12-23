@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptScope: Characterizing Dataset Bias via Disentangled Visual Concepts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/](https://papernotes.org/NeurIPS2025/human_understanding/conceptscope_characterizing_dataset_bias_via_disentangled_visual_concepts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26186](https://arxiv.org/abs/2510.26186)  
 **代码**: [GitHub](https://github.com/jjho-choi/ConceptScope)  

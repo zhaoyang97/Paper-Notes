@@ -13,8 +13,12 @@ tags:
   - "运筹学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BPP-Search: Enhancing Tree of Thought Reasoning for Mathematical Modeling Problem Solving
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/](https://papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.17404](https://arxiv.org/abs/2411.17404)  
 **代码**: [https://github.com/LLM4OR/StructuredOR](https://github.com/LLM4OR/StructuredOR)  

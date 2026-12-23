@@ -13,8 +13,12 @@ tags:
   - "动态参数更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LDT: Layer-Decomposition Training Makes Networks More Generalizable
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/](https://papernotes.org/ICLR2026/optimization/ldt_layer-decomposition_training_makes_networks_more_generalizable/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jLpjcY1iry](https://openreview.net/forum?id=jLpjcY1iry)  
 **代码**: https://github.com/ZaizuoTang/LDT  

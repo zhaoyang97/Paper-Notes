@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOPE: Hand-Object Pressure Estimation from Monocular Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/](https://papernotes.org/NeurIPS2026/human_understanding/hope_hand_object_pressure_estimation_from_monocular_videos/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.06192](https://arxiv.org/abs/2608.06192)  
 **代码**: [https://github.com/subin6/page-hope](https://github.com/subin6/page-hope)  

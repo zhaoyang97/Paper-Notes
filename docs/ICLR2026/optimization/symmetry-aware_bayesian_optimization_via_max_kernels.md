@@ -13,8 +13,12 @@ tags:
   - "PSD 投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Symmetry-Aware Bayesian Optimization via Max Kernels
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/](https://papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zUbBaWAM1Q](https://openreview.net/forum?id=zUbBaWAM1Q)  
 **代码**: https://github.com/abardou/max-kernel  

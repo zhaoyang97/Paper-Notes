@@ -13,8 +13,12 @@ tags:
   - "分类器掩蔽"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Neighbors: Category Extrapolation for Long-Tail Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/](https://papernotes.org/CVPR2025/social_computing/learning_from_neighbors_category_extrapolation_for_long-tail_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.15980](https://arxiv.org/abs/2410.15980)  
 **代码**: 待公开  

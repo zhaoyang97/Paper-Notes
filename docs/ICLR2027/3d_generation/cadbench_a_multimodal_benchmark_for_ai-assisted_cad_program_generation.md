@@ -13,8 +13,12 @@ tags:
   - "几何保真度评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/](https://papernotes.org/ICLR2027/3d_generation/cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.10873](https://arxiv.org/abs/2605.10873)  
 **OpenReview**: [https://openreview.net/forum?id=sl18wlwHr6](https://openreview.net/forum?id=sl18wlwHr6)  

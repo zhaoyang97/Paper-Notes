@@ -13,8 +13,12 @@ tags:
   - "CognitiveBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Multi-Dimensional Cognitive States in Large Language Models under Cognitive Crowding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/](https://papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17174](https://arxiv.org/abs/2604.17174)  
 **代码**: [GitHub](https://github.com/Chips98/HyCoLLM_for_ACL2026)  

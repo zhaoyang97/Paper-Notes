@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAST: A Retrieval Augmented Spatio-Temporal Framework for Traffic Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/](https://papernotes.org/AAAI2026/autonomous_driving/rast_a_retrieval_augmented_spatio-temporal_framework_for_traffic_prediction/)  
 **会议**: AAAI2026  
 **arXiv**: [2508.16623](https://arxiv.org/abs/2508.16623)  
 **代码**: [RWLinno/RAST](https://github.com/RWLinno/RAST)  

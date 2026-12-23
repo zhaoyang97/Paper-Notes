@@ -13,8 +13,12 @@ tags:
   - "语义传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATRIX: Mask Track Alignment for Interaction-aware Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/](https://papernotes.org/ICLR2026/video_generation/matrix_mask_track_alignment_for_interaction-aware_video_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lhVrFEssk5](https://openreview.net/forum?id=lhVrFEssk5)  
 **代码**: 待确认  

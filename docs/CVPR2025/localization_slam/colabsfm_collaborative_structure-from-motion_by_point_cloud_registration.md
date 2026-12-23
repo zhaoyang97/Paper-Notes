@@ -13,8 +13,12 @@ tags:
   - "三维重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColabSfM: Collaborative Structure-from-Motion by Point Cloud Registration
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/](https://papernotes.org/CVPR2025/localization_slam/colabsfm_collaborative_structure-from-motion_by_point_cloud_registration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17093](https://arxiv.org/abs/2503.17093)  
 **代码**: [https://github.com/EricssonResearch/ColabSfM](https://github.com/EricssonResearch/ColabSfM)  

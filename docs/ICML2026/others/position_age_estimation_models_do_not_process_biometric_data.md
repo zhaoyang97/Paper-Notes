@@ -12,8 +12,12 @@ tags:
   - "AI Regulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Age Estimation Models Do Not Process Biometric Data
 
+**网页版**: [https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/](https://papernotes.org/ICML2026/others/position_age_estimation_models_do_not_process_biometric_data/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17347](https://arxiv.org/abs/2605.17347)  
 **代码**: 暂无  

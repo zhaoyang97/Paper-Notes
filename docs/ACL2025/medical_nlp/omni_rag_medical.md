@@ -13,8 +13,12 @@ tags:
   - "knowledge base"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/omni_rag_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Omni-RAG: Comprehensive Retrieval-Augmented Generation for Large Language Models in Medical Applications
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/omni_rag_medical/](https://papernotes.org/ACL2025/medical_nlp/omni_rag_medical/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02460](https://arxiv.org/abs/2501.02460)  
 **代码**: [https://github.com/Jack-ZC8/Omni-RAG-Medical](https://github.com/Jack-ZC8/Omni-RAG-Medical)  

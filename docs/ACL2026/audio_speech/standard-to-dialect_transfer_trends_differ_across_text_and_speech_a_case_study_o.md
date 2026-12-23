@@ -13,8 +13,12 @@ tags:
   - "德语方言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Standard-to-Dialect Transfer Trends Differ across Text and Speech: A Case Study on Intent and Topic Classification in German Dialects
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/](https://papernotes.org/ACL2026/audio_speech/standard-to-dialect_transfer_trends_differ_across_text_and_speech_a_case_study_o/)  
 **会议**: ACL2026  
 **arXiv**: [2510.07890](https://arxiv.org/abs/2510.07890)  
 **代码**: https://github.com/mainlp/dialects-text-vs-speech  

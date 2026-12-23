@@ -13,8 +13,12 @@ tags:
   - "数据污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying the Achilles' Heel: An Iterative Method for Dynamically Uncovering Factual Errors in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/](https://papernotes.org/ACL2026/llm_evaluation/identifying_the_achilles_heel_an_iterative_method_for_dynamically_uncovering_fac/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2401.00761](https://arxiv.org/abs/2401.00761)  
 **代码**: <https://github.com/Mysterchan/HalluHunter>  

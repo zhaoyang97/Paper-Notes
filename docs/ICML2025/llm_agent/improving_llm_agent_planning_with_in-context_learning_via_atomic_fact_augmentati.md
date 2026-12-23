@@ -12,8 +12,12 @@ tags:
   - "world model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/](https://papernotes.org/ICML2025/llm_agent/improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.09171](https://arxiv.org/abs/2506.09171)  
 **代码**: 待确认  

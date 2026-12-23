@@ -13,8 +13,12 @@ tags:
   - "DAPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Formal Proofs of Combinatorial Identities via Wilf–Zeilberger Guidance and LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/](https://papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04472](https://arxiv.org/abs/2605.04472)  
 **代码**: 暂未公开  

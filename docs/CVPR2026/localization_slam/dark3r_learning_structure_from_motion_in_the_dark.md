@@ -14,8 +14,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dark3R: Learning Structure from Motion in the Dark
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/](https://papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.05330](https://arxiv.org/abs/2603.05330)  
 **代码**: [项目主页](https://andrewguo.com/pub/dark3r)  

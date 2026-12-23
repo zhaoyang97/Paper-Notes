@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Important Example Mining for Reinforcement Finetuning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/](https://papernotes.org/CVPR2026/llm_reasoning/dynamic_important_example_mining_for_reinforcement_finetuning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Dynamic_Important_Example_Mining_for_Reinforcement_Finetuning_CVPR_2026_paper.html)  
 **代码**: https://github.com/hrtan/DIEM  

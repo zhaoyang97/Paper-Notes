@@ -13,8 +13,12 @@ tags:
   - "版权验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NGS-Marker: Robust Native Watermarking for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yli4zJhJB0](https://openreview.net/forum?id=yli4zJhJB0)  
 **代码**: 待确认  

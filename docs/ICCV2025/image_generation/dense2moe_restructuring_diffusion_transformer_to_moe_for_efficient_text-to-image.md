@@ -13,8 +13,12 @@ tags:
   - "FLUX"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense2MoE: Restructuring Diffusion Transformer to MoE for Efficient Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/](https://papernotes.org/ICCV2025/image_generation/dense2moe_restructuring_diffusion_transformer_to_moe_for_efficient_text-to-image/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.09094](https://arxiv.org/abs/2510.09094)  
 **代码**: 无  

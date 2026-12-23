@@ -12,8 +12,12 @@ tags:
   - "选择路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoToR: Towards More Reliable Responses for Order-Invariant Inputs
 
+**网页版**: [https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/](https://papernotes.org/ACL2025/others/rotor_towards_more_reliable_responses_for_order-invariant_inputs/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.08662](https://arxiv.org/abs/2502.08662)  
 **代码**: 有 ([https://github.com/soyoung97/RoToR](https://github.com/soyoung97/RoToR))  

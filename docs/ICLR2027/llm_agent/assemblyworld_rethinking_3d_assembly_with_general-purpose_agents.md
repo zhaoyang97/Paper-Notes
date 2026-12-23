@@ -13,8 +13,12 @@ tags:
   - "跨领域评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AssemblyWorld: Rethinking 3D Assembly with General-Purpose Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/](https://papernotes.org/ICLR2027/llm_agent/assemblyworld_rethinking_3d_assembly_with_general-purpose_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.40353](https://arxiv.org/abs/2609.40353)  
 **OpenReview**: [https://openreview.net/forum?id=UbWa5tcebQ](https://openreview.net/forum?id=UbWa5tcebQ)  

@@ -14,8 +14,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improved Sample Complexity for Private Nonsmooth Nonconvex Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/](https://papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/)  
 **会议**: ICML2025  
 **arXiv**: [2410.05880](https://arxiv.org/abs/2410.05880)  
 **代码**: 无（理论工作）  

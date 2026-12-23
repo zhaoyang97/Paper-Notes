@@ -14,8 +14,12 @@ tags:
   - "分布外检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating the Latent Space Dynamics of Neural Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/](https://papernotes.org/ICLR2026/learning_theory/navigating_the_latent_space_dynamics_of_neural_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Zunww3FHPU](https://openreview.net/forum?id=Zunww3FHPU)  
 **代码**: 未开源（文中承诺接收后开源）  

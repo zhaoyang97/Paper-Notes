@@ -14,8 +14,12 @@ tags:
   - "SeleKT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Learning of Diverse Code Edits (NextCoder)
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/](https://papernotes.org/ICML2025/code_intelligence/robust_learning_of_diverse_code_edits/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.03656](https://arxiv.org/abs/2503.03656)  
 **代码**: [aka.ms/nextcoder](https://aka.ms/nextcoder)  

@@ -13,8 +13,12 @@ tags:
   - "训练-推理对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RADE: Random Add-Drop Edge as a Regularizer
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/](https://papernotes.org/ICML2026/graph_learning/rade_random_add-drop_edge_as_a_regularizer/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00757](https://arxiv.org/abs/2606.00757)  
 **代码**: https://github.com/Danial-sb/RADE  

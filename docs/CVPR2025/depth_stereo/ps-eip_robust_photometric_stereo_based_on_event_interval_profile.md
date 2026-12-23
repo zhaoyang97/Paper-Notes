@@ -13,8 +13,12 @@ tags:
   - "事件间隔轮廓"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PS-EIP: Robust Photometric Stereo Based on Event Interval Profile
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/](https://papernotes.org/CVPR2025/depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18341](https://arxiv.org/abs/2503.18341)  
 **代码**: 无  

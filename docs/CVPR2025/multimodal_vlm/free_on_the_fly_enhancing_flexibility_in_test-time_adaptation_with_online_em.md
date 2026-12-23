@@ -13,8 +13,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free on the Fly: Enhancing Flexibility in Test-Time Adaptation with Online EM
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/](https://papernotes.org/CVPR2025/multimodal_vlm/free_on_the_fly_enhancing_flexibility_in_test-time_adaptation_with_online_em/)  
 **会议**: CVPR 2025  
 **arXiv**: [2507.06973](https://arxiv.org/abs/2507.06973)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation by Causal Trimming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/](https://papernotes.org/NeurIPS2025/others/test-time_adaptation_by_causal_trimming/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11133](https://arxiv.org/abs/2510.11133)  
 **代码**: [GitHub](https://github.com/NancyQuris/TACT)  

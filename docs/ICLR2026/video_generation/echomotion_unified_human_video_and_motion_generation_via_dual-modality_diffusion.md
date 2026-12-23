@@ -13,8 +13,12 @@ tags:
   - "联合分布建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoMotion: Unified Human Video and Motion Generation via Dual-Modality Diffusion Transformer
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/](https://papernotes.org/ICLR2026/video_generation/echomotion_unified_human_video_and_motion_generation_via_dual-modality_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eflUxFmIhZ](https://openreview.net/forum?id=eflUxFmIhZ)  
 **代码**: [项目主页](https://yuxiaoyang23.github.io/EchoMotion-webpage/)  

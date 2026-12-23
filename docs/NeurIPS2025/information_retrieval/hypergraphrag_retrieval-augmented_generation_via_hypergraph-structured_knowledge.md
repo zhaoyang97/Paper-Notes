@@ -13,8 +13,12 @@ tags:
   - "图谱检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperGraphRAG: Retrieval-Augmented Generation via Hypergraph-Structured Knowledge Representation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/](https://papernotes.org/NeurIPS2025/information_retrieval/hypergraphrag_retrieval-augmented_generation_via_hypergraph-structured_knowledge/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.21322](https://arxiv.org/abs/2503.21322)  
 **代码**: [GitHub](https://github.com/LHRLAB/HyperGraphRAG)  

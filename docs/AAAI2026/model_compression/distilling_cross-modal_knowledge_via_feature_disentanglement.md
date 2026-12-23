@@ -13,8 +13,12 @@ tags:
   - "共享分类器对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Cross-Modal Knowledge via Feature Disentanglement
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/](https://papernotes.org/AAAI2026/model_compression/distilling_cross-modal_knowledge_via_feature_disentanglement/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19887](https://arxiv.org/abs/2511.19887)  
 **代码**: [GitHub](https://github.com/Johumliu/FD-CMKD)  

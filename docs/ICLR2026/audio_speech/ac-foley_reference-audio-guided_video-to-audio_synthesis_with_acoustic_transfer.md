@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/ac-foley_reference-audio-guided_video-to-audio_synthesis_with_acoustic_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AC-Foley: Reference-Audio-Guided Video-to-Audio Synthesis with Acoustic Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/ac-foley_reference-audio-guided_video-to-audio_synthesis_with_acoustic_transfer/](https://papernotes.org/ICLR2026/audio_speech/ac-foley_reference-audio-guided_video-to-audio_synthesis_with_acoustic_transfer/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.15597](https://arxiv.org/abs/2603.15597)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedback World Model Enables Precise Guidance of Diffusion Policy
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/](https://papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15705](https://arxiv.org/abs/2605.15705)  
 **代码**: [https://ntumars.github.io/Feedback_World_Model/](https://ntumars.github.io/Feedback_World_Model/)  

@@ -13,8 +13,12 @@ tags:
   - "多模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Error-driven Data-efficient Large Multimodal Model Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/](https://papernotes.org/ACL2025/multimodal_vlm/error-driven_data-efficient_large_multimodal_model_tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.15652](https://arxiv.org/abs/2412.15652)  
 **代码**: 无  

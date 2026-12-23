@@ -13,8 +13,12 @@ tags:
   - "pictorial thinking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbductiveMLLM: Boosting Visual Abductive Reasoning Within MLLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/](https://papernotes.org/AAAI2026/vlm_reasoning/abductivemllm_boosting_visual_abductive_reasoning_within_mll/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2601.02771](https://arxiv.org/abs/2601.02771)  
 **代码**: [https://github.com/ChangPtR/AbdMLLM](https://github.com/ChangPtR/AbdMLLM)  

@@ -14,8 +14,12 @@ tags:
   - "节点删除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Graph Unlearning Ready for Practice? A Benchmark on Efficiency, Utility, and Forgetting
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/](https://papernotes.org/ICLR2026/graph_learning/is_graph_unlearning_ready_for_practice_a_benchmark_on_efficiency_utility_and_for/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gSPkuTTWgU](https://openreview.net/forum?id=gSPkuTTWgU)  
 **代码**: [https://github.com/idea-iitd/Unlearning_Benchmark](https://github.com/idea-iitd/Unlearning_Benchmark)  

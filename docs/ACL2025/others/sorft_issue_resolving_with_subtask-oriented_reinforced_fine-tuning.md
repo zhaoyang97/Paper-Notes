@@ -12,8 +12,12 @@ tags:
   - "SWE-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SoRFT: Issue Resolving with Subtask-oriented Reinforced Fine-Tuning
 
+**网页版**: [https://papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/](https://papernotes.org/ACL2025/others/sorft_issue_resolving_with_subtask-oriented_reinforced_fine-tuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20127](https://arxiv.org/abs/2502.20127)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Demonstrations via Capability-Aware Goal Sampling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_from_demonstrations_via_capability-aware_goal_sampling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.08731](https://arxiv.org/abs/2601.08731)  
 **代码**: [GitHub](https://github.com/RU-Automated-Reasoning-Group/Cago)  

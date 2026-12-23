@@ -13,8 +13,12 @@ tags:
   - "奖励模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linguistic Generalizability of Test-Time Scaling in Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/](https://papernotes.org/ACL2025/llm_reasoning/mclm_multilingual_test_time_scaling/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.17407](https://arxiv.org/abs/2502.17407)  
 **代码**: [https://github.com/gauss5930/MCLM](https://github.com/gauss5930/MCLM)  

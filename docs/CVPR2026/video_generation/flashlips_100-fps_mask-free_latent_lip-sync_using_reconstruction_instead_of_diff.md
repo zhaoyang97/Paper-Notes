@@ -13,8 +13,12 @@ tags:
   - "实时生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlashLips: 100-FPS Mask-Free Latent Lip-Sync using Reconstruction Instead of Diffusion or GANs
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/](https://papernotes.org/CVPR2026/video_generation/flashlips_100-fps_mask-free_latent_lip-sync_using_reconstruction_instead_of_diff/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zinonos_FlashLips_100-FPS_Mask-Free_Latent_Lip-Sync_using_Reconstruction_Instead_of_Diffusion_CVPR_2026_paper.html)  
 **代码**: 未公开  

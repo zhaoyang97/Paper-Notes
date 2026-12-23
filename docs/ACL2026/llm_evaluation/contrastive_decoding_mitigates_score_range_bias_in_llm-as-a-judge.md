@@ -13,8 +13,12 @@ tags:
   - "模型家族偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contrastive Decoding Mitigates Score Range Bias in LLM-as-a-Judge
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/](https://papernotes.org/ACL2026/llm_evaluation/contrastive_decoding_mitigates_score_range_bias_in_llm-as-a-judge/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.18196](https://arxiv.org/abs/2510.18196)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "MLP/LSTM检测器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFE: Multitask Failure Detection for Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/](https://papernotes.org/NeurIPS2025/robotics/safe_multitask_failure_detection_for_vision-language-action_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09937](https://arxiv.org/abs/2506.09937)  
 **代码**: [https://vla-safe.github.io/](https://vla-safe.github.io/)  

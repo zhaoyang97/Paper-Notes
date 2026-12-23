@@ -13,8 +13,12 @@ tags:
   - "wsd 调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GradPower: Powering Gradients for Faster Language Model Pre-Training
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/](https://papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.24275](https://arxiv.org/abs/2505.24275)  
 **代码**: 论文未明确给出仓库链接  

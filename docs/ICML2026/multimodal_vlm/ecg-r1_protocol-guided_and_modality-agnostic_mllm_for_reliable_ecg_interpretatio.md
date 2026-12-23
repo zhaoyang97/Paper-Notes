@@ -13,8 +13,12 @@ tags:
   - "过程奖励 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECG-R1: Protocol-Guided and Modality-Agnostic MLLM for Reliable ECG Interpretation
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/](https://papernotes.org/ICML2026/multimodal_vlm/ecg-r1_protocol-guided_and_modality-agnostic_mllm_for_reliable_ecg_interpretatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04279](https://arxiv.org/abs/2602.04279)  
 **代码**: 论文声明开源 (Code is available at here)  

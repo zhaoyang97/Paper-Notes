@@ -15,8 +15,12 @@ tags:
   - "结构质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Format as a Prior: Quantifying and Analyzing Bias in LLMs for Heterogeneous Data
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/](https://papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.15793](https://arxiv.org/abs/2508.15793)  
 **代码**: [github.com/NLPGM/Format-as-a-prior](https://github.com/NLPGM/Format-as-a-prior)  

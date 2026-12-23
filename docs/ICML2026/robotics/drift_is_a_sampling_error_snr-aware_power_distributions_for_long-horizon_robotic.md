@@ -14,8 +14,12 @@ tags:
   - "元认知控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drift is a Sampling Error: SNR-Aware Power Distributions for Long-Horizon Robotic Planning
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/](https://papernotes.org/ICML2026/robotics/drift_is_a_sampling_error_snr-aware_power_distributions_for_long-horizon_robotic/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09537](https://arxiv.org/abs/2605.09537)  
 **代码**: 无  

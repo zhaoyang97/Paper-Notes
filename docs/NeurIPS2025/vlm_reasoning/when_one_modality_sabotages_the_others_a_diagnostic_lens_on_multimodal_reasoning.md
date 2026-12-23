@@ -13,8 +13,12 @@ tags:
   - "诊断框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When One Modality Sabotages the Others: A Diagnostic Lens on Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/](https://papernotes.org/NeurIPS2025/vlm_reasoning/when_one_modality_sabotages_the_others_a_diagnostic_lens_on_multimodal_reasoning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02794](https://arxiv.org/abs/2511.02794)  
 **代码**: 无  

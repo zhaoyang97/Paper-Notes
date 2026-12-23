@@ -13,8 +13,12 @@ tags:
   - "夸克胶子等离子体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Representation Learning in Heavy-Ion Collisions with MaskPoint Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/](https://papernotes.org/NeurIPS2025/physics/latent_representation_learning_in_heavy-ion_collisions_with_maskpoint_transforme/)  
 **会议**: NEURIPS2025 (Workshop: ML and Physical Sciences)  
 **arXiv**: [2510.06691](https://arxiv.org/abs/2510.06691)  
 **代码**: [https://github.com/Giovanni-Sforza/MaskPoint-AMPT](https://github.com/Giovanni-Sforza/MaskPoint-AMPT)  

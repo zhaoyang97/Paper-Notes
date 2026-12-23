@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Audio-Visual Navigation in Continuous Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/](https://papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19660](https://arxiv.org/abs/2603.19660)  
 **代码**: [https://github.com/yichenzeng24/SAVN-CE](https://github.com/yichenzeng24/SAVN-CE)  

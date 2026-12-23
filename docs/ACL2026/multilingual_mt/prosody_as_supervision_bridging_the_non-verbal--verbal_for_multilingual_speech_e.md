@@ -13,8 +13,12 @@ tags:
   - "跨语言情感迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prosody as Supervision: Bridging the Non-Verbal–Verbal for Multilingual Speech Emotion Recognition
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/](https://papernotes.org/ACL2026/multilingual_mt/prosody_as_supervision_bridging_the_non-verbal--verbal_for_multilingual_speech_e/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17647](https://arxiv.org/abs/2604.17647)  
 **代码**: [Project Page](https://helixometry.github.io/NOVA-ARC---ACL26/)  

@@ -13,8 +13,12 @@ tags:
   - "后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRIMU: Uncertainty Estimation for Novel Views in Gaussian Splatting from Primitive-Based Representations of Error and Coverage
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/](https://papernotes.org/CVPR2026/3d_reconstruction/primu_uncertainty_estimation_for_novel_views_in_gaussian_splatting_from_primitiv/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gottwald_PRIMU_Uncertainty_Estimation_for_Novel_Views_in_Gaussian_Splatting_from_CVPR_2026_paper.html)  
 **代码**: https://osvia.org/PRIMU  

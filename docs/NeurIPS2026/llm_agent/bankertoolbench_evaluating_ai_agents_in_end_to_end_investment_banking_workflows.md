@@ -12,8 +12,12 @@ tags:
   - "Agent-as-a-Judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/](https://papernotes.org/NeurIPS2026/llm_agent/bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11304](https://arxiv.org/abs/2604.11304)  
 **OpenReview**: [https://openreview.net/forum?id=lPjj0sxRGD](https://openreview.net/forum?id=lPjj0sxRGD)  

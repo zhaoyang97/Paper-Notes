@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.01128](https://arxiv.org/abs/2409.01128)  
 **代码**: [有 (GitHub)](https://github.com/jinglin-liang/DDDR)  

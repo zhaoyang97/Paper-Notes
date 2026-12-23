@@ -13,8 +13,12 @@ tags:
   - "conformal risk control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Sample is Enough to Make Conformal Prediction Robust
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/](https://papernotes.org/NeurIPS2025/optimization/one_sample_is_enough_to_make_conformal_prediction_robust/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.16553](https://arxiv.org/abs/2506.16553)  
 **代码**: 无  

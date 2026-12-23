@@ -13,8 +13,12 @@ tags:
   - "隐状态动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsatz: Evaluating Scientific Discovery Without a Given Ansatz
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/](https://papernotes.org/ICLR2027/llm_evaluation/unsatz_evaluating_scientific_discovery_without_a_given_ansatz/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.03713](https://arxiv.org/abs/2611.03713)  
 **OpenReview**: [https://openreview.net/forum?id=9dnx1Dixlv](https://openreview.net/forum?id=9dnx1Dixlv)  

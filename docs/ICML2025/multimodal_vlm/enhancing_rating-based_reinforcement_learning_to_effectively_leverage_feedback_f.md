@@ -13,8 +13,12 @@ tags:
   - "AI Feedback"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERL-VLM: Enhancing Rating-Based RL to Leverage Feedback from Large VLMs
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/](https://papernotes.org/ICML2025/multimodal_vlm/enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/)  
 **会议**: ICML2025  
 **arXiv**: [2506.12822](https://arxiv.org/abs/2506.12822)  
 **代码**: [tunglm2203/erlvlm](https://github.com/tunglm2203/erlvlm)  

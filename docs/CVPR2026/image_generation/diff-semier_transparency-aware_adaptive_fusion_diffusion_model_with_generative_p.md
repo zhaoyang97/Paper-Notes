@@ -13,8 +13,12 @@ tags:
   - "人脸修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diff-SemiER: Transparency-Aware Adaptive Fusion Diffusion Model with Generative Prior for Semi-Transparent Eyeglasses Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/](https://papernotes.org/CVPR2026/image_generation/diff-semier_transparency-aware_adaptive_fusion_diffusion_model_with_generative_p/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Diff-SemiER_Transparency-Aware_Adaptive_Fusion_Diffusion_Model_with_Generative_Prior_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/JiahaoLi03/Diff-SemiER  

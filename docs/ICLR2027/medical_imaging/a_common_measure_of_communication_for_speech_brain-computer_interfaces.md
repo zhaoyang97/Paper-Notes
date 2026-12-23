@@ -13,8 +13,12 @@ tags:
   - "词表选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Common Measure of Communication for Speech Brain-Computer Interfaces
 
+**网页版**: [https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/](https://papernotes.org/ICLR2027/medical_imaging/a_common_measure_of_communication_for_speech_brain-computer_interfaces/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.02887](https://arxiv.org/abs/2609.02887)  
 **OpenReview**: [https://openreview.net/forum?id=ttj5xR0Agb](https://openreview.net/forum?id=ttj5xR0Agb)  

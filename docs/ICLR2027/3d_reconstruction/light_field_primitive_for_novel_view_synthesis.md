@@ -13,8 +13,12 @@ tags:
   - "统一光学渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Field Primitive for Novel View Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/](https://papernotes.org/ICLR2027/3d_reconstruction/light_field_primitive_for_novel_view_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.31198](https://arxiv.org/abs/2609.31198)  
 **OpenReview**: [https://openreview.net/forum?id=86vBQaO1Gs](https://openreview.net/forum?id=86vBQaO1Gs)  

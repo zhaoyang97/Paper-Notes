@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Dynamic Visual Experience from Calcium Imaging via Cell-Pattern-Aware Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/](https://papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=z9kAjjRejs](https://openreview.net/forum?id=z9kAjjRejs)  
 **代码**: 待确认  

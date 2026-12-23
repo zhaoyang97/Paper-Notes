@@ -13,8 +13,12 @@ tags:
   - "全开源基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Audio-Visual Flamingo: Open Audio-Visual Intelligence for Long and Complex Videos
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/](https://papernotes.org/NeurIPS2026/audio_speech/audio-visual_flamingo_open_audio-visual_intelligence_for_long_and_complex_videos/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.16107](https://arxiv.org/abs/2607.16107)  
 **OpenReview**: [https://openreview.net/forum?id=H4Lfwx7aXK](https://openreview.net/forum?id=H4Lfwx7aXK)  

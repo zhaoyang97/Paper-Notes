@@ -13,8 +13,12 @@ tags:
   - "长时滚动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Coarsening for Multigrid Graph Neural Surrogates
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/](https://papernotes.org/ICML2026/graph_learning/physics-informed_coarsening_for_multigrid_graph_neural_surrogates/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31013](https://arxiv.org/abs/2605.31013)  
 **代码**: [项目主页](https://sites.google.com/view/physics-informed-coarsening)  

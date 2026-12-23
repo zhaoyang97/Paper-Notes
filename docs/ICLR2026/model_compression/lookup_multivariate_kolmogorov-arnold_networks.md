@@ -13,8 +13,12 @@ tags:
   - "CUDA kernel"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lookup multivariate Kolmogorov-Arnold Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/](https://papernotes.org/ICLR2026/model_compression/lookup_multivariate_kolmogorov-arnold_networks/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/schwallergroup/lmkan](https://github.com/schwallergroup/lmkan)  
 **领域**: 模型压缩 / 高效推理  

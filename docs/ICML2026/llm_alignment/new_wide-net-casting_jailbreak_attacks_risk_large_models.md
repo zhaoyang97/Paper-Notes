@@ -13,8 +13,12 @@ tags:
   - "对抗样本生成器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Wide-Net-Casting Jailbreak Attacks Risk Large Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/](https://papernotes.org/ICML2026/llm_alignment/new_wide-net-casting_jailbreak_attacks_risk_large_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17128](https://arxiv.org/abs/2605.17128)  
 **代码**: 论文中标注 "Code is available here"，仓库链接未在正文中显式给出  

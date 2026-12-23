@@ -13,8 +13,12 @@ tags:
   - "毒性关联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncovering Strategic Egoism Behaviors in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/](https://papernotes.org/NeurIPS2025/social_computing/uncovering_strategic_egoism_behaviors_in_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.09920](https://arxiv.org/abs/2511.09920)  
 **代码**: [SEBench](https://anonymous.4open.science/r/SEBench-3E36)  

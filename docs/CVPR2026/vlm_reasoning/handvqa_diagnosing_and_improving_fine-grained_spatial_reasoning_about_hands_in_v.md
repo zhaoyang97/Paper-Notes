@@ -13,8 +13,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HandVQA: Diagnosing and Improving Fine-Grained Spatial Reasoning about Hands in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/](https://papernotes.org/CVPR2026/vlm_reasoning/handvqa_diagnosing_and_improving_fine-grained_spatial_reasoning_about_hands_in_v/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26362](https://arxiv.org/abs/2603.26362)  
 **代码**: [https://kcsayem.github.io/handvqa/](https://kcsayem.github.io/handvqa/)  

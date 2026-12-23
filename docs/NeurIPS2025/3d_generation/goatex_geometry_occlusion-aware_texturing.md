@@ -13,8 +13,12 @@ tags:
   - "多层纹理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOATex: Geometry & Occlusion-Aware Texturing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/](https://papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.23051](https://arxiv.org/abs/2511.23051)  
 **代码**: 项目主页有展示，代码待确认  

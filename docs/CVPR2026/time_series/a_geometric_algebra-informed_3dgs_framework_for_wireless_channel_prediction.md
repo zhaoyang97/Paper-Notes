@@ -13,8 +13,12 @@ tags:
   - "RSSI/空间谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GAI-GS：用几何代数注意力把光线-物体交互注入 3DGS 的无线信道预测框架
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/](https://papernotes.org/CVPR2026/time_series/a_geometric_algebra-informed_3dgs_framework_for_wireless_channel_prediction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19065](https://arxiv.org/abs/2605.19065)  
 **代码**: 数据集已开源 https://huggingface.co/datasets/NorahCS/GAT-series_Dataset （代码未明确放出）  

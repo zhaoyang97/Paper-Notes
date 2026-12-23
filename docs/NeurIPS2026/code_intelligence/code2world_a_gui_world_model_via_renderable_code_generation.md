@@ -13,8 +13,12 @@ tags:
   - "智能体规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code2World: A GUI World Model via Renderable Code Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/code2world_a_gui_world_model_via_renderable_code_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09856](https://arxiv.org/abs/2602.09856)  
 **OpenReview**: [https://openreview.net/forum?id=aG2jCapnlk](https://openreview.net/forum?id=aG2jCapnlk)  

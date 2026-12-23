@@ -13,8 +13,12 @@ tags:
   - "数据安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Programming by Backprop: An Instruction is Worth 100 Examples when Finetuning LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/](https://papernotes.org/ICLR2026/llm_pretraining/programming_by_backprop_an_instruction_is_worth_100_examples_when_finetuning_llm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y1OWj26FCo](https://openreview.net/forum?id=y1OWj26FCo)  
 **代码**: https://github.com/jonathan-cook235/Programming-by-Backprop  

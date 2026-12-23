@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concise and Sufficient Sub-Sentence Citations for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/](https://papernotes.org/EMNLP2026/information_retrieval/concise_and_sufficient_sub_sentence_citations_for_retrieval_augmented_generat/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1082/)  
 **代码**: [https://github.com/chen-kkk/cs-citation](https://github.com/chen-kkk/cs-citation)  

@@ -13,8 +13,12 @@ tags:
   - "问卷预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Based Alternatives to LLMs for Human Simulation
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/](https://papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.02135](https://arxiv.org/abs/2511.02135)  
 **代码**: [GitHub](https://github.com/schang-lab/gems)  

@@ -13,8 +13,12 @@ tags:
   - "W4A4"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/](https://papernotes.org/ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=nFjj8NEBqv](https://openreview.net/forum?id=nFjj8NEBqv)  
 **代码**: https://github.com/acalabys/SERQ  

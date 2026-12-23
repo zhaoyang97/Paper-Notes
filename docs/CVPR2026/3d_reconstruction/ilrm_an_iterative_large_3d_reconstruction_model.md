@@ -13,8 +13,12 @@ tags:
   - "视点嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLRM: An Iterative Large 3D Reconstruction Model
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/](https://papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_iLRM_An_Iterative_Large_3D_Reconstruction_Model_CVPR_2026_paper.html)  
 **代码**: https://gynjn.github.io/iLRM/ （项目页）  

@@ -13,8 +13,12 @@ tags:
   - "开放世界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CineSRD: Leveraging Visual, Acoustic, and Linguistic Cues for Open-World Visual Media Speaker Diarization
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/](https://papernotes.org/CVPR2026/video_understanding/cinesrd_leveraging_visual_acoustic_and_linguistic_cues_for_open-world_visual_med/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16966](https://arxiv.org/abs/2603.16966)  
 **代码**: [有](https://github.com/BSTLL/CineSRD)  

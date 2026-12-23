@@ -13,8 +13,12 @@ tags:
   - "燃烧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RealPDEBench: A Benchmark for Complex Physical Systems with Real-World Data
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/](https://papernotes.org/ICLR2026/physics/realpdebench_a_benchmark_for_complex_physical_systems_with_real-world_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3oHMcoItR](https://openreview.net/forum?id=y3oHMcoItR)  
 **代码**: https://realpdebench.github.io/  

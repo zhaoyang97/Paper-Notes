@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/edit_efficient_diffusion_transformers_with_linear_compressed_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EDiT: Efficient Diffusion Transformers with Linear Compressed Attention
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/edit_efficient_diffusion_transformers_with_linear_compressed_attention/](https://papernotes.org/ICCV2025/image_generation/edit_efficient_diffusion_transformers_with_linear_compressed_attention/)  
 
 ## 基本信息
 

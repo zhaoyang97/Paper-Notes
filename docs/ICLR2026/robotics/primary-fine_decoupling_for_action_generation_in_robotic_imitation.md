@@ -13,8 +13,12 @@ tags:
   - "闭环控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Primary-Fine Decoupling for Action Generation in Robotic Imitation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/](https://papernotes.org/ICLR2026/robotics/primary-fine_decoupling_for_action_generation_in_robotic_imitation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wySMuWHmt4](https://openreview.net/forum?id=wySMuWHmt4)  
 **项目页**: [https://xiaohanlei.github.io/projects/PF-DAG](https://xiaohanlei.github.io/projects/PF-DAG)  

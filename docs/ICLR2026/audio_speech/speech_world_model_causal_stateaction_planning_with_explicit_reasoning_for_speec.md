@@ -13,8 +13,12 @@ tags:
   - "半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speech World Model: Causal State–Action Planning with Explicit Reasoning for Speech
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/](https://papernotes.org/ICLR2026/audio_speech/speech_world_model_causal_stateaction_planning_with_explicit_reasoning_for_speec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YGUKPGO182](https://openreview.net/forum?id=YGUKPGO182)  
 **代码**: https://github.com/eureka235/eureka235.github.io  

@@ -13,8 +13,12 @@ tags:
   - "信息论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Chain of Thought Enables Parallel Exploration and Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/continuous_chain_of_thought_enables_parallel_exploration_and_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.23648](https://arxiv.org/abs/2505.23648)  
 **代码**: [https://github.com/alperengozeten/CoT2](https://github.com/alperengozeten/CoT2)  

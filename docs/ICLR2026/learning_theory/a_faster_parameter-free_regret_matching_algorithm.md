@@ -15,8 +15,12 @@ tags:
   - "自适应步长"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Faster Parameter-Free Regret Matching Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/](https://papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLllvi7dsg](https://openreview.net/forum?id=JLllvi7dsg)  
 **代码**: 待确认  

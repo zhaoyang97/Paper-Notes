@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21768](https://arxiv.org/abs/2605.21768)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  

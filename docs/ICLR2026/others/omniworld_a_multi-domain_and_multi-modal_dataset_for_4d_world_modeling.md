@@ -13,8 +13,12 @@ tags:
   - "相机可控视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniWorld: A Multi-Domain and Multi-Modal Dataset for 4D World Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/](https://papernotes.org/ICLR2026/others/omniworld_a_multi-domain_and_multi-modal_dataset_for_4d_world_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1y1YFKb9pp](https://openreview.net/forum?id=1y1YFKb9pp)  
 **代码**: https://yangzhou24.github.io/OmniWorld/ （项目主页）  

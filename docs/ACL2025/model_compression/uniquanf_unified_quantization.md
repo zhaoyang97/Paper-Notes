@@ -12,8 +12,12 @@ tags:
   - "non-uniform levels"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniQuanF: Unifying Uniform and Binary-coding Quantization for Accurate Compression of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/](https://papernotes.org/ACL2025/model_compression/uniquanf_unified_quantization/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03781](https://arxiv.org/abs/2506.03781)  
 **代码**: [https://github.com/snudm-starlab/UniQuanF](https://github.com/snudm-starlab/UniQuanF)  

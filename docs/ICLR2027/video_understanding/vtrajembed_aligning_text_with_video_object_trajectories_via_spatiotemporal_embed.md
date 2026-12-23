@@ -13,8 +13,12 @@ tags:
   - "细粒度视频定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTrajEmbed: Aligning Text with Video Object Trajectories via Spatiotemporal Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/](https://papernotes.org/ICLR2027/video_understanding/vtrajembed_aligning_text_with_video_object_trajectories_via_spatiotemporal_embed/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22842](https://arxiv.org/abs/2610.22842)  
 **OpenReview**: [https://openreview.net/forum?id=7kbo1DjUvJ](https://openreview.net/forum?id=7kbo1DjUvJ)  

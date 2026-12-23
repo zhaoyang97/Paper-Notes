@@ -14,8 +14,12 @@ tags:
   - "fast matrix multiplication"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrepancy Minimization in Input-Sparsity Time
 
+**网页版**: [https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/](https://papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/)  
 **会议**: ICML2025  
 **arXiv**: [2210.12468](https://arxiv.org/abs/2210.12468)  
 **代码**: 无（纯理论工作）  

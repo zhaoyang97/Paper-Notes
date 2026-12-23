@@ -13,8 +13,12 @@ tags:
   - "投影器逆变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuietPrune: Query-Guided Early Token Pruning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/](https://papernotes.org/CVPR2026/llm_efficiency/quietprune_query-guided_early_token_pruning_for_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_QuietPrune_Query-Guided_Early_Token_Pruning_for_Vision-Language_Models_CVPR_2026_paper.html)  
 **代码**: 无  

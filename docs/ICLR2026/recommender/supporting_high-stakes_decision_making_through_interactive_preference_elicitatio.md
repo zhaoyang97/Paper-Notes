@@ -13,8 +13,12 @@ tags:
   - "LLM先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supporting High-Stakes Decision Making Through Interactive Preference Elicitation in the Latent Space
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/](https://papernotes.org/ICLR2026/recommender/supporting_high-stakes_decision_making_through_interactive_preference_elicitatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ra7CSHcVCv](https://openreview.net/forum?id=ra7CSHcVCv)  
 **代码**: 未提供  

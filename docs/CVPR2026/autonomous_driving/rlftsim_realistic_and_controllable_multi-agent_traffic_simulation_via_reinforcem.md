@@ -13,8 +13,12 @@ tags:
   - "Hindsight Experience Replay"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/](https://papernotes.org/CVPR2026/autonomous_driving/rlftsim_realistic_and_controllable_multi-agent_traffic_simulation_via_reinforcem/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.19033](https://arxiv.org/abs/2605.19033)  
 **代码**: [项目主页](https://ehsan-ami.github.io/rlftsim)  

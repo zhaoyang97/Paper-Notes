@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODHSR: Online Dense 3D Reconstruction of Humans and Scenes from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/](https://papernotes.org/CVPR2025/3d_reconstruction/odhsr_online_dense_3d_reconstruction_of_humans_and_scenes_from_monocular_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.13167](https://arxiv.org/abs/2504.13167)  
 **代码**: [https://eth-ait.github.io/ODHSR](https://eth-ait.github.io/ODHSR)  

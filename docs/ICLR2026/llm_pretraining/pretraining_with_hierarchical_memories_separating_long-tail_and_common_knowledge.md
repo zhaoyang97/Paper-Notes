@@ -12,8 +12,12 @@ tags:
   - "端侧部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pretraining with Hierarchical Memories: Separating Long-Tail and Common Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/](https://papernotes.org/ICLR2026/llm_pretraining/pretraining_with_hierarchical_memories_separating_long-tail_and_common_knowledge/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XOu5z16cbY](https://openreview.net/forum?id=XOu5z16cbY)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "计算成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Driven Implicit Representations for Automated Design of LiDAR Systems
 
+**网页版**: [https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/](https://papernotes.org/CVPR2026/time_series/task-driven_implicit_representations_for_automated_design_of_lidar_systems/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Behari_Task-Driven_Implicit_Representations_for_Automated_Design_of_LiDAR_Systems_CVPR_2026_paper.html)  
 **代码**: [项目页 nikhilbehari.github.io/implicitlidar](https://nikhilbehari.github.io/implicitlidar)  

@@ -12,8 +12,12 @@ tags:
   - "声明式知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolutionary System Prompt Learning for Reinforcement Learning in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/](https://papernotes.org/NeurIPS2026/reinforcement_learning/evolutionary_system_prompt_learning_for_reinforcement_learning_in_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.14697](https://arxiv.org/abs/2602.14697)  
 **OpenReview**: [https://openreview.net/forum?id=r7HI4UDi9z](https://openreview.net/forum?id=r7HI4UDi9z)  

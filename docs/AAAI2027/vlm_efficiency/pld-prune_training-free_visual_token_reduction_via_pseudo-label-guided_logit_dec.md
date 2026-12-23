@@ -13,8 +13,12 @@ tags:
   - "KV 缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLD-Prune: Training-Free Visual Token Reduction via Pseudo-Label-Guided Logit Decomposition
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/](https://papernotes.org/AAAI2027/vlm_efficiency/pld-prune_training-free_visual_token_reduction_via_pseudo-label-guided_logit_dec/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10826](https://arxiv.org/abs/2612.10826)  
 **代码**: [https://github.com/ShuaiLyu0110/PLD-Prune](https://github.com/ShuaiLyu0110/PLD-Prune)  

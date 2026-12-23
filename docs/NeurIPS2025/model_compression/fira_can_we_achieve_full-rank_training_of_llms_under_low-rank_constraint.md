@@ -13,8 +13,12 @@ tags:
   - "gradient projection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FiRA: Can We Achieve Full-Rank Training of LLMs Under Low-Rank Constraint?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/](https://papernotes.org/NeurIPS2025/model_compression/fira_can_we_achieve_full-rank_training_of_llms_under_low-rank_constraint/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.01623](https://arxiv.org/abs/2410.01623)  
 **代码**: 有 (github.com/xichen-fy/Fira)  

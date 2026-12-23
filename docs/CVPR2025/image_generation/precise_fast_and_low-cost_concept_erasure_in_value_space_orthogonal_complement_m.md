@@ -13,8 +13,12 @@ tags:
   - "先验保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Precise, Fast, and Low-cost Concept Erasure in Value Space: Orthogonal Complement Matters
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/](https://papernotes.org/CVPR2025/image_generation/precise_fast_and_low-cost_concept_erasure_in_value_space_orthogonal_complement_m/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06143](https://arxiv.org/abs/2412.06143)  
 **代码**: [GitHub](https://github.com/WYuan1001/AdaVD)  

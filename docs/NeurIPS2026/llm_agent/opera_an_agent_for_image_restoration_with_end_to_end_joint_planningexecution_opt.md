@@ -13,8 +13,12 @@ tags:
 date: 2026-10-31
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/](https://papernotes.org/NeurIPS2026/llm_agent/opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22104](https://arxiv.org/abs/2605.22104)  
 **论文**: [https://arxiv.org/abs/2605.22104](https://arxiv.org/abs/2605.22104)  

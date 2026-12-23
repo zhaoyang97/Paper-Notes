@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/](https://papernotes.org/ACL2026/recommender/rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.07851](https://arxiv.org/abs/2604.07851)  
 **代码**: [GitHub](https://github.com/jiani-huang/ReRec)  

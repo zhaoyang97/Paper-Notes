@@ -13,8 +13,12 @@ tags:
   - "过度引导缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Instruction Following of LLMs via Activation Steering with Dynamic Rejection
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/](https://papernotes.org/ICLR2026/physics/enhancing_instruction_following_of_llms_via_activation_steering_with_dynamic_rej/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.06745](https://arxiv.org/abs/2603.06745)  
 **代码**: [有](https://github.com/mjk0618/directer)  

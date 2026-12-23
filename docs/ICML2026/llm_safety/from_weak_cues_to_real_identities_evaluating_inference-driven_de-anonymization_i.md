@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Weak Cues to Real Identities: Evaluating Inference-Driven De-Anonymization in LLM Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/](https://papernotes.org/ICML2026/llm_safety/from_weak_cues_to_real_identities_evaluating_inference-driven_de-anonymization_i/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.18382](https://arxiv.org/abs/2603.18382)  
 **代码**: https://github.com/jihyun-jeong-854/InferLink (有)  

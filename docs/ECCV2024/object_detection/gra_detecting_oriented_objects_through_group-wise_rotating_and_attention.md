@@ -11,8 +11,12 @@ tags:
   - "Dynamic Neural Networks"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRA: Detecting Oriented Objects Through Group-Wise Rotating and Attention
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/](https://papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.11127](https://arxiv.org/abs/2403.11127)  
 **代码**: [wangjiangshan0725/GRA](https://github.com/wangjiangshan0725/GRA)  

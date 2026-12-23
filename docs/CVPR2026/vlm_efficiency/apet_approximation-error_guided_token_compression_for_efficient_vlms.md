@@ -13,8 +13,12 @@ tags:
   - "VLM加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ApET: Approximation-Error Guided Token Compression for Efficient VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/](https://papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.19870](https://arxiv.org/abs/2602.19870)  
 **代码**: [MaQianKun0/ApET](https://github.com/MaQianKun0/ApET)  

@@ -13,8 +13,12 @@ tags:
   - "图像-掩码对"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dualanodiff_few_shot_anomaly_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualAnoDiff: Dual-Interrelated Diffusion Model for Few-Shot Anomaly Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dualanodiff_few_shot_anomaly_image_generation/](https://papernotes.org/CVPR2025/image_generation/dualanodiff_few_shot_anomaly_image_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.13509](https://arxiv.org/abs/2408.13509)  
 **代码**: [https://github.com/yinyjin/DualAnoDiff](https://github.com/yinyjin/DualAnoDiff)  

@@ -13,8 +13,12 @@ tags:
   - "Any-length Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary Generative Video Interpolation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/](https://papernotes.org/ICLR2026/video_generation/arbitrary_generative_video_interpolation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00578](https://arxiv.org/abs/2510.00578)  
 **代码**: [项目主页](https://mcg-nju.github.io/ArbInterp-Web/)  

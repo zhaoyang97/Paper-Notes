@@ -13,8 +13,12 @@ tags:
   - "地面建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReconDreamer++: Harmonizing Generative and Reconstructive Models for Driving Scene Representation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/](https://papernotes.org/ICCV2025/autonomous_driving/recondreamer_harmonizing_generative_and_reconstructive_models_for_driving_scene_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18438](https://arxiv.org/abs/2503.18438)  
 **代码**: [https://recondreamer-plus.github.io](https://recondreamer-plus.github.io) (项目页面)  

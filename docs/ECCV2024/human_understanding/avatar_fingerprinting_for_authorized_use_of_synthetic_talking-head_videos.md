@@ -13,8 +13,12 @@ tags:
   - "深度伪造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)  
 **会议**: ECCV 2024  
 **arXiv**: [2305.03713](https://arxiv.org/abs/2305.03713)  
 **代码**: [https://research.nvidia.com/labs/nxp/avatar-fingerprinting/](https://research.nvidia.com/labs/nxp/avatar-fingerprinting/)  

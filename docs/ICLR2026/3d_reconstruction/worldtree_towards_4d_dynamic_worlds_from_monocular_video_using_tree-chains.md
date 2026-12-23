@@ -13,8 +13,12 @@ tags:
   - "树结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldTree: Towards 4D Dynamic Worlds from Monocular Video Using Tree-Chains
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/](https://papernotes.org/ICLR2026/3d_reconstruction/worldtree_towards_4d_dynamic_worlds_from_monocular_video_using_tree-chains/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026](https://openreview.net/)（⚠️ 以原文为准）  
 **代码**: https://github.com/iCVTEAM/WorldTree  

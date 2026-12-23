@@ -13,8 +13,12 @@ tags:
   - "对应感知注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CamFreeDiff: Camera-free Image to Panorama Generation with Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/camfreediff_camera-free_image_to_panorama_generation_with_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.07174](https://arxiv.org/abs/2407.07174)  
 **代码**: 无（未提及）  

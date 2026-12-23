@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.12751](https://arxiv.org/abs/2311.12751)  
 **代码**: [https://multimodalgeo.github.io/GeoText/](https://multimodalgeo.github.io/GeoText/)  

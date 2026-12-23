@@ -13,8 +13,12 @@ tags:
   - "工业质检"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Prototype Compactness and Boundary-Aware Synthesis for Unsupervised Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/](https://papernotes.org/CVPR2026/object_detection/multi-prototype_compactness_and_boundary-aware_synthesis_for_unsupervised_anomal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_Multi-Prototype_Compactness_and_Boundary-Aware_Synthesis_for_Unsupervised_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

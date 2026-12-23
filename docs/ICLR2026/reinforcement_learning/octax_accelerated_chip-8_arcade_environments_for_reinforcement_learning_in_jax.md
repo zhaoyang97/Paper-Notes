@@ -13,8 +13,12 @@ tags:
   - "LLM 环境生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCTAX: Accelerated CHIP-8 Arcade Environments for Reinforcement Learning in JAX
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/](https://papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BdeUsYlyIf](https://openreview.net/forum?id=BdeUsYlyIf)  
 **代码**: https://github.com/riiswa/octax/ (有)  

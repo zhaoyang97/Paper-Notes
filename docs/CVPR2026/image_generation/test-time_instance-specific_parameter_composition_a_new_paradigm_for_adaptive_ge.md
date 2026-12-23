@@ -13,8 +13,12 @@ tags:
   - "元生成器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Instance-Specific Parameter Composition: A New Paradigm for Adaptive Generative Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/](https://papernotes.org/CVPR2026/image_generation/test-time_instance-specific_parameter_composition_a_new_paradigm_for_adaptive_ge/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27665](https://arxiv.org/abs/2603.27665)  
 **代码**: [https://github.com/tmtuan1307/Composer](https://github.com/tmtuan1307/Composer)  

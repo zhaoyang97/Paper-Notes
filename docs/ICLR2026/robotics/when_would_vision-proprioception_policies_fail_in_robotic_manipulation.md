@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When would Vision-Proprioception Policies Fail in Robotic Manipulation?
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/](https://papernotes.org/ICLR2026/robotics/when_would_vision-proprioception_policies_fail_in_robotic_manipulation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.12032](https://arxiv.org/abs/2602.12032)  
 **代码**: [Project Page](https://gewu-lab.github.io/GAP/)  

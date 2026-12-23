@@ -12,8 +12,12 @@ tags:
   - "组合推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeuroRule: Bridging Vision and Logic with Differentiable Rule Induction
 
+**网页版**: [https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/](https://papernotes.org/CVPR2026/others/neurorule_bridging_vision_and_logic_with_differentiable_rule_induction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zarar_NeuroRule_Bridging_Vision_and_Logic_with_Differentiable_Rule_Induction_CVPR_2026_paper.html)  
 **领域**: 神经符号 / 可解释性 / 场景图生成  

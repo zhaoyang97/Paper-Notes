@@ -13,8 +13,12 @@ tags:
   - "domain gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simulating Dual-Pixel Images From Ray Tracing For Depth Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/](https://papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/)  
 **会议**: ICCV2025  
 **arXiv**: [2503.11213](https://arxiv.org/abs/2503.11213)  
 **代码**: [GitHub](https://github.com/LinYark/Sdirt)  

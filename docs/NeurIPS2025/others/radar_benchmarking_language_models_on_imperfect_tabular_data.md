@@ -12,8 +12,12 @@ tags:
   - "鲁棒性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radar: Benchmarking Language Models on Imperfect Tabular Data
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/](https://papernotes.org/NeurIPS2025/others/radar_benchmarking_language_models_on_imperfect_tabular_data/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08249](https://arxiv.org/abs/2506.08249)  
 **代码**: [GitHub](https://github.com/kenqgu/RADAR) / [HuggingFace](https://huggingface.co/datasets/kenqgu/RADAR)  

@@ -13,8 +13,12 @@ tags:
   - "对比超额分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TiTok: Transfer Token-level Knowledge via Contrastive Excess to Transplant LoRA
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/](https://papernotes.org/ICLR2026/model_compression/titok_transfer_token-level_knowledge_via_contrastive_excess_to_transplant_lora/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04682](https://arxiv.org/abs/2510.04682)  
 **代码**: [https://github.com/NaughtyMaltiz16/TiTok](https://github.com/NaughtyMaltiz16/TiTok)  

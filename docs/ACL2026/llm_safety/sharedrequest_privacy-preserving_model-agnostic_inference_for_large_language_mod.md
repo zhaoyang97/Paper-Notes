@@ -12,8 +12,12 @@ tags:
   - "差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SharedRequest: Privacy-Preserving Model-Agnostic Inference for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/](https://papernotes.org/ACL2026/llm_safety/sharedrequest_privacy-preserving_model-agnostic_inference_for_large_language_mod/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.05004](https://arxiv.org/abs/2606.05004)  
 **代码**: [GitHub](https://github.com/NusIoraPrivacy/SharedRequest)  

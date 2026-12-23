@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Black-Box Privacy Attacks on Shared Representations in Multitask Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/](https://papernotes.org/ICLR2026/llm_safety/black-box_privacy_attacks_on_shared_representations_in_multitask_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mTsWEVhcZM](https://openreview.net/forum?id=mTsWEVhcZM)  
 **代码**: https://github.com/johnmath/task-inference-attacks  

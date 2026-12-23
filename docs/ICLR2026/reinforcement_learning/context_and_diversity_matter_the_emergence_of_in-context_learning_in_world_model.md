@@ -15,8 +15,12 @@ tags:
   - "自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context and Diversity Matter: The Emergence of In-Context Learning in World Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/](https://papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0GNBqoYcAP](https://openreview.net/forum?id=0GNBqoYcAP)  
 **代码**: [https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld](https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld)  

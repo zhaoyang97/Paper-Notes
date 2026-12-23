@@ -13,8 +13,12 @@ tags:
   - "概率单纯形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/](https://papernotes.org/CVPR2026/multimodal_vlm/corim_conflict-driven_risk_minimization_for_dynamic_multimodal_fusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zou_CoRiM_Conflict-driven_Risk_Minimization_for_Dynamic_Multimodal_Fusion_CVPR_2026_paper.html)  
 **代码**: 无  

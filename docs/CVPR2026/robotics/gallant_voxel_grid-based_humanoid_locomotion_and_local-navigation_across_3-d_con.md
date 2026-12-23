@@ -13,8 +13,12 @@ tags:
   - "局部导航"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gallant: Voxel Grid-based Humanoid Locomotion and Local-navigation across 3D Constrained Terrains
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/](https://papernotes.org/CVPR2026/robotics/gallant_voxel_grid-based_humanoid_locomotion_and_local-navigation_across_3-d_con/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ben_Gallant_Voxel_Grid-based_Humanoid_Locomotion_and_Local-navigation_across_3-D_Constrained_CVPR_2026_paper.html)  
 **代码**: 项目主页 Gallant（论文标注「Website: Gallant」，未给明确仓库链接，⚠️ 以原文为准）  

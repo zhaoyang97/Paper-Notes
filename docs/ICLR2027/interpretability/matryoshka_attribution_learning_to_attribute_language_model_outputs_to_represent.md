@@ -13,8 +13,12 @@ tags:
   - "参数归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matryoshka attribution: Learning to attribute language model outputs to representations and weights
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/](https://papernotes.org/ICLR2027/interpretability/matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.25518](https://arxiv.org/abs/2609.25518)  
 **OpenReview**: [https://openreview.net/forum?id=qJYdZFEdWI](https://openreview.net/forum?id=qJYdZFEdWI)  

@@ -13,8 +13,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-Panda: Parameter-efficient Alignment for Encoder-free Video-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/](https://papernotes.org/CVPR2025/video_understanding/video-panda_parameter-efficient_alignment_for_encoder-free_video-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.18609](https://arxiv.org/abs/2412.18609)  
 **代码**: [https://jh-yi.github.io/Video-Panda](https://jh-yi.github.io/Video-Panda)  

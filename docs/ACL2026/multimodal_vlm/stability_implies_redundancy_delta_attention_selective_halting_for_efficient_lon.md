@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stability Implies Redundancy: Delta Attention Selective Halting for Efficient Long-Context Prefilling
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/](https://papernotes.org/ACL2026/multimodal_vlm/stability_implies_redundancy_delta_attention_selective_halting_for_efficient_lon/)  
 **会议**: ACL2026  
 **arXiv**: [2604.18103](https://arxiv.org/abs/2604.18103)  
 **代码**: [GitHub](https://github.com/verach3n/DASH)  

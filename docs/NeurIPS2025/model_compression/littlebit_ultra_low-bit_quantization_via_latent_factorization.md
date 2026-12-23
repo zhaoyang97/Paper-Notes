@@ -13,8 +13,12 @@ tags:
   - "LLM压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LittleBit: Ultra Low-Bit Quantization via Latent Factorization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/](https://papernotes.org/NeurIPS2025/model_compression/littlebit_ultra_low-bit_quantization_via_latent_factorization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.13771](https://arxiv.org/abs/2506.13771)  
 **代码**: [有](https://github.com/SamsungLabs/LittleBit)  

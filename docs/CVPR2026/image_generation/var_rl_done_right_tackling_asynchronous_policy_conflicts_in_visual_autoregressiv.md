@@ -13,8 +13,12 @@ tags:
   - "KL正则RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAR RL Done Right: Tackling Asynchronous Policy Conflicts in Visual Autoregressive Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/](https://papernotes.org/CVPR2026/image_generation/var_rl_done_right_tackling_asynchronous_policy_conflicts_in_visual_autoregressiv/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_VAR_RL_Done_Right_Tackling_Asynchronous_Policy_Conflicts_in_Visual_CVPR_2026_paper.html)  
 **代码**: https://github.com/ByteVisionLab/NextFlow  

@@ -13,8 +13,12 @@ tags:
   - "NIST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk Management for Mitigating Benchmark Failure Modes: BenchRisk
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/](https://papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.21460](https://arxiv.org/abs/2510.21460)

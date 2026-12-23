@@ -13,8 +13,12 @@ tags:
   - "现代化改造"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.19588](https://arxiv.org/abs/2403.19588)  
 **代码**: [https://github.com/naver-ai/rdnet](https://github.com/naver-ai/rdnet)  

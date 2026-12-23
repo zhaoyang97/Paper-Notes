@@ -13,8 +13,12 @@ tags:
   - "谱时空重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces
 
+**网页版**: [https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/](https://papernotes.org/NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.24302](https://arxiv.org/abs/2509.24302)  
 **领域**: 医学图像  

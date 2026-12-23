@@ -12,8 +12,12 @@ tags:
   - "轨迹规划评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/](https://papernotes.org/NeurIPS2026/autonomous_driving/nureasoning_a_reasoning-centric_dataset_and_benchmark_for_long-tail_autonomous_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.31572](https://arxiv.org/abs/2605.31572)  
 **论文**: [https://arxiv.org/abs/2605.31572](https://arxiv.org/abs/2605.31572) [https://openreview.net/forum?id=WDTaPI01Fw](https://openreview.net/forum?id=WDTaPI01Fw)  

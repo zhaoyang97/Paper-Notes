@@ -13,8 +13,12 @@ tags:
   - "LoRA改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial Expansion Rank Adaptation: Enhancing Low-Rank Fine-Tuning with High-Order Interactions
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/](https://papernotes.org/ACL2026/model_compression/polynomial_expansion_rank_adaptation_enhancing_low-rank_fine-tuning_with_high-or/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.11841](https://arxiv.org/abs/2604.11841)  
 **代码**: [https://github.com/zhangwenhao6/PERA](https://github.com/zhangwenhao6/PERA)  

@@ -13,8 +13,12 @@ tags:
   - "非结构化数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/revealing_multimodal_causality_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revealing Multimodal Causality with Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/revealing_multimodal_causality_with_large_language_models/](https://papernotes.org/NeurIPS2025/causal_inference/revealing_multimodal_causality_with_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17784](https://arxiv.org/abs/2509.17784)  
 **代码**: [GitHub](https://github.com/JinLi-i/MLLM-CD)  

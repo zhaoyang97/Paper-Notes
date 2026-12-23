@@ -13,8 +13,12 @@ tags:
   - "数据去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Noise-Robustness Through Noise: A Framework Combining Asymmetric LoRA with Poisoning MoE
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/](https://papernotes.org/NeurIPS2025/social_computing/noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23868](https://arxiv.org/abs/2505.23868)  
 **代码**: 无  

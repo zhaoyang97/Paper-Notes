@@ -12,8 +12,12 @@ tags:
   - "图卷积网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/coachme_sport_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model
 
+**网页版**: [https://papernotes.org/ACL2025/others/coachme_sport_instruction/](https://papernotes.org/ACL2025/others/coachme_sport_instruction/)  
 **会议**: ACL 2025  
 **arXiv**: [2509.11698](https://arxiv.org/abs/2509.11698)  
 **代码**: [https://motionxperts.github.io/](https://motionxperts.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "双路径编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RobustVisRAG: Causality-Aware Vision-Based Retrieval-Augmented Generation under Visual Degradations
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/](https://papernotes.org/CVPR2026/multimodal_vlm/robustvisrag_causality-aware_vision-based_retrieval-augmented_generation_under_v/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22013](https://arxiv.org/abs/2602.22013)  
 **代码**: [https://robustvisrag.github.io/](https://robustvisrag.github.io/)  

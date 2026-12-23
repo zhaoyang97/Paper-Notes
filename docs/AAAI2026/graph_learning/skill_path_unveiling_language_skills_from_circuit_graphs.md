@@ -13,8 +13,12 @@ tags:
   - "语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skill Path: Unveiling Language Skills from Circuit Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/](https://papernotes.org/AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2410.01334](https://arxiv.org/abs/2410.01334)  
 **代码**: [GitHub](https://github.com/Zodiark-ch/Language-Skill-of-LLMs)  

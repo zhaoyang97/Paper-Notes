@@ -13,8 +13,12 @@ tags:
   - "风格对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PERSA: Reinforcement Learning for Professor-Style Personalized Feedback with LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/](https://papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2605.01123](https://arxiv.org/abs/2605.01123)  
 **代码**: 未公开  

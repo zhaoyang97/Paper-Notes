@@ -13,8 +13,12 @@ tags:
   - "鲁棒 Bellman"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vulnerable Agent Identification in Large-Scale Multi-Agent Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/](https://papernotes.org/ICML2026/reinforcement_learning/vulnerable_agent_identification_in_large-scale_multi-agent_reinforcement_learnin/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.15103](https://arxiv.org/abs/2509.15103)  
 **代码**: https://github.com/Waken-dream/VAI  

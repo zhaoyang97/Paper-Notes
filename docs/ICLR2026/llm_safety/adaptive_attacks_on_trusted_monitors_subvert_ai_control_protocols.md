@@ -13,8 +13,12 @@ tags:
   - "可扩展监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/](https://papernotes.org/ICLR2026/llm_safety/adaptive_attacks_on_trusted_monitors_subvert_ai_control_protocols/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wSs1Ez3aKl](https://openreview.net/forum?id=wSs1Ez3aKl)  
 **代码**: 待确认  

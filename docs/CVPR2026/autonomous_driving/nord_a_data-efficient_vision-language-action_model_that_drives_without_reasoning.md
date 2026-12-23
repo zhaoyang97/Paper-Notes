@@ -13,8 +13,12 @@ tags:
   - "强化学习后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoRD: A Data-Efficient Vision-Language-Action Model that Drives without Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/](https://papernotes.org/CVPR2026/autonomous_driving/nord_a_data-efficient_vision-language-action_model_that_drives_without_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21172](https://arxiv.org/abs/2602.21172)  
 **代码**: 无  

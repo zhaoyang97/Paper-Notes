@@ -13,8 +13,12 @@ tags:
   - "置信度引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/](https://papernotes.org/ICLR2027/llm_reasoning/binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.28543](https://arxiv.org/abs/2610.28543)  
 **OpenReview**: [https://openreview.net/forum?id=HT2l0P1E04](https://openreview.net/forum?id=HT2l0P1E04)  

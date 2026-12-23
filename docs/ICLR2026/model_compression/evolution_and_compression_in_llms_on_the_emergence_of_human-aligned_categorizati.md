@@ -13,8 +13,12 @@ tags:
   - "LLM alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolution and compression in LLMs: On the emergence of human-aligned categorization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/](https://papernotes.org/ICLR2026/model_compression/evolution_and_compression_in_llms_on_the_emergence_of_human-aligned_categorizati/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.08093](https://arxiv.org/abs/2509.08093)  
 **代码**: [infocoglab/evolution-compression-llms](https://infocoglab.github.io/evolution-compression-llms)  

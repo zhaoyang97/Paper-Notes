@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniAlign-V: Towards Enhanced Alignment of MLLMs with Human Preference
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/](https://papernotes.org/ACL2025/multimodal_vlm/omnialign-v_towards_enhanced_alignment_of_mllms_with_human_preference/)  
 **会议**: ACL 2025  
 **代码**: [https://github.com/PhoenixZ810/OmniAlign-V](https://github.com/PhoenixZ810/OmniAlign-V)  
 **领域**: 多模态VLM  

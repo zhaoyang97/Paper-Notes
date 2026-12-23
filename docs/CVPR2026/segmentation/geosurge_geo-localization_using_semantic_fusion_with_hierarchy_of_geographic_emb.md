@@ -13,8 +13,12 @@ tags:
   - "跨注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSURGE: Geo-localization using Semantic Fusion with Hierarchy of Geographic Embeddings
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/](https://papernotes.org/CVPR2026/segmentation/geosurge_geo-localization_using_semantic_fusion_with_hierarchy_of_geographic_emb/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.01448](https://arxiv.org/abs/2510.01448)  
 **代码**: 无  

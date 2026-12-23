@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Steering with a Feedback Controller
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/](https://papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vzkEX2SwFD](https://openreview.net/forum?id=vzkEX2SwFD)  
 **代码**: https://github.com/dungnvnus/pid-steering  

@@ -13,8 +13,12 @@ tags:
   - "几何测度论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Message Tuning Outshines Graph Prompt Tuning: A Prismatic Space Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/](https://papernotes.org/ICML2026/graph_learning/message_tuning_outshines_graph_prompt_tuning_a_prismatic_space_perspective/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03290](https://arxiv.org/abs/2606.03290)  
 **代码**: https://github.com/CYCUCAS/MTG  

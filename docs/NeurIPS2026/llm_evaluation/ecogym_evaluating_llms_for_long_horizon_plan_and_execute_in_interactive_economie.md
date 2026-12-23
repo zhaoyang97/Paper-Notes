@@ -13,8 +13,12 @@ tags:
   - "隐式机制发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EcoGym: Evaluating LLMs for Long-Horizon Plan-and-Execute in Interactive Economies
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/](https://papernotes.org/NeurIPS2026/llm_evaluation/ecogym_evaluating_llms_for_long_horizon_plan_and_execute_in_interactive_economie/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09514](https://arxiv.org/abs/2602.09514)  
 **代码**: [https://github.com/OPPO-PersonalAI/EcoGym](https://github.com/OPPO-PersonalAI/EcoGym)  

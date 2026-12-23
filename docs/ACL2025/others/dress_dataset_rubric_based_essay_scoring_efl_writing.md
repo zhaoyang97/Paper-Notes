@@ -13,8 +13,12 @@ tags:
   - "CASE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DREsS: Dataset for Rubric-based Essay Scoring on EFL Writing
 
+**网页版**: [https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/](https://papernotes.org/ACL2025/others/dress_dataset_rubric_based_essay_scoring_efl_writing/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.16733](https://arxiv.org/abs/2402.16733)  
 **代码**: 未公开（数据集需提交consent form获取）  

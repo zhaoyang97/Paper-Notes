@@ -12,8 +12,12 @@ tags:
   - "ZELDA基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Design Decisions for Dual Encoder-based Entity Disambiguation
 
+**网页版**: [https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/](https://papernotes.org/ACL2025/others/evaluating_design_decisions_for_dual_encoder-based_entity_disambiguation/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.11683](https://arxiv.org/abs/2505.11683)  
 **代码**: 有（计划发布 VerbalizED 代码和标签语义化数据）  

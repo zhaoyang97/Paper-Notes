@@ -12,8 +12,12 @@ tags:
   - "相位调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optical Diffraction-based Convolution for Semiconductor Lithography
 
+**网页版**: [https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/](https://papernotes.org/CVPR2026/others/optical_diffraction-based_convolution_for_semiconductor_lithography/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Son_Optical_Diffraction-based_Convolution_for_Semiconductor_Lithography_CVPR_2026_paper.html)  
 **代码**: 无  

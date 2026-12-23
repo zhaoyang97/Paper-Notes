@@ -14,8 +14,12 @@ tags:
   - "channel importance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/](https://papernotes.org/CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.24059](https://arxiv.org/abs/2602.24059)  
 **代码**: 无  

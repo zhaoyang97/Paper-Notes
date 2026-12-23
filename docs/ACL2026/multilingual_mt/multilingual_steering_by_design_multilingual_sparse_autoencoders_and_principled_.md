@@ -13,8 +13,12 @@ tags:
   - "CrossSumm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Steering by Design: Multilingual Sparse Autoencoders and Principled Layer Selection
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/](https://papernotes.org/ACL2026/multilingual_mt/multilingual_steering_by_design_multilingual_sparse_autoencoders_and_principled_/)  
 **会议**: ACL2026  
 **arXiv**: [2605.23036](https://arxiv.org/abs/2605.23036)  
 **代码**: https://github.com/Yusser96/Multilingual-Steering-by-Design/  

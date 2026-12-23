@@ -13,8 +13,12 @@ tags:
   - "隐状态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Discovery from Conditionally Stationary Time Series
 
+**网页版**: [https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/](https://papernotes.org/ICML2025/time_series/causal_discovery_from_conditionally_stationary_time_series/)  
 **会议**: ICML 2025  
 **arXiv**: [2110.06257](https://arxiv.org/abs/2110.06257)  
 **代码**: 无  

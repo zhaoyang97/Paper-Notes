@@ -13,8 +13,12 @@ tags:
   - "序列到图像预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRONOS: Continuous time reconstruction for 4D medical longitudinal series
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/](https://papernotes.org/ICLR2026/medical_imaging/cronos_continuous_time_reconstruction_for_4d_medical_longitudinal_series/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XxqdbYD74l](https://openreview.net/forum?id=XxqdbYD74l)  
 **代码**: https://github.com/MIC-DKFZ/Longitudinal4DMed （待开源）  

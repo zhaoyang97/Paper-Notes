@@ -13,8 +13,12 @@ tags:
   - "LLM评估器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Multi-Agent Framework for Feature-Constrained Difficulty Control in Reading Comprehension Item Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/](https://papernotes.org/ACL2026/llm_agent/a_multi-agent_framework_for_feature-constrained_difficulty_control_in_reading_co/)  
 **会议**: ACL2026  
 **arXiv**: [2605.19316](https://arxiv.org/abs/2605.19316)  
 **代码**: https://github.com/SeonjeongHwang/mafig  

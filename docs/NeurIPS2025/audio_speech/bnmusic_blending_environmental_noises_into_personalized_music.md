@@ -13,8 +13,12 @@ tags:
   - "psychoacoustics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BNMusic: Blending Environmental Noises into Personalized Music
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/](https://papernotes.org/NeurIPS2025/audio_speech/bnmusic_blending_environmental_noises_into_personalized_music/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10754](https://arxiv.org/abs/2506.10754)  
 **代码**: [https://d-fas.github.io/BNMusic_page/](https://d-fas.github.io/BNMusic_page/)  

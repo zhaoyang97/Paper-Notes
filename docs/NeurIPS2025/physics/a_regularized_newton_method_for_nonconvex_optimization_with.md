@@ -13,8 +13,12 @@ tags:
   - "自适应算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Regularized Newton Method for Nonconvex Optimization with Global and Local Complexity Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/](https://papernotes.org/NeurIPS2025/physics/a_regularized_newton_method_for_nonconvex_optimization_with/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.04799](https://arxiv.org/abs/2502.04799)  
 **代码**: 无公开代码（MATLAB实现，实验基于CUTEst benchmark）  

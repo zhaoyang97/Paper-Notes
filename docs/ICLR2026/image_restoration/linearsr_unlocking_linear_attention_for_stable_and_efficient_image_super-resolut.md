@@ -14,8 +14,12 @@ tags:
   - "训练稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LinearSR: Unlocking Linear Attention for Stable and Efficient Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/](https://papernotes.org/ICLR2026/image_restoration/linearsr_unlocking_linear_attention_for_stable_and_efficient_image_super-resolut/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=41Pdz4r5aB](https://openreview.net/forum?id=41Pdz4r5aB)  
 **代码**: 待确认  

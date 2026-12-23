@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/](https://papernotes.org/ICLR2026/time_series/decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.18473](https://arxiv.org/abs/2602.18473)  
 **代码**: [https://github.com/Levi-Ackman/TeCh](https://github.com/Levi-Ackman/TeCh)  

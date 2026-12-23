@@ -13,8 +13,12 @@ tags:
   - "有界个性化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/](https://papernotes.org/ICML2026/llm_alignment/large_language_models_should_learn_personalized_rather_than_aggregated_human_pre/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07629](https://arxiv.org/abs/2606.07629)  
 **代码**: 无（position paper）  

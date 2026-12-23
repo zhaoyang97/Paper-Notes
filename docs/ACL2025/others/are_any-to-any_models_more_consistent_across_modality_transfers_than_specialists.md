@@ -12,8 +12,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Any-to-Any Models More Consistent Across Modality Transfers Than Specialists?
 
+**网页版**: [https://papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/](https://papernotes.org/ACL2025/others/are_any-to-any_models_more_consistent_across_modality_transfers_than_specialists/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24211](https://arxiv.org/abs/2505.24211)  
 **代码**: [github](https://github.com/JiwanChung/ACON)  

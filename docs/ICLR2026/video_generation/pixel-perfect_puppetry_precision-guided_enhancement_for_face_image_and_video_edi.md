@@ -13,8 +13,12 @@ tags:
   - "身份保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Perfect Puppetry: Precision-Guided Enhancement for Face Image and Video Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/](https://papernotes.org/ICLR2026/video_generation/pixel-perfect_puppetry_precision-guided_enhancement_for_face_image_and_video_edi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8mHZWTeF3z](https://openreview.net/forum?id=8mHZWTeF3z)  
 **代码**: https://github.com/yl4467/flow_edit  

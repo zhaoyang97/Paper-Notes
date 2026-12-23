@@ -13,8 +13,12 @@ tags:
   - "代码补丁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/learning_from_failure_inference-time_self-improvement_for_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Failure: Inference-Time Self-Improvement for Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/learning_from_failure_inference-time_self-improvement_for_computer-use_agents/](https://papernotes.org/ECCV2026/multimodal_vlm/learning_from_failure_inference-time_self-improvement_for_computer-use_agents/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31270](https://arxiv.org/abs/2606.31270)  
 **代码**: [https://github.com/snow10072740/Learning_from_Failure](https://github.com/snow10072740/Learning_from_Failure) (有)  

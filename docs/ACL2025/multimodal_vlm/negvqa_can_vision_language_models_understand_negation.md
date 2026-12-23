@@ -13,8 +13,12 @@ tags:
   - "诊断评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/negvqa_can_vision_language_models_understand_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegVQA: Can Vision Language Models Understand Negation?
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/negvqa_can_vision_language_models_understand_negation/](https://papernotes.org/ACL2025/multimodal_vlm/negvqa_can_vision_language_models_understand_negation/)  
 **会议**: ACL 2025  
 **代码**: [https://yuhui-zh15.github.io/NegVQA/](https://yuhui-zh15.github.io/NegVQA/)  
 **领域**: 多模态VLM  

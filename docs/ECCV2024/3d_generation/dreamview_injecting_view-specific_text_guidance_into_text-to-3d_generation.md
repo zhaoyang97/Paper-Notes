@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamView: Injecting View-specific Text Guidance into Text-to-3D Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/](https://papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.06119](https://arxiv.org/abs/2404.06119)  
 **代码**: [https://github.com/iSEE-Laboratory/DreamView](https://github.com/iSEE-Laboratory/DreamView)  

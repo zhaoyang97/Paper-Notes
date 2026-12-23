@@ -14,8 +14,12 @@ tags:
   - "可证明基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LRIM: a Physics-Based Benchmark for Provably Evaluating Long-Range Capabilities in Graph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/](https://papernotes.org/ICLR2026/graph_learning/lrim_a_physics-based_benchmark_for_provably_evaluating_long-range_capabilities_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IAZXEX1dVV](https://openreview.net/forum?id=IAZXEX1dVV)  
 **代码**: [https://github.com/iJorl/lrim_graph_benchmark](https://github.com/iJorl/lrim_graph_benchmark)  

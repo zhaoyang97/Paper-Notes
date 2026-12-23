@@ -13,8 +13,12 @@ tags:
   - "Whisper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling an End-to-End Voice Assistant Without Instruction Training Data
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/](https://papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.02678](https://arxiv.org/abs/2410.02678)  
 **代码**: [github](https://github.com/google-research/google-research/tree/master/DiVA)  

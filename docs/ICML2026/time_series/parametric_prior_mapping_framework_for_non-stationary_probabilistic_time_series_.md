@@ -13,8 +13,12 @@ tags:
   - "KDE-NLL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Prior Mapping Framework for Non-stationary Probabilistic Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/](https://papernotes.org/ICML2026/time_series/parametric_prior_mapping_framework_for_non-stationary_probabilistic_time_series_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23402](https://arxiv.org/abs/2605.23402)  
 **代码**: https://github.com/ljl8336/PPM (有)  

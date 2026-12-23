@@ -12,8 +12,12 @@ tags:
   - "共形风险控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/](https://papernotes.org/AAAI2027/model_compression/trace_tool-relevance-aware_cache_eviction_with_conformal_guarantees_for_agentic_/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2611.34954](https://arxiv.org/abs/2611.34954)  
 **领域**: 模型压缩  

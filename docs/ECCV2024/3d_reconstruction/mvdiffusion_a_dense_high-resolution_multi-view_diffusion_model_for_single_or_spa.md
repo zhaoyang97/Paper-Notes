@@ -13,8 +13,12 @@ tags:
   - "视图丢弃策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVDiffusion++: A Dense High-Resolution Multi-View Diffusion Model for Single or Sparse-View 3D Object Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)  
 **会议**: ECCV 2024  
 **arXiv**: [2402.12712](https://arxiv.org/abs/2402.12712)  
 **代码**: [https://github.com/MVDiffusion/MVDiffusion-plusplus](https://github.com/MVDiffusion/MVDiffusion-plusplus)  

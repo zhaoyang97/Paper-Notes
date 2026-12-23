@@ -12,8 +12,12 @@ tags:
   - "graph classification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Topological Descriptors for Graph Products
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/](https://papernotes.org/NeurIPS2025/others/on_topological_descriptors_for_graph_products/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08846](https://arxiv.org/abs/2511.08846)  
 **代码**: [GitHub](https://github.com/Aalto-QuML/tda_graph_product)  

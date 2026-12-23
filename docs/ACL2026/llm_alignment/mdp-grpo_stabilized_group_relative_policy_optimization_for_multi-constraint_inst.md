@@ -13,8 +13,12 @@ tags:
   - "Prospect Theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MDP-GRPO: Stabilized Group Relative Policy Optimization for Multi-Constraint Instruction Following
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/](https://papernotes.org/ACL2026/llm_alignment/mdp-grpo_stabilized_group_relative_policy_optimization_for_multi-constraint_inst/)  
 **会议**: ACL2026  
 **arXiv**: [2606.06058](https://arxiv.org/abs/2606.06058)  
 **代码**: https://github.com/m-salmani78/MDP-GRPO  

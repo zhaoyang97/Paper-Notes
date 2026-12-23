@@ -14,8 +14,12 @@ tags:
   - "测试时自博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kimi-Dev: Agentless Training as Skill Prior for SWE-agents
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/](https://papernotes.org/ICLR2026/code_intelligence/kimi-dev_agentless_training_as_skill_prior_for_swe-agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tYppHuGhxJ](https://openreview.net/forum?id=tYppHuGhxJ)  
 **代码**: [https://github.com/MoonshotAI/Kimi-Dev](https://github.com/MoonshotAI/Kimi-Dev)（模型 [Kimi-Dev-72B](https://huggingface.co/moonshotai/Kimi-Dev-72B)）  

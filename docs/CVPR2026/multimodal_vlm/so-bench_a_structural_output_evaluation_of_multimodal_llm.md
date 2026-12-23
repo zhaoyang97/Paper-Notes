@@ -13,8 +13,12 @@ tags:
   - "Agentic工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SO-Bench: A Structural Output Evaluation of Multimodal LLM
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/](https://papernotes.org/CVPR2026/multimodal_vlm/so-bench_a_structural_output_evaluation_of_multimodal_llm/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_SO-Bench_A_Structural_Output_Evaluation_of_Multimodal_LLM_CVPR_2026_paper.html)  
 **代码**: https://github.com/apple/ml-sobench  

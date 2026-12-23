@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/](https://papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.16284](https://arxiv.org/abs/2603.16284)  
 **代码**: [https://github.com/huttersadan/LTS-FS](https://github.com/huttersadan/LTS-FS)  

@@ -13,8 +13,12 @@ tags:
   - "Pansharpening"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Scale Pansharpening via ScaleFormer and the PanScale Benchmark
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/](https://papernotes.org/CVPR2026/remote_sensing/cross-scale_pansharpening_via_scaleformer_and_the_panscale_benchmark/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00543](https://arxiv.org/abs/2603.00543)  
 **代码**: [GitHub](https://github.com/caoke-963/ScaleFormer)  

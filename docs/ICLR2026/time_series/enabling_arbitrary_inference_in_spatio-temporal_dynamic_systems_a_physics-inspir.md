@@ -14,8 +14,12 @@ tags:
   - "磁拉普拉斯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enabling Arbitrary Inference in Spatio-Temporal Dynamic Systems: A Physics-Inspired Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/](https://papernotes.org/ICLR2026/time_series/enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b6Py2zy0fK](https://openreview.net/forum?id=b6Py2zy0fK)  
 **代码**: 待确认  

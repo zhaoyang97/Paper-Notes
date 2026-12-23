@@ -13,8 +13,12 @@ tags:
   - "收敛性保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cocoercive Conservative Denoisers via Helmholtz Decomposition for Poisson Inverse Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/](https://papernotes.org/NeurIPS2025/image_restoration/learning_cocoercive_conservative_denoisers_via_helmholtz_decomposition_for_poiss/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.08909](https://arxiv.org/abs/2505.08909)  
 **代码**: [https://github.com/FizzzFizzz/CoCo-PnP](https://github.com/FizzzFizzz/CoCo-PnP)  

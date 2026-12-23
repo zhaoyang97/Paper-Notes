@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving 2D Diffusion Models for 3D Medical Imaging with Inter-Slice Consistent Stochasticity
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/](https://papernotes.org/ICLR2026/medical_imaging/improving_2d_diffusion_models_for_3d_medical_imaging_with_inter-slice_consistent/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04162](https://arxiv.org/abs/2602.04162)  
 **代码**: [GitHub](https://github.com/duchenhe/ISCS)  

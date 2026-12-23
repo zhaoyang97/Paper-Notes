@@ -14,8 +14,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Superman: Unifying Skeleton and Vision for Human Motion Perception and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/](https://papernotes.org/CVPR2026/human_understanding/superman_unifying_skeleton_and_vision_for_human_motion_perception_and_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Superman_Unifying_Skeleton_and_Vision_for_Human_Motion_Perception_and_CVPR_2026_paper.html)  
 **代码**: https://github.com/BradleyWang0416/Superman  

@@ -13,8 +13,12 @@ tags:
   - "evolutionary biology"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G2PDiffusion: Cross-Species Genotype-to-Phenotype Prediction via Evolutionary Diffusion
 
+**网页版**: [https://papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/](https://papernotes.org/ICCV2025/computational_biology/g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.04684](https://arxiv.org/abs/2502.04684)  
 **代码**: 无  

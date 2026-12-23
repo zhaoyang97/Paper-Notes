@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory as a Markov Matrix: Sample Efficient Knowledge Expansion via Token-to-Dictionary Mapping
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/](https://papernotes.org/ICML2026/llm_safety/memory_as_a_markov_matrix_sample_efficient_knowledge_expansion_via_token-to-dict/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04308](https://arxiv.org/abs/2605.04308)  
 **代码**: 无  

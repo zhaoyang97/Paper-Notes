@@ -14,8 +14,12 @@ tags:
   - "sycophancy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cognitive models can reveal interpretable value trade-offs in language models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/](https://papernotes.org/ICLR2026/llm_alignment/cognitive_models_can_reveal_interpretable_value_trade-offs_in_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nM2QhvybwI](https://openreview.net/forum?id=nM2QhvybwI)  
 **代码**: https://github.com/skmur/many-wolves  

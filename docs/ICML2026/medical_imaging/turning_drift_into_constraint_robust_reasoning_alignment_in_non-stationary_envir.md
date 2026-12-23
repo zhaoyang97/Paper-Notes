@@ -13,8 +13,12 @@ tags:
   - "Plackett-Luce"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Drift into Constraint: Robust Reasoning Alignment in Non-Stationary Multi-Stream Environments
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/](https://papernotes.org/ICML2026/medical_imaging/turning_drift_into_constraint_robust_reasoning_alignment_in_non-stationary_envir/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.04142](https://arxiv.org/abs/2510.04142)  
 **代码**: https://github.com/XiaoyuYoung/APO (有)  

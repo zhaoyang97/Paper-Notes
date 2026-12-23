@@ -13,8 +13,12 @@ tags:
   - "缓存模拟损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/](https://papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11192](https://arxiv.org/abs/2602.11192)  
 **OpenReview**: [https://openreview.net/forum?id=j2MT0hGQPt](https://openreview.net/forum?id=j2MT0hGQPt)  

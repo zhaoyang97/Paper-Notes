@@ -13,8 +13,12 @@ tags:
   - "像素-波长映射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/](https://papernotes.org/ICCV2025/llm_evaluation/spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00330](https://arxiv.org/abs/2508.00330)  
 **代码**: 无  

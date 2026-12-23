@@ -13,8 +13,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EUGens: Efficient, Unified, and General Dense Layers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/](https://papernotes.org/NeurIPS2025/model_compression/eugens_efficient_unified_and_general_dense_layers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.09771](https://arxiv.org/abs/2410.09771)  
 **代码**: 待确认  

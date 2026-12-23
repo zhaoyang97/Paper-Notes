@@ -13,8 +13,12 @@ tags:
   - "纹理重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshFeat: Multi-Resolution Features for Neural Fields on Meshes
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/](https://papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13592](https://arxiv.org/abs/2407.13592)  
 **代码**: [https://maharajamihir.github.io/MeshFeat/](https://maharajamihir.github.io/MeshFeat/)  

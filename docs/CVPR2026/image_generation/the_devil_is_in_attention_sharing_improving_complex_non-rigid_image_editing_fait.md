@@ -13,8 +13,12 @@ tags:
   - "免训练编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/](https://papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_The_Devil_is_in_Attention_Sharing_Improving_Complex_Non-rigid_Image_CVPR_2026_paper.html)  
 **代码**: [项目页](https://synps26.github.io/)  

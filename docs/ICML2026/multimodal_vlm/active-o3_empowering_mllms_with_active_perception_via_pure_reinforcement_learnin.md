@@ -13,8 +13,12 @@ tags:
   - "小目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACTIVE-o3: Empowering MLLMs with Active Perception via Pure Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/](https://papernotes.org/ICML2026/multimodal_vlm/active-o3_empowering_mllms_with_active_perception_via_pure_reinforcement_learnin/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.21457](https://arxiv.org/abs/2505.21457)  
 **代码**: 待确认  

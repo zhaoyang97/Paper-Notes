@@ -14,8 +14,12 @@ tags:
   - "推理时方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring LLM Novelty as the Frontier of Original and High-Quality Output
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/](https://papernotes.org/ICLR2026/llm_evaluation/measuring_llm_novelty_as_the_frontier_of_original_and_high-quality_output/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i7QNKZioN6](https://openreview.net/forum?id=i7QNKZioN6)  
 **代码**: 待确认（作者承诺发布 5000+ 条生成数据、质量分与复制 n-gram）  

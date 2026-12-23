@@ -12,8 +12,12 @@ tags:
   - "可解释AI稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Variability of Concept Activation Vectors
 
+**网页版**: [https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/](https://papernotes.org/AAAI2026/others/on_the_variability_of_concept_activation_vectors/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.24058](https://arxiv.org/abs/2509.24058)  
 **代码**: 待发布  

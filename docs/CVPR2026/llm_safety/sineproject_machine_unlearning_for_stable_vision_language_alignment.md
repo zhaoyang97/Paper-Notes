@@ -13,8 +13,12 @@ tags:
   - "Jacobian条件数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SineProject: Machine Unlearning for Stable Vision–Language Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/](https://papernotes.org/CVPR2026/llm_safety/sineproject_machine_unlearning_for_stable_vision_language_alignment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.18444](https://arxiv.org/abs/2511.18444)  
 **代码**: [有](https://github.com/arpit2412/SineProject)  

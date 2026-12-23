@@ -13,8 +13,12 @@ tags:
   - "Lipschitz Bandits"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contextual Dynamic Pricing with Heterogeneous Buyers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/](https://papernotes.org/NeurIPS2025/others/contextual_dynamic_pricing_with_heterogeneous_buyers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.09513](https://arxiv.org/abs/2512.09513)  
 **领域**: 其他  

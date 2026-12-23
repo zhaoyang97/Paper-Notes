@@ -12,8 +12,12 @@ tags:
   - "临床决策支持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clinician-in-the-Loop Smart Home System to Detect Urinary Tract Infection Flare-Ups via Uncertainty-Aware Decision Support
 
+**网页版**: [https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/](https://papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18334](https://arxiv.org/abs/2511.18334)  
 **代码**: 无  

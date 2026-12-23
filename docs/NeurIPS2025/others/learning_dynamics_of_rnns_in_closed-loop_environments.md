@@ -12,8 +12,12 @@ tags:
   - "内部表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Dynamics of RNNs in Closed-Loop Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/](https://papernotes.org/NeurIPS2025/others/learning_dynamics_of_rnns_in_closed-loop_environments/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13567](https://arxiv.org/abs/2505.13567)  
 **代码**: [GitHub](https://github.com/yoavger/closed_loop_rnn_learning_dynamics)  

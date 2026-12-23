@@ -13,8 +13,12 @@ tags:
   - "长程依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L2G-Net: Local to Global Spectral Graph Neural Networks via Cauchy Factorizations
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/](https://papernotes.org/ICML2026/graph_learning/l2g-net_local_to_global_spectral_graph_neural_networks_via_cauchy_factorizations/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18837](https://arxiv.org/abs/2602.18837)  
 **代码**: 待确认  

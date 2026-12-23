@@ -12,8 +12,12 @@ tags:
   - "组相对策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Janus-Talker: Dual-Route Affective-Cognitive Empathy Understanding for Conversational Speech Synthesis
 
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/](https://papernotes.org/AAAI2027/audio_speech/janus-talker_dual-route_affective-cognitive_empathy_understanding_for_conversati/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.09697](https://arxiv.org/abs/2612.09697)  
 **领域**: 音频/语音  

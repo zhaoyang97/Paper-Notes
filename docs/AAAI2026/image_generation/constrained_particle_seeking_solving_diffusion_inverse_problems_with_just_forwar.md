@@ -13,8 +13,12 @@ tags:
   - "约束优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Particle Seeking: Solving Diffusion Inverse Problems with Just Forward Passes
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/](https://papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.01837](https://arxiv.org/abs/2603.01837)  
 **代码**: [GitHub](https://github.com/deng-ai-lab/CPS)  

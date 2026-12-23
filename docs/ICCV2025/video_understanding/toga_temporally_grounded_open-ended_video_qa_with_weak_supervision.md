@@ -13,8 +13,12 @@ tags:
   - "多尺度时序建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TOGA: Temporally Grounded Open-Ended Video QA with Weak Supervision
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/](https://papernotes.org/ICCV2025/video_understanding/toga_temporally_grounded_open-ended_video_qa_with_weak_supervision/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.09445](https://arxiv.org/abs/2506.09445)  
 **代码**: 未公开  

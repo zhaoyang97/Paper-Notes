@@ -13,8 +13,12 @@ tags:
   - "Bellman算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Robust Cross-Domain Offline Reinforcement Learning Against Dynamics Shifts
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/](https://papernotes.org/ICLR2026/reinforcement_learning/dual-robust_cross-domain_offline_reinforcement_learning_against_dynamics_shifts/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.02486](https://arxiv.org/abs/2512.02486)  
 **代码**: [https://github.com/zq2r/DROCO](https://github.com/zq2r/DROCO)  

@@ -13,8 +13,12 @@ tags:
   - "混淆因子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/learning_to_focus_causal_attention_distillation_via_gradient-guided_token_prunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Focus: Causal Attention Distillation via Gradient-Guided Token Pruning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/learning_to_focus_causal_attention_distillation_via_gradient-guided_token_prunin/](https://papernotes.org/NeurIPS2025/interpretability/learning_to_focus_causal_attention_distillation_via_gradient-guided_token_prunin/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2506.07851](https://arxiv.org/abs/2506.07851)

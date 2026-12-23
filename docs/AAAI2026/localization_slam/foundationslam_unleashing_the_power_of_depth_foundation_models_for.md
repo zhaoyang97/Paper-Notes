@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM
 
+**网页版**: [https://papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/](https://papernotes.org/AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2512.25008v2](https://arxiv.org/abs/2512.25008v2)  
 **代码**: 暂无  

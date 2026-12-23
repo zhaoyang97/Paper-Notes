@@ -13,8 +13,12 @@ tags:
   - "测试时调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DDiT: Dynamic Patch Scheduling for Efficient Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/](https://papernotes.org/CVPR2026/image_generation/ddit_dynamic_patch_scheduling_for_efficient_diffusion_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_DDiT_Dynamic_Patch_Scheduling_for_Efficient_Diffusion_Transformers_CVPR_2026_paper.html)  
 **代码**: 未公开  

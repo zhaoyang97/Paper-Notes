@@ -13,8 +13,12 @@ tags:
   - "社会议题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lingo_Research_Group at SemEval-2026 Task 9: Evaluating Prompt Variants for Polarization Detection
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/](https://papernotes.org/ACL2026/multilingual_mt/lingo_research_group_at_semeval-2026_task_9_evaluating_prompt_variants_for_polar/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.03334](https://arxiv.org/abs/2606.03334)  
 **代码**: 无  

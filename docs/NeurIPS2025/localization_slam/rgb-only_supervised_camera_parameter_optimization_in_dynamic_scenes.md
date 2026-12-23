@@ -13,8 +13,12 @@ tags:
   - "visual odometry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/](https://papernotes.org/NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.15123](https://arxiv.org/abs/2509.15123)  
 **代码**: 无  

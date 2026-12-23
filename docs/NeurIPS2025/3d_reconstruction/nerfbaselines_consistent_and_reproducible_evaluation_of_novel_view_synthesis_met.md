@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NerfBaselines: Consistent and Reproducible Evaluation of Novel View Synthesis Methods
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/](https://papernotes.org/NeurIPS2025/3d_reconstruction/nerfbaselines_consistent_and_reproducible_evaluation_of_novel_view_synthesis_met/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.17345](https://arxiv.org/abs/2406.17345)  
 **代码**: [https://nerfbaselines.github.io](https://nerfbaselines.github.io)  

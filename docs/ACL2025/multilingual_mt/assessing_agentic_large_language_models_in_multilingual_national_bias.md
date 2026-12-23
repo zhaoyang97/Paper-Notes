@@ -14,8 +14,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 7 Points to Tsinghua but 10 Points to 清华? Assessing Agentic Large Language Models in Multilingual National Bias
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/](https://papernotes.org/ACL2025/multilingual_mt/assessing_agentic_large_language_models_in_multilingual_national_bias/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2502.17945](https://arxiv.org/abs/2502.17945)  
 **代码**: [GitHub](https://github.com/yiyunya/assess_agentic_national_bias)  

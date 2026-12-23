@@ -13,8 +13,12 @@ tags:
   - "SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanMM: Global Human Motion Recovery from Multi-shot Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/](https://papernotes.org/CVPR2025/human_understanding/humanmm_global_human_motion_recovery_from_multi-shot_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.07597](https://arxiv.org/abs/2503.07597)  
 **代码**: 有（项目页面提供）  

@@ -13,8 +13,12 @@ tags:
   - "Data-Centric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Draw-In-Mind: Rebalancing Designer-Painter Roles in Unified Multimodal Models Benefits Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/](https://papernotes.org/ICLR2026/image_generation/draw-in-mind_rebalancing_designer-painter_roles_in_unified_multimodal_models_ben/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.01986](https://arxiv.org/abs/2509.01986)  
 **代码**: [GitHub](https://github.com/showlab/DIM)  

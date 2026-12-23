@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causally Reliable Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/](https://papernotes.org/NeurIPS2025/llm_safety/causally_reliable_concept_bottleneck_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.04363](https://arxiv.org/abs/2503.04363)  
 **代码**: 提交时附带补充材料  

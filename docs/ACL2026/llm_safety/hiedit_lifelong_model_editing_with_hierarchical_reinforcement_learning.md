@@ -13,8 +13,12 @@ tags:
   - "sparse update"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiEdit: Lifelong Model Editing with Hierarchical Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/](https://papernotes.org/ACL2026/llm_safety/hiedit_lifelong_model_editing_with_hierarchical_reinforcement_learning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11214](https://arxiv.org/abs/2604.11214)  
 **代码**: https://github.com/yangfanww/hiedit  

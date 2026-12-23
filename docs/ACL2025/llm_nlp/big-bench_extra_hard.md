@@ -13,8 +13,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BIG-Bench Extra Hard
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/](https://papernotes.org/ACL2025/llm_nlp/big-bench_extra_hard/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.19187](https://arxiv.org/abs/2502.19187)  
 **代码**: [github.com/google-deepmind/bbeh](https://github.com/google-deepmind/bbeh)  

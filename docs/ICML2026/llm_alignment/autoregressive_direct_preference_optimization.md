@@ -13,8 +13,12 @@ tags:
   - "粒度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Direct Preference Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/](https://papernotes.org/ICML2026/llm_alignment/autoregressive_direct_preference_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2602.09533](https://arxiv.org/abs/2602.09533)  
 **代码**: [项目页](https://stjohn2007.github.io/ADPO_project/)  

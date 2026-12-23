@@ -13,8 +13,12 @@ tags:
   - "风格增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Co-Salient Object Detection via Mixed Content-Style Modulation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/](https://papernotes.org/CVPR2026/segmentation/generalizable_co-salient_object_detection_via_mixed_content-style_modulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Generalizable_Co-Salient_Object_Detection_via_Mixed_Content-Style_Modulation_CVPR_2026_paper.html)  
 **代码**: 未公开  

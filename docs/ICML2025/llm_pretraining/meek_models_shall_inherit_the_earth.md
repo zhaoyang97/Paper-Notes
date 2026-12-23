@@ -13,8 +13,12 @@ tags:
   - "AI governance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meek Models Shall Inherit the Earth
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/](https://papernotes.org/ICML2025/llm_pretraining/meek_models_shall_inherit_the_earth/)  
 **会议**: ICML 2025  
 **作者**: Hans Gundlach, Jayson Lynch, Neil Thompson (MIT CSAIL)  
 **arXiv**: [2507.07931](https://arxiv.org/abs/2507.07931)  

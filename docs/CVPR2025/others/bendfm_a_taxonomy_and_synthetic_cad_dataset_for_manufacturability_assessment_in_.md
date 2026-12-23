@@ -13,8 +13,12 @@ tags:
   - "分类法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BenDFM: A taxonomy and synthetic CAD dataset for manufacturability assessment in sheet metal bending
 
+**网页版**: [https://papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/](https://papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13102](https://arxiv.org/abs/2603.13102)  
 **代码**: [GitHub](https://github.com/UGent-CVAMO/bendfm)  

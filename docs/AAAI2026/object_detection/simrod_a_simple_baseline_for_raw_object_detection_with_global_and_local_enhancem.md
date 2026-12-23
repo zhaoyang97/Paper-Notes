@@ -12,8 +12,12 @@ tags:
   - "轻量级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimROD: A Simple Baseline for Raw Object Detection with Global and Local Enhancements
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/](https://papernotes.org/AAAI2026/object_detection/simrod_a_simple_baseline_for_raw_object_detection_with_global_and_local_enhancem/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.07101](https://arxiv.org/abs/2503.07101)  
 **代码**: [https://ocean146.github.io/SimROD2025/](https://ocean146.github.io/SimROD2025/)  

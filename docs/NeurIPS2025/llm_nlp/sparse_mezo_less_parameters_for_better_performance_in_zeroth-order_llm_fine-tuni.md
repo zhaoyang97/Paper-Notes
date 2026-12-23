@@ -13,8 +13,12 @@ tags:
   - "梯度噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse MeZO: Less Parameters for Better Performance in Zeroth-Order LLM Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/](https://papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2402.15751](https://arxiv.org/abs/2402.15751)  
 **代码**: [GitHub](https://github.com/NUS-HPC-AI-Lab/SparseMeZO)  

@@ -14,8 +14,12 @@ tags:
   - "随机博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Computable Game-Theoretic Framework for Multi-Agent Theory of Mind
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/](https://papernotes.org/AAAI2026/robotics/a_computable_game-theoretic_framework_for_multi-agent_theory_of_mind/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22536](https://arxiv.org/abs/2511.22536)  
 **作者**: Fengming Zhu, Yuxin Pan, Xiaomeng Zhu, Fangzhen Lin

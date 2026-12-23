@@ -13,8 +13,12 @@ tags:
   - "training-free 引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing and Correcting Concept Omission in Multimodal Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/](https://papernotes.org/ICML2026/image_generation/diagnosing_and_correcting_concept_omission_in_multimodal_diffusion_transformers/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.14270](https://arxiv.org/abs/2605.14270)  
 **代码**: 论文未提供公开仓库链接  

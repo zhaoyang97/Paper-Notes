@@ -13,8 +13,12 @@ tags:
   - "掩码重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIP: Tabular-Image Pre-training for Multimodal Classification with Incomplete Data
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/](https://papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07582](https://arxiv.org/abs/2407.07582)  
 **代码**: [有](https://github.com/siyi-wind/TIP)  

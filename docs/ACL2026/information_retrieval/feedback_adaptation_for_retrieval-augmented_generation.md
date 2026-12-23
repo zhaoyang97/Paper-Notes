@@ -13,8 +13,12 @@ tags:
   - "在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feedback Adaptation for Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/](https://papernotes.org/ACL2026/information_retrieval/feedback_adaptation_for_retrieval-augmented_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06647](https://arxiv.org/abs/2604.06647)  
 **代码**: 无  

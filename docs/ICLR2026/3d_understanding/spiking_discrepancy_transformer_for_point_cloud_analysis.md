@@ -13,8 +13,12 @@ tags:
   - "能效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spiking Discrepancy Transformer for Point Cloud Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/](https://papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Brnh0aNFn](https://openreview.net/forum?id=7Brnh0aNFn)  
 **代码**: 无  

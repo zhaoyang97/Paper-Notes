@@ -13,8 +13,12 @@ tags:
   - "顶点分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VertexRegen: Mesh Generation with Continuous Level of Detail
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/](https://papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09062](https://arxiv.org/abs/2508.09062)  
 **代码**: [项目页](https://vertexregen.github.io)  

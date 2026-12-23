@@ -13,8 +13,12 @@ tags:
   - "热力图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Medic-AD: Towards Medical Vision-Language Model's Clinical Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/](https://papernotes.org/CVPR2026/multimodal_vlm/medic-ad_towards_medical_vision-language_models_clinical_intelligence/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27176](https://arxiv.org/abs/2603.27176)  
 **代码**: [https://github.com/AIDASLab/Medic-AD](https://github.com/AIDASLab/Medic-AD)  

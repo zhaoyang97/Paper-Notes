@@ -13,8 +13,12 @@ tags:
   - "室内场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GO-N3RDet: Geometry Optimized NeRF-enhanced 3D Object Detector
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/](https://papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15211](https://arxiv.org/abs/2503.15211)  
 **代码**: [https://github.com/ZechuanLi/GO-N3RDet](https://github.com/ZechuanLi/GO-N3RDet)  

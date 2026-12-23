@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/](https://papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19918](https://arxiv.org/abs/2603.19918)  
 **代码**: [GitHub](https://github.com/zhou-9527/AnaLogical-GCD)  

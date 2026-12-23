@@ -13,8 +13,12 @@ tags:
   - "形状先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Reassembly: Fractured Object Recovery with Missing Parts
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/](https://papernotes.org/CVPR2026/localization_slam/beyond_reassembly_fractured_object_recovery_with_missing_parts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Beyond_Reassembly_Fractured_Object_Recovery_with_Missing_Parts_CVPR_2026_paper.html)  
 **代码**: 待确认  

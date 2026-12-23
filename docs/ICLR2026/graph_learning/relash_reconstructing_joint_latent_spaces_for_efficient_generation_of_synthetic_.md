@@ -13,8 +13,12 @@ tags:
   - "得分扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReLaSH: Reconstructing Joint Latent Spaces for Efficient Generation of Synthetic Hypergraphs with Hyperlink Attributes
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/](https://papernotes.org/ICLR2026/graph_learning/relash_reconstructing_joint_latent_spaces_for_efficient_generation_of_synthetic_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SG3kS2h44t](https://openreview.net/forum?id=SG3kS2h44t)  
 **代码**: 无  

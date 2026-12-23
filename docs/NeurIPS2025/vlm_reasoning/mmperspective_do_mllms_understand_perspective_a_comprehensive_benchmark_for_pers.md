@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMPerspective: Do MLLMs Understand Perspective? A Comprehensive Benchmark for Perspective Perception, Reasoning, and Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/](https://papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20426](https://arxiv.org/abs/2505.20426)  
 **代码**: [GitHub](https://yunlong10.github.io/MMPerspective/)  

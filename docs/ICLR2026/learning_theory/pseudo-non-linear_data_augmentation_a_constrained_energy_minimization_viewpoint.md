@@ -14,8 +14,12 @@ tags:
   - "免学习数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pseudo-Non-Linear Data Augmentation: A Constrained Energy Minimization Viewpoint
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/](https://papernotes.org/ICLR2026/learning_theory/pseudo-non-linear_data_augmentation_a_constrained_energy_minimization_viewpoint/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p9A1oyktVB](https://openreview.net/forum?id=p9A1oyktVB)  
 **代码**: 待确认  

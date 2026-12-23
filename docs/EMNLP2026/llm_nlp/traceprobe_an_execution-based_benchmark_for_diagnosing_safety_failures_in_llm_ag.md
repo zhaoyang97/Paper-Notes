@@ -13,8 +13,12 @@ tags:
   - "权限泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceProbe: An Execution-Based Benchmark for Diagnosing Safety Failures in LLM Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/](https://papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1233/)  
 **代码**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  

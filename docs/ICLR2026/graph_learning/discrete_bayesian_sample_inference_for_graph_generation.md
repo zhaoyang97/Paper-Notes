@@ -13,8 +13,12 @@ tags:
   - "分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Bayesian Sample Inference for Graph Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/](https://papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=py2NPbAdvH](https://openreview.net/forum?id=py2NPbAdvH)  
 **代码**: 待确认  

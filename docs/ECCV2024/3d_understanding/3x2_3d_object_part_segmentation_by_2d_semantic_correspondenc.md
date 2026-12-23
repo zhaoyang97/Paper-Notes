@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3×2: 3D Object Part Segmentation by 2D Semantic Correspondences
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/](https://papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.09648](https://arxiv.org/abs/2407.09648)  
 **代码**: [https://ngailapdi.github.io/projects/3by2/](https://ngailapdi.github.io/projects/3by2/) (项目主页)  

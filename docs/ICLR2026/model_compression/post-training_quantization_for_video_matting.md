@@ -13,8 +13,12 @@ tags:
   - "低比特量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Training Quantization for Video Matting
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/](https://papernotes.org/ICLR2026/model_compression/post-training_quantization_for_video_matting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XAXT7A8EWh](https://openreview.net/forum?id=XAXT7A8EWh)  
 **代码**: 无  

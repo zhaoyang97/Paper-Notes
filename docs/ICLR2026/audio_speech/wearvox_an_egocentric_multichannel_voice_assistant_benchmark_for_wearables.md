@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/](https://papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QpaNErg7ug](https://openreview.net/forum?id=QpaNErg7ug)  
 **代码**: https://github.com/facebookresearch/wearvox  

@@ -13,8 +13,12 @@ tags:
   - "偏差校正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/](https://papernotes.org/ICLR2026/model_compression/kbvq-moe_klt-guided_svd_with_bias-corrected_vector_quantization_for_moe_large_la/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11184](https://arxiv.org/abs/2602.11184)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mask the Redundancy: Evolving Masking Representation Learning for Multivariate Time-Series Clustering
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/](https://papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.17008](https://arxiv.org/abs/2511.17008)  
 **代码**: [yueliangy/EMTC](https://github.com/yueliangy/EMTC)  

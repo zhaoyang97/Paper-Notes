@@ -13,8 +13,12 @@ tags:
   - "Knowledge Acquisition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Tuning: Instructing LLMs to Effectively Acquire New Knowledge through Self-Teaching
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/](https://papernotes.org/ACL2025/llm_nlp/self-tuning_instructing_llms_to_effectively_acquire_new_knowledge_through_self-t/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.06326](https://arxiv.org/abs/2406.06326)  
 **代码**: [https://github.com/zhangxy-2019/Effective-Knowledge-Injection](https://github.com/zhangxy-2019/Effective-Knowledge-Injection)  

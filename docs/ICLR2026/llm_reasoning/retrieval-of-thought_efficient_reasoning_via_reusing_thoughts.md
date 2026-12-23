@@ -13,8 +13,12 @@ tags:
   - "推理模板"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieval-of-Thought: Efficient Reasoning via Reusing Thoughts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/](https://papernotes.org/ICLR2026/llm_reasoning/retrieval-of-thought_efficient_reasoning_via_reusing_thoughts/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Wy7NyScKlD](https://openreview.net/forum?id=Wy7NyScKlD)  
 **代码**: https://github.com/ahme0599/Retrieval-of-Thought  

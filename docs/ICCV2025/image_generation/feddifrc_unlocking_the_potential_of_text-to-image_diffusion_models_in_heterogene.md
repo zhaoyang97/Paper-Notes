@@ -13,8 +13,12 @@ tags:
   - "一致性正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedDifRC: Unlocking the Potential of Text-to-Image Diffusion Models in Heterogeneous Federated Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/](https://papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.06482](https://arxiv.org/abs/2507.06482)  
 **代码**: [https://github.com/hwang52/FedDifRC](https://github.com/hwang52/FedDifRC)  

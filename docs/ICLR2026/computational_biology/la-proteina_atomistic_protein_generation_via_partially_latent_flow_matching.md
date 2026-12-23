@@ -13,8 +13,12 @@ tags:
   - "motif scaffolding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # La-Proteina: Atomistic Protein Generation via Partially Latent Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/](https://papernotes.org/ICLR2026/computational_biology/la-proteina_atomistic_protein_generation_via_partially_latent_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RDerF20JYT](https://openreview.net/forum?id=RDerF20JYT)  
 **代码**: [https://research.nvidia.com/labs/genair/la-proteina/](https://research.nvidia.com/labs/genair/la-proteina/)  

@@ -13,8 +13,12 @@ tags:
   - "决策评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Value of Information in Human-AI Decision-Making
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/](https://papernotes.org/ICLR2026/social_computing/the_value_of_information_in_human-ai_decision-making/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rp2RDBRA0Y](https://openreview.net/forum?id=rp2RDBRA0Y)  
 **代码**: https://github.com/Guoziyang27/decision_infovalue  

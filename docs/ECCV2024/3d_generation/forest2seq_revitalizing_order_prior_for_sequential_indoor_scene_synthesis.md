@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forest2Seq: Revitalizing Order Prior for Sequential Indoor Scene Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/](https://papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05388](https://arxiv.org/abs/2407.05388)  
 **代码**: 无公开代码  

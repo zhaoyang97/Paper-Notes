@@ -13,8 +13,12 @@ tags:
   - "FLAME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoTaG: Emotion-Aware Talking Head Synthesis on Gaussian Splatting with Few-Shot Personalization
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/](https://papernotes.org/CVPR2026/human_understanding/emotag_emotion-aware_talking_head_synthesis_on_gaussian_splatting_with_few-shot_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21332](https://arxiv.org/abs/2603.21332)  
 **代码**: 有（Project page）  

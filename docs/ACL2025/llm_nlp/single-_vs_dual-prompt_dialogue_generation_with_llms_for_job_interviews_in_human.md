@@ -13,8 +13,12 @@ tags:
   - "人力资源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single- vs. Dual-Prompt Dialogue Generation with LLMs for Job Interviews in Human Resources
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/](https://papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
 **会议**: ACL 2025 (GEM² Workshop)  
 **arXiv**: [2502.18650](https://arxiv.org/abs/2502.18650)  
 **代码**: 无  

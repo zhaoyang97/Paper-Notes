@@ -13,8 +13,12 @@ tags:
   - "GCN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Branch Representations with Dynamic Gated Fusion and Triple-Granularity Alignment for Deep Multi-View Clustering
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/](https://papernotes.org/ICLR2026/graph_learning/dual-branch_representations_with_dynamic_gated_fusion_and_triple-granularity_ali/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yfVwaL15uo](https://openreview.net/forum?id=yfVwaL15uo)  
 **代码**: 待确认  

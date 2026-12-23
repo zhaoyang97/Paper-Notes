@@ -13,8 +13,12 @@ tags:
   - "链接预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Representation Learning on Hyper-relational Knowledge Graphs via Masked Discrete Diffusion
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/](https://papernotes.org/ICML2026/graph_learning/generative_representation_learning_on_hyper-relational_knowledge_graphs_via_mask/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.24064](https://arxiv.org/abs/2605.24064)  
 **代码**: https://github.com/bdi-lab/KREPE (有)  

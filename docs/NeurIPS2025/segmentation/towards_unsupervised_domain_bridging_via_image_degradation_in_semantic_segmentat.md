@@ -12,8 +12,12 @@ tags:
   - "域桥接"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Unsupervised Domain Bridging via Image Degradation in Semantic Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/](https://papernotes.org/NeurIPS2025/segmentation/towards_unsupervised_domain_bridging_via_image_degradation_in_semantic_segmentat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.10339](https://arxiv.org/abs/2412.10339)  
 **代码**: [有](https://github.com/Woof6/DiDA)  

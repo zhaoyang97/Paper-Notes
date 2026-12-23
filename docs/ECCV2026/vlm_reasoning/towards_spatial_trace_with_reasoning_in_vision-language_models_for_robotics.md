@@ -13,8 +13,12 @@ tags:
   - "强化微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Spatial Trace with Reasoning in Vision-Language Models for Robotics
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/](https://papernotes.org/ECCV2026/vlm_reasoning/towards_spatial_trace_with_reasoning_in_vision-language_models_for_robotics/)  
 **会议**: ECCV 2026  
 **arXiv**: [2512.13660](https://arxiv.org/abs/2512.13660)  
 **代码**: [https://zhoues.github.io/RoboTracer](https://zhoues.github.io/RoboTracer) (项目页)  

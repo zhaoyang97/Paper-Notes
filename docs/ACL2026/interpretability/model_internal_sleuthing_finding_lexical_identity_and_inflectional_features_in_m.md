@@ -13,8 +13,12 @@ tags:
   - "跨语言分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Internal Sleuthing: Finding Lexical Identity and Inflectional Features in Modern Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/](https://papernotes.org/ACL2026/interpretability/model_internal_sleuthing_finding_lexical_identity_and_inflectional_features_in_m/)  
 **会议**: ACL 2026  
 **arXiv**: [2506.02132](https://arxiv.org/abs/2506.02132)  
 **代码**: [https://github.com/ml5885/model_internal_sleuthing](https://github.com/ml5885/model_internal_sleuthing)  

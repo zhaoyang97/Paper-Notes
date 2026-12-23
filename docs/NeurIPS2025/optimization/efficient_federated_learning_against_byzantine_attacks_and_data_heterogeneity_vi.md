@@ -13,8 +13,12 @@ tags:
   - "Non-Convex Optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Federated Learning against Byzantine Attacks and Data Heterogeneity via Aggregating Normalized Gradients
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/](https://papernotes.org/NeurIPS2025/optimization/efficient_federated_learning_against_byzantine_attacks_and_data_heterogeneity_vi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.09539](https://arxiv.org/abs/2408.09539)  
 **代码**: 未提供  

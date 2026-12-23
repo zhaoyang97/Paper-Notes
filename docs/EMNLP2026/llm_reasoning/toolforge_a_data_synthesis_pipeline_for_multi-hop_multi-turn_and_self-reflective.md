@@ -13,8 +13,12 @@ tags:
   - "多轮交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolForge: A Data Synthesis Pipeline for Multi-Hop, Multi-Turn, and Self-Reflective Tool-Use Data
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/](https://papernotes.org/EMNLP2026/llm_reasoning/toolforge_a_data_synthesis_pipeline_for_multi-hop_multi-turn_and_self-reflective/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1250/)  
 **代码**: [https://github.com/Buycar-arb/ToolForge](https://github.com/Buycar-arb/ToolForge)  

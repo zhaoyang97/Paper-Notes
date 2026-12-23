@@ -15,8 +15,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaIR: A Locality- and Continuity-Preserving Mamba for Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/](https://papernotes.org/CVPR2025/image_restoration/mair_a_locality-_and_continuity-preserving_mamba_for_image_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.20066](https://arxiv.org/abs/2412.20066)  
 **代码**: [GitHub](https://github.com/XLearning-SCU/2025-CVPR-MaIR)  

@@ -13,8 +13,12 @@ tags:
   - "oracle 复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilevel Optimization with Lower-Level Uniform Convexity: Theory and Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/](https://papernotes.org/ICLR2026/optimization/bilevel_optimization_with_lower-level_uniform_convexity_theory_and_algorithm/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dJgb3ngAvT](https://openreview.net/forum?id=dJgb3ngAvT)  
 **代码**: https://github.com/MingruiLiu-ML-Lab/bilevel-optimization-lower-level-uniform-convexity  

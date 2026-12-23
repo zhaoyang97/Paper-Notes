@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BATCLIP: Bimodal Online Test-Time Adaptation for CLIP
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/](https://papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02837](https://arxiv.org/abs/2412.02837)  
 **代码**: [https://github.com/sarthaxxxxx/BATCLIP](https://github.com/sarthaxxxxx/BATCLIP)  

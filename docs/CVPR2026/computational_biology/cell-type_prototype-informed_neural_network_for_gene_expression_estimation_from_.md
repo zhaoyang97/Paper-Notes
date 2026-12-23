@@ -13,8 +13,12 @@ tags:
   - "多实例学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/](https://papernotes.org/CVPR2026/computational_biology/cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18461](https://arxiv.org/abs/2603.18461)  
 **代码**: [https://github.com/naivete5656/CPNN](https://github.com/naivete5656/CPNN)  

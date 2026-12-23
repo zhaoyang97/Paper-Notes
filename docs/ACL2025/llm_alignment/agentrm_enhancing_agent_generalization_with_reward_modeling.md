@@ -14,8 +14,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentRM: Enhancing Agent Generalization with Reward Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/](https://papernotes.org/ACL2025/llm_alignment/agentrm_enhancing_agent_generalization_with_reward_modeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18407](https://arxiv.org/abs/2502.18407)  
 **代码**: -  

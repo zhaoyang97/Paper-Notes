@@ -7,7 +7,12 @@ tags:
   - "重建与渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3R-GS: Streamlining the Pipeline for Large-Scale Street Scene Reconstruction
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/s3r-gs_streamlining_the_pipeline_for_large-scale_street_scene_reconstruction/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

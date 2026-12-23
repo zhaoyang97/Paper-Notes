@@ -13,8 +13,12 @@ tags:
   - "LLM推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tetris: Optimal Draft Token Selection for Batch Speculative Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/](https://papernotes.org/ACL2025/llm_efficiency/tetris_optimal_draft_token_selection_for_batch_speculative_decoding/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15197](https://arxiv.org/abs/2502.15197)  
 **代码**: [GitHub](https://github.com/ZhaoxuanWu/Tetris)  

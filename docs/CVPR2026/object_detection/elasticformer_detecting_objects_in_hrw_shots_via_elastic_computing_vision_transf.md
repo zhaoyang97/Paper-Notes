@@ -13,8 +13,12 @@ tags:
   - "弱监督检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ElasticFormer: Detecting Objects in HRW Shots via Elastic Computing Vision Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/](https://papernotes.org/CVPR2026/object_detection/elasticformer_detecting_objects_in_hrw_shots_via_elastic_computing_vision_transf/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ElasticFormer_Detecting_Objects_in_HRW_Shots_via_Elastic_Computing_Vision_CVPR_2026_paper.html)  
 **代码**: 无  

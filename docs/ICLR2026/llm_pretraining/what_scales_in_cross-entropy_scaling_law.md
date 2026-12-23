@@ -13,8 +13,12 @@ tags:
   - "训练动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Scales in Cross-Entropy Scaling Law?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/](https://papernotes.org/ICLR2026/llm_pretraining/what_scales_in_cross-entropy_scaling_law/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: https://github.com/yanjx2021/RethinkCE （有）  

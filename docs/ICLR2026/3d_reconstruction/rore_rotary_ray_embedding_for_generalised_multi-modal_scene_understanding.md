@@ -13,8 +13,12 @@ tags:
   - "RGB-热成像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoRE: Rotary Ray Embedding for Generalised Multi-Modal Scene Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/](https://papernotes.org/ICLR2026/3d_reconstruction/rore_rotary_ray_embedding_for_generalised_multi-modal_scene_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BR2ItBcqOo](https://openreview.net/forum?id=BR2ItBcqOo)  
 **论文**: [项目页](https://roboticimaging.github.io/RoRE)  

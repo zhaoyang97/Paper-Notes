@@ -13,8 +13,12 @@ tags:
   - "人口统计平等"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Representation Learning with Controllable High Confidence Guarantees via Adversarial Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/](https://papernotes.org/NeurIPS2025/llm_safety/fair_representation_learning_with_controllable_high_confidence_guarantees_via_ad/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21017](https://arxiv.org/abs/2510.21017)  
 **代码**: [https://github.com/JamesLuoyh/FRG](https://github.com/JamesLuoyh/FRG)  

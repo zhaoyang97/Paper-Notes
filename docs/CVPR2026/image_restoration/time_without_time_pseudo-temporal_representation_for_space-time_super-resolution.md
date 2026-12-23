@@ -13,8 +13,12 @@ tags:
   - "难度自适应损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time Without Time: Pseudo-Temporal Representation for Space-Time Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/](https://papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Time_Without_Time_Pseudo-Temporal_Representation_for_Space-Time_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: 待确认  

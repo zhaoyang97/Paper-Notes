@@ -13,8 +13,12 @@ tags:
   - "心理测量评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Alignment of Behavioral Dispositions in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/](https://papernotes.org/ICLR2027/llm_evaluation/evaluating_alignment_of_behavioral_dispositions_in_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.11328](https://arxiv.org/abs/2602.11328)  
 **OpenReview**: [https://openreview.net/forum?id=NuVpQ65fHJ](https://openreview.net/forum?id=NuVpQ65fHJ)  

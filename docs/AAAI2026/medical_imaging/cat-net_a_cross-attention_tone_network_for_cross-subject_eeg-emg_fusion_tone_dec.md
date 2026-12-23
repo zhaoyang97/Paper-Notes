@@ -13,8 +13,12 @@ tags:
   - "跨被试泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT-Net: A Cross-Attention Tone Network for Cross-Subject EEG-EMG Fusion Tone Decoding
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/](https://papernotes.org/AAAI2026/medical_imaging/cat-net_a_cross-attention_tone_network_for_cross-subject_eeg-emg_fusion_tone_dec/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10935](https://arxiv.org/abs/2511.10935)  
 **代码**: [github.com/YifanZhuang/CAT-Net](https://github.com/YifanZhuang/CAT-Net)  

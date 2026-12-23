@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SVFR: A Unified Framework for Generalized Video Face Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/](https://papernotes.org/CVPR2025/image_generation/svfr_a_unified_framework_for_generalized_video_face_restoration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.01235](https://arxiv.org/abs/2501.01235)  
 **代码**: [https://github.com/wangzhiyaoo/SVFR](https://github.com/wangzhiyaoo/SVFR)  

@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion with a Linguistic Compass: Steering the Generation of Clinically Plausible Future sMRI Representations for Early MCI Conversion Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/](https://papernotes.org/CVPR2026/medical_imaging/diffusion_with_a_linguistic_compass_steering_the_generation_of_clinically_plausi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Diffusion_with_a_Linguistic_Compass_Steering_the_Generation_of_Clinically_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

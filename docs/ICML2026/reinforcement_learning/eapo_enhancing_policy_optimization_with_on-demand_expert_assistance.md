@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAPO: Enhancing Policy Optimization with On-Demand Expert Assistance
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/](https://papernotes.org/ICML2026/reinforcement_learning/eapo_enhancing_policy_optimization_with_on-demand_expert_assistance/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.23730](https://arxiv.org/abs/2509.23730)  
 **代码**: 无  

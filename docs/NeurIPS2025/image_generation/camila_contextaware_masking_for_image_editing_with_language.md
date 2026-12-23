@@ -13,8 +13,12 @@ tags:
   - "扩散模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMILA: Context-Aware Masking for Image Editing with Language Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/](https://papernotes.org/NeurIPS2025/image_generation/camila_contextaware_masking_for_image_editing_with_language/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19731](https://arxiv.org/abs/2509.19731)  
 **代码**: 无  

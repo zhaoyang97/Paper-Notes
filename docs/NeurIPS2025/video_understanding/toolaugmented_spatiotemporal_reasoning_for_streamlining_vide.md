@@ -13,8 +13,12 @@ tags:
   - "video toolkit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tool-Augmented Spatiotemporal Reasoning for Streamlining Video Question Answering Task
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/](https://papernotes.org/NeurIPS2025/video_understanding/toolaugmented_spatiotemporal_reasoning_for_streamlining_vide/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2512.10359](https://arxiv.org/abs/2512.10359)  
 **代码**: [GitHub](https://github.com/fansunqi/VideoTool)  

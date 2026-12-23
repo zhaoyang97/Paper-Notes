@@ -13,8 +13,12 @@ tags:
   - "Vision Language Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text-guided Controllable Diffusion for Realistic Camouflage Images Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/](https://papernotes.org/AAAI2026/segmentation/text-guided_controllable_diffusion_for_realistic_camouflage_images_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.20218](https://arxiv.org/abs/2511.20218)  
 **代码**: [github.com/NikoNairre/CT-CIG](https://github.com/NikoNairre/CT-CIG)  

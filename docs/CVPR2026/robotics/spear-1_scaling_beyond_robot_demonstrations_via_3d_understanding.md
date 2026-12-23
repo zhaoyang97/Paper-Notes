@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPEAR-1: Scaling Beyond Robot Demonstrations via 3D Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/](https://papernotes.org/CVPR2026/robotics/spear-1_scaling_beyond_robot_demonstrations_via_3d_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nikolov_SPEAR-1_Scaling_Beyond_Robot_Demonstrations_via_3D_Understanding_CVPR_2026_paper.html)  
 **代码**: spear.insait.ai（开放权重 + 3D 标注数据）  

@@ -14,8 +14,12 @@ tags:
   - "orbital dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mechanistic Interpretability of RNNs Emulating Hidden Markov Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/](https://papernotes.org/NeurIPS2025/segmentation/mechanistic_interpretability_of_rnns_emulating_hidden_mar/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25674](https://arxiv.org/abs/2510.25674)  
 **作者**: Elia Torre, Michele Viscione, Lucas Pompe, Benjamin F. Grewe, Valerio Mante (ETH Zurich / University of Zurich)

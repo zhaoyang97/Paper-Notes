@@ -13,8 +13,12 @@ tags:
   - "LLM reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/](https://papernotes.org/ICLR2026/information_retrieval/g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24276](https://arxiv.org/abs/2509.24276)  
 **代码**: [项目页面](https://rmanluo.github.io/gfm-rag/)  

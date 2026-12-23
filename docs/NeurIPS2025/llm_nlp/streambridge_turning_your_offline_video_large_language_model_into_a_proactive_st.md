@@ -13,8 +13,12 @@ tags:
   - "激活模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamBridge: Turning Your Offline Video Large Language Model into a Proactive Streaming Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/](https://papernotes.org/NeurIPS2025/llm_nlp/streambridge_turning_your_offline_video_large_language_model_into_a_proactive_st/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.05467](https://arxiv.org/abs/2505.05467)  
 **代码**: 无  

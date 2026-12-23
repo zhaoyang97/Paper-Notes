@@ -13,8 +13,12 @@ tags:
   - "多轮对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know You First and Be You Better: Modeling Human-Like User Simulators via Implicit Profiles
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/](https://papernotes.org/ACL2025/llm_nlp/know_you_first_and_be_you_better_modeling_human-like_user_simulators_via_implici/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18968](https://arxiv.org/abs/2502.18968)  
 **代码**: [有](https://github.com/wangkevin02/USP)  

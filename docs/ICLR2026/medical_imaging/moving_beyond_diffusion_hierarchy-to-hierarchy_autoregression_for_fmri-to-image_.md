@@ -14,8 +14,12 @@ tags:
   - "NSD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moving Beyond Diffusion: Hierarchy-to-Hierarchy Autoregression for fMRI-to-Image Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/](https://papernotes.org/ICLR2026/medical_imaging/moving_beyond_diffusion_hierarchy-to-hierarchy_autoregression_for_fmri-to-image_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AT7hCh6HB7](https://openreview.net/forum?id=AT7hCh6HB7)  
 **代码**: [https://github.com/XuZhang2/MindHier](https://github.com/XuZhang2/MindHier)  

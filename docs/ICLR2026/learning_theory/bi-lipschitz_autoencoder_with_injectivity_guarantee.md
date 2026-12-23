@@ -15,8 +15,12 @@ tags:
   - "分布漂移鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Lipschitz Autoencoder With Injectivity Guarantee
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/](https://papernotes.org/ICLR2026/learning_theory/bi-lipschitz_autoencoder_with_injectivity_guarantee/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rl2dPJEk8b](https://openreview.net/forum?id=rl2dPJEk8b)  
 **代码**: https://github.com/qipengz/BLAE  

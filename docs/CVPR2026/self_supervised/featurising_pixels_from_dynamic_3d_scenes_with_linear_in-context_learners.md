@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Featurising Pixels from Dynamic 3D Scenes with Linear In-Context Learners
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/](https://papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.26488](https://arxiv.org/abs/2604.26488)  
 **代码**: https://lila-pixels.github.io (项目主页)  

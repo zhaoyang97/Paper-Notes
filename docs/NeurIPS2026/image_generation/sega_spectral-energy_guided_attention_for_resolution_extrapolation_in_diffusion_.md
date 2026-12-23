@@ -13,8 +13,12 @@ tags:
   - "免训练高分辨率生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEGA: Spectral-Energy Guided Attention for Resolution Extrapolation in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/](https://papernotes.org/NeurIPS2026/image_generation/sega_spectral-energy_guided_attention_for_resolution_extrapolation_in_diffusion_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22668](https://arxiv.org/abs/2605.22668)  
 **OpenReview**: [https://openreview.net/forum?id=IUujREirW0](https://openreview.net/forum?id=IUujREirW0)  

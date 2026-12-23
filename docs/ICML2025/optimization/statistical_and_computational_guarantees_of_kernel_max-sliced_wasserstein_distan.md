@@ -14,8 +14,12 @@ tags:
   - "维度灾难"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Statistical and Computational Guarantees of Kernel Max-Sliced Wasserstein Distances
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/](https://papernotes.org/ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan/)  
 **会议**: ICML2025  
 **arXiv**: [2405.15441](https://arxiv.org/abs/2405.15441)  
 **代码**: 未公开  

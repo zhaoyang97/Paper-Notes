@@ -13,8 +13,12 @@ tags:
   - "终身适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSG-Nav: Probabilistic Scene Graph Navigation via Multiverse Decision Making
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/](https://papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01313](https://arxiv.org/abs/2606.01313)  
 **代码**: https://psg-nav.github.io/  

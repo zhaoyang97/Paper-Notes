@@ -13,8 +13,12 @@ tags:
   - "switchback实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Reinforcement Learning from Delayed Marketplace Feedback for Objective-Weight Adaptation in Three-Sided Dispatch
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/](https://papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13604](https://arxiv.org/abs/2606.13604)  
 **代码**: 待确认  

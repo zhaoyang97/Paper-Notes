@@ -13,8 +13,12 @@ tags:
   - "层次化奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skin-R1：教材知识引导的皮肤病诊断视觉语言模型
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.14900](https://arxiv.org/abs/2511.14900)  
 **代码**: [https://github.com/l593191569/Skin-R1](https://github.com/l593191569/Skin-R1)  

@@ -13,8 +13,12 @@ tags:
   - "VLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOLD: Reasoning Transfer from LLMs to Vision-Language Models via On-Policy Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/](https://papernotes.org/CVPR2026/vlm_reasoning/vold_reasoning_transfer_from_llms_to_vision-language_models_via_on-policy_distil/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bousselham_VOLD_Reasoning_Transfer_from_LLMs_to_Vision-Language_Models_via_On-Policy_CVPR_2026_paper.html)  
 **领域**: 多模态VLM  

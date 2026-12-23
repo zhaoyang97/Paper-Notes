@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-RAG: Visually-aligned Retrieval-Augmented Long Video Comprehension
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/](https://papernotes.org/NeurIPS2025/object_detection/video-rag_visually-aligned_retrieval-augmented_long_video_comprehension/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.13093](https://arxiv.org/abs/2411.13093)  
 **代码**: [https://github.com/Leon1207/Video-RAG-master](https://github.com/Leon1207/Video-RAG-master)  

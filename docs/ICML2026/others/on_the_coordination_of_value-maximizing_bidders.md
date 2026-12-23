@@ -12,8 +12,12 @@ tags:
   - "协调机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Coordination of Value-Maximizing Bidders
 
+**网页版**: [https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/](https://papernotes.org/ICML2026/others/on_the_coordination_of_value-maximizing_bidders/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.04993](https://arxiv.org/abs/2511.04993)  
 **代码**: 无  

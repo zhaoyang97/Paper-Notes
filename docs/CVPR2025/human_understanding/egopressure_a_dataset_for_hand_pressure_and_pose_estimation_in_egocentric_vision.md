@@ -13,8 +13,12 @@ tags:
   - "手-物交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoPressure: A Dataset for Hand Pressure and Pose Estimation in Egocentric Vision
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/](https://papernotes.org/CVPR2025/human_understanding/egopressure_a_dataset_for_hand_pressure_and_pose_estimation_in_egocentric_vision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.02224](https://arxiv.org/abs/2409.02224)  
 **代码**: [https://yiming-zhao.github.io/EgoPressure/](https://yiming-zhao.github.io/EgoPressure/)  

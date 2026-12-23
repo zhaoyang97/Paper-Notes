@@ -13,8 +13,12 @@ tags:
   - "SAW"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Data Organization for Enhanced LLM Training
 
+**网页版**: [https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/](https://papernotes.org/ACL2026/llm_pretraining/demystifying_data_organization_for_enhanced_llm_training/)  
 **会议**: ACL2026  
 **arXiv**: [2605.30334](https://arxiv.org/abs/2605.30334)  
 **代码**: 无  

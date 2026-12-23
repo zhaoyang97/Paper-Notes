@@ -12,8 +12,12 @@ tags:
   - "知识推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 为什么 LLM 在结构化知识上产生幻觉：推理过程的机制分析
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/](https://papernotes.org/ACL2026/hallucination/why_llms_hallucinate_on_structured_knowledge_a_mechanistic_analysis_of_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.26362](https://arxiv.org/abs/2605.26362)  
 **代码**: https://github.com/ShanghaoLi0913/struhall-mechanism  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExGRPO: Learning to Reason from Experience
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/](https://papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02245](https://arxiv.org/abs/2510.02245)  
 **代码**: [GitHub](https://github.com/RanranZhang/ExGRPO)  

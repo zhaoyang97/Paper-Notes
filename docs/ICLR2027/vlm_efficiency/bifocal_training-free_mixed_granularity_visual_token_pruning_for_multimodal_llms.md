@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bifocal: Training-Free Mixed Granularity Visual Token Pruning for Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/](https://papernotes.org/ICLR2027/vlm_efficiency/bifocal_training-free_mixed_granularity_visual_token_pruning_for_multimodal_llms/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18399](https://arxiv.org/abs/2610.18399)  
 **OpenReview**: [https://openreview.net/forum?id=NNNxGpgVJ3](https://openreview.net/forum?id=NNNxGpgVJ3)  

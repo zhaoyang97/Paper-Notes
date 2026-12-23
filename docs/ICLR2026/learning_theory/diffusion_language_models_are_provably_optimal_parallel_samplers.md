@@ -15,8 +15,12 @@ tags:
   - "表达力下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Language Models are Provably Optimal Parallel Samplers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/](https://papernotes.org/ICLR2026/learning_theory/diffusion_language_models_are_provably_optimal_parallel_samplers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5bkAbueJwM](https://openreview.net/forum?id=5bkAbueJwM)  
 **代码**: 无（纯理论）  

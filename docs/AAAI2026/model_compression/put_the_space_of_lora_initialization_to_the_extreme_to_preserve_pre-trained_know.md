@@ -13,8 +13,12 @@ tags:
   - "activation-aware initialization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Put the Space of LoRA Initialization to the Extreme to Preserve Pre-trained Knowledge
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/](https://papernotes.org/AAAI2026/model_compression/put_the_space_of_lora_initialization_to_the_extreme_to_preserve_pre-trained_know/)  
 **会议**: AAAI2026  
 **arXiv**: [2503.02659](https://arxiv.org/abs/2503.02659)  
 **代码**: [HungerPWAY/LoRA-Null](https://github.com/HungerPWAY/LoRA-Null)  

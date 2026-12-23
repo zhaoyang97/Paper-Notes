@@ -13,8 +13,12 @@ tags:
   - "过度思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Step-GRPO: Internalizing Dynamic Early Exit for Efficient Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/](https://papernotes.org/ACL2026/llm_reasoning/step-grpo_internalizing_dynamic_early_exit_for_efficient_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16890](https://arxiv.org/abs/2604.16890)  
 **代码**: 无  

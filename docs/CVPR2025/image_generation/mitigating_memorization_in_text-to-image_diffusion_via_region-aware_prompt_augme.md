@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Memorization in Text-to-Image Diffusion via Region-Aware Prompt Augmentation and Multimodal Copy Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/](https://papernotes.org/CVPR2025/image_generation/mitigating_memorization_in_text-to-image_diffusion_via_region-aware_prompt_augme/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13070](https://arxiv.org/abs/2603.13070)  
 **代码**: 待确认  

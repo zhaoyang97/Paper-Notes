@@ -13,8 +13,12 @@ tags:
   - "自适应缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/](https://papernotes.org/CVPR2026/image_generation/sencache_accelerating_diffusion_model_inference_via_sensitivity-aware_caching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Haghighi_SenCache_Accelerating_Diffusion_Model_Inference_via_Sensitivity-Aware_Caching_CVPR_2026_paper.html)  
 **代码**: https://github.com/vita-epfl/SenCache  

@@ -13,8 +13,12 @@ tags:
   - "ROM数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/](https://papernotes.org/ACL2026/robotics/cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/)  
 **会议**: ACL2026  
 **arXiv**: [2603.01993](https://arxiv.org/abs/2603.01993)  
 **代码**: https://github.com/YcZhangSing/REFORM  

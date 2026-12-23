@@ -13,8 +13,12 @@ tags:
   - "收敛分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Convergence Analysis of Adaptive Optimizers under Floating-Point Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/](https://papernotes.org/ICLR2026/optimization/a_convergence_analysis_of_adaptive_optimizers_under_floating-point_quantization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.21314](https://arxiv.org/abs/2510.21314)  
 **代码**: 无  

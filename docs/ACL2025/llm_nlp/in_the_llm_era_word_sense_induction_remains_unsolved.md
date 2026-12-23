@@ -13,8 +13,12 @@ tags:
   - "Wiktionary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In the LLM Era, Word Sense Induction Remains Unsolved
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/](https://papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2603.11686](https://arxiv.org/abs/2603.11686)  
 **代码**: 无  

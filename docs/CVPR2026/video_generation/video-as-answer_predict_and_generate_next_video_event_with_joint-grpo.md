@@ -12,8 +12,12 @@ tags:
   - "多模型协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-as-Answer: Predict and Generate Next Video Event with Joint-GRPO
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/](https://papernotes.org/CVPR2026/video_generation/video-as-answer_predict_and_generate_next_video_event_with_joint-grpo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Video-as-Answer_Predict_and_Generate_Next_Video_Event_with_Joint-GRPO_CVPR_2026_paper.html)  
 **代码**: https://github.com/KlingTeam/VANS  

@@ -12,8 +12,12 @@ tags:
   - "参数化光源控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncLight: Single-Edit Multi-View Relighting
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/](https://papernotes.org/NeurIPS2026/image_generation/synclight_single-edit_multi-view_relighting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2601.16981](https://arxiv.org/abs/2601.16981)  
 **论文**: [https://arxiv.org/abs/2601.16981](https://arxiv.org/abs/2601.16981) [https://openreview.net/forum?id=zkf4gdBviG](https://openreview.net/forum?id=zkf4gdBviG)  

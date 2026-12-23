@@ -13,8 +13,12 @@ tags:
   - "Test-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-aligned Latent Reasoning for Multi-modal Large Language Model
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/](https://papernotes.org/ICML2026/vlm_reasoning/vision-aligned_latent_reasoning_for_multi-modal_large_language_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04476](https://arxiv.org/abs/2602.04476)  
 **代码**: 项目页有（论文末尾提供）  

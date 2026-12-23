@@ -12,8 +12,12 @@ tags:
   - "MQuAKE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACE: Attribution-Controlled Knowledge Editing for Multi-hop Factual Recall
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/](https://papernotes.org/ICLR2026/llm_nlp/ace_attribution-controlled_knowledge_editing_for_multi-hop_factual_recall/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=IuWIzmMvKo](https://openreview.net/forum?id=IuWIzmMvKo)  
 **代码**: 待确认  

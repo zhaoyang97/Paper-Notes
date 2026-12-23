@@ -13,8 +13,12 @@ tags:
   - "Flexi-UNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scale Space Diffusion：把尺度空间塞进扩散过程
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/](https://papernotes.org/CVPR2026/image_generation/scale_space_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mukhopadhyay_Scale_Space_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无（项目页 prateksha.github.io/projects/scale-space-diffusion）  

@@ -12,8 +12,12 @@ tags:
   - "引用可追溯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Memory Organization for Wikipedia Generation
 
+**网页版**: [https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/](https://papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.23393](https://arxiv.org/abs/2506.23393)  
 **代码**: [https://github.com/eugeneyujunhao/mog](https://github.com/eugeneyujunhao/mog)  

@@ -13,8 +13,12 @@ tags:
   - "Once-for-All"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POA: Pre-training Once for Models of All Sizes
 
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.01031](https://arxiv.org/abs/2408.01031)  
 **代码**: [https://github.com/Qichuzyy/POA](https://github.com/Qichuzyy/POA)  

@@ -13,8 +13,12 @@ tags:
   - "相机响应函数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IRIS: Inverse Rendering of Indoor Scenes from Low Dynamic Range Images
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/](https://papernotes.org/CVPR2025/3d_reconstruction/iris_inverse_rendering_of_indoor_scenes_from_low_dynamic_range_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2401.12977](https://arxiv.org/abs/2401.12977)  
 **代码**: [https://irisldr.github.io/](https://irisldr.github.io/)  

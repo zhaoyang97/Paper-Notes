@@ -14,8 +14,12 @@ tags:
   - "自博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HRC + DSPPO: 用博弈论分解把传递偏好和循环偏好分开学
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/](https://papernotes.org/ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17342](https://arxiv.org/abs/2605.17342)  
 **代码**: https://github.com/lab-klc/Hybrid-Reward-Cyclic  

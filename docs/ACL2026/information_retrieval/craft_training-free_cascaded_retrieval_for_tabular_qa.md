@@ -13,8 +13,12 @@ tags:
   - "训练免"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRAFT: Training-Free Cascaded Retrieval for Tabular QA
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/](https://papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.14984](https://arxiv.org/abs/2505.14984)  
 **代码**: [项目页面](https://coral-lab-asu.github.io/CRAFT/)  

@@ -13,8 +13,12 @@ tags:
   - "domain-specific analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ImageNet-trained CNNs are not biased towards texture: Revisiting feature reliance through controlled suppression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/](https://papernotes.org/NeurIPS2025/medical_imaging/imagenet-trained_cnns_are_not_biased_towards_texture_revisiting_feature_reliance/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2509.20234](https://arxiv.org/abs/2509.20234)  
 **代码**: [GitHub](https://github.com/tomburgert/feature-reliance)  

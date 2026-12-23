@@ -13,8 +13,12 @@ tags:
   - "运动掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WildPose: A Unified Framework for Robust Pose Estimation in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/](https://papernotes.org/CVPR2026/localization_slam/wildpose_a_unified_framework_for_robust_pose_estimation_in_the_wild/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_WildPose_A_Unified_Framework_for_Robust_Pose_Estimation_in_the_CVPR_2026_paper.html)  
 **代码**: https://wildpose.github.io （项目页，代码链接见项目页）  

@@ -13,8 +13,12 @@ tags:
   - "非序列生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion for Bundle Construction
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/](https://papernotes.org/ICLR2026/recommender/discrete_diffusion_for_bundle_construction/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dKyhgfe50H](https://openreview.net/forum?id=dKyhgfe50H)  
 **代码**: https://github.com/LiAi16/DDBC  

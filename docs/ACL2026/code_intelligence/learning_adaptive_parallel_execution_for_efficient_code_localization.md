@@ -13,8 +13,12 @@ tags:
   - "SWE-bench Verified"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Adaptive Parallel Execution for Efficient Code Localization
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/](https://papernotes.org/ACL2026/code_intelligence/learning_adaptive_parallel_execution_for_efficient_code_localization/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2601.19568](https://arxiv.org/abs/2601.19568)  
 **代码**: 未在缓存中看到公开代码链接  

@@ -13,8 +13,12 @@ tags:
   - "跨平台泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TongUI: Internet-Scale Trajectories from Multimodal Web Tutorials for Generalized GUI Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/](https://papernotes.org/AAAI2026/llm_agent/tongui_internet-scale_trajectories_from_multimodal_web_tutor/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.12679](https://arxiv.org/abs/2504.12679)  
 **代码**: [https://github.com/TongUI-agent/TongUI-agent](https://github.com/TongUI-agent/TongUI-agent)  

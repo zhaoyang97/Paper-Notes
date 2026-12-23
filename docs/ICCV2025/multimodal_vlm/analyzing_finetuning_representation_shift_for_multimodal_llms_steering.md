@@ -13,8 +13,12 @@ tags:
   - "去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing Finetuning Representation Shift for Multimodal LLMs Steering
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/](https://papernotes.org/ICCV2025/multimodal_vlm/analyzing_finetuning_representation_shift_for_multimodal_llms_steering/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.03012](https://arxiv.org/abs/2501.03012)  
 **代码**: [项目页面](https://pegah-kh.github.io/projects/lmm-finetuning-analysis-and-steering/)  

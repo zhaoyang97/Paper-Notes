@@ -13,8 +13,12 @@ tags:
   - "验证机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Reasoning for Machine Translation: Synthetic Data Generation over Thinking Tokens
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/](https://papernotes.org/EMNLP2026/llm_safety/llm_reasoning_for_machine_translation_synthetic_data_and_verification/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1302/)  
 **代码**: [https://github.com/ArmelRandy/llm-reasoning-mt](https://github.com/ArmelRandy/llm-reasoning-mt)  

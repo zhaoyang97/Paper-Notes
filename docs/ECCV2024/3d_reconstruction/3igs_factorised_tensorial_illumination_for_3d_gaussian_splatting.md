@@ -13,8 +13,12 @@ tags:
   - "视角依赖效果"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3iGS: Factorised Tensorial Illumination for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.03753](https://arxiv.org/abs/2408.03753)  
 **作者**: Zhe Jun Tang, Tat-Jen Cham (NTU S-Lab)  

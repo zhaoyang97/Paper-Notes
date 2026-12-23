@@ -13,8 +13,12 @@ tags:
   - "格式解耦奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reading or Reasoning? Format Decoupled Reinforcement Learning for Document OCR
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/](https://papernotes.org/CVPR2026/vlm_reasoning/reading_or_reasoning_format_decoupled_reinforcement_learning_for_document_ocr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Reading_or_Reasoning_Format_Decoupled_Reinforcement_Learning_for_Document_OCR_CVPR_2026_paper.html)  
 **代码**: https://github.com/DocTron-hub/FD-RL  

@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Training Re-evaluation Curves Enables Effective Data Curriculums
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/](https://papernotes.org/ICLR2026/llm_pretraining/predicting_training_re-evaluation_curves_enables_effective_data_curriculums_for_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25380](https://arxiv.org/abs/2509.25380)  
 **代码**: 无  

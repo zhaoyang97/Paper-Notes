@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # skLEP: A Slovak General Language Understanding Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.21508](https://arxiv.org/abs/2506.21508)  
 **代码**: [github.com/slovak-nlp/sklep](https://github.com/slovak-nlp/sklep)  

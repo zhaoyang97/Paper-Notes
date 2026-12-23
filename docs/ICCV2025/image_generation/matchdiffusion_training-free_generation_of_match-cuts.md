@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatchDiffusion: Training-free Generation of Match-Cuts
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/](https://papernotes.org/ICCV2025/image_generation/matchdiffusion_training-free_generation_of_match-cuts/)  
 
 ## 元信息
 - **会议**: ICCV 2025

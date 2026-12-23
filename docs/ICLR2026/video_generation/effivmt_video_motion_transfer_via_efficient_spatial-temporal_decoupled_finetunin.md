@@ -13,8 +13,12 @@ tags:
   - "稀疏采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EffiVMT: Video Motion Transfer via Efficient Spatial-Temporal Decoupled Finetuning
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/](https://papernotes.org/ICLR2026/video_generation/effivmt_video_motion_transfer_via_efficient_spatial-temporal_decoupled_finetunin/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=vRgEutPE4m)  
 **代码**: 作者称将部分开源（评审阶段未公开完整仓库）  

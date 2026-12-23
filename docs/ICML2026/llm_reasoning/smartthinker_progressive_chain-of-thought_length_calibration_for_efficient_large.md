@@ -13,8 +13,12 @@ tags:
   - "最优推理长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmartThinker: Progressive Chain-of-Thought Length Calibration for Efficient Large Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/](https://papernotes.org/ICML2026/llm_reasoning/smartthinker_progressive_chain-of-thought_length_calibration_for_efficient_large/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.08000](https://arxiv.org/abs/2603.08000)  
 **代码**: https://github.com/SJTU-RTEAS/SmartThinker (有)  

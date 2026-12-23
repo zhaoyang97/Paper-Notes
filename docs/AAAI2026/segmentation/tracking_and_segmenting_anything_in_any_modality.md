@@ -13,8 +13,12 @@ tags:
   - "通用模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking and Segmenting Anything in Any Modality
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/](https://papernotes.org/AAAI2026/segmentation/tracking_and_segmenting_anything_in_any_modality/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19475](https://arxiv.org/abs/2511.19475)  
 **代码**: 有  

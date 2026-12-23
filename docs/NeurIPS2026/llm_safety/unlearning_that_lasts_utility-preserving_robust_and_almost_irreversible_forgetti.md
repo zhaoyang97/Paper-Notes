@@ -14,8 +14,12 @@ tags:
   - "语义评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning That Lasts: Utility-Preserving, Robust, and Almost Irreversible Forgetting in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/](https://papernotes.org/NeurIPS2026/llm_safety/unlearning_that_lasts_utility-preserving_robust_and_almost_irreversible_forgetti/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2509.02820](https://arxiv.org/abs/2509.02820)  
 **论文**: [https://arxiv.org/abs/2509.02820](https://arxiv.org/abs/2509.02820)  

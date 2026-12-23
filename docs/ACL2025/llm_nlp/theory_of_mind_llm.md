@@ -13,8 +13,12 @@ tags:
   - "LLM cognitive abilities"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theory of Mind in Large Language Models: Assessment and Enhancement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/](https://papernotes.org/ACL2025/llm_nlp/theory_of_mind_llm/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.00026](https://arxiv.org/abs/2505.00026)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "用户画像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualLens: Personalization through Task-Agnostic Visual History
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/](https://papernotes.org/NeurIPS2025/recommender/visuallens_personalization_through_task-agnostic_visual_history/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.16034](https://arxiv.org/abs/2411.16034)  
 **代码**: 无  

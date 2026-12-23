@@ -13,8 +13,12 @@ tags:
   - "时空双重条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Scene Prompting for Scene-Consistent Camera-Controllable Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/](https://papernotes.org/ICLR2026/video_generation/3d_scene_prompting_for_scene-consistent_camera-controllable_video_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3XxoBwMusJ](https://openreview.net/forum?id=3XxoBwMusJ)  
 **项目主页**: [https://cvlab-kaist.github.io/3DScenePrompt](https://cvlab-kaist.github.io/3DScenePrompt)  

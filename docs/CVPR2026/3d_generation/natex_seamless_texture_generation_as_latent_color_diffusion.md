@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaTex: Seamless Texture Generation as Latent Color Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/](https://papernotes.org/CVPR2026/3d_generation/natex_seamless_texture_generation_as_latent_color_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_NaTex_Seamless_Texture_Generation_as_Latent_Color_Diffusion_CVPR_2026_paper.html)  
 **代码**: 项目页 https://natex-ldm.github.io （代码待确认）  

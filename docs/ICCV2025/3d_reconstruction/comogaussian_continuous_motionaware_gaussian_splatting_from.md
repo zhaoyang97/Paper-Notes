@@ -13,8 +13,12 @@ tags:
   - "deblurring"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMoGaussian: Continuous Motion-Aware Gaussian Splatting from Motion-Blurred Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/](https://papernotes.org/ICCV2025/3d_reconstruction/comogaussian_continuous_motionaware_gaussian_splatting_from/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.05332](https://arxiv.org/abs/2503.05332)  
 **代码**: [https://github.com/Jho-Yonsei/CoMoGaussian](https://github.com/Jho-Yonsei/CoMoGaussian) (项目页面: [https://Jho-Yonsei.github.io/CoMoGaussian/](https://Jho-Yonsei.github.io/CoMoGaussian/))  

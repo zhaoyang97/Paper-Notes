@@ -13,8 +13,12 @@ tags:
   - "表格 ICL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LimiX-2M: Mitigating Low-Rank Collapse and Attention Bottlenecks in Tabular Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/](https://papernotes.org/ICML2026/self_supervised/limix-2m_mitigating_low-rank_collapse_and_attention_bottlenecks_in_tabular_found/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04485](https://arxiv.org/abs/2606.04485)  
 **代码**: https://github.com/limix-ldm-ai/LimiX  

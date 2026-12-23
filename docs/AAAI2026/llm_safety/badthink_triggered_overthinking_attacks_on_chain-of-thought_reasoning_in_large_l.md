@@ -13,8 +13,12 @@ tags:
   - "reasoning efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadThink: Triggered Overthinking Attacks on Chain-of-Thought Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/](https://papernotes.org/AAAI2026/llm_safety/badthink_triggered_overthinking_attacks_on_chain-of-thought_reasoning_in_large_l/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10714](https://arxiv.org/abs/2511.10714)  
 **代码**: 无  

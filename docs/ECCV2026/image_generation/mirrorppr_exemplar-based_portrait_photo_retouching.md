@@ -13,8 +13,12 @@ tags:
   - "数据自增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MirrorPPR: Exemplar-Based Portrait Photo Retouching
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/](https://papernotes.org/ECCV2026/image_generation/mirrorppr_exemplar-based_portrait_photo_retouching/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29308](https://arxiv.org/abs/2606.29308)  
 **代码**: 无（项目页 [https://sjtu-deng-lab.github.io/MirrorPPR](https://sjtu-deng-lab.github.io/MirrorPPR) 可能后续放出）  

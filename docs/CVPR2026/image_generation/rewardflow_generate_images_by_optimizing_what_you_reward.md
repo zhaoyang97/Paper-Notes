@@ -13,8 +13,12 @@ tags:
   - "组合式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RewardFlow: Generate Images by Optimizing What You Reward
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/](https://papernotes.org/CVPR2026/image_generation/rewardflow_generate_images_by_optimizing_what_you_reward/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08536](https://arxiv.org/abs/2604.08536)  
 **代码**: [https://huggingface.co/onkarsus13/RewardFlow](https://huggingface.co/onkarsus13/RewardFlow)  

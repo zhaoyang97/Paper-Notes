@@ -13,8 +13,12 @@ tags:
   - "自动评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Dialogue: A Profile-Dialogue Alignment Framework Towards General Role-Playing Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/](https://papernotes.org/ACL2025/llm_nlp/beyond_dialogue_a_profile-dialogue_alignment_framework_towards_general_role-play/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.10903](https://arxiv.org/abs/2408.10903)  
 **代码**: [github.com/yuyouyu32/BeyondDialogue](https://github.com/yuyouyu32/BeyondDialogue)  

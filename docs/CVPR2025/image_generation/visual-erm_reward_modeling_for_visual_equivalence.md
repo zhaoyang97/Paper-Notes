@@ -14,8 +14,12 @@ tags:
   - "测试时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-ERM: Reward Modeling for Visual Equivalence
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/](https://papernotes.org/CVPR2025/image_generation/visual-erm_reward_modeling_for_visual_equivalence/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13224](https://arxiv.org/abs/2603.13224)  
 **代码**: [GitHub](https://github.com/InternLM/Visual-ERM)  

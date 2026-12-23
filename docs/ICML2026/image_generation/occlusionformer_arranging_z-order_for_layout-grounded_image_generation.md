@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OcclusionFormer: Arranging Z-Order for Layout-Grounded Image Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/](https://papernotes.org/ICML2026/image_generation/occlusionformer_arranging_z-order_for_layout-grounded_image_generation/)  
 **会议**: ICML2026  
 **arXiv**: [2605.21343](https://arxiv.org/abs/2605.21343)  
 **代码**: https://henghuiding.com/OcclusionFormer/ (项目页)  

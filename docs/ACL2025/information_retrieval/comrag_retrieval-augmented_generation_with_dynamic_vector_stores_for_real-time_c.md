@@ -13,8 +13,12 @@ tags:
   - "工业部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComRAG: Retrieval-Augmented Generation with Dynamic Vector Stores for Real-time Community Question Answering in Industry
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/](https://papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21098](https://arxiv.org/abs/2506.21098)  
 **代码**: 无  

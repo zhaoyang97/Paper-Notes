@@ -13,8 +13,12 @@ tags:
   - "模板匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundPose: Unseen Object Pose Estimation with Foundation Features
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.18809](https://arxiv.org/abs/2311.18809)  
 **代码**: 有 (evinpinar.github.io/foundpose)  

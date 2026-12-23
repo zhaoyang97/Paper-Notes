@@ -13,8 +13,12 @@ tags:
   - "分布式系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/](https://papernotes.org/ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SAeaTz8YoM](https://openreview.net/forum?id=SAeaTz8YoM)  
 **代码**: https://github.com/specula-org/SysMoBench  

@@ -14,8 +14,12 @@ tags:
   - "cache size"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 结构化广义线性 token mixing：用 SND + Kronecker 在复杂度与表达力之间换挡
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/](https://papernotes.org/ICML2026/llm_nlp/trading_complexity_for_expressivity_through_structured_generalized_linear_token_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31367](https://arxiv.org/abs/2605.31367)  
 **代码**: 未列  

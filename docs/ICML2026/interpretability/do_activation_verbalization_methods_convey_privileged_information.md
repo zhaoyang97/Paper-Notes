@@ -13,8 +13,12 @@ tags:
   - "特权知识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Activation Verbalization Methods Convey Privileged Information?
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/](https://papernotes.org/ICML2026/interpretability/do_activation_verbalization_methods_convey_privileged_information/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.13316](https://arxiv.org/abs/2509.13316)  
 **代码**: https://github.com/millicentli/verb_faithfulness  

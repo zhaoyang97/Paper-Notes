@@ -13,8 +13,12 @@ tags:
   - "策略反思"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding LLM Agent Boundaries with Strategy-Guided Exploration
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/](https://papernotes.org/NeurIPS2026/llm_agent/expanding_llm_agent_boundaries_with_strategy-guided_exploration/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02045](https://arxiv.org/abs/2603.02045)  
 **论文**: [https://arxiv.org/abs/2603.02045](https://arxiv.org/abs/2603.02045)  

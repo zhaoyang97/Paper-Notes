@@ -14,8 +14,12 @@ tags:
   - "强不变原理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharp Asymptotic Theory for Q-Learning with LD2Z Learning Rate and Its Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/](https://papernotes.org/ICLR2026/learning_theory/sharp_asymptotic_theory_for_q-learning_with_textttld2z_learning_rate_and_its_gen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WjEAMyLDoh](https://openreview.net/forum?id=WjEAMyLDoh)  
 **代码**: 论文提及有 GitHub 仓库（未给出具体地址）  

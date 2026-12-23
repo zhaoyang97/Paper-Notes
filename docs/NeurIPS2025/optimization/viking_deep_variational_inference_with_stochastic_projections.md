@@ -13,8 +13,12 @@ tags:
   - "随机交替投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIKING: Deep Variational Inference with Stochastic Projections
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/](https://papernotes.org/NeurIPS2025/optimization/viking_deep_variational_inference_with_stochastic_projections/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23684](https://arxiv.org/abs/2510.23684)  
 **代码**: [GitHub](https://github.com/fadel/viking)  

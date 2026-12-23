@@ -13,8 +13,12 @@ tags:
   - "泛化能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Neural Combinatorial Optimization for Vehicle Routing Problems with Different Constraint Tightness Degrees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/](https://papernotes.org/NeurIPS2025/optimization/rethinking_neural_combinatorial_optimization_for_vehicle_routing_problems_with_d/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.24627](https://arxiv.org/abs/2505.24627)  
 **代码**: [GitHub](https://github.com/CIAM-Group/Rethinking_Constraint_Tightness)  

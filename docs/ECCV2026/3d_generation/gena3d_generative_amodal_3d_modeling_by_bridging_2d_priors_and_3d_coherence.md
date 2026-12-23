@@ -13,8 +13,12 @@ tags:
   - "稀疏视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GENA3D: Generative Amodal 3D Modeling by Bridging 2D Priors and 3D Coherence
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/](https://papernotes.org/ECCV2026/3d_generation/gena3d_generative_amodal_3d_modeling_by_bridging_2d_priors_and_3d_coherence/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.21945](https://arxiv.org/abs/2511.21945)  
 **项目**: [https://colezwhy.github.io/gena3d/](https://colezwhy.github.io/gena3d/)  

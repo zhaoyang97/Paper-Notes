@@ -13,8 +13,12 @@ tags:
   - "双向上下文建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Paced and Self-Corrective Masked Prediction for Movie Trailer Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/](https://papernotes.org/CVPR2026/video_understanding/self-paced_and_self-corrective_masked_prediction_for_movie_trailer_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Self-Paced_and_Self-Corrective_Masked_Prediction_for_Movie_Trailer_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Dixin-Lab/SSMP （有）  

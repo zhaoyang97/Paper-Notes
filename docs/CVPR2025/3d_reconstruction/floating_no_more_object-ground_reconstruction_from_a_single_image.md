@@ -13,8 +13,12 @@ tags:
   - "阴影生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Floating No More: Object-Ground Reconstruction from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/](https://papernotes.org/CVPR2025/3d_reconstruction/floating_no_more_object-ground_reconstruction_from_a_single_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2407.18914](https://arxiv.org/abs/2407.18914)  
 **代码**: 无  

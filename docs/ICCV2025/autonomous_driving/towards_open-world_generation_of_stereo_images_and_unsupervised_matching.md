@@ -13,8 +13,12 @@ tags:
   - "自适应融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Open-World Generation of Stereo Images and Unsupervised Matching
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/](https://papernotes.org/ICCV2025/autonomous_driving/towards_open-world_generation_of_stereo_images_and_unsupervised_matching/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.12720](https://arxiv.org/abs/2503.12720)  
 **代码**: [项目页面](https://qjizhi.github.io/genstereo)  

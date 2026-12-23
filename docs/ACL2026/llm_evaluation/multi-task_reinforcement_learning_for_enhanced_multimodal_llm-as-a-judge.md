@@ -13,8 +13,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Reinforcement Learning for Enhanced Multimodal LLM-as-a-Judge
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/](https://papernotes.org/ACL2026/llm_evaluation/multi-task_reinforcement_learning_for_enhanced_multimodal_llm-as-a-judge/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.11665](https://arxiv.org/abs/2603.11665)  
 **代码**: 无  

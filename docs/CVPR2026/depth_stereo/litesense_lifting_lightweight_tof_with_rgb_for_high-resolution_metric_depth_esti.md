@@ -13,8 +13,12 @@ tags:
   - "跨模态注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiteSense: Lifting Lightweight ToF with RGB for High-Resolution Metric Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/](https://papernotes.org/CVPR2026/depth_stereo/litesense_lifting_lightweight_tof_with_rgb_for_high-resolution_metric_depth_esti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_LiteSense_Lifting_Lightweight_ToF_with_RGB_for_High-Resolution_Metric_Depth_CVPR_2026_paper.html)  
 **代码**: 有（论文称源码与数据集开源于 GitHub，⚠️ 具体地址以原文为准）  

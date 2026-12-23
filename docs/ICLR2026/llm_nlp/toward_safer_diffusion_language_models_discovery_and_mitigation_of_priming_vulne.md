@@ -12,8 +12,12 @@ tags:
   - "safety alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Safer Diffusion Language Models: Discovery and Mitigation of Priming Vulnerabilities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/](https://papernotes.org/ICLR2026/llm_nlp/toward_safer_diffusion_language_models_discovery_and_mitigation_of_priming_vulne/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.00565](https://arxiv.org/abs/2510.00565)  
 **代码**: [GitHub](https://github.com/mdl-lab/dlm-priming-vulnerability)  

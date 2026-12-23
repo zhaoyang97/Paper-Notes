@@ -13,8 +13,12 @@ tags:
   - "安全评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Evaluation-Aware Language Models To Act Like They Are Deployed
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/](https://papernotes.org/ICLR2026/llm_safety/steering_evaluation-aware_language_models_to_act_like_they_are_deployed/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1TdRdf0fkw](https://openreview.net/forum?id=1TdRdf0fkw)  
 **代码**: https://github.com/tim-hua-01/steering-eval-awareness-public  

@@ -13,8 +13,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PixNerd: Pixel Neural Field Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/](https://papernotes.org/ICLR2026/image_generation/pixnerd_pixel_neural_field_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BDnOrExHmt](https://openreview.net/forum?id=BDnOrExHmt)  
 **代码**: https://github.com/MCG-NJU/PixNerd （有）  

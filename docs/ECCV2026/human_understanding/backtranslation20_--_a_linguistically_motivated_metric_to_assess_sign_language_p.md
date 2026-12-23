@@ -13,8 +13,12 @@ tags:
   - "LLM智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BackTranslation2.0 -- A Linguistically Motivated Metric to Assess Sign Language Production
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/](https://papernotes.org/ECCV2026/human_understanding/backtranslation20_--_a_linguistically_motivated_metric_to_assess_sign_language_p/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28673](https://arxiv.org/abs/2606.28673)  
 **代码**: [cogvis-cvssp.github.io/BackTranslation2/](https://cogvis-cvssp.github.io/BackTranslation2/) (有)  

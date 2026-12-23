@@ -13,8 +13,12 @@ tags:
   - "chain-of-thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Problem-Solving Logic Guided Curriculum In-Context Learning for LLMs Complex Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/](https://papernotes.org/ACL2025/llm_nlp/problem-solving_logic_guided_curriculum_in-context_learning_for_llms_complex_rea/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15401](https://arxiv.org/abs/2502.15401)  
 **代码**: [https://github.com/maxuetao/CurriculumICL](https://github.com/maxuetao/CurriculumICL)  

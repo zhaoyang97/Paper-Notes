@@ -14,8 +14,12 @@ tags:
   - "OCR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLandMark: A Multi-Agent Framework for Landmark-Aware Multimodal Interactive Video Retrieval
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/](https://papernotes.org/AAAI2026/llm_agent/llandmark_a_multi-agent_framework_for_landmark-aware_multimodal_interactive_vide/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.02888](https://arxiv.org/abs/2603.02888)  
 **代码**: 无  

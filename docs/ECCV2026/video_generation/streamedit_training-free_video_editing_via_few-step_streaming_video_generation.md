@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamEdit: Training-Free Video Editing via Few-Step Streaming Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/](https://papernotes.org/ECCV2026/video_generation/streamedit_training-free_video_editing_via_few-step_streaming_video_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2605.21466](https://arxiv.org/abs/2605.21466)  
 **代码**: [https://dsl-lab.github.io/StreamEdit/](https://dsl-lab.github.io/StreamEdit/)  

@@ -13,8 +13,12 @@ tags:
   - "仿真到现实"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VolleyBots: A Testbed for Multi-Drone Volleyball Game Combining Motion Control and Strategic Play
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/](https://papernotes.org/NeurIPS2025/robotics/volleybots_a_testbed_for_multi-drone_volleyball_game_combining_motion_control_an/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01932](https://arxiv.org/abs/2502.01932)  
 **代码**: [https://github.com/thu-uav/VolleyBots](https://github.com/thu-uav/VolleyBots)  

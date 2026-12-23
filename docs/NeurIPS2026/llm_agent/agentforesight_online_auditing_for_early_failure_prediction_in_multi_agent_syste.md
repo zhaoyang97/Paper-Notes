@@ -13,8 +13,12 @@ tags:
   - "决定性错误"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/](https://papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08715](https://arxiv.org/abs/2605.08715)  
 **论文**: [https://arxiv.org/abs/2605.08715](https://arxiv.org/abs/2605.08715)  

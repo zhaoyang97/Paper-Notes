@@ -13,8 +13,12 @@ tags:
   - "前馈初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FSFSplatter: Geometrically Accurate Reconstruction with Free Sparse-view Images within 2 minutes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/](https://papernotes.org/CVPR2026/3d_reconstruction/fsfsplatter_geometrically_accurate_reconstruction_with_free_sparse-view_images_w/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FSFSplatter_Geometrically_Accurate_Reconstruction_with_Free_Sparse-view_Images_within_2_CVPR_2026_paper.html)  
 **代码**: https://github.com/Zhaoyibinn/FSFSplatter  

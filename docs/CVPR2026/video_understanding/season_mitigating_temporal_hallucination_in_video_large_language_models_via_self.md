@@ -13,8 +13,12 @@ tags:
   - "逐token诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SEASON: Mitigating Temporal Hallucination in Video Large Language Models via Self-Diagnostic Contrastive Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/](https://papernotes.org/CVPR2026/video_understanding/season_mitigating_temporal_hallucination_in_video_large_language_models_via_self/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SEASON_Mitigating_Temporal_Hallucination_in_Video_Large_Language_Models_via_CVPR_2026_paper.html)  
 **代码**: https://chriswu018.github.io/season/ （项目页）  

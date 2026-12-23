@@ -13,8 +13,12 @@ tags:
   - "多任务模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamOmni: Unified Image Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/](https://papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.17098](https://arxiv.org/abs/2412.17098)  
 **代码**: [https://zj-binxia.github.io/DreamOmni-ProjectPage/](https://zj-binxia.github.io/DreamOmni-ProjectPage/)  

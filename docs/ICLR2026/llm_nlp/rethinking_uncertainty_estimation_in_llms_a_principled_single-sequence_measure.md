@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Uncertainty Estimation in LLMs: A Principled Single-Sequence Measure
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/](https://papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/)  
 **会议**: ICLR 2026  
 **arXiv**: [2412.15176](https://arxiv.org/abs/2412.15176)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "quark/gluon discrimination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Pareto Frontier of Resilient Jet Tagging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/](https://papernotes.org/NeurIPS2025/physics/the_pareto_frontier_of_resilient_jet_tagging/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.19431](https://arxiv.org/abs/2509.19431)  
 **代码**: [Zenodo](https://zenodo.org/) (数据集公开)  

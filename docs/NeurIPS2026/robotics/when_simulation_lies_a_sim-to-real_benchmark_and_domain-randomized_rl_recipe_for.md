@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Simulation Lies: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/](https://papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11928](https://arxiv.org/abs/2605.11928)  
 **OpenReview**: [https://openreview.net/forum?id=gsyvQACB3x](https://openreview.net/forum?id=gsyvQACB3x)  

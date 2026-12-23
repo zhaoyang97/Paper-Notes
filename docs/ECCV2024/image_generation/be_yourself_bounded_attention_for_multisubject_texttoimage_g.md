@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.16990](https://arxiv.org/abs/2403.16990)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "联邦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant Stepsize Local GD for Logistic Regression: Acceleration by Instability
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/](https://papernotes.org/ICML2025/optimization/constant_stepsize_local_gd_for_logistic_regression_acceleration_by_instability/)  
 **会议**: ICML2025  
 **arXiv**: [2506.13974](https://arxiv.org/abs/2506.13974)  
 **代码**: 无  

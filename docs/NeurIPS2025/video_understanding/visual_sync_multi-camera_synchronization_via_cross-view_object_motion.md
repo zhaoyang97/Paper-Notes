@@ -13,8 +13,12 @@ tags:
   - "时间偏移估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualSync: Multi-Camera Synchronization via Cross-View Object Motion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/](https://papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.02017](https://arxiv.org/abs/2512.02017)  
 **代码**: [项目主页](https://stevenlsw.github.io/visualsync)  

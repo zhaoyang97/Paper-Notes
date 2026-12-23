@@ -13,8 +13,12 @@ tags:
   - "后训练压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytical FFN-to-MoE Restructuring via Activation Pattern Analysis
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/](https://papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.04416](https://arxiv.org/abs/2502.04416)  
 **代码**: [GitHub](https://github.com/JarvisPei/CMoE)  

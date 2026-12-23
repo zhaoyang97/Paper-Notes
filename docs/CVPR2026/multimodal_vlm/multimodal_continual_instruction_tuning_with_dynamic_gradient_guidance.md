@@ -13,8 +13,12 @@ tags:
   - "伯努利采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Continual Instruction Tuning with Dynamic Gradient Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/](https://papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Multimodal_Continual_Instruction_Tuning_with_Dynamic_Gradient_Guidance_CVPR_2026_paper.html)  
 **代码**: https://github.com/lisongze/DGG  

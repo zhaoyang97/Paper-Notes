@@ -13,8 +13,12 @@ tags:
   - "类脑计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikeStereoNet: 面向 Spike 流的类脑双目深度估计框架
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/](https://papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lPMPFeioCZ](https://openreview.net/forum?id=lPMPFeioCZ)  
 **代码**: https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet  

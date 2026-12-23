@@ -13,8 +13,12 @@ tags:
   - "A/B测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How can we assess human-agent interactions? Case studies in software agent design
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/](https://papernotes.org/ICML2026/code_intelligence/how_can_we_assess_human-agent_interactions_case_studies_in_software_agent_design/)  
 **会议**: ICML2026  
 **arXiv**: [2510.09801](https://arxiv.org/abs/2510.09801)  
 **代码**: 待确认（作者承诺开源 PULSE 框架代码 + 匿名化特征级数据集）  

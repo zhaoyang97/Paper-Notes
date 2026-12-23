@@ -13,8 +13,12 @@ tags:
   - "推理可读性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measuring Weak-to-Strong Legibility of Reasoning Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/](https://papernotes.org/ICML2026/llm_reasoning/measuring_weak-to-strong_legibility_of_reasoning_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.20508](https://arxiv.org/abs/2603.20508)  
 **代码**: 论文未公开 (作者承诺 code release)  

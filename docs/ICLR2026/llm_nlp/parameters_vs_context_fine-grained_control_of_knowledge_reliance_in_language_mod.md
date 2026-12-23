@@ -13,8 +13,12 @@ tags:
   - "上下文忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameters vs. Context: Fine-Grained Control of Knowledge Reliance in Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/](https://papernotes.org/ICLR2026/llm_nlp/parameters_vs_context_fine-grained_control_of_knowledge_reliance_in_language_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TJ3DqFiGau](https://openreview.net/forum?id=TJ3DqFiGau)  
 **代码**: https://github.com/byronBBL/CK-PLUG  

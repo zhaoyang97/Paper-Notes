@@ -14,8 +14,12 @@ tags:
   - "凝聚态物理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSG-12M: A Large-Scale Benchmark of Spatial Multigraphs from the Energy Spectra of Non-Hermitian Crystals
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/](https://papernotes.org/ICLR2026/physics/hsg-12m_a_large-scale_benchmark_of_spatial_multigraphs_from_the_energy_spectra_o/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YxuKCME576](https://openreview.net/forum?id=YxuKCME576)  
 **代码**: [Poly2Graph](https://github.com/sarinstein-yan/Poly2Graph) / [HSG-12M](https://github.com/sarinstein-yan/HSG-12M)  

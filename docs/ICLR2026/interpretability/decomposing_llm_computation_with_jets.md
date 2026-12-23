@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposing LLM Computation with Jets
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/](https://papernotes.org/ICLR2026/interpretability/decomposing_llm_computation_with_jets/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u6JLh0BO5h](https://openreview.net/forum?id=u6JLh0BO5h)  
 **代码**: 有（论文正文称 "Code is available"，未给具体仓库地址，⚠️ 以原文为准）  

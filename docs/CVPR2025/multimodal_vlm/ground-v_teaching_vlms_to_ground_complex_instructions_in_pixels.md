@@ -13,8 +13,12 @@ tags:
   - "像素级grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground-V: Teaching VLMs to Ground Complex Instructions in Pixels
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/](https://papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.13788](https://arxiv.org/abs/2505.13788)  
 **代码**: 无  

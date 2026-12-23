@@ -13,8 +13,12 @@ tags:
   - "高 arity 绑定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Relational Reasoning in LLMs with REL
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/](https://papernotes.org/ICML2026/llm_reasoning/evaluating_relational_reasoning_in_llms_with_rel/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.12176](https://arxiv.org/abs/2604.12176)  
 **代码**: 有（Project Page + GitHub + Hugging Face）  

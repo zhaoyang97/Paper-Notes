@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foveated Instance Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/](https://papernotes.org/CVPR2025/segmentation/foveated_instance_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21854](https://arxiv.org/abs/2503.21854)  
 **代码**: 无  

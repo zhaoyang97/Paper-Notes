@@ -13,8 +13,12 @@ tags:
   - "关节级监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/](https://papernotes.org/CVPR2026/image_generation/cross-axis_feature_fusion_with_joint-wise_motion_difference_prediction_for_text-/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.01014](https://arxiv.org/abs/2606.01014)  
 **代码**: 无  

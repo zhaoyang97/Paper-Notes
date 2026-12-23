@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-free, Perceptually Consistent Low-Resolution Previews with High-Resolution Image for Efficient Workflows of Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/](https://papernotes.org/CVPR2026/image_generation/training-free_perceptually_consistent_low-resolution_previews/)  
 **会议**: CVPR 2026  
 **论文**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_Training-free_Perceptually_Consistent_Low-Resolution_Previews_with_High-Resolution_Image_for_Efficient_CVPR_2026_paper.html)  
 **代码**: 无  

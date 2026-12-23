@@ -14,8 +14,12 @@ tags:
   - "谱感知优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Muon's Spectral Design Benefits Generalization: A Study on Imbalanced Data
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/](https://papernotes.org/ICLR2026/optimization/how_muons_spectral_design_benefits_generalization_a_study_on_imbalanced_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YzjS4jcfmS](https://openreview.net/forum?id=YzjS4jcfmS)  
 **代码**: 待确认  

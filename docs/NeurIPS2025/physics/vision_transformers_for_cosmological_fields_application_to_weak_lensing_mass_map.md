@@ -12,8 +12,12 @@ tags:
   - "模拟推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision Transformers for Cosmological Fields: Application to Weak Lensing Mass Maps
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/](https://papernotes.org/NeurIPS2025/physics/vision_transformers_for_cosmological_fields_application_to_weak_lensing_mass_map/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.07125](https://arxiv.org/abs/2512.07125)  
 **代码**: 无  

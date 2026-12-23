@@ -13,8 +13,12 @@ tags:
   - "混合注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Diffusion VLA: Vision-Language-Action Model via Joint Discrete Denoising Diffusion Process
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/](https://papernotes.org/ICLR2026/robotics/unified_diffusion_vla_vision-language-action_model_via_joint_discrete_denosing_d/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UvQOcw2oCD](https://openreview.net/forum?id=UvQOcw2oCD)  
 **代码**: 有（项目页，论文中以链接给出）  

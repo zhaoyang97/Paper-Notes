@@ -14,8 +14,12 @@ tags:
   - "知识污染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Did It Go Wrong? Attributing Undesirable LLM Behaviors via Representation Gradient Tracing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/](https://papernotes.org/ICLR2026/llm_safety/where_did_it_go_wrong_attributing_undesirable_llm_behaviors_via_representation_g/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MN1qlAVJLV](https://openreview.net/forum?id=MN1qlAVJLV)  
 **代码**: https://github.com/plumprc/RepT  

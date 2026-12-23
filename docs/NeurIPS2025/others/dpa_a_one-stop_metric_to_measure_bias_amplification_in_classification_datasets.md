@@ -12,8 +12,12 @@ tags:
   - "分类公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPA: A One-Stop Metric to Measure Bias Amplification in Classification Datasets
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/](https://papernotes.org/NeurIPS2025/others/dpa_a_one-stop_metric_to_measure_bias_amplification_in_classification_datasets/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.11060](https://arxiv.org/abs/2412.11060)  
 **代码**: 有  

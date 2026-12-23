@@ -13,8 +13,12 @@ tags:
   - "球面表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Angular Constraint Embedding via SpherePair Loss for Constrained Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/](https://papernotes.org/NeurIPS2025/self_supervised/angular_constraint_embedding_via_spherepair_loss_for_constrained_clustering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.06907](https://arxiv.org/abs/2510.06907)  
 **代码**: 有（论文中提及代码仓库）  

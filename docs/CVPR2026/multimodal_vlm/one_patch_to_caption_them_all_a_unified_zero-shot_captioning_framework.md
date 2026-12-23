@@ -13,8 +13,12 @@ tags:
   - "模态间隙"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Patch to Caption Them All: A Unified Zero-Shot Captioning Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/](https://papernotes.org/CVPR2026/multimodal_vlm/one_patch_to_caption_them_all_a_unified_zero-shot_captioning_framework/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bianchi_One_Patch_to_Caption_Them_All_A_Unified_Zero-Shot_Captioning_CVPR_2026_paper.html)  
 **代码**: https://paciosoft.com/Patch-ioner/  

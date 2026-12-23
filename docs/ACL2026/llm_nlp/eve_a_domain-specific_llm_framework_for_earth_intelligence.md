@@ -14,8 +14,12 @@ tags:
   - "ESA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVE: A Domain-Specific LLM Framework for Earth Intelligence
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/](https://papernotes.org/ACL2026/llm_nlp/eve_a_domain-specific_llm_framework_for_earth_intelligence/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.13071](https://arxiv.org/abs/2604.13071)  
 **代码**: <https://github.com/eve-esa>（模型在 <https://huggingface.co/eve-esa>）  

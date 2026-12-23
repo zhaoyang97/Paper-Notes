@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MARBLE: Material Recomposition and Blending in CLIP-Space
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/](https://papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.05313](https://arxiv.org/abs/2506.05313)  
 **代码**: [项目页面](https://marblecontrol.github.io/)  

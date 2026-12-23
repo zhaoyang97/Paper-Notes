@@ -13,8 +13,12 @@ tags:
   - "分位数评论家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Off-Policy Safe Reinforcement Learning with Constrained Optimistic Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/](https://papernotes.org/ICLR2026/reinforcement_learning/off-policy_safe_reinforcement_learning_with_cost-constrained_optimistic_explorat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EHs3tSukHC](https://openreview.net/forum?id=EHs3tSukHC)  
 **代码**: https://github.com/RomainLITUD/COXQ  

@@ -12,8 +12,12 @@ tags:
   - "单步可微估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DISCO: Mitigating Bias in Deep Learning with Conditional Distance Correlation
 
+**网页版**: [https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/](https://papernotes.org/ICML2026/others/disco_mitigating_bias_in_deep_learning_with_conditional_distance_correlation/)  
 **会议**: ICML2026 Oral  
 **arXiv**: [2506.11653](https://arxiv.org/abs/2506.11653)  
 **代码**: https://github.com/yakamoz5/DISCO  

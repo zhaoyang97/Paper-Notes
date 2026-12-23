@@ -13,8 +13,12 @@ tags:
   - "空间Cox过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Occlusion-Robust Vision Transformers for Real-Time UAV Tracking
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/](https://papernotes.org/CVPR2025/remote_sensing/learning_occlusion-robust_vision_transformers_for_real-time_uav_tracking/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.09228](https://arxiv.org/abs/2504.09228)  
 **代码**: [https://github.com/wuyou3474/ORTrack](https://github.com/wuyou3474/ORTrack)  

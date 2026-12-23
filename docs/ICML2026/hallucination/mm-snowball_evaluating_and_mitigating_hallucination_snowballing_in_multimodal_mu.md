@@ -13,8 +13,12 @@ tags:
   - "诊断基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/](https://papernotes.org/ICML2026/hallucination/mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00622](https://arxiv.org/abs/2606.00622)  
 **代码**: https://frenkie-chiang.github.io/MM-Snowball (项目页)  

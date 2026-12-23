@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deformable Gaussian Occupancy: Decoupling Rigid and Nonrigid Motion with Factorized Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/](https://papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.28587](https://arxiv.org/abs/2605.28587)  
 **代码**: https://github.com/vita-epfl/DeGO (有)  

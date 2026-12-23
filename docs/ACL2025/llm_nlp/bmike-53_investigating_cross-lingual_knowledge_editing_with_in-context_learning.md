@@ -13,8 +13,12 @@ tags:
   - "language confusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BMIKE-53: Investigating Cross-Lingual Knowledge Editing with In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/](https://papernotes.org/ACL2025/llm_nlp/bmike-53_investigating_cross-lingual_knowledge_editing_with_in-context_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.17764](https://arxiv.org/abs/2406.17764)  
 **代码**: [GitHub](https://github.com/ercong21/MultiKnow/)  

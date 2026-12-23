@@ -13,8 +13,12 @@ tags:
   - "黎曼流形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Galaxy Walker: Geometry-aware VLMs For Galaxy-scale Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/](https://papernotes.org/CVPR2025/multimodal_vlm/galaxy_walker_geometry-aware_vlms_for_galaxy-scale_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18578](https://arxiv.org/abs/2503.18578)  
 **代码**: 无  

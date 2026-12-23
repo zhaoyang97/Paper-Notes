@@ -13,8 +13,12 @@ tags:
   - "并行起草"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DFlash: Block Diffusion for Flash Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/](https://papernotes.org/ICML2026/image_generation/dflash_block_diffusion_for_flash_speculative_decoding/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06036](https://arxiv.org/abs/2602.06036)  
 **代码**: https://dflash.z-lab.ai (有，含 GitHub + HuggingFace)  

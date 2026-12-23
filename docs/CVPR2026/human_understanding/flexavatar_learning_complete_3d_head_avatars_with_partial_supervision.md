@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexAvatar: Learning Complete 3D Head Avatars with Partial Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/](https://papernotes.org/CVPR2026/human_understanding/flexavatar_learning_complete_3d_head_avatars_with_partial_supervision/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.15599](https://arxiv.org/abs/2512.15599)  
 **代码**: [有](https://tobias-kirschstein.github.io/flexavatar/)  

@@ -12,8 +12,12 @@ tags:
   - "黑盒检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Backdoor Detection for Object Detection Models
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/](https://papernotes.org/CVPR2025/object_detection/test-time_backdoor_detection_for_object_detection_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15293](https://arxiv.org/abs/2503.15293)  
 **代码**: 无  

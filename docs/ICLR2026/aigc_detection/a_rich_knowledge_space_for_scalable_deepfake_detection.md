@@ -12,8 +12,12 @@ tags:
   - "跨域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Rich Knowledge Space for Scalable Deepfake Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/](https://papernotes.org/ICLR2026/aigc_detection/a_rich_knowledge_space_for_scalable_deepfake_detection/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hNd5L7WnjC](https://openreview.net/forum?id=hNd5L7WnjC)  
 **代码**: 无公开代码  

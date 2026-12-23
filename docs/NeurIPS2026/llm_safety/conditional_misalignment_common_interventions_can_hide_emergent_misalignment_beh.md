@@ -13,8 +13,12 @@ tags:
   - "事后对齐微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/](https://papernotes.org/NeurIPS2026/llm_safety/conditional_misalignment_common_interventions_can_hide_emergent_misalignment_beh/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.25891](https://arxiv.org/abs/2604.25891)  
 **OpenReview**: [https://openreview.net/forum?id=bZlqpkQW7o](https://openreview.net/forum?id=bZlqpkQW7o)  

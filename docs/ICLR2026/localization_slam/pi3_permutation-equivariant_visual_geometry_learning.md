@@ -13,8 +13,12 @@ tags:
   - "点云重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\pi^3$: Permutation-Equivariant Visual Geometry Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/](https://papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DTQIjngDta](https://openreview.net/forum?id=DTQIjngDta)  
 **代码**: https://github.com/yyfz/Pi3  

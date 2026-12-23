@@ -13,8 +13,12 @@ tags:
   - "low-rank fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Turn-Taking and Backchannel in Human-Machine Conversations Using Linguistic, Acoustic, and Visual Signals
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/](https://papernotes.org/ACL2025/audio_speech/predicting_turn-taking_and_backchannel_in_human-machine_conversations_using_ling/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12654](https://arxiv.org/abs/2505.12654)  
 **代码**: [GitHub](https://github.com/Linyx1125/MM-F2F)  

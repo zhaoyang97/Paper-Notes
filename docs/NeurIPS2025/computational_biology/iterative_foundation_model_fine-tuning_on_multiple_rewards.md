@@ -13,8 +13,12 @@ tags:
   - "Rewarded Soups"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Foundation Model Fine-Tuning on Multiple Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/](https://papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00220](https://arxiv.org/abs/2511.00220)  
 **代码**: [GitHub](https://github.com/pouyamghari/IterativeRS)  

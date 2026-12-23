@@ -13,8 +13,12 @@ tags:
   - "token-level 路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Ensembling from the Perspective of Mixture Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/](https://papernotes.org/ICML2026/llm_nlp/rethinking_llm_ensembling_from_the_perspective_of_mixture_models/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.00419](https://arxiv.org/abs/2605.00419)  
 **代码**: https://github.com/jialefu/Mixture-model-like-Ensemble (有)  

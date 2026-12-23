@@ -13,8 +13,12 @@ tags:
   - "边界框回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectify the Regression Bias in Long-Tailed Object Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.15885](https://arxiv.org/abs/2401.15885)  
 **代码**: 无  

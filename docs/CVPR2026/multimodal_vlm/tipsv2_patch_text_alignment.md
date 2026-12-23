@@ -13,8 +13,12 @@ tags:
   - "零样本分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.12012](https://arxiv.org/abs/2604.12012)  
 **代码**: [https://gdm-tipsv2.github.io/](https://gdm-tipsv2.github.io/)  

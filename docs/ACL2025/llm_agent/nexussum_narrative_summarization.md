@@ -13,8 +13,12 @@ tags:
   - "迭代压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NexusSum: Hierarchical LLM Agents for Long-Form Narrative Summarization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/](https://papernotes.org/ACL2025/llm_agent/nexussum_narrative_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24575](https://arxiv.org/abs/2505.24575)  
 **代码**: 无  

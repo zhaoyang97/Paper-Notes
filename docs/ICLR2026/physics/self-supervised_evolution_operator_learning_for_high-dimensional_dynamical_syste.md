@@ -13,8 +13,12 @@ tags:
   - "可迁移表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Supervised Evolution Operator Learning for High-Dimensional Dynamical Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/](https://papernotes.org/ICLR2026/physics/self-supervised_evolution_operator_learning_for_high-dimensional_dynamical_syste/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ku3kLJle7Q](https://openreview.net/forum?id=Ku3kLJle7Q)  
 **代码**: https://github.com/pietronvll/encoderops  

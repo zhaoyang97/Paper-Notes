@@ -16,8 +16,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Free Meets 3D Priors: Novel View Synthesis from a Single Image with Pretrained Diffusion Guidance
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/](https://papernotes.org/AAAI2026/3d_reconstruction/3d-free_meets_3d_priors_novel_view_synthesis_from_a_single_image_with_pretrained/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.06157](https://arxiv.org/abs/2408.06157)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数据过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Continual Pre-training Bridge the Performance Gap between General-purpose and Specialized Language Models in the Medical Domain?
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/](https://papernotes.org/ACL2026/medical_nlp/can_continual_pre-training_bridge_the_performance_gap_between_general-purpose_an/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19394](https://arxiv.org/abs/2604.19394)  
 **代码**: 无  

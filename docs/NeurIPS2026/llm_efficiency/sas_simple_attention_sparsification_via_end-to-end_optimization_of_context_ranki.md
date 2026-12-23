@@ -13,8 +13,12 @@ tags:
   - "端到端优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/](https://papernotes.org/NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2609.13141](https://arxiv.org/abs/2609.13141)  
 **OpenReview**: [https://openreview.net/forum?id=Wgm2AWIzrX](https://openreview.net/forum?id=Wgm2AWIzrX)  

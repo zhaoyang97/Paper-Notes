@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PTN：面向 3D 目标检测的提案中心化 Transformer 网络
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/](https://papernotes.org/ICLR2026/autonomous_driving/ptnet_a_proposal-centric_transformer_net-_work_for_3d_object_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZOREAbteO5](https://openreview.net/forum?id=ZOREAbteO5)  
 **代码**: https://github.com/ZhongJianPing1/ptnet.git  

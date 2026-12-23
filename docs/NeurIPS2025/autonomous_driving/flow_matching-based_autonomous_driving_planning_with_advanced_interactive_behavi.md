@@ -13,8 +13,12 @@ tags:
   - "轨迹生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow Matching-Based Autonomous Driving Planning with Advanced Interactive Behavior Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/](https://papernotes.org/NeurIPS2025/autonomous_driving/flow_matching-based_autonomous_driving_planning_with_advanced_interactive_behavi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11083](https://arxiv.org/abs/2510.11083)  
 **代码**: [https://github.com/DiffusionAD/Flow-Planner](https://github.com/DiffusionAD/Flow-Planner)  

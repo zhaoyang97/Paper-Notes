@@ -13,8 +13,12 @@ tags:
   - "生物信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Understand Unvoiced Speech? Exploring EMG-to-Text Conversion with LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/](https://papernotes.org/ACL2025/llm_nlp/can_llms_understand_unvoiced_speech_exploring_emg-to-text_conversion_with_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00304](https://arxiv.org/abs/2506.00304)  
 **代码**: [payalmohapatra/SilentSpeechLLM](https://github.com/payalmohapatra/SilentSpeechLLM)  

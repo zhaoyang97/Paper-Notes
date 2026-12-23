@@ -12,8 +12,12 @@ tags:
   - "图像重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt Yourself: Awakening Textual Semantics in 1D Visual Tokenizers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/](https://papernotes.org/CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Prompt_Yourself_Awakening_Textual_Semantics_in_1D_Visual_Tokenizers_CVPR_2026_paper.html)  
 **代码**: 论文未给出仓库链接  

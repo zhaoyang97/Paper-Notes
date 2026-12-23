@@ -13,8 +13,12 @@ tags:
   - "Judge-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/](https://papernotes.org/ACL2025/llm_nlp/llm_vs_human_judges_study/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.18403](https://arxiv.org/abs/2406.18403)  
 **代码**: [github.com/dmg-illc/JUDGE-BENCH](https://github.com/dmg-illc/JUDGE-BENCH)  

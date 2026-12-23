@@ -14,8 +14,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HumanCrafter: Synergizing Generalizable Human Reconstruction and Semantic 3D Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/](https://papernotes.org/NeurIPS2025/segmentation/humancrafter_synergizing_generalizable_human_reconstruction_and_semantic_3d_segm/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00468](https://arxiv.org/abs/2511.00468)  
 **代码**: [https://paulpanwang.github.io/HumanCrafter](https://paulpanwang.github.io/HumanCrafter)  

@@ -13,8 +13,12 @@ tags:
   - "LSTM神经动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modulation of Temporal Decision-Making in a Deep Reinforcement Learning Agent under the Dual-Task Paradigm
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/](https://papernotes.org/NeurIPS2025/reinforcement_learning/modulation_of_temporal_decision-making_in_a_deep_reinforcement_learning_agent_un/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01415](https://arxiv.org/abs/2511.01415)  
 **代码**: 暂无  

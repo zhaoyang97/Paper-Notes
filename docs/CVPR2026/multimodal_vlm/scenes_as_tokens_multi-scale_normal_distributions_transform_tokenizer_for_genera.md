@@ -13,8 +13,12 @@ tags:
   - "指代分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scenes as Tokens: Multi-Scale Normal Distributions Transform Tokenizer for General 3D Vision-Language Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/](https://papernotes.org/CVPR2026/multimodal_vlm/scenes_as_tokens_multi-scale_normal_distributions_transform_tokenizer_for_genera/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Scenes_as_Tokens_Multi-Scale_Normal_Distributions_Transform_Tokenizer_for_General_CVPR_2026_paper.html)  
 **代码**: https://github.com/snldmt/NDTokenizer3D  

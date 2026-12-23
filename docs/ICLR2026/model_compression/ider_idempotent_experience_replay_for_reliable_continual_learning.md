@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IDER: IDempotent Experience Replay for Reliable Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/](https://papernotes.org/ICLR2026/model_compression/ider_idempotent_experience_replay_for_reliable_continual_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00624](https://arxiv.org/abs/2603.00624)  
 **代码**: [GitHub](https://github.com/YutingLi0606/Idempotent-Continual-Learning)  

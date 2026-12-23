@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One2Scene: Geometric Consistent Explorable 3D Scene Generation from a Single Image
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/](https://papernotes.org/ICLR2026/3d_generation/one2scene_geometric_consistent_explorable_3d_scene_generation_from_a_single_imag/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.19766](https://arxiv.org/abs/2602.19766)  
 **代码**: [项目页面](https://one2scene5406.github.io/)  

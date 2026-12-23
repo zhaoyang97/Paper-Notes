@@ -13,8 +13,12 @@ tags:
   - "生成式预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12042](https://arxiv.org/abs/2403.12042)  
 **代码**: [https://github.com/buxiangzhiren/VD-IT](https://github.com/buxiangzhiren/VD-IT)  

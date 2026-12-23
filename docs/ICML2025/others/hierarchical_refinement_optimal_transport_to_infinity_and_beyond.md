@@ -12,8 +12,12 @@ tags:
   - "大规模对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Refinement: Optimal Transport to Infinity and Beyond
 
+**网页版**: [https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/](https://papernotes.org/ICML2025/others/hierarchical_refinement_optimal_transport_to_infinity_and_beyond/)  
 **会议**: ICML 2025 Oral  
 **arXiv**: [2503.03025](https://arxiv.org/abs/2503.03025)  
 **代码**: 无  

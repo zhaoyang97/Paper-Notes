@@ -13,8 +13,12 @@ tags:
   - "中间域"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Progressive Classifier and Feature Extractor Adaptation for Unsupervised Domain Adaptation on Point Clouds
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)  
 **会议**: ECCV2024  
 **arXiv**: [2311.16474](https://arxiv.org/abs/2311.16474)  
 **代码**: [https://github.com/xiaoyao3302/PCFEA](https://github.com/xiaoyao3302/PCFEA)  

@@ -13,8 +13,12 @@ tags:
   - "量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # River-LLM: Large Language Model Seamless Exit Based on KV Share
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/](https://papernotes.org/ACL2026/code_intelligence/river-llm_large_language_model_seamless_exit_based_on_kv_share/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18396](https://arxiv.org/abs/2604.18396)  
 **代码**: 无  

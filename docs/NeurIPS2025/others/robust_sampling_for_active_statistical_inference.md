@@ -12,8 +12,12 @@ tags:
   - "逆概率加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Sampling for Active Statistical Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/](https://papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.08991](https://arxiv.org/abs/2511.08991)  
 **代码**: [有](https://github.com/lphLeo/Robust-Active-Statistical-Inference)  

@@ -13,8 +13,12 @@ tags:
   - "超网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViewSplat: View-Adaptive 3D Gaussian Splatting for Feed-Forward Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/](https://papernotes.org/ECCV2026/3d_reconstruction/viewsplat_view-adaptive_3d_gaussian_splatting_for_feed-forward_synthesis/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.25265](https://arxiv.org/abs/2603.25265)  
 **代码**: [https://cvlab-uos.github.io/ViewSplat](https://cvlab-uos.github.io/ViewSplat) （项目主页）  

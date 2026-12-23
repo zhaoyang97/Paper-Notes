@@ -13,8 +13,12 @@ tags:
   - "SGLD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structural Inference: Interpreting Small Language Models with Susceptibilities
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/](https://papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=J4GYMiE3JT](https://openreview.net/forum?id=J4GYMiE3JT)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenCape: Structure-Inductive Generative Modeling for Category-Agnostic Pose Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/](https://papernotes.org/ICLR2026/human_understanding/gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IVjs6vNDhV](https://openreview.net/forum?id=IVjs6vNDhV)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "轻量化网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive yet Efficient Feature Expansion with Adaptive Cross-Hadamard Products
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/](https://papernotes.org/ICLR2026/model_compression/expressive_yet_efficient_feature_expansion_with_adaptive_cross-hadamard_products/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eQmoST3UMN](https://openreview.net/forum?id=eQmoST3UMN)  
 **代码**: [https://github.com/acelych/hadaptivenet](https://github.com/acelych/hadaptivenet)  

@@ -13,8 +13,12 @@ tags:
   - "合成数据训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GS-Pose: Category-Level Object Pose Estimation via Geometric and Semantic Correspondence
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/](https://papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.13777](https://arxiv.org/abs/2311.13777)  
 **代码**: 无  

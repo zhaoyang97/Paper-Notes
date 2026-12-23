@@ -13,8 +13,12 @@ tags:
   - "MLLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/](https://papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_AdapAction_Adaptive_Target_Action_Backdoor_Attack_against_GUI_Agents_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "AsynKV"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don’t Pause! Every prediction matters in a streaming video
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/](https://papernotes.org/NeurIPS2026/video_understanding/dont_pause_every_prediction_matters_in_a_streaming_video/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.24317](https://arxiv.org/abs/2604.24317)  
 **论文**: [Project Page](https://arxiv.org/abs/2604.24317)  

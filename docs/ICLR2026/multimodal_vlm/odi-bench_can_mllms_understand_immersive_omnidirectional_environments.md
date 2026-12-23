@@ -13,8 +13,12 @@ tags:
   - "沉浸式环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODI-Bench: Can MLLMs Understand Immersive Omnidirectional Environments?
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/](https://papernotes.org/ICLR2026/multimodal_vlm/odi-bench_can_mllms_understand_immersive_omnidirectional_environments/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fT8FrhGNo0](https://openreview.net/forum?id=fT8FrhGNo0)  
 **代码**: https://github.com/ylylyl-sjtu/ODI-Bench (有)  

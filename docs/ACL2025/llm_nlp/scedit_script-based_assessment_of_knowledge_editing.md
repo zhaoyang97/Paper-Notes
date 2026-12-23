@@ -12,8 +12,12 @@ tags:
   - "文本级评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScEdit: Script-based Assessment of Knowledge Editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23291](https://arxiv.org/abs/2505.23291)  
 **代码**: 有 ([https://github.com/asdfo123/ScEdit](https://github.com/asdfo123/ScEdit))  

@@ -13,8 +13,12 @@ tags:
   - "coarse-to-fine refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # H-GAR: A Hierarchical Interaction Framework via Goal-Driven Observation-Action Refinement for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/](https://papernotes.org/AAAI2026/robotics/h-gar_a_hierarchical_interaction_framework_via_goal-driven_observation-action_re/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2511.17079](https://arxiv.org/abs/2511.17079)  
 **代码**: 待确认  

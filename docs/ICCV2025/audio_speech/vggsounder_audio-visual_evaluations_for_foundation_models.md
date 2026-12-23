@@ -13,8 +13,12 @@ tags:
   - "VGGSound"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGSounder: Audio-Visual Evaluations for Foundation Models
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/](https://papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08237](https://arxiv.org/abs/2508.08237)  
 **代码**: [项目主页](https://vggsounder.github.io/)  

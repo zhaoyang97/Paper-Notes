@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Prompts to Responses: Dual-Sided Data Leakage and Defense in Split Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/](https://papernotes.org/ICML2026/llm_safety/from_prompts_to_responses_dual-sided_data_leakage_and_defense_in_split_large_lan/)  
 **会议**: ICML2026  
 **arXiv**: [2606.14210](https://arxiv.org/abs/2606.14210)  
 **代码**: https://github.com/FLAIR-THU/VFLAIR-LLM  

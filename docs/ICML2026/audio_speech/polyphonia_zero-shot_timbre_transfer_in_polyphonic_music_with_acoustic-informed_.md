@@ -13,8 +13,12 @@ tags:
   - "AudioLDM 2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polyphonia: Zero-Shot Timbre Transfer in Polyphonic Music with Acoustic-Informed Attention Calibration
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/](https://papernotes.org/ICML2026/audio_speech/polyphonia_zero-shot_timbre_transfer_in_polyphonic_music_with_acoustic-informed_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.10203](https://arxiv.org/abs/2605.10203)  
 **代码**: 无  

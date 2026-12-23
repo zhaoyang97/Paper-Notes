@@ -12,8 +12,12 @@ tags:
   - "区域扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certified but Fooled! Breaking Certified Defences with Ghost Certificates
 
+**网页版**: [https://papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/](https://papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14003](https://arxiv.org/abs/2511.14003)  
 **代码**: [github.com/ghostcert](https://github.com/ghostcert)  

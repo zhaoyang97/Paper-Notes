@@ -13,8 +13,12 @@ tags:
   - "后门调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking the Bias of Foundation Model under Long-tailed Distribution
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/](https://papernotes.org/ICML2025/llm_safety/rethinking_the_bias_of_foundation_model_under_long-tailed_distribution/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.15955](https://arxiv.org/abs/2501.15955)  
 **代码**: 待确认  

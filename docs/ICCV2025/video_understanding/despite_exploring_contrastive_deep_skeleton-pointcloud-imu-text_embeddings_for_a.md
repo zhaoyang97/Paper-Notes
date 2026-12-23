@@ -13,8 +13,12 @@ tags:
   - "联合嵌入空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeSPITE: Exploring Contrastive Deep Skeleton-PointCloud-IMU-Text Embeddings for Action Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/](https://papernotes.org/ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.13897](https://arxiv.org/abs/2506.13897)  
 **代码**: 即将发布  

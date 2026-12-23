@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoMathQA: Benchmarking Mathematical Reasoning via Multimodal Understanding in Video
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/](https://papernotes.org/ICLR2026/vlm_reasoning/videomathqa_benchmarking_mathematical_reasoning_via_multimodal_understanding_in_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VI4kGUfPio](https://openreview.net/forum?id=VI4kGUfPio)  
 **论文**: [Project Page](https://mbzuai-oryx.github.io/VideoMathQA)  

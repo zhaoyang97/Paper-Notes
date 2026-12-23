@@ -13,8 +13,12 @@ tags:
   - "部分响应评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monitoring Decoding: Mitigating Hallucination via Evaluating the Factuality of Partial Response during Generation
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/](https://papernotes.org/ACL2025/hallucination/monitoring_decoding_mitigating_hallucination_via_evaluating_the_factuality_of_pa/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03106](https://arxiv.org/abs/2503.03106)  
 **代码**: 无  

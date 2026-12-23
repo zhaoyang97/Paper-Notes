@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebDS: An End-to-End Benchmark for Web-based Data Science
+
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/](https://papernotes.org/ICLR2026/multimodal_vlm/webds_an_end-to-end_benchmark_for_web-based_data_science/)  
 
 ## 元信息
 - **会议**: ICLR 2026

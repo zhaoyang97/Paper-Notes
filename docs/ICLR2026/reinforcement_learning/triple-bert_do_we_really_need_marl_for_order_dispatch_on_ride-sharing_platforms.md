@@ -13,8 +13,12 @@ tags:
   - "TD3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triple-BERT：在网约车派单上我们真的需要 MARL 吗？
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/](https://papernotes.org/ICLR2026/reinforcement_learning/triple-bert_do_we_really_need_marl_for_order_dispatch_on_ride-sharing_platforms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=symgW6FhA6](https://openreview.net/forum?id=symgW6FhA6)  
 **代码**: https://github.com/RS2002/Triple-BERT (有)  

@@ -13,8 +13,12 @@ tags:
   - "混合精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/](https://papernotes.org/ICLR2026/model_compression/quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HD7tuVakmR](https://openreview.net/forum?id=HD7tuVakmR)  
 **代码**: https://github.com/ZTA2785/Quant-dLLM (待开源)  

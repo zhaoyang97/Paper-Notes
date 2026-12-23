@@ -12,8 +12,12 @@ tags:
   - "代数几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning on a Razor's Edge: Identifiability and Singularity of Polynomial Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/](https://papernotes.org/ICLR2026/others/learning_on_a_razors_edge_identifiability_and_singularity_of_polynomial_neural_n/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.11846](https://arxiv.org/abs/2505.11846)  
 **代码**: 无  

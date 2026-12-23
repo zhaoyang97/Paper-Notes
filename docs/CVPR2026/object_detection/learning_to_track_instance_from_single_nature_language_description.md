@@ -13,8 +13,12 @@ tags:
   - "语言引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Track Instance from Single Nature Language Description
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/](https://papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.07064](https://arxiv.org/abs/2605.07064)  
 **代码**: 无  

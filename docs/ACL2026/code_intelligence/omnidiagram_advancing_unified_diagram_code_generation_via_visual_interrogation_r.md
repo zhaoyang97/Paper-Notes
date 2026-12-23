@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDiagram: Advancing Unified Diagram Code Generation via Visual Interrogation Reward
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/](https://papernotes.org/ACL2026/code_intelligence/omnidiagram_advancing_unified_diagram_code_generation_via_visual_interrogation_r/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05514](https://arxiv.org/abs/2604.05514)  
 **代码**: [GitHub](https://github.com/Haoyue-Yang/OmniDiagram)  

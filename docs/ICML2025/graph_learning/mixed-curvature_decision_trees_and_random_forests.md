@@ -15,8 +15,12 @@ tags:
   - "非欧几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixed-Curvature Decision Trees and Random Forests
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/](https://papernotes.org/ICML2025/graph_learning/mixed-curvature_decision_trees_and_random_forests/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.13879](https://arxiv.org/abs/2410.13879)  
 **作者**: Philippe Chlenski, Quentin Chu, Raiyan R. Khan, Kaizhu Du, Antonio Khalil Moretti, Itsik Pe'er

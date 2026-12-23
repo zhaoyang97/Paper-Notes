@@ -13,8 +13,12 @@ tags:
   - "稀疏BEV"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon3D: Sparse Radar-Camera Fusion for Long-Range 3D Perception in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/](https://papernotes.org/ECCV2026/autonomous_driving/horizon3d_sparse_radar-camera_fusion_for_long-range_3d_perception_in_autonomous_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31096](https://arxiv.org/abs/2606.31096)  
 **论文**: [项目页](https://geonhobang.github.io/horizon3d-project-page/)  

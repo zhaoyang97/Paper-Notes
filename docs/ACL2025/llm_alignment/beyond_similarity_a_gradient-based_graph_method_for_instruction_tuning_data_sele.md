@@ -13,8 +13,12 @@ tags:
   - "图遍历算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Similarity: A Gradient-based Graph Method for Instruction Tuning Data Selection
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/](https://papernotes.org/ACL2025/llm_alignment/beyond_similarity_a_gradient-based_graph_method_for_instruction_tuning_data_sele/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11062](https://arxiv.org/abs/2502.11062)  
 **代码**: 无  

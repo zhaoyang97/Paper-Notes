@@ -13,8 +13,12 @@ tags:
   - "价值人格模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Culturally Aligned LLMs through Ontology-Guided Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/](https://papernotes.org/ICML2026/llm_agent/toward_culturally_aligned_llms_through_ontology-guided_multi-agent_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21700](https://arxiv.org/abs/2601.21700)  
 **代码**: 待确认  

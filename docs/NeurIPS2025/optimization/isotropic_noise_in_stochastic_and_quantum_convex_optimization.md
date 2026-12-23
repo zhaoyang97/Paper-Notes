@@ -13,8 +13,12 @@ tags:
   - "quantum optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Isotropic Noise in Stochastic and Quantum Convex Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/](https://papernotes.org/NeurIPS2025/optimization/isotropic_noise_in_stochastic_and_quantum_convex_optimization/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20745](https://arxiv.org/abs/2510.20745)  
 **代码**: 无  

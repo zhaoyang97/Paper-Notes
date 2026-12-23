@@ -13,8 +13,12 @@ tags:
   - "表示分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPN-LE: Dual Personality Neuron Localization and Editing for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/](https://papernotes.org/ACL2026/interpretability/dpn-le_dual_personality_neuron_localization_and_editing_for_large_language_model/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.27929](https://arxiv.org/abs/2604.27929)  
 **代码**: https://github.com/Z1ivan/DPN-LE  

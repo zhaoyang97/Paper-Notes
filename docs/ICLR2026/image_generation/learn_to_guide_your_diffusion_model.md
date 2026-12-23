@@ -13,8 +13,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn to Guide Your Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/learn_to_guide_your_diffusion_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l8XOk4ylBH](https://openreview.net/forum?id=l8XOk4ylBH)  
 **代码**: 未公开  

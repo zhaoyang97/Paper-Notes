@@ -13,8 +13,12 @@ tags:
   - "注意力特征选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Precision Self-Supervised Monocular Depth Estimation with Rich-Resource Prior
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.00361](https://arxiv.org/abs/2408.00361)  
 **代码**: [https://github.com/wencheng256/RPrDepth](https://github.com/wencheng256/RPrDepth)  

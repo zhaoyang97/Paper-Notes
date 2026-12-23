@@ -13,8 +13,12 @@ tags:
   - "Local SGD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/](https://papernotes.org/ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.05361](https://arxiv.org/abs/2510.05361)  
 **代码**: 无  

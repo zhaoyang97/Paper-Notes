@@ -14,8 +14,12 @@ tags:
   - "VQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WalkGPT: Grounded Vision-Language Conversation with Depth-Aware Segmentation for Pedestrian Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/](https://papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.10703](https://arxiv.org/abs/2603.10703)  
 **代码**: [项目主页](https://arxiv.org/abs/2603.10703)（代码与数据集已开放）  

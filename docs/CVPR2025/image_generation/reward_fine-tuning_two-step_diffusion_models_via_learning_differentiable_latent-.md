@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Fine-Tuning Two-Step Diffusion Models via Learning Differentiable Latent-Space Surrogate Reward
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/](https://papernotes.org/CVPR2025/image_generation/reward_fine-tuning_two-step_diffusion_models_via_learning_differentiable_latent-/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15247](https://arxiv.org/abs/2411.15247)  
 **代码**: 无  

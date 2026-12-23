@@ -13,8 +13,12 @@ tags:
   - "模型偏见分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Mental Averages
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/](https://papernotes.org/CVPR2026/image_generation/diffusion_mental_averages/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29239](https://arxiv.org/abs/2603.29239)  
 **代码**: [项目页面](https://diffusion-mental-averages.github.io)  

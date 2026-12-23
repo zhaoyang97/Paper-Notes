@@ -14,8 +14,12 @@ tags:
   - "Torchdata"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/](https://papernotes.org/ACL2025/code_intelligence/exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.05366](https://arxiv.org/abs/2412.05366)  
 **代码**: [https://github.com/greenlight2000/ExploraCoder](https://github.com/greenlight2000/ExploraCoder)  

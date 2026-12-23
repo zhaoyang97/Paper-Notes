@@ -13,8 +13,12 @@ tags:
   - "文本改写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Course Correction in Steerability Evaluation: Revealing Miscalibration and Side Effects in LLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/](https://papernotes.org/AAAI2026/reinforcement_learning/a_course_correction_in_steerability_evaluation_revealing_mis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.23816](https://arxiv.org/abs/2505.23816)  
 **代码**: [https://github.com/MLD3/steerability](https://github.com/MLD3/steerability)  

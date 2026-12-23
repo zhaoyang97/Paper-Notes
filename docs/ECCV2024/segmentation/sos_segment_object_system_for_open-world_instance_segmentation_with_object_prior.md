@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOS: Segment Object System for Open-World Instance Segmentation With Object Priors
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/](https://papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.14627](https://arxiv.org/abs/2409.14627)  
 **代码**: [https://github.com/chwilms/SOS](https://github.com/chwilms/SOS)  

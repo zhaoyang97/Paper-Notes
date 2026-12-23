@@ -13,8 +13,12 @@ tags:
   - "预训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEG-DLite: Dataset Distillation for Efficient Large EEG Model Training
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/](https://papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.12210](https://arxiv.org/abs/2512.12210)  
 **代码**: [github](https://github.com/t170815518/EEG-DLite)  

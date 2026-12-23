@@ -13,8 +13,12 @@ tags:
   - "比喻语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # It's Not a Walk in the Park! Challenges of Idiom Translation in Speech-to-text Systems
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/](https://papernotes.org/ACL2025/audio_speech/its_not_a_walk_in_the_park_challenges_of_idiom_translation_in_speech-to-text_sys/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02995](https://arxiv.org/abs/2506.02995)  
 **代码**: [有](https://github.com/IuliiaZaitova/idiom_s2t)  

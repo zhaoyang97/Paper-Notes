@@ -13,8 +13,12 @@ tags:
   - "动态自演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discourse Coherence and Response-Guided Context Rewriting for Multi-Party Dialogue Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/](https://papernotes.org/ACL2026/llm_nlp/discourse_coherence_and_response-guided_context_rewriting_for_multi-party_dialog/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06784](https://arxiv.org/abs/2604.06784)  
 **代码**: 无  

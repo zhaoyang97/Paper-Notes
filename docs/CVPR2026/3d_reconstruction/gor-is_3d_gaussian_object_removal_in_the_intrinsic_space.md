@@ -13,8 +13,12 @@ tags:
   - "非朗伯表面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOR-IS: 3D Gaussian Object Removal In the Intrinsic Space
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/](https://papernotes.org/CVPR2026/3d_reconstruction/gor-is_3d_gaussian_object_removal_in_the_intrinsic_space/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_GOR-IS_3D_Gaussian_Object_Removal_In_the_Intrinsic_Space_CVPR_2026_paper.html)  
 **代码**: https://applezyh.github.io/GOR-IS-project-page/  

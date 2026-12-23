@@ -13,8 +13,12 @@ tags:
   - "金融建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural MJD: Neural Non-Stationary Merton Jump Diffusion for Time Series Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/](https://papernotes.org/NeurIPS2025/time_series/neural_mjd_neural_non-stationary_merton_jump_diffusion_for_time_series_predictio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04542](https://arxiv.org/abs/2506.04542)  
 **代码**: [https://github.com/DSL-Lab/neural-MJD](https://github.com/DSL-Lab/neural-MJD)  

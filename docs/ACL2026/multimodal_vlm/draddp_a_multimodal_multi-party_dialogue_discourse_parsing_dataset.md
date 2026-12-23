@@ -13,8 +13,12 @@ tags:
   - "SDRT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DraDDP: A Multimodal Multi-Party Dialogue Discourse Parsing Dataset
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/](https://papernotes.org/ACL2026/multimodal_vlm/draddp_a_multimodal_multi-party_dialogue_discourse_parsing_dataset/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2606.00012](https://arxiv.org/abs/2606.00012)  
 **代码**: https://github.com/DraDDP  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minority-Focused Text-to-Image Generation via Prompt Optimization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/](https://papernotes.org/CVPR2025/image_generation/minority-focused_text-to-image_generation_via_prompt_optimization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.07838](https://arxiv.org/abs/2410.07838)  
 **代码**: [https://github.com/soobin-um/MinorityPrompt](https://github.com/soobin-um/MinorityPrompt)  

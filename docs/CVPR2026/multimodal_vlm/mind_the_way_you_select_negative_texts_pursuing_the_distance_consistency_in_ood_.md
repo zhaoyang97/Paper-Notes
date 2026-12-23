@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Way You Select Negative Texts: Pursuing the Distance Consistency in OOD Detection with VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/](https://papernotes.org/CVPR2026/multimodal_vlm/mind_the_way_you_select_negative_texts_pursuing_the_distance_consistency_in_ood_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02618](https://arxiv.org/abs/2603.02618)  
 **代码**: [https://github.com/ZhikangXu0112/InterNeg](https://github.com/ZhikangXu0112/InterNeg)  

@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtlasKV: Augmenting LLMs with Billion-Scale Knowledge Graphs in 20GB VRAM
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/](https://papernotes.org/ICLR2026/graph_learning/atlaskv_augmenting_llms_with_billion-scale_knowledge_graphs_in_20gb_vram/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6i1jVAYbHs](https://openreview.net/forum?id=6i1jVAYbHs)  
 **代码**: 待确认（论文提供 Source Code / Data and Models 链接）  

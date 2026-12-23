@@ -13,8 +13,12 @@ tags:
   - "难度感知损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Compressed AI-Generated Images via Phase Spectrum Robustness
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/](https://papernotes.org/CVPR2026/llm_safety/detecting_compressed_ai-generated_images_via_phase_spectrum_robustness/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Detecting_Compressed_AI-Generated_Images_via_Phase_Spectrum_Robustness_CVPR_2026_paper.html)  
 **代码**: 未公开  

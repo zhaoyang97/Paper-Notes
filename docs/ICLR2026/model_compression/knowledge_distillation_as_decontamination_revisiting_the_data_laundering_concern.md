@@ -13,8 +13,12 @@ tags:
   - "分类任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Distillation as Decontamination? Revisiting the "Data Laundering" Concern in Classification Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/](https://papernotes.org/ICLR2026/model_compression/knowledge_distillation_as_decontamination_revisiting_the_data_laundering_concern/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W8VCH9x1HZ](https://openreview.net/forum?id=W8VCH9x1HZ)  
 **代码**: https://github.com/hengyu-luo/kd-revisiting-data-laundering-concern  

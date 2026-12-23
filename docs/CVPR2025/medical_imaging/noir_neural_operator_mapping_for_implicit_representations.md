@@ -13,8 +13,12 @@ tags:
   - "图像翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOIR: Neural Operator Mapping for Implicit Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/](https://papernotes.org/CVPR2025/medical_imaging/noir_neural_operator_mapping_for_implicit_representations/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13118](https://arxiv.org/abs/2603.13118)  
 **代码**: [GitHub](https://github.com/Sidaty1/NOIR-io)  

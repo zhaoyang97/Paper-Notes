@@ -13,8 +13,12 @@ tags:
   - "离策略学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approximating Shapley Explanations in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/approximating_shapley_explanations_in_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06094](https://arxiv.org/abs/2511.06094)  
 **代码**: [有](https://github.com/djeb20/fastsverl)  

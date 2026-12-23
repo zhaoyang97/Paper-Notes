@@ -13,8 +13,12 @@ tags:
   - "sub-graph retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation (K-RagRec)
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/](https://papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.02226](https://arxiv.org/abs/2501.02226)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Internal Gap into Self-Improvement: Promoting the Generation-Understanding Unification in MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/](https://papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tVnml9Q4XW](https://openreview.net/forum?id=tVnml9Q4XW)  
 **代码**: 暂未公开  

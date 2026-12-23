@@ -13,8 +13,12 @@ tags:
   - "数据驱动报告"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Slide Updating with User-Defined Dynamic Templates and Natural Language Instructions
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/](https://papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17894](https://arxiv.org/abs/2604.17894)  
 **代码**: [github](https://github.com/XiaoZhou2024/SlideAgent)  

@@ -14,8 +14,12 @@ tags:
   - "VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inverse Optimization Latent Variable Models for Learning Costs Applied to Route Problems
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/](https://papernotes.org/NeurIPS2025/reinforcement_learning/inverse_optimization_latent_variable_models_for_learning_costs_applied_to_route_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.15999](https://arxiv.org/abs/2509.15999)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "掩码token预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniGen-1.5: Enhancing Image Generation and Editing through Reward Unification in RL
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/](https://papernotes.org/CVPR2026/image_generation/unigen-15_enhancing_image_generation_and_editing_through_reward_unification_in_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tian_UniGen-1.5_Enhancing_Image_Generation_and_Editing_through_Reward_Unification_in_CVPR_2026_paper.html)  
 **代码**: 待确认  

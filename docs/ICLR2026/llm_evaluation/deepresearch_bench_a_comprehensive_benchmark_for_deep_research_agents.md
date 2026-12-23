@@ -13,8 +13,12 @@ tags:
   - "自动化评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/](https://papernotes.org/ICLR2026/llm_evaluation/deepresearch_bench_a_comprehensive_benchmark_for_deep_research_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hQ0K2Hhq7H](https://openreview.net/forum?id=hQ0K2Hhq7H)  
 **代码**: [https://github.com/Ayanami0730/deep_research_bench](https://github.com/Ayanami0730/deep_research_bench)  

@@ -13,8 +13,12 @@ tags:
   - "输入自适应估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDE: Training-Free Accelerating Rectified Flow Model via Velocity Decomposition and Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/](https://papernotes.org/CVPR2026/image_generation/vde_training-free_accelerating_rectified_flow_model_via_velocity_decomposition_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.23381](https://arxiv.org/abs/2605.23381)  
 **代码**: https://github.com/Tan-Junwen/VDE  

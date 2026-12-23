@@ -13,8 +13,12 @@ tags:
   - "视觉里程计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCE-SLAM: Scale-Consistent Monocular SLAM via Scene Coordinate Embeddings
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/](https://papernotes.org/CVPR2026/localization_slam/sce-slam_scale-consistent_monocular_slam_via_scene_coordinate_embeddings/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SCE-SLAM_Scale-Consistent_Monocular_SLAM_via_Scene_Coordinate_Embeddings_CVPR_2026_paper.html)  
 **代码**: 无  

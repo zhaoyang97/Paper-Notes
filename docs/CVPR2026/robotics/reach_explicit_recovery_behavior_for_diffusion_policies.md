@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REACH: Explicit Recovery Behavior for Diffusion Policies
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/](https://papernotes.org/CVPR2026/robotics/reach_explicit_recovery_behavior_for_diffusion_policies/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ke_REACH_Explicit_Recovery_Behavior_for_Diffusion_Policies_CVPR_2026_paper.html)  
 **代码**: 无  

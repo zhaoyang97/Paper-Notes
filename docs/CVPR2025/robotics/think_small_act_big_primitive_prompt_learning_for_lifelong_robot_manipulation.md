@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think Small, Act Big: Primitive Prompt Learning for Lifelong Robot Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/](https://papernotes.org/CVPR2025/robotics/think_small_act_big_primitive_prompt_learning_for_lifelong_robot_manipulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00420](https://arxiv.org/abs/2504.00420)  
 **代码**: 无  

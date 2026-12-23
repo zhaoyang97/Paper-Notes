@@ -13,8 +13,12 @@ tags:
   - "渐进式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Game Development as Human-LLM Interaction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/](https://papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.09386](https://arxiv.org/abs/2408.09386)  
 **代码**: 无  

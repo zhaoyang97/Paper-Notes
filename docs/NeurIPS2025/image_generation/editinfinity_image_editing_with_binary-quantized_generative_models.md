@@ -13,8 +13,12 @@ tags:
   - "多尺度自回归编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditInfinity: Image Editing with Binary-Quantized Generative Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/](https://papernotes.org/NeurIPS2025/image_generation/editinfinity_image_editing_with_binary-quantized_generative_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20217](https://arxiv.org/abs/2510.20217)  
 **代码**: [有](https://github.com/yx-chen-ust/EditInfinity)  

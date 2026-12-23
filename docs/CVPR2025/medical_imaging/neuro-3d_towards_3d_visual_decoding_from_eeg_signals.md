@@ -13,8 +13,12 @@ tags:
   - "CLIP对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neuro-3D: Towards 3D Visual Decoding from EEG Signals
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/](https://papernotes.org/CVPR2025/medical_imaging/neuro-3d_towards_3d_visual_decoding_from_eeg_signals/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12248](https://arxiv.org/abs/2411.12248)  
 **代码**: [https://github.com/gzq17/neuro-3D](https://github.com/gzq17/neuro-3D)  

@@ -13,8 +13,12 @@ tags:
   - "岭回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Naming to Learn: Class Incremental Learning for Vision-Language Model with Unlabeled Data
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/](https://papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hc71kKCEFG](https://openreview.net/forum?id=Hc71kKCEFG)  
 **代码**: [https://github.com/zhoujiahuan1991/ICLR2026-N2L](https://github.com/zhoujiahuan1991/ICLR2026-N2L)  

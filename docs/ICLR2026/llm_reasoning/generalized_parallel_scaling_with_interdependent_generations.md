@@ -13,8 +13,12 @@ tags:
   - "张量视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Parallel Scaling with Interdependent Generations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/](https://papernotes.org/ICLR2026/llm_reasoning/generalized_parallel_scaling_with_interdependent_generations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=suU6kAP6c2](https://openreview.net/forum?id=suU6kAP6c2)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "局部敏感哈希"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionMarker: A Region-Triggered Semantic Watermarking Framework for Embedding-as-a-Service
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/](https://papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13329](https://arxiv.org/abs/2511.13329)  
 **代码**: 未公开  

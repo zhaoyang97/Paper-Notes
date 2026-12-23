@@ -14,8 +14,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FARTrack: Fast Autoregressive Visual Tracking with High Performance
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/](https://papernotes.org/ICLR2026/video_understanding/fartrack_fast_autoregressive_visual_tracking_with_high_performance/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lq7Zfr8kAS](https://openreview.net/forum?id=lq7Zfr8kAS)  
 **代码**: [https://github.com/MIV-XJTU/FARTrack](https://github.com/MIV-XJTU/FARTrack)  

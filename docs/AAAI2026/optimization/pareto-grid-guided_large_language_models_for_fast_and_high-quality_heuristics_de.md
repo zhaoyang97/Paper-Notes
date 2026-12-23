@@ -14,8 +14,12 @@ tags:
   - "语义多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pareto-Grid-Guided Large Language Models for Fast and High-Quality Heuristics Design in Multi-Objective Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/](https://papernotes.org/AAAI2026/optimization/pareto-grid-guided_large_language_models_for_fast_and_high-quality_heuristics_de/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.20923](https://arxiv.org/abs/2507.20923)  
 **代码**: [GitHub](https://github.com/langkhachhoha/MPaGE)  

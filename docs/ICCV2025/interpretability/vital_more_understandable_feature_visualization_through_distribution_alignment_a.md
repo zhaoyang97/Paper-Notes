@@ -13,8 +13,12 @@ tags:
   - "机械可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITAL: More Understandable Feature Visualization through Distribution Alignment and Relevant Information Flow
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/](https://papernotes.org/ICCV2025/interpretability/vital_more_understandable_feature_visualization_through_distribution_alignment_a/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.22399](https://arxiv.org/abs/2503.22399)  
 **代码**: [GitHub](https://github.com/VITAL-Framework)  

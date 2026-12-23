@@ -13,8 +13,12 @@ tags:
   - "SlowFast"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/](https://papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)  
 **会议**: ECCV 2024  
 **arXiv**: [2308.06493](https://arxiv.org/abs/2308.06493)  
 **代码**: [https://github.com/siplab-gt/EgoPoser](https://github.com/siplab-gt/EgoPoser)  

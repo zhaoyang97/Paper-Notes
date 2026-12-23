@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAC-MoE: Expert-Selection Aware Compressor for Mixture-of-Experts Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/](https://papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.01625](https://arxiv.org/abs/2508.01625)  
 **代码**: —  

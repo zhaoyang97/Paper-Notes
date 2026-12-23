@@ -13,8 +13,12 @@ tags:
   - "关系推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Partial-label Relational Inference with Spatial and Spectral Cues
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/](https://papernotes.org/ICLR2026/graph_learning/prism_partial-label_relational_inference_with_spatial_and_spectral_cues/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m2MeiYOJED](https://openreview.net/forum?id=m2MeiYOJED)  
 **代码**: 待确认  

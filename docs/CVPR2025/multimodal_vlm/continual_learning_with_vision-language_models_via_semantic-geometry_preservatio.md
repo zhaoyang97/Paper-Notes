@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Learning with Vision-Language Models via Semantic-Geometry Preservation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/](https://papernotes.org/CVPR2025/multimodal_vlm/continual_learning_with_vision-language_models_via_semantic-geometry_preservatio/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12055](https://arxiv.org/abs/2603.12055)  
 **代码**: 待确认  

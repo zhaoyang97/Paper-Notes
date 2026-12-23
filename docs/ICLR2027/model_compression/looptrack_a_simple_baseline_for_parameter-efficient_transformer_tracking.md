@@ -13,8 +13,12 @@ tags:
   - "轻量级架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoopTrack: A Simple Baseline for Parameter-Efficient Transformer Tracking
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/](https://papernotes.org/ICLR2027/model_compression/looptrack_a_simple_baseline_for_parameter-efficient_transformer_tracking/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33306](https://arxiv.org/abs/2609.33306)  
 **OpenReview**: [https://openreview.net/forum?id=IlRPpE9Npn](https://openreview.net/forum?id=IlRPpE9Npn)  

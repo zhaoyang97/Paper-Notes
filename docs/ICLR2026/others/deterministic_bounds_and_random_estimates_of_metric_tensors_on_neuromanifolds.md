@@ -12,8 +12,12 @@ tags:
   - "谱分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deterministic Bounds and Random Estimates of Metric Tensors on Neuromanifolds
 
+**网页版**: [https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/](https://papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.13614](https://arxiv.org/abs/2505.13614)  
 **代码**: 无  

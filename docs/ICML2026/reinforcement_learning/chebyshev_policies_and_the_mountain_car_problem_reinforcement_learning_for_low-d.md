@@ -13,8 +13,12 @@ tags:
   - "策略逼近"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Chebyshev Policies and the Mountain Car Problem: Reinforcement Learning for Low-Dimensional Control Tasks
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/](https://papernotes.org/ICML2026/reinforcement_learning/chebyshev_policies_and_the_mountain_car_problem_reinforcement_learning_for_low-d/)  
 **会议**: ICML2026 Oral  
 **arXiv**: [2605.22305](https://arxiv.org/abs/2605.22305)  
 **代码**: [GitHub](https://github.com/2oo1/chebyshev-policies) (有)  

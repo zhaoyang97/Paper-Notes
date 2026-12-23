@@ -13,8 +13,12 @@ tags:
   - "解耦微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/](https://papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vcWDDfA4Ev](https://openreview.net/forum?id=vcWDDfA4Ev)  
 **代码**: https://github.com/PuppyKnightUniversity/ADEPT.git  

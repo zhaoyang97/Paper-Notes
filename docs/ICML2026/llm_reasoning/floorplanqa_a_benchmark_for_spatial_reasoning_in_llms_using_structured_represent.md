@@ -13,8 +13,12 @@ tags:
   - "LLM 诊断基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FloorplanQA: A Benchmark for Spatial Reasoning in LLMs Using Structured Representations
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/](https://papernotes.org/ICML2026/llm_reasoning/floorplanqa_a_benchmark_for_spatial_reasoning_in_llms_using_structured_represent/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.07644](https://arxiv.org/abs/2507.07644)  
 **代码**: https://OldDelorean.github.io/FloorplanQA/ (项目页)  

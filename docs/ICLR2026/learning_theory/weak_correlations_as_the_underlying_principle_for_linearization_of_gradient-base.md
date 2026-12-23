@@ -14,8 +14,12 @@ tags:
   - "SGD动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak Correlations as the Underlying Principle for Linearization of Gradient-Based Learning Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/](https://papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vokk8t1gnp](https://openreview.net/forum?id=vokk8t1gnp)  
 **代码**: 有（论文称实验代码已开源）  

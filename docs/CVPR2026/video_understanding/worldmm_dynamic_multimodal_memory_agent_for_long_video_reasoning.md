@@ -13,8 +13,12 @@ tags:
   - "多时间尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/](https://papernotes.org/CVPR2026/video_understanding/worldmm_dynamic_multimodal_memory_agent_for_long_video_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.02425](https://arxiv.org/abs/2512.02425)  
 **代码**: [https://worldmm.github.io](https://worldmm.github.io)  

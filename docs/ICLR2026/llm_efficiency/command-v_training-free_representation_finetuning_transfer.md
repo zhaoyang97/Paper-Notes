@@ -13,8 +13,12 @@ tags:
   - "模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Command-V: Training-Free Representation Finetuning Transfer
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/](https://papernotes.org/ICLR2026/llm_efficiency/command-v_training-free_representation_finetuning_transfer/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oRYzpI3cmJ](https://openreview.net/forum?id=oRYzpI3cmJ)  
 **代码**: https://github.com/ippolito-cmu/Command-V/  

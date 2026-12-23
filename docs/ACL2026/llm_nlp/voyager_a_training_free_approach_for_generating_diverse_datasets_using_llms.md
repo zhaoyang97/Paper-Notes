@@ -13,8 +13,12 @@ tags:
   - "LLM采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOYAGER: A Training Free Approach for Generating Diverse Datasets using LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/](https://papernotes.org/ACL2026/llm_nlp/voyager_a_training_free_approach_for_generating_diverse_datasets_using_llms/)  
 **会议**: ACL2026  
 **arXiv**: [2512.12072](https://arxiv.org/abs/2512.12072)  
 **代码**: 无  

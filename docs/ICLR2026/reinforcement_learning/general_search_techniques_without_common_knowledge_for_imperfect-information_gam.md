@@ -13,8 +13,12 @@ tags:
   - "博弈搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General search techniques without common knowledge for imperfect-information games, and application to superhuman Fog of War chess
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/](https://papernotes.org/ICLR2026/reinforcement_learning/general_search_techniques_without_common_knowledge_for_imperfect-information_gam/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=afaakBqkvb](https://openreview.net/forum?id=afaakBqkvb)  
 **论文**: [OpenReview](https://openreview.net/forum?id=afaakBqkvb)  

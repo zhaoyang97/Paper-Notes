@@ -13,8 +13,12 @@ tags:
   - "不可回答查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/](https://papernotes.org/ACL2026/llm_safety/abstain-r1_calibrated_abstention_and_post-refusal_clarification_via_verifiable_r/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17073](https://arxiv.org/abs/2604.17073)  
 **代码**: 无  

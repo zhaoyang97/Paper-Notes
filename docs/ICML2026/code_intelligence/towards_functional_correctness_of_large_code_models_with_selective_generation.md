@@ -13,8 +13,12 @@ tags:
   - "单元测试自动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Functional Correctness of Code Models with Selective Generation
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/](https://papernotes.org/ICML2026/code_intelligence/towards_functional_correctness_of_large_code_models_with_selective_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.13553](https://arxiv.org/abs/2505.13553)  
 **代码**: https://github.com/trustml-lab/selective-code-generation  

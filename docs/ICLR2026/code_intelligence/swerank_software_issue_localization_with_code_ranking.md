@@ -13,8 +13,12 @@ tags:
   - "列表式重排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SweRank：用代码排序做软件 Issue 定位
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/](https://papernotes.org/ICLR2026/code_intelligence/swerank_software_issue_localization_with_code_ranking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OnkRqbNhe3](https://openreview.net/forum?id=OnkRqbNhe3)  
 **代码**: https://github.com/SalesforceAIResearch/SweRank  

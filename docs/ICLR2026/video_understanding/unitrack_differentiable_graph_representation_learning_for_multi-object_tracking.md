@@ -13,8 +13,12 @@ tags:
   - "拉普拉斯自适应加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniTrack: Differentiable Graph Representation Learning for Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/](https://papernotes.org/ICLR2026/video_understanding/unitrack_differentiable_graph_representation_learning_for_multi-object_tracking/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XpddZpGck9](https://openreview.net/forum?id=XpddZpGck9)  
 **代码**: https://github.com/ostadabbas/UniTrack  

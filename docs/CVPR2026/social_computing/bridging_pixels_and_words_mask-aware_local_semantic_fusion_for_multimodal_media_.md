@@ -13,8 +13,12 @@ tags:
   - "深度伪造检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification
 
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/](https://papernotes.org/CVPR2026/social_computing/bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26052](https://arxiv.org/abs/2603.26052)  
 **代码**: 无  

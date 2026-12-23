@@ -13,8 +13,12 @@ tags:
   - "大语言模型后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teach Yourself Where to Look: On-Policy Attention Self-Distillation for Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/](https://papernotes.org/ICLR2027/llm_reasoning/teach_yourself_where_to_look_on-policy_attention_self-distillation_for_reasoning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33200](https://arxiv.org/abs/2609.33200)  
 **OpenReview**: [https://openreview.net/forum?id=3GvThWswFd](https://openreview.net/forum?id=3GvThWswFd)  

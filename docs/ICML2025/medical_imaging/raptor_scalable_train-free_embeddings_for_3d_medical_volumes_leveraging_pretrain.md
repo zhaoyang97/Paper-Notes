@@ -14,8 +14,12 @@ tags:
   - "降维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Raptor: Scalable Train-Free Embeddings for 3D Medical Volumes Leveraging Pretrained 2D Foundation Models
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/](https://papernotes.org/ICML2025/medical_imaging/raptor_scalable_train-free_embeddings_for_3d_medical_volumes_leveraging_pretrain/)  
 **会议**: ICML2025  
 **arXiv**: [2507.08254](https://arxiv.org/abs/2507.08254)  
 **代码**: [github.com/sriramlab/raptor](https://github.com/sriramlab/raptor)  

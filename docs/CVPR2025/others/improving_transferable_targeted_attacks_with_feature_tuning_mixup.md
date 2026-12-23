@@ -12,8 +12,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Transferable Targeted Attacks with Feature Tuning Mixup
 
+**网页版**: [https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/](https://papernotes.org/CVPR2025/others/improving_transferable_targeted_attacks_with_feature_tuning_mixup/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15553](https://arxiv.org/abs/2411.15553)  
 **代码**: [https://github.com/uhiu/feature-tuning-mixup](https://github.com/uhiu/feature-tuning-mixup)  

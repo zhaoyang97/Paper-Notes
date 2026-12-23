@@ -13,8 +13,12 @@ tags:
   - "parameter deviation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group then Scale: Dynamic Mixture-of-Experts Multilingual Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/](https://papernotes.org/ACL2025/multilingual_mt/group_then_scale_dynamic_mixture-of-experts_multilingual_language_model/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12388](https://arxiv.org/abs/2506.12388)  
 **代码**: [GitHub](https://github.com/ZNLP/DMoE)  

@@ -13,8 +13,12 @@ tags:
   - "协同演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Procedural Memory Distillation: Online Reflection for Self-Improving Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/](https://papernotes.org/NeurIPS2026/model_compression/procedural_memory_distillation_online_reflection_for_self-improving_language_mod/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.01480](https://arxiv.org/abs/2607.01480)  
 **OpenReview**: [https://openreview.net/forum?id=yghv7C3L8K](https://openreview.net/forum?id=yghv7C3L8K)  

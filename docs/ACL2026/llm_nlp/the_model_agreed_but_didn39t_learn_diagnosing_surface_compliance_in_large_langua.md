@@ -12,8 +12,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Model Agreed, But Didn't Learn: Diagnosing Surface Compliance in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/](https://papernotes.org/ACL2026/llm_nlp/the_model_agreed_but_didn39t_learn_diagnosing_surface_compliance_in_large_langua/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05995](https://arxiv.org/abs/2604.05995)  
 **代码**: [XiaojieGu/SA-MCQ](https://github.com/XiaojieGu/SA-MCQ)  

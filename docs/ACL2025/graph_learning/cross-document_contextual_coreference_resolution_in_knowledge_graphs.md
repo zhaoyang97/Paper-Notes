@@ -13,8 +13,12 @@ tags:
   - "上下文嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Document Contextual Coreference Resolution in Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/](https://papernotes.org/ACL2025/graph_learning/cross-document_contextual_coreference_resolution_in_knowledge_graphs/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.05767](https://arxiv.org/abs/2504.05767)  
 **代码**: 无  

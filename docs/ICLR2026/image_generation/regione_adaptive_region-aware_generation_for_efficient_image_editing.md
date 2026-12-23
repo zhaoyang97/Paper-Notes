@@ -13,8 +13,12 @@ tags:
   - "轨迹冗余"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RegionE: Adaptive Region-Aware Generation for Efficient Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/](https://papernotes.org/ICLR2026/image_generation/regione_adaptive_region-aware_generation_for_efficient_image_editing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I6j5fLdH80](https://openreview.net/forum?id=I6j5fLdH80)  
 **代码**: https://github.com/Peyton-Chen/RegionE  

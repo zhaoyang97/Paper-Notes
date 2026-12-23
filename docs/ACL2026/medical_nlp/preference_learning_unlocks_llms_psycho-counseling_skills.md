@@ -13,8 +13,12 @@ tags:
   - "人类偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Learning Unlocks LLMs' Psycho-Counseling Skills
 
+**网页版**: [https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/](https://papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.19731](https://arxiv.org/abs/2502.19731)  
 **代码**: [https://huggingface.co/Psychotherapy-LLM](https://huggingface.co/Psychotherapy-LLM)  

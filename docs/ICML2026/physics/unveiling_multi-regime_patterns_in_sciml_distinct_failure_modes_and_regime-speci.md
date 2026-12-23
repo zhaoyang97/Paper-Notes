@@ -13,8 +13,12 @@ tags:
   - "损失面景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling Multi-Regime Patterns in SciML: 不同失败模式与域特异优化
 
+**网页版**: [https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/](https://papernotes.org/ICML2026/physics/unveiling_multi-regime_patterns_in_sciml_distinct_failure_modes_and_regime-speci/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29153](https://arxiv.org/abs/2605.29153)  
 **代码**: https://github.com/leastima/sciml_multi_regime  

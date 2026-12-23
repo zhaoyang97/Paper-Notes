@@ -12,8 +12,12 @@ tags:
   - "对抗微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manipulating Feature Visualizations with Gradient Slingshots
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/](https://papernotes.org/NeurIPS2025/others/manipulating_feature_visualizations_with_gradient_slingshots/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2401.06122](https://arxiv.org/abs/2401.06122)  
 **代码**: [GitHub](https://github.com/dilyabareeva/grad-slingshot)  

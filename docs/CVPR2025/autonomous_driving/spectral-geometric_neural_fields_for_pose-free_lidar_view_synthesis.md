@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral-Geometric Neural Fields for Pose-Free LiDAR View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/](https://papernotes.org/CVPR2025/autonomous_driving/spectral-geometric_neural_fields_for_pose-free_lidar_view_synthesis/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12903](https://arxiv.org/abs/2603.12903)  
 **代码**: 待确认  

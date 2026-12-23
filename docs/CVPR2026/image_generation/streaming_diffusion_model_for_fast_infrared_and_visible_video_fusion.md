@@ -13,8 +13,12 @@ tags:
   - "光流对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Diffusion Model for Fast Infrared and Visible Video Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/](https://papernotes.org/CVPR2026/image_generation/streaming_diffusion_model_for_fast_infrared_and_visible_video_fusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Streaming_Diffusion_Model_for_Fast_Infrared_and_Visible_Video_Fusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/DandanYoung/SDMFusion (有)  

@@ -13,8 +13,12 @@ tags:
   - "角色一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StoryGPT-V: Large Language Models as Consistent Story Visualizers
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/](https://papernotes.org/CVPR2025/segmentation/storygpt-v_large_language_models_as_consistent_story_visualizers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2312.02252](https://arxiv.org/abs/2312.02252)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "softmax 饱和"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Different Layers, Different Manifolds: Module-Wise Weight-Space Geometry in Transformer Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/](https://papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/)  
 **会议**: ICML2026（Workshop on Weight-Space Symmetries）  
 **arXiv**: [2606.13276](https://arxiv.org/abs/2606.13276)  
 **代码**: https://github.com/kiratoyoshihara/module-wise-manifold-muon  

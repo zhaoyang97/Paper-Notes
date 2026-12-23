@@ -12,8 +12,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embracing Collaboration Over Competition: Condensing Multiple Prompts for Visual In-Context Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/](https://papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.21263](https://arxiv.org/abs/2504.21263)  
 **代码**: [https://github.com/gimpong/CVPR25-Condenser](https://github.com/gimpong/CVPR25-Condenser)  

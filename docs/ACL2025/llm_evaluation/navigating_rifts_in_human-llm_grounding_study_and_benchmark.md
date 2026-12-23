@@ -14,8 +14,12 @@ tags:
   - "指令跟随"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Navigating Rifts in Human-LLM Grounding: Study and Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/](https://papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/)  
 **会议**: ACL2025  
 **arXiv**: [2503.13975](https://arxiv.org/abs/2503.13975)  
 **代码**: [GitHub](https://github.com/microsoft/rifts)  

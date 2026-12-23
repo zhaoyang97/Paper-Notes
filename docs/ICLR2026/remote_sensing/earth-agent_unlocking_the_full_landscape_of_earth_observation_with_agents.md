@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Earth-Agent: Unlocking the Full Landscape of Earth Observation with Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/](https://papernotes.org/ICLR2026/remote_sensing/earth-agent_unlocking_the_full_landscape_of_earth_observation_with_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23141](https://arxiv.org/abs/2509.23141)  
 **代码**: [opendatalab/Earth-Agent](https://github.com/opendatalab/Earth-Agent)  

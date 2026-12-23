@@ -13,8 +13,12 @@ tags:
   - "数据流图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOPPLER: Dual-Policy Learning for Device Assignment in Asynchronous Dataflow Graphs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/](https://papernotes.org/ICLR2026/reinforcement_learning/doppler_dual-policy_learning_for_device_assignment_in_asynchronous_dataflow_grap/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OQQK8gMC5H](https://openreview.net/forum?id=OQQK8gMC5H)  
 **代码**: https://github.com/xinyuyao/Doppler  

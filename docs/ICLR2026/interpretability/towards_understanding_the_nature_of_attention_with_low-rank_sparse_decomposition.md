@@ -13,8 +13,12 @@ tags:
   - "替代模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding the Nature of Attention with Low-Rank Sparse Decomposition
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/](https://papernotes.org/ICLR2026/interpretability/towards_understanding_the_nature_of_attention_with_low-rank_sparse_decomposition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9A2etpDFIB](https://openreview.net/forum?id=9A2etpDFIB)  
 **代码**: https://github.com/OpenMOSS/Language-Model-SAEs  

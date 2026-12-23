@@ -14,8 +14,12 @@ tags:
   - "顺序微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fresh in Memory: Training-order Recency is Linearly Encoded in Language Model Activations
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/](https://papernotes.org/ICLR2026/interpretability/fresh_in_memory_training-order_recency_is_linearly_encoded_in_language_model_act/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tn6famjSxN](https://openreview.net/forum?id=Tn6famjSxN)  
 **代码**: 待确认  

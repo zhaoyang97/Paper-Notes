@@ -13,8 +13,12 @@ tags:
   - "能力分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teach2Eval: An Interaction-Driven LLMs Evaluation Method via Teaching Effectiveness
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/](https://papernotes.org/ICLR2026/llm_evaluation/teach2eval_an_interaction-driven_llms_evaluation_method_via_teaching_effectivene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HreYquZ5xs](https://openreview.net/forum?id=HreYquZ5xs)  
 **代码**: https://github.com/zhiqix/Teach2Eval  

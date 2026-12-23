@@ -13,8 +13,12 @@ tags:
   - "无概率重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # dgMARK: Decoding-Guided Watermarking for Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/](https://papernotes.org/ICML2026/llm_safety/dgmark_decoding-guided_watermarking_for_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22985](https://arxiv.org/abs/2601.22985)  
 **代码**: https://dgmark-watermarking.github.io  

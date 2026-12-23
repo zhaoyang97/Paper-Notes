@@ -14,8 +14,12 @@ tags:
   - "跨阶段表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CircuitNet 3.0: A Multi-Modal Dataset with Task-Oriented Augmentation for AI-Driven Circuit Design
 
+**网页版**: [https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/](https://papernotes.org/ICLR2026/others/circuitnet_30_a_multi-modal_dataset_with_task-oriented_augmentation_for_ai-drive/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lEDb4gQ4dB](https://openreview.net/forum?id=lEDb4gQ4dB)  
 **代码**: [https://github.com/sklp-eda-lab/iclr-circuitnet_3.0](https://github.com/sklp-eda-lab/iclr-circuitnet_3.0)  

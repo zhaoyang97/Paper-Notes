@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural QAOA$^2$: Differentiable Joint Graph Partitioning and Parameter Initialization for Quantum Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/](https://papernotes.org/ICML2026/optimization/neural_qaoa2_differentiable_joint_graph_partitioning_and_parameter_initializatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13072](https://arxiv.org/abs/2605.13072)  
 **代码**: https://github.com/0SliverBullet/Neural-QAOA-Squared (有)  

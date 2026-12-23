@@ -13,8 +13,12 @@ tags:
   - "合成数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoGen: Detailed Neuronal Morphology Generation via Point Cloud Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/](https://papernotes.org/ICLR2026/3d_generation/mogen_detailed_neuronal_morphology_generation_via_point_cloud_flow_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HpIxllcNtb](https://openreview.net/forum?id=HpIxllcNtb)  
 **代码**: [https://mogen-release.web.app/](https://mogen-release.web.app/)  

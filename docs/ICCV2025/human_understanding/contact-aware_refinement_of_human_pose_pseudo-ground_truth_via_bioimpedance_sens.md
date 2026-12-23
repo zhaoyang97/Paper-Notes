@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Contact-Aware Refinement of Human Pose Pseudo-Ground Truth via Bioimpedance Sensing
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/](https://papernotes.org/ICCV2025/human_understanding/contact-aware_refinement_of_human_pose_pseudo-ground_truth_via_bioimpedance_sens/)  
 **会议**: ICCV 2025  
 **arXiv**: [2512.04862](https://arxiv.org/abs/2512.04862)  
 **代码**: [biotuch.is.tue.mpg.de](https://biotuch.is.tue.mpg.de)  

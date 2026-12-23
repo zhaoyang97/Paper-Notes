@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni-Retrieval: A Multi-Style Retrieval Framework for STEM's Education
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/](https://papernotes.org/ACL2025/llm_nlp/uni-retrieval_a_multi-style_retrieval_framework_for_stems_education/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.05863](https://arxiv.org/abs/2502.05863)  
 **代码**: 无  

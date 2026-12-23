@@ -13,8 +13,12 @@ tags:
   - "Poster Tree"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterForest: Hierarchical Multi-Agent Collaboration for Scientific Poster Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/](https://papernotes.org/ACL2026/llm_agent/posterforest_hierarchical_multi-agent_collaboration_for_scientific_poster_genera/)  
 **会议**: ACL2026  
 **arXiv**: [2508.21720](https://arxiv.org/abs/2508.21720)  
 **代码**: https://github.com/kaist-cvml/poster-forest  

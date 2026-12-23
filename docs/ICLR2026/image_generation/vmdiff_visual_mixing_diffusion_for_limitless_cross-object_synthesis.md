@@ -13,8 +13,12 @@ tags:
   - "球面插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VMDiff: Visual Mixing Diffusion for Limitless Cross-Object Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/](https://papernotes.org/ICLR2026/image_generation/vmdiff_visual_mixing_diffusion_for_limitless_cross-object_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrXxoH2jgF](https://openreview.net/forum?id=rrXxoH2jgF)  
 **领域**: 扩散模型 / 图像生成  

@@ -14,8 +14,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongVideo-R1: Smart Navigation for Low-cost Long Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20913](https://arxiv.org/abs/2602.20913)  
 **代码**: [qiujihao19/LongVideo-R1](https://github.com/qiujihao19/LongVideo-R1)  

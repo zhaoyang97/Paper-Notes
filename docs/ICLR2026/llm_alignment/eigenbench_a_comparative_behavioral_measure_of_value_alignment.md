@@ -13,8 +13,12 @@ tags:
   - "Bradley-Terry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EigenBench: A Comparative Behavioral Measure of Value Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/](https://papernotes.org/ICLR2026/llm_alignment/eigenbench_a_comparative_behavioral_measure_of_value_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fm79KXJIUQ](https://openreview.net/forum?id=fm79KXJIUQ)  
 **代码**: https://github.com/jchang153/EigenBench  

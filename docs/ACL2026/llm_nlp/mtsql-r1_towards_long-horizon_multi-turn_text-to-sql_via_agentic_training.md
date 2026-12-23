@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTSQL-R1: Towards Long-Horizon Multi-Turn Text-to-SQL via Agentic Training
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/](https://papernotes.org/ACL2026/llm_nlp/mtsql-r1_towards_long-horizon_multi-turn_text-to-sql_via_agentic_training/)  
 **会议**: ACL2026  
 **arXiv**: [2510.12831](https://arxiv.org/abs/2510.12831)  
 **代码**: https://github.com/taichengguo/MTSQL-R1  

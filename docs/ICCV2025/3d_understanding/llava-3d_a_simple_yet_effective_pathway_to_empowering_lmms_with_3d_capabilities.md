@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-3D: A Simple yet Effective Pathway to Empowering LMMs with 3D Capabilities
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/](https://papernotes.org/ICCV2025/3d_understanding/llava-3d_a_simple_yet_effective_pathway_to_empowering_lmms_with_3d_capabilities/)  
 **会议**: ICCV 2025  
 **arXiv**: [2409.18125](https://arxiv.org/abs/2409.18125)  
 **代码**: [https://zcmax.github.io/projects/LLaVA-3D](https://zcmax.github.io/projects/LLaVA-3D)  

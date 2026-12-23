@@ -13,8 +13,12 @@ tags:
   - "合成到真实迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/](https://papernotes.org/ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AAqeYdGdn2](https://openreview.net/forum?id=AAqeYdGdn2)  
 **代码**: 待确认  

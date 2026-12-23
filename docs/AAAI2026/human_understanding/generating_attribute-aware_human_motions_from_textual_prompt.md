@@ -13,8 +13,12 @@ tags:
   - "文本驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Attribute-Aware Human Motions from Textual Prompt
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/](https://papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.21912](https://arxiv.org/abs/2506.21912)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "记忆评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEMTRACK: Evaluating Long-Term Memory and State Tracking in Multi-Platform Dynamic Agent Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/](https://papernotes.org/NeurIPS2025/llm_evaluation/memtrack_evaluating_long-term_memory_and_state_tracking_in_multi-platform_dynami/)  
 **会议**: NeurIPS 2025 (SEA Workshop)
 
 **arXiv**: [2510.01353](https://arxiv.org/abs/2510.01353)

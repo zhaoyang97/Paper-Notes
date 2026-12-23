@@ -13,8 +13,12 @@ tags:
   - "CLIP 条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnHype: CLIP-Guided Hypernetworks for Dynamic LoRA Unlearning
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/](https://papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03410](https://arxiv.org/abs/2602.03410)  
 **代码**: 有（论文末注明 See the code on GitHub，具体地址待确认）  

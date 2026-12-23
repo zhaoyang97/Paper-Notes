@@ -13,8 +13,12 @@ tags:
   - "训练无关方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESC: Erasing Space Concept for Knowledge Deletion
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/](https://papernotes.org/CVPR2025/human_understanding/esc_erasing_space_concept_for_knowledge_deletion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02199](https://arxiv.org/abs/2504.02199)  
 **代码**: [https://github.com/KU-VGI/ESC](https://github.com/KU-VGI/ESC)  

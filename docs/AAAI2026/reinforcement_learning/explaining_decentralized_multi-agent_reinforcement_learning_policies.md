@@ -13,8 +13,12 @@ tags:
   - "策略摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Decentralized Multi-Agent Reinforcement Learning Policies
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/](https://papernotes.org/AAAI2026/reinforcement_learning/explaining_decentralized_multi-agent_reinforcement_learning_policies/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10409](https://arxiv.org/abs/2511.10409)  
 **代码**: 无  

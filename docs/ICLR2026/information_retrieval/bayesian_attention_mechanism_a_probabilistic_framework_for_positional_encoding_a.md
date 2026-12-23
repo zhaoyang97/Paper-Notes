@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Attention Mechanism: A Probabilistic Framework for Positional Encoding and Context Length Extrapolation
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/](https://papernotes.org/ICLR2026/information_retrieval/bayesian_attention_mechanism_a_probabilistic_framework_for_positional_encoding_a/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.22842](https://arxiv.org/abs/2505.22842)  
 **代码**: [https://github.com/ArthurSBianchessi/BAM](https://github.com/ArthurSBianchessi/BAM)  

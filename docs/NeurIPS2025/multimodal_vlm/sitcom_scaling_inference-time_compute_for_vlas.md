@@ -13,8 +13,12 @@ tags:
   - "机器人操纵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SITCOM: Scaling Inference-Time COMpute for VLAs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/](https://papernotes.org/NeurIPS2025/multimodal_vlm/sitcom_scaling_inference-time_compute_for_vlas/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04041](https://arxiv.org/abs/2510.04041)  
 **代码**: 无  

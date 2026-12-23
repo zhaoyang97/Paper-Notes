@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccAny: Generalized Unconstrained Urban 3D Occupancy
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/](https://papernotes.org/CVPR2026/autonomous_driving/occany_generalized_unconstrained_urban_3d_occupancy/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23502](https://arxiv.org/abs/2603.23502)  
 **代码**: [https://github.com/valeoai/OccAny](https://github.com/valeoai/OccAny)  

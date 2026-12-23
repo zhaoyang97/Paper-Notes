@@ -13,8 +13,12 @@ tags:
   - "贝叶斯说服"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering the Herd: A Framework for LLM-Based Control of Social Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/](https://papernotes.org/ICLR2026/social_computing/steering_the_herd_a_framework_for_llm-based_control_of_social_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RtS4UqSmNt](https://openreview.net/forum?id=RtS4UqSmNt)  
 **领域**: LLM 社会计算 / 信息设计 / 社会学习  

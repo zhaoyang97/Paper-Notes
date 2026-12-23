@@ -15,8 +15,12 @@ tags:
   - "稀疏自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Dictionary Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/](https://papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lP4RsdfF6y](https://openreview.net/forum?id=lP4RsdfF6y)  
 **代码**: 待确认  

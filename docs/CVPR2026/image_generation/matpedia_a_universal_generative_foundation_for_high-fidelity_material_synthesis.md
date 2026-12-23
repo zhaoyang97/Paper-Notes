@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatPedia: A Universal Generative Foundation for High-Fidelity Material Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/](https://papernotes.org/CVPR2026/image_generation/matpedia_a_universal_generative_foundation_for_high-fidelity_material_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_MatPedia_A_Universal_Generative_Foundation_for_High-Fidelity_Material_Synthesis_CVPR_2026_paper.html)  
 **代码**: 待确认  

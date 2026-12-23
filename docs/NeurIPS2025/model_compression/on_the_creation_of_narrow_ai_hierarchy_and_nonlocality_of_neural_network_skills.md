@@ -13,8 +13,12 @@ tags:
   - "技能非局部性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Creation of Narrow AI: Hierarchy and Nonlocality of Neural Network Skills
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/](https://papernotes.org/NeurIPS2025/model_compression/on_the_creation_of_narrow_ai_hierarchy_and_nonlocality_of_neural_network_skills/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15811](https://arxiv.org/abs/2505.15811)  
 **代码**: [GitHub](https://github.com/ejmichaud/narrow)  

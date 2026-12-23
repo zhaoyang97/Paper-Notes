@@ -13,8 +13,12 @@ tags:
   - "安全与效用平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StepGuard: Learning Step-Level Guardrails with Scalable Supervision and Safety–Utility Balancing
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/](https://papernotes.org/EMNLP2026/llm_reasoning/stepguard_learning_step-level_guardrails_with_scalable_supervision_and_safetyuti/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1073/)  
 **代码**: [https://zheng977.github.io/StepGuard/](https://zheng977.github.io/StepGuard/)  

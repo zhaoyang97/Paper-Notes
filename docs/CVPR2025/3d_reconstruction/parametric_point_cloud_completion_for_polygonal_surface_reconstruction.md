@@ -13,8 +13,12 @@ tags:
   - "序列生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parametric Point Cloud Completion for Polygonal Surface Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/](https://papernotes.org/CVPR2025/3d_reconstruction/parametric_point_cloud_completion_for_polygonal_surface_reconstruction/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08363](https://arxiv.org/abs/2503.08363)  
 **代码**: [项目页](https://parametric-completion.github.io)  

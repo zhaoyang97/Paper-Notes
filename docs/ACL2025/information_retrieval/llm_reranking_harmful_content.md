@@ -13,8 +13,12 @@ tags:
   - "成对比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-ranking Using Large Language Models for Mitigating Exposure to Harmful Content on Social Media Platforms
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/](https://papernotes.org/ACL2025/information_retrieval/llm_reranking_harmful_content/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.13977](https://arxiv.org/abs/2501.13977)  
 **代码**: 无  

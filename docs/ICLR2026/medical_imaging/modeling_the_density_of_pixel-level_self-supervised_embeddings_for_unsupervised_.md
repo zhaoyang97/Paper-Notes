@@ -14,8 +14,12 @@ tags:
   - "掩码不变条件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling the Density of Pixel-level Self-supervised Embeddings for Unsupervised Pathology Segmentation in Medical CT
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/](https://papernotes.org/ICLR2026/medical_imaging/modeling_the_density_of_pixel-level_self-supervised_embeddings_for_unsupervised_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i7YnUW0uWg](https://openreview.net/forum?id=i7YnUW0uWg)  
 **代码**: [https://github.com/mishgon/screener](https://github.com/mishgon/screener)  

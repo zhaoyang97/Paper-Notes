@@ -13,8 +13,12 @@ tags:
   - "实时地理查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/](https://papernotes.org/ICML2025/remote_sensing/lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.18842](https://arxiv.org/abs/2506.18842)  
 **代码**: [github.com/allenai/lighthouse](https://github.com/allenai/lighthouse) (Apache 2.0)  

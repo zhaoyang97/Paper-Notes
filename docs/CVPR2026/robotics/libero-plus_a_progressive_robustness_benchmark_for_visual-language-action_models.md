@@ -13,8 +13,12 @@ tags:
   - "泛化分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIBERO-Plus: A Progressive Robustness Benchmark for Visual-Language-Action Models
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/](https://papernotes.org/CVPR2026/robotics/libero-plus_a_progressive_robustness_benchmark_for_visual-language-action_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_LIBERO-Plus_A_Progressive_Robustness_Benchmark_for_Visual-Language-Action_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

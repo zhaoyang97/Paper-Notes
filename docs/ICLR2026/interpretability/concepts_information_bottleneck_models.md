@@ -12,8 +12,12 @@ tags:
   - "概念泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concepts' Information Bottleneck Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/](https://papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.14626](https://arxiv.org/abs/2602.14626)  
 **代码**: 有（论文中提到）  

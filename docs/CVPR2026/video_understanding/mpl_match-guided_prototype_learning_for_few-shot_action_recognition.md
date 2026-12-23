@@ -13,8 +13,12 @@ tags:
   - "关键帧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPL: Match-guided Prototype Learning for Few-shot Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/](https://papernotes.org/CVPR2026/video_understanding/mpl_match-guided_prototype_learning_for_few-shot_action_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: https://github.com/jayzh-research/MPL-FSAR （有）  

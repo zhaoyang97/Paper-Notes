@@ -13,8 +13,12 @@ tags:
   - "多视图融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OP3DSG: Open-Vocabulary Part-Aware 3D Scene Graph Generation for Real-World Environments
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/](https://papernotes.org/ECCV2026/3d_understanding/op3dsg_open-vocabulary_part-aware_3d_scene_graph_generation_for_real-world_envir/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29786](https://arxiv.org/abs/2606.29786)  
 **代码**: 待确认  

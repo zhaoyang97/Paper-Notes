@@ -13,8 +13,12 @@ tags:
   - "目标跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/segment_then_splat_unified_3d_open-vocabulary_segmentation_via_gaussian_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment then Splat: Unified 3D Open-Vocabulary Segmentation via Gaussian Splatting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/segment_then_splat_unified_3d_open-vocabulary_segmentation_via_gaussian_splattin/](https://papernotes.org/NeurIPS2025/3d_understanding/segment_then_splat_unified_3d_open-vocabulary_segmentation_via_gaussian_splattin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.22204](https://arxiv.org/abs/2503.22204)  
 **代码**: [GitHub](https://vulab-ai.github.io/Segment-then-Splat/)  

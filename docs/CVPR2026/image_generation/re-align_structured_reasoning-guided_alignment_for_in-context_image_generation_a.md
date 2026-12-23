@@ -13,8 +13,12 @@ tags:
   - "推理-生成对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Re-Align: Structured Reasoning-guided Alignment for In-Context Image Generation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/](https://papernotes.org/CVPR2026/image_generation/re-align_structured_reasoning-guided_alignment_for_in-context_image_generation_a/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Re-Align_Structured_Reasoning-guided_Alignment_for_In-Context_Image_Generation_and_Editing_CVPR_2026_paper.html)  
 **代码**: Project Page https://hrz2000.github.io/realign  

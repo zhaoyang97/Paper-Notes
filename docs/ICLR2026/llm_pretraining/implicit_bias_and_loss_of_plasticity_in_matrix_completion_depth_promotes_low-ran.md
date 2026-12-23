@@ -13,8 +13,12 @@ tags:
   - "可塑性损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias and Loss of Plasticity in Matrix Completion: Depth Promotes Low-Rank
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/](https://papernotes.org/ICLR2026/llm_pretraining/implicit_bias_and_loss_of_plasticity_in_matrix_completion_depth_promotes_low-ran/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04703](https://arxiv.org/abs/2603.04703)  
 **代码**: 无  

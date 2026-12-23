@@ -13,8 +13,12 @@ tags:
   - "体素网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMVRT: Implicit Human 3D Modeling Using Sparse Multi-View Volumetric Reconstruction with Transformer Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/](https://papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMVRT_Implicit_Human_3D_Modeling_Using_Sparse_Multi-View_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  

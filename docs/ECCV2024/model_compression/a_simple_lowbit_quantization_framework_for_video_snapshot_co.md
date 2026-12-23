@@ -13,8 +13,12 @@ tags:
   - "高效重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple Low-bit Quantization Framework for Video Snapshot Compressive Imaging
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/](https://papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.21517](https://arxiv.org/abs/2407.21517)  
 **代码**: [https://github.com/mcao92/QuantizedSCI](https://github.com/mcao92/QuantizedSCI)  

@@ -13,8 +13,12 @@ tags:
   - "终身学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Mem: 3D Scene Memory for Embodied Exploration and Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/](https://papernotes.org/CVPR2025/robotics/3d-mem_3d_scene_memory_for_embodied_exploration_and_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17735](https://arxiv.org/abs/2411.17735)  
 **代码**: [https://github.com/UMass-Embodied-AGI/3D-Mem](https://github.com/UMass-Embodied-AGI/3D-Mem)  

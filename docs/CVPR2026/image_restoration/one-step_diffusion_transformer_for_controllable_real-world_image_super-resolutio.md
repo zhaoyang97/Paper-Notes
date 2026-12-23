@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Diffusion Transformer for Controllable Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/](https://papernotes.org/CVPR2026/image_restoration/one-step_diffusion_transformer_for_controllable_real-world_image_super-resolutio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_One-Step_Diffusion_Transformer_for_Controllable_Real-World_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/RedMediaTech/ODTSR  

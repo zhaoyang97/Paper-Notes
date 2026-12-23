@@ -13,8 +13,12 @@ tags:
   - "DQN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-EmoQ: Plutchik-Guided Value-based Planning to Drive Streaming Emotional TTS
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/](https://papernotes.org/ACL2026/reinforcement_learning/self-emoq_plutchik-guided_value-based_planning_to_drive_streaming_emotional_tts/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.09837](https://arxiv.org/abs/2606.09837)  
 **代码**: https://sixingdeguo.github.io/EmoQ-page/ （含案例与 demo）  

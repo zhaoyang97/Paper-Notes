@@ -14,8 +14,12 @@ tags:
   - "experience replay"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Model Routing in Evolving Model Hubs
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/](https://papernotes.org/ICML2026/model_compression/continual_model_routing_in_evolving_model_hubs/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28577](https://arxiv.org/abs/2605.28577)  
 **代码**: 有（论文标注，仓库地址待补）  

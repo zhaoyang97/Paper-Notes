@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Future Dynamic 3D Reconstruction: A 3D World Model with Disentangled Ego-Motion
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/](https://papernotes.org/ICML2026/3d_reconstruction/future_dynamic_3d_reconstruction_a_3d_world_model_with_disentangled_ego-motion/)  
 **会议**: ICML2026  
 **arXiv**: [2606.18250](https://arxiv.org/abs/2606.18250)  
 **代码**: [项目页 fr3d-wm.github.io](https://fr3d-wm.github.io)  

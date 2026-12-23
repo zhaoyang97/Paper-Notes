@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model-Agnostic Meta Learning for Class Imbalance Adaptation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/](https://papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18759](https://arxiv.org/abs/2604.18759)  
 **代码**: [GitHub](https://github.com/trust-nlp/ImbalanceLearning)  

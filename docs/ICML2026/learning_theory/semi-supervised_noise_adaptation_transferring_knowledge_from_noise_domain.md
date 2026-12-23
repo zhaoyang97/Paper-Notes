@@ -13,8 +13,12 @@ tags:
   - "NDS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised Noise Adaptation: Transferring Knowledge from Noise Domain
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/](https://papernotes.org/ICML2026/learning_theory/semi-supervised_noise_adaptation_transferring_knowledge_from_noise_domain/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00558](https://arxiv.org/abs/2606.00558)  
 **代码**: https://github.com/AIResearch-Group/SSNA  

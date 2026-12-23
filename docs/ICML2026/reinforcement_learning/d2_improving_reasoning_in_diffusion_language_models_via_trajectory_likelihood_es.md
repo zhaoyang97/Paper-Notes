@@ -13,8 +13,12 @@ tags:
   - "推理后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # d2: Improving Reasoning in Diffusion Language Models via Trajectory Likelihood Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/](https://papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.21474](https://arxiv.org/abs/2509.21474)  
 **代码**: https://guanghanwang.com/d2  

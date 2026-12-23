@@ -13,8 +13,12 @@ tags:
   - "评测可信度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C²LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/](https://papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2412.04947](https://arxiv.org/abs/2412.04947)  
 **代码**: 有（项目页面）  

@@ -13,8 +13,12 @@ tags:
   - "bias-variance trade-off"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/](https://papernotes.org/ICML2025/reinforcement_learning/demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/)  
 **会议**: ICML2025  
 **arXiv**: [2505.22492](https://arxiv.org/abs/2505.22492)  
 **代码**: 无  

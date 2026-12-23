@@ -13,8 +13,12 @@ tags:
   - "分辨率无关渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Station2Radar: Query-Conditioned Gaussian Splatting for Precipitation Field
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/](https://papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00418](https://arxiv.org/abs/2603.00418)  
 **代码**: 无  

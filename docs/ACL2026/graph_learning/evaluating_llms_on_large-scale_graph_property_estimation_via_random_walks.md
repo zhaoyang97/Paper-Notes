@@ -13,8 +13,12 @@ tags:
   - "partial access"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating LLMs on Large-Scale Graph Property Estimation via Random Walks
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/](https://papernotes.org/ACL2026/graph_learning/evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.01484](https://arxiv.org/abs/2605.01484)  
 **代码**: https://zenodo.org/records/19632942  

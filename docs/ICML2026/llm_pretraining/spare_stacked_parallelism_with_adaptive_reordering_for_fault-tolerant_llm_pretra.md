@@ -13,8 +13,12 @@ tags:
   - "checkpointing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARe: Stacked Parallelism with Adaptive Reordering for Fault-Tolerant LLM Pretraining Systems with 100k+ GPUs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/](https://papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/)  
 **会议**: ICML2026  
 **arXiv**: [2603.00357](https://arxiv.org/abs/2603.00357)  
 **代码**: https://github.com/padsysl/SPARe  

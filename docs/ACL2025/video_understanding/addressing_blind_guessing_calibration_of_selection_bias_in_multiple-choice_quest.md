@@ -13,8 +13,12 @@ tags:
   - "MCQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Blind Guessing: Calibration of Selection Bias in Multiple-Choice Question Answering by Video Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/](https://papernotes.org/ACL2025/video_understanding/addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14248](https://arxiv.org/abs/2410.14248)  
 **代码**: [github.com/ologin/BOLD](https://github.com/ologin/BOLD)  

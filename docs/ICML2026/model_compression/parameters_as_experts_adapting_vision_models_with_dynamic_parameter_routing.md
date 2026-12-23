@@ -13,8 +13,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameters as Experts: Adapting Vision Models with Dynamic Parameter Routing
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/](https://papernotes.org/ICML2026/model_compression/parameters_as_experts_adapting_vision_models_with_dynamic_parameter_routing/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.06862](https://arxiv.org/abs/2602.06862)  
 **代码**: https://github.com/LMMMEng/ParaX  

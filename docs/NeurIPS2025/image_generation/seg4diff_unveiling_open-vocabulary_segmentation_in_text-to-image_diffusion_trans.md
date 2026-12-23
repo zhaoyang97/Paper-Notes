@@ -13,8 +13,12 @@ tags:
   - "语义对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seg4Diff: Unveiling Open-Vocabulary Segmentation in Text-to-Image Diffusion Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/](https://papernotes.org/NeurIPS2025/image_generation/seg4diff_unveiling_open-vocabulary_segmentation_in_text-to-image_diffusion_trans/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.18096](https://arxiv.org/abs/2509.18096)  
 **代码**: [GitHub](https://cvlab-kaist.github.io/Seg4Diff)  

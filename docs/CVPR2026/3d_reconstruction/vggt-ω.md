@@ -14,8 +14,12 @@ tags:
   - "自监督蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-$\Omega$
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/](https://papernotes.org/CVPR2026/3d_reconstruction/vggt-ω/)  
 **会议**: CVPR 2026 (Oral)  
 **arXiv**: [2605.15195](https://arxiv.org/abs/2605.15195)  
 **代码**: 项目页 http://vggt-omega.github.io/ （代码待确认）  

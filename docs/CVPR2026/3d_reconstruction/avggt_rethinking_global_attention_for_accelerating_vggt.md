@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVGGT: Rethinking Global Attention for Accelerating VGGT
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/](https://papernotes.org/CVPR2026/3d_reconstruction/avggt_rethinking_global_attention_for_accelerating_vggt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_AVGGT_Rethinking_Global_Attention_for_Accelerating_VGGT_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库）  

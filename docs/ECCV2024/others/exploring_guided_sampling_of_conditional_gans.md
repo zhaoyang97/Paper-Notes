@@ -12,8 +12,12 @@ tags:
   - "扩散模型对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Guided Sampling of Conditional GANs
 
+**网页版**: [https://papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/](https://papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)  
 **会议**: ECCV 2024  
 **代码**: [GitHub](https://github.com/zyf0619sjtu/GANdance)  
 **领域**: 其他  

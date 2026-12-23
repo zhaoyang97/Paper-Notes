@@ -13,8 +13,12 @@ tags:
   - "CAD建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/](https://papernotes.org/ICCV2025/llm_evaluation/sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14786](https://arxiv.org/abs/2503.14786)  
 **代码**: [https://oceanying.github.io/SketchSplat](https://oceanying.github.io/SketchSplat)  

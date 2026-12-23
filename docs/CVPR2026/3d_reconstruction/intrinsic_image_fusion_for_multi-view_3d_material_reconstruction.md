@@ -13,8 +13,12 @@ tags:
   - "分布匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Image Fusion for Multi-View 3D Material Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/intrinsic_image_fusion_for_multi-view_3d_material_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kocsis_Intrinsic_Image_Fusion_for_Multi-View_3D_Material_Reconstruction_CVPR_2026_paper.html)  
 **代码**: [项目页](https://peter-kocsis.github.io/IntrinsicImageFusion/)  

@@ -13,8 +13,12 @@ tags:
   - "慢思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/](https://papernotes.org/ACL2025/llm_reasoning/glore_long_cot_representation/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.11314](https://arxiv.org/abs/2503.11314)  
 **代码**: [https://github.com/txy77/GLoRE](https://github.com/txy77/GLoRE)  

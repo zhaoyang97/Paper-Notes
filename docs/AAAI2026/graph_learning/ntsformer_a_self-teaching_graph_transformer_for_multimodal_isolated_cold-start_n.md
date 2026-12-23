@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NTSFormer: A Self-Teaching Graph Transformer for Multimodal Isolated Cold-Start Node Classification
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/](https://papernotes.org/AAAI2026/graph_learning/ntsformer_a_self-teaching_graph_transformer_for_multimodal_isolated_cold-start_n/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.04870](https://arxiv.org/abs/2507.04870)  
 **代码**: [https://github.com/CrawlScript/NTSFormer](https://github.com/CrawlScript/NTSFormer)  

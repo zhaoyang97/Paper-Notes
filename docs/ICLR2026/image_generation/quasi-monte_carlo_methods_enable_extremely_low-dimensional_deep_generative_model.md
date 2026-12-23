@@ -13,8 +13,12 @@ tags:
   - "边际似然"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quasi-Monte Carlo Methods Enable Extremely Low-Dimensional Deep Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/](https://papernotes.org/ICLR2026/image_generation/quasi-monte_carlo_methods_enable_extremely_low-dimensional_deep_generative_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fdLU72nQdr](https://openreview.net/forum?id=fdLU72nQdr)  
 **代码**: 待确认  

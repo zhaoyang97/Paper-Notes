@@ -13,8 +13,12 @@ tags:
   - "低秩先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recover Cell Tensor: Diffusion-Equivalent Tensor Completion for Fluorescence Microscopy Imaging
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/](https://papernotes.org/ICLR2026/image_restoration/recover_cell_tensor_diffusion-equivalent_tensor_completion_for_fluorescence_micr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AzZB0BaeT4](https://openreview.net/forum?id=AzZB0BaeT4)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "样本复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imitation Learning as Return Distribution Matching
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/](https://papernotes.org/ICLR2026/reinforcement_learning/imitation_learning_as_return_distribution_matching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7fwd3vjipk](https://openreview.net/forum?id=7fwd3vjipk)  
 **代码**: https://github.com/filippolazzati/risk-IL  

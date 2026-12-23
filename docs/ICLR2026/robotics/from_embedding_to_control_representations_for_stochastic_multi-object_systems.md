@@ -14,8 +14,12 @@ tags:
   - "线性控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Embedding to Control: Representations for Stochastic Multi-Object Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/](https://papernotes.org/ICLR2026/robotics/from_embedding_to_control_representations_for_stochastic_multi-object_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SZzpGvBRv5](https://openreview.net/forum?id=SZzpGvBRv5)  
 **代码**: 随补充材料发布（论文未给独立仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "链式评分标准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JobBench: Aligning Agent Work With Human Will
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/](https://papernotes.org/NeurIPS2026/llm_agent/jobbench_aligning_agent_work_with_human_will/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26329](https://arxiv.org/abs/2605.26329)  
 **OpenReview**: [https://openreview.net/forum?id=vnyibVJpri](https://openreview.net/forum?id=vnyibVJpri)  

@@ -13,8 +13,12 @@ tags:
   - "跨模型泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Semantic Features: Pixel-Level Mapping for Generalized AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/](https://papernotes.org/AAAI2026/image_generation/beyond_semantic_features_pixel-level_mapping_for_generalized_ai-generated_image_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.17350](https://arxiv.org/abs/2512.17350)  
 **代码**: 无  

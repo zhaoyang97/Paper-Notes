@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Talking to Singing: A New Challenge for Audio-Visual Deepfake Detection
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/](https://papernotes.org/ICML2026/image_generation/from_talking_to_singing_a_new_challenge_for_audio-visual_deepfake_detection/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27944](https://arxiv.org/abs/2605.27944)  
 **代码**: https://LiuKe3068LikWix.github.io/SingingHead-DeepFake/  

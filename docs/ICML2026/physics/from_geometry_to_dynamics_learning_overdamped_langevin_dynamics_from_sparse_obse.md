@@ -13,8 +13,12 @@ tags:
   - "路径增广"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Geometry to Dynamics: Learning Overdamped Langevin Dynamics from Sparse Observations with Geometric Constraints
 
+**网页版**: [https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/](https://papernotes.org/ICML2026/physics/from_geometry_to_dynamics_learning_overdamped_langevin_dynamics_from_sparse_obse/)  
 **会议**: ICML2026  
 **arXiv**: [2512.23566](https://arxiv.org/abs/2512.23566)  
 **代码**: 待确认  

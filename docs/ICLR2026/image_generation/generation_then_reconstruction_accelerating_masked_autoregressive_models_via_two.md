@@ -13,8 +13,12 @@ tags:
   - "频率加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generation then Reconstruction: Accelerating Masked Autoregressive Models via Two-Stage Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/](https://papernotes.org/ICLR2026/image_generation/generation_then_reconstruction_accelerating_masked_autoregressive_models_via_two/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qIujRzzWnd](https://openreview.net/forum?id=qIujRzzWnd)  
 **代码**: [https://github.com/feihongyan1/GtR](https://github.com/feihongyan1/GtR)  

@@ -13,8 +13,12 @@ tags:
   - "加权似然"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoiRL: Efficient, Self-Supervised Reasoning with Offline Iterative Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/](https://papernotes.org/NeurIPS2025/reinforcement_learning/roirl_efficient_self-supervised_reasoning_with_offline_iterative_reinforcement_l/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.02892](https://arxiv.org/abs/2510.02892)  
 **代码**: 暂无  

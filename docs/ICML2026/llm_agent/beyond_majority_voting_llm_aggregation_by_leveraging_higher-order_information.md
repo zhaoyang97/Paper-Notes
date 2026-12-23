@@ -13,8 +13,12 @@ tags:
   - "无监督标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Majority Voting: LLM Aggregation by Leveraging Higher-Order Information
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/](https://papernotes.org/ICML2026/llm_agent/beyond_majority_voting_llm_aggregation_by_leveraging_higher-order_information/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.01499](https://arxiv.org/abs/2510.01499)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefTon: Reference Person Shot Assist Virtual Try-on
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/](https://papernotes.org/CVPR2026/human_understanding/refton_reference_person_shot_assist_virtual_try-on/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.00956](https://arxiv.org/abs/2511.00956)  
 **代码**: [https://github.com/360CVGroup/RefTon](https://github.com/360CVGroup/RefTon)  

@@ -13,8 +13,12 @@ tags:
   - "机器人泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FASTer: Toward Powerful and Efficient Autoregressive Vision-Language-Action Models with Learnable Action Tokenizer and Block-wise Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/](https://papernotes.org/ICLR2026/robotics/faster_toward_powerful_and_efficient_autoregressive_visionlanguageaction_models_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=k6nTUFoqeT](https://openreview.net/forum?id=k6nTUFoqeT)  
 **代码**: 暂未公开  

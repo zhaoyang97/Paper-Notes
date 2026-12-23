@@ -14,8 +14,12 @@ tags:
   - "Carré du champ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Carré du champ Flow Matching: 用几何感知噪声改善生成模型的质量-泛化权衡
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/](https://papernotes.org/ICLR2026/image_generation/carré_du_champ_flow_matching_better_quality-generalisation_tradeoff_in_generativ/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=psmrKQ5lJe](https://openreview.net/forum?id=psmrKQ5lJe)  
 **代码**: 待确认  

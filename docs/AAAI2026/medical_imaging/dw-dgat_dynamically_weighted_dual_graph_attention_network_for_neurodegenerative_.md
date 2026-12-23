@@ -13,8 +13,12 @@ tags:
   - "帕金森/阿尔茨海默"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DW-DGAT: Dynamically Weighted Dual Graph Attention Network for Neurodegenerative Disease Diagnosis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/](https://papernotes.org/AAAI2026/medical_imaging/dw-dgat_dynamically_weighted_dual_graph_attention_network_for_neurodegenerative_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.10001](https://arxiv.org/abs/2601.10001)  
 **代码**: [github.com/AlexanderLeung9/DW-DGAT](https://github.com/AlexanderLeung9/DW-DGAT)  

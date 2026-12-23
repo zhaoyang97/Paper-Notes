@@ -12,8 +12,12 @@ tags:
   - "自评判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Aligned Reward: Towards Effective and Efficient Reasoners
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/](https://papernotes.org/ICLR2026/reinforcement_learning/self-aligned_reward_towards_effective_and_efficient_reasoners/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=89Pje8STvm](https://openreview.net/forum?id=89Pje8STvm)  
 **代码**: https://github.com/amazon-science/Self-Aligned-Reward-Towards_Effective_and_Efficient_Reasoners  

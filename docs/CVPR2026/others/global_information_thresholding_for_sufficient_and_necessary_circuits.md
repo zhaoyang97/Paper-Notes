@@ -12,8 +12,12 @@ tags:
   - "性能保留校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Information Thresholding for Sufficient and Necessary Circuits
 
+**网页版**: [https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/](https://papernotes.org/CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cho_Global_Information_Thresholding_for_Sufficient_and_Necessary_Circuits_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

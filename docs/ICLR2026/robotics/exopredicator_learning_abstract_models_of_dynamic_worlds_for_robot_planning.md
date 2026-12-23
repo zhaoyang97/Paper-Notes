@@ -14,8 +14,12 @@ tags:
   - "LLM引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/](https://papernotes.org/ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.26255](https://arxiv.org/abs/2509.26255)  
 **代码**: 无  

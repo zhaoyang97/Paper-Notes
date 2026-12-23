@@ -13,8 +13,12 @@ tags:
   - "透视投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues
 
+**网页版**: [https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/](https://papernotes.org/AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.13015](https://arxiv.org/abs/2511.13015)  
 **代码**: [https://github.com/marcotam2002/geounips](https://github.com/marcotam2002/geounips)  

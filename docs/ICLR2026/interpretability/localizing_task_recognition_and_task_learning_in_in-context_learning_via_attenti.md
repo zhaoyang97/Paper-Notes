@@ -13,8 +13,12 @@ tags:
   - "ICL机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Localizing Task Recognition and Task Learning in In-Context Learning via Attention Head Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/](https://papernotes.org/ICLR2026/interpretability/localizing_task_recognition_and_task_learning_in_in-context_learning_via_attenti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gdvOF1OMa7](https://openreview.net/forum?id=gdvOF1OMa7)  
 **代码**: https://github.com/HLYang2001/Localizing_TR_TL  

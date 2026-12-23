@@ -13,8 +13,12 @@ tags:
   - "帧索引缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VEDJE: Video-Efficient Discriminative Joint Encoder for Scalable Video-Text Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/](https://papernotes.org/ICLR2027/video_understanding/vedje_video-efficient_discriminative_joint_encoder_for_scalable_video-text_retri/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.11850](https://arxiv.org/abs/2610.11850)  
 **OpenReview**: [https://openreview.net/forum?id=1OW8KrZY8s](https://openreview.net/forum?id=1OW8KrZY8s)  

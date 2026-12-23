@@ -13,8 +13,12 @@ tags:
   - "通用图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-DiffIR: Task-customized Diffusion Priors for Universal Compressed Image Restoration
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/](https://papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.10833](https://arxiv.org/abs/2407.10833)  
 **代码**: [项目页面](https://renyulin-f.github.io/MoE-DiffIR.github.io/)  

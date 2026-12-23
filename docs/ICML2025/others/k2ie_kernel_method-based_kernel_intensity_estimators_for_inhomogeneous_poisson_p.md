@@ -12,8 +12,12 @@ tags:
   - "等价核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # K²IE: Kernel Method-based Kernel Intensity Estimators for Inhomogeneous Poisson Processes
 
+**网页版**: [https://papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/](https://papernotes.org/ICML2025/others/k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p/)  
 **会议**: ICML2025  
 **arXiv**: [2505.24704](https://arxiv.org/abs/2505.24704)  
 **代码**: [HidKim/K2IE](https://github.com/HidKim/K2IE)  

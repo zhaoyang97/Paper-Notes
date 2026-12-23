@@ -13,8 +13,12 @@ tags:
   - "视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReVisionLLM: Recursive Vision-Language Model for Temporal Grounding in Hour-Long Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/](https://papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14901](https://arxiv.org/abs/2411.14901)  
 **代码**: [https://github.com/Tanveer81/ReVisionLLM](https://github.com/Tanveer81/ReVisionLLM)  

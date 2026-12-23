@@ -13,8 +13,12 @@ tags:
   - "非平稳"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantics-Enhanced Retrieval-Augmented Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/](https://papernotes.org/ICML2026/time_series/semantics-enhanced_retrieval-augmented_time_series_forecasting/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.14941](https://arxiv.org/abs/2606.14941)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "稀疏张量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneDiffuser++: City-Scale Traffic Simulation via a Generative World Model
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/](https://papernotes.org/CVPR2025/autonomous_driving/scenediffuser_city-scale_traffic_simulation_via_a_generative_world_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.21976](https://arxiv.org/abs/2506.21976)  
 **代码**: 无  

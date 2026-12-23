@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/egolife_towards_egocentric_life_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoLife: Towards Egocentric Life Assistant
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/egolife_towards_egocentric_life_assistant/](https://papernotes.org/CVPR2025/video_understanding/egolife_towards_egocentric_life_assistant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03803](https://arxiv.org/abs/2503.03803)  
 **代码**: [https://egolife-ai.github.io/](https://egolife-ai.github.io/) (有项目页)  

@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/](https://papernotes.org/ICML2026/video_generation/wind_weather_inverse_diffusion_for_zero-shot_atmospheric_modeling/)  
 **会议**: ICML2026  
 **arXiv**: [2602.03924](https://arxiv.org/abs/2602.03924)  
 **代码**: 未见公开代码  

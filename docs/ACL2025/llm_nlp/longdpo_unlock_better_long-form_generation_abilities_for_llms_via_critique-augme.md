@@ -13,8 +13,12 @@ tags:
   - "critique增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongDPO: Unlock Better Long-form Generation Abilities for LLMs via Critique-augmented Stepwise Information
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/](https://papernotes.org/ACL2025/llm_nlp/longdpo_unlock_better_long-form_generation_abilities_for_llms_via_critique-augme/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.02095](https://arxiv.org/abs/2502.02095)  
 **代码**: [https://github.com/pingbowen23/LongDPO](https://github.com/pingbowen23/LongDPO)  

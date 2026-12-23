@@ -14,8 +14,12 @@ tags:
   - "联邦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEGACY: A Lightweight Dynamic Gradient Compression Strategy for Distributed Deep Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/](https://papernotes.org/ICLR2026/optimization/legacy_a_lightweight_dynamic_gradient_compression_strategy_for_distributed_deep_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DsBYEO3B8O](https://openreview.net/forum?id=DsBYEO3B8O)  
 **代码**: [https://github.com/LEGACY-compression/LEGACY](https://github.com/LEGACY-compression/LEGACY)  

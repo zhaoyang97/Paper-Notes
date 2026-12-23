@@ -13,8 +13,12 @@ tags:
   - "视频-文本对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CVA: Context-aware Video-text Alignment for Video Temporal Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/](https://papernotes.org/CVPR2026/video_understanding/cva_context-aware_video-text_alignment_for_video_temporal_grounding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24934](https://arxiv.org/abs/2603.24934)  
 **代码**: [https://byeol3325.github.io/projects/CVA/](https://byeol3325.github.io/projects/CVA/)  

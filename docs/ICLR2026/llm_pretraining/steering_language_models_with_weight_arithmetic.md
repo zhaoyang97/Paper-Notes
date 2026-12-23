@@ -14,8 +14,12 @@ tags:
   - "model safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Language Models with Weight Arithmetic
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/](https://papernotes.org/ICLR2026/llm_pretraining/steering_language_models_with_weight_arithmetic/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.05408](https://arxiv.org/abs/2511.05408)  
 **代码**: [GitHub](https://github.com/safety-research/weight-steering)  

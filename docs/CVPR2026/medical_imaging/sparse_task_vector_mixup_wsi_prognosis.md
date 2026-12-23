@@ -14,8 +14,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEPH: Sparse Task Vector Mixup with Hypernetworks for Efficient Knowledge Transfer in WSI Prognosis
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/](https://papernotes.org/CVPR2026/medical_imaging/sparse_task_vector_mixup_wsi_prognosis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.10526](https://arxiv.org/abs/2603.10526)  
 **代码**: [GitHub](https://github.com/liupei101/STEPH)  

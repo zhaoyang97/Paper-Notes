@@ -13,8 +13,12 @@ tags:
   - "跨实例对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Compose: Revisiting Proxy Task Design for Zero-Shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/](https://papernotes.org/ECCV2026/llm_safety/learning_to_compose_revisiting_proxy_task_design_for_zero-shot_composed_image_re/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00374](https://arxiv.org/abs/2607.00374)  
 **代码**: 无  

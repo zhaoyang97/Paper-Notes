@@ -13,8 +13,12 @@ tags:
   - "BEV感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Lane Topology Reasoning via Autoregressive Model with Geometry Prior
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior/](https://papernotes.org/ECCV2026/vlm_reasoning/generative_lane_topology_reasoning_via_autoregressive_model_with_geometry_prior/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31814](https://arxiv.org/abs/2606.31814)  
 **论文**: [项目页](https://buaa-colalab.github.io/topogpt_page)  

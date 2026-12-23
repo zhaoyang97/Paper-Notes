@@ -13,8 +13,12 @@ tags:
   - "在线智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Menu Is an Execution Prior: State-Path Tool Menus for Online Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/](https://papernotes.org/EMNLP2026/llm_reasoning/the_menu_is_an_execution_prior_state_path_tool_menus_for_online_agents_1577/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1577/)  
 **代码**: [https://github.com/Met2348/State-Path](https://github.com/Met2348/State-Path)  

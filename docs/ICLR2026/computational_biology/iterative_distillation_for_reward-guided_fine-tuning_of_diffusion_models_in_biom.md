@@ -15,8 +15,12 @@ tags:
   - "软最优策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Iterative Distillation for Reward-Guided Fine-Tuning of Diffusion Models in Biomolecular Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/](https://papernotes.org/ICLR2026/computational_biology/iterative_distillation_for_reward-guided_fine-tuning_of_diffusion_models_in_biom/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NFffW9tBmC](https://openreview.net/forum?id=NFffW9tBmC)  
 **代码**: [https://divelab.github.io/VIDD/](https://divelab.github.io/VIDD/)  

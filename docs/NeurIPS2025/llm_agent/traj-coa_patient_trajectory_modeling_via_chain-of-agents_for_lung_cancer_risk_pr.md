@@ -13,8 +13,12 @@ tags:
   - "lung cancer prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Traj-CoA: Patient Trajectory Modeling via Chain-of-Agents for Lung Cancer Risk Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/](https://papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10454](https://arxiv.org/abs/2510.10454)  
 **代码**: 无  

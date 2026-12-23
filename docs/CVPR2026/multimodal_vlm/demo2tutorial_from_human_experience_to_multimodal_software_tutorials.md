@@ -13,8 +13,12 @@ tags:
   - "Actor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demo2Tutorial: From Human Experience to Multimodal Software Tutorials
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/](https://papernotes.org/CVPR2026/multimodal_vlm/demo2tutorial_from_human_experience_to_multimodal_software_tutorials/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.03951](https://arxiv.org/abs/2606.03951)  
 **代码**: https://github.com/showlab/Demo2Tutorial (将开放)  

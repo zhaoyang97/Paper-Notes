@@ -13,8 +13,12 @@ tags:
   - "错位采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/](https://papernotes.org/ICML2026/llm_agent/maspo_joint_prompt_optimization_for_llm-based_multi-agent_systems/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06623](https://arxiv.org/abs/2605.06623)  
 **代码**: https://github.com/wangzx1219/MASPO  

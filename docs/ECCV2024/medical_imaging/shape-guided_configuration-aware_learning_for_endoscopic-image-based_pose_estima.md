@@ -13,8 +13,12 @@ tags:
   - "形状引导学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shape-Guided Configuration-Aware Learning for Endoscopic-Image-Based Pose Estimation of Flexible Robotic Instruments
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/](https://papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)  
 **会议**: ECCV 2024  
 **机构**: 香港中文大学 / Agilis Robotics / 港大
 **代码**: [https://github.com/Yiyao-Ma/PoseFlex](https://github.com/Yiyao-Ma/PoseFlex)  

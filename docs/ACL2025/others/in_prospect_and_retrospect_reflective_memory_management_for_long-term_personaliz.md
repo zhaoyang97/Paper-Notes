@@ -12,8 +12,12 @@ tags:
   - "强化学习检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents
 
+**网页版**: [https://papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/](https://papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.08026](https://arxiv.org/abs/2503.08026)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "岭回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JouleShare: Request-Level Energy Attribution for Batched LLM Serving
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/](https://papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2608.00026](https://arxiv.org/abs/2608.00026)  
 **代码**: [https://github.com/rocky-lq/LLM-Energy-Attribution](https://github.com/rocky-lq/LLM-Energy-Attribution)  

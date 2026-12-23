@@ -13,8 +13,12 @@ tags:
   - "选择性编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLA-Forget: Vision-Language-Action Unlearning for Embodied Foundation Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/](https://papernotes.org/ACL2026/llm_safety/vla-forget_vision-language-action_unlearning_for_embodied_foundation_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.03956](https://arxiv.org/abs/2604.03956)  
 **代码**: [GitHub](https://github.com/raviranjan-ai/VLA-Forget)  

@@ -13,8 +13,12 @@ tags:
   - "内部权威篡夺"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TraceProbe: 基于可执行沙箱与动作重放的大模型智能体安全故障诊断基准
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/](https://papernotes.org/EMNLP2026/llm_agent/traceprobe_an_execution_based_benchmark_for_diagnosing_agentic_tool_selec/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1233/)  
 **代码**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  

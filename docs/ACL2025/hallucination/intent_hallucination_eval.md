@@ -13,8 +13,12 @@ tags:
   - "误解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/intent_hallucination_eval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Facts: Evaluating Intent Hallucination in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/intent_hallucination_eval/](https://papernotes.org/ACL2025/hallucination/intent_hallucination_eval/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06539](https://arxiv.org/abs/2506.06539)  
 **领域**: 幻觉检测  

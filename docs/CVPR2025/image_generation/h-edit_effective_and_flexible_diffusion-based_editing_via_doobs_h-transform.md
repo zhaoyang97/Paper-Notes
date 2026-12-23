@@ -13,8 +13,12 @@ tags:
   - "奖励模型编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # h-Edit: Effective and Flexible Diffusion-Based Editing via Doob's h-Transform
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/](https://papernotes.org/CVPR2025/image_generation/h-edit_effective_and_flexible_diffusion-based_editing_via_doobs_h-transform/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02187](https://arxiv.org/abs/2503.02187)  
 **代码**: [https://github.com/nktoan/h-edit](https://github.com/nktoan/h-edit)  

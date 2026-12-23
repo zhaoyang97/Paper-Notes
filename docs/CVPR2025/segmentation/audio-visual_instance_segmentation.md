@@ -9,7 +9,12 @@ arxiv: "2310.18709"
 code: "https://github.com/ruohaoguo/avis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Audio-Visual Instance Segmentation
+
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/](https://papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/)  
 
 ## 一句话总结
 

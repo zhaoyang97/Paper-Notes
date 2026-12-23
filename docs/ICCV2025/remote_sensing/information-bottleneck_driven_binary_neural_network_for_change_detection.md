@@ -13,8 +13,12 @@ tags:
   - "辅助目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Information-Bottleneck Driven Binary Neural Network for Change Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/](https://papernotes.org/ICCV2025/remote_sensing/information-bottleneck_driven_binary_neural_network_for_change_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03504](https://arxiv.org/abs/2507.03504)  
 **代码**: 无  

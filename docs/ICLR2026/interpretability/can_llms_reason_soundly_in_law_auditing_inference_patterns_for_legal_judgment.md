@@ -13,8 +13,12 @@ tags:
   - "身份偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Reason Soundly in Law? Auditing Inference Patterns for Legal Judgment
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/](https://papernotes.org/ICLR2026/interpretability/can_llms_reason_soundly_in_law_auditing_inference_patterns_for_legal_judgment/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5T0BXtJxzN](https://openreview.net/forum?id=5T0BXtJxzN)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "梯度检查点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnable Sparsity for Vision Generative Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/](https://papernotes.org/ICLR2026/model_compression/learnable_sparsity_for_vision_generative_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9pNWZLVZ4r](https://openreview.net/forum?id=9pNWZLVZ4r)  
 **代码**: 待确认  

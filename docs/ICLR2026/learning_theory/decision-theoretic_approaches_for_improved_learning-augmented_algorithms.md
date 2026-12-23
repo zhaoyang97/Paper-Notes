@@ -14,8 +14,12 @@ tags:
   - "在线决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/](https://papernotes.org/ICLR2026/learning_theory/decision-theoretic_approaches_for_improved_learning-augmented_algorithms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=XGEZ9q02Ys](https://openreview.net/forum?id=XGEZ9q02Ys)  
 **代码**: 待确认  

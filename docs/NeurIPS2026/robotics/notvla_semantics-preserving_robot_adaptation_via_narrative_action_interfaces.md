@@ -9,8 +9,12 @@ tags:
   - "具身智能 / 机器人微调 / 叙事动作接口 / 语义保留 / 视觉语言动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/](https://papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.03895](https://arxiv.org/abs/2510.03895)  
 **代码**: [https://github.com/ZJU-Semantic-Robot/NoTVLA](https://github.com/ZJU-Semantic-Robot/NoTVLA)  

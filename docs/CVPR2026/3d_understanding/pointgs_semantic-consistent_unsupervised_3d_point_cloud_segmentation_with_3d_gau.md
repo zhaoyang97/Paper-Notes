@@ -13,8 +13,12 @@ tags:
   - "ICP 配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointGS: Semantic-Consistent Unsupervised 3D Point Cloud Segmentation with 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/](https://papernotes.org/CVPR2026/3d_understanding/pointgs_semantic-consistent_unsupervised_3d_point_cloud_segmentation_with_3d_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_PointGS_Semantic-Consistent_Unsupervised_3D_Point_Cloud_Segmentation_with_3D_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://github.com/SebastianYIXIAO/pointGS  

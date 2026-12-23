@@ -13,8 +13,12 @@ tags:
   - "state-blind"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Fixed Psychological Personas: State Beats Trait, but Language Models are State-Blind
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/](https://papernotes.org/ACL2026/llm_evaluation/beyond_fixed_psychological_personas_state_beats_trait_but_language_models_are_st/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.15395](https://arxiv.org/abs/2601.15395)  
 **代码**: <https://huggingface.co/datasets/tonyeh/chameleon-dataset>（数据集）  

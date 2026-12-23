@@ -14,8 +14,12 @@ tags:
   - "等周不等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the depth of monotone ReLU neural networks and ICNNs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/](https://papernotes.org/NeurIPS2026/learning_theory/on_the_depth_of_monotone_relu_neural_networks_and_icnns/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.06169](https://arxiv.org/abs/2505.06169)  
 **领域**: 机器学习理论  

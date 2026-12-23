@@ -13,8 +13,12 @@ tags:
   - "dense-to-MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOT-MoE: 用可微 optimal transport 把 dense LLM 转成 MoE
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/](https://papernotes.org/ICML2026/llm_efficiency/dot-moe_differentiable_optimal_transport_for_moefication/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01666](https://arxiv.org/abs/2606.01666)  
 **代码**: 论文未提供  

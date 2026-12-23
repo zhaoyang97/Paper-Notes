@@ -13,8 +13,12 @@ tags:
   - "安全生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video Unlearning via Low-Rank Refusal Vector
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/](https://papernotes.org/ICLR2026/llm_safety/video_unlearning_via_low-rank_refusal_vector/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U1XBHtXl7Y](https://openreview.net/forum?id=U1XBHtXl7Y)  
 **论文**: [Project Page](https://www.pinlab.org/video-unlearning)  

@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-Rollout Hidden-State Dynamics for Training-Free RLVR Data Selection
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/](https://papernotes.org/ICML2026/reinforcement_learning/single-rollout_hidden-state_dynamics_for_training-free_rlvr_data_selection/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28631](https://arxiv.org/abs/2605.28631)  
 **代码**: https://github.com/JianghaoWu/SHIFT  

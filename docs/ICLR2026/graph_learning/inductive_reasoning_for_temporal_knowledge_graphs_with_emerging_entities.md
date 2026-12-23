@@ -14,8 +14,12 @@ tags:
   - "模式迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inductive Reasoning for Temporal Knowledge Graphs with Emerging Entities
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/](https://papernotes.org/ICLR2026/graph_learning/inductive_reasoning_for_temporal_knowledge_graphs_with_emerging_entities/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/zhaodazhuang2333/TransFIR](https://github.com/zhaodazhuang2333/TransFIR)  
 **领域**: 图学习 / 时序知识图谱推理  

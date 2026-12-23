@@ -14,8 +14,12 @@ tags:
   - "Pareto 前沿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/](https://papernotes.org/ICLR2026/llm_efficiency/not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b6qQmQ2F13](https://openreview.net/forum?id=b6qQmQ2F13)  
 **代码**: [https://github.com/krafton-ai/not-all-bits-are-equal](https://github.com/krafton-ai/not-all-bits-are-equal)  

@@ -13,8 +13,12 @@ tags:
   - "VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/](https://papernotes.org/ICML2026/image_generation/learning_general_causal_structures_with_hidden_dynamic_process_for_climate_analy/)  
 **会议**: ICML 2026  
 **arXiv**: [2501.12500](https://arxiv.org/abs/2501.12500)  
 **代码**: https://github.com/MinghaoFu/CaDRe (有)  

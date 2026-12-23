@@ -13,8 +13,12 @@ tags:
   - "逆向缩放定律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/](https://papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.19149](https://arxiv.org/abs/2605.19149)  
 **OpenReview**: [https://openreview.net/forum?id=bLzbzox9it](https://openreview.net/forum?id=bLzbzox9it)  

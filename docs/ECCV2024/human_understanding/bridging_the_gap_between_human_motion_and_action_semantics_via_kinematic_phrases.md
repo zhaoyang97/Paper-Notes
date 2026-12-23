@@ -13,8 +13,12 @@ tags:
   - "中间表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Gap Between Human Motion and Action Semantics via Kinematic Phrases
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.04189](https://arxiv.org/abs/2310.04189)  
 **代码**: [https://foruck.github.io/KP/](https://foruck.github.io/KP/)  

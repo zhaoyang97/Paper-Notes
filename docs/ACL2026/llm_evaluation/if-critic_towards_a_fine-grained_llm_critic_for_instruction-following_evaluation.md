@@ -13,8 +13,12 @@ tags:
   - "GRPO 奖励信号"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IF-Critic: Towards a Fine-Grained LLM Critic for Instruction-Following Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/if-critic_towards_a_fine-grained_llm_critic_for_instruction-following_evaluation/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.01014](https://arxiv.org/abs/2511.01014)  
 **代码**: https://github.com/thu-coai/IF-CRITIC (有)  

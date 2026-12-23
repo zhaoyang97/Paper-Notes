@@ -12,8 +12,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DrivingSphere: Building a High-fidelity 4D World for Closed-loop Simulation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/](https://papernotes.org/CVPR2025/autonomous_driving/drivingsphere_building_a_high-fidelity_4d_world_for_closed-loop_simulation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11252](https://arxiv.org/abs/2411.11252)  
 **代码**: [https://yanty123.github.io/DrivingSphere/](https://yanty123.github.io/DrivingSphere/)  

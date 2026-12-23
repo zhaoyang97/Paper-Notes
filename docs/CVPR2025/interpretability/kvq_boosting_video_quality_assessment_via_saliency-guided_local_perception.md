@@ -13,8 +13,12 @@ tags:
   - "人类视觉系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVQ: Boosting Video Quality Assessment via Saliency-Guided Local Perception
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/](https://papernotes.org/CVPR2025/interpretability/kvq_boosting_video_quality_assessment_via_saliency-guided_local_perception/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10259](https://arxiv.org/abs/2503.10259)  
 **代码**: [https://github.com/qyp2000/KVQ](https://github.com/qyp2000/KVQ)  

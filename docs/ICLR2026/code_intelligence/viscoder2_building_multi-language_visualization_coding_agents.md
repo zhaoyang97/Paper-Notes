@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisCoder2: Building Multi-Language Visualization Coding Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/](https://papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4zoMnmZzh4](https://openreview.net/forum?id=4zoMnmZzh4)  
 **代码**: https://tiger-ai-lab.github.io/VisCoder2  

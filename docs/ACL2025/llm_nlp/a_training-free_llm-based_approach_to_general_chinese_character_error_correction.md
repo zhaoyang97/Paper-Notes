@@ -13,8 +13,12 @@ tags:
   - "Levenshtein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Training-free LLM-based Approach to General Chinese Character Error Correction
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/](https://papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15266](https://arxiv.org/abs/2502.15266)  
 **代码**: 无  

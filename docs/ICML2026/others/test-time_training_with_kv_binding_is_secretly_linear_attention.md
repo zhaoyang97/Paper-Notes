@@ -12,8 +12,12 @@ tags:
   - "架构简化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training with KV Binding Is Secretly Linear Attention
 
+**网页版**: [https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/](https://papernotes.org/ICML2026/others/test-time_training_with_kv_binding_is_secretly_linear_attention/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.21204](https://arxiv.org/abs/2602.21204)  
 **代码**: https://research.nvidia.com/labs/sil/projects/tttla/ (有)  

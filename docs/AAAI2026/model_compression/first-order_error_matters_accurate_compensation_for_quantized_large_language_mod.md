@@ -13,8 +13,12 @@ tags:
   - "权重量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # First-Order Error Matters: Accurate Compensation for Quantized Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/](https://papernotes.org/AAAI2026/model_compression/first-order_error_matters_accurate_compensation_for_quantized_large_language_mod/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.11017](https://arxiv.org/abs/2507.11017)  
 **代码**: [https://github.com/Xingyu-Zheng/FOEM](https://github.com/Xingyu-Zheng/FOEM)  

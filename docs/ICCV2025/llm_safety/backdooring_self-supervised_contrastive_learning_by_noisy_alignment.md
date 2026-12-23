@@ -13,8 +13,12 @@ tags:
   - "噪声对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Backdooring Self-Supervised Contrastive Learning by Noisy Alignment
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/](https://papernotes.org/ICCV2025/llm_safety/backdooring_self-supervised_contrastive_learning_by_noisy_alignment/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.14015](https://arxiv.org/abs/2508.14015)  
 **代码**: [https://github.com/jsrdcht/Noisy-Alignment](https://github.com/jsrdcht/Noisy-Alignment)  

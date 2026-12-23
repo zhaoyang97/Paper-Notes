@@ -13,8 +13,12 @@ tags:
   - "语义不变水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualGuard: Dual-stream Large Language Model Watermarking Defense against Paraphrase and Spoofing Attack
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/](https://papernotes.org/ACL2026/llm_safety/dualguard_dual-stream_large_language_model_watermarking_defense_against_paraphra/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.16182](https://arxiv.org/abs/2512.16182)  
 **代码**: https://github.com/hlee-top/DualGuard  

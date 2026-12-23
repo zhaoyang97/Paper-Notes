@@ -13,8 +13,12 @@ tags:
   - "线性极小化预言机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Muon Dynamics as a Spectral Wasserstein Flow
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/](https://papernotes.org/NeurIPS2026/optimization/muon_dynamics_as_a_spectral_wasserstein_flow/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.04891](https://arxiv.org/abs/2604.04891)  
 **OpenReview**: [https://openreview.net/forum?id=sqPfZgXVES](https://openreview.net/forum?id=sqPfZgXVES)  

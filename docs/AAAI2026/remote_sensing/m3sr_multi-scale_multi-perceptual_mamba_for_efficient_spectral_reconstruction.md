@@ -13,8 +13,12 @@ tags:
   - "Hyperspectral Imaging"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3SR: Multi-Scale Multi-Perceptual Mamba for Efficient Spectral Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/](https://papernotes.org/AAAI2026/remote_sensing/m3sr_multi-scale_multi-perceptual_mamba_for_efficient_spectral_reconstruction/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08293](https://arxiv.org/abs/2601.08293)  
 **代码**: [https://github.com/zhangyuzecn/M3SR](https://github.com/zhangyuzecn/M3SR)  

@@ -13,8 +13,12 @@ tags:
   - "占据预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Multi-View Indoor 3D Object Detection via Adaptive 3D Volume Construction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/](https://papernotes.org/ICCV2025/3d_understanding/boosting_multiview_indoor_3d_object_detection_via_adaptive_3/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18331](https://arxiv.org/abs/2507.18331)  
 **代码**: [https://github.com/RM-Zhang/SGCDet](https://github.com/RM-Zhang/SGCDet)  

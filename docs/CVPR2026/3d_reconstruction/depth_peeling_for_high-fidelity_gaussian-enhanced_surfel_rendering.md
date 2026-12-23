@@ -13,8 +13,12 @@ tags:
   - "免排序渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth Peeling for High-Fidelity Gaussian-Enhanced Surfel Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/](https://papernotes.org/CVPR2026/3d_reconstruction/depth_peeling_for_high-fidelity_gaussian-enhanced_surfel_rendering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Depth_Peeling_for_High-Fidelity_Gaussian-Enhanced_Surfel_Rendering_CVPR_2026_paper.html)  
 **代码**: 未公开  

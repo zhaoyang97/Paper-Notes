@@ -13,8 +13,12 @@ tags:
   - "幻觉抑制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMAP: Semantic Route Planning with Map-Grounded Multimodal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/smap_semantic_route_planning_with_map-grounded_multimodal_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SMAP_Semantic_Route_Planning_with_Map-Grounded_Multimodal_Alignment_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://amap-mobility-intelligence.github.io/SMAP/）  

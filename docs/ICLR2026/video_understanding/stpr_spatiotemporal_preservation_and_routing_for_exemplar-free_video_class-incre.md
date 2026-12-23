@@ -13,8 +13,12 @@ tags:
   - "混合专家"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StPR：面向无样本回放视频类增量学习的时空保持与路由
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/](https://papernotes.org/ICLR2026/video_understanding/stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VAn2YVMuZC](https://openreview.net/forum?id=VAn2YVMuZC)  
 **代码**: 无  

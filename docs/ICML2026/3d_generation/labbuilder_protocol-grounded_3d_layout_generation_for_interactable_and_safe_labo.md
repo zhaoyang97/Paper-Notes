@@ -13,8 +13,12 @@ tags:
   - "层级布局"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory
 
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/](https://papernotes.org/ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02288](https://arxiv.org/abs/2605.02288)  
 **代码**: 无  

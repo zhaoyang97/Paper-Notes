@@ -13,8 +13,12 @@ tags:
   - "协同解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/aigi-holmes_towards_explainable_and_generalizable_ai-generated_image_detection_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIGI-Holmes: Towards Explainable and Generalizable AI-Generated Image Detection via Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/aigi-holmes_towards_explainable_and_generalizable_ai-generated_image_detection_v/](https://papernotes.org/ICCV2025/multimodal_vlm/aigi-holmes_towards_explainable_and_generalizable_ai-generated_image_detection_v/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/wyczzy/AIGI-Holmes](https://github.com/wyczzy/AIGI-Holmes)  
 **领域**: 多模态VLM  

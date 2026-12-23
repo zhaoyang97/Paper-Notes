@@ -13,8 +13,12 @@ tags:
   - "反应-描述转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChemActor: Enhancing Automated Extraction of Chemical Synthesis Actions with LLM-Generated Data
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/](https://papernotes.org/ACL2025/aigc_detection/chemactor_enhancing_automated_extraction_of_chemical_synthesis_actions_with_llm-/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.23520](https://arxiv.org/abs/2506.23520)  
 **代码**: [https://github.com/Zhanghahah/ChemActor](https://github.com/Zhanghahah/ChemActor)  

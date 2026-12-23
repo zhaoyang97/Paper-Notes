@@ -13,8 +13,12 @@ tags:
   - "子空间正交"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shift-Dependent Asymmetry: Orthogonal Inverse Low-Rank Adaptation for Federated Medical Segmentation
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/](https://papernotes.org/ICML2026/medical_imaging/shift-dependent_asymmetry_orthogonal_inverse_low-rank_adaptation_for_federated_m/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08687](https://arxiv.org/abs/2606.08687)  
 **代码**: 待确认  

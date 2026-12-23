@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stabilizing Streaming Video Geometry via Dynamic Feature Normalization
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/](https://papernotes.org/CVPR2026/depth_stereo/stabilizing_streaming_video_geometry_via_dynamic_feature_normalization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Stabilizing_Streaming_Video_Geometry_via_Dynamic_Feature_Normalization_CVPR_2026_paper.html)  
 **代码**: https://shawlyu.github.io/DyFN (项目页)  

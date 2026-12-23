@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Recon: Harnessing Image-Based Rendering for General-Purpose Neural Radiance Fields
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11131](https://arxiv.org/abs/2403.11131)  
 **代码**: [有](https://github.com/GATECH-EIC/Omni-Recon)  

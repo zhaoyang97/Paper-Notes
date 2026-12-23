@@ -13,8 +13,12 @@ tags:
   - "边界框定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISA: Retrieval Augmented Generation with Visual Source Attribution
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/](https://papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.14457](https://arxiv.org/abs/2412.14457)  
 **代码**: 有（论文中提到将释出代码、数据和模型检查点）  

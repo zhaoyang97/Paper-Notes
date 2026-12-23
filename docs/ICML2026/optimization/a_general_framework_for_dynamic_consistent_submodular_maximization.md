@@ -13,8 +13,12 @@ tags:
   - "Matroid 约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Framework for Dynamic Consistent Submodular Maximization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/](https://papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/)  
 **会议**: ICML2026  
 **arXiv**: [2606.04946](https://arxiv.org/abs/2606.04946)  
 **代码**: 论文未提供代码  

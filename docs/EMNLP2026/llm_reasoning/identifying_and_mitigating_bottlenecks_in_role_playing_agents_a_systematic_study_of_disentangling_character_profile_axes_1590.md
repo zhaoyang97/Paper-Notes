@@ -14,8 +14,12 @@ tags:
   - "字段感知对比解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Identifying and Mitigating Bottlenecks in Role-Playing Agents: A Systematic Study of Disentangling Character Profile Axes
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/](https://papernotes.org/EMNLP2026/llm_reasoning/identifying_and_mitigating_bottlenecks_in_role_playing_agents_a_systematic_study_of_disentangling_character_profile_axes_1590/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1590/)  
 **代码**: [https://github.com/yonghyun010102/RPA_Bottleneck.git](https://github.com/yonghyun010102/RPA_Bottleneck.git)  

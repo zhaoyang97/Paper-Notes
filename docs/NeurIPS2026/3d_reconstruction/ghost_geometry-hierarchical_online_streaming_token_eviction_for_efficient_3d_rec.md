@@ -13,8 +13,12 @@ tags:
   - "显存预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GHOST: Geometry-Hierarchical Online Streaming Token Eviction for Efficient 3D Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/](https://papernotes.org/NeurIPS2026/3d_reconstruction/ghost_geometry-hierarchical_online_streaming_token_eviction_for_efficient_3d_rec/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15852](https://arxiv.org/abs/2605.15852)  
 **OpenReview**: [https://openreview.net/forum?id=qhHNkQs6l0](https://openreview.net/forum?id=qhHNkQs6l0)  

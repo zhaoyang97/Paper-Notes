@@ -13,8 +13,12 @@ tags:
   - "segment intrusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Documents to Segments: A Contextual Reformulation for Topic Assignment
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/](https://papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.17714](https://arxiv.org/abs/2605.17714)  
 **代码**: 数据集 https://huggingface.co/datasets/LG-AI-Research/SemEval-STM；代码仓库缓存未提供  

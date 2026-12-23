@@ -13,8 +13,12 @@ tags:
   - "ODE 采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Straight Flows: Variational Flow Matching for Efficient Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/](https://papernotes.org/CVPR2026/image_generation/learning_straight_flows_variational_flow_matching_for_efficient_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Learning_Straight_Flows_Variational_Flow_Matching_for_Efficient_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

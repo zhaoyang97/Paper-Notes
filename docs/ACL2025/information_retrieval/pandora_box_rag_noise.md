@@ -13,8 +13,12 @@ tags:
   - "beneficial noise"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pandora's Box or Aladdin's Lamp: A Comprehensive Analysis Revealing the Role of RAG Noise in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/](https://papernotes.org/ACL2025/information_retrieval/pandora_box_rag_noise/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.13533](https://arxiv.org/abs/2408.13533)  
 **代码**: [https://github.com/jinyangwu/NoiserBench](https://github.com/jinyangwu/NoiserBench)  

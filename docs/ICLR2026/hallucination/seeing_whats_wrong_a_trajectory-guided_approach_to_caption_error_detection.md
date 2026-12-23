@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What's Wrong: A Trajectory-Guided Approach to Caption Error Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/](https://papernotes.org/ICLR2026/hallucination/seeing_whats_wrong_a_trajectory-guided_approach_to_caption_error_detection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=73FGjnKu1P](https://openreview.net/forum?id=73FGjnKu1P)  
 **代码**: https://github.com/mazumder-lab/TRACED  

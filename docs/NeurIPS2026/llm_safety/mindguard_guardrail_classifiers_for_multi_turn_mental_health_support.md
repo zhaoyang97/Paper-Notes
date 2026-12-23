@@ -13,8 +13,12 @@ tags:
   - "自动化红队测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/](https://papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00950](https://arxiv.org/abs/2602.00950)  
 **代码**: [https://huggingface.co/collections/swordhealth](https://huggingface.co/collections/swordhealth)  

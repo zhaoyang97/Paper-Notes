@@ -13,8 +13,12 @@ tags:
   - "proxy mesh跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bringing Your Portrait to 3D Presence
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/](https://papernotes.org/CVPR2026/human_understanding/bringing_your_portrait_to_3d_presence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Bringing_Your_Portrait_to_3D_Presence_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "后训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Building a Precise Video Language with Human-AI Oversight
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/](https://papernotes.org/CVPR2026/video_understanding/building_a_precise_video_language_with_human-ai_oversight/)  
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2604.21718](https://arxiv.org/abs/2604.21718)  
 **代码**: https://linzhiqiu.github.io/papers/chai/ (项目页，含数据与模型)  

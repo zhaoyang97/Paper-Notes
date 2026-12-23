@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WavefrontDiffusion: Dynamic Decoding Schedule for Improved Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/wavefrontdiffusion_dynamic_decoding_schedule_for_improved_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4smJ6zY7vy](https://openreview.net/forum?id=4smJ6zY7vy)  
 **代码**: https://github.com/page link (论文中给出占位链接，待开源)  

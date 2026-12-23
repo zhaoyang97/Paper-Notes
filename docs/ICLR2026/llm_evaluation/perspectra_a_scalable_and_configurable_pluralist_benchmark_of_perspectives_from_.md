@@ -13,8 +13,12 @@ tags:
   - "Kialo+Reddit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PerSpectra: A Scalable and Configurable Pluralist Benchmark of Perspectives from Arguments
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/](https://papernotes.org/ICLR2026/llm_evaluation/perspectra_a_scalable_and_configurable_pluralist_benchmark_of_perspectives_from_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dyooGJcKJg](https://openreview.net/forum?id=dyooGJcKJg)  
 **代码**: https://github.com/caisa-lab/ICLR-2026-Pespectra  

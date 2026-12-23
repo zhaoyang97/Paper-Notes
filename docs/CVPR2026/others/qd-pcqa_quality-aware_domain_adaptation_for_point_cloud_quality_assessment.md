@@ -12,8 +12,12 @@ tags:
   - "跨域迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QD-PCQA: Quality-Aware Domain Adaptation for Point Cloud Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/](https://papernotes.org/CVPR2026/others/qd-pcqa_quality-aware_domain_adaptation_for_point_cloud_quality_assessment/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03726](https://arxiv.org/abs/2603.03726)  
 **作者**: Guohua Zhang, Jian Jin, Meiqin Liu, Chao Yao, Weisi Lin (北京交大, NTU, 北科大)  

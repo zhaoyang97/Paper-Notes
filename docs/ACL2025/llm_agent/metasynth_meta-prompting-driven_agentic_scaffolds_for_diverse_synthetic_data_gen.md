@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaSynth: Meta-Prompting-Driven Agentic Scaffolds for Diverse Synthetic Data Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/](https://papernotes.org/ACL2025/llm_agent/metasynth_meta-prompting-driven_agentic_scaffolds_for_diverse_synthetic_data_gen/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2504.12563](https://arxiv.org/abs/2504.12563)  
 **代码**: 无  

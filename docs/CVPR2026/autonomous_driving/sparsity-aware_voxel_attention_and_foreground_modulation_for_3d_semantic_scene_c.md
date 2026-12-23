@@ -13,8 +13,12 @@ tags:
   - "长尾分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity-Aware Voxel Attention and Foreground Modulation for 3D Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/](https://papernotes.org/CVPR2026/autonomous_driving/sparsity-aware_voxel_attention_and_foreground_modulation_for_3d_semantic_scene_c/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05780](https://arxiv.org/abs/2604.05780)  
 **代码**: [https://github.com/xyandtyh/VoxSAMNet](https://github.com/xyandtyh/VoxSAMNet)  

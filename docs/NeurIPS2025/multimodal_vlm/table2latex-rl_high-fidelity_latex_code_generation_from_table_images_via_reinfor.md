@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/table2latex-rl_high-fidelity_latex_code_generation_from_table_images_via_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Table2LaTeX-RL: High-Fidelity LaTeX Code Generation from Table Images via Reinforced Multimodal Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/table2latex-rl_high-fidelity_latex_code_generation_from_table_images_via_reinfor/](https://papernotes.org/NeurIPS2025/multimodal_vlm/table2latex-rl_high-fidelity_latex_code_generation_from_table_images_via_reinfor/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17589](https://arxiv.org/abs/2509.17589)  
 **代码**: [GitHub](https://github.com/newLLing/Table2LaTeX-RL)  

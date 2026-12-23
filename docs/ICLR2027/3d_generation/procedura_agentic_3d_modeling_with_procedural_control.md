@@ -13,8 +13,12 @@ tags:
   - "可编辑装配体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Procedura: Agentic 3D Modeling with Procedural Control
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/](https://papernotes.org/ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.26238](https://arxiv.org/abs/2608.26238)  
 **OpenReview**: [https://openreview.net/forum?id=vYtczQfbP9](https://openreview.net/forum?id=vYtczQfbP9)  

@@ -13,8 +13,12 @@ tags:
   - "混合几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Gramian Volumes for Multimodal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/hyperbolic_gramian_volumes_for_multimodal_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Na_Hyperbolic_Gramian_Volumes_for_Multimodal_Alignment_CVPR_2026_paper.html)  
 **代码**: 待确认  

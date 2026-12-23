@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Efficient Video Generation via Dynamic Token Carving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/](https://papernotes.org/NeurIPS2025/video_generation/training-free_efficient_video_generation_via_dynamic_token_carving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16864](https://arxiv.org/abs/2505.16864)  
 **代码**: [https://github.com/dvlab-research/Jenga](https://github.com/dvlab-research/Jenga)  

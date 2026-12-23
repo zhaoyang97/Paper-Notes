@@ -13,8 +13,12 @@ tags:
   - "无凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Follow-the-Perturbed-Leader for Decoupled Bandits: Best-of-Both-Worlds and Practicality
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/](https://papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.12152](https://arxiv.org/abs/2510.12152)  
 **代码**: 未公开  

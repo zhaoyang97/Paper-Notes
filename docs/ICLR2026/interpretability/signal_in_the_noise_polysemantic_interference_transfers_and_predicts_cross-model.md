@@ -13,8 +13,12 @@ tags:
   - "跨模型迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Signal in the Noise: Polysemantic Interference Transfers and Predicts Cross-Model Influence
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/](https://papernotes.org/ICLR2026/interpretability/signal_in_the_noise_polysemantic_interference_transfers_and_predicts_cross-model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tYeuz2LwVU](https://openreview.net/forum?id=tYeuz2LwVU)  
 **代码**: 作者称已公开代码与数据，仓库链接以论文页面为准  

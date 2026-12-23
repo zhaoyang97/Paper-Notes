@@ -13,8 +13,12 @@ tags:
   - "离线-在线混合 RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-HELIX: Boosting Multimodal Long-Chain Reflective Reasoning with Holistic Platform and Adaptive Hybrid Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/](https://papernotes.org/ICLR2026/vlm_reasoning/mm-helix_boosting_multimodal_long-chain_reflective_reasoning_with_holistic_platf/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ORCZ0wcPLm](https://openreview.net/forum?id=ORCZ0wcPLm)  
 **项目主页**: [https://mm-helix.github.io/](https://mm-helix.github.io/)  

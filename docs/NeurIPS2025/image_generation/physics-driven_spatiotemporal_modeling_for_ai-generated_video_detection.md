@@ -13,8 +13,12 @@ tags:
   - "MMD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Driven Spatiotemporal Modeling for AI-Generated Video Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/](https://papernotes.org/NeurIPS2025/image_generation/physics-driven_spatiotemporal_modeling_for_ai-generated_video_detection/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.08073](https://arxiv.org/abs/2510.08073)  
 **作者**: Shuhai Zhang, Zihao Lian, Jiahao Yang, Daiyuan Li (SCUT), Guoxuan Pang (USTC), Feng Liu (U Melbourne), Bo Han (HKBU), Shutao Li (HNU), Mingkui Tan (SCUT)  

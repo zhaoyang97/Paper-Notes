@@ -13,8 +13,12 @@ tags:
   - "长上下文RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARK: Answer-Centric Retriever Tuning via KG-augmented Curriculum Learning
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/](https://papernotes.org/ACL2026/graph_learning/ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.16326](https://arxiv.org/abs/2511.16326)  
 **代码**: [GitHub](https://github.com/valleysprings/ARK/)  

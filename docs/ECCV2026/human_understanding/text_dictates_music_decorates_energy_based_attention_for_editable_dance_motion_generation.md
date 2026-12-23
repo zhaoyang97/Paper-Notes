@@ -13,8 +13,12 @@ tags:
   - "文本可控编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text Dictates, Music Decorates: Energy-based Attention for Editable Dance Motion Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/](https://papernotes.org/ECCV2026/human_understanding/text_dictates_music_decorates_energy_based_attention_for_editable_dance_motion_generation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.22726](https://arxiv.org/abs/2606.22726)  
 **代码**: [https://github.com/SeongJong-Yoo/STREAM](https://github.com/SeongJong-Yoo/STREAM)  

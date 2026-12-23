@@ -13,8 +13,12 @@ tags:
   - "shifted interpolation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convergent Differential Privacy Analysis for General Federated Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/](https://papernotes.org/ICLR2026/llm_safety/convergent_differential_privacy_analysis_for_general_federated_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7Zbe5ad3eX](https://openreview.net/forum?id=7Zbe5ad3eX)  
 **代码**: 待确认  

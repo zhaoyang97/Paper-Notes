@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose-guided Enriched Feature Learning for Federated-by-camera Person Re-identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/](https://papernotes.org/CVPR2026/human_understanding/pose-guided_enriched_feature_learning_for_federated-by-camera_person_re-identifi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oh_Pose-guided_Enriched_Feature_Learning_for_Federated-by-camera_Person_Re-identification_CVPR_2026_paper.html)  
 **代码**: 待确认  

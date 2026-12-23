@@ -13,8 +13,12 @@ tags:
   - "数值幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/](https://papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2512.00305](https://arxiv.org/abs/2512.00305)  
 **代码**: 无  

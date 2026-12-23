@@ -12,8 +12,12 @@ tags:
   - "非对抗更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric Gradient Rectification for Safe Open-Set Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/](https://papernotes.org/ECCV2026/others/geometric_gradient_rectification_for_safe_open-set_semi-supervised_learning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26973](https://arxiv.org/abs/2606.26973)  
 **代码**: [https://github.com/JiaheChen2002/GGR](https://github.com/JiaheChen2002/GGR) (有)  

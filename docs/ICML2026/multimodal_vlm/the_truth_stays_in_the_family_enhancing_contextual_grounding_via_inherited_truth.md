@@ -13,8 +13,12 @@ tags:
   - "语境忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Truth Stays in the Family: Enhancing Contextual Truthfulness via Inherited Heads in Model Lineages
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/](https://papernotes.org/ICML2026/multimodal_vlm/the_truth_stays_in_the_family_enhancing_contextual_grounding_via_inherited_truth/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15821](https://arxiv.org/abs/2606.15821)  
 **代码**: https://github.com/miso-choi/TruthProbe  

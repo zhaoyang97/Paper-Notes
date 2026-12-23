@@ -13,8 +13,12 @@ tags:
   - "context-free grammar"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nerfify: A Multi-Agent Framework for Turning NeRF Papers into Code
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/](https://papernotes.org/CVPR2026/llm_agent/nerfify_multiagent_nerf_paper_to_code/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00805](https://arxiv.org/abs/2603.00805)  
 **代码**: 即将公开  

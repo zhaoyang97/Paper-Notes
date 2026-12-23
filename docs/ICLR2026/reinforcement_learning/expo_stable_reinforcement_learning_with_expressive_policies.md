@@ -14,8 +14,12 @@ tags:
   - "动作编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EXPO: Stable Reinforcement Learning with Expressive Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aFjSjkB6CV](https://openreview.net/forum?id=aFjSjkB6CV)  
 **代码**: [github.com/pd-perry/EXPO](https://github.com/pd-perry/EXPO)  

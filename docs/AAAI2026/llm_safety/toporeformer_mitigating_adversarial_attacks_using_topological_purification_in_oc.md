@@ -13,8 +13,12 @@ tags:
   - "流形纯化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TopoReformer: Mitigating Adversarial Attacks Using Topological Purification in OCR Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/](https://papernotes.org/AAAI2026/llm_safety/toporeformer_mitigating_adversarial_attacks_using_topological_purification_in_oc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15807](https://arxiv.org/abs/2511.15807)  
 **代码**: [github](https://github.com/invi-bhagyesh/TopoReformer)  

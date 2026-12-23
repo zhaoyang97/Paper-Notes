@@ -13,8 +13,12 @@ tags:
   - "因果效应估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Demystifying Spectral Feature Learning for Instrumental Variable Regression
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/](https://papernotes.org/NeurIPS2025/causal_inference/demystifying_spectral_feature_learning_for_instrumental_variable_regression/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10899](https://arxiv.org/abs/2506.10899)  
 **代码**: 无  

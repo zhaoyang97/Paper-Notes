@@ -13,8 +13,12 @@ tags:
   - "跨域控制器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamDance: Animating Human Images by Enriching 3D Geometry Cues from 2D Poses
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/](https://papernotes.org/ICCV2025/image_generation/dreamdance_animating_human_images_by_enriching_3d_geometry_cues_from_2d_poses/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.00397](https://arxiv.org/abs/2412.00397)  
 **代码**: [项目主页](https://pang-yatian.github.io/Dreamdance-webpage/)  

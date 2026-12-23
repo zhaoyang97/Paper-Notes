@@ -13,8 +13,12 @@ tags:
   - "区域提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded 3D-Aware Spatial Vision-Language Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/](https://papernotes.org/CVPR2026/multimodal_vlm/grounded_3d-aware_spatial_vision-language_modeling/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30307](https://arxiv.org/abs/2605.30307)  
 **代码**: https://www.anjiecheng.me/gr3d (项目页)  

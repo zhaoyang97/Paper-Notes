@@ -13,8 +13,12 @@ tags:
   - "风格一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating and Rewarding LALMs for Expressive Role-Play TTS via Mean Continuation Log-Probability
 
+**网页版**: [https://papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/](https://papernotes.org/ICML2026/audio_speech/evaluating_and_rewarding_lalms_for_expressive_role-play_tts_via_mean_continuatio/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22661](https://arxiv.org/abs/2601.22661)  
 **代码**: https://github.com/y-ren16/MCLP  

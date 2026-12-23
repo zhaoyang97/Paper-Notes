@@ -13,8 +13,12 @@ tags:
   - "KL 散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/](https://papernotes.org/ICLR2027/learning_theory/uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07655](https://arxiv.org/abs/2610.07655)  
 **OpenReview**: [https://openreview.net/forum?id=86fbF6dWZt](https://openreview.net/forum?id=86fbF6dWZt)  

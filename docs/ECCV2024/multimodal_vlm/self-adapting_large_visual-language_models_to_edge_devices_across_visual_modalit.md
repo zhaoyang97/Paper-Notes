@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Adapting Large Visual-Language Models to Edge Devices across Visual Modalities
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.04908](https://arxiv.org/abs/2403.04908)  
 **代码**: [GitHub](https://github.com/ramdrop/edgevl)  

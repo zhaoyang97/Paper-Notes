@@ -13,8 +13,12 @@ tags:
   - "免训练推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/kvsmooth_mitigating_hallucination_in_multi-modal_large_language_models_through_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVSmooth: Mitigating Hallucination in Multi-modal Large Language Models through Key-Value Smoothing
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/kvsmooth_mitigating_hallucination_in_multi-modal_large_language_models_through_k/](https://papernotes.org/CVPR2026/hallucination/kvsmooth_mitigating_hallucination_in_multi-modal_large_language_models_through_k/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.04268](https://arxiv.org/abs/2602.04268)  
 **代码**: 待确认  

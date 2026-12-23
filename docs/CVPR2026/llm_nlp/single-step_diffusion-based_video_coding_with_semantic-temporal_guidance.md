@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Single-step Diffusion-based Video Coding with Semantic-Temporal Guidance
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/](https://papernotes.org/CVPR2026/llm_nlp/single-step_diffusion-based_video_coding_with_semantic-temporal_guidance/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Single-step_Diffusion-based_Video_Coding_with_Semantic-Temporal_Guidance_CVPR_2026_paper.html)  
 **代码**: [项目页](https://onedc-codec.github.io/s2vc/)（代码暂未确认）  

@@ -7,8 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Common Assumptions about Arabic Dialects in NLP
 
+- **网页版**: [https://papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/](https://papernotes.org/ACL2025/llm_nlp/arabic_dialects_assumptions_revisited/)
 - **会议**: ACL 2025
 - **arXiv**: [2505.21816](https://arxiv.org/abs/2505.21816)
 - **代码**: [GitHub](https://github.com/AMR-KELEG/MLADI-assumptions-revisiting)

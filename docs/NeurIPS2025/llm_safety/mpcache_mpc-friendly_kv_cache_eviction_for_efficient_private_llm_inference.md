@@ -13,8 +13,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MPCache: MPC-Friendly KV Cache Eviction for Efficient Private LLM Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/](https://papernotes.org/NeurIPS2025/llm_safety/mpcache_mpc-friendly_kv_cache_eviction_for_efficient_private_llm_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.06807](https://arxiv.org/abs/2501.06807)  
 **代码**: [GitHub](https://github.com/zengwenxuan/MPCache)  

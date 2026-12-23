@@ -13,8 +13,12 @@ tags:
   - "Plan+ReAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolMATH: A Math Tool Benchmark for Realistic Long-Horizon Multi-Tool Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/toolmath_a_math_tool_benchmark_for_realistic_long-horizon_multi-tool_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.21265](https://arxiv.org/abs/2602.21265)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "归因方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/a_systematic_comparison_between_extractive_self-explanations_and_human_rationale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Systematic Comparison between Extractive Self-Explanations and Human Rationales in Text Classification
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/a_systematic_comparison_between_extractive_self-explanations_and_human_rationale/](https://papernotes.org/ACL2026/interpretability/a_systematic_comparison_between_extractive_self-explanations_and_human_rationale/)  
 **会议**: ACL2026  
 **arXiv**: [2410.03296](https://arxiv.org/abs/2410.03296)  
 **代码**: https://github.com/oeberle/self_explanations_human_rationales  

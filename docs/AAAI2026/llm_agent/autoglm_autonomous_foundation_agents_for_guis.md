@@ -13,8 +13,12 @@ tags:
   - "基础智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoGLM: Autonomous Foundation Agents for GUIs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/](https://papernotes.org/AAAI2026/llm_agent/autoglm_autonomous_foundation_agents_for_guis/)  
 **会议**: AAAI 2026  
 **arXiv**: [2411.00820](https://arxiv.org/abs/2411.00820)  
 **代码**: [https://github.com/THUDM/AutoGLM](https://github.com/THUDM/AutoGLM)  

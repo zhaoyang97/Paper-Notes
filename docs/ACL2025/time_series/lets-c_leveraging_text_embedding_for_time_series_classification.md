@@ -13,8 +13,12 @@ tags:
   - "CNN-MLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LETS-C: Leveraging Text Embedding for Time Series Classification
 
+**网页版**: [https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/](https://papernotes.org/ACL2025/time_series/lets-c_leveraging_text_embedding_for_time_series_classification/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.06533](https://arxiv.org/abs/2407.06533)  
 **代码**: 无（使用 OpenAI API）  

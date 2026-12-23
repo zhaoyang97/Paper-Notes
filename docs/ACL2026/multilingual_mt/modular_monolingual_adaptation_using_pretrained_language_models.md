@@ -13,8 +13,12 @@ tags:
   - "掩码语言建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modular Monolingual Adaptation using Pretrained Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/](https://papernotes.org/ACL2026/multilingual_mt/modular_monolingual_adaptation_using_pretrained_language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2606.06738](https://arxiv.org/abs/2606.06738)  
 **代码**: https://github.com/knalin55/MMA-PLM  

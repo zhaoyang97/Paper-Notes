@@ -13,8 +13,12 @@ tags:
   - "环境迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Representation Learning - An Invariant Risk Minimization Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/](https://papernotes.org/ICLR2026/self_supervised/unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MTWFfKw3sd](https://openreview.net/forum?id=MTWFfKw3sd)  
 **代码**: https://github.com/Yotamnor/UIRM  

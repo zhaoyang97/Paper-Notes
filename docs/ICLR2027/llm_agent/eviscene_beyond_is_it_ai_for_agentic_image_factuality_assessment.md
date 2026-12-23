@@ -13,8 +13,12 @@ tags:
   - "事实核查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/](https://papernotes.org/ICLR2027/llm_agent/eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.14609](https://arxiv.org/abs/2610.14609)  
 **OpenReview**: [https://openreview.net/forum?id=nJsLCIVXUQ](https://openreview.net/forum?id=nJsLCIVXUQ)  

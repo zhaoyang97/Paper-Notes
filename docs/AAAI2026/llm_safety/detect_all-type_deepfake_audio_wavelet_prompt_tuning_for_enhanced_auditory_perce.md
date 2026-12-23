@@ -13,8 +13,12 @@ tags:
   - "频域分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect All-Type Deepfake Audio: Wavelet Prompt Tuning for Enhanced Auditory Perception
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/](https://papernotes.org/AAAI2026/llm_safety/detect_all-type_deepfake_audio_wavelet_prompt_tuning_for_enhanced_auditory_perce/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.06753](https://arxiv.org/abs/2504.06753)  
 **代码**: 无  

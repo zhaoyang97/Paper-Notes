@@ -12,8 +12,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Models as Group Actions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/](https://papernotes.org/NeurIPS2026/robotics/world_models_as_group_actions/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.24578](https://arxiv.org/abs/2605.24578)  
 **OpenReview**: [https://openreview.net/forum?id=gHkKqoDxZm](https://openreview.net/forum?id=gHkKqoDxZm)  

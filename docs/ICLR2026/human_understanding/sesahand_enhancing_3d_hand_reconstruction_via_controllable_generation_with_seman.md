@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SesaHand: Enhancing 3D Hand Reconstruction via Controllable Generation with Semantic and Structural Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/](https://papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sKMgGQQy7g](https://openreview.net/forum?id=sKMgGQQy7g)  
 **领域**: 人体理解 / 3D手部重建 / 可控生成  

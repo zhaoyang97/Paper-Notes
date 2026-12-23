@@ -13,8 +13,12 @@ tags:
   - "fine-grained concepts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bongard-RWR+: Real-World Representations of Fine-Grained Concepts in Bongard Problems
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/](https://papernotes.org/ICLR2026/multimodal_vlm/bongard-rwr_real-world_representations_of_fine-grained_concepts_in_bongard_probl/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.12026](https://arxiv.org/abs/2508.12026)  
 **代码**: 有  

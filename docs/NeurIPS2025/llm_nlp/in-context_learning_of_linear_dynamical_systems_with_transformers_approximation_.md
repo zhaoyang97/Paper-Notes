@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Learning of Linear Dynamical Systems with Transformers: Approximation Bounds and Depth-Separation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/](https://papernotes.org/NeurIPS2025/llm_nlp/in-context_learning_of_linear_dynamical_systems_with_transformers_approximation_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.08136](https://arxiv.org/abs/2502.08136)  
 **代码**: 无  

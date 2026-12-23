@@ -13,8 +13,12 @@ tags:
   - "检索式推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Token-Efficient Item Representation via Images for LLM Recommender Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/](https://papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.06238](https://arxiv.org/abs/2503.06238)  
 **代码**: [https://github.com/rlqja1107/torch-I-LLMRec](https://github.com/rlqja1107/torch-I-LLMRec)  

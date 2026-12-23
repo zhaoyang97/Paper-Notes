@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Speak, When to Abstain: Contrastive Decoding with Abstention
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/](https://papernotes.org/ACL2025/llm_nlp/when_to_speak_when_to_abstain/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12527](https://arxiv.org/abs/2412.12527)  
 **代码**: 无  

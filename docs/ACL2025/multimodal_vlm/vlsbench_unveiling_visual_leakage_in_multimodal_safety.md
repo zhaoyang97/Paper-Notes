@@ -13,8 +13,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLSBench: Unveiling Visual Leakage in Multimodal Safety
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/](https://papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.19939](https://arxiv.org/abs/2411.19939)  
 **代码**: [github](https://github.com/AI45Lab/VLSBench)  

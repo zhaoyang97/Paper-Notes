@@ -13,8 +13,12 @@ tags:
   - "流体物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SmokeSVD: Smoke Reconstruction from A Single View via Progressive Novel View Synthesis and Refinement with Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/](https://papernotes.org/CVPR2026/3d_reconstruction/smokesvd_smoke_reconstruction_from_a_single_view_via_progressive_novel_view_synt/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SmokeSVD_Smoke_Reconstruction_from_A_Single_View_via_Progressive_Novel_CVPR_2026_paper.html)  
 **代码**: 待确认  

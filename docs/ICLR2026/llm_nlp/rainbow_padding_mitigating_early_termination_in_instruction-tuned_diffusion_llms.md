@@ -13,8 +13,12 @@ tags:
   - "instruction-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rainbow Padding: Mitigating Early Termination in Instruction-Tuned Diffusion LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/](https://papernotes.org/ICLR2026/llm_nlp/rainbow_padding_mitigating_early_termination_in_instruction-tuned_diffusion_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cznTlh7Msz](https://openreview.net/forum?id=cznTlh7Msz)  
 **代码**: https://ai-isl.github.io/rainbow-padding  

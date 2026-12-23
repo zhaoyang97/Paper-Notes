@@ -13,8 +13,12 @@ tags:
   - "代理任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Supplement Generation Training for Enhancing Agentic Task Performance
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/](https://papernotes.org/ACL2026/llm_agent/supplement_generation_training_for_enhancing_agentic_task_performance/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.20727](https://arxiv.org/abs/2604.20727)  
 **代码**: 无  

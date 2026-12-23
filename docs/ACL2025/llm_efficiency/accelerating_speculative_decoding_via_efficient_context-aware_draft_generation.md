@@ -13,8 +13,12 @@ tags:
   - "自回归解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Speculative Decoding via Efficient Context-Aware Draft Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/](https://papernotes.org/ACL2025/llm_efficiency/accelerating_speculative_decoding_via_efficient_context-aware_draft_generation/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM效率  

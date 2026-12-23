@@ -13,8 +13,12 @@ tags:
   - "物体移除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MALD-NeRF: Taming Latent Diffusion Model for Neural Radiance Field Inpainting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/](https://papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.09995](https://arxiv.org/abs/2404.09995)  
 **代码**: [项目页面](https://hubert0527.github.io/MALD-NeRF)  

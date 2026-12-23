@@ -13,8 +13,12 @@ tags:
   - "违禁品检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can a Second-View Image Be a Language? Geometric and Semantic Cross-Modal Reasoning for X-ray Prohibited Item Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/](https://papernotes.org/CVPR2026/vlm_reasoning/can_a_second-view_image_be_a_language_geometric_and_semantic_cross-modal_reasoni/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_Can_a_Second-View_Image_Be_a_Language_Geometric_and_Semantic_CVPR_2026_paper.html)  
 **代码**: https://github.com/pengc-bjtu/GSR  

@@ -13,8 +13,12 @@ tags:
   - "三次正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How to Cure Newton for Unlearning Neural Networks? An Empirical Study from the Hessian Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/](https://papernotes.org/ICLR2026/llm_safety/how_to_cure_newton_for_unlearning_neural_networks_an_empirical_study_from_the_he/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHz2LBCyTh](https://openreview.net/forum?id=dHz2LBCyTh)  
 **领域**: 安全  

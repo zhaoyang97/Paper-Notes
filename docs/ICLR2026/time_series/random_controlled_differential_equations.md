@@ -13,8 +13,12 @@ tags:
   - "随机特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Controlled Differential Equations
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/](https://papernotes.org/ICLR2026/time_series/random_controlled_differential_equations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kHqt0ZSbKT](https://openreview.net/forum?id=kHqt0ZSbKT)  
 **代码**: https://github.com/FrancescoPiatti/RandomSigJax  

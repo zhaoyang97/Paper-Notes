@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/](https://papernotes.org/ICML2026/image_restoration/measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.04791](https://arxiv.org/abs/2601.04791)  
 **代码**: 待确认  

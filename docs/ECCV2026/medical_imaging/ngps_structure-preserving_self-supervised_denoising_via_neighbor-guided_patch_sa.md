@@ -13,8 +13,12 @@ tags:
   - "patch匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NGPS: Structure-Preserving Self-Supervised Denoising via Neighbor-Guided Patch Sampling
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/](https://papernotes.org/ECCV2026/medical_imaging/ngps_structure-preserving_self-supervised_denoising_via_neighbor-guided_patch_sa/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23200](https://arxiv.org/abs/2606.23200)  
 **代码**: [https://github.com/cv-cho/NGPS](https://github.com/cv-cho/NGPS) (有)  

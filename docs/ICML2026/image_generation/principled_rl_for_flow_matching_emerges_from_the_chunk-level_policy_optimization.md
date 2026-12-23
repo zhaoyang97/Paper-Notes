@@ -13,8 +13,12 @@ tags:
   - "preference alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled RL for Flow Matching Emerges from the Chunk-level Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/](https://papernotes.org/ICML2026/image_generation/principled_rl_for_flow_matching_emerges_from_the_chunk-level_policy_optimization/)  
 **会议**: ICML2026  
 **arXiv**: [2510.21583](https://arxiv.org/abs/2510.21583)  
 **代码**: https://github.com/xingzhejun/GCPO  

@@ -14,8 +14,12 @@ tags:
   - "WMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation Robustifies Unlearning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/](https://papernotes.org/NeurIPS2025/llm_safety/distillation_robustifies_unlearning/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.06278](https://arxiv.org/abs/2506.06278)  
 **代码**: 公开（GitHub）  

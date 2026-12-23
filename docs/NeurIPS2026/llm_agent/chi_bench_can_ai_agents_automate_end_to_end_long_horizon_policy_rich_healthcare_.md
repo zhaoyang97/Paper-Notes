@@ -13,8 +13,12 @@ tags:
   - "事前授权与利用度管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/](https://papernotes.org/NeurIPS2026/llm_agent/chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.16679](https://arxiv.org/abs/2605.16679)  
 **OpenReview**: [https://openreview.net/forum?id=UgC5P05iuV](https://openreview.net/forum?id=UgC5P05iuV)  

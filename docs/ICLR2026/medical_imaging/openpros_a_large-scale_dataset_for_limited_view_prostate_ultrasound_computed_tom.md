@@ -13,8 +13,12 @@ tags:
   - "逆问题基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenPros: A Large-Scale Dataset for Limited View Prostate Ultrasound Computed Tomography
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/](https://papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kcFEpBagea](https://openreview.net/forum?id=kcFEpBagea)  
 **代码**: https://open-pros.github.io/ （数据集与求解器开源）  

@@ -12,8 +12,12 @@ tags:
   - "隐藏维度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Wide and How Deep? Mitigating Over-Squashing of GNNs via Channel Capacity Constrained Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/](https://papernotes.org/AAAI2026/others/how_wide_and_how_deep_mitigating_over-squashing_of_gnns_via_channel_capacity_con/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06443](https://arxiv.org/abs/2511.06443)  
 **代码**: [GitHub](https://github.com/pixelhero98/C3E)  

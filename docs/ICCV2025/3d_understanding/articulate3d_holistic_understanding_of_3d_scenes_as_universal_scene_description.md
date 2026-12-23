@@ -13,8 +13,12 @@ tags:
   - "USD格式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articulate3D: Holistic Understanding of 3D Scenes as Universal Scene Description
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/](https://papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.01398](https://arxiv.org/abs/2412.01398)  
 **代码**: 无  

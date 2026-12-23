@@ -14,8 +14,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast-WAM: Do World Action Models Need Test-Time Future Imagination?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/](https://papernotes.org/NeurIPS2026/robotics/fast_wam_do_world_action_models_need_test_time_future_imagination/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.16666](https://arxiv.org/abs/2603.16666)  
 **代码**: [https://yuantianyuan01.github.io/FastWAM/](https://yuantianyuan01.github.io/FastWAM/)  

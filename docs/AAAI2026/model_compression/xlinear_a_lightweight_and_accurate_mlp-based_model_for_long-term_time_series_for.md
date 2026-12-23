@@ -13,8 +13,12 @@ tags:
   - "lightweight model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/](https://papernotes.org/AAAI2026/model_compression/xlinear_a_lightweight_and_accurate_mlp-based_model_for_long-term_time_series_for/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.09237](https://arxiv.org/abs/2601.09237)  
 **代码**: [Zaiwen/XLinear](https://github.com/Zaiwen/XLinear)  

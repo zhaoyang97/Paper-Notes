@@ -13,8 +13,12 @@ tags:
   - "文本检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation of LLM Vulnerabilities to Being Misused for Personalized Disinformation Generation
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/](https://papernotes.org/ACL2025/social_computing/llm_personalized_disinformation/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13666](https://arxiv.org/abs/2412.13666)  
 **代码**: [GitHub](https://github.com/kinit-sk/personalized-disinfo)（数据集，需申请）  

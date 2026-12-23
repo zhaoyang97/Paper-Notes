@@ -9,8 +9,12 @@ tags:
   - "强化学习 / RLVR / 基线估计 / 内部状态探针 / 策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/](https://papernotes.org/NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07579](https://arxiv.org/abs/2605.07579)  
 **论文**: [https://arxiv.org/abs/2605.07579](https://arxiv.org/abs/2605.07579)  

@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVolSplat: Efficient Volume-based Gaussian Splatting for Urban View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/](https://papernotes.org/CVPR2025/autonomous_driving/evolsplat_efficient_volume-based_gaussian_splatting_for_urban_view_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20168](https://arxiv.org/abs/2503.20168)  
 **代码**: [https://xdimlab.github.io/EVolSplat/](https://xdimlab.github.io/EVolSplat/)  

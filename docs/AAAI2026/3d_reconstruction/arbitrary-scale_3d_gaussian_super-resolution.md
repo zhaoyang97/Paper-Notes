@@ -13,8 +13,12 @@ tags:
   - "progressive training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Scale 3D Gaussian Super-Resolution
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/](https://papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.16467](https://arxiv.org/abs/2508.16467)  
 **代码**: [https://github.com/huimin-zeng/Arbi-3DGSR](https://github.com/huimin-zeng/Arbi-3DGSR)  

@@ -12,8 +12,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Lipschitz Continuity of Set Aggregation Functions and Neural Networks for Sets
 
+**网页版**: [https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/](https://papernotes.org/ICLR2026/others/on_the_lipschitz_continuity_of_set_aggregation_functions_and_neural_networks_for/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.24403](https://arxiv.org/abs/2505.24403)  
 **代码**: 无  

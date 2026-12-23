@@ -13,8 +13,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/](https://papernotes.org/CVPR2026/llm_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_What_Your_Features_Reveal_Data-Efficient_Black-Box_Feature_Inversion_Attack_for_CVPR_2026_paper.html)  
 **代码**: 待确认  

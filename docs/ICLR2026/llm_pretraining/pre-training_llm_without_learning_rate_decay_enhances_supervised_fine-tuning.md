@@ -12,8 +12,12 @@ tags:
   - "Warmup-Stable-Only"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/](https://papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.16127](https://arxiv.org/abs/2603.16127)  
 **代码**: 未开源  

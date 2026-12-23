@@ -13,8 +13,12 @@ tags:
   - "泛化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Adversarial Data Using Perturbation Forgery
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/](https://papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.16226](https://arxiv.org/abs/2405.16226)  
 **代码**: [https://github.com/cc13qq/PFD](https://github.com/cc13qq/PFD)  

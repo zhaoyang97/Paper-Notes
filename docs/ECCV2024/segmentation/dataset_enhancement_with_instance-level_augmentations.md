@@ -13,8 +13,12 @@ tags:
   - "数据隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Enhancement with Instance-Level Augmentations
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.08249](https://arxiv.org/abs/2406.08249)  
 **代码**: [https://github.com/kupynorest/instance-augmentation](https://github.com/kupynorest/instance-augmentation)  

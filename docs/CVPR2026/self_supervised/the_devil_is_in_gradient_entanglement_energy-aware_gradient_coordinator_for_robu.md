@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/](https://papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_The_Devil_Is_in_Gradient_Entanglement_Energy-Aware_Gradient_Coordinator_for_CVPR_2026_paper.html)  
 **代码**: https://haiyangzheng.github.io/EAGC  

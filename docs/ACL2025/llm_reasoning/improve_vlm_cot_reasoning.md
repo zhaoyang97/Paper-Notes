@@ -14,8 +14,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improve Vision Language Model Chain-of-thought Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/](https://papernotes.org/ACL2025/llm_reasoning/improve_vlm_cot_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16198](https://arxiv.org/abs/2410.16198)  
 **代码**: [https://github.com/RifleZhang/LLaVA-Reasoner-DPO](https://github.com/RifleZhang/LLaVA-Reasoner-DPO)  

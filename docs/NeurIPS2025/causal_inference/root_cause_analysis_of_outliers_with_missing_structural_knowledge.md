@@ -13,8 +13,12 @@ tags:
   - "Polytree"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Root Cause Analysis of Outliers with Missing Structural Knowledge
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/](https://papernotes.org/NeurIPS2025/causal_inference/root_cause_analysis_of_outliers_with_missing_structural_knowledge/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.05014](https://arxiv.org/abs/2406.05014)  
 **代码**: [amazon-science/RCAWithMissingStructuralKnowledgeCode](https://github.com/amazon-science/RCAWithMissingStructuralKnowledgeCode)  

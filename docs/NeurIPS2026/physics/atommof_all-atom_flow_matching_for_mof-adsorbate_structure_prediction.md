@@ -13,8 +13,12 @@ tags:
   - "Feynman-Kac 引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtomMOF: All-Atom Flow Matching for MOF-Adsorbate Structure Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/](https://papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.07351](https://arxiv.org/abs/2602.07351)  
 **代码**: [https://github.com/nayoung10/AtomMOF](https://github.com/nayoung10/AtomMOF)  

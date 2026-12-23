@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Resolution Editing is All You Need for High-Resolution Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/](https://papernotes.org/CVPR2026/image_generation/low-resolution_editing_is_all_you_need_for_high-resolution_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.19945](https://arxiv.org/abs/2511.19945)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "GRPO课程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDR-VLM: HDR-Domain Adaptation of VLMs and Preference-Aligned Quality Assessment for HDR Video Color Grading
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/](https://papernotes.org/CVPR2026/multimodal_vlm/hdr-vlm_hdr-domain_adaptation_of_vlms_and_preference-aligned_quality_assessment_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_HDR-VLM_HDR-Domain_Adaptation_of_VLMs_and_Preference-Aligned_Quality_Assessment_for_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称录用后随数据集/脚本一并开源）  

@@ -13,8 +13,12 @@ tags:
   - "单视图可回答性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoSR: Open-Vocabulary Spatial Reasoning on Monocular Images
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/](https://papernotes.org/ECCV2026/vlm_reasoning/monosr_open-vocabulary_spatial_reasoning_from_monocular_images/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.19119](https://arxiv.org/abs/2511.19119)  
 **代码**: 无  

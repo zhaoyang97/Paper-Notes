@@ -13,8 +13,12 @@ tags:
   - "拓扑结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiTeK: A Dataset for Large Language Models Complex Reasoning over Textual Knowledge Graphs in Medicine
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/](https://papernotes.org/ACL2026/information_retrieval/ritek_a_dataset_for_large_language_models_complex_reasoning_over_textual_knowled/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2410.13987](https://arxiv.org/abs/2410.13987)  
 **代码**: [https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark](https://github.com/ToneLi/Medical-Textual-KG-Reasoning-Benchmark)  

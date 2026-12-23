@@ -13,8 +13,12 @@ tags:
   - "策略改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegAgent: Exploring Pixel Understanding Capabilities in MLLMs by Imitating Human Annotator Trajectories
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/](https://papernotes.org/CVPR2025/multimodal_vlm/segagent_exploring_pixel_understanding_capabilities_in_mllms_by_imitating_human_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08625](https://arxiv.org/abs/2503.08625)  
 **代码**: 待确认  

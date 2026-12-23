@@ -14,8 +14,12 @@ tags:
   - "faithfulness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hessian-Enhanced Token Attribution (HETA): Interpreting Autoregressive LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/](https://papernotes.org/ICLR2026/interpretability/hessian-enhanced_token_attribution_heta_interpreting_autoregressive_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XsEZcigEjq](https://openreview.net/forum?id=XsEZcigEjq)  
 **代码**: [https://github.com/VishalPramanik/HETA](https://github.com/VishalPramanik/HETA)  

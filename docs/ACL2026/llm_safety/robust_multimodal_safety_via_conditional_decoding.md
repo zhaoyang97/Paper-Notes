@@ -13,8 +13,12 @@ tags:
   - "CASA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multimodal Safety via Conditional Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/](https://papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/)  
 **会议**: ACL2026  
 **arXiv**: [2604.00310](https://arxiv.org/abs/2604.00310)  
 **代码**: 未在论文中提供公开代码  

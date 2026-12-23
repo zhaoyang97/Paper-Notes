@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Role of Feedback Alignment in Self-Distillation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/](https://papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/)  
 **会议**: ICML2026  
 **arXiv**: [2606.11173](https://arxiv.org/abs/2606.11173)  
 **代码**: 待确认  

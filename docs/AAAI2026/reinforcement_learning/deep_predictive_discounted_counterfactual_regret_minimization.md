@@ -13,8 +13,12 @@ tags:
   - "方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep (Predictive) Discounted Counterfactual Regret Minimization
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/](https://papernotes.org/AAAI2026/reinforcement_learning/deep_predictive_discounted_counterfactual_regret_minimization/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08174](https://arxiv.org/abs/2511.08174)  
 **代码**: [rpSebastian/DeepPDCFR](https://github.com/rpSebastian/DeepPDCFR)  

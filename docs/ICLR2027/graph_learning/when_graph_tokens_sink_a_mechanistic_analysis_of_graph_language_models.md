@@ -13,8 +13,12 @@ tags:
   - "Logit Lens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/](https://papernotes.org/ICLR2027/graph_learning/when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.03712](https://arxiv.org/abs/2606.03712)  
 **OpenReview**: [https://openreview.net/forum?id=iT6uf1KolE](https://openreview.net/forum?id=iT6uf1KolE)  

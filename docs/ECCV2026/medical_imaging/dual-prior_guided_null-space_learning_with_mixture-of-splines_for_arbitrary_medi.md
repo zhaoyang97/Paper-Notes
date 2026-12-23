@@ -13,8 +13,12 @@ tags:
   - "逆问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Prior Guided Null-Space Learning with Mixture-of-Splines for Arbitrary Medical Slice Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/](https://papernotes.org/ECCV2026/medical_imaging/dual-prior_guided_null-space_learning_with_mixture-of-splines_for_arbitrary_medi/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.26716](https://arxiv.org/abs/2606.26716)  
 **代码**: [https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction](https://github.com/DeepMed-Lab-ECNU/Medical-Image-Reconstruction)  

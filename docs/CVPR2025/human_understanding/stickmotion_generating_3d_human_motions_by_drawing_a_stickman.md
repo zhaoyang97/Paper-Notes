@@ -13,8 +13,12 @@ tags:
   - "文本到动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StickMotion: Generating 3D Human Motions by Drawing a Stickman
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/](https://papernotes.org/CVPR2025/human_understanding/stickmotion_generating_3d_human_motions_by_drawing_a_stickman/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04829](https://arxiv.org/abs/2503.04829)  
 **代码**: 即将发布  

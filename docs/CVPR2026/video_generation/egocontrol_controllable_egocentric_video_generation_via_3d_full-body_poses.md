@@ -13,8 +13,12 @@ tags:
   - "AdaLN调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoControl: Controllable Egocentric Video Generation via 3D Full-Body Poses
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/](https://papernotes.org/CVPR2026/video_generation/egocontrol_controllable_egocentric_video_generation_via_3d_full-body_poses/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pallotta_EgoControl_Controllable_Egocentric_Video_Generation_via_3D_Full-Body_Poses_CVPR_2026_paper.html)  
 **代码**: https://cvg-bonn.github.io/EgoControl (项目页)  

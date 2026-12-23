@@ -13,8 +13,12 @@ tags:
   - "偏好操控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Reward Model via Sparse Autoencoder
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/](https://papernotes.org/AAAI2026/recommender/interpretable_reward_model_via_sparse_autoencoder/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.08746](https://arxiv.org/abs/2508.08746)  
 **代码**: [https://github.com/schrieffer-z/sarm](https://github.com/schrieffer-z/sarm)  

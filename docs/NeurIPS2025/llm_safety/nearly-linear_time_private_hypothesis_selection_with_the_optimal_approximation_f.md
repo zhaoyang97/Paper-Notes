@@ -13,8 +13,12 @@ tags:
   - "指数机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nearly-Linear Time Private Hypothesis Selection with the Optimal Approximation Factor
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/](https://papernotes.org/NeurIPS2025/llm_safety/nearly-linear_time_private_hypothesis_selection_with_the_optimal_approximation_f/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01162](https://arxiv.org/abs/2506.01162)  
 **代码**: 无  

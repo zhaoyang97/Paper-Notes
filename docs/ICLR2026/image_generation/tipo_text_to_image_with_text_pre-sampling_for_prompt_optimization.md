@@ -13,8 +13,12 @@ tags:
   - "多任务训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIPO: Text to Image with Text Pre-sampling for Prompt Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/](https://papernotes.org/ICLR2026/image_generation/tipo_text_to_image_with_text_pre-sampling_for_prompt_optimization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dDnw3Pp70x](https://openreview.net/forum?id=dDnw3Pp70x)  
 **代码**: https://github.com/KohakuBlueleaf/KGen  

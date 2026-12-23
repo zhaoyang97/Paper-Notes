@@ -12,8 +12,12 @@ tags:
   - "分辨率自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONIC: Spectral Oriented Neural Invariant Convolutions
 
+**网页版**: [https://papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/](https://papernotes.org/ICLR2026/others/sonic_spectral_oriented_neural_invariant_convolutions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19884](https://arxiv.org/abs/2601.19884)  
 **代码**: 无  

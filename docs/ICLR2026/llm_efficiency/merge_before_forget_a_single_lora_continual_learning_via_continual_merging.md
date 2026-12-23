@@ -14,8 +14,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Merge before Forget: A Single LoRA Continual Learning via Continual Merging
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/](https://papernotes.org/ICLR2026/llm_efficiency/merge_before_forget_a_single_lora_continual_learning_via_continual_merging/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i1Rj7yU6eF](https://openreview.net/forum?id=i1Rj7yU6eF)  
 **代码**: 待确认  

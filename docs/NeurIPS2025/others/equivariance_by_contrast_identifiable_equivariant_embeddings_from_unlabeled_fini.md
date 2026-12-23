@@ -12,8 +12,12 @@ tags:
   - "可辨识性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Equivariance by Contrast: Identifiable Equivariant Embeddings from Unlabeled Finite Group Actions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/](https://papernotes.org/NeurIPS2025/others/equivariance_by_contrast_identifiable_equivariant_embeddings_from_unlabeled_fini/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21706](https://arxiv.org/abs/2510.21706)  
 **代码**: 未提供  

@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GALAX: Graph-Augmented Language Model for Explainable Reinforcement-Guided Subgraph Reasoning in Precision Medicine
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/](https://papernotes.org/ICLR2026/medical_nlp/galax_graph-augmented_language_model_for_explainable_reinforcement-guided_subgra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ADFXCeYXvR](https://openreview.net/forum?id=ADFXCeYXvR)  
 **代码**: 待确认  

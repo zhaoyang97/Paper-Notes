@@ -12,8 +12,12 @@ tags:
   - "组合优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Theoretical and Empirical Analysis of Lehmer Codes to Search Permutation Spaces with Evolutionary Algorithms
 
+**网页版**: [https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/](https://papernotes.org/AAAI2026/others/theoretical_and_empirical_analysis_of_lehmer_codes_to_search_permutation_spaces_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19089](https://arxiv.org/abs/2511.19089)  
 **代码**: [https://github.com/TrendMYX/LehmerEA](https://github.com/TrendMYX/LehmerEA)  

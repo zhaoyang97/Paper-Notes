@@ -12,8 +12,12 @@ tags:
   - "几何精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pointer-CAD v2: Plan-Then-Construct CAD Generation with Dimension-Aware Parametric Precision
 
+**网页版**: [https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/](https://papernotes.org/ECCV2026/others/pointer-cad_v2_plan-then-construct_cad_generation_with_dimension-aware_parametri/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29301](https://arxiv.org/abs/2606.29301)  
 **代码**: [https://github.com/Snitro/Pointer-CAD-v2](https://github.com/Snitro/Pointer-CAD-v2) (有)  

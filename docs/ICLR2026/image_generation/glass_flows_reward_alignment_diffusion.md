@@ -15,8 +15,12 @@ tags:
   - "inference-time scaling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLASS Flows: Efficient Inference for Reward Alignment of Flow and Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/](https://papernotes.org/ICLR2026/image_generation/glass_flows_reward_alignment_diffusion/)  
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=vH7OAPZ2dR](https://openreview.net/forum?id=vH7OAPZ2dR)  
 **代码**: 有  

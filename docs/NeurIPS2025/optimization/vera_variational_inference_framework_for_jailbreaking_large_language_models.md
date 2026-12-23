@@ -13,8 +13,12 @@ tags:
   - "对抗提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VERA: Variational Inference Framework for Jailbreaking Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/vera_variational_inference_framework_for_jailbreaking_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.22666](https://arxiv.org/abs/2506.22666)  
 **代码**: 无  

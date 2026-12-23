@@ -14,8 +14,12 @@ tags:
   - "OSWorld"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GTA1: GUI Test-time Scaling Agent
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/](https://papernotes.org/ICLR2026/llm_agent/gta1_gui_test-time_scaling_agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3VIPmz7iAi](https://openreview.net/forum?id=3VIPmz7iAi)  
 **代码**: 待确认（Salesforce AI Research）  

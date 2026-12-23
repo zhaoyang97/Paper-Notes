@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manipulation as in Simulation: Enabling Accurate Geometry Perception in Robots
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/](https://papernotes.org/ICLR2026/robotics/manipulation_as_in_simulation_enabling_accurate_geometry_perception_in_robots/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sWyX1BpeN4](https://openreview.net/forum?id=sWyX1BpeN4)  
 **代码**: https://manipulation-as-in-simulation.github.io/  

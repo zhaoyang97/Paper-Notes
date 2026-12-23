@@ -13,8 +13,12 @@ tags:
   - "sim-to-real transfer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dexterous Manipulation Transfer via Progressive Kinematic-Dynamic Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/](https://papernotes.org/AAAI2026/robotics/dexterous_manipulation_transfer_via_progressive_kinematic-dynamic_alignment/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.10987](https://arxiv.org/abs/2511.10987)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "自适应步数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProcessMaker: A Generalized Process Visualization Framework with Adaptive Sequence Steps on Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/](https://papernotes.org/CVPR2026/image_generation/processmaker_a_generalized_process_visualization_framework_with_adaptive_sequenc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_ProcessMaker_A_Generalized_Process_Visualization_Framework_with_Adaptive_Sequence_Steps_CVPR_2026_paper.html)  
 **代码**: https://github.com/Molly260/ProcessMaker  

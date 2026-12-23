@@ -13,8 +13,12 @@ tags:
   - "子集选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/](https://papernotes.org/ICML2026/recommender/position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.19789](https://arxiv.org/abs/2602.19789)  
 **代码**: https://github.com/saintslab/data-frugality  

@@ -13,8 +13,12 @@ tags:
   - "critical batch size"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seesaw: Accelerating Training by Balancing Learning Rate and Batch Size Scheduling
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/](https://papernotes.org/ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nj0XBF2o7z](https://openreview.net/forum?id=Nj0XBF2o7z)  
 **领域**: LLM效率 / 优化器与训练加速  

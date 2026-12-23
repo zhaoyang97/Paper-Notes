@@ -12,8 +12,12 @@ tags:
   - "prior-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Free Tabular Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/](https://papernotes.org/ICLR2026/others/prior-free_tabular_test-time_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BgSDPE24pa](https://openreview.net/forum?id=BgSDPE24pa)  
 **代码**: https://github.com/rundohe/PFT3A  

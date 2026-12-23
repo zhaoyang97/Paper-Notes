@@ -12,8 +12,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond In-Domain Detection: SpikeScore for Cross-Domain Hallucination Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/](https://papernotes.org/ICLR2026/hallucination/beyond_in-domain_detection_spikescore_for_cross-domain_hallucination_detection/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y16qXOaylp](https://openreview.net/forum?id=Y16qXOaylp)  
 **代码**: 待确认  

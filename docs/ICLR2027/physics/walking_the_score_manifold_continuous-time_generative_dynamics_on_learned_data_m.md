@@ -13,8 +13,12 @@ tags:
   - "时空物理建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking the Score Manifold: Continuous-time Generative Dynamics on Learned Data Manifolds
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/](https://papernotes.org/ICLR2027/physics/walking_the_score_manifold_continuous-time_generative_dynamics_on_learned_data_m/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.17901](https://arxiv.org/abs/2609.17901)  
 **OpenReview**: [https://openreview.net/forum?id=PtLnLKwE1k](https://openreview.net/forum?id=PtLnLKwE1k)  

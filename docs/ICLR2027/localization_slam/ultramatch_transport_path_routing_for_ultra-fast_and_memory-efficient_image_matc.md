@@ -13,8 +13,12 @@ tags:
   - "高分辨率推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching
 
+**网页版**: [https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/](https://papernotes.org/ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36980](https://arxiv.org/abs/2609.36980)  
 **OpenReview**: [https://openreview.net/forum?id=zJtGycZulV](https://openreview.net/forum?id=zJtGycZulV)  

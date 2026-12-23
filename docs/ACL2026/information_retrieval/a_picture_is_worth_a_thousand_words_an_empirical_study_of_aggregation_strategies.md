@@ -13,8 +13,12 @@ tags:
   - "金融文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Picture is Worth a Thousand Words? An Empirical Study of Aggregation Strategies for Visual Financial Document Retrieval
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/](https://papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.14581](https://arxiv.org/abs/2605.14581)  
 **代码**: 论文未在 abstract 中给出公开链接  

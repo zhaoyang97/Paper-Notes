@@ -13,8 +13,12 @@ tags:
   - "标签传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MemRec: Collaborative Memory-Augmented Agentic Recommender System
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/](https://papernotes.org/ACL2026/recommender/memrec_collaborative_memory-augmented_agentic_recommender_system/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.08816](https://arxiv.org/abs/2601.08816)  
 **代码**: https://github.com/rutgerswiselab/memrec (有)  

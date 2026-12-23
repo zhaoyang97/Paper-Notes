@@ -13,8 +13,12 @@ tags:
   - "忠实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Aware Hierarchical Merging for Long Document Summarization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/](https://papernotes.org/ACL2025/llm_nlp/context-aware_hierarchical_merging_for_long_document_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.00977](https://arxiv.org/abs/2502.00977)  
 **代码**: [https://github.com/Leonard907/CAHM](https://github.com/Leonard907/CAHM)  

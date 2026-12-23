@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/](https://papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zZvWj4JrYj](https://openreview.net/forum?id=zZvWj4JrYj)  
 **代码**: https://anonymous.4open.science/r/SAC-FLOW  

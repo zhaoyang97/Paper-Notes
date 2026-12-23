@@ -12,8 +12,12 @@ tags:
   - "形状先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/jigsaw_imagining_complete_shape_priors_for_object_reassembly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jigsaw++: Imagining Complete Shape Priors for Object Reassembly
 
+**网页版**: [https://papernotes.org/ICCV2025/others/jigsaw_imagining_complete_shape_priors_for_object_reassembly/](https://papernotes.org/ICCV2025/others/jigsaw_imagining_complete_shape_priors_for_object_reassembly/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.11816](https://arxiv.org/abs/2410.11816)  
 **代码**: [GitHub](https://github.com/Jiaxin-Lu/Jigsaw-PlusPlus)  

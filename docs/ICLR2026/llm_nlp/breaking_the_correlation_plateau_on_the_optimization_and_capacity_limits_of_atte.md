@@ -13,8 +13,12 @@ tags:
   - "优化动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Correlation Plateau: On the Optimization and Capacity Limits of Attention-Based Regressors
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/](https://papernotes.org/ICLR2026/llm_nlp/breaking_the_correlation_plateau_on_the_optimization_and_capacity_limits_of_atte/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17898](https://arxiv.org/abs/2602.17898)  
 **代码**: 暂无  

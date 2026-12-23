@@ -13,8 +13,12 @@ tags:
   - "VLN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AstraNav-Memory: Contexts Compression for Long Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/](https://papernotes.org/CVPR2026/robotics/astranav-memory_contexts_compression_for_long_memory/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_AstraNav-Memory_Contexts_Compression_for_Long_Memory_CVPR_2026_paper.html)  
 **代码**: 待确认  

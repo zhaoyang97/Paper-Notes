@@ -13,8 +13,12 @@ tags:
   - "PhysLogic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scientific Logicality Enriched Methodology for LLM Reasoning: A Practice in Physics
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/](https://papernotes.org/ICML2026/llm_reasoning/scientific_logicality_enriched_methodology_for_llm_reasoning_a_practice_in_physi/)  
 **会议**: ICML2026  
 **arXiv**: [2605.17104](https://arxiv.org/abs/2605.17104)  
 **代码**: https://github.com/ScienceOne-AI/PhysLogic  

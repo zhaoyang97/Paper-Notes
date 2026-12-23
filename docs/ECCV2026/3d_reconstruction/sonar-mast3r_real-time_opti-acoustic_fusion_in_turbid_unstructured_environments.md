@@ -13,8 +13,12 @@ tags:
   - "浑浊环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sonar-MASt3R: Real-Time Opti-Acoustic Fusion in Turbid, Unstructured Environments
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.13585](https://arxiv.org/abs/2603.13585)  
 **项目主页**: https://sonar-mast3r.github.io/  

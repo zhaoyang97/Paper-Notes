@@ -12,8 +12,12 @@ tags:
   - "低功耗边缘设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focal Split: Untethered Snapshot Depth from Differential Defocus
 
+**网页版**: [https://papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/](https://papernotes.org/CVPR2025/others/focal_split_untethered_snapshot_depth_from_differential_defocus/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.11202](https://arxiv.org/abs/2504.11202)  
 **代码**: [https://focal-split.qiguo.org](https://focal-split.qiguo.org) (有，含DIY指南)  

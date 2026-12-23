@@ -13,8 +13,12 @@ tags:
   - "Visual Jenga"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Object Understanding with a Physically Controllable World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/](https://papernotes.org/CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.00439](https://arxiv.org/abs/2606.00439)  
 **代码**: https://neuroailab.github.io/psi-website/blog.html (有)  

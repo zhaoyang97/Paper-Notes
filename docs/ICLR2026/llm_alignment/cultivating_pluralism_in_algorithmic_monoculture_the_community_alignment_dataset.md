@@ -13,8 +13,12 @@ tags:
   - "全球价值观"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/](https://papernotes.org/ICLR2026/llm_alignment/cultivating_pluralism_in_algorithmic_monoculture_the_community_alignment_dataset/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4NtoAVqfhA](https://openreview.net/forum?id=4NtoAVqfhA)  
 **代码**: [facebook/community-alignment-dataset](https://huggingface.co/datasets/facebook/community-alignment-dataset)  

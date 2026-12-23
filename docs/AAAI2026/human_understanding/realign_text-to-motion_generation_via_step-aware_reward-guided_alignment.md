@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReAlign: Text-to-Motion Generation via Step-Aware Reward-Guided Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/](https://papernotes.org/AAAI2026/human_understanding/realign_text-to-motion_generation_via_step-aware_reward-guided_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19217](https://arxiv.org/abs/2511.19217)  
 **代码**: [https://wengwanjiang.github.io/ReAlign-page](https://wengwanjiang.github.io/ReAlign-page)  

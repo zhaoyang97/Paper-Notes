@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VIA-SD: Verification via Intra-Model Routing for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/](https://papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12243](https://arxiv.org/abs/2606.12243)  
 **代码**: https://zju-xyc.github.io/VIA-SD-Project-Page/ (项目页)  

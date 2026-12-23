@@ -15,8 +15,12 @@ tags:
   - "动态场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/geo4d_leveraging_video_generators_for_geometric_4d_scene_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.07961](https://arxiv.org/abs/2504.07961)  
 **代码**: [https://geo4d.github.io](https://geo4d.github.io)  

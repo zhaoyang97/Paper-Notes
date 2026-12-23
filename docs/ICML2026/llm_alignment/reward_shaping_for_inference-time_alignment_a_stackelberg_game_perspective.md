@@ -13,8 +13,12 @@ tags:
   - "KL 正则"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reward Shaping for (Inference-Time) Alignment: A Stackelberg Game Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/](https://papernotes.org/ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective/)  
 **会议**: ICML2026  
 **arXiv**: [2602.02572](https://arxiv.org/abs/2602.02572)  
 **代码**: https://github.com/Haichuan23/Stackelberg-Reward-Shaping  

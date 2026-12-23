@@ -13,8 +13,12 @@ tags:
   - "大型算子模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F-Adapter: Frequency-Adaptive Parameter-Efficient Fine-Tuning in Scientific Machine Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/](https://papernotes.org/NeurIPS2025/physics/f-adapter_frequency-adaptive_parameter-efficient_fine-tuning_in_scientific_machi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.23173](https://arxiv.org/abs/2509.23173)  
 **代码**: [有](https://github.com/)  

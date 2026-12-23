@@ -13,8 +13,12 @@ tags:
   - "隐式偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/](https://papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19292](https://arxiv.org/abs/2604.19292)  
 **代码**: [https://github.com/google-research-datasets/locqa/](https://github.com/google-research-datasets/locqa/)  

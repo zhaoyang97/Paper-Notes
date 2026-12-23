@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Large Language Models for Multi-Subject In-Context Image Generation
 
+**网页版**: [https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/](https://papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/)  
 **会议**: ACL2026  
 **arXiv**: [2604.07422](https://arxiv.org/abs/2604.07422)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "行为相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Agents Look the Same: Quantifying Distillation-Induced Similarity in Tool-Use Behaviors
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/](https://papernotes.org/ACL2026/llm_agent/when_agents_look_the_same_quantifying_distillation-induced_similarity_in_tool-us/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21255](https://arxiv.org/abs/2604.21255)  
 **代码**: [https://github.com/Syuchin/AgentEcho](https://github.com/Syuchin/AgentEcho)  

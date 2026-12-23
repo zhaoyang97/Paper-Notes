@@ -13,8 +13,12 @@ tags:
   - "滑动窗口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Temporal Action Localization with Memory-Augmented Transformer
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.02957](https://arxiv.org/abs/2408.02957)  
 **代码**: [https://cvlab.postech.ac.kr/research/MATR/](https://cvlab.postech.ac.kr/research/MATR/)  

@@ -13,8 +13,12 @@ tags:
   - "异步事件流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Asynchronous Event Error-Minimizing Noise for Safeguarding Event Dataset
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/](https://papernotes.org/ICCV2025/llm_safety/asynchronous_event_error-minimizing_noise_for_safeguarding_event_dataset/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.05728](https://arxiv.org/abs/2507.05728)  
 **代码**: [https://github.com/rfww/uevs](https://github.com/rfww/uevs)  

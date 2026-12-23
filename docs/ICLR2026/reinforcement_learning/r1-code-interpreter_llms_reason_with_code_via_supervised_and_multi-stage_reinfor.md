@@ -13,8 +13,12 @@ tags:
   - "改进潜力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/](https://papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNlNH0iFOx](https://openreview.net/forum?id=FNlNH0iFOx)  
 **代码**: https://github.com/yongchao98/R1-Code-Interpreter  

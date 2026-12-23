@@ -13,8 +13,12 @@ tags:
   - "teacher-student"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Static Benchmarks to Dynamic Protocol: Agent-Centric Text Anomaly Detection for Evaluating LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/](https://papernotes.org/ICLR2026/llm_safety/from_static_benchmarks_to_dynamic_protocol_agent-centric_text_anomaly_detection_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23729](https://arxiv.org/abs/2602.23729)  
 **代码**: 待发布  

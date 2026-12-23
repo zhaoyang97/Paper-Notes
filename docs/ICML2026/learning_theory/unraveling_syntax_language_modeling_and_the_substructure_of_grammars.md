@@ -15,8 +15,12 @@ tags:
   - "并行学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unraveling Syntax: Language Modeling and the Substructure of Grammars
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/](https://papernotes.org/ICML2026/learning_theory/unraveling_syntax_language_modeling_and_the_substructure_of_grammars/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.02524](https://arxiv.org/abs/2510.02524)  
 **代码**: https://github.com/laschulz/pcfg-transformer-learning  

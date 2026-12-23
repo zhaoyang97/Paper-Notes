@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Envisioning Beyond the Few: Disentangled Semantics and Primitives for Few-Shot Atypical Layout-to-Image Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/](https://papernotes.org/ICML2026/image_generation/envisioning_beyond_the_few_disentangled_semantics_and_primitives_for_few-shot_at/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31266](https://arxiv.org/abs/2605.31266)  
 **代码**: https://github.com/iCVTEAM/DSP  

@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality-Aware Neuron Pruning for Unlearning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/](https://papernotes.org/ACL2025/llm_safety/manu_modality_aware_unlearning/)  
 **会议**: ACL 2025 (Long Paper)  
 **arXiv**: [2502.15910](https://arxiv.org/abs/2502.15910)  
 **代码**: [GitHub](https://github.com/franciscoliu/MANU)  

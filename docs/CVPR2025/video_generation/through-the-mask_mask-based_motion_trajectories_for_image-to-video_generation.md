@@ -13,8 +13,12 @@ tags:
   - "多物体场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through-The-Mask: Mask-based Motion Trajectories for Image-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/](https://papernotes.org/CVPR2025/video_generation/through-the-mask_mask-based_motion_trajectories_for_image-to-video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.03059](https://arxiv.org/abs/2501.03059)  
 **代码**: [https://guyyariv.github.io/TTM/](https://guyyariv.github.io/TTM/)  

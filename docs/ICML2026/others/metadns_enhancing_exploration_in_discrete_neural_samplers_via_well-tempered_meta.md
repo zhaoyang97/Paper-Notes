@@ -12,8 +12,12 @@ tags:
   - "Boltzmann 采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaDNS: Enhancing Exploration in Discrete Neural Samplers via Well-Tempered Metadynamics
 
+**网页版**: [https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/](https://papernotes.org/ICML2026/others/metadns_enhancing_exploration_in_discrete_neural_samplers_via_well-tempered_meta/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21722](https://arxiv.org/abs/2605.21722)  
 **代码**: https://github.com/xiaochendu/metadns  

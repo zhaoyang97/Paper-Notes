@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointMAC: Meta-Learned Adaptation for Robust Test-Time Point Cloud Completion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/](https://papernotes.org/NeurIPS2025/3d_generation/pointmac_meta-learned_adaptation_for_robust_test-time_point_cloud_completion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.10365](https://arxiv.org/abs/2510.10365)  
 **代码**: 项目页面  

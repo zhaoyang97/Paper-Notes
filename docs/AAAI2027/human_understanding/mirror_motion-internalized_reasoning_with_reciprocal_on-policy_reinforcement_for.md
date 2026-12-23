@@ -12,8 +12,12 @@ tags:
   - "同策略强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding
 
+**网页版**: [https://papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/](https://papernotes.org/AAAI2027/human_understanding/mirror_motion-internalized_reasoning_with_reciprocal_on-policy_reinforcement_for/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.11000](https://arxiv.org/abs/2612.11000)  
 **论文**: [项目页](https://shenwenhao01.github.io/mirror/)  

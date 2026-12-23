@@ -13,8 +13,12 @@ tags:
   - "视频数据管线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DOVE: Efficient One-Step Diffusion Model for Real-World Video Super-Resolution
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/](https://papernotes.org/NeurIPS2025/image_generation/dove_efficient_one-step_diffusion_model_for_real-world_video_super-resolution/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16239](https://arxiv.org/abs/2505.16239)  
 **代码**: [有](https://github.com/zhengchen1999/DOVE)  

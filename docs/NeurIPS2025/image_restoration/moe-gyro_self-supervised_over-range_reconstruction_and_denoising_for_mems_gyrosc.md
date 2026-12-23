@@ -13,8 +13,12 @@ tags:
   - "信号降噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoE-Gyro: Self-Supervised Over-Range Reconstruction and Denoising for MEMS Gyroscopes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/](https://papernotes.org/NeurIPS2025/image_restoration/moe-gyro_self-supervised_over-range_reconstruction_and_denoising_for_mems_gyrosc/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06318](https://arxiv.org/abs/2506.06318)  
 **代码**: [GitHub](https://github.com/2002-Pan/Moe-Gyro)  

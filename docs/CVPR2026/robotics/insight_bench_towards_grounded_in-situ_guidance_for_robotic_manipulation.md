@@ -13,8 +13,12 @@ tags:
   - "物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INSIGHT Bench: Towards Grounded IN-SItu Guidance for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/](https://papernotes.org/CVPR2026/robotics/insight_bench_towards_grounded_in-situ_guidance_for_robotic_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_INSIGHT_Bench_Towards_Grounded_IN-SItu_Guidance_for_Robotic_ManipulaTion_CVPR_2026_paper.html)  
 **领域**: 机器人 / 具身智能  

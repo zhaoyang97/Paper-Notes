@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Into the Rabbit Hull: From Task-Relevant Concepts in DINO to Minkowski Geometry
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/](https://papernotes.org/ICLR2026/interpretability/into_the_rabbit_hull_from_task-relevant_concepts_in_dino_to_minkowski_geometry/)  
 **会议**: ICLR2026  
 **arXiv**: [2510.08638](https://arxiv.org/abs/2510.08638)  
 **代码**: [kempnerinstitute.github.io/dinovision](https://kempnerinstitute.github.io/dinovision)  

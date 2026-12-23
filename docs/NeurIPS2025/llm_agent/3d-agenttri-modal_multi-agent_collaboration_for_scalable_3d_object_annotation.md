@@ -14,8 +14,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-Agent: Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/](https://papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.04404](https://arxiv.org/abs/2601.04404)  
 **代码**: 待发布  

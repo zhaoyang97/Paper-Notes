@@ -13,8 +13,12 @@ tags:
   - "强化学习微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taxonomy-Aware Representation Alignment for Hierarchical Visual Recognition with Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/](https://papernotes.org/CVPR2026/multimodal_vlm/taxonomy-aware_representation_alignment_for_hierarchical_visual_recognition_with/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00431](https://arxiv.org/abs/2603.00431)  
 **代码**: [https://github.com/PKU-ICST-MIPL/TARA_CVPR2026](https://github.com/PKU-ICST-MIPL/TARA_CVPR2026)  

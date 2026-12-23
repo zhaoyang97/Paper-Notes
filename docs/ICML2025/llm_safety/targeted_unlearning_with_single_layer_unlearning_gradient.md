@@ -14,8 +14,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Unlearning with Single Layer Unlearning Gradient
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/](https://papernotes.org/ICML2025/llm_safety/targeted_unlearning_with_single_layer_unlearning_gradient/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.11867](https://arxiv.org/abs/2407.11867)  
 **代码**: [github.com/CSIPlab/SLUG](https://github.com/CSIPlab/SLUG)  

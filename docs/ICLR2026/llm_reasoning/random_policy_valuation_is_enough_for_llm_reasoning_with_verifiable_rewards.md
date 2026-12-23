@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Policy Valuation is Enough for LLM Reasoning with Verifiable Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/](https://papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ujLgLz6QQa](https://openreview.net/forum?id=ujLgLz6QQa)  
 **代码**: https://github.com/tinnerhrhe/ROVER  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Neural Radiance Field from Defocused Monocular Video
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/](https://papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.05586](https://arxiv.org/abs/2407.05586)  
 **代码**: [有](https://github.com/xianrui-luo/D2RF)  

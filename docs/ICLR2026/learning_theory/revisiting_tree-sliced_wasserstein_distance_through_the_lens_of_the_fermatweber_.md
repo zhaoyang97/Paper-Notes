@@ -13,8 +13,12 @@ tags:
   - "采样策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Tree-Sliced Wasserstein Distance through the Lens of the Fermat–Weber Problem
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/](https://papernotes.org/ICLR2026/learning_theory/revisiting_tree-sliced_wasserstein_distance_through_the_lens_of_the_fermatweber_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kDqG03v05B](https://openreview.net/forum?id=kDqG03v05B)  
 **代码**: https://github.com/thanhquangtran/FW-TSW  

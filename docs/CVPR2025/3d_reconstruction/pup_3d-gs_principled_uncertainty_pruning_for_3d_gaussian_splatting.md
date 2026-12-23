@@ -13,8 +13,12 @@ tags:
   - "场景压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PUP 3D-GS: Principled Uncertainty Pruning for 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/3d_reconstruction/pup_3d-gs_principled_uncertainty_pruning_for_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.10219](https://arxiv.org/abs/2406.10219)  
 **代码**: [项目页面](https://pup3dgs.github.io)  

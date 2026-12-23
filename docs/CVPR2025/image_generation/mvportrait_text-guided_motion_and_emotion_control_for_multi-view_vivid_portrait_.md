@@ -14,8 +14,12 @@ tags:
   - "面部表情控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVPortrait: Text-Guided Motion and Emotion Control for Multi-View Vivid Portrait Animation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/](https://papernotes.org/CVPR2025/image_generation/mvportrait_text-guided_motion_and_emotion_control_for_multi-view_vivid_portrait_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19383](https://arxiv.org/abs/2503.19383)  
 **代码**: 未开源  

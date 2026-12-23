@@ -13,8 +13,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainFIBRE: A Foundation Model via Information Decomposition for Brain Microstructure
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/](https://papernotes.org/ECCV2026/medical_imaging/brainfibre_a_foundation_model_via_information_decomposition_for_brain_microstruc/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00573](https://arxiv.org/abs/2607.00573)   
 **代码**: [https://github.com/hzlab/BrainFIBRE](https://github.com/hzlab/BrainFIBRE)  

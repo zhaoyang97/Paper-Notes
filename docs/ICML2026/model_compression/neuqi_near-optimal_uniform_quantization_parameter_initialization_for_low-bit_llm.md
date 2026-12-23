@@ -13,8 +13,12 @@ tags:
   - "LLM 部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeUQI: Near-Optimal Uniform Quantization Parameter Initialization for Low-Bit LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/](https://papernotes.org/ICML2026/model_compression/neuqi_near-optimal_uniform_quantization_parameter_initialization_for_low-bit_llm/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.17595](https://arxiv.org/abs/2505.17595)  
 **代码**: 暂无公开（推理可通过 BitBLAS 支持浮点 zero-point）  

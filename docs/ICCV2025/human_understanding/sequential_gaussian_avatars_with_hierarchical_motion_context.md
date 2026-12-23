@@ -13,8 +13,12 @@ tags:
   - "SMPL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Gaussian Avatars with Hierarchical Motion Context
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/](https://papernotes.org/ICCV2025/human_understanding/sequential_gaussian_avatars_with_hierarchical_motion_context/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16768](https://arxiv.org/abs/2411.16768)  
 **代码**: [Project Page](https://zezeaaa.github.io/projects/SeqAvatar/)  

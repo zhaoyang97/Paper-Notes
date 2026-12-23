@@ -13,8 +13,12 @@ tags:
   - "Weisfeiler-Lehman"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Universality and Complexity of GNN for Solving Second-order Cone Programs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/](https://papernotes.org/ICLR2026/graph_learning/on_the_universality_and_complexity_of_gnn_for_solving_second-order_cone_programs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wFttcDu6Fr](https://openreview.net/forum?id=wFttcDu6Fr)  
 **代码**: 待确认  

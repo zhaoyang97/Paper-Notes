@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-to-Intensity Diffusion for Adverse-Weather LiDAR Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/](https://papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

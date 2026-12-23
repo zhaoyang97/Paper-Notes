@@ -13,8 +13,12 @@ tags:
   - "零样本分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchically Robust Zero-shot Vision-language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/](https://papernotes.org/CVPR2026/llm_safety/hierarchically_robust_zero-shot_vision-language_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dong_Hierarchically_Robust_Zero-shot_Vision-language_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

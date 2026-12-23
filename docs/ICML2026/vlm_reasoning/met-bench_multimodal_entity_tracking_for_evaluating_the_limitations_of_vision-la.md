@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MET-Bench: Multimodal Entity Tracking for Evaluating the Limitations of Vision-Language and Reasoning Models
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/](https://papernotes.org/ICML2026/vlm_reasoning/met-bench_multimodal_entity_tracking_for_evaluating_the_limitations_of_vision-la/)  
 **会议**: ICML2026  
 **arXiv**: [2502.10886](https://arxiv.org/abs/2502.10886)  
 **代码**: 待确认  

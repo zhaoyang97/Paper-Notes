@@ -13,8 +13,12 @@ tags:
   - "因果推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatio-Temporal Directed Graph Learning for Account Takeover Fraud Detection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/](https://papernotes.org/NeurIPS2025/graph_learning/spatio-temporal_directed_graph_learning_for_account_takeover_fraud_detection/)  
 **会议**: NeurIPS 2025 (Workshop on New Perspective in Graph Machine Learning)  
 **arXiv**: [2509.20339](https://arxiv.org/abs/2509.20339)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/](https://papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09350](https://arxiv.org/abs/2506.09350)  
 **代码**: [https://seaweed-apt.com/2](https://seaweed-apt.com/2)  

@@ -13,8 +13,12 @@ tags:
   - "折扣调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPRIDE：通过数据集内探索实现高效的离线偏好强化学习
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/](https://papernotes.org/ICLR2026/reinforcement_learning/opride_efficient_offline_preference-based_reinforcement_learning_via_in-dataset_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLDHukpozh](https://openreview.net/forum?id=QLDHukpozh)  
 **代码**: 无  

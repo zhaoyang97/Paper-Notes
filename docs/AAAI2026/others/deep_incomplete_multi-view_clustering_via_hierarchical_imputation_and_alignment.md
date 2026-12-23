@@ -12,8 +12,12 @@ tags:
   - "缺失视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Incomplete Multi-View Clustering via Hierarchical Imputation and Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/](https://papernotes.org/AAAI2026/others/deep_incomplete_multi-view_clustering_via_hierarchical_imputation_and_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.09051](https://arxiv.org/abs/2601.09051)  
 **代码**: [有](https://github.com/YMBest/DIMVC-HIA)  

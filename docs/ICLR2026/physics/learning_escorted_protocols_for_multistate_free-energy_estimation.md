@@ -13,8 +13,12 @@ tags:
   - "多态 MBAR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Escorted Protocols For Multistate Free-Energy Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/](https://papernotes.org/ICLR2026/physics/learning_escorted_protocols_for_multistate_free-energy_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Da8PJXp0js](https://openreview.net/forum?id=Da8PJXp0js)  
 **代码**: 待确认  

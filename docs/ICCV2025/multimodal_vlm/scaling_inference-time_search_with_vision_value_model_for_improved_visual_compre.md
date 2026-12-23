@@ -14,8 +14,12 @@ tags:
   - "时序差分学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Inference-Time Search with Vision Value Model for Improved Visual Comprehension
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/](https://papernotes.org/ICCV2025/multimodal_vlm/scaling_inference-time_search_with_vision_value_model_for_improved_visual_compre/)  
 **会议**: ICCV 2025  
 **代码**: 未公开  
 **领域**: 多模态VLM  

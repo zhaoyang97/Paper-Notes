@@ -13,8 +13,12 @@ tags:
   - "信息论下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Provable Suboptimality of Momentum SGD in Nonstationary Stochastic Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/](https://papernotes.org/ICML2026/optimization/on_the_provable_suboptimality_of_momentum_sgd_in_nonstationary_stochastic_optimi/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.12238](https://arxiv.org/abs/2601.12238)  
 **代码**: 待确认  

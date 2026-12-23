@@ -13,8 +13,12 @@ tags:
   - "运动可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NewtonGen: Physics-consistent and Controllable Text-to-Video Generation via Neural Newtonian Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/](https://papernotes.org/ICLR2026/video_generation/newtongen_physics-consistent_and_controllable_text-to-video_generation_via_neura/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/pandayuanyu/NewtonGen](https://github.com/pandayuanyu/NewtonGen)  
 **领域**: 视频生成 / 物理一致性  

@@ -10,8 +10,12 @@ tags:
   - 图像分割
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensing Action Segmentation Datasets via Generative Network Inversion
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/](https://papernotes.org/CVPR2025/segmentation/condensing_action_segmentation_datasets_via_generative_network_inversion/)  
 **会议**: CVPR 2025  
 **机构**: National University of Singapore (NUS)  
 **主题**: 数据集蒸馏 / 时序动作分割  

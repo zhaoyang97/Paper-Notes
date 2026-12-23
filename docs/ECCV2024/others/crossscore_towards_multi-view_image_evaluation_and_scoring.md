@@ -13,8 +13,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossScore: Towards Multi-View Image Evaluation and Scoring
 
+**网页版**: [https://papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/](https://papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.14409](https://arxiv.org/abs/2404.14409)  
 **代码**: 有 ([https://crossscore.active.vision](https://crossscore.active.vision))  

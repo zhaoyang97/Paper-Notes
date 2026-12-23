@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRPO-Guard: Mitigating Implicit Over-Optimization in Flow Matching via Regulated Clipping
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/](https://papernotes.org/CVPR2026/image_generation/grpo-guard_mitigating_implicit_over-optimization_in_flow_matching_via_regulated_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_GRPO-Guard_Mitigating_Implicit_Over-Optimization_in_Flow_Matching_via_Regulated_Clipping_CVPR_2026_paper.html)  
 **代码**: 未公开（论文仅提及 Project Page，无 GitHub 链接）  

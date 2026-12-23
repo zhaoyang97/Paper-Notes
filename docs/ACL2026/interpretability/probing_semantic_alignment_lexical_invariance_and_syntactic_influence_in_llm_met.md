@@ -13,8 +13,12 @@ tags:
   - "诊断分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing Semantic Alignment, Lexical Invariance, and Syntactic Influence in LLM Metaphor Processing
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/](https://papernotes.org/ACL2026/interpretability/probing_semantic_alignment_lexical_invariance_and_syntactic_influence_in_llm_met/)  
 **会议**: ACL2026  
 **arXiv**: [2510.04120](https://arxiv.org/abs/2510.04120)  
 **代码**: 无（诊断分析论文）  

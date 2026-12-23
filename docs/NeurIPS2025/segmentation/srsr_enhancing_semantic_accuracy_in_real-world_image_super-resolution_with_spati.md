@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRSR: Enhancing Semantic Accuracy in Real-World Image Super-Resolution with Spatially Re-Focused Text-Conditioning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/](https://papernotes.org/NeurIPS2025/segmentation/srsr_enhancing_semantic_accuracy_in_real-world_image_super-resolution_with_spati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22534](https://arxiv.org/abs/2510.22534)  
 **代码**: 无  

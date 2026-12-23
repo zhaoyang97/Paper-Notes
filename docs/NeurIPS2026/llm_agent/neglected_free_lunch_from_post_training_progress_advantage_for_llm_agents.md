@@ -13,8 +13,12 @@ tags:
   - "随机MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neglected Free Lunch from Post-Training: Progress Advantage for LLM Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/](https://papernotes.org/NeurIPS2026/llm_agent/neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26080](https://arxiv.org/abs/2606.26080)  
 **OpenReview**: [https://openreview.net/forum?id=Nd0oMzLk1y](https://openreview.net/forum?id=Nd0oMzLk1y)  

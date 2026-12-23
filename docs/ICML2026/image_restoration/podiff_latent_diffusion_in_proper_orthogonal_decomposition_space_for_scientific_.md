@@ -13,8 +13,12 @@ tags:
   - "集成生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/](https://papernotes.org/ICML2026/image_restoration/podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.03399](https://arxiv.org/abs/2605.03399)  
 **代码**: 无  

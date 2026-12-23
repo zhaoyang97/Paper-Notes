@@ -12,8 +12,12 @@ tags:
   - "突触耦合滤波器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Inference of Functional Neural Connectivity at Submillisecond Timescales
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/](https://papernotes.org/NeurIPS2025/others/scalable_inference_of_functional_neural_connectivity_at_submillisecond_timescale/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20966](https://arxiv.org/abs/2510.20966)  
 **代码**: [有](https://github.com/macari216/poisson-process-glm.git)  

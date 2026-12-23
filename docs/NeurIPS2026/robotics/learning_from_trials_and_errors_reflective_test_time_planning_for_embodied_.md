@@ -13,8 +13,12 @@ tags:
   - "长程任务规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Trials and Errors: Reflective Test-Time Planning for Embodied LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/](https://papernotes.org/NeurIPS2026/robotics/learning_from_trials_and_errors_reflective_test_time_planning_for_embodied_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.21198](https://arxiv.org/abs/2602.21198)  
 **代码**: [https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning](https://github.com/Reflective-Test-Time-Planning/Reflective-Test-Time-Planning)  

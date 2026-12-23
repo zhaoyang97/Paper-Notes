@@ -13,8 +13,12 @@ tags:
   - "错误信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Ground when they (Don't) Know: A Study on Direct and Loaded Political Questions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/](https://papernotes.org/ACL2025/llm_nlp/can_llms_ground_when_they_dont_know_a_study_on_direct_and_loaded_political_quest/)  
 **会议**: ACL 2025  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.728/)
 **代码**: 无  

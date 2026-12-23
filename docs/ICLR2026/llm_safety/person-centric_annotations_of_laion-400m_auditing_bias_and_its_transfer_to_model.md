@@ -13,8 +13,12 @@ tags:
   - "稀疏自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Person-Centric Annotations of LAION-400M: Auditing Bias and Its Transfer to Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/](https://papernotes.org/ICLR2026/llm_safety/person-centric_annotations_of_laion-400m_auditing_bias_and_its_transfer_to_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t3ZMiHhqXm](https://openreview.net/forum?id=t3ZMiHhqXm)  
 **代码**: 有（论文 Code is available here，需申请获取带人口属性标签的数据）  

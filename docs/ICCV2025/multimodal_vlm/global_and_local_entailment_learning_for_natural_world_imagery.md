@@ -13,8 +13,12 @@ tags:
   - "偏序关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global and Local Entailment Learning for Natural World Imagery
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/](https://papernotes.org/ICCV2025/multimodal_vlm/global_and_local_entailment_learning_for_natural_world_imagery/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21476](https://arxiv.org/abs/2506.21476)  
 **代码**: [GitHub](https://vishu26.github.io/RCME/index.html)  

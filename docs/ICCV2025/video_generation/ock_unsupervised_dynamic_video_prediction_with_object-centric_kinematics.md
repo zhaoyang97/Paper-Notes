@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCK: Unsupervised Dynamic Video Prediction with Object-Centric Kinematics
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/](https://papernotes.org/ICCV2025/video_generation/ock_unsupervised_dynamic_video_prediction_with_object-centric_kinematics/)  
 **会议**: ICCV 2025  
 **arXiv**: [2404.18423](https://arxiv.org/abs/2404.18423)  
 **代码**: 无  

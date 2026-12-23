@@ -13,8 +13,12 @@ tags:
   - "随机优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # High-Probability Bounds for the Last Iterate of Clipped SGD
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/](https://papernotes.org/ICLR2026/optimization/high-probability_bounds_for_the_last_iterate_of_clipped_sgd/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4sGEvpwyxN](https://openreview.net/forum?id=4sGEvpwyxN)  
 **代码**: 未公开（纯理论 + 数值仿真）  

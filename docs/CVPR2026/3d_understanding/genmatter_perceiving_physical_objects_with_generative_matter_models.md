@@ -13,8 +13,12 @@ tags:
   - "运动分组"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenMatter: Perceiving Physical Objects with Generative Matter Models
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/](https://papernotes.org/CVPR2026/3d_understanding/genmatter_perceiving_physical_objects_with_generative_matter_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.22160](https://arxiv.org/abs/2604.22160)  
 **代码**: 项目页 esli999.github.io/genmatter（未明确开源仓库）  

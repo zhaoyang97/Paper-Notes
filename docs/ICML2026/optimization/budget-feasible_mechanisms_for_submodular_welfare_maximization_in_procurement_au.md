@@ -13,8 +13,12 @@ tags:
   - "近似比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Budget-Feasible Mechanisms for Submodular Welfare Maximization in Procurement Auctions
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/](https://papernotes.org/ICML2026/optimization/budget-feasible_mechanisms_for_submodular_welfare_maximization_in_procurement_au/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00411](https://arxiv.org/abs/2605.00411)  
 **代码**: https://anonymous.4open.science/r/BFM-SWM (有, 匿名仓库)  

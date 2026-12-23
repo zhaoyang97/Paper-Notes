@@ -13,8 +13,12 @@ tags:
   - "GPU CFD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/](https://papernotes.org/ICML2026/reinforcement_learning/plug-and-play_benchmarking_of_reinforcement_learning_algorithms_for_large-scale_/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.15015](https://arxiv.org/abs/2601.15015)  
 **代码**: https://github.com/safe-autonomous-systems/fluidgym  

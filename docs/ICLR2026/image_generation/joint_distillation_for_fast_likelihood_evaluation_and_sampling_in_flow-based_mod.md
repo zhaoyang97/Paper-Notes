@@ -14,8 +14,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Distillation for Fast Likelihood Evaluation and Sampling in Flow-based Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/](https://papernotes.org/ICLR2026/image_generation/joint_distillation_for_fast_likelihood_evaluation_and_sampling_in_flow-based_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8uZ5UdIul2](https://openreview.net/forum?id=8uZ5UdIul2)  
 **代码**: 待确认  

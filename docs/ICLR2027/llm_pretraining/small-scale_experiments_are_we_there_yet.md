@@ -12,8 +12,12 @@ tags:
   - "噪声二次极限"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Small-Scale Experiments: Are We There Yet?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/](https://papernotes.org/ICLR2027/llm_pretraining/small-scale_experiments_are_we_there_yet/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.11859](https://arxiv.org/abs/2608.11859)  
 **OpenReview**: [https://openreview.net/forum?id=hAZxes7EMV](https://openreview.net/forum?id=hAZxes7EMV)  

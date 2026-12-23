@@ -13,8 +13,12 @@ tags:
   - "可靠性门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Retrieval Augmented Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/spatial_retrieval_augmented_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_Spatial_Retrieval_Augmented_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/SpatialRetrievalAD  

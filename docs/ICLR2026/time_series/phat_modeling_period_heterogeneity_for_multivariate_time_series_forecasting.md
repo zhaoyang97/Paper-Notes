@@ -13,8 +13,12 @@ tags:
   - "频域分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PHAT: Modeling Period Heterogeneity for Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/](https://papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lr4RlISR6x](https://openreview.net/forum?id=lr4RlISR6x)  
 **代码**: 已开源（论文称源码在 GitHub，仓库地址待确认）  

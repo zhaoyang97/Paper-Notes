@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneMillion-Bench: How Far Are Language Agents from Human Experts?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/](https://papernotes.org/NeurIPS2026/llm_agent/onemillion-bench_how_far_are_language_agents_from_human_experts/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.07980](https://arxiv.org/abs/2603.07980)  
 **OpenReview**: [https://openreview.net/forum?id=2gAr3pMVHH](https://openreview.net/forum?id=2gAr3pMVHH)  

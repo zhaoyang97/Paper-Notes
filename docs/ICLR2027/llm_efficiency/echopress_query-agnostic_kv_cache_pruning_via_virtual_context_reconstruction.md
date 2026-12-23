@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EchoPress: Query-Agnostic KV Cache Pruning via Virtual Context Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/](https://papernotes.org/ICLR2027/llm_efficiency/echopress_query-agnostic_kv_cache_pruning_via_virtual_context_reconstruction/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00412](https://arxiv.org/abs/2610.00412)  
 **OpenReview**: [https://openreview.net/forum?id=kmxFD1i4br](https://openreview.net/forum?id=kmxFD1i4br)  

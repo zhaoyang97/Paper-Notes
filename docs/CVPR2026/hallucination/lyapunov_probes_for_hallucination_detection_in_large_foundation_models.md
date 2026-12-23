@@ -12,8 +12,12 @@ tags:
   - "知识边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyapunov Probes for Hallucination Detection in Large Foundation Models
 
+**网页版**: [https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/](https://papernotes.org/CVPR2026/hallucination/lyapunov_probes_for_hallucination_detection_in_large_foundation_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Lyapunov_Probes_for_Hallucination_Detection_in_Large_Foundation_Models_CVPR_2026_paper.html)  
 **代码**: 无  

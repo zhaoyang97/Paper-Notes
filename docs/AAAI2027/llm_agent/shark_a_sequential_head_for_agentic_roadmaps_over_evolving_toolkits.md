@@ -12,8 +12,12 @@ tags:
   - "递归最小二乘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/](https://papernotes.org/AAAI2027/llm_agent/shark_a_sequential_head_for_agentic_roadmaps_over_evolving_toolkits/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核验）  
 **arXiv**: [2612.05225](https://arxiv.org/abs/2612.05225)  
 **代码**: [https://github.com/ManFenn/SHARK](https://github.com/ManFenn/SHARK)  

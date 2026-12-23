@@ -13,8 +13,12 @@ tags:
   - "拒绝采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FGM-HD: Boosting Generation Diversity of Fractal Generative Models through Hausdorff Dimension Induction
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/](https://papernotes.org/AAAI2026/image_generation/fgm-hd_boosting_generation_diversity_of_fractal_generative_models_through_hausdo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08945](https://arxiv.org/abs/2511.08945)  
 **代码**: 无  

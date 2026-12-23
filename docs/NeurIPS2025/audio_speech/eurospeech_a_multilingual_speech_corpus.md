@@ -14,8 +14,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EuroSpeech: A Multilingual Speech Corpus
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/](https://papernotes.org/NeurIPS2025/audio_speech/eurospeech_a_multilingual_speech_corpus/)  
 **会议**: NeurIPS2025  
 **arXiv**: [2510.00514](https://arxiv.org/abs/2510.00514)  
 **代码**: [disco-eth/EuroSpeech](https://huggingface.co/datasets/disco-eth/EuroSpeech)  

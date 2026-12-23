@@ -13,8 +13,12 @@ tags:
   - "规划稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Re-Plan: Subgoal Persistence in Hierarchical Latent Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/when_to_re-plan_subgoal_persistence_in_hierarchical_latent_reasoning/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03741](https://arxiv.org/abs/2606.03741)  
 **代码**: 无公开代码  

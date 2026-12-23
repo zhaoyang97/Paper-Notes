@@ -13,8 +13,12 @@ tags:
   - "多物体场景生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning 3D Object Spatial Relationships from Pre-trained 2D Diffusion Models
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/](https://papernotes.org/ICCV2025/3d_understanding/learning_3d_object_spatial_relationships_from_pre-trained_2d_diffusion_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.19914](https://arxiv.org/abs/2503.19914)  
 **领域**: 3D表示与场景理解  

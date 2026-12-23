@@ -13,8 +13,12 @@ tags:
   - "文本对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Fidelity-Reality with Controllable One-Step Diffusion for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/](https://papernotes.org/CVPR2026/image_generation/bridging_fidelity-reality_with_controllable_one-step_diffusion_for_image_super-r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Bridging_Fidelity-Reality_with_Controllable_One-Step_Diffusion_for_Image_Super-Resolution_CVPR_2026_paper.html)  
 **代码**: https://github.com/Chanson94/CODSR  

@@ -13,8 +13,12 @@ tags:
   - "Sim-to-Real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SO(3)-Equivariant ViT-Adapter for Data-Efficient Zero-Shot Sim-to-Real Indoor Panoramic Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/](https://papernotes.org/CVPR2026/depth_stereo/so3-equivariant_vit-adapter_for_data-efficient_zero-shot_sim-to-real_indoor_pano/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_SO3-Equivariant_ViT-Adapter_for_Data-Efficient_Zero-Shot_Sim-to-Real_Indoor_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: 待确认  

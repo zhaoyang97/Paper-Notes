@@ -13,8 +13,12 @@ tags:
   - "分阶段优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clay-to-Stone: Phase-wise 3D Gaussian Splatting for Monocular Articulated Hand-Object Manipulation Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/](https://papernotes.org/CVPR2026/human_understanding/clay-to-stone_phase-wise_3d_gaussian_splatting_for_monocular_articulated_hand-ob/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Clay-to-Stone_Phase-wise_3D_Gaussian_Splatting_for_Monocular_Articulated_Hand-Object_Manipulation_CVPR_2026_paper.html)  
 **代码**: https://github.com/ru1ven/ARGS  

@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimePerceiver: An Encoder-Decoder Framework for Generalized Time-Series Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/](https://papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.22550](https://arxiv.org/abs/2512.22550)  
 **代码**: [GitHub](https://github.com/efficient-learning-lab/TimePerceiver)  

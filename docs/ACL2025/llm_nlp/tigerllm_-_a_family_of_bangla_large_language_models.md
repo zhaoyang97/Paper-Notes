@@ -13,8 +13,12 @@ tags:
   - "模型蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tigerllm_-_a_family_of_bangla_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TigerLLM - A Family of Bangla Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tigerllm_-_a_family_of_bangla_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/tigerllm_-_a_family_of_bangla_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10995](https://arxiv.org/abs/2503.10995)  
 **代码**: [github.com/mraihan-gmu/TigerLLM](https://github.com/mraihan-gmu/TigerLLM/tree/main/)  

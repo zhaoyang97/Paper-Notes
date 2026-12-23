@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RodinHD: High-Fidelity 3D Avatar Generation with Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.06938](https://arxiv.org/abs/2407.06938)  
 **代码**: 有 (项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "潜在物理动力学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phantom: Physics-Infused Video Generation via Joint Modeling of Visual and Latent Physical Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/](https://papernotes.org/CVPR2026/video_generation/phantom_physics-infused_video_generation_via_joint_modeling_of_visual_and_latent/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08503](https://arxiv.org/abs/2604.08503)  
 **代码**: [https://plan-lab.github.io/phantom](https://plan-lab.github.io/phantom)  

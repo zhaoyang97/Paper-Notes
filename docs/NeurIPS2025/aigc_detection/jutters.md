@@ -13,8 +13,12 @@ tags:
   - "AI imagery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/aigc_detection/jutters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # "Jutters"
 
+**网页版**: [https://papernotes.org/NeurIPS2025/aigc_detection/jutters/](https://papernotes.org/NeurIPS2025/aigc_detection/jutters/)  
 **会议**: NeurIPS 2025 (Creative AI Track)  
 **arXiv**: [2601.11532](https://arxiv.org/abs/2601.11532)  
 **代码**: 无（艺术装置项目）  

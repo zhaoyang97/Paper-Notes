@@ -13,8 +13,12 @@ tags:
   - "几何预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoWAM: Visual Geometry World Action Models for Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/](https://papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.23486](https://arxiv.org/abs/2608.23486)  
 **OpenReview**: [https://openreview.net/forum?id=gIBoM6mOIQ](https://openreview.net/forum?id=gIBoM6mOIQ)  

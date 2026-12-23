@@ -13,8 +13,12 @@ tags:
   - "伪标签演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Easy to Hard: Progressive Active Learning Framework for Infrared Small Target Detection with Single Point Supervision
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/](https://papernotes.org/ICCV2025/object_detection/from_easy_to_hard_progressive_active_learning_framework_for_infrared_small_targe/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.11154](https://arxiv.org/abs/2412.11154)  
 **代码**: [github.com/YuChuang1205/PAL](https://github.com/YuChuang1205/PAL)  

@@ -13,8 +13,12 @@ tags:
   - "湿实验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/](https://papernotes.org/ICLR2026/optimization/unleashing_llms_in_bayesian_optimization_preference-guided_framework_for_scienti/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LktUOZayG9](https://openreview.net/forum?id=LktUOZayG9)  
 **代码**: 暂未公开  

@@ -13,8 +13,12 @@ tags:
   - "微调框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YOSE: You Only Select Essential Tokens for Efficient DiT-based Video Object Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/](https://papernotes.org/CVPR2026/video_generation/yose_you_only_select_essential_tokens_for_efficient_dit-based_video_object_remov/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_YOSE_You_Only_Select_Essential_Tokens_for_Efficient_DiT-based_Video_CVPR_2026_paper.html)  
 **代码**: https://github.com/Wucy0519/YOSE-CVPR26 (有)  

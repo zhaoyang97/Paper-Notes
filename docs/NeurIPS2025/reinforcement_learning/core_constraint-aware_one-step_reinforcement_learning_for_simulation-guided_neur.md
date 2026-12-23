@@ -13,8 +13,12 @@ tags:
   - "scaling graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CORE: Constraint-Aware One-Step Reinforcement Learning for Simulation-Guided Neural Network Accelerator Design
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/](https://papernotes.org/NeurIPS2025/reinforcement_learning/core_constraint-aware_one-step_reinforcement_learning_for_simulation-guided_neur/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03474](https://arxiv.org/abs/2506.03474)  
 **代码**: 未开源  

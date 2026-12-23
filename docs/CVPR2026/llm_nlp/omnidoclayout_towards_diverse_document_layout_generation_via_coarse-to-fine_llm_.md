@@ -13,8 +13,12 @@ tags:
   - "序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniDocLayout: Towards Diverse Document Layout Generation via Coarse-to-Fine LLM Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/](https://papernotes.org/CVPR2026/llm_nlp/omnidoclayout_towards_diverse_document_layout_generation_via_coarse-to-fine_llm_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_OmniDocLayout_Towards_Diverse_Document_Layout_Generation_via_Coarse-to-Fine_LLM_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/opendatalab/OmniDocLayout  

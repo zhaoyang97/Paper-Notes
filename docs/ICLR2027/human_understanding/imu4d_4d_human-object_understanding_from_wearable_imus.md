@@ -13,8 +13,12 @@ tags:
   - "无视觉感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMU4D: 4D Human-Object Understanding from Wearable IMUs
 
+**网页版**: [https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/](https://papernotes.org/ICLR2027/human_understanding/imu4d_4d_human-object_understanding_from_wearable_imus/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.21926](https://arxiv.org/abs/2604.21926)  
 **OpenReview**: [https://openreview.net/forum?id=FEqJ91D8ql](https://openreview.net/forum?id=FEqJ91D8ql)  

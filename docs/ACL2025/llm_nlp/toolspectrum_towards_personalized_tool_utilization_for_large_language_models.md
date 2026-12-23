@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolSpectrum: Towards Personalized Tool Utilization for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/](https://papernotes.org/ACL2025/llm_nlp/toolspectrum_towards_personalized_tool_utilization_for_large_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.13176](https://arxiv.org/abs/2505.13176)  
 **代码**: [https://github.com/BUAA-IRIP-LLM/ToolSpectrum](https://github.com/BUAA-IRIP-LLM/ToolSpectrum)  

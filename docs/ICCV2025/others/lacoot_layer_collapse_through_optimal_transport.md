@@ -12,8 +12,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaCoOT: Layer Collapse through Optimal Transport
 
+**网页版**: [https://papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/](https://papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/)  
 **会议**: ICCV2025  
 **arXiv**: [2406.08933](https://arxiv.org/abs/2406.08933)  
 **代码**: [VGCQ/LaCoOT](https://github.com/VGCQ/LaCoOT)  

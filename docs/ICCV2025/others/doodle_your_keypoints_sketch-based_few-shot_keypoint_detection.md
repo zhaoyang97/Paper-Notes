@@ -12,8 +12,12 @@ tags:
   - "域适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doodle Your Keypoints: Sketch-Based Few-Shot Keypoint Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/](https://papernotes.org/ICCV2025/others/doodle_your_keypoints_sketch-based_few-shot_keypoint_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07994](https://arxiv.org/abs/2507.07994)  
 **代码**: [https://subhajitmaity.me/DYKp](https://subhajitmaity.me/DYKp)  

@@ -13,8 +13,12 @@ tags:
   - "位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fish2Mesh Transformer: 3D Human Mesh Recovery from Egocentric Vision
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/](https://papernotes.org/ICCV2025/human_understanding/fish2mesh_transformer_3d_human_mesh_recovery_from_egocentric_vision/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06089](https://arxiv.org/abs/2503.06089)  
 **代码**: 有（项目网站）  

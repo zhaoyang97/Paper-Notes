@@ -13,8 +13,12 @@ tags:
   - "演示增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCUBA: Salesforce Computer Use Benchmark
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/](https://papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bkjKnO9s7T](https://openreview.net/forum?id=bkjKnO9s7T)  
 **代码**: https://github.com/SalesforceAIResearch/SCUBA  

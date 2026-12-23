@@ -13,8 +13,12 @@ tags:
   - "Shapley 分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Circuit Fingerprints: How Answer Tokens Encode Their Geometrical Path
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/](https://papernotes.org/ICML2026/interpretability/circuit_fingerprints_how_answer_tokens_encode_their_geometrical_path/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.09784](https://arxiv.org/abs/2602.09784)  
 **代码**: 论文未明确公开  

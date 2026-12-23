@@ -13,8 +13,12 @@ tags:
   - "图生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GFlowNets for Learning Better Drug-Drug Interaction Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/](https://papernotes.org/NeurIPS2025/computational_biology/gflownets_for_learning_better_drug-drug_interaction_representations/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.06576](https://arxiv.org/abs/2508.06576)  
 **代码**: 无  

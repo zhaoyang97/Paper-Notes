@@ -13,8 +13,12 @@ tags:
   - "multi-task learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Ripple Effect: On Unforeseen Complications of Backdoor Attacks
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/](https://papernotes.org/ICML2025/llm_safety/the_ripple_effect_on_unforeseen_complications_of_backdoor_attacks/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.11586](https://arxiv.org/abs/2505.11586)  
 **代码**: [github.com/zhangrui4041/Backdoor_Complications](https://github.com/zhangrui4041/Backdoor_Complications)  

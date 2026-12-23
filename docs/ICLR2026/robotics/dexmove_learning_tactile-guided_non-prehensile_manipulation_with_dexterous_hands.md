@@ -14,8 +14,12 @@ tags:
   - "仿真+人类示范混合数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DexMove: Learning Tactile-Guided Non-Prehensile Manipulation with Dexterous Hands
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/](https://papernotes.org/ICLR2026/robotics/dexmove_learning_tactile-guided_non-prehensile_manipulation_with_dexterous_hands/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dT3ZciXvNX](https://openreview.net/forum?id=dT3ZciXvNX)  
 **代码**: 项目主页 [https://peilin-666.github.io/projects/DexMove/](https://peilin-666.github.io/projects/DexMove/)  

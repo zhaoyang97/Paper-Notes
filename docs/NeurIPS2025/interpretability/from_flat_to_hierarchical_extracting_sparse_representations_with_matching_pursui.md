@@ -12,8 +12,12 @@ tags:
   - "条件正交"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Flat to Hierarchical: Extracting Sparse Representations with Matching Pursuit
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/](https://papernotes.org/NeurIPS2025/interpretability/from_flat_to_hierarchical_extracting_sparse_representations_with_matching_pursui/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03093](https://arxiv.org/abs/2506.03093)  
 **代码**: 无  

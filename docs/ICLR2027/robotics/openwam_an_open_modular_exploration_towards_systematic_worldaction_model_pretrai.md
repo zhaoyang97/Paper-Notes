@@ -13,8 +13,12 @@ tags:
   - "跨构型机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/](https://papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.07398](https://arxiv.org/abs/2609.07398)  
 **代码**: [https://github.com/OpenWAM-Official/OpenWAM](https://github.com/OpenWAM-Official/OpenWAM)  

@@ -13,8 +13,12 @@ tags:
   - "内窥镜图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UnReflectAnything: RGB-Only Highlight Removal by Rendering Synthetic Specular Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/](https://papernotes.org/CVPR2026/image_restoration/unreflectanything_rgb-only_highlight_removal_by_rendering_synthetic_specular_sup/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rota_UnReflectAnything_RGB-Only_Highlight_Removal_by_Rendering_Synthetic_Specular_Supervision_CVPR_2026_paper.html)  
 **代码**: https://alberto-rota.github.io/UnReflectAnything （项目页）  

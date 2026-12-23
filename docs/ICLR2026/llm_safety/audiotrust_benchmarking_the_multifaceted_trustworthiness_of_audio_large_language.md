@@ -17,8 +17,12 @@ tags:
   - "authentication"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioTrust: Benchmarking the Multifaceted Trustworthiness of Audio Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/](https://papernotes.org/ICLR2026/llm_safety/audiotrust_benchmarking_the_multifaceted_trustworthiness_of_audio_large_language/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.16211](https://arxiv.org/abs/2505.16211)  
 **代码**: [GitHub](https://github.com/JusperLee/AudioTrust)  

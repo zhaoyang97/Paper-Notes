@@ -13,8 +13,12 @@ tags:
   - "评测指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MICo-150K: A Comprehensive Dataset Advancing Multi-Image Composition
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/](https://papernotes.org/CVPR2026/image_generation/mico-150k_a_comprehensive_dataset_advancing_multi-image_composition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_MICo-150K_A_Comprehensive_Dataset_Advancing_Multi-Image_Composition_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称数据集与 benchmark 将开源）  

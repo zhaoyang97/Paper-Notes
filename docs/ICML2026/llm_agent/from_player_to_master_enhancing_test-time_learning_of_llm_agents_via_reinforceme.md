@@ -13,8 +13,12 @@ tags:
   - "即插即用记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Player to Master: Enhancing Test-Time Learning of LLM Agents via Reinforcement Learning over Memory
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/](https://papernotes.org/ICML2026/llm_agent/from_player_to_master_enhancing_test-time_learning_of_llm_agents_via_reinforceme/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08656](https://arxiv.org/abs/2606.08656)  
 **代码**: 公开（论文声明 publicly available）  

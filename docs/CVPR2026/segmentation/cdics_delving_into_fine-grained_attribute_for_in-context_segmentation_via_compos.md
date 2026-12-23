@@ -13,8 +13,12 @@ tags:
   - "颜色提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/](https://papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CDICS_Delving_Into_Fine-Grained_Attribute_for_In-Context_Segmentation_via_Compositional_CVPR_2026_paper.html)  
 **代码**: 无  

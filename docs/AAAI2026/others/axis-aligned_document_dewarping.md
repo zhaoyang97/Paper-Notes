@@ -10,8 +10,12 @@ tags:
   - "image rectification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Axis-Aligned Document Dewarping
 
+**网页版**: [https://papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/](https://papernotes.org/AAAI2026/others/axis-aligned_document_dewarping/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.15000](https://arxiv.org/abs/2507.15000)  
 **代码**: [https://github.com/chaoyunwang/AADD](https://github.com/chaoyunwang/AADD)  

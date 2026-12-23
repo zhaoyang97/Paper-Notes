@@ -13,8 +13,12 @@ tags:
   - "空间泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mesh Interpolation Graph Network for Dynamic and Spatially Irregular Global Weather Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/](https://papernotes.org/NeurIPS2025/physics/mesh_interpolation_graph_network_for_dynamic_and_spatially_irregular_global_weat/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20911](https://arxiv.org/abs/2509.20911)  
 **代码**: [有](https://github.com/compasszzn/MIGN)  

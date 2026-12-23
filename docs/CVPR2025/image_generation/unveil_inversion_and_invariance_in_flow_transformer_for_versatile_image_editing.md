@@ -13,8 +13,12 @@ tags:
   - "AdaLN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveil Inversion and Invariance in Flow Transformer for Versatile Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/](https://papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15843](https://arxiv.org/abs/2411.15843)  
 **代码**: 无  

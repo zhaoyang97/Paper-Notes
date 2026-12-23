@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing the Geometry of Truth: Consistency and Generalization of Truth Directions
 
+**网页版**: [https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/](https://papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00823](https://arxiv.org/abs/2506.00823)  
 **作者**: Yuntai Bao, Xuhong Zhang, Tianyu Du, Xinkui Zhao, Zhengwen Feng, Hao Peng, Jianwei Yin (浙江大学, 浙江师范大学)

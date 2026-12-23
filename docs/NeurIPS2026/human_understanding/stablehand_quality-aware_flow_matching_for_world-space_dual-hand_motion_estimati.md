@@ -13,8 +13,12 @@ tags:
   - "机器人策略学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StableHand: Quality-Aware Flow Matching for World-Space Dual-Hand Motion Estimation from Egocentric Video
 
+**网页版**: [https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/](https://papernotes.org/NeurIPS2026/human_understanding/stablehand_quality-aware_flow_matching_for_world-space_dual-hand_motion_estimati/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.18553](https://arxiv.org/abs/2605.18553)  
 **论文**: [https://arxiv.org/abs/2605.18553](https://arxiv.org/abs/2605.18553)  

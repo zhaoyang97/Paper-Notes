@@ -13,8 +13,12 @@ tags:
   - "MaskGIT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text-to-Image: Liberating Generation with a Unified Discrete Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/](https://papernotes.org/ICLR2026/image_generation/beyond_text-to-image_liberating_generation_with_a_unified_discrete_diffusion_mod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pG0WTde3pR](https://openreview.net/forum?id=pG0WTde3pR)  
 **代码**: https://github.com/M-E-AGI-Lab/Muddit （模型权重 https://huggingface.co/MeissonFlow/Muddit）  

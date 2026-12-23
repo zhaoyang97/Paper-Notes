@@ -13,8 +13,12 @@ tags:
   - "训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smarter Not Harder: Generative Process Evaluation with Intrinsic-Signal Driving and Ability-Adaptive Reward Shaping
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/](https://papernotes.org/ICLR2026/llm_reasoning/smarter_not_harder_generative_process_evaluation_with_intrinsic-signal_driving_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LZZENDlZt9](https://openreview.net/forum?id=LZZENDlZt9)  
 **代码**: 无  

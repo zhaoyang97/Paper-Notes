@@ -13,8 +13,12 @@ tags:
   - "自适应噪声扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Diffusion Bridge Model for Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/](https://papernotes.org/CVPR2026/image_generation/residual_diffusion_bridge_model_for_image_restoration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2510.23116](https://arxiv.org/abs/2510.23116)  
 **代码**: https://github.com/MiliLab/RDBM (有)  

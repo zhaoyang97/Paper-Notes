@@ -12,8 +12,12 @@ tags:
   - "位姿误差鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align before Collaborate: Mitigating Feature Misalignment for Robust Multi-Agent Perception
 
+**网页版**: [https://papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/](https://papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

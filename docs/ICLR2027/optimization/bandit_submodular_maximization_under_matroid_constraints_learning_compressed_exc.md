@@ -13,8 +13,12 @@ tags:
   - "平衡分数交换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bandit Submodular Maximization under Matroid Constraints: Learning Compressed Exchange Policy
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/](https://papernotes.org/ICLR2027/optimization/bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.24627](https://arxiv.org/abs/2608.24627)  
 **OpenReview**: [https://openreview.net/forum?id=on0XUoz5mO](https://openreview.net/forum?id=on0XUoz5mO)  

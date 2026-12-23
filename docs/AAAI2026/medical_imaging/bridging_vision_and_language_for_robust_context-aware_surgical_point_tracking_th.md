@@ -13,8 +13,12 @@ tags:
   - "手术视频分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Vision and Language for Robust Context-Aware Surgical Point Tracking: The VL-SurgPT Dataset and Benchmark
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/](https://papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.12026](https://arxiv.org/abs/2511.12026)  
 **代码**: [有](https://szupc.github.io/VL-SurgPT/)  

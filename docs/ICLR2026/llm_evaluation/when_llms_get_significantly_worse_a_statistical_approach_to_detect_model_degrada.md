@@ -13,8 +13,12 @@ tags:
   - "逐样本对照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When LLMs Get Significantly Worse: A Statistical Approach to Detect Model Degradations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/](https://papernotes.org/ICLR2026/llm_evaluation/when_llms_get_significantly_worse_a_statistical_approach_to_detect_model_degrada/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026（Amazon）  
 **代码**: https://github.com/amazon-science/LLM-Accuracy-Stats (有)  

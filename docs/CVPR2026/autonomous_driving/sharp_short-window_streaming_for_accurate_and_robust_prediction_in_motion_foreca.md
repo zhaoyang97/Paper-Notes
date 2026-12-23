@@ -13,8 +13,12 @@ tags:
   - "多智能体预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHARP: Short-Window Streaming for Accurate and Robust Prediction in Motion Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/](https://papernotes.org/CVPR2026/autonomous_driving/sharp_short-window_streaming_for_accurate_and_robust_prediction_in_motion_foreca/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28091](https://arxiv.org/abs/2603.28091)  
 **代码**: 无  

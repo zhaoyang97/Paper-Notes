@@ -13,8 +13,12 @@ tags:
   - "有向无环图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery
 
+**网页版**: [https://papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/](https://papernotes.org/ICLR2027/causal_inference/caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.03602](https://arxiv.org/abs/2606.03602)  
 **代码**: [https://anonymous.4open.science/r/CauTion-37C6](https://anonymous.4open.science/r/CauTion-37C6)  

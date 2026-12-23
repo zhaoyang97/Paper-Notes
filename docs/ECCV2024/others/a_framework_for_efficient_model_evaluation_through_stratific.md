@@ -12,8 +12,12 @@ tags:
   - "标注成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Framework for Efficient Model Evaluation through Stratification, Sampling, and Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.07320](https://arxiv.org/abs/2406.07320)  
 **代码**: [https://github.com/amazon-science/ssepy](https://github.com/amazon-science/ssepy)  

@@ -13,8 +13,12 @@ tags:
   - "组合性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing What's Not There: Negation Understanding Needs More Than Training
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/](https://papernotes.org/ICLR2026/multimodal_vlm/seeing_whats_not_there_negation_understanding_needs_more_than_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Dd86hsSam5](https://openreview.net/forum?id=Dd86hsSam5)  
 **代码**: 无  

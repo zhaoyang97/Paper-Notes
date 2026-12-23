@@ -13,8 +13,12 @@ tags:
   - "自回归去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iFusion: Integrating Dynamic Interest Streams via Diffusion Model for Click-Through Rate Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/](https://papernotes.org/ICLR2026/recommender/ifusion_integrating_dynamic_interest_streams_via_diffusion_model_for_click-throu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iYQgXETC1D](https://openreview.net/forum?id=iYQgXETC1D)  
 **代码**: 待确认  

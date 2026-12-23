@@ -13,8 +13,12 @@ tags:
   - "SDF重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Reconstruction of Hand-Object Interaction with Distributed Force-aware Contact Representation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/](https://papernotes.org/ICCV2025/human_understanding/dynamic_reconstruction_of_hand-object_interaction_with_distributed_force-aware_c/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.09572](https://arxiv.org/abs/2411.09572)  
 **代码**: [sites.google.com/view/vitam-d](https://sites.google.com/view/vitam-d/)  

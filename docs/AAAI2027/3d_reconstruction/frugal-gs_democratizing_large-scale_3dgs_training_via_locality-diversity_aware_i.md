@@ -13,8 +13,12 @@ tags:
   - "稀疏 Adam"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam
 
+**网页版**: [https://papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/](https://papernotes.org/AAAI2027/3d_reconstruction/frugal-gs_democratizing_large-scale_3dgs_training_via_locality-diversity_aware_i/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.06914](https://arxiv.org/abs/2612.06914)  
 **领域**: 重建与渲染  

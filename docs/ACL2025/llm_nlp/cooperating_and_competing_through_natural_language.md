@@ -13,8 +13,12 @@ tags:
   - "社会交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cooperating and Competing Through Natural Language
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/](https://papernotes.org/ACL2025/llm_nlp/cooperating_and_competing_through_natural_language/)  
 **会议**: ACL 2025  
 **领域**: 其他  
 **关键词**: 自然语言博弈、合作与竞争、多智能体对话、语言策略、社会交互

@@ -13,8 +13,12 @@ tags:
   - "地理信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoProg3D: Compositional Visual Reasoning for City-Scale 3D Language Fields
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/](https://papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23352](https://arxiv.org/abs/2506.23352)  
 **代码**: [snskysk/GeoProg3D](https://snskysk.github.io/GeoProg3D/)  

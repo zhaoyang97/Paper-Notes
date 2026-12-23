@@ -13,8 +13,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gen-DFL: Decision-Focused Generative Learning for Robust Decision Making
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/](https://papernotes.org/ICLR2026/optimization/gen-dfl_decision-focused_generative_learning_for_robust_decision_making/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GU2197a3Lm](https://openreview.net/forum?id=GU2197a3Lm)  
 **代码**: https://github.com/kingofspace0wzz/gen_dfl  

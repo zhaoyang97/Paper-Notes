@@ -15,8 +15,12 @@ tags:
   - "HunyuanVideo"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Reusing to Forecasting: Accelerating Diffusion Models with TaylorSeers
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/](https://papernotes.org/ICCV2025/image_generation/from_reusing_to_forecasting_accelerating_diffusion_models_with_taylorseers/)  
 **会议**: ICCV 2025  
 **代码**: [https://github.com/Shenyi-Z/TaylorSeer](https://github.com/Shenyi-Z/TaylorSeer)  
 **领域**: 图像生成  

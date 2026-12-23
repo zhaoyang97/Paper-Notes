@@ -13,8 +13,12 @@ tags:
   - "跨平台渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSoup: Direct Differentiable Rasterization of Triangle Soup for Extreme Radiance Field Simplification
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/](https://papernotes.org/CVPR2026/3d_reconstruction/diffsoup_direct_differentiable_rasterization_of_triangle_soup_for_extreme_radian/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tojo_DiffSoup_Direct_Differentiable_Rasterization_of_Triangle_Soup_for_Extreme_Radiance_CVPR_2026_paper.html)  
 **代码**: https://github.com/kenjitojo/diffsoup  

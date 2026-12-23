@@ -13,8 +13,12 @@ tags:
   - "声学指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Single-Factor Physical Video-to-Audio Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/](https://papernotes.org/CVPR2026/multimodal_vlm/benchmarking_single-factor_physical_video-to-audio_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.30339](https://arxiv.org/abs/2605.30339)  
 **代码**: https://research.nvidia.com/labs/cosmos-lab/flatsounds/ (项目主页)  

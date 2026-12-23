@@ -13,8 +13,12 @@ tags:
   - "linear probe"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KLAS: Using Similarity to Stitch Neural Networks for Improved Accuracy-Efficiency Tradeoffs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/](https://papernotes.org/ICLR2026/model_compression/klas_using_similarity_to_stitch_neural_networks_for_improved_accuracy-efficiency/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=iTaQmRWa7Y](https://openreview.net/forum?id=iTaQmRWa7Y)  
 **代码**: 待确认  

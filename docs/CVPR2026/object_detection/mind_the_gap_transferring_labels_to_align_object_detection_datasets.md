@@ -13,8 +13,12 @@ tags:
   - "类别感知注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Gap: Transferring Labels to Align Object Detection Datasets
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/](https://papernotes.org/CVPR2026/object_detection/mind_the_gap_transferring_labels_to_align_object_detection_datasets/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kennerley_Mind_the_Gap_Transferring_Labels_to_Align_Object_Detection_Datasets_CVPR_2026_paper.html)  
 **代码**: 待确认  

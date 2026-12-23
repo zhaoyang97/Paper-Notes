@@ -13,8 +13,12 @@ tags:
   - "实时编解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-Time Neural Video Compression with Unified Intra and Inter Coding
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/](https://papernotes.org/CVPR2026/model_compression/real-time_neural_video_compression_with_unified_intra_and_inter_coding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Real-Time_Neural_Video_Compression_with_Unified_Intra_and_Inter_Coding_CVPR_2026_paper.html)  
 **代码**: https://github.com/ihuixiang/UIIC  

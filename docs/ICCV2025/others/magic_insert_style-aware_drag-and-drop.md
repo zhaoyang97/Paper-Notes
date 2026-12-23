@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magic Insert: Style-Aware Drag-and-Drop
+
+**网页版**: [https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/](https://papernotes.org/ICCV2025/others/magic_insert_style-aware_drag-and-drop/)  
 
 ## 基本信息
 - **会议**: ICCV 2025

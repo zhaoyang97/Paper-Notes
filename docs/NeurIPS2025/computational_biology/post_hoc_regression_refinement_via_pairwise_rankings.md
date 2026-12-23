@@ -13,8 +13,12 @@ tags:
   - "few-shot learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post Hoc Regression Refinement via Pairwise Rankings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/](https://papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.16495](https://arxiv.org/abs/2508.16495)  
 **代码**: [ktirta/regref](https://github.com/ktirta/regref)  

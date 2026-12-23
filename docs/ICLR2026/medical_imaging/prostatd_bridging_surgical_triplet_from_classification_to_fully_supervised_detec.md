@@ -13,8 +13,12 @@ tags:
   - "自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProstaTD: Bridging Surgical Triplet from Classification to Fully Supervised Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/](https://papernotes.org/ICLR2026/medical_imaging/prostatd_bridging_surgical_triplet_from_classification_to_fully_supervised_detec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0NkXZ98BjJ](https://openreview.net/forum?id=0NkXZ98BjJ)  
 **代码**: https://github.com/chen-yiliang/ProstaTD  

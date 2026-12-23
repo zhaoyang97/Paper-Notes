@@ -13,8 +13,12 @@ tags:
   - "结构先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focus on Background: Exploring SAM's Potential in Few-shot Medical Image Segmentation with Background-centric Prompting
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/](https://papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_Focus_on_Background_Exploring_SAMs_Potential_in_Few-shot_Medical_Image_CVPR_2026_paper.html)  
 **代码**: https://github.com/primebo1/FoB_SAM  

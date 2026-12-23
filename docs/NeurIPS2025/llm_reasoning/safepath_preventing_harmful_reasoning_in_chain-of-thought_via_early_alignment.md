@@ -13,8 +13,12 @@ tags:
   - "safety primer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafePath: Preventing Harmful Reasoning in Chain-of-Thought via Early Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/](https://papernotes.org/NeurIPS2025/llm_reasoning/safepath_preventing_harmful_reasoning_in_chain-of-thought_via_early_alignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14667](https://arxiv.org/abs/2505.14667)  
 **代码**: [GitHub](https://ai-isl.github.io/safepath)  

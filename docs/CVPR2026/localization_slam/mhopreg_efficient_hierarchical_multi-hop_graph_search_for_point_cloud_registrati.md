@@ -13,8 +13,12 @@ tags:
   - "SE(3) 等变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MHopReg: Efficient Hierarchical Multi-Hop Graph Search for Point Cloud Registration
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/](https://papernotes.org/CVPR2026/localization_slam/mhopreg_efficient_hierarchical_multi-hop_graph_search_for_point_cloud_registrati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MHopReg_Efficient_Hierarchical_Multi-Hop_Graph_Search_for_Point_Cloud_Registration_CVPR_2026_paper.html)  
 **代码**: 未公开  

@@ -12,8 +12,12 @@ tags:
   - "实例感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatiotemporal Decoupling for Efficient Vision-Based Occupancy Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/](https://papernotes.org/CVPR2025/autonomous_driving/spatiotemporal_decoupling_for_efficient_vision-based_occupancy_forecasting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.14169](https://arxiv.org/abs/2411.14169)  
 **代码**: 无  

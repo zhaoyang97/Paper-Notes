@@ -13,8 +13,12 @@ tags:
   - "自我提升"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Energy-Driven Reinforcement Learning with Adaptive Advantage Shaping for Unsupervised Reasoning in LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/](https://papernotes.org/ACL2026/reinforcement_learning/free_energy-driven_reinforcement_learning_with_adaptive_advantage_shaping_for_un/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.04065](https://arxiv.org/abs/2605.04065)  
 **代码**: 暂未公开  

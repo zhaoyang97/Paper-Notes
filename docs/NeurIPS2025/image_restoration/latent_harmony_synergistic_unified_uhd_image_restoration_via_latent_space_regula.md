@@ -13,8 +13,12 @@ tags:
   - "All-in-One"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Harmony: Synergistic Unified UHD Image Restoration via Latent Space Regularization and Controllable Refinement
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/](https://papernotes.org/NeurIPS2025/image_restoration/latent_harmony_synergistic_unified_uhd_image_restoration_via_latent_space_regula/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07961](https://arxiv.org/abs/2510.07961)  
 **代码**: [GitHub](https://github.com/lyd-2022/Latent-Harmony)  

@@ -13,8 +13,12 @@ tags:
   - "噪声感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Blind2Sound: Self-Supervised Image Denoising without Residual Noise
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/](https://papernotes.org/ICCV2025/image_restoration/blind2sound_self-supervised_image_denoising_without_residual_noise/)  
 **会议**: ICCV2025  
 **arXiv**: [2303.05183](https://arxiv.org/abs/2303.05183)  
 **作者**: Zejin Wang, Jiazheng Liu, Hao Zhai, Hua Han（中国科学院自动化研究所）

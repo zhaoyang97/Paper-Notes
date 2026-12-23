@@ -13,8 +13,12 @@ tags:
   - "基准评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/](https://papernotes.org/ICCV2025/llm_evaluation/rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20834](https://arxiv.org/abs/2507.20834)  
 **代码**: 无  

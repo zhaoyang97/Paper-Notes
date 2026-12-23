@@ -13,8 +13,12 @@ tags:
   - "元语言推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConlangCrafter: Constructing Languages with a Multi-Hop LLM Pipeline
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/](https://papernotes.org/ACL2026/llm_nlp/conlangcrafter_constructing_languages_with_a_multi-hop_llm_pipeline/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.06094](https://arxiv.org/abs/2508.06094)  
 **代码**: [项目页面](https://conlangcrafter.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "轨迹诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/](https://papernotes.org/NeurIPS2026/llm_agent/lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.06523](https://arxiv.org/abs/2606.06523)  
 **代码**: [https://github.com/RickySkywalker/Lean4Agent](https://github.com/RickySkywalker/Lean4Agent)  

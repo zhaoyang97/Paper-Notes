@@ -13,8 +13,12 @@ tags:
   - "CTDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MangoBench: A Benchmark for Multi-Agent Goal-Conditioned Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/](https://papernotes.org/CVPR2026/reinforcement_learning/mangobench_a_benchmark_for_multi-agent_goal-conditioned_offline_reinforcement_le/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_MangoBench_A_Benchmark_for_Multi-Agent_Goal-Conditioned_Offline_Reinforcement_Learning_CVPR_2026_paper.html)  
 **领域**: 强化学习 / 多智能体 / 离线RL  

@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S2R-HDR: A Large-Scale Rendered Dataset for HDR Fusion
+
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/](https://papernotes.org/ICLR2026/model_compression/s2r-hdr_a_large-scale_rendered_dataset_for_hdr_fusion/)  
 
 ## 基本信息
 

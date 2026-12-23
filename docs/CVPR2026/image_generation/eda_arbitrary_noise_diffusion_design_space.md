@@ -13,8 +13,12 @@ tags:
   - "阴影去除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elucidating the Design Space of Arbitrary-Noise-Based Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/](https://papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/)  
 **会议**: CVPR 2026  
 **arXiv**: [2507.18534](https://arxiv.org/abs/2507.18534)  
 **代码**: [https://github.com/PerceptionComputingLab/EDA](https://github.com/PerceptionComputingLab/EDA)  

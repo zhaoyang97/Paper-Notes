@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Semantic Parsing for Large Language Models: Enhancing LLM Performance with Semantic Hints
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/](https://papernotes.org/ACL2025/llm_nlp/rethinking_semantic_parsing_for_large_language_models_enhancing_llm_performance_/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.14469](https://arxiv.org/abs/2409.14469)  
 **代码**: 无  

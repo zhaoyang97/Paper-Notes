@@ -13,8 +13,12 @@ tags:
   - "梯度混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarial Robust Memory-Based Continual Learner
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/](https://papernotes.org/ICCV2025/llm_safety/adversarial_robust_memory-based_continual_learner/)  
 **会议**: ICCV 2025  
 **arXiv**: [2311.17608](https://arxiv.org/abs/2311.17608)  
 **代码**: 无  

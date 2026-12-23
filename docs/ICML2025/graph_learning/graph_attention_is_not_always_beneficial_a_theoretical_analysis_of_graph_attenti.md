@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Attention is Not Always Beneficial: A Theoretical Analysis of Graph Attention Mechanisms via Contextual Stochastic Block Models
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/](https://papernotes.org/ICML2025/graph_learning/graph_attention_is_not_always_beneficial_a_theoretical_analysis_of_graph_attenti/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.15496](https://arxiv.org/abs/2412.15496)  
 **代码**: [https://github.com/mztmzt/GAT_CSBM](https://github.com/mztmzt/GAT_CSBM)  

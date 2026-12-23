@@ -13,8 +13,12 @@ tags:
   - "无引导采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Noise is Worth Diffusion Guidance
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/](https://papernotes.org/ICLR2026/image_generation/a_noise_is_worth_diffusion_guidance/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xEWooSOgaz](https://openreview.net/forum?id=xEWooSOgaz)  
 **代码**: https://cvlab-kaist.github.io/NoiseRefine （项目页）  

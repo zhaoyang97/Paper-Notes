@@ -12,8 +12,12 @@ tags:
   - "structured prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bregman Conditional Random Fields: Sequence Labeling with Parallelizable Inference
 
+**网页版**: [https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/](https://papernotes.org/ACL2025/others/bregman_conditional_random_fields_sequence_labeling_with_parallelizable_inferenc/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00732](https://arxiv.org/abs/2506.00732)  
 **代码**: [GitHub](https://github.com/FilippoC/lightspeed-crf)  

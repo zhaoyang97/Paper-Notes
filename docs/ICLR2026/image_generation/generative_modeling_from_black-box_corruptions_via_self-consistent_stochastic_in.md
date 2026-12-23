@@ -13,8 +13,12 @@ tags:
   - "图像复原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling from Black-Box Corruptions via Self-Consistent Stochastic Interpolants
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/](https://papernotes.org/ICLR2026/image_generation/generative_modeling_from_black-box_corruptions_via_self-consistent_stochastic_in/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RJHHbXhokV](https://openreview.net/forum?id=RJHHbXhokV)  
 **代码**: https://github.com/modichirag/SCSI  

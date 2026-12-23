@@ -13,8 +13,12 @@ tags:
   - "采样规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-RRT: Finding Paths toward Visual-Goals via Differentiable Rendering
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/](https://papernotes.org/CVPR2026/robotics/visual-rrt_finding_paths_toward_visual-goals_via_differentiable_rendering/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Visual-RRT_Finding_Paths_toward_Visual-Goals_via_Differentiable_Rendering_CVPR_2026_paper.html)  
 **代码**: https://sgvr.kaist.ac.kr/Visual-RRT （项目页）

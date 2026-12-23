@@ -1,5 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Coloring for Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ECCV2026/](https://papernotes.org/ECCV2026/)  
 **会议**: ECCV2026  
 **arXiv**: [2509.16959](https://arxiv.org/abs/2509.16959)  
 **代码**: 待确认  

@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2Place: Affordance-aware Text Guided Human Placement
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/](https://papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.15446](https://arxiv.org/abs/2407.15446)  
 **领域**: 图像生成

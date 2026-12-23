@@ -13,8 +13,12 @@ tags:
   - "门控更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temporal Contrastive Decoding: A Training-Free Method for Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/](https://papernotes.org/ACL2026/audio_speech/temporal_contrastive_decoding_a_training-free_method_for_large_audio-language_mo/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.15383](https://arxiv.org/abs/2604.15383)  
 **代码**: 无  

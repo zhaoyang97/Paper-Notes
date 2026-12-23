@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Real-Time Super-Resolution: Benchmarking and Fine-Tuning for Streaming Content
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/](https://papernotes.org/ICLR2026/image_restoration/exploring_real-time_super-resolution_benchmarking_and_fine-tuning_for_streaming_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HIG7riDJ9N](https://openreview.net/forum?id=HIG7riDJ9N)  
 **代码**: https://github.com/EvgeneyBogatyrev/EfRLFN  

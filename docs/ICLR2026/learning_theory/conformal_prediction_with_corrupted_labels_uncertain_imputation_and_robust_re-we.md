@@ -14,8 +14,12 @@ tags:
   - "不确定填补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/](https://papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ztEKLEUNKS](https://openreview.net/forum?id=ztEKLEUNKS)  
 **代码**: https://github.com/Shai128/ui  

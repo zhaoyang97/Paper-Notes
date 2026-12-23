@@ -13,8 +13,12 @@ tags:
   - "概念向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/](https://papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kuang_ConceptPose_Training-Free_Zero-Shot_Object_Pose_Estimation_using_Concept_Vectors_CVPR_2026_paper.html)  
 **代码**: [项目主页 stevenlk.xyz/conceptpose](https://stevenlk.xyz/conceptpose)（论文给的是 project page，代码链接待确认 ⚠️）  

@@ -14,8 +14,12 @@ tags:
   - "instruction hierarchy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReIn: Conversational Error Recovery with Reasoning Inception
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/](https://papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17022](https://arxiv.org/abs/2602.17022)  
 **代码**: [youngerous/rein](https://github.com/youngerous/rein)  

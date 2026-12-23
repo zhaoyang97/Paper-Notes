@@ -13,8 +13,12 @@ tags:
   - "FGVEdit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visual-oriented_fine-grained_knowledge_editing_for_multimodal_large_language_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual-Oriented Fine-Grained Knowledge Editing for MultiModal Large Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visual-oriented_fine-grained_knowledge_editing_for_multimodal_large_language_mod/](https://papernotes.org/ICCV2025/multimodal_vlm/visual-oriented_fine-grained_knowledge_editing_for_multimodal_large_language_mod/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.12790](https://arxiv.org/abs/2411.12790)  
 **代码**: 未提供  

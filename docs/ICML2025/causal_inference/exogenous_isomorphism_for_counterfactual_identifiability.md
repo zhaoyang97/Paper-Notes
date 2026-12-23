@@ -13,8 +13,12 @@ tags:
   - "三角单调SCM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exogenous Isomorphism for Counterfactual Identifiability
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/](https://papernotes.org/ICML2025/causal_inference/exogenous_isomorphism_for_counterfactual_identifiability/)  
 **会议**: ICML2025 Spotlight  
 **arXiv**: [2505.02212](https://arxiv.org/abs/2505.02212)  
 **代码**: [cyisk/tmscm](https://github.com/cyisk/tmscm)  

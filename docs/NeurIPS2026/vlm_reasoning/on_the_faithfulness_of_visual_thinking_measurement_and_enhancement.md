@@ -13,8 +13,12 @@ tags:
   - "强化学习微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Faithfulness of Visual Thinking: Measurement and Enhancement
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/](https://papernotes.org/NeurIPS2026/vlm_reasoning/on_the_faithfulness_of_visual_thinking_measurement_and_enhancement/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.23482](https://arxiv.org/abs/2510.23482)  
 **代码**: [https://github.com/EugeneLiu01/Faithful_Thinking_with_Image](https://github.com/EugeneLiu01/Faithful_Thinking_with_Image)  

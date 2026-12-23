@@ -13,8 +13,12 @@ tags:
   - "近似算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Minimum Labeling: Efficient Temporal Network Activations for Reachability and Equity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/](https://papernotes.org/NeurIPS2025/llm_safety/fair_minimum_labeling_efficient_temporal_network_activations_for_reachability_an/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03899](https://arxiv.org/abs/2510.03899)  
 **代码**: [有](https://gitlab.com/tgdesign/fml)  

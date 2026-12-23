@@ -13,8 +13,12 @@ tags:
   - "多用户"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SERUM: Simple, Efficient, Robust, and Unifying Marking for Diffusion-based Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/](https://papernotes.org/ICLR2026/image_generation/serum_simple_efficient_robust_and_unifying_marking_for_diffusion-based_image_gen/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.13396](https://arxiv.org/abs/2603.13396)  
 **代码**: [GitHub](https://github.com/Hubizon/SERUM)  

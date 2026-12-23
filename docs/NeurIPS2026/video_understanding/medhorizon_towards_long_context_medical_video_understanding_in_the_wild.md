@@ -13,8 +13,12 @@ tags:
   - "多跳临床推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedHorizon: 真实场景长上下文医学视频理解基准
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/](https://papernotes.org/NeurIPS2026/video_understanding/medhorizon_towards_long_context_medical_video_understanding_in_the_wild/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06537](https://arxiv.org/abs/2605.06537)  
 **领域**: 视频理解  

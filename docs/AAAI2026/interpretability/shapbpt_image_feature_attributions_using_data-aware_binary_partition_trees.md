@@ -12,8 +12,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapBPT: Image Feature Attributions Using Data-Aware Binary Partition Trees
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/](https://papernotes.org/AAAI2026/interpretability/shapbpt_image_feature_attributions_using_data-aware_binary_partition_trees/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.07047](https://arxiv.org/abs/2602.07047)  
 **代码**: [https://github.com/amparore/shap_bpt](https://github.com/amparore/shap_bpt)  

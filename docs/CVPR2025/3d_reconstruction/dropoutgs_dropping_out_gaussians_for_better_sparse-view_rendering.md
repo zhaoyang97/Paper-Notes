@@ -13,8 +13,12 @@ tags:
   - "过拟合缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DropoutGS: Dropping Out Gaussians for Better Sparse-view Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/dropoutgs_dropping_out_gaussians_for_better_sparse-view_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.09491](https://arxiv.org/abs/2504.09491)  
 **代码**: [https://xuyx55.github.io/DropoutGS/](https://xuyx55.github.io/DropoutGS/)  

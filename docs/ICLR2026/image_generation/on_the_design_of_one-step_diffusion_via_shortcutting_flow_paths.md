@@ -13,8 +13,12 @@ tags:
   - "ImageNet 生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Design of One-Step Diffusion via Shortcutting Flow Paths
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/](https://papernotes.org/ICLR2026/image_generation/on_the_design_of_one-step_diffusion_via_shortcutting_flow_paths/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=k6q8rRYVQR](https://openreview.net/forum?id=k6q8rRYVQR)  
 **代码**: https://github.com/EDAPINENUT/ExplicitShortCut  

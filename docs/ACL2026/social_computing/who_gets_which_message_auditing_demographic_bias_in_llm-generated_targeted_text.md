@@ -13,8 +13,12 @@ tags:
   - "公平性审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Who Gets Which Message? Auditing Demographic Bias in LLM-Generated Targeted Text
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/](https://papernotes.org/ACL2026/social_computing/who_gets_which_message_auditing_demographic_bias_in_llm-generated_targeted_text/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.17172](https://arxiv.org/abs/2601.17172)  
 **代码**: [GitHub](https://github.com/tunazislam/llms-bias-audit-microtarget-climate)  

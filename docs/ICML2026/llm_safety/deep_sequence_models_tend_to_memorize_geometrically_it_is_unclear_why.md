@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Sequence Models Tend to Memorize Geometrically; It Is Unclear Why
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/](https://papernotes.org/ICML2026/llm_safety/deep_sequence_models_tend_to_memorize_geometrically_it_is_unclear_why/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.26745](https://arxiv.org/abs/2510.26745)  
 **代码**: https://github.com/shahriarnz14/geometric_memory  

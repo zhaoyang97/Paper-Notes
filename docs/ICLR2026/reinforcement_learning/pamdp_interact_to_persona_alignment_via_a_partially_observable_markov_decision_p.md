@@ -13,8 +13,12 @@ tags:
   - "多轮对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAMDP: Interact to Persona Alignment via a Partially Observable Markov Decision Process
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/](https://papernotes.org/ICLR2026/reinforcement_learning/pamdp_interact_to_persona_alignment_via_a_partially_observable_markov_decision_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tNWZVoVPzZ](https://openreview.net/forum?id=tNWZVoVPzZ)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "对抗优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Say No: Jailbreaking LLM by Suppressing Refusal
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/](https://papernotes.org/ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2404.16369](https://arxiv.org/abs/2404.16369)  
 **代码**: 无  

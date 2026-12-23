@@ -13,7 +13,12 @@ tags:
   - "positional embedding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuseControlLite: Multifunctional Music Generation with Lightweight Conditioners
+
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/](https://papernotes.org/ICML2025/audio_speech/musecontrollite_multifunctional_music_generation_with_lightweight_conditioners/)  
 
 ---
 

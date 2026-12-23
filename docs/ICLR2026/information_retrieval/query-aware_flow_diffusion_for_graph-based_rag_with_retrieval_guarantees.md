@@ -13,8 +13,12 @@ tags:
   - "Text-to-SQL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Query-Aware Flow Diffusion for Graph-Based RAG with Retrieval Guarantees
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/](https://papernotes.org/ICLR2026/information_retrieval/query-aware_flow_diffusion_for_graph-based_rag_with_retrieval_guarantees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n28wnc2QTc](https://openreview.net/forum?id=n28wnc2QTc)  
 **代码**: 待确认（仅提供 Project Page）  

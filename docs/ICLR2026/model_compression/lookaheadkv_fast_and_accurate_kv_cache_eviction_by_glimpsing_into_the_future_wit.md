@@ -13,8 +13,12 @@ tags:
   - "长上下文推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LookaheadKV: Fast and Accurate KV Cache Eviction by Glimpsing into the Future without Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/](https://papernotes.org/ICLR2026/model_compression/lookaheadkv_fast_and_accurate_kv_cache_eviction_by_glimpsing_into_the_future_wit/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.10899](https://arxiv.org/abs/2603.10899)  
 **代码**: [GitHub](https://github.com/SamsungLabs/LookaheadKV)  

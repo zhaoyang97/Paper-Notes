@@ -13,8 +13,12 @@ tags:
   - "planning domains"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Satisficing and Optimal Generalised Planning via Goal Regression (Extended Version)
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/](https://papernotes.org/AAAI2026/model_compression/satisficing_and_optimal_generalised_planning_via_goal_regression_extended_versio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11095](https://arxiv.org/abs/2511.11095)  
 **代码**: [https://github.com/dillonzchen/moose](https://github.com/dillonzchen/moose)  

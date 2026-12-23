@@ -13,8 +13,12 @@ tags:
   - "步骤级优势"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reinforcement Learning with Implicit Step Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/](https://papernotes.org/ICLR2026/llm_reasoning/agentic_reinforcement_learning_with_implicit_step_rewards/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ooROvpmxMV](https://openreview.net/forum?id=ooROvpmxMV)  
 **代码**: https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/CharacterRL-iStar  

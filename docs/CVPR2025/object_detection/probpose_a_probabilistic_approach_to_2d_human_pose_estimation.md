@@ -13,8 +13,12 @@ tags:
   - "标定概率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProbPose: A Probabilistic Approach to 2D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/](https://papernotes.org/CVPR2025/object_detection/probpose_a_probabilistic_approach_to_2d_human_pose_estimation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02254](https://arxiv.org/abs/2412.02254)  
 **代码**: [https://MiraPurkrabek.github.io/ProbPose/](https://MiraPurkrabek.github.io/ProbPose/)  

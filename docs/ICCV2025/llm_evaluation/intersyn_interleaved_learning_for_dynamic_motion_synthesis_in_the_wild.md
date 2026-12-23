@@ -13,8 +13,12 @@ tags:
   - "动作协调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/](https://papernotes.org/ICCV2025/llm_evaluation/intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.10297](https://arxiv.org/abs/2508.10297)  
 **代码**: 未公开（计划开源）  

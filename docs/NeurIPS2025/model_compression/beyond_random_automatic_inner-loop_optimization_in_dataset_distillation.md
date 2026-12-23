@@ -13,8 +13,12 @@ tags:
   - "patch语义保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Random: Automatic Inner-Loop Optimization in Dataset Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/](https://papernotes.org/NeurIPS2025/model_compression/beyond_random_automatic_inner-loop_optimization_in_dataset_distillation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04838](https://arxiv.org/abs/2510.04838)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "运动合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Scale Autoregressive Models for Text-to-Motion Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/](https://papernotes.org/CVPR2026/human_understanding/next-scale_autoregressive_models_for_text-to-motion_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03799](https://arxiv.org/abs/2604.03799)  
 **代码**: 见项目主页  

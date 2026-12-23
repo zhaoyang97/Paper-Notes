@@ -13,8 +13,12 @@ tags:
   - "噪声消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reverse Preference Optimization for Complex Instruction Following
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/](https://papernotes.org/ACL2025/llm_alignment/reverse_preference_optimization_for_complex_instruction_following/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.22172](https://arxiv.org/abs/2505.22172)  
 **代码**: 未公开  

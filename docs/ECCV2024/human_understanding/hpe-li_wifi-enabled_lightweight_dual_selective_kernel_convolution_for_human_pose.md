@@ -13,8 +13,12 @@ tags:
   - "Channel State Information"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HPE-Li: WiFi-Enabled Lightweight Dual Selective Kernel Convolution for Human Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/](https://papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解 / 姿态估计  

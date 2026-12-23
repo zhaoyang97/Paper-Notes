@@ -13,8 +13,12 @@ tags:
   - "训练免费"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SSG: Scaled Spatial Guidance for Multi-Scale Visual Autoregressive Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/](https://papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.05534](https://arxiv.org/abs/2602.05534)  
 **代码**: [GitHub](https://github.com/Youngwoo-git/SSG)  

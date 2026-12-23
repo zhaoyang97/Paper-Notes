@@ -13,8 +13,12 @@ tags:
   - "结构化视觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamStruct: Understanding Slides and User Interfaces via Synthetic Data Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/](https://papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)  
 **会议**: ECCV 2024  
 **arXiv**: [2410.00201](https://arxiv.org/abs/2410.00201)  
 **代码**: 无  

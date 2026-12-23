@@ -13,8 +13,12 @@ tags:
   - "成本-精度权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIM: Hybrid Inference via Targeted Stepwise Routing in Multi-Step Reasoning Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/](https://papernotes.org/ICLR2026/llm_reasoning/trim_hybrid_inference_via_targeted_stepwise_routing_in_multi-step_reasoning_task/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MoKrugWUfC](https://openreview.net/forum?id=MoKrugWUfC)  
 **代码**: 无  

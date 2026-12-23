@@ -13,8 +13,12 @@ tags:
   - "分组自蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/](https://papernotes.org/ACL2026/recommender/hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2605.11662](https://arxiv.org/abs/2605.11662)  
 **代码**: HSUGA (GitHub, 名称已给但链接未在原文 PDF 中给出)  

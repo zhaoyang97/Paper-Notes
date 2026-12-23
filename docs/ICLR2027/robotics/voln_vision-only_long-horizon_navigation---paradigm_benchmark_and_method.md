@@ -13,8 +13,12 @@ tags:
   - "闭环轨迹规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VoLN: Vision-Only Long-Horizon Navigation---Paradigm, Benchmark, and Method
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/](https://papernotes.org/ICLR2027/robotics/voln_vision-only_long-horizon_navigation---paradigm_benchmark_and_method/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.21400](https://arxiv.org/abs/2607.21400)  
 **OpenReview**: [https://openreview.net/forum?id=zExAi2JK6f](https://openreview.net/forum?id=zExAi2JK6f)  

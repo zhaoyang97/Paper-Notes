@@ -13,8 +13,12 @@ tags:
   - "字典学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bilinear autoencoders find interpretable manifolds
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/](https://papernotes.org/ICLR2027/interpretability/bilinear_autoencoders_find_interpretable_manifolds/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08891](https://arxiv.org/abs/2605.08891)  
 **OpenReview**: [https://openreview.net/forum?id=8DjmmLUDAy](https://openreview.net/forum?id=8DjmmLUDAy)  

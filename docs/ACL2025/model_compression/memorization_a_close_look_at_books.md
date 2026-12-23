@@ -13,8 +13,12 @@ tags:
   - "LoRA 权重分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorization: A Close Look at Books
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/](https://papernotes.org/ACL2025/model_compression/memorization_a_close_look_at_books/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.12549](https://arxiv.org/abs/2504.12549)  
 **代码**: 无  

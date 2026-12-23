@@ -15,8 +15,12 @@ tags:
   - "机器遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hubble: A Model Suite to Advance the Study of LLM Memorization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/](https://papernotes.org/ICLR2026/llm_safety/hubble_a_model_suite_to_advance_the_study_of_llm_memorization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZfdnZhOP0k](https://openreview.net/forum?id=ZfdnZhOP0k)  
 **代码**: [https://allegro-lab.github.io/hubble/](https://allegro-lab.github.io/hubble/)  

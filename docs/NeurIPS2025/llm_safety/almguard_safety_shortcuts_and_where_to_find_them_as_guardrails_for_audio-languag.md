@@ -13,8 +13,12 @@ tags:
   - "ALM防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALMGuard: Safety Shortcuts and Where to Find Them as Guardrails for Audio-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/](https://papernotes.org/NeurIPS2025/llm_safety/almguard_safety_shortcuts_and_where_to_find_them_as_guardrails_for_audio-languag/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26096](https://arxiv.org/abs/2510.26096)  
 **代码**: [GitHub](https://github.com/WeifeiJin/ALMGuard)  

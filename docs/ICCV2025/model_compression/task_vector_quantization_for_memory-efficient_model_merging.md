@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Vector Quantization for Memory-Efficient Model Merging
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/](https://papernotes.org/ICCV2025/model_compression/task_vector_quantization_for_memory-efficient_model_merging/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.06921](https://arxiv.org/abs/2503.06921)  
 **代码**: [https://aim-skku.github.io/TVQ/](https://aim-skku.github.io/TVQ/)  

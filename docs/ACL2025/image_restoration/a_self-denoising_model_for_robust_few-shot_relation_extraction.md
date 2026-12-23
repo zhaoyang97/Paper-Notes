@@ -13,8 +13,12 @@ tags:
   - "自去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Denoising Model for Robust Few-Shot Relation Extraction
 
+**网页版**: [https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/](https://papernotes.org/ACL2025/image_restoration/a_self-denoising_model_for_robust_few-shot_relation_extraction/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 图像复原  

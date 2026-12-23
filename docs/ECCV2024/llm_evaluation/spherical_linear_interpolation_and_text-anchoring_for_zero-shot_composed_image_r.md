@@ -13,8 +13,12 @@ tags:
   - "CLIP/BLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Linear Interpolation and Text-Anchoring for Zero-shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/](https://papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)  
 **会议**: ECCV 2024  
 **arXiv**: [2405.00571](https://arxiv.org/abs/2405.00571)  
 **代码**: 未提供  

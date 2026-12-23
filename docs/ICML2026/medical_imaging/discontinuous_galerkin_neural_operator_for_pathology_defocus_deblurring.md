@@ -13,8 +13,12 @@ tags:
   - "界面通量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/](https://papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23282](https://arxiv.org/abs/2605.23282)  
 **代码**: https://github.com/DeepMed-Lab-ECNU/Single-Image-Deblur  

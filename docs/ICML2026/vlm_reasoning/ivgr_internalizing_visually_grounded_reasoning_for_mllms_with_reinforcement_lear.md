@@ -13,8 +13,12 @@ tags:
   - "一致性奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iVGR: Internalizing Visually Grounded Reasoning for MLLMs with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/](https://papernotes.org/ICML2026/vlm_reasoning/ivgr_internalizing_visually_grounded_reasoning_for_mllms_with_reinforcement_lear/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31096](https://arxiv.org/abs/2605.31096)  
 **代码**: https://visual-ai.github.io/ivgr/ (项目页)  

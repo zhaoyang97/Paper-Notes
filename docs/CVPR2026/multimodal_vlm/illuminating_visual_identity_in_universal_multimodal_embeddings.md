@@ -13,8 +13,12 @@ tags:
   - "基准构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Illuminating Visual Identity in Universal Multimodal Embeddings
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/](https://papernotes.org/CVPR2026/multimodal_vlm/illuminating_visual_identity_in_universal_multimodal_embeddings/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Illuminating_Visual_Identity_in_Universal_Multimodal_Embeddings_CVPR_2026_paper.html)  
 **代码**: 论文称将开源 data / models / code（未给出 URL）  

@@ -13,8 +13,12 @@ tags:
   - "随机效用理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Perturbed Dynamic Time Warping: A Probabilistic Framework and Generalized Variants
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/](https://papernotes.org/ICLR2026/time_series/perturbed_dynamic_time_warping_a_probabilistic_framework_and_generalized_variant/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gxCOTacltM](https://openreview.net/forum?id=gxCOTacltM)  
 **代码**: 随补充材料提供（UCR 数据集公开）  

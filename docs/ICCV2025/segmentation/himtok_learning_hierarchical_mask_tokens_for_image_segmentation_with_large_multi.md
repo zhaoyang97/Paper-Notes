@@ -13,8 +13,12 @@ tags:
   - "视觉定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiMTok: Learning Hierarchical Mask Tokens for Image Segmentation with Large Multimodal Model
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/](https://papernotes.org/ICCV2025/segmentation/himtok_learning_hierarchical_mask_tokens_for_image_segmentation_with_large_multi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.13026](https://arxiv.org/abs/2503.13026)  
 **代码**: [github.com/yayafengzi/LMM-HiMTok](https://github.com/yayafengzi/LMM-HiMTok)  

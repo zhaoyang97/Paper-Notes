@@ -13,8 +13,12 @@ tags:
   - "权重衰减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Gradient Orthogonalization for Deep Learning via Non-Euclidean Trust-Region Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/](https://papernotes.org/NeurIPS2026/optimization/understanding_gradient_orthogonalization_for_deep_learning_via_non-euclidean_tru/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2503.12645](https://arxiv.org/abs/2503.12645)  
 **领域**: 优化算法 / Optimization  

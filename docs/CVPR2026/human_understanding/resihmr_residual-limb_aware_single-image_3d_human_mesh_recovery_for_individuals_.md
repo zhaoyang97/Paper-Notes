@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResiHMR: Residual-Limb Aware Single-Image 3D Human Mesh Recovery for Individuals with Limb Loss
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/](https://papernotes.org/CVPR2026/human_understanding/resihmr_residual-limb_aware_single-image_3d_human_mesh_recovery_for_individuals_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.28025](https://arxiv.org/abs/2604.28025)  
 **代码**: 无（论文提及 project page，未给出仓库）  

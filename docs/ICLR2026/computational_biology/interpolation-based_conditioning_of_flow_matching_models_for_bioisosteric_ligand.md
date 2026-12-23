@@ -13,8 +13,12 @@ tags:
   - "SemlaFlow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpolation-Based Conditioning of Flow Matching Models for Bioisosteric Ligand Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/](https://papernotes.org/ICLR2026/computational_biology/interpolation-based_conditioning_of_flow_matching_models_for_bioisosteric_ligand/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=b1HJLCzYN5](https://openreview.net/forum?id=b1HJLCzYN5)  
 **代码**: [https://github.com/oxpig/cond-semla](https://github.com/oxpig/cond-semla)  

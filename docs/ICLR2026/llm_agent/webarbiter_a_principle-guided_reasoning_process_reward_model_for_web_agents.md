@@ -14,8 +14,12 @@ tags:
   - "推理蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebArbiter: A Principle-Guided Reasoning Process Reward Model for Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/](https://papernotes.org/ICLR2026/llm_agent/webarbiter_a_principle-guided_reasoning_process_reward_model_for_web_agents/)  
 **会议**: ICLR2026  
 **arXiv**: [2601.21872](https://arxiv.org/abs/2601.21872)  
 **代码**: [WebArbiter Project Page](https://webarbiter.github.io/)  

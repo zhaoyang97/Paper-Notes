@@ -13,8 +13,12 @@ tags:
   - "三角网格"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PaNDaS: Learnable Shape Interpolation Modeling with Localized Control
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/](https://papernotes.org/CVPR2026/3d_generation/pandas_learnable_shape_interpolation_modeling_with_localized_control/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Besnier_PaNDaS_Learnable_Shape_Interpolation_Modeling_with_Localized_Control_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://daidedou.sorpi.fr/publication/pandas ）  

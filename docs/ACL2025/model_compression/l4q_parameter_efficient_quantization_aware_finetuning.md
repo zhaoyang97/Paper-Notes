@@ -13,8 +13,12 @@ tags:
   - "LLM压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L4Q: Parameter Efficient Quantization-Aware Fine-Tuning on Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/](https://papernotes.org/ACL2025/model_compression/l4q_parameter_efficient_quantization_aware_finetuning/)  
 **会议**: ACL 2025  
 **arXiv**: [2402.04902](https://arxiv.org/abs/2402.04902)  
 **领域**: 模型压缩 / 大语言模型量化 / 参数高效微调  

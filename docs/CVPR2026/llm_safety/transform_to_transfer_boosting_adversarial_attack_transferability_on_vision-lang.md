@@ -13,8 +13,12 @@ tags:
   - "跨架构迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transform to Transfer: Boosting Adversarial Attack Transferability on Vision-Language Pre-training Models
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/](https://papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Transform_to_Transfer_Boosting_Adversarial_Attack_Transferability_on_Vision-Language_Pre-training_CVPR_2026_paper.html)  
 **领域**: 安全  

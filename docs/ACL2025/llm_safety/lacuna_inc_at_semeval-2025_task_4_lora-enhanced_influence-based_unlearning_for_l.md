@@ -8,8 +8,12 @@ tags:
   - "LLM安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/lacuna_inc_at_semeval-2025_task_4_lora-enhanced_influence-based_unlearning_for_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lacuna Inc. at SemEval-2025 Task 4: LoRA-Enhanced Influence-Based Unlearning for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/lacuna_inc_at_semeval-2025_task_4_lora-enhanced_influence-based_unlearning_for_l/](https://papernotes.org/ACL2025/llm_safety/lacuna_inc_at_semeval-2025_task_4_lora-enhanced_influence-based_unlearning_for_l/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04044](https://arxiv.org/abs/2506.04044)  
 **代码**: 无  

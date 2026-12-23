@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAG-GNN: Semantic-Aware Guided GNN for Descriptor-Free 2D-3D Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/](https://papernotes.org/CVPR2026/localization_slam/sag-gnn_semantic-aware_guided_gnn_for_descriptor-free_2d-3d_matching/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_SAG-GNN_Semantic-Aware_Guided_GNN_for_Descriptor-Free_2D-3D_Matching_CVPR_2026_paper.html)  
 **代码**: https://github.com/tinxu0203/SAG-GNN  

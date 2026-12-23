@@ -13,8 +13,12 @@ tags:
   - "持续预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nested Sparsity for Scalable Pretraining and Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/](https://papernotes.org/ICLR2027/llm_pretraining/nested_sparsity_for_scalable_pretraining_and_continual_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31818](https://arxiv.org/abs/2610.31818)  
 **OpenReview**: [https://openreview.net/forum?id=iSO6eRGxSg](https://openreview.net/forum?id=iSO6eRGxSg)  

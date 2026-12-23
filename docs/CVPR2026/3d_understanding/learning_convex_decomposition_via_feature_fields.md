@@ -13,8 +13,12 @@ tags:
   - "物理仿真加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Convex Decomposition via Feature Fields
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/](https://papernotes.org/CVPR2026/3d_understanding/learning_convex_decomposition_via_feature_fields/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Learning_Convex_Decomposition_via_Feature_Fields_CVPR_2026_paper.html)  
 **代码**: 无（项目页 <https://research.nvidia.com/labs/sil/projects/learning-convex-decomp/>）  

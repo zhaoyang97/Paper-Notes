@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the SFT Plateau: Multimodal Structured Reinforcement Learning for Chart-to-Code Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/](https://papernotes.org/ICLR2026/multimodal_vlm/breaking_the_sft_plateau_multimodal_structured_reinforcement_learning_for_chart-/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.13587](https://arxiv.org/abs/2508.13587)  
 **代码**: [GitHub](https://github.com/DocTron-hub/MSRL)  

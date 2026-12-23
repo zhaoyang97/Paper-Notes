@@ -13,8 +13,12 @@ tags:
   - "NeRF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lagrangian Hashing for Compressed Neural Field Representations
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/](https://papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.05334](https://arxiv.org/abs/2409.05334)  
 **代码**: [https://theialab.github.io/laghashes/](https://theialab.github.io/laghashes/)  

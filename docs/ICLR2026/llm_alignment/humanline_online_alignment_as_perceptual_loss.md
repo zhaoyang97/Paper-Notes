@@ -17,8 +17,12 @@ tags:
   - "剪裁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Humanline: Online Alignment as Perceptual Loss
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/](https://papernotes.org/ICLR2026/llm_alignment/humanline_online_alignment_as_perceptual_loss/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FONB5dIxSB](https://openreview.net/forum?id=FONB5dIxSB)  
 **代码**: 待确认  

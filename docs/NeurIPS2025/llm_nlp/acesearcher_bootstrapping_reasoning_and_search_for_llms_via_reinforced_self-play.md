@@ -13,8 +13,12 @@ tags:
   - "迭代DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AceSearcher: Bootstrapping Reasoning and Search for LLMs via Reinforced Self-Play
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/](https://papernotes.org/NeurIPS2025/llm_nlp/acesearcher_bootstrapping_reasoning_and_search_for_llms_via_reinforced_self-play/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.24193](https://arxiv.org/abs/2509.24193)  
 **代码**: [GitHub](https://github.com/ritaranx/AceSearcher/) / [HuggingFace](https://huggingface.co/AceSearcher)  

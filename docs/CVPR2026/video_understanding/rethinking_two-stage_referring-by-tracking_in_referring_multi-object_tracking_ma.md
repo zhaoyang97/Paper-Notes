@@ -13,8 +13,12 @@ tags:
   - "语言条件增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexHook: Rethinking Two-Stage Referring-by-Tracking in RMOT
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/](https://papernotes.org/CVPR2026/video_understanding/rethinking_two-stage_referring-by-tracking_in_referring_multi-object_tracking_ma/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.07516](https://arxiv.org/abs/2503.07516)  
 **代码**: [GitHub](https://github.com/buptLwz/FlexHook)  

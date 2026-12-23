@@ -13,8 +13,12 @@ tags:
   - "incomplete information game"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far Are LLMs from Professional Poker Players? Revisiting Game-Theoretic Reasoning with Agentic Tool Use
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/](https://papernotes.org/ICLR2026/llm_nlp/how_far_are_llms_from_professional_poker_players_revisiting_game-theoretic_reaso/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00528](https://arxiv.org/abs/2602.00528)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "异构证据融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MASS-RAG: Multi-Agent Synthesis Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/](https://papernotes.org/ACL2026/information_retrieval/mass-rag_multi-agent_synthesis_retrieval-augmented_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18509](https://arxiv.org/abs/2604.18509)  
 **代码**: 无  

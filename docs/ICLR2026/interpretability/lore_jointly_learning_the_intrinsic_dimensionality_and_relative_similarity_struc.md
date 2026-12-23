@@ -14,8 +14,12 @@ tags:
   - "低秩正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LORE: Jointly Learning the Intrinsic Dimensionality and Relative Similarity Structure from Ordinal Data
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/](https://papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.04192](https://arxiv.org/abs/2602.04192)  
 **代码**: [GitHub](https://github.com/vivek2000anand/lore_iclr)  

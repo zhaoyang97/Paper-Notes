@@ -13,8 +13,12 @@ tags:
   - "卷积核微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalized Tensor-based Parameter-Efficient Fine-Tuning via Lie Group Transformations
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/](https://papernotes.org/ICCV2025/model_compression/generalized_tensor-based_parameter-efficient_fine-tuning_via_lie_group_transform/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.00851](https://arxiv.org/abs/2504.00851)  
 **代码**: [https://github.com/Chongjie-Si/Subspace-Tuning](https://github.com/Chongjie-Si/Subspace-Tuning)  

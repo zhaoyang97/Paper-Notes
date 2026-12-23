@@ -13,8 +13,12 @@ tags:
   - "技能解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDCR: Perception-Decomposed Confidence Reward for Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/](https://papernotes.org/CVPR2026/vlm_reasoning/pdcr_perception-decomposed_confidence_reward_for_vision-language_reasoning/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.13467](https://arxiv.org/abs/2605.13467)  
 **代码**: https://github.com/hee-suk-yoon/PDCR  

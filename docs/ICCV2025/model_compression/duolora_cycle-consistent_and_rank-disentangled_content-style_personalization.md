@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoLoRA: Cycle-Consistent and Rank-Disentangled Content-Style Personalization
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/](https://papernotes.org/ICCV2025/model_compression/duolora_cycle-consistent_and_rank-disentangled_content-style_personalization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.13206](https://arxiv.org/abs/2504.13206)  
 **代码**: 无  

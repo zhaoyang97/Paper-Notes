@@ -13,8 +13,12 @@ tags:
   - "阿片类药物危机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OIDA-QA: A Multimodal Benchmark for Analyzing the Opioid Industry Documents Archive
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/](https://papernotes.org/AAAI2026/multimodal_vlm/oida-qa_a_multimodal_benchmark_for_analyzing_the_opioid_industry_documents_archi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09914](https://arxiv.org/abs/2511.09914)  
 **代码**: [HuggingFace](https://huggingface.co/datasets/opioidarchive/oida-qa)  

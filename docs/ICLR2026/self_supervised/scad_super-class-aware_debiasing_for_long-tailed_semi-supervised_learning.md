@@ -13,8 +13,12 @@ tags:
   - "局部类别不均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCAD: Super-Class-Aware Debiasing for Long-Tailed Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/scad_super-class-aware_debiasing_for_long-tailed_semi-supervised_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aSCtAZEcRa](https://openreview.net/forum?id=aSCtAZEcRa)  
 **代码**: https://github.com/aitrics-tom/SCAD  

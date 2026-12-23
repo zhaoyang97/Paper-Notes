@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoSense: Exploring Temporal Understanding in Large Language Models with Time Intervals of Events
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/](https://papernotes.org/ACL2025/llm_nlp/chronosense_exploring_temporal_understanding_in_large_language_models_with_time_/)  
 **会议**: ACL2025  
 **arXiv**: [2501.03040](https://arxiv.org/abs/2501.03040)  
 **代码**: [duyguislakoglu/chronosense](https://github.com/duyguislakoglu/chronosense)  

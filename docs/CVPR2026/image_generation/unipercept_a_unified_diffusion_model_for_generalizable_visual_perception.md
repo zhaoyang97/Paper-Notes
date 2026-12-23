@@ -13,8 +13,12 @@ tags:
   - "Rectified Flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniPercept: A Unified Diffusion Model for Generalizable Visual Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/](https://papernotes.org/CVPR2026/image_generation/unipercept_a_unified_diffusion_model_for_generalizable_visual_perception/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html)  
 **代码**: 项目页 https://VIPL-GENUN.github.io/Project-UniPercept （代码待确认）  

@@ -14,8 +14,12 @@ tags:
   - "模型多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIVERSE: Disagreement-Inducing Vector Evolution for Rashomon Set Exploration
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/](https://papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kQjSUHC84V](https://openreview.net/forum?id=kQjSUHC84V)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "端到端训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaViL: Rethinking Scaling Properties of Native Multimodal Large Language Models under Data Constraints
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/](https://papernotes.org/NeurIPS2025/multimodal_vlm/navil_rethinking_scaling_properties_of_native_multimodal_large_language_models_u/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08565](https://arxiv.org/abs/2510.08565)  
 **代码**: [GitHub](https://github.com/OpenGVLab/NaViL)  

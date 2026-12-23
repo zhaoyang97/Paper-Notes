@@ -12,8 +12,12 @@ tags:
   - "多相机数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCamMaster: Camera-Controlled Generative Rendering from A Single Video
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/](https://papernotes.org/ICCV2025/video_generation/recammaster_camera-controlled_generative_rendering_from_a_single_video/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11647](https://arxiv.org/abs/2503.11647)  
 **代码**: [https://github.com/KwaiVGI/ReCamMaster](https://github.com/KwaiVGI/ReCamMaster)  

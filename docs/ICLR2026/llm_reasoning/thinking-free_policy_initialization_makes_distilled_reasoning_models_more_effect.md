@@ -13,8 +13,12 @@ tags:
   - "token 效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking-Free Policy Initialization Makes Distilled Reasoning Models More Effective and Efficient Reasoners
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/](https://papernotes.org/ICLR2026/llm_reasoning/thinking-free_policy_initialization_makes_distilled_reasoning_models_more_effect/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RKYO6R8Jgb](https://openreview.net/forum?id=RKYO6R8Jgb)  
 **代码**: 有（论文提供 GitHub 仓库与 HuggingFace 模型链接）  

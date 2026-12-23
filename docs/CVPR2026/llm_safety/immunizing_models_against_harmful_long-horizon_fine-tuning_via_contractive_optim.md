@@ -13,8 +13,12 @@ tags:
   - "无Hessian"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Immunizing Models Against Harmful Long-Horizon Fine-Tuning via Contractive Optimization Dynamics
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/](https://papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarker_Immunizing_Models_Against_Harmful_Long-Horizon_Fine-Tuning_via_Contractive_Optimization_Dynamics_CVPR_2026_paper.html)  
 **代码**: 待确认  

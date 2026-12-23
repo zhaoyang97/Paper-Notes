@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rejection Sampling IMLE: Designing Priors for Better Few-Shot Image Synthesis
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/](https://papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.17439](https://arxiv.org/abs/2409.17439)  
 **领域**: 图像生成

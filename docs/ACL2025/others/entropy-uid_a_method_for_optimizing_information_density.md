@@ -12,8 +12,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropy-UID: A Method for Optimizing Information Density
 
+**网页版**: [https://papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/](https://papernotes.org/ACL2025/others/entropy-uid_a_method_for_optimizing_information_density/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14366](https://arxiv.org/abs/2502.14366)  
 **代码**: 无  

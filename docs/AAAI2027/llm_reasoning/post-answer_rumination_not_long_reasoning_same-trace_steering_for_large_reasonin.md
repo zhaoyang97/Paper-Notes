@@ -13,8 +13,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Post-Answer Rumination, Not Long Reasoning: Same-Trace Steering for Large Reasoning Models
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/](https://papernotes.org/AAAI2027/llm_reasoning/post-answer_rumination_not_long_reasoning_same-trace_steering_for_large_reasonin/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11290](https://arxiv.org/abs/2612.11290)  
 **代码**: [https://github.com/potato0o/post-answer-rumination-rift](https://github.com/potato0o/post-answer-rumination-rift)  

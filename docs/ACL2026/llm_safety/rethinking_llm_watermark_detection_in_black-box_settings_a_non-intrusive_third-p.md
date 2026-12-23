@@ -13,8 +13,12 @@ tags:
   - "代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking LLM Watermark Detection in Black-Box Settings: A Non-Intrusive Third-Party Framework
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/](https://papernotes.org/ACL2026/llm_safety/rethinking_llm_watermark_detection_in_black-box_settings_a_non-intrusive_third-p/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.14968](https://arxiv.org/abs/2603.14968)  
 **代码**: 无  

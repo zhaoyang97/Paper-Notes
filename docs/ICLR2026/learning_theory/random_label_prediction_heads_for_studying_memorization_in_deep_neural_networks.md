@@ -14,8 +14,12 @@ tags:
   - "探针"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Label Prediction Heads for Studying Memorization in Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/](https://papernotes.org/ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBknFL81JO](https://openreview.net/forum?id=qBknFL81JO)  
 **代码**: https://github.com/MarlonBecker/RandomLabelHeads  

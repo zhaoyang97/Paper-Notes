@@ -13,8 +13,12 @@ tags:
   - "高斯表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-REX: Differentiable Real-to-Sim-to-Real Engine for Learning Dexterous Grasping
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/](https://papernotes.org/ICLR2026/robotics/d-rex_differentiable_real-to-sim-to-real_engine_for_learning_dexterous_grasping/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01151](https://arxiv.org/abs/2603.01151)  
 **代码**: [drex.github.io](https://drex.github.io)  

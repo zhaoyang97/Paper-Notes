@@ -13,8 +13,12 @@ tags:
   - "时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QA-TIGER: Question-Aware Gaussian Experts for Audio-Visual Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/](https://papernotes.org/CVPR2025/video_understanding/question-aware_gaussian_experts_for_audio-visual_question_answering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04459](https://arxiv.org/abs/2503.04459)  
 **代码**: [项目页面](https://aim-skku.github.io/QA-TIGER/)  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/](https://papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.19656](https://arxiv.org/abs/2605.19656)  
 **代码**: https://nianticspatial.github.io/cross-view-splatter/ (有)  

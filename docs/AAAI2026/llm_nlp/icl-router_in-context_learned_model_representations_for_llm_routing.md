@@ -13,8 +13,12 @@ tags:
   - "LLM协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ICL-Router: In-Context Learned Model Representations for LLM Routing
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/](https://papernotes.org/AAAI2026/llm_nlp/icl-router_in-context_learned_model_representations_for_llm_routing/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.09719](https://arxiv.org/abs/2510.09719)  
 **代码**: [GitHub](https://github.com/lalalamdbf/ICL-Router)  

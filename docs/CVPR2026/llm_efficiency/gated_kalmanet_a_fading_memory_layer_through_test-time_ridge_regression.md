@@ -13,8 +13,12 @@ tags:
   - "长上下文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated KalmaNet: A Fading Memory Layer Through Test-Time Ridge Regression
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/](https://papernotes.org/CVPR2026/llm_efficiency/gated_kalmanet_a_fading_memory_layer_through_test-time_ridge_regression/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.21016](https://arxiv.org/abs/2511.21016)  
 **代码**: https://github.com/awslabs/hybrid-model-factory (有)  

@@ -13,8 +13,12 @@ tags:
   - "character control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMGDiff: Soccer Motion Generation using Diffusion Probabilistic Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/](https://papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16216](https://arxiv.org/abs/2411.16216)  
 **代码**: [https://github.com/SMGDiff/SMGDiff](https://github.com/SMGDiff/SMGDiff)  

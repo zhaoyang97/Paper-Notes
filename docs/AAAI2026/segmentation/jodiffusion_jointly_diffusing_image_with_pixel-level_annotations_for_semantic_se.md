@@ -13,8 +13,12 @@ tags:
   - "潜在空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JoDiffusion: Jointly Diffusing Image with Pixel-Level Annotations for Semantic Segmentation Promotion
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/](https://papernotes.org/AAAI2026/segmentation/jodiffusion_jointly_diffusing_image_with_pixel-level_annotations_for_semantic_se/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.13014](https://arxiv.org/abs/2512.13014)  
 **作者**: Haoyu Wang, Lei Zhang (通讯), Wenrui Liu, Dengyang Jiang, Wei Wei (西北工业大学), Chen Ding

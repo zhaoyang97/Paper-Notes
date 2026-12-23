@@ -13,8 +13,12 @@ tags:
   - "reliable@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Reliability of Language Models in Instruction-Following
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/](https://papernotes.org/ACL2026/llm_evaluation/revisiting_the_reliability_of_language_models_in_instruction-following/)  
 **会议**: ACL2026  
 **arXiv**: [2512.14754](https://arxiv.org/abs/2512.14754)  
 **代码**: https://github.com/jianshuod/IFEval-pp  

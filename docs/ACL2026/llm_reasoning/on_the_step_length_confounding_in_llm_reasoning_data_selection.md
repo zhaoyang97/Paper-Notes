@@ -13,8 +13,12 @@ tags:
   - "因果去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Step Length Confounding in LLM Reasoning Data Selection
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/](https://papernotes.org/ACL2026/llm_reasoning/on_the_step_length_confounding_in_llm_reasoning_data_selection/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.06834](https://arxiv.org/abs/2604.06834)  
 **代码**: [GitHub](https://github.com/wangbing1416/ASLEC)  

@@ -13,8 +13,12 @@ tags:
   - "异构硬件放置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M*: A Modular, Extensible, Serving System for Multimodal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/](https://papernotes.org/NeurIPS2026/multimodal_vlm/m_a_modular_extensible_serving_system_for_multimodal_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.12688](https://arxiv.org/abs/2606.12688)  
 **OpenReview**: [https://openreview.net/forum?id=xwpS322agK](https://openreview.net/forum?id=xwpS322agK)  

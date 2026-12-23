@@ -13,8 +13,12 @@ tags:
   - "移动端任务自动化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent-SAMA: State-Aware Mobile Assistant
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/](https://papernotes.org/AAAI2026/llm_agent/agent-sama_state-aware_mobile_assistant/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.23596v3](https://arxiv.org/abs/2505.23596v3)  
 **代码**: [Zenodo](https://doi.org/10.5281/zenodo.15430187)  

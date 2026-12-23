@@ -13,8 +13,12 @@ tags:
   - "可解释表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning complete and explainable visual representations from itemized text supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Learning_complete_and_explainable_visual_representations_from_itemized_text_supervision_CVPR_2026_paper.html)  
 **代码**: https://github.com/MLNeurosurg/ItemizedCLIP  

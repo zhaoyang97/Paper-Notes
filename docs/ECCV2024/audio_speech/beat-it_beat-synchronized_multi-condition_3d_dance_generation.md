@@ -13,8 +13,12 @@ tags:
   - "3D Motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beat-It: Beat-Synchronized Multi-Condition 3D Dance Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/](https://papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.07554](https://arxiv.org/abs/2407.07554)  
 **代码**: [项目主页](https://zikaihuangscut.github.io/Beat-It/)  

@@ -13,8 +13,12 @@ tags:
   - "Behavior Cloning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TIMEWARP: Evaluating Web Agents by Revisiting the Past
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/](https://papernotes.org/NeurIPS2026/llm_agent/timewarp_evaluating_web_agents_by_revisiting_the_past/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.04949](https://arxiv.org/abs/2603.04949)  
 **代码**: [https://timewarp-web.github.io](https://timewarp-web.github.io)  

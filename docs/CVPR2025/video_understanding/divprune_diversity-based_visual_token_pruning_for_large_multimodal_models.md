@@ -13,8 +13,12 @@ tags:
   - "免微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/divprune_diversity-based_visual_token_pruning_for_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DivPrune: Diversity-Based Visual Token Pruning for Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/divprune_diversity-based_visual_token_pruning_for_large_multimodal_models/](https://papernotes.org/CVPR2025/video_understanding/divprune_diversity-based_visual_token_pruning_for_large_multimodal_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02175](https://arxiv.org/abs/2503.02175)  
 **代码**: [https://github.com/vbdi/divprune](https://github.com/vbdi/divprune)  

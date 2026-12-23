@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Adaptation of Pre-Trained Vision Transformer Underpinned by Approximation Theory
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/](https://papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13260](https://arxiv.org/abs/2507.13260)  
 **代码**: [Google Drive](https://drive.google.com/file/d/1rg3JYfkmeLGDbRWXspO22wxVspbtnthV/view?usp=drive_link)  

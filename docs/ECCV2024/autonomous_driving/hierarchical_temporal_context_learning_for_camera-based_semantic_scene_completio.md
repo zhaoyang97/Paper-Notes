@@ -13,8 +13,12 @@ tags:
   - "占据预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Temporal Context Learning for Camera-based Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02077](https://arxiv.org/abs/2407.02077)  
 **代码**: [https://github.com/Arlo0o/HTCL](https://github.com/Arlo0o/HTCL)  

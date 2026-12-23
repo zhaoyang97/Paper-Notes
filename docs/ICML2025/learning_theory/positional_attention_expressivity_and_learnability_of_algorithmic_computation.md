@@ -13,8 +13,12 @@ tags:
   - "泛化界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Positional Attention: Expressivity and Learnability of Algorithmic Computation
 
+**网页版**: [https://papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/](https://papernotes.org/ICML2025/learning_theory/positional_attention_expressivity_and_learnability_of_algorithmic_computation/)  
 **会议**: ICML2025  
 **arXiv**: [2410.01686](https://arxiv.org/abs/2410.01686)  
 **代码**: 待确认  

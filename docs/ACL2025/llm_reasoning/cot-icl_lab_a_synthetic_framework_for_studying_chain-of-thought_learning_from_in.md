@@ -14,8 +14,12 @@ tags:
   - "注意力图分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-ICL Lab: A Synthetic Framework for Studying Chain-of-Thought Learning from In-Context Demonstrations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/](https://papernotes.org/ACL2025/llm_reasoning/cot-icl_lab_a_synthetic_framework_for_studying_chain-of-thought_learning_from_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15132](https://arxiv.org/abs/2502.15132)  
 **代码**: [https://github.com/kvignesh1420/cot-icl-lab](https://github.com/kvignesh1420/cot-icl-lab)  

@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NL2Contact: Natural Language Guided 3D Hand-Object Contact Modeling with Diffusion Model
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/](https://papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.12727](https://arxiv.org/abs/2407.12727)  
 **领域**: 图像生成

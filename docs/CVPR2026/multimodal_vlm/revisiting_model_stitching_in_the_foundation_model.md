@@ -13,8 +13,12 @@ tags:
   - "多模态LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Model Stitching in the Foundation Model Era
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/](https://papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12433](https://arxiv.org/abs/2603.12433)  
 **代码**: 无  

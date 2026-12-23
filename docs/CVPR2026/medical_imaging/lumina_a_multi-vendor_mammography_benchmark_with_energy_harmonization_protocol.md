@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUMINA: A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/](https://papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.14644](https://arxiv.org/abs/2603.14644)  
 **代码**: [有](https://github.com/NUBagciLab/LUMINA)  

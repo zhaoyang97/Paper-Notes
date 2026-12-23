@@ -13,8 +13,12 @@ tags:
   - "Coverage Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Robust Hyper-Detailed Image Captioning: A Multiagent Approach and Dual Evaluation Metrics for Factuality and Coverage
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/](https://papernotes.org/ICML2025/multimodal_vlm/toward_robust_hyper-detailed_image_captioning_a_multiagent_approach_and_dual_eva/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.15484](https://arxiv.org/abs/2412.15484)  
 **代码**: [github.com/adobe-research/CapMAS](https://github.com/adobe-research/CapMAS)  

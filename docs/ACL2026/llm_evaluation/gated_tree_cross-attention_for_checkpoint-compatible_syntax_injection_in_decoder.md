@@ -13,8 +13,12 @@ tags:
   - "token update mask"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gated Tree Cross-Attention for Checkpoint-Compatible Syntax Injection in Decoder-Only LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/](https://papernotes.org/ACL2026/llm_evaluation/gated_tree_cross-attention_for_checkpoint-compatible_syntax_injection_in_decoder/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.15846](https://arxiv.org/abs/2602.15846)  
 **代码**: <https://github.com/Pineandgrass/GatedTreeCrossAttention>  

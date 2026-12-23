@@ -13,8 +13,12 @@ tags:
   - "多视图几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Direct Approach to Viewing Graph Solvability
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/](https://papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 几何匹配与定位  

@@ -14,8 +14,12 @@ tags:
   - "InfoNCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground What You See: Hallucination-Resistant MLLMs via Caption Feedback, Diversity-Aware Sampling, and Conflict Regularization
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/](https://papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.06224](https://arxiv.org/abs/2601.06224)  
 **代码**: [ZJU-OmniAI/OMNEX-VL](https://github.com/ZJU-OmniAI/OMNEX-VL)  

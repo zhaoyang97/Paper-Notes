@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyControl: Create Your Artwork with Versatile Control on Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/](https://papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)  
 **会议**: ECCV 2024  
 **arXiv**: [2406.18958](https://arxiv.org/abs/2406.18958)  
 **代码**: [https://any-control.github.io](https://any-control.github.io)  

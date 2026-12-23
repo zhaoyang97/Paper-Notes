@@ -13,8 +13,12 @@ tags:
   - "LLM评估器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Procedure: Substantive Fairness in Conformal Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/](https://papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/)  
 **会议**: ICML2026  
 **arXiv**: [2602.16794](https://arxiv.org/abs/2602.16794)  
 **代码**: https://github.com/layer6ai-labs/llm-in-the-loop-conformal-fairness  

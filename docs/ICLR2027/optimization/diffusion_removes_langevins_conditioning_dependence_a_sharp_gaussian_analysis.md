@@ -13,8 +13,12 @@ tags:
   - "隐式偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Removes Langevin's Conditioning Dependence: A Sharp Gaussian Analysis
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/](https://papernotes.org/ICLR2027/optimization/diffusion_removes_langevins_conditioning_dependence_a_sharp_gaussian_analysis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12052](https://arxiv.org/abs/2610.12052)  
 **OpenReview**: [https://openreview.net/forum?id=RXeO3Tz7GR](https://openreview.net/forum?id=RXeO3Tz7GR)  

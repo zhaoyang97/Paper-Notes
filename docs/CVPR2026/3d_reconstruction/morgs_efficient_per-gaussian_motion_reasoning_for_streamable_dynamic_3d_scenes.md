@@ -13,8 +13,12 @@ tags:
   - "流式重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/morgs_efficient_per-gaussian_motion_reasoning_for_streamable_dynamic_3d_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_MoRGS_Efficient_Per-Gaussian_Motion_Reasoning_for_Streamable_Dynamic_3D_Scenes_CVPR_2026_paper.html)  
 **代码**: 待确认  

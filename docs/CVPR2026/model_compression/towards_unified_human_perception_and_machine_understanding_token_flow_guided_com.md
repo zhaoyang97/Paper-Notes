@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Unified Human Perception and Machine Understanding: Token Flow Guided Compression Framework
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/](https://papernotes.org/CVPR2026/model_compression/towards_unified_human_perception_and_machine_understanding_token_flow_guided_com/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Towards_Unified_Human_Perception_and_Machine_Understanding_Token_Flow_Guided_CVPR_2026_paper.html)  
 **领域**: 模型压缩 / 图像压缩  

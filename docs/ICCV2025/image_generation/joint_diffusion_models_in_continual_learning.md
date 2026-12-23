@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Diffusion Models in Continual Learning
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/](https://papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/)  
 
 | 信息 | 内容 |
 |------|------|

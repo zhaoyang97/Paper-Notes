@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveFlow: Rectified Flow Adaptation for Robust 3D Object Detection in Autonomous Driving
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/](https://papernotes.org/AAAI2026/autonomous_driving/driveflow_rectified_flow_adaptation_for_robust_3d_object_detection_in_autonomous/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18713](https://arxiv.org/abs/2511.18713)  
 **代码**: [有](https://github.com/Hongbin98/DriveFlow)  

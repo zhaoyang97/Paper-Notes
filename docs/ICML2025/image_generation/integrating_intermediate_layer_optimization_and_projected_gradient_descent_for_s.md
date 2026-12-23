@@ -15,8 +15,12 @@ tags:
   - "PGD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integrating Intermediate Layer Optimization and Projected Gradient Descent for Solving Inverse Problems with Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/](https://papernotes.org/ICML2025/image_generation/integrating_intermediate_layer_optimization_and_projected_gradient_descent_for_s/)  
 **会议**: ICML2025  
 **arXiv**: [2505.20789](https://arxiv.org/abs/2505.20789)  
 **代码**: [StarNextDay/DMILO](https://github.com/StarNextDay/DMILO)  

@@ -13,8 +13,12 @@ tags:
   - "跨被试泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-learning In-Context Enables Training-Free Cross Subject Brain Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/](https://papernotes.org/CVPR2026/medical_imaging/meta-learning_in-context_enables_training-free_cross_subject_brain_decoding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08537](https://arxiv.org/abs/2604.08537)  
 **代码**: [https://github.com/ezacngm/brainCodec](https://github.com/ezacngm/brainCodec)  

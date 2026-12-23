@@ -13,8 +13,12 @@ tags:
   - "领域基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TimeSeriesExamAgent: Creating Time Series Reasoning Benchmarks at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/](https://papernotes.org/ICLR2026/time_series/timeseriesexamagent_creating_time_series_reasoning_benchmarks_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DewXWSvQPH](https://openreview.net/forum?id=DewXWSvQPH)  
 **代码**: https://github.com/magwiazda/TimeSeriesExamAgent  

@@ -14,8 +14,12 @@ tags:
   - "去噪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/](https://papernotes.org/NeurIPS2025/image_restoration/the_effect_of_optimal_self-distillation_in_noisy_gaussian_mixture_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.16226](https://arxiv.org/abs/2501.16226)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "全身控制器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysMoDPO: Physically-Plausible Humanoid Motion with Preference Optimization
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/](https://papernotes.org/CVPR2025/human_understanding/physmodpo_physically-plausible_humanoid_motion_with_preference_optimization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13228](https://arxiv.org/abs/2603.13228)  
 **代码**: [https://mael-zys.github.io/PhysMoDPO/](https://mael-zys.github.io/PhysMoDPO/)  

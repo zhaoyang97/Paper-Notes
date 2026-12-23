@@ -13,8 +13,12 @@ tags:
   - "表征 vs 执行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Code Better Than Language for Algorithmic Reasoning?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/](https://papernotes.org/ICML2026/llm_reasoning/is_code_better_than_language_for_algorithmic_reasoning/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15589](https://arxiv.org/abs/2606.15589)  
 **代码**: https://github.com/TerryTong-Git/ToolProj  

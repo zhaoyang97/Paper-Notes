@@ -13,8 +13,12 @@ tags:
   - "continuous"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Locomotive Crowd Behavior Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/](https://papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04756](https://arxiv.org/abs/2504.04756)  
 **代码**: 无  

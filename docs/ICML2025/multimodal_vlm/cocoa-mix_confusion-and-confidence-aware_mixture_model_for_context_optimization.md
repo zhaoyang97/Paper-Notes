@@ -13,8 +13,12 @@ tags:
   - "泛化-专精平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/](https://papernotes.org/ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07484](https://arxiv.org/abs/2506.07484)  
 **代码**: [url-kaist/CoCoA-Mix](https://github.com/url-kaist/CoCoA-Mix)  

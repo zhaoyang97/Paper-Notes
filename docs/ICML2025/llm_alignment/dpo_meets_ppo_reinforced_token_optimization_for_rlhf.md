@@ -13,8 +13,12 @@ tags:
   - "MDP 建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPO Meets PPO: Reinforced Token Optimization for RLHF
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/](https://papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/)  
 **会议**: ICML 2025  
 **arXiv**: [2404.18922](https://arxiv.org/abs/2404.18922)  
 **代码**: [https://github.com/zkshan2002/RTO](https://github.com/zkshan2002/RTO)  

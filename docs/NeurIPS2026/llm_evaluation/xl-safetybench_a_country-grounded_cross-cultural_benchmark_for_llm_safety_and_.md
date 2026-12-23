@@ -13,8 +13,12 @@ tags:
   - "机器对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/](https://papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05662](https://arxiv.org/abs/2605.05662)  
 **代码**: [https://github.com/xxx](https://github.com/xxx)  

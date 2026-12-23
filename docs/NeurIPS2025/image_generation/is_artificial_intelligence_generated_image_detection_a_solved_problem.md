@@ -13,8 +13,12 @@ tags:
   - "泛化性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Artificial Intelligence Generated Image Detection a Solved Problem?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/](https://papernotes.org/NeurIPS2025/image_generation/is_artificial_intelligence_generated_image_detection_a_solved_problem/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12335](https://arxiv.org/abs/2505.12335)  
 **代码**: [HorizonTEL/AIGIBench](https://github.com/HorizonTEL/AIGIBench)  

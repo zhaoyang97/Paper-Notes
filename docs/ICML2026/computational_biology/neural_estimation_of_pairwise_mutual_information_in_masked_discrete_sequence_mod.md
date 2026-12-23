@@ -13,8 +13,12 @@ tags:
   - "Sudoku"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Estimation of Pairwise Mutual Information in Masked Discrete Sequence Models
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/](https://papernotes.org/ICML2026/computational_biology/neural_estimation_of_pairwise_mutual_information_in_masked_discrete_sequence_mod/)  
 **会议**: ICML2026  
 **arXiv**: [2605.20187](https://arxiv.org/abs/2605.20187)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Wasserstein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Generalized Bisimulation Metric of State Similarity between Markov Decision Processes: From Theoretical Propositions to Applications
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/)  
 **会议**: NeurIPS 2025 (Poster)  
 **arXiv**: [2509.18714](https://arxiv.org/abs/2509.18714)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "梯度冲突"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Synergizing Vision Foundation Models via Self-Organized Expert Specialization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/](https://papernotes.org/ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03444](https://arxiv.org/abs/2606.03444)  
 **代码**: https://github.com/robotyingtang/PRISM-VFM  

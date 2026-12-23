@@ -13,8 +13,12 @@ tags:
   - "交叉拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/](https://papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32006](https://arxiv.org/abs/2609.32006)  
 **OpenReview**: [https://openreview.net/forum?id=vRGJ2l85DH](https://openreview.net/forum?id=vRGJ2l85DH)  

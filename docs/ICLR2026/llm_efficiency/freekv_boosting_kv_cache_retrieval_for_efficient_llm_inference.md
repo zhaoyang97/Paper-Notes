@@ -13,8 +13,12 @@ tags:
   - "算法-系统协同优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeKV: Boosting KV Cache Retrieval for Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/](https://papernotes.org/ICLR2026/llm_efficiency/freekv_boosting_kv_cache_retrieval_for_efficient_llm_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wXAn7orB1H](https://openreview.net/forum?id=wXAn7orB1H)  
 **代码**: https://github.com/sjtu-zhao-lab/FreeKV  

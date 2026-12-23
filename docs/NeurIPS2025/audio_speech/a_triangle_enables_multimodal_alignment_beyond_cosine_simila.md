@@ -13,8 +13,12 @@ tags:
   - "视频文本检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A TRIANGLE Enables Multimodal Alignment Beyond Cosine Similarity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/](https://papernotes.org/NeurIPS2025/audio_speech/a_triangle_enables_multimodal_alignment_beyond_cosine_simila/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.24734](https://arxiv.org/abs/2509.24734)  
 **代码**: [https://github.com/ispamm/TRIANGLE/](https://github.com/ispamm/TRIANGLE/)  

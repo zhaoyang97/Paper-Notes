@@ -13,8 +13,12 @@ tags:
   - "偏好对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PathMind: A Retrieve-Prioritize-Reason Framework for Knowledge Graph Reasoning with Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/](https://papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.14256](https://arxiv.org/abs/2511.14256)  
 **代码**: [github.com/liuyudiy/PathMind](https://github.com/liuyudiy/PathMind)  

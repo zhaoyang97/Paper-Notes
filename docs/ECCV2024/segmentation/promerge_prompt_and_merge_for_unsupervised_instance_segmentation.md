@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProMerge: Prompt and Merge for Unsupervised Instance Segmentation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.18961](https://arxiv.org/abs/2409.18961)  
 **代码**: 无  

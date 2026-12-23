@@ -13,8 +13,12 @@ tags:
   - "傅里叶展开"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/](https://papernotes.org/ICML2025/object_detection/kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.00278](https://arxiv.org/abs/2411.00278)  
 **代码**: 无  

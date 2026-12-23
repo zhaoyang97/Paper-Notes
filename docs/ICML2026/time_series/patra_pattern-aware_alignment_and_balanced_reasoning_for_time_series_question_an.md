@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PATRA: Pattern-Aware Alignment and Balanced Reasoning for Time Series Question Answering
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/](https://papernotes.org/ICML2026/time_series/patra_pattern-aware_alignment_and_balanced_reasoning_for_time_series_question_an/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.23161](https://arxiv.org/abs/2602.23161)  
 **代码**: [github.com/decisionintelligence/PATRA](https://github.com/decisionintelligence/PATRA)  

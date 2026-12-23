@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consistent Time-of-Flight Depth Denoising via Graph-Informed Geometric Attention
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/](https://papernotes.org/ICCV2025/image_restoration/consistent_time-of-flight_depth_denoising_via_graph-informed_geometric_attention/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23542](https://arxiv.org/abs/2506.23542)  
 **代码**: [github.com/davidweidawang/GIGA-ToF](https://github.com/davidweidawang/GIGA-ToF)  

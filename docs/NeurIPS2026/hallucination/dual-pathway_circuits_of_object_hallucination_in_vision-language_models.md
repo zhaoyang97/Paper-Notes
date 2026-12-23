@@ -13,8 +13,12 @@ tags:
   - "环路干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Pathway Circuits of Object Hallucination in Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/](https://papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13156](https://arxiv.org/abs/2605.13156)  
 **代码**: [https://github.com/jiaxin26/DualPath-VLM](https://github.com/jiaxin26/DualPath-VLM)  

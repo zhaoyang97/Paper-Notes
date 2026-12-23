@@ -13,8 +13,12 @@ tags:
   - "模型溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM DNA: Tracing Model Evolution via Functional Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/](https://papernotes.org/ICLR2026/model_compression/llm_dna_tracing_model_evolution_via_functional_representations/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2509.24496](https://arxiv.org/abs/2509.24496)  
 **代码**: [GitHub](https://github.com/Xtra-Computing/LLM-DNA)  

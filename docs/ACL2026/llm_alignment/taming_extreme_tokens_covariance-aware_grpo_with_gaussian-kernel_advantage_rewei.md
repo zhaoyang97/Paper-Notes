@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Extreme Tokens: Covariance-Aware GRPO with Gaussian-Kernel Advantage Reweighting
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/](https://papernotes.org/ACL2026/llm_alignment/taming_extreme_tokens_covariance-aware_grpo_with_gaussian-kernel_advantage_rewei/)  
 **会议**: ACL2026  
 **arXiv**: [2605.11538](https://arxiv.org/abs/2605.11538)  
 **代码**: 未公开  

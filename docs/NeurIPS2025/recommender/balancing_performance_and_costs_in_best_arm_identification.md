@@ -13,8 +13,12 @@ tags:
   - "风险泛函"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing Performance and Costs in Best Arm Identification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/](https://papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.20583](https://arxiv.org/abs/2505.20583)  
 **代码**: 待确认  

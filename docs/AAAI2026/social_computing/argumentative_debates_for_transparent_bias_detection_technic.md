@@ -14,8 +14,12 @@ tags:
   - "辩论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Argumentative Debates for Transparent Bias Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/](https://papernotes.org/AAAI2026/social_computing/argumentative_debates_for_transparent_bias_detection_technic/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04511](https://arxiv.org/abs/2508.04511)  
 **代码**: [ABIDE](https://github.com/hamed-ayoobi/ABIDE)  

@@ -13,8 +13,12 @@ tags:
   - "零样本预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPECTOR: Spectral Tree Operator Realization for Time-Series Priors
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/](https://papernotes.org/ICLR2027/time_series/spector_spectral_tree_operator_realization_for_time-series_priors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2612.08457](https://arxiv.org/abs/2612.08457)  
 **OpenReview**: [https://openreview.net/forum?id=0C0MWB7O7c](https://openreview.net/forum?id=0C0MWB7O7c)  

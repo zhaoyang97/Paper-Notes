@@ -13,8 +13,12 @@ tags:
   - "压力隔离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Agents Compromise Safety Under Pressure
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/](https://papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.14975](https://arxiv.org/abs/2603.14975)  
 **代码**: 待确认 (无)  

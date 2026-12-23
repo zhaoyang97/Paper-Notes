@@ -13,8 +13,12 @@ tags:
   - "推理时缩放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weak-to-Strong Diffusion with Reflection
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/](https://papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tg19FVh3p1](https://openreview.net/forum?id=tg19FVh3p1)  
 **领域**: 扩散模型  

@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting the Future by Retrieving the Past
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/](https://papernotes.org/AAAI2026/model_compression/predicting_the_future_by_retrieving_the_past/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.05859](https://arxiv.org/abs/2511.05859)  
 **代码**: [github.com/ddz16/PFRP](https://github.com/ddz16/PFRP)  

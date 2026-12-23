@@ -13,8 +13,12 @@ tags:
   - "查询引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Volume to Value: Preference-Aligned Memory Construction for On-Device RAG
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/](https://papernotes.org/ICML2026/llm_safety/from_volume_to_value_preference-aligned_memory_construction_for_on-device_rag/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18271](https://arxiv.org/abs/2605.18271)  
 **代码**: https://github.com/UbiquitousAILab/EPIC (有)  

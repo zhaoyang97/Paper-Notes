@@ -13,8 +13,12 @@ tags:
   - "可迁移性界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/](https://papernotes.org/ICLR2026/self_supervised/detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lej4WvdpFE](https://openreview.net/forum?id=Lej4WvdpFE)  
 **代码**: 无  

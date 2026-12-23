@@ -13,8 +13,12 @@ tags:
   - "近域OOD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometrically Constrained Outlier Synthesis
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/](https://papernotes.org/ICML2026/llm_safety/geometrically_constrained_outlier_synthesis/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.08413](https://arxiv.org/abs/2603.08413)  
 **代码**: 无  

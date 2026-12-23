@@ -13,8 +13,12 @@ tags:
   - "训练免微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResCa: Residual Caching for Diffusion Transformers Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/](https://papernotes.org/CVPR2026/image_generation/resca_residual_caching_for_diffusion_transformers_acceleration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fang_ResCa_Residual_Caching_for_Diffusion_Transformers_Acceleration_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://fanghaipeng.github.io/ResCa）  

@@ -14,8 +14,12 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpinMeRound: Consistent Multi-View Identity Generation Using Diffusion Models
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/](https://papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
 **会议**: ICCV2025  
 **arXiv**: [2504.10716](https://arxiv.org/abs/2504.10716)  
 **代码**: 暂未开源  

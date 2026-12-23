@@ -13,8 +13,12 @@ tags:
   - "矩阵熵"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/](https://papernotes.org/ACL2026/vlm_efficiency/from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16462](https://arxiv.org/abs/2604.16462)  
 **代码**: [https://github.com/civilizwa/HalfV](https://github.com/civilizwa/HalfV)  

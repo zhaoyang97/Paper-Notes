@@ -13,8 +13,12 @@ tags:
   - "多模态数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dress-ED: Instruction-Guided Editing for Virtual Try-On and Try-Off
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/](https://papernotes.org/ECCV2026/human_understanding/dress-ed_instruction-guided_editing_for_virtual_try-on_and_try-off/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.22607](https://arxiv.org/abs/2603.22607)  
 **项目页**: [https://aimagelab.github.io/Dress-ED/](https://aimagelab.github.io/Dress-ED/)  

@@ -13,8 +13,12 @@ tags:
   - "verifiable inference"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge is Overrated: A Zero-Knowledge ML and Cryptographic Hashing-Based Framework for Verifiable, Low Latency Inference at the LHC
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/](https://papernotes.org/NeurIPS2025/physics/knowledge_is_overrated_a_zero-knowledge_machine_learning_and_cryptographic_hashi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.12592](https://arxiv.org/abs/2511.12592)  
 **代码**: [PHAZE](https://zenodo.org/records/17370252) (开源)  

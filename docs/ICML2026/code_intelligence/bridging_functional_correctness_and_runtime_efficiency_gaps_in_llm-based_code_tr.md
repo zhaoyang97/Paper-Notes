@@ -13,8 +13,12 @@ tags:
   - "层次化引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Functional Correctness and Runtime Efficiency Gaps in LLM-Based Code Translation
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/](https://papernotes.org/ICML2026/code_intelligence/bridging_functional_correctness_and_runtime_efficiency_gaps_in_llm-based_code_tr/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.17683](https://arxiv.org/abs/2606.17683)  
 **代码**: 待确认  

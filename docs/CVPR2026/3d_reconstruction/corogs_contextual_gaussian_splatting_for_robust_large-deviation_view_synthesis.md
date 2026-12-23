@@ -13,8 +13,12 @@ tags:
   - "自动驾驶场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRoGS: Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/](https://papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_CoRoGS_Contextual_Gaussian_Splatting_for_Robust_Large-Deviation_View_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无  

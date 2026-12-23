@@ -13,8 +13,12 @@ tags:
   - "视觉特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-SeR: Multimodal Self-Refinement for Lightweight Image Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/](https://papernotes.org/CVPR2026/vlm_efficiency/mm-ser_multimodal_self-refinement_for_lightweight_image_captioning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_MM-SeR_Multimodal_Self-Refinement_for_Lightweight_Image_Captioning_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -16,8 +16,12 @@ tags:
   - "自监督编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does the Data Processing Inequality Reflect Practice? On the Utility of Low-Level Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/](https://papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zWxXfe7cwH](https://openreview.net/forum?id=zWxXfe7cwH)  
 **代码**: 待确认  

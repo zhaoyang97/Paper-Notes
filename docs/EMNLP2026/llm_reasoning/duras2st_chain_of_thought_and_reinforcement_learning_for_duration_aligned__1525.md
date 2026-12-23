@@ -13,8 +13,12 @@ tags:
   - "跨模态奖励归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuraS2ST: Chain-of-Thought and Reinforcement Learning for Duration-Aligned Speech-to-Speech Translation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/](https://papernotes.org/EMNLP2026/llm_reasoning/duras2st_chain_of_thought_and_reinforcement_learning_for_duration_aligned__1525/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1525/)  
 **代码**: [https://github.com/Mia11939/DuraS2ST](https://github.com/Mia11939/DuraS2ST)  

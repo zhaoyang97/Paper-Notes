@@ -12,8 +12,12 @@ tags:
   - "任务难度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rationales Are Not Silver Bullets: Measuring the Impact of Rationales on Model Performance and Reliability
 
+**网页版**: [https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/](https://papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/)  
 **会议**: ACL 2025 Findings  
 **arXiv**: [2505.24147](https://arxiv.org/abs/2505.24147)  
 **代码**: [https://github.com/Ignoramus0817/rationales](https://github.com/Ignoramus0817/rationales)  

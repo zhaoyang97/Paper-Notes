@@ -14,8 +14,12 @@ tags:
   - "live benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-as-a-Prophet: Understanding Predictive Intelligence with Prophet Arena
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/](https://papernotes.org/ICLR2026/llm_evaluation/llm-as-a-prophet_understanding_predictive_intelligence_with_prophet_arena/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VpiHkMSPqI](https://openreview.net/forum?id=VpiHkMSPqI)  
 **代码/平台**: [https://www.prophetarena.co](https://www.prophetarena.co)  

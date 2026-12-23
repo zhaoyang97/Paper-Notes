@@ -13,8 +13,12 @@ tags:
   - "依赖感知评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SaaSBench: Exploring the Boundaries of Coding Agents in Long-Horizon Enterprise SaaS Engineering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/](https://papernotes.org/NeurIPS2026/code_intelligence/saasbench_exploring_the_boundaries_of_coding_agents_in_long-horizon_enterprise_s/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17526](https://arxiv.org/abs/2605.17526)  
 **OpenReview**: [https://openreview.net/forum?id=kL0sdKjzQO](https://openreview.net/forum?id=kL0sdKjzQO)  

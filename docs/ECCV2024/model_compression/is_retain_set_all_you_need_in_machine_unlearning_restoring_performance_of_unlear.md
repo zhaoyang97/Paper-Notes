@@ -13,8 +13,12 @@ tags:
   - "OOD数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Retain Set All You Need in Machine Unlearning? Restoring Performance of Unlearned Models with Out-Of-Distribution Images
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.12922](https://arxiv.org/abs/2404.12922)  
 **代码**: [有](https://github.com/jbonato1/SCAR)  

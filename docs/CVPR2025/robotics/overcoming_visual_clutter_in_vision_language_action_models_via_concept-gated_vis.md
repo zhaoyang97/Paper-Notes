@@ -14,8 +14,12 @@ tags:
   - "无需训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Visual Clutter in Vision Language Action Models via Concept-Gated Visual Distillation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/](https://papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.10340](https://arxiv.org/abs/2603.10340)  
 **代码**: 待确认  

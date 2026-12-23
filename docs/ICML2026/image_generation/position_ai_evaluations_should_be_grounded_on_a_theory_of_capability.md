@@ -13,8 +13,12 @@ tags:
   - "扰动鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: AI Evaluations Should be Grounded on a Theory of Capability
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/](https://papernotes.org/ICML2026/image_generation/position_ai_evaluations_should_be_grounded_on_a_theory_of_capability/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.19590](https://arxiv.org/abs/2509.19590)  
 **代码**: https://github.com/nathanaj99/ai_stat_test (有)  

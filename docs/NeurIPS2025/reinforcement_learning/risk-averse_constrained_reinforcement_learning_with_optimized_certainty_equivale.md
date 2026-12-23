@@ -13,8 +13,12 @@ tags:
   - "部分拉格朗日松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Averse Constrained Reinforcement Learning with Optimized Certainty Equivalents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/](https://papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_constrained_reinforcement_learning_with_optimized_certainty_equivale/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20199](https://arxiv.org/abs/2510.20199)  
 **代码**: [有](https://github.com/baturaysaglam/risk-averse-constrained-RL)  

@@ -12,8 +12,12 @@ tags:
   - "共演化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Evolve: LLM Self-Improve through Co-evolution
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/](https://papernotes.org/EMNLP2026/llm_reasoning/multi_agent_evolve_llm_self_improve_through_co_evolution_1734/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1734/)  
 **代码**: [https://github.com/chenyixing/Multi-Agent-Evolve](https://github.com/chenyixing/Multi-Agent-Evolve)  

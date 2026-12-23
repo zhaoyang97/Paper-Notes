@@ -13,8 +13,12 @@ tags:
   - "SAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Detecting Salient and Camouflaged Objects in Unconstrained Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/](https://papernotes.org/ICCV2025/segmentation/rethinking_detecting_salient_and_camouflaged_objects_in_unconstrained_scenes/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.10943](https://arxiv.org/abs/2412.10943)  
 **代码**: [GitHub](https://github.com/)  

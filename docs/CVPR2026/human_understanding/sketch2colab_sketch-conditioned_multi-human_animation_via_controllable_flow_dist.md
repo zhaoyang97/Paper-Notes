@@ -13,8 +13,12 @@ tags:
   - "CTMC离散事件"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sketch2Colab: Sketch-Conditioned Multi-Human Animation via Controllable Flow Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/](https://papernotes.org/CVPR2026/human_understanding/sketch2colab_sketch-conditioned_multi-human_animation_via_controllable_flow_dist/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02190](https://arxiv.org/abs/2603.02190)  
 **代码**: 无  

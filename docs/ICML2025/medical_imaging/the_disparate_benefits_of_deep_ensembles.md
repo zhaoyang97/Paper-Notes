@@ -13,8 +13,12 @@ tags:
   - "后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Disparate Benefits of Deep Ensembles
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/](https://papernotes.org/ICML2025/medical_imaging/the_disparate_benefits_of_deep_ensembles/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.13831](https://arxiv.org/abs/2410.13831)  
 **代码**: 无  

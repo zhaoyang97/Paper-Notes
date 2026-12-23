@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Less, Achieve More: Do We Need Every-Step Optimization for RL Fine-tuning of Diffusion Models?
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/](https://papernotes.org/CVPR2026/image_generation/do_less_achieve_more_do_we_need_every-step_optimization_for_rl_fine-tuning_of_di/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Do_Less_Achieve_More_Do_We_Need_Every-Step_Optimization_for_CVPR_2026_paper.html)  
 **代码**: 无  

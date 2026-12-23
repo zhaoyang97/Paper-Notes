@@ -13,8 +13,12 @@ tags:
   - "可微采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The End of Manual Decoding: Towards Truly End-to-End Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/](https://papernotes.org/ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cPTgQDMD5p](https://openreview.net/forum?id=cPTgQDMD5p)  
 **代码**: https://github.com/Zacks917/AutoDeco  

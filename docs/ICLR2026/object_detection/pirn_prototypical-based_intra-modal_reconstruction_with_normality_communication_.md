@@ -13,8 +13,12 @@ tags:
   - "RGB-3D融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PIRN: Prototypical-based Intra-modal Reconstruction with Normality Communication for Multi-modal Anomaly Detection.
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/](https://papernotes.org/ICLR2026/object_detection/pirn_prototypical-based_intra-modal_reconstruction_with_normality_communication_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7L7kmHHfgf](https://openreview.net/forum?id=7L7kmHHfgf)  
 **代码**: 未公开（缓存内容未提供代码链接）  

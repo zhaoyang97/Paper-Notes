@@ -13,8 +13,12 @@ tags:
   - "注视预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where, What, Why: Towards Explainable Driver Attention Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/](https://papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23088](https://arxiv.org/abs/2506.23088)  
 **代码**: [github.com/yuchen2199/Explainable-Driver-Attention-Prediction](https://github.com/yuchen2199/Explainable-Driver-Attention-Prediction)  

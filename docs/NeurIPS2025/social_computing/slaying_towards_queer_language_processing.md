@@ -13,8 +13,12 @@ tags:
   - "社会语言学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SLAyiNG: Towards Queer Language Processing
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/](https://papernotes.org/NeurIPS2025/social_computing/slaying_towards_queer_language_processing/)  
 **会议**: NeurIPS 2025 (Queer in AI Workshop)  
 **arXiv**: [2509.17449](https://arxiv.org/abs/2509.17449)  
 **代码**: 无  

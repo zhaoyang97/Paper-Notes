@@ -13,8 +13,12 @@ tags:
   - "跨数据集泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/glane3d_detecting_lanes_with_graph_of_3d_keypoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLane3D: Detecting Lanes with Graph of 3D Keypoints
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/glane3d_detecting_lanes_with_graph_of_3d_keypoints/](https://papernotes.org/CVPR2025/autonomous_driving/glane3d_detecting_lanes_with_graph_of_3d_keypoints/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23882](https://arxiv.org/abs/2503.23882)  
 **代码**: 无  

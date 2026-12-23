@@ -13,8 +13,12 @@ tags:
   - "智能体树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S4VY: Segment Anything in Feed-Forward 4D Visual Geometry
 
+**网页版**: [https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/](https://papernotes.org/ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36875](https://arxiv.org/abs/2609.36875)  
 **OpenReview**: [https://openreview.net/forum?id=t62keNF6Zx](https://openreview.net/forum?id=t62keNF6Zx)  

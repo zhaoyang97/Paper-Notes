@@ -13,8 +13,12 @@ tags:
   - "拒绝机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alleviating Hallucinations from Knowledge Misalignment in Large Language Models via Selective Abstention Learning
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/](https://papernotes.org/ACL2025/hallucination/alleviating_hallucinations_from_knowledge_misalignment_in_large_language_models_/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 幻觉检测  

@@ -13,8 +13,12 @@ tags:
   - "教师-学生蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFiDA-M: Concept-Aware Feature Modulation for Cross-Domain Adaptation with Image-Only Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/](https://papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.31591](https://arxiv.org/abs/2605.31591)  
 **代码**: 有（论文称 Implementation code available at GitHub，⚠️ 具体仓库地址以原文为准）  

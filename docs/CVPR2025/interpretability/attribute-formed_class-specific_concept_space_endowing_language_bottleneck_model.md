@@ -13,8 +13,12 @@ tags:
   - "可解释分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/](https://papernotes.org/CVPR2025/interpretability/attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20301](https://arxiv.org/abs/2503.20301)  
 **代码**: [https://github.com/tiggers23/ALBM](https://github.com/tiggers23/ALBM)  

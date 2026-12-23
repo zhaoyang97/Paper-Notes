@@ -13,8 +13,12 @@ tags:
   - "可动画化身"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHOY! Animatable Humans under Occlusion from YouTube Videos with Gaussian Splatting and Video Diffusion Priors
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/](https://papernotes.org/ECCV2026/video_generation/ahoy_animatable_humans_under_occlusion_from_youtube_videos_with_gaussian_splatti/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.17975](https://arxiv.org/abs/2603.17975)  
 **代码**: 待确认  

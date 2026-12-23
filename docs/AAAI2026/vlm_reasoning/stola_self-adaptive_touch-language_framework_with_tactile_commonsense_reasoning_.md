@@ -13,8 +13,12 @@ tags:
   - "常识推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SToLa: Self-Adaptive Touch-Language Framework with Tactile Commonsense Reasoning in Open-Ended Scenarios
 
+**网页版**: [https://papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/](https://papernotes.org/AAAI2026/vlm_reasoning/stola_self-adaptive_touch-language_framework_with_tactile_commonsense_reasoning_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.04201](https://arxiv.org/abs/2505.04201)  
 **代码**: [项目页面](https://cocacola-lab.github.io/SToLa-Page/)  

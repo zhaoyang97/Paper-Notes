@@ -13,8 +13,12 @@ tags:
   - "长文生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/](https://papernotes.org/ICLR2026/learning_theory/to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sSfep4udCb](https://openreview.net/forum?id=sSfep4udCb)  
 **代码**: 无  

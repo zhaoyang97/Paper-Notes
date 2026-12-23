@@ -13,8 +13,12 @@ tags:
   - "LoRA微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAD: Region-Aware Diffusion Models for Image Inpainting
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/](https://papernotes.org/CVPR2025/image_generation/rad_region-aware_diffusion_models_for_image_inpainting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09191](https://arxiv.org/abs/2412.09191)  
 **代码**: 无  

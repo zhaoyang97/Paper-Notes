@@ -14,8 +14,12 @@ tags:
   - "硬件指纹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Authority Backdoor: A Certifiable Backdoor Mechanism for Authoring DNNs
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/](https://papernotes.org/AAAI2026/llm_safety/authority_backdoor_a_certifiable_backdoor_mechanism_for_authoring_dnns/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.10600](https://arxiv.org/abs/2512.10600)  
 **代码**: [PlayerYangh/Authority-Trigger](https://github.com/PlayerYangh/Authority-Trigger)  

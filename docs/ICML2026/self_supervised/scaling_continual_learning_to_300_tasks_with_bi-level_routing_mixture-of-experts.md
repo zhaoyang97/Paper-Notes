@@ -13,8 +13,12 @@ tags:
   - "OmniBenchmark-1K"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Continual Learning to 300+ Tasks with Bi-Level Routing Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/](https://papernotes.org/ICML2026/self_supervised/scaling_continual_learning_to_300_tasks_with_bi-level_routing_mixture-of-experts/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.03473](https://arxiv.org/abs/2602.03473)  
 **代码**: https://github.com/LMMMEng/CaRE (有)  

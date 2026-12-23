@@ -13,8 +13,12 @@ tags:
   - "Logit Lens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARC-JSD: Attributing Response to Context via Jensen-Shannon Divergence Driven Mechanistic Study
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/](https://papernotes.org/NeurIPS2025/interpretability/attributing_response_to_context_a_jensen-shannon_divergence_driven_mechanistic_s/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16415](https://arxiv.org/abs/2505.16415)  
 **代码**: [https://github.com/ruizheliUOA/ARC_JSD](https://github.com/ruizheliUOA/ARC_JSD)  

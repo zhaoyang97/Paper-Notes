@@ -13,8 +13,12 @@ tags:
   - "双分支架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Styl3R: Instant 3D Stylized Reconstruction for Arbitrary Scenes and Styles
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/](https://papernotes.org/NeurIPS2025/3d_reconstruction/styl3r_instant_3d_stylized_reconstruction_for_arbitrary_scenes_and_styles/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21060](https://arxiv.org/abs/2505.21060)  
 **代码**: [Project Page](https://styl3r.github.io/)  

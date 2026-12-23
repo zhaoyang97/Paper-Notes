@@ -12,8 +12,12 @@ tags:
   - "表格填充"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WideSearch: Benchmarking Agentic Broad Info-Seeking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/](https://papernotes.org/ICLR2026/llm_agent/widesearch_benchmarking_agentic_broad_info-seeking/)  
 **会议**: ICLR 2026  
 **论文**: [项目主页](https://widesearch-seed.github.io)（ByteDance Seed）  
 **代码**: https://widesearch-seed.github.io （含数据集 + 评测框架，见补充材料）  

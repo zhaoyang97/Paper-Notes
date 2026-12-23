@@ -13,8 +13,12 @@ tags:
   - "样本回放"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGMI: Refreshable Gradient-Matched Distilled Images for Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/](https://papernotes.org/AAAI2027/model_compression/regmi_refreshable_gradient-matched_distilled_images_for_class-incremental_learni/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.06853](https://arxiv.org/abs/2612.06853)  
 **领域**: 模型压缩  

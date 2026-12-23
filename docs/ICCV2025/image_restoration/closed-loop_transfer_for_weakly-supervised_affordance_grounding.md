@@ -13,8 +13,12 @@ tags:
   - "外中心-自中心迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-Loop Transfer for Weakly-supervised Affordance Grounding
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/](https://papernotes.org/ICCV2025/image_restoration/closed-loop_transfer_for_weakly-supervised_affordance_grounding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.17384](https://arxiv.org/abs/2510.17384)  
 **代码**: [https://github.com/nagara214/LoopTrans](https://github.com/nagara214/LoopTrans)  

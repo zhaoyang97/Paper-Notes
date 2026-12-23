@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Diffusion-based Inverse Algorithms under Few-Step Constraint via Learnable Linear Extrapolation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/](https://papernotes.org/NeurIPS2025/image_restoration/improving_diffusion-based_inverse_algorithms_under_few-step_constraint_via_learn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.10103](https://arxiv.org/abs/2503.10103)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "开源工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NameTag 3: A Tool and a Service for Multilingual/Multitagset NER
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/](https://papernotes.org/ACL2025/multilingual_mt/nametag_3_a_tool_and_a_service_for_multilingualmultitagset_ner/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05949](https://arxiv.org/abs/2506.05949)  
 **代码**: [https://github.com/ufal/nametag3](https://github.com/ufal/nametag3)  

@@ -13,8 +13,12 @@ tags:
   - "伪标签融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Boundaries: Leveraging Vision Foundation Models for Source-Free Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/](https://papernotes.org/AAAI2026/object_detection/beyond_boundaries_leveraging_vision_foundation_models_for_so/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07301](https://arxiv.org/abs/2511.07301)  
 **代码**: [https://github.com/HuizaiVictorYao/VFM_SFOD](https://github.com/HuizaiVictorYao/VFM_SFOD)  

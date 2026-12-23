@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CiPO: Counterfactual Unlearning for Large Reasoning Models through Iterative Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/](https://papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15847](https://arxiv.org/abs/2604.15847)  
 **代码**: [https://github.com/TerryLee77/CiPO](https://github.com/TerryLee77/CiPO)  

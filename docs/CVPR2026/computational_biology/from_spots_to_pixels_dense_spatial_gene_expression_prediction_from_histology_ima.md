@@ -13,8 +13,12 @@ tags:
   - "多尺度解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/](https://papernotes.org/CVPR2026/computational_biology/from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_From_Spots_to_Pixels_Dense_Spatial_Gene_Expression_Prediction_from_CVPR_2026_paper.html)  
 **代码**: https://github.com/wangzrk/From-Spots-to-Pixels  

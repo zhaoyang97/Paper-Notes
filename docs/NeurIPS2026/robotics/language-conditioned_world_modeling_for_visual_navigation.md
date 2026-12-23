@@ -14,8 +14,12 @@ tags:
   - "离线轨迹预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Conditioned World Modeling for Visual Navigation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/](https://papernotes.org/NeurIPS2026/robotics/language-conditioned_world_modeling_for_visual_navigation/)  
 **会议**: NeurIPS 2026（任务元数据标注 Oral / 0.36%；未独立核实官方录用等级及统计口径）  
 **arXiv**: [2603.26741v2](https://arxiv.org/abs/2603.26741)  
 **代码**: [https://github.com/UWMILab/LCVN](https://github.com/UWMILab/LCVN)  

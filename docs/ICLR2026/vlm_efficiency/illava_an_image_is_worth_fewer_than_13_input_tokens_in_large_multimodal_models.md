@@ -13,8 +13,12 @@ tags:
   - "双阶段压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # iLLaVA: An Image is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/](https://papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=svKk3PkjZn](https://openreview.net/forum?id=svKk3PkjZn)  
 **代码**: [https://github.com/hulianyuyy/iLLaVA](https://github.com/hulianyuyy/iLLaVA)  

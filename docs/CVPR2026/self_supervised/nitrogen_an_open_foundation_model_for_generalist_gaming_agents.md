@@ -13,8 +13,12 @@ tags:
   - "互联网级数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NitroGen: An Open Foundation Model for Generalist Gaming Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/](https://papernotes.org/CVPR2026/self_supervised/nitrogen_an_open_foundation_model_for_generalist_gaming_agents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Magne_NitroGen_An_Open_Foundation_Model_for_Generalist_Gaming_Agents_CVPR_2026_paper.html)  
 **代码**: 待开源（项目页 https://nitrogen.minedojo.org，论文承诺录用后放出数据集 / 模拟器 / 权重）  

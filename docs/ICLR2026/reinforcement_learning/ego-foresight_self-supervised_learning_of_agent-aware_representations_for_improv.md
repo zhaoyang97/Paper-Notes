@@ -13,8 +13,12 @@ tags:
   - "具身适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ego-Foresight: Self-supervised Learning of Agent-Aware Representations for Improved RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/](https://papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6itufi98Q3](https://openreview.net/forum?id=6itufi98Q3)  
 **代码**: [https://mserranunes.github.io/ego-foresight](https://mserranunes.github.io/ego-foresight)  

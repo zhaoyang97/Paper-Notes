@@ -13,8 +13,12 @@ tags:
   - "特征流形对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Robustness: Optimizing Loss Landscape Curvature and Feature Manifold Alignment for Robust Finetuning of Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/](https://papernotes.org/CVPR2026/multimodal_vlm/the_geometry_of_robustness_optimizing_loss_landscape_curvature_and_feature_manif/)  
 **会议**: CVPR 2026  
 **arXiv**: 无  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chopra_The_Geometry_of_Robustness_Optimizing_Loss_Landscape_Curvature_and_Feature_CVPR_2026_paper.html)  

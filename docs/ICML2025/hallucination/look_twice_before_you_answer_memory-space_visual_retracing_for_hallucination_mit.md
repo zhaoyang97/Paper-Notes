@@ -13,8 +13,12 @@ tags:
   - "decoding strategy"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Look Twice Before You Answer: Memory-Space Visual Retracing for Hallucination Mitigation in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/](https://papernotes.org/ICML2025/hallucination/look_twice_before_you_answer_memory-space_visual_retracing_for_hallucination_mit/)  
 **会议**: ICML2025  
 **arXiv**: [2410.03577](https://arxiv.org/abs/2410.03577)  
 **代码**: [GitHub](https://github.com/1zhou-Wang/MemVR)  

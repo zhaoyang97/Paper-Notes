@@ -15,8 +15,12 @@ tags:
   - "Qwen2-Audio"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AAD-LLM: Neural Attention-Driven Auditory Scene Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/](https://papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.16794](https://arxiv.org/abs/2502.16794)  
 **代码**: [项目页](https://aad-llm.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "人在回路"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reliable Weak-to-Strong Monitoring of LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/](https://papernotes.org/ICLR2026/llm_safety/reliable_weak-to-strong_monitoring_of_llm_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WV7xIboTDK](https://openreview.net/forum?id=WV7xIboTDK)  
 **代码**: 已开源（论文承诺 release code/data/logs，具体地址待确认）  

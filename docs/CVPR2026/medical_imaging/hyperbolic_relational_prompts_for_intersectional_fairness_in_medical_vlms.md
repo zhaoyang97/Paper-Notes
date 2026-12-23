@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Relational Prompts for Intersectional Fairness in Medical VLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/](https://papernotes.org/CVPR2026/medical_imaging/hyperbolic_relational_prompts_for_intersectional_fairness_in_medical_vlms/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_Hyperbolic_Relational_Prompts_for_Intersectional_Fairness_in_Medical_VLMs_CVPR_2026_paper.html)  
 **代码**: 未公开  

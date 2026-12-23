@@ -13,8 +13,12 @@ tags:
   - "物理一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeU: Seeing the Unseen World via 4D Dynamics-aware Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/](https://papernotes.org/CVPR2026/video_generation/seeu_seeing_the_unseen_world_via_4d_dynamics-aware_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.03350](https://arxiv.org/abs/2512.03350)  
 **代码**: [https://yuyuanspace.com/SeeU/](https://yuyuanspace.com/SeeU/) (数据和代码公开)  

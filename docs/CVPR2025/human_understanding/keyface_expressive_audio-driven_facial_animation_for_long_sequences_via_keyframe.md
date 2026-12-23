@@ -14,8 +14,12 @@ tags:
   - "非语音发声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KeyFace: Expressive Audio-Driven Facial Animation for Long Sequences via KeyFrame Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/](https://papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01715](https://arxiv.org/abs/2503.01715)  
 **代码**: 见项目页面  

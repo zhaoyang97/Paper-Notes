@@ -13,8 +13,12 @@ tags:
   - "3D零件分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEXTRIX: Latent Attribute Grid for Native Texture Generation and Beyond
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/](https://papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_TEXTRIX_Latent_Attribute_Grid_for_Native_Texture_Generation_and_Beyond_CVPR_2026_paper.html)  
 **代码**: 待确认  

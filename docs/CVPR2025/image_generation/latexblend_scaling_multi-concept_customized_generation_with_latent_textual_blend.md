@@ -13,8 +13,12 @@ tags:
   - "去噪偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaTexBlend: Scaling Multi-concept Customized Generation with Latent Textual Blending
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/](https://papernotes.org/CVPR2025/image_generation/latexblend_scaling_multi-concept_customized_generation_with_latent_textual_blend/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.06956](https://arxiv.org/abs/2503.06956)  
 **代码**: 有 (Project Page)  

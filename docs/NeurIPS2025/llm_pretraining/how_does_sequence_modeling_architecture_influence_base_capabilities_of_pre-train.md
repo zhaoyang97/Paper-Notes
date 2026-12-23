@@ -15,8 +15,12 @@ tags:
   - "Top-1 selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does Sequence Modeling Architecture Influence Base Capabilities of Pre-trained Language Models?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/](https://papernotes.org/NeurIPS2025/llm_pretraining/how_does_sequence_modeling_architecture_influence_base_capabilities_of_pre-train/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18522](https://arxiv.org/abs/2505.18522)  
 **代码**: [GitHub](https://github.com/luxinxyz/TSA)  

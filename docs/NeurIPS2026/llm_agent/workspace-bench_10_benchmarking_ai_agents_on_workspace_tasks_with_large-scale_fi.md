@@ -12,8 +12,12 @@ tags:
   - "版本血缘追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/](https://papernotes.org/NeurIPS2026/llm_agent/workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03596](https://arxiv.org/abs/2605.03596)  
 **OpenReview**: [https://openreview.net/forum?id=j6N0WCi7o1](https://openreview.net/forum?id=j6N0WCi7o1)  

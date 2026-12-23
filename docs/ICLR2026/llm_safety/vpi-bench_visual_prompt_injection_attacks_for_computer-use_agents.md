@@ -13,8 +13,12 @@ tags:
   - "系统级威胁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VPI-Bench: Visual Prompt Injection Attacks for Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/](https://papernotes.org/ICLR2026/llm_safety/vpi-bench_visual_prompt_injection_attacks_for_computer-use_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.02456](https://arxiv.org/abs/2506.02456)  
 **代码**: [https://github.com/cua-framework/agents](https://github.com/cua-framework/agents)  

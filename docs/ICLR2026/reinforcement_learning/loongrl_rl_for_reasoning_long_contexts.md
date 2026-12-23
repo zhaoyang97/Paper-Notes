@@ -13,8 +13,12 @@ tags:
   - "emergent reasoning patterns"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoongRL: Reinforcement Learning for Advanced Reasoning over Long Contexts
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/](https://papernotes.org/ICLR2026/reinforcement_learning/loongrl_rl_for_reasoning_long_contexts/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.19363](https://arxiv.org/abs/2510.19363)  
 **代码**: 有（附补充材料提供训练代码和 KeyChain 数据合成代码）  

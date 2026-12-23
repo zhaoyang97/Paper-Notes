@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VersatileGaussian: Real-Time Neural Rendering for Versatile Tasks Using Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/](https://papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)  
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03032.pdf)
 **代码**: 无公开代码  

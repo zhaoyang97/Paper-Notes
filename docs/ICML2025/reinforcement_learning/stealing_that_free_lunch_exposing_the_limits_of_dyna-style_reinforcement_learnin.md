@@ -14,8 +14,12 @@ tags:
   - "DeepMind Control"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/](https://papernotes.org/ICML2025/reinforcement_learning/stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.14312](https://arxiv.org/abs/2412.14312)  
 **代码**: [CLeARoboticsLab/STFL](https://github.com/CLeARoboticsLab/STFL)  

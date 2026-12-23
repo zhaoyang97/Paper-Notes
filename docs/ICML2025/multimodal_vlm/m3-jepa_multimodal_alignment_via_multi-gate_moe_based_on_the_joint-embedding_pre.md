@@ -13,8 +13,12 @@ tags:
   - "alternating gradient descent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M3-JEPA: Multimodal Alignment via Multi-gate MoE based on JEPA
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/](https://papernotes.org/ICML2025/multimodal_vlm/m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.05929](https://arxiv.org/abs/2409.05929)  
 **代码**: [GitHub - M3-JEPA](https://github.com/HongyangLL/M3-JEPA)  

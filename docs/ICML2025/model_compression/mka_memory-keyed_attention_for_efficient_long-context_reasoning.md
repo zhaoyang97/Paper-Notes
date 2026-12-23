@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MKA: Memory-Keyed Attention for Efficient Long-Context Reasoning
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/](https://papernotes.org/ICML2025/model_compression/mka_memory-keyed_attention_for_efficient_long-context_reasoning/)  
 **会议**: ICML2025  
 **arXiv**: [2603.20586](https://arxiv.org/abs/2603.20586)  
 **作者**: Dong Liu, Yanxuan Yu, Ben Lengerich, Ying Nian Wu (UCLA, Columbia, UW-Madison)

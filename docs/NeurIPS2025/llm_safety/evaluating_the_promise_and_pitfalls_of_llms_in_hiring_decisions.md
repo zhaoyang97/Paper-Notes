@@ -13,8 +13,12 @@ tags:
   - "EEOC four-fifths rule"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating the Promise and Pitfalls of LLMs in Hiring Decisions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/](https://papernotes.org/NeurIPS2025/llm_safety/evaluating_the_promise_and_pitfalls_of_llms_in_hiring_decisions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.02087](https://arxiv.org/abs/2507.02087)  
 **代码**: 无  

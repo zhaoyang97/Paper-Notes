@@ -13,8 +13,12 @@ tags:
   - "特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/](https://papernotes.org/NeurIPS2025/multilingual_mt/how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25753](https://arxiv.org/abs/2510.25753)  
 **代码**: [GitHub](https://github.com/KU-MLIP/Data-Mixing-Shapes-ICL-by-Transformers)  

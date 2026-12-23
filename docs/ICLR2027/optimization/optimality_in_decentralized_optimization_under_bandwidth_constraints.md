@@ -13,8 +13,12 @@ tags:
   - "Steiner 树打包"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimality in Decentralized Optimization under Bandwidth Constraints
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/](https://papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
 **会议**: ICLR 2027  
 **arXiv**: [2603.20735](https://arxiv.org/abs/2603.20735)  
 **OpenReview**: [https://openreview.net/forum?id=BiaD9zBnSY](https://openreview.net/forum?id=BiaD9zBnSY)  

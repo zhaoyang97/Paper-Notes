@@ -12,8 +12,12 @@ tags:
   - "累积标量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FS-DFM: Fast and Accurate Long Text Generation with Few-Step Diffusion Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/](https://papernotes.org/ICLR2026/llm_nlp/fs-dfm_fast_and_accurate_long_text_generation_with_few-step_diffusion_language_m/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20624](https://arxiv.org/abs/2509.20624)  
 **代码**: [GitHub](https://github.com/apple/ml-fs-dfm)  

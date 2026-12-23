@@ -14,8 +14,12 @@ tags:
   - "多语言 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Pretrained Knowledge at Inference Time: LoRA-Gated Contrastive Decoding for Multilingual Factual Language Generation in Adapted LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/](https://papernotes.org/ICLR2026/hallucination/leveraging_pretrained_knowledge_at_inference_time_lora-gated_contrastive_decodin/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vzlDdOzXAh](https://openreview.net/forum?id=vzlDdOzXAh)  
 **代码**: 待确认  

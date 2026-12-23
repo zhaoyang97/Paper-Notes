@@ -14,8 +14,12 @@ tags:
   - "运动规划接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Demo Is All It Takes: Planning Domain Derivation with LLMs from A Single Demonstration
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/](https://papernotes.org/ICLR2026/robotics/one_demo_is_all_it_takes_planning_domain_derivation_with_llms_from_a_single_demo/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.18382](https://arxiv.org/abs/2505.18382)  
 **代码**: 无  

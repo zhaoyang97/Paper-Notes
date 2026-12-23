@@ -12,8 +12,12 @@ tags:
   - "LLM 驱动搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Interestingness in Automated Mathematical Theory Formation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/](https://papernotes.org/NeurIPS2025/reinforcement_learning/learning_interestingness_in_automated_mathematical_theory_formation/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.14778](https://arxiv.org/abs/2511.14778)  
 **代码**: [https://github.com/trishullab/Fermat](https://github.com/trishullab/Fermat)  

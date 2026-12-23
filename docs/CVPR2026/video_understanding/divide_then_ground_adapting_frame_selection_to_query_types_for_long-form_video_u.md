@@ -13,8 +13,12 @@ tags:
   - "大多模态模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIvide, then Ground: Adapting Frame Selection to Query Types for Long-Form Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/](https://papernotes.org/CVPR2026/video_understanding/divide_then_ground_adapting_frame_selection_to_query_types_for_long-form_video_u/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.04000](https://arxiv.org/abs/2512.04000)  
 **代码**: [GitHub](https://github.com/Jialuo-Li/DIG)  

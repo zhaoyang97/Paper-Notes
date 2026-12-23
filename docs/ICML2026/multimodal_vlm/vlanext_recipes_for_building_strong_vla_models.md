@@ -13,8 +13,12 @@ tags:
   - "指令条件控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLANeXt：构建强大 VLA 模型的配方
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/](https://papernotes.org/ICML2026/multimodal_vlm/vlanext_recipes_for_building_strong_vla_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18532](https://arxiv.org/abs/2602.18532)  
 **代码**: https://github.com/DravenALG/VLANeXt  

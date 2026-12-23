@@ -13,8 +13,12 @@ tags:
   - "自适应调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smart Replay: Adaptive Scheduling of Memory Rehearsal for Computational Resource-Aware Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/](https://papernotes.org/CVPR2026/self_supervised/smart_replay_adaptive_scheduling_of_memory_rehearsal_for_computational_resource-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Smart_Replay_Adaptive_Scheduling_of_Memory_Rehearsal_for_Computational_Resource-Aware_CVPR_2026_paper.html)  
 **代码**: 无  

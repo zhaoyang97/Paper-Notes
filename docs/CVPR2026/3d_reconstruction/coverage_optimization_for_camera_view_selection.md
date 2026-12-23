@@ -13,8 +13,12 @@ tags:
   - "3D Gaussian Splatting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coverage Optimization for Camera View Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/](https://papernotes.org/CVPR2026/3d_reconstruction/coverage_optimization_for_camera_view_selection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Coverage_Optimization_for_Camera_View_Selection_CVPR_2026_paper.html)  
 **代码**: 有（Nerfstudio 包，见项目主页；⚠️ 论文未给 GitHub 直链）  

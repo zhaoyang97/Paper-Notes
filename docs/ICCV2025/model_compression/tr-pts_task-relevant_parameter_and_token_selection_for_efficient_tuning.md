@@ -13,8 +13,12 @@ tags:
   - "Parameter Selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TR-PTS: Task-Relevant Parameter and Token Selection for Efficient Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/](https://papernotes.org/ICCV2025/model_compression/tr-pts_task-relevant_parameter_and_token_selection_for_efficient_tuning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22872](https://arxiv.org/abs/2507.22872)  
 **代码**: [https://github.com/synbol/TR-PTS](https://github.com/synbol/TR-PTS)  

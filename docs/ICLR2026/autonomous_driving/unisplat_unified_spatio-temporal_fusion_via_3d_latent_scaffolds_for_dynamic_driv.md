@@ -13,8 +13,12 @@ tags:
   - "隐式体素脚手架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSplat: Unified Spatio-Temporal Fusion via 3D Latent Scaffolds for Dynamic Driving Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/](https://papernotes.org/ICLR2026/autonomous_driving/unisplat_unified_spatio-temporal_fusion_via_3d_latent_scaffolds_for_dynamic_driv/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ng2VDbKD4r](https://openreview.net/forum?id=Ng2VDbKD4r)  
 **论文**: [Project Page](https://chenshi3.github.io/unisplat.github.io/)  

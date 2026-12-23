@@ -13,8 +13,12 @@ tags:
   - "测试时推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning with Dual-level Noisy Correspondence for Multi-modal Entity Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/](https://papernotes.org/ICLR2026/graph_learning/learning_with_dual-level_noisy_correspondence_for_multi-modal_entity_alignment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mytIKuRsSE](https://openreview.net/forum?id=mytIKuRsSE)  
 **代码**: https://github.com/XLearning-SCU/2026-ICLR-RULE  

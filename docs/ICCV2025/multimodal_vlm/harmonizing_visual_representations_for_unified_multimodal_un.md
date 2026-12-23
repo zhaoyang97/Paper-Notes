@@ -13,8 +13,12 @@ tags:
   - "三阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonizing Visual Representations for Unified Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/](https://papernotes.org/ICCV2025/multimodal_vlm/harmonizing_visual_representations_for_unified_multimodal_un/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.21979](https://arxiv.org/abs/2503.21979)  
 **代码**: [GitHub](https://github.com/wusize/Harmon)  

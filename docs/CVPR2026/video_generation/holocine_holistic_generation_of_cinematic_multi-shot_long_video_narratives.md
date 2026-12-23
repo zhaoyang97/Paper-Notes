@@ -13,8 +13,12 @@ tags:
   - "分钟级长视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoloCine: Holistic Generation of Cinematic Multi-Shot Long Video Narratives
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/](https://papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_HoloCine_Holistic_Generation_of_Cinematic_Multi-Shot_Long_Video_Narratives_CVPR_2026_paper.html)  
 **代码**: 项目页 holo-cine.github.io  

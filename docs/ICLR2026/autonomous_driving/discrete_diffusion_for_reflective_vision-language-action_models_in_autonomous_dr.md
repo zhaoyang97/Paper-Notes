@@ -14,8 +14,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/](https://papernotes.org/ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XJxXSMLDoZ](https://openreview.net/forum?id=XJxXSMLDoZ)  
 **代码**: 待确认  

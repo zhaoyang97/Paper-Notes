@@ -13,8 +13,12 @@ tags:
   - "极限环"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamical Phases of Short-Term Memory Mechanisms in RNNs
 
+**网页版**: [https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/](https://papernotes.org/ICML2025/social_computing/dynamical_phases_of_short-term_memory_mechanisms_in_rnns/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.17433](https://arxiv.org/abs/2502.17433)  
 **代码**: [https://github.com/fatihdinc/dynamical-phases-stm](https://github.com/fatihdinc/dynamical-phases-stm)  

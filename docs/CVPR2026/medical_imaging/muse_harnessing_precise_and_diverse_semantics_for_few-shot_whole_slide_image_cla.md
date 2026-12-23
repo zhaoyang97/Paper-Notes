@@ -15,8 +15,12 @@ tags:
   - "知识库检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Harnessing Precise and Diverse Semantics for Few-Shot Whole Slide Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/](https://papernotes.org/CVPR2026/medical_imaging/muse_harnessing_precise_and_diverse_semantics_for_few-shot_whole_slide_image_cla/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20873](https://arxiv.org/abs/2602.20873)  
 **代码**: [JiahaoXu-god/CVPR2026_MUSE](https://github.com/JiahaoXu-god/CVPR2026_MUSE)  

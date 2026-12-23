@@ -12,8 +12,12 @@ tags:
   - "工具使用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Co-Evolution Learning for Tool-Efficient Search Agents with Zero Labels
 
+**网页版**: [https://papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/](https://papernotes.org/AAAI2027/reinforcement_learning/heterogeneous_co-evolution_learning_for_tool-efficient_search_agents_with_zero_l/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2610.39682](https://arxiv.org/abs/2610.39682)  
 **代码**: [https://github.com/qinwenluo/ZestSearch](https://github.com/qinwenluo/ZestSearch)  

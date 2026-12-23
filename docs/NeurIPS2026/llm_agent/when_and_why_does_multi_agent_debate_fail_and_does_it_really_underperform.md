@@ -13,8 +13,12 @@ tags:
   - "错误检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/](https://papernotes.org/NeurIPS2026/llm_agent/when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.20963](https://arxiv.org/abs/2510.20963)  
 **代码**: [https://github.com/xxxx/ColMAD](https://github.com/xxxx/ColMAD)  

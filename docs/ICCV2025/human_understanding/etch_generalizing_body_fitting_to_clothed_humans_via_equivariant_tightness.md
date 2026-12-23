@@ -14,8 +14,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETCH: Generalizing Body Fitting to Clothed Humans via Equivariant Tightness
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/](https://papernotes.org/ICCV2025/human_understanding/etch_generalizing_body_fitting_to_clothed_humans_via_equivariant_tightness/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.10624](https://arxiv.org/abs/2503.10624)  
 **代码**: [https://boqian-li.github.io/ETCH](https://boqian-li.github.io/ETCH)  

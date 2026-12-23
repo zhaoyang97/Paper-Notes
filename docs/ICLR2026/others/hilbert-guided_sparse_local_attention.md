@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hilbert-Guided Sparse Local Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/](https://papernotes.org/ICLR2026/others/hilbert-guided_sparse_local_attention/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.05832](https://arxiv.org/abs/2511.05832)  
 **代码**: [GitHub](https://github.com/Yunge6666/Hilbert-Local-Attention)  

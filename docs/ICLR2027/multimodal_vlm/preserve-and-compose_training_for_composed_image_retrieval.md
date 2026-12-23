@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preserve-and-Compose Training for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/](https://papernotes.org/ICLR2027/multimodal_vlm/preserve-and-compose_training_for_composed_image_retrieval/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.31202](https://arxiv.org/abs/2609.31202)  
 **OpenReview**: [https://openreview.net/forum?id=uAL5VSL9fC](https://openreview.net/forum?id=uAL5VSL9fC)  

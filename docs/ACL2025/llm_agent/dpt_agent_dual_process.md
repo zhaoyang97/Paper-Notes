@@ -13,8 +13,12 @@ tags:
   - "有限状态机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Dual Process Theory in Language Agent Framework for Real-time Simultaneous Human-AI Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/](https://papernotes.org/ACL2025/llm_agent/dpt_agent_dual_process/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11882](https://arxiv.org/abs/2502.11882)  
 **代码**: [https://github.com/sjtu-marl/DPT-Agent](https://github.com/sjtu-marl/DPT-Agent)  

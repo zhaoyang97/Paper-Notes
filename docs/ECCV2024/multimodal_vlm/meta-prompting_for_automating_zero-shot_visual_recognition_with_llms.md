@@ -12,8 +12,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Prompting for Automating Zero-Shot Visual Recognition with LLMs
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/](https://papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)  
 **会议**: ECCV2024  
 **arXiv**: [2403.11755](https://arxiv.org/abs/2403.11755)  
 **代码**: [jmiemirza/Meta-Prompting](https://github.com/jmiemirza/Meta-Prompting)  

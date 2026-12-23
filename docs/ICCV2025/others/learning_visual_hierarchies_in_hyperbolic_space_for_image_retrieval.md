@@ -12,8 +12,12 @@ tags:
   - "Contrastive Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Visual Hierarchies in Hyperbolic Space for Image Retrieval
 
+**网页版**: [https://papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/](https://papernotes.org/ICCV2025/others/learning_visual_hierarchies_in_hyperbolic_space_for_image_retrieval/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.17490](https://arxiv.org/abs/2411.17490)  
 **代码**: 无  

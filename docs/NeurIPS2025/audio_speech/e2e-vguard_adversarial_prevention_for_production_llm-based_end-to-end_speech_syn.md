@@ -13,8 +13,12 @@ tags:
   - "LLM-based TTS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E2E-VGuard: Adversarial Prevention for Production LLM-based End-To-End Speech Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/](https://papernotes.org/NeurIPS2025/audio_speech/e2e-vguard_adversarial_prevention_for_production_llm-based_end-to-end_speech_syn/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.07099](https://arxiv.org/abs/2511.07099)  
 **代码**: [wxzyd123/e2e-vguard](https://wxzyd123.github.io/e2e-vguard/)  

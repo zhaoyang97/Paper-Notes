@@ -13,8 +13,12 @@ tags:
   - "开放式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimizing Diversity and Quality through Base-Aligned Model Collaboration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/](https://papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.05650](https://arxiv.org/abs/2511.05650)  
 **代码**: 有 (项目主页 + 仓库已开源)  

@@ -13,8 +13,12 @@ tags:
   - "置信度聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compare to Correct: Pairwise-Guided Logit Adjustment for LLM Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/](https://papernotes.org/ICLR2027/llm_reasoning/compare_to_correct_pairwise-guided_logit_adjustment_for_llm_test-time_scaling/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.18583](https://arxiv.org/abs/2610.18583)  
 **OpenReview**: [https://openreview.net/forum?id=3jRtNUf9T6](https://openreview.net/forum?id=3jRtNUf9T6)  

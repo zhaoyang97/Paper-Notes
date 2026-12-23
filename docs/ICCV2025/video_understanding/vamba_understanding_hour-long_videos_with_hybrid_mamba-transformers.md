@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vamba: Understanding Hour-Long Videos with Hybrid Mamba-Transformers
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/](https://papernotes.org/ICCV2025/video_understanding/vamba_understanding_hour-long_videos_with_hybrid_mamba-transformers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11579](https://arxiv.org/abs/2503.11579)  
 **代码**: [GitHub](https://tiger-ai-lab.github.io/Vamba/)  

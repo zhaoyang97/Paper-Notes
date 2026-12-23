@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOG-Layout: Hierarchical 3D Scene Generation, Optimization and Editing via Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/](https://papernotes.org/CVPR2026/multimodal_vlm/hog_layout_hierarchical_3d_scene_generation_optimization_and_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.10772](https://arxiv.org/abs/2604.10772)  
 **代码**: 无  

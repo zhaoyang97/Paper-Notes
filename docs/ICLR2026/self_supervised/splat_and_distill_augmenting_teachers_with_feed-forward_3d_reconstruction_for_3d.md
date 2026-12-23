@@ -13,8 +13,12 @@ tags:
   - "Student-Teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/](https://papernotes.org/ICLR2026/self_supervised/splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06032](https://arxiv.org/abs/2602.06032)  
 **代码**: 有 (GitHub)  

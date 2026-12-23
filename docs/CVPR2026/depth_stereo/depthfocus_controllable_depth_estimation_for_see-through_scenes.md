@@ -13,8 +13,12 @@ tags:
   - "条件特征调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DepthFocus: Controllable Depth Estimation for See-Through Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/](https://papernotes.org/CVPR2026/depth_stereo/depthfocus_controllable_depth_estimation_for_see-through_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_DepthFocus_Controllable_Depth_Estimation_for_See-Through_Scenes_CVPR_2026_paper.html)  
 **代码**: 无开源代码（仅项目页）  

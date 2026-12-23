@@ -13,8 +13,12 @@ tags:
   - "uncertainty alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reference Games as a Testbed for the Alignment of Model Uncertainty and Clarification Requests
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/](https://papernotes.org/ACL2026/audio_speech/reference_games_as_a_testbed_for_the_alignment_of_model_uncertainty_and_clarific/)  
 **会议**: ACL2026  
 **arXiv**: [2601.07820](https://arxiv.org/abs/2601.07820)  
 **代码**: https://github.com/Manarali-bit/reference-games-clarification  

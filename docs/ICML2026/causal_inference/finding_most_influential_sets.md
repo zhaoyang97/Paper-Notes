@@ -14,8 +14,12 @@ tags:
   - "Neyman 正交"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finding Most Influential Sets
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/](https://papernotes.org/ICML2026/causal_inference/finding_most_influential_sets/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05919](https://arxiv.org/abs/2606.05919)  
 **代码**: https://github.com/nk027/findingMIS  

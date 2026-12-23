@@ -14,8 +14,12 @@ tags:
   - "安全强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Feasibility via Fast Autoencoder-Based Projections
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/](https://papernotes.org/ICLR2026/optimization/improving_feasibility_via_fast_autoencoder-based_projections/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dVlkUtsyg7](https://openreview.net/forum?id=dVlkUtsyg7)  
 **代码**: [https://github.com/MOSSLab-MIT/Fast-Autoencoder-Based-Projections](https://github.com/MOSSLab-MIT/Fast-Autoencoder-Based-Projections)  

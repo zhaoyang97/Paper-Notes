@@ -13,8 +13,12 @@ tags:
   - "术语一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BabelDOC: Better Layout-Preserving PDF Translation via Intermediate Representation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/](https://papernotes.org/ACL2026/multilingual_mt/babeldoc_better_layout-preserving_pdf_translation_via_intermediate_representatio/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.10845](https://arxiv.org/abs/2605.10845)  
 **代码**: https://github.com/funstory-ai/BabelDOC  

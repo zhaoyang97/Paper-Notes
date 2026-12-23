@@ -13,8 +13,12 @@ tags:
   - "多阶段训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KaLM-Embedding-V2: Superior Training Techniques and Data Inspire A Versatile Embedding Model
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/](https://papernotes.org/ICLR2026/information_retrieval/kalm-embedding-v2_superior_training_techniques_and_data_inspire_a_versatile_embe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y7qzhvWhcz](https://openreview.net/forum?id=Y7qzhvWhcz)  
 **代码**: https://kalm-embedding.github.io/ (有)  

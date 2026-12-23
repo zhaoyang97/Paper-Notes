@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PyramidalWan: On Making Pretrained Video Model Pyramidal for Efficient Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/](https://papernotes.org/CVPR2026/model_compression/pyramidalwan_on_making_pretrained_video_model_pyramidal_for_efficient_inference/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Korzhenkov_PyramidalWan_On_Making_Pretrained_Video_Model_Pyramidal_for_Efficient_Inference_CVPR_2026_paper.html)  
 **代码**: [项目页](https://qualcomm-ai-research.github.io/PyramidalWan)  

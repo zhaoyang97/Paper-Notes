@@ -13,8 +13,12 @@ tags:
   - "时空一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Lightweight Image-based Counting Models for Video Crowd Counting
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/](https://papernotes.org/CVPR2026/vlm_efficiency/adapting_lightweight_image-based_counting_models_for_video_crowd_counting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_Adapting_Lightweight_Image-based_Counting_Models_for_Video_Crowd_Counting_CVPR_2026_paper.html)  
 **代码**: https://github.com/wbshu/SR （论文标注 “will be available”，⚠️ 以官方为准）  

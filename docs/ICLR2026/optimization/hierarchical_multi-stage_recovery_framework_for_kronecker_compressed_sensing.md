@@ -13,8 +13,12 @@ tags:
   - "张量展开"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Multi-Stage Recovery Framework for Kronecker Compressed Sensing
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/](https://papernotes.org/ICLR2026/optimization/hierarchical_multi-stage_recovery_framework_for_kronecker_compressed_sensing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=40e58sTE5F](https://openreview.net/forum?id=40e58sTE5F)  
 **领域**: 优化与稀疏恢复  

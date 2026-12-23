@@ -14,8 +14,12 @@ tags:
   - "Wasserstein距离"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLUX: Efficient Descriptor-Driven Clustered Federated Learning under Arbitrary Distribution Shifts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/](https://papernotes.org/NeurIPS2025/optimization/flux_efficient_descriptor-driven_clustered_federated_learning_under_arbitrary_di/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2511.22305](https://arxiv.org/abs/2511.22305)  
 **代码**: 待确认  

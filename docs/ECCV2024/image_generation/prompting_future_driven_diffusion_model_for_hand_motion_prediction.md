@@ -13,8 +13,12 @@ tags:
   - "未来驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompting Future Driven Diffusion Model for Hand Motion Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 扩散模型 / 手部运动预测  

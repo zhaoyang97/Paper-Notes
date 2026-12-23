@@ -13,8 +13,12 @@ tags:
   - "masked language modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/](https://papernotes.org/AAAI2026/computational_biology/mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2511.14806](https://arxiv.org/abs/2511.14806)  
 **代码**: 无  

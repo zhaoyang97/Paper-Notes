@@ -13,8 +13,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROC-n-Reroll: How Verifier Imperfection Affects Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/](https://papernotes.org/ICLR2026/llm_reasoning/roc-n-reroll_how_verifier_imperfection_affects_test-time_scaling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3Gy5mmyuxn](https://openreview.net/forum?id=3Gy5mmyuxn)  
 **代码**: https://github.com/socialfoundations/roc-n-reroll  

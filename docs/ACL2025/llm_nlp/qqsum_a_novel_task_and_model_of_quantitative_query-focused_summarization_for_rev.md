@@ -13,8 +13,12 @@ tags:
   - "opinion mining"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QQSUM: A Novel Task and Model of Quantitative Query-Focused Summarization for Review-based Product Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/](https://papernotes.org/ACL2025/llm_nlp/qqsum_a_novel_task_and_model_of_quantitative_query-focused_summarization_for_rev/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.04020](https://arxiv.org/abs/2506.04020)  
 **代码**: 无  

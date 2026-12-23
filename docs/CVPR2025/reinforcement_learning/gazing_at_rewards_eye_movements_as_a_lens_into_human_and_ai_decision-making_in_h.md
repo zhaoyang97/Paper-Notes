@@ -12,8 +12,12 @@ tags:
   - "混合搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gazing at Rewards: Eye Movements as a Lens into Human and AI Decision-Making in Hybrid Visual Foraging
 
+**网页版**: [https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/](https://papernotes.org/CVPR2025/reinforcement_learning/gazing_at_rewards_eye_movements_as_a_lens_into_human_and_ai_decision-making_in_h/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.09176](https://arxiv.org/abs/2411.09176)  
 **代码**: [https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager](https://github.com/ZhangLab-DeepNeuroCogLab/visual-forager)  

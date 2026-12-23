@@ -13,8 +13,12 @@ tags:
   - "交互式仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.18108](https://arxiv.org/abs/2503.18108)  
 **代码**: [GitHub](https://github.com/cancaries/SceneCrafter)  

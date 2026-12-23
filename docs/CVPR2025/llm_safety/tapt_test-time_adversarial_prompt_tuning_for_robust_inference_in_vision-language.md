@@ -13,8 +13,12 @@ tags:
   - "零样本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPT: Test-Time Adversarial Prompt Tuning for Robust Inference in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/](https://papernotes.org/CVPR2025/llm_safety/tapt_test-time_adversarial_prompt_tuning_for_robust_inference_in_vision-language/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13136](https://arxiv.org/abs/2411.13136)  
 **代码**: 无  

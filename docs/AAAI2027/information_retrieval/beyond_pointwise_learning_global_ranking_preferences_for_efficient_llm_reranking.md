@@ -13,8 +13,12 @@ tags:
   - "RankNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/](https://papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/)  
 **会议**: AAAI2027（作者自报录用）  
 **arXiv**: [2612.02056](https://arxiv.org/abs/2612.02056)  
 **领域**: 信息检索/RAG  

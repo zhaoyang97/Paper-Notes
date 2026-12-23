@@ -12,8 +12,12 @@ tags:
   - "masklet 标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The SA-FARI Dataset: Segment Anything in Footage of Animals for Recognition and Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/](https://papernotes.org/CVPR2026/others/the_sa-fari_dataset_segment_anything_in_footage_of_animals_for_recognition_and_i/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wasmuht_The_SA-FARI_Dataset_Segment_Anything_in_Footage_of_Animals_for_CVPR_2026_paper.html)  
 **代码**: https://conservationxlabs.com/SA-FARI （数据集主页）  

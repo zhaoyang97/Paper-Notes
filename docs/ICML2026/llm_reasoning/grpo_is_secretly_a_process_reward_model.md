@@ -13,8 +13,12 @@ tags:
   - "RL 训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRPO is Secretly a Process Reward Model
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/](https://papernotes.org/ICML2026/llm_reasoning/grpo_is_secretly_a_process_reward_model/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.21154](https://arxiv.org/abs/2509.21154)  
 **代码**: https://github.com/coli-saar/grpo-prm/ (有)  

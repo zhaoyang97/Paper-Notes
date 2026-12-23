@@ -13,8 +13,12 @@ tags:
   - "对话状态追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wizard of Shopping: Target-Oriented E-commerce Dialogue Generation with Decision Tree Branching
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/](https://papernotes.org/ACL2025/llm_nlp/wizard_of_shopping_target-oriented_e-commerce_dialogue_generation_with_decision_/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.00969](https://arxiv.org/abs/2502.00969)  
 **代码**: 无  

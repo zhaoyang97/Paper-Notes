@@ -13,8 +13,12 @@ tags:
   - "维度级缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Let Features Decide Their Own Solvers: Hybrid Feature Caching for Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/](https://papernotes.org/ICLR2026/image_generation/let_features_decide_their_own_solvers_hybrid_feature_caching_for_diffusion_trans/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=URbsHlTK8c](https://openreview.net/forum?id=URbsHlTK8c)  
 **代码**: 项目主页（论文 Project Page，待确认仓库）  

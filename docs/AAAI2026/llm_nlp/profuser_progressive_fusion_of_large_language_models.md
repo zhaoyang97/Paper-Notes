@@ -12,8 +12,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProFuser: Progressive Fusion of Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/](https://papernotes.org/AAAI2026/llm_nlp/profuser_progressive_fusion_of_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2408.04998](https://arxiv.org/abs/2408.04998)  
 **代码**: 无  

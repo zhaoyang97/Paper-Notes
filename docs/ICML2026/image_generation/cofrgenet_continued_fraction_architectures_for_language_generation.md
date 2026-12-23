@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoFrGeNet: Continued Fraction Architectures for Language Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/](https://papernotes.org/ICML2026/image_generation/cofrgenet_continued_fraction_architectures_for_language_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21766](https://arxiv.org/abs/2601.21766)  
 **代码**: 论文未公开（IBM Research）  

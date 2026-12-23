@@ -12,8 +12,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALGEN: Few-Shot Inversion Attacks on Textual Embeddings via Cross-Model Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/](https://papernotes.org/ACL2025/others/algen_few-shot_inversion_attacks_on_textual_embeddings_via_cross-model_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11308](https://arxiv.org/abs/2502.11308)  
 **代码**: 无  

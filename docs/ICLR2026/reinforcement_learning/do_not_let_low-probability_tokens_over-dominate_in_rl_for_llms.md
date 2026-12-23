@@ -12,8 +12,12 @@ tags:
   - "token加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/](https://papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FOnAdLo0tM](https://openreview.net/forum?id=FOnAdLo0tM)  
 **代码**: https://github.com/zhyang2226/AR-Lopti  

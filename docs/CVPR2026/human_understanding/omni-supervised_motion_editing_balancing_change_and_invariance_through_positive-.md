@@ -13,8 +13,12 @@ tags:
   - "三元组对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Supervised Motion Editing: Balancing Change and Invariance through Positive-Negative Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/](https://papernotes.org/CVPR2026/human_understanding/omni-supervised_motion_editing_balancing_change_and_invariance_through_positive-/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_Omni-Supervised_Motion_Editing_Balancing_Change_and_Invariance_through_Positive-Negative_Learning_CVPR_2026_paper.html)  
 **代码**: https://github.com/rocket-ycyer/OmniME  

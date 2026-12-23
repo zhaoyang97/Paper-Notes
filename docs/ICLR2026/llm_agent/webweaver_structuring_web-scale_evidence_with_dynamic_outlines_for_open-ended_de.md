@@ -13,8 +13,12 @@ tags:
   - "引用锚定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebWeaver: Structuring Web-Scale Evidence with Dynamic Outlines for Open-Ended Deep Research
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/](https://papernotes.org/ICLR2026/llm_agent/webweaver_structuring_web-scale_evidence_with_dynamic_outlines_for_open-ended_de/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 conference paper]  
 **代码**: https://github.com/Alibaba-NLP/DeepResearch (有)  

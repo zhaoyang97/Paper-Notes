@@ -13,8 +13,12 @@ tags:
   - "场景编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ctrl-D: Controllable Dynamic 3D Scene Editing with Personalized 2D Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/](https://papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.01792](https://arxiv.org/abs/2412.01792)  
 **代码**: [项目页面](https://IHe-KaiI.github.io/CTRL-D/)  

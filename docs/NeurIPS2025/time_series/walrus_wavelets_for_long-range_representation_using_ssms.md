@@ -13,8 +13,12 @@ tags:
   - "SaFARi"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaLRUS: Wavelets for Long-range Representation Using SSMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/](https://papernotes.org/NeurIPS2025/time_series/walrus_wavelets_for_long-range_representation_using_ssms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12161](https://arxiv.org/abs/2505.12161)  
 **代码**: 无  

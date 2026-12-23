@@ -13,8 +13,12 @@ tags:
   - "表达力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SuperMAN: Interpretable and Expressive Networks over Temporally Sparse Heterogeneous Data
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/](https://papernotes.org/ICLR2026/time_series/superman_interpretable_and_expressive_networks_over_temporally_sparse_heterogene/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1MVeSLvfxU](https://openreview.net/forum?id=1MVeSLvfxU)  
 **代码**: https://github.com/azerio/Super-Mixing-Additive-Networks---SuperMAN  

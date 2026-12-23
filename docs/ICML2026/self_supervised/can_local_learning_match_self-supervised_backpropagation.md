@@ -12,8 +12,12 @@ tags:
   - "生物合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Local Learning Match Self-Supervised Backpropagation?
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/](https://papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21683](https://arxiv.org/abs/2601.21683)  
 **代码**: 待确认  

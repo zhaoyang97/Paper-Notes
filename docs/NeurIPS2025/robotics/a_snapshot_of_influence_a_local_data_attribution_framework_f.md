@@ -13,8 +13,12 @@ tags:
   - "经验过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Snapshot of Influence: A Local Data Attribution Framework for Online Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/](https://papernotes.org/NeurIPS2025/robotics/a_snapshot_of_influence_a_local_data_attribution_framework_f/)  
 **会议**: NeurIPS 2025 Oral  
 **arXiv**: [2505.19281](https://arxiv.org/abs/2505.19281)  
 **代码**: [https://github.com/LDAORL/LDA-ORL](https://github.com/LDAORL/LDA-ORL)  

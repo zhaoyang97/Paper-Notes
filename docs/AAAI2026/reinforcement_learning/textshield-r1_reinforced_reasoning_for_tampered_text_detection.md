@@ -13,8 +13,12 @@ tags:
   - "文本取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TextShield-R1: Reinforced Reasoning for Tampered Text Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/](https://papernotes.org/AAAI2026/reinforcement_learning/textshield-r1_reinforced_reasoning_for_tampered_text_detection/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.19828](https://arxiv.org/abs/2602.19828)  
 **代码**: [github.com/qcf-568/TextShield](https://github.com/qcf-568/TextShield)  

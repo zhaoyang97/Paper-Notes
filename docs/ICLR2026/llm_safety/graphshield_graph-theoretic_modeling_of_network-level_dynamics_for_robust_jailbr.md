@@ -13,8 +13,12 @@ tags:
   - "LLM safety"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GraphShield: Graph-Theoretic Modeling of Network-Level Dynamics for Robust Jailbreak Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/](https://papernotes.org/ICLR2026/llm_safety/graphshield_graph-theoretic_modeling_of_network-level_dynamics_for_robust_jailbr/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vGk4D0fUzv](https://openreview.net/forum?id=vGk4D0fUzv)  
 **代码**: 待确认  

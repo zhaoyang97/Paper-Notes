@@ -13,8 +13,12 @@ tags:
   - "事实提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Accurately Generate Answer Keys for Health-related Questions?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/](https://papernotes.org/ACL2025/llm_nlp/can_large_language_models_accurately_generate_answer_keys_for_health-related_que/)  
 **会议**: ACL 2025 (Short Paper)  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-short.28/)
 **代码**: 无  

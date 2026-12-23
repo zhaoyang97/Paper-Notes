@@ -14,8 +14,12 @@ tags:
   - "均匀采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Scores Learn Geometry: Rate Separations under the Manifold Hypothesis
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/](https://papernotes.org/ICLR2026/image_generation/when_scores_learn_geometry_rate_separations_under_the_manifold_hypothesis/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.24912](https://arxiv.org/abs/2509.24912)  
 **代码**: 无  

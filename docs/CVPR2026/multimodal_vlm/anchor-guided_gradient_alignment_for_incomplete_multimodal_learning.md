@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/](https://papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.html)  
 **代码**: 有（论文称 "available at this repository"，未给出具体链接 ⚠️ 以原文为准）  

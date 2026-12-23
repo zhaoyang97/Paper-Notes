@@ -13,8 +13,12 @@ tags:
   - "uncertainty-gated retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/weavetime_streaming_video_llm_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeaveTime: Stream from Earlier Frames into Emergent Memory in VideoLLMs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/weavetime_streaming_video_llm_memory/](https://papernotes.org/CVPR2026/multimodal_vlm/weavetime_streaming_video_llm_memory/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22142](https://arxiv.org/abs/2602.22142)  
 **代码**: 无（即将开源）  

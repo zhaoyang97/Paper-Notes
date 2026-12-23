@@ -13,8 +13,12 @@ tags:
   - "开放词表"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Prompting Diffusion Transformer for Open-Vocabulary Scene Text Editing via In-Context Learning
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/](https://papernotes.org/ICML2026/image_generation/self-prompting_diffusion_transformer_for_open-vocabulary_scene_text_editing_via_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15523](https://arxiv.org/abs/2605.15523)  
 **代码**: https://hongxiii.github.io/mstedit (项目页)  

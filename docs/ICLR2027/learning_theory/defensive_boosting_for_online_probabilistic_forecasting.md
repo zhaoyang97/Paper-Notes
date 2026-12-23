@@ -13,8 +13,12 @@ tags:
   - "强自适应在线学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defensive Boosting for Online Probabilistic Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/](https://papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.13554](https://arxiv.org/abs/2608.13554)  
 **OpenReview**: [https://openreview.net/forum?id=vBwRAh5nc2](https://openreview.net/forum?id=vBwRAh5nc2)  

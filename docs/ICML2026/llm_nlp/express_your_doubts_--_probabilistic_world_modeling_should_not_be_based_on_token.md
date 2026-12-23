@@ -13,8 +13,12 @@ tags:
   - "surface-form competition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Express Your Doubts: Probabilistic World Modeling Should Not Be Based on Token logprobs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/](https://papernotes.org/ICML2026/llm_nlp/express_your_doubts_--_probabilistic_world_modeling_should_not_be_based_on_token/)  
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2505.02072](https://arxiv.org/abs/2505.02072)  
 **代码**: 无（position paper）  

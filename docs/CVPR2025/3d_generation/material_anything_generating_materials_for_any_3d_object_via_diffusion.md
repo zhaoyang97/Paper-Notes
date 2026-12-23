@@ -13,8 +13,12 @@ tags:
   - "UV空间精化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Material Anything: Generating Materials for Any 3D Object via Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/](https://papernotes.org/CVPR2025/3d_generation/material_anything_generating_materials_for_any_3d_object_via_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15138](https://arxiv.org/abs/2411.15138)  
 **代码**: 未开源  

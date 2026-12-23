@@ -14,8 +14,12 @@ tags:
   - "logit lens"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Comprehensive Information-Decomposition Analysis of Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/](https://papernotes.org/ICLR2026/interpretability/a_comprehensive_information-decomposition_analysis_of_large_vision-language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6WsBGk4Iag](https://openreview.net/forum?id=6WsBGk4Iag)  
 **代码**: [https://github.com/RiiShin/pid-lvlm-analysis](https://github.com/RiiShin/pid-lvlm-analysis)  

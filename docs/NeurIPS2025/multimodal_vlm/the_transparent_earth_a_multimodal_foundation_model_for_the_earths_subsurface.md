@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Transparent Earth: A Multimodal Foundation Model for the Earth's Subsurface
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/](https://papernotes.org/NeurIPS2025/multimodal_vlm/the_transparent_earth_a_multimodal_foundation_model_for_the_earths_subsurface/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.02783](https://arxiv.org/abs/2509.02783)  
 **代码**: 暂无  

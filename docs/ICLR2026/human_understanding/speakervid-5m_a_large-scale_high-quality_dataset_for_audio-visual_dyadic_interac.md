@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeakerVid-5M: A Large-Scale High-Quality Dataset for Audio-Visual Dyadic Interactive Human Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/](https://papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U004uqALWl](https://openreview.net/forum?id=U004uqALWl)  
 **代码**: 数据集与处理代码将公开（论文承诺开源）  

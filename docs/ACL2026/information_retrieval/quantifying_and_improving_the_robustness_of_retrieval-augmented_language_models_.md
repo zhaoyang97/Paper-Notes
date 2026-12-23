@@ -13,8 +13,12 @@ tags:
   - "SFT与DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying and Improving the Robustness of Retrieval-Augmented Language Models Against Spurious Features in Grounding Data
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/](https://papernotes.org/ACL2026/information_retrieval/quantifying_and_improving_the_robustness_of_retrieval-augmented_language_models_/)  
 **会议**: ACL2026  
 **arXiv**: [2503.05587](https://arxiv.org/abs/2503.05587)  
 **代码**: https://github.com/maybenotime/RAG-SpuriousFeatures  

@@ -12,8 +12,12 @@ tags:
   - "多目标对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Focal Reward: Balanced Reinforcement Learning under Rubric-Based Rewards
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/](https://papernotes.org/NeurIPS2026/reinforcement_learning/focal_reward_balanced_reinforcement_learning_under_rubric_based_rewards/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.26579](https://arxiv.org/abs/2605.26579)  
 **领域**: 强化学习  

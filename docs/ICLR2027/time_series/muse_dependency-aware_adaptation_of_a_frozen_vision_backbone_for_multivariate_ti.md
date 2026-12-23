@@ -13,8 +13,12 @@ tags:
   - "时序周期建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/](https://papernotes.org/ICLR2027/time_series/muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24441](https://arxiv.org/abs/2609.24441)  
 **OpenReview**: [https://openreview.net/forum?id=TwkBJRhg4H](https://openreview.net/forum?id=TwkBJRhg4H)  

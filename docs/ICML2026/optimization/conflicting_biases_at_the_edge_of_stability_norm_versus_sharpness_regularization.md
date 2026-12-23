@@ -13,8 +13,12 @@ tags:
   - "参数范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conflicting Biases at the Edge of Stability: Norm versus Sharpness Regularization
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/](https://papernotes.org/ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization/)  
 **会议**: ICML2026  
 **arXiv**: [2505.21423](https://arxiv.org/abs/2505.21423)  
 **代码**: 论文附带研究代码（未给出独立仓库链接）  

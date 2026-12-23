@@ -14,8 +14,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VT-FSL: Bridging Vision and Text with LLMs for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/](https://papernotes.org/NeurIPS2025/multimodal_vlm/vt-fsl_bridging_vision_and_text_with_llms_for_few-shot_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25033](https://arxiv.org/abs/2509.25033)  
 **作者**: Wenhao Li, Qiangchang Wang, Xianjing Meng, Zhibin Wu, Yilong Yin (山东大学, 深圳Loop Area研究院, 山东财经大学)  

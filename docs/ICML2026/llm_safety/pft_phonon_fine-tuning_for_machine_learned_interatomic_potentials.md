@@ -13,8 +13,12 @@ tags:
   - "微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PFT: Phonon Fine-tuning for Machine Learned Interatomic Potentials
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/](https://papernotes.org/ICML2026/llm_safety/pft_phonon_fine-tuning_for_machine_learned_interatomic_potentials/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.07742](https://arxiv.org/abs/2601.07742)  
 **代码**: 无  

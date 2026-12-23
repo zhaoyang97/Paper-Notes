@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation without Source Data for Out-of-Domain Bioactivity Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/](https://papernotes.org/ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0R6HLWvWYk](https://openreview.net/forum?id=0R6HLWvWYk)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "模块化推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FutureMind: Equipping Small Language Models with Strategic Thinking-Pattern Priors via Adaptive Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/](https://papernotes.org/ICLR2026/model_compression/futuremind_equipping_small_language_models_with_strategic_thinking-pattern_prior/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01222](https://arxiv.org/abs/2602.01222)  
 **代码**: 无  

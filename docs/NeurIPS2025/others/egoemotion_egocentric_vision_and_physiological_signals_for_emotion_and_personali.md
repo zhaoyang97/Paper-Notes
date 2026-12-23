@@ -12,8 +12,12 @@ tags:
   - "Project Aria"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # egoEMOTION: Egocentric Vision and Physiological Signals for Emotion and Personality Recognition in Real-World Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/](https://papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22129](https://arxiv.org/abs/2510.22129)  
 **代码**: 有（开源数据集+基线实现）  

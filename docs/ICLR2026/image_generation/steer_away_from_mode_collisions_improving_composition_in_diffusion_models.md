@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steer Away From Mode Collisions: Improving Composition In Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/steer_away_from_mode_collisions_improving_composition_in_diffusion_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25940](https://arxiv.org/abs/2509.25940)  
 **代码**: [https://github.com/debottam-dutta7/co3](https://github.com/debottam-dutta7/co3)  

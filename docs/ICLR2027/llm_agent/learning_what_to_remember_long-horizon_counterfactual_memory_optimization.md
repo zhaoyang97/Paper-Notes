@@ -13,8 +13,12 @@ tags:
   - "文档级信息抽取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning What to Remember: Long-horizon Counterfactual Memory Optimization
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/](https://papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37930](https://arxiv.org/abs/2609.37930)  
 **OpenReview**: [https://openreview.net/forum?id=1xjSetmIGX](https://openreview.net/forum?id=1xjSetmIGX)  

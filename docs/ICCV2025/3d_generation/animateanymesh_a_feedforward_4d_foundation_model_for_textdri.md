@@ -13,8 +13,12 @@ tags:
   - "Rectified Flow"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnimateAnyMesh: A Feed-Forward 4D Foundation Model for Text-Driven Universal Mesh Animation
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/](https://papernotes.org/ICCV2025/3d_generation/animateanymesh_a_feedforward_4d_foundation_model_for_textdri/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.09982](https://arxiv.org/abs/2506.09982)  
 **代码**: [项目主页](https://animateanymesh.github.io/AnimateAnyMesh/) (有，承诺开源数据、代码和模型)  

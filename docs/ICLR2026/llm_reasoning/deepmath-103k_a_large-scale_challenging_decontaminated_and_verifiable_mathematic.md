@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepMath-103K: A Large-Scale, Challenging, Decontaminated, and Verifiable Mathematical Dataset for Advancing Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/](https://papernotes.org/ICLR2026/llm_reasoning/deepmath-103k_a_large-scale_challenging_decontaminated_and_verifiable_mathematic/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kHB5Te5IWm](https://openreview.net/forum?id=kHB5Te5IWm)  
 **代码**: https://github.com/zwhe99/DeepMath ｜ 数据集: https://hf.co/datasets/zwhe99/DeepMath-103K  

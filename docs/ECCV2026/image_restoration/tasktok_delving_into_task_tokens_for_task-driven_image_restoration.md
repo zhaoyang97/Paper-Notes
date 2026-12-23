@@ -13,8 +13,12 @@ tags:
   - "下游视觉任务"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaskTok: Delving into Task Tokens for Task-driven Image Restoration
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/](https://papernotes.org/ECCV2026/image_restoration/tasktok_delving_into_task_tokens_for_task-driven_image_restoration/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.26615](https://arxiv.org/abs/2606.26615)  
 **代码**: [https://github.com/jimmy9704/TaskTok](https://github.com/jimmy9704/TaskTok)  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Opt3DGS: Optimizing 3D Gaussian Splatting with Adaptive Exploration and Curvature-Aware Exploitation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/](https://papernotes.org/AAAI2026/3d_reconstruction/opt3dgs_optimizing_3d_gaussian_splatting_with_adaptive_exploration_and_curvature/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13571](https://arxiv.org/abs/2511.13571)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Intra-Inter Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Few-way to Many-way: Rethinking Few-shot Fine-grained Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/](https://papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_From_Few-way_to_Many-way_Rethinking_Few-shot_Fine-grained_Image_Classification_CVPR_2026_paper.html)  
 **代码**: https://github.com/Legenddddd/SCEG  

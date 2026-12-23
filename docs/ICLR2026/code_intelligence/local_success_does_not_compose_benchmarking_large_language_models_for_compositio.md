@@ -14,8 +14,12 @@ tags:
   - "Pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Success Does Not Compose: Benchmarking Large Language Models for Compositional Formal Verification
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/](https://papernotes.org/ICLR2026/code_intelligence/local_success_does_not_compose_benchmarking_large_language_models_for_compositio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y4kAMUBqLq](https://openreview.net/forum?id=y4kAMUBqLq)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "LLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Devil is in the Prompts: Retrieval-Augmented Prompt Optimization for Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/](https://papernotes.org/CVPR2025/video_generation/the_devil_is_in_the_prompts_retrieval-augmented_prompt_optimization_for_text-to-/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.11739](https://arxiv.org/abs/2504.11739)  
 **代码**: 无（项目主页提及 GitHub）  

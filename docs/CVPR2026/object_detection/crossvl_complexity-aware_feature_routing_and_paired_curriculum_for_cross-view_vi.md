@@ -13,8 +13,12 @@ tags:
   - "地空配对"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossVL: Complexity-Aware Feature Routing and Paired Curriculum for Cross-View Vision-Language Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/](https://papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.09802](https://arxiv.org/abs/2605.09802)  
 **代码**: https://github.com/1nyourlife/Crossvl_cvpr2026 (有)  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Text Encoder Can Be An Object-Level Watermarking Controller
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/](https://papernotes.org/ICCV2025/image_generation/your_text_encoder_can_be_an_object-level_watermarking_controller/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11945](https://arxiv.org/abs/2503.11945)  
 **代码**: [GitHub](https://github.com/)  

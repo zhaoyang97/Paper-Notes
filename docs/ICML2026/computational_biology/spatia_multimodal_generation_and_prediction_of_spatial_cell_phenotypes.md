@@ -13,8 +13,12 @@ tags:
   - "多尺度表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPATIA: Multimodal Generation and Prediction of Spatial Cell Phenotypes
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/](https://papernotes.org/ICML2026/computational_biology/spatia_multimodal_generation_and_prediction_of_spatial_cell_phenotypes/)  
 **会议**: ICML2026  
 **arXiv**: [2507.04704](https://arxiv.org/abs/2507.04704)  
 **代码**: https://github.com/mims-harvard/SPATIA  

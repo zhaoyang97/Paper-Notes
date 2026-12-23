@@ -13,8 +13,12 @@ tags:
   - "防御盾牌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSM: Prompt Sensitivity Minimization via LLM-Guided Black-Box Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/](https://papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16209](https://arxiv.org/abs/2511.16209)  
 **代码**: [github.com/psm-defense/psm](https://github.com/psm-defense/psm)  

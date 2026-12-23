@@ -12,8 +12,12 @@ tags:
   - "能量模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Epistemic and Aleatoric Uncertainty for Active Open-Set Annotation: An Energy-Based Approach
 
+**网页版**: [https://papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/](https://papernotes.org/CVPR2025/others/rethinking_epistemic_and_aleatoric_uncertainty_for_active_open-set_annotation_an/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19691](https://arxiv.org/abs/2502.19691)  
 **代码**: [GitHub](https://github.com/)  

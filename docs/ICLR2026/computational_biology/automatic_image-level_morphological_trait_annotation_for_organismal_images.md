@@ -14,8 +14,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Image-Level Morphological Trait Annotation for Organismal Images
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/](https://papernotes.org/ICLR2026/computational_biology/automatic_image-level_morphological_trait_annotation_for_organismal_images/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oFRbiaib5Q](https://openreview.net/forum?id=oFRbiaib5Q)  
 **代码**: [osu-nlp-group.github.io/sae-trait-annotation](https://osu-nlp-group.github.io/sae-trait-annotation/)  

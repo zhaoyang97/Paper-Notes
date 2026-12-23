@@ -13,8 +13,12 @@ tags:
   - "再生核希尔伯特空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Time-series Forecasting Needs Kernelized Moment Balancing
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/](https://papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.00717](https://arxiv.org/abs/2602.00717)  
 **OpenReview**: [https://openreview.net/forum?id=ljPSxZ0wVZ](https://openreview.net/forum?id=ljPSxZ0wVZ)  

@@ -13,8 +13,12 @@ tags:
   - "可解释嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aitchison Embeddings for Learning Compositional Graph Representations
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/](https://papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/)  
 **会议**: ICML2026  
 **arXiv**: [2605.00716](https://arxiv.org/abs/2605.00716)  
 **代码**: https://github.com/Nicknakis/AICoG  

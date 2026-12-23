@@ -13,8 +13,12 @@ tags:
   - "目标迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/](https://papernotes.org/ICLR2027/optimization/learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03071](https://arxiv.org/abs/2610.03071)  
 **OpenReview**: [https://openreview.net/forum?id=lWpHQ7sBfm](https://openreview.net/forum?id=lWpHQ7sBfm)  

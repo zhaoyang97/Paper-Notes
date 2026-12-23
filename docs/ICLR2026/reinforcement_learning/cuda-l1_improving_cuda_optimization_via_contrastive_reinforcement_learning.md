@@ -12,8 +12,12 @@ tags:
   - "GPU efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUDA-L1: Improving CUDA Optimization via Contrastive Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/cuda-l1_improving_cuda_optimization_via_contrastive_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.14111](https://arxiv.org/abs/2507.14111)  
 **代码**: [GitHub](https://github.com/deepreinforce-ai/CUDA-L1)  

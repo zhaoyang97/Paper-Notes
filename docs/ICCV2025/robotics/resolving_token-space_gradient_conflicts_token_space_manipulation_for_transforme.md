@@ -13,8 +13,12 @@ tags:
   - "动态网络扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resolving Token-Space Gradient Conflicts: Token Space Manipulation for Transformer-Based Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/](https://papernotes.org/ICCV2025/robotics/resolving_token-space_gradient_conflicts_token_space_manipulation_for_transforme/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.07485](https://arxiv.org/abs/2507.07485)  
 **代码**: [GitHub](https://github.com/wooseong97/DTME-MTL)  

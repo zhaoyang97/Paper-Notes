@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Learning Signal-Aligned Distributions for Improved Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/](https://papernotes.org/AAAI2026/image_generation/saga_learning_signal-aligned_distributions_for_improved_text-to-image_generation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.13866](https://arxiv.org/abs/2508.13866)  
 **代码**: [GitHub](https://github.com/grimalPaul/gsn-factory)  

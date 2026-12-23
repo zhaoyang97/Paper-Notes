@@ -13,8 +13,12 @@ tags:
   - "TAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TAPTR: Tracking Any Point with Transformers as Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.13042](https://arxiv.org/abs/2403.13042)  
 **代码**: [https://taptr.github.io](https://taptr.github.io)  

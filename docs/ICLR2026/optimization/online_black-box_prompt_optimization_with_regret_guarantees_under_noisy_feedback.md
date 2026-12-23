@@ -13,8 +13,12 @@ tags:
   - "不确定性尺度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Black-Box Prompt Optimization with Regret Guarantees under Noisy Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/](https://papernotes.org/ICLR2026/optimization/online_black-box_prompt_optimization_with_regret_guarantees_under_noisy_feedback/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7MzaG8dHRv](https://openreview.net/forum?id=7MzaG8dHRv)  
 **代码**: https://github.com/fangjj2000/ICLR_AOZPT_2026  

@@ -13,8 +13,12 @@ tags:
   - "多智能体协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R4: Retrieval-Augmented Reasoning for Vision-Language Models in 4D Spatio-Temporal Space
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/](https://papernotes.org/CVPR2026/vlm_reasoning/r4_retrieval-augmented_reasoning_for_vision-language_models_in_4d_spatio-tempora/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sohn_R4_Retrieval-Augmented_Reasoning_for_Vision-Language_Models_in_4D_Spatio-Temporal_Space_CVPR_2026_paper.html)  
 **代码**: 待开源（作者声明 upon publication 开源）  

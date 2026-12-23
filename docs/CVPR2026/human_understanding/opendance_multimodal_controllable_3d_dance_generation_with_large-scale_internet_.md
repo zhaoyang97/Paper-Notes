@@ -13,8 +13,12 @@ tags:
   - "物理合理性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenDance: Multimodal Controllable 3D Dance Generation with Large-scale Internet Data
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/](https://papernotes.org/CVPR2026/human_understanding/opendance_multimodal_controllable_3d_dance_generation_with_large-scale_internet_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_OpenDance_Multimodal_Controllable_3D_Dance_Generation_with_Large-scale_Internet_Data_CVPR_2026_paper.html)  
 **代码**: https://open-dance.github.io （项目页）  

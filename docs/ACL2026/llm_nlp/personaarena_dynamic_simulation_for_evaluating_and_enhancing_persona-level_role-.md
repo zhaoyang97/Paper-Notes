@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PersonaArena: Dynamic Simulation for Evaluating and Enhancing Persona-Level Role-Playing in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/](https://papernotes.org/ACL2026/llm_nlp/personaarena_dynamic_simulation_for_evaluating_and_enhancing_persona-level_role-/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.17044](https://arxiv.org/abs/2605.17044)  
 **代码**: https://aka.ms/personaarena  

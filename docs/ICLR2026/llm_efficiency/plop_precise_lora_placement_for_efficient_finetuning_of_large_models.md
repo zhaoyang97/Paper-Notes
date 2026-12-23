@@ -13,8 +13,12 @@ tags:
   - "特征范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/](https://papernotes.org/ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lGkVgNZ5a](https://openreview.net/forum?id=3lGkVgNZ5a)  
 **代码**: 待确认  

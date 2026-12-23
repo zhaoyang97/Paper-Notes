@@ -12,8 +12,12 @@ tags:
   - "多尺度优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spike Imaging Velocimetry: Dense Motion Estimation of Fluids Using Spike Cameras
 
+**网页版**: [https://papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/](https://papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.18864](https://arxiv.org/abs/2504.18864)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "numerical stability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Risk-Sensitive Exponential Actor Critic
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/](https://papernotes.org/AAAI2026/reinforcement_learning/risk-sensitive_exponential_actor_critic/)  
 **会议**: AAAI2026  
 **arXiv**: [2602.07202](https://arxiv.org/abs/2602.07202)  
 **领域**: 强化学习  

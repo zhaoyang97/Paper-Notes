@@ -13,8 +13,12 @@ tags:
   - "差分特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video-LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/](https://papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.22823](https://arxiv.org/abs/2605.22823)  
 **论文**: [https://arxiv.org/abs/2605.22823](https://arxiv.org/abs/2605.22823)  

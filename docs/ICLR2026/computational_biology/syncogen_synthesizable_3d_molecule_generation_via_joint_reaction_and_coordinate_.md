@@ -13,8 +13,12 @@ tags:
   - "药物发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynCoGen: Synthesizable 3D Molecule Generation via Joint Reaction and Coordinate Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/](https://papernotes.org/ICLR2026/computational_biology/syncogen_synthesizable_3d_molecule_generation_via_joint_reaction_and_coordinate_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.11818](https://arxiv.org/abs/2507.11818)  
 **代码**: [GitHub](https://github.com/andreirekesh/SynCoGen)  

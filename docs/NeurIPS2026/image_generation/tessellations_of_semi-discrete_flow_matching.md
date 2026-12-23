@@ -14,8 +14,12 @@ tags:
   - "拉盖尔单元"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tessellations of Semi-Discrete Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/tessellations_of_semi-discrete_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07513](https://arxiv.org/abs/2605.07513)  
 **领域**: 图像生成  

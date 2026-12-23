@@ -13,8 +13,12 @@ tags:
   - "多衰减调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HFR and HDR Video from Multi-Attenuated Spikes Using a Rapidly Rotating SpokeND Filter
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/](https://papernotes.org/CVPR2026/image_restoration/hfr_and_hdr_video_from_multi-attenuated_spikes_using_a_rapidly_rotating_spokend_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_HFR_and_HDR_Video_from_Multi-Attenuated_Spikes_Using_a_Rapidly_CVPR_2026_paper.html)  
 **代码**: 无  

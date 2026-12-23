@@ -13,8 +13,12 @@ tags:
   - "INT4量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking the Edge: Multi-LoRA On-Device Deployment and Acceleration
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/](https://papernotes.org/ACL2026/multilingual_mt/unlocking_the_edge_deployment_and_ondevice_acceleration_of_multi-lora_enabled_on/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18655](https://arxiv.org/abs/2604.18655)  
 **代码**: 无（Samsung内部系统）  

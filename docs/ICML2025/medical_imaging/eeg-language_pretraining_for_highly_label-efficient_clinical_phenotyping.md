@@ -15,8 +15,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEG-Language Pretraining for Highly Label-Efficient Clinical Phenotyping
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/](https://papernotes.org/ICML2025/medical_imaging/eeg-language_pretraining_for_highly_label-efficient_clinical_phenotyping/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.07480](https://arxiv.org/abs/2409.07480)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "表达效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Hardness of Approximating Distributions with Tractable Probabilistic Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/](https://papernotes.org/NeurIPS2025/model_compression/on_the_hardness_of_approximating_distributions_with_tractable_probabilistic_mode/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01281](https://arxiv.org/abs/2506.01281)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "seeker simulator"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dialogue Systems for Emotional Support via Value Reinforcement
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/](https://papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.17182](https://arxiv.org/abs/2501.17182)  
 **代码**: [GitHub](https://github.com/holi-lab/ES-Value)  

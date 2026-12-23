@@ -13,8 +13,12 @@ tags:
   - "可迁移保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniDef: Universal Defense Against Unauthorized Image Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/](https://papernotes.org/CVPR2026/llm_safety/unidef_universal_defense_against_unauthorized_image_manipulation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shao_UniDef_Universal_Defense_Against_Unauthorized_Image_Manipulation_CVPR_2026_paper.html)  
 **领域**: 安全  

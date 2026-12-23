@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEAST: Efficient Tokenization of B-Splines Encoded Action Sequences for Imitation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/](https://papernotes.org/NeurIPS2025/robotics/beast_efficient_tokenization_of_b-splines_encoded_action_sequences_for_imitation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06072](https://arxiv.org/abs/2506.06072)  
 **代码**: [https://intuitive-robots.github.io/beast_website/](https://intuitive-robots.github.io/beast_website/)  

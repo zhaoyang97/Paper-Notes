@@ -13,8 +13,12 @@ tags:
   - "概念聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Low-Rank Traps: Interpretable Visual Concept Learning via Implicit Vector Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/](https://papernotes.org/ICLR2026/interpretability/escaping_low-rank_traps_interpretable_visual_concept_learning_via_implicit_vecto/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9M2VrpAtR1](https://openreview.net/forum?id=9M2VrpAtR1)  
 **代码**: [https://github.com/Daryl-GSJ/IVQ-CBM](https://github.com/Daryl-GSJ/IVQ-CBM)  

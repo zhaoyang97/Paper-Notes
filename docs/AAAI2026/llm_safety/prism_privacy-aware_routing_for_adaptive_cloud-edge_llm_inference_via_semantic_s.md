@@ -13,8 +13,12 @@ tags:
   - "语义草图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/](https://papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22788](https://arxiv.org/abs/2511.22788)  
 **代码**: [https://github.com/Junfei-Z/PRISM](https://github.com/Junfei-Z/PRISM)  

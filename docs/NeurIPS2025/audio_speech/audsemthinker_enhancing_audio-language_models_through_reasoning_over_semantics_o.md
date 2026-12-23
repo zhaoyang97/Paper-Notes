@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudSemThinker: Enhancing Audio-Language Models through Reasoning over Semantics of Sound
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/](https://papernotes.org/NeurIPS2025/audio_speech/audsemthinker_enhancing_audio-language_models_through_reasoning_over_semantics_o/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.14142](https://arxiv.org/abs/2505.14142)  
 **代码**: [https://github.com/GLJS/AudSemThinker](https://github.com/GLJS/AudSemThinker)  

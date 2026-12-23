@@ -13,8 +13,12 @@ tags:
   - "多轮基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MTEdit: Packed Trajectories Beat Rollouts for Multi-Turn Image Editing
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/](https://papernotes.org/ICLR2027/image_generation/mtedit_packed_trajectories_beat_rollouts_for_multi-turn_image_editing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.23751](https://arxiv.org/abs/2610.23751)  
 **OpenReview**: [https://openreview.net/forum?id=qd37WgGvOq](https://openreview.net/forum?id=qd37WgGvOq)  

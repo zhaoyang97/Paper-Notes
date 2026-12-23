@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/gradient-sign_masking_for_task_vector_transport_across_pre-trained_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Sign Masking for Task Vector Transport Across Pre-Trained Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/gradient-sign_masking_for_task_vector_transport_across_pre-trained_models/](https://papernotes.org/ICLR2026/optimization/gradient-sign_masking_for_task_vector_transport_across_pre-trained_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09658](https://arxiv.org/abs/2510.09658)  
 **代码**: [GitHub](https://github.com/fillo-rinaldi/GradFix)  

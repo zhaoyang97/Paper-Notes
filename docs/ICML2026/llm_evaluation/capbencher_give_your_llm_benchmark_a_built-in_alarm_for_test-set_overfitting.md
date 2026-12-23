@@ -13,8 +13,12 @@ tags:
   - "排行榜攻防"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CapBencher: Give Your LLM Benchmark a Built-in Alarm for Test-Set Overfitting
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/](https://papernotes.org/ICML2026/llm_evaluation/capbencher_give_your_llm_benchmark_a_built-in_alarm_for_test-set_overfitting/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.18102](https://arxiv.org/abs/2505.18102)  
 **代码**: https://github.com/TakashiIshida/capbencher  

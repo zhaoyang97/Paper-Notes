@@ -13,8 +13,12 @@ tags:
   - "多模型集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/diziner_disagreement-guided_instruction_refinement_via_pilot_annotation_simulati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiZiNER: Disagreement-guided Instruction Refinement via Pilot Annotation Simulation for Zero-shot Named Entity Recognition
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/diziner_disagreement-guided_instruction_refinement_via_pilot_annotation_simulati/](https://papernotes.org/ACL2026/llm_nlp/diziner_disagreement-guided_instruction_refinement_via_pilot_annotation_simulati/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.15866](https://arxiv.org/abs/2604.15866)  
 **代码**: [https://github.com/SiunKim/diziner-ner/](https://github.com/SiunKim/diziner-ner/)  

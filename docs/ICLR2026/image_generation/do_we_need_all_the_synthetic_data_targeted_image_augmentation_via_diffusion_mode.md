@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do We Need All the Synthetic Data? Targeted Image Augmentation via Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/](https://papernotes.org/ICLR2026/image_generation/do_we_need_all_the_synthetic_data_targeted_image_augmentation_via_diffusion_mode/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VaGvbAgBmd](https://openreview.net/forum?id=VaGvbAgBmd)  
 **代码**: https://github.com/BigML-CS-UCLA/TADA  

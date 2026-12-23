@@ -13,8 +13,12 @@ tags:
   - "分子上下文图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/](https://papernotes.org/ICLR2027/computational_biology/calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33342](https://arxiv.org/abs/2609.33342)  
 **OpenReview**: [https://openreview.net/forum?id=4TdELAVM6d](https://openreview.net/forum?id=4TdELAVM6d)  

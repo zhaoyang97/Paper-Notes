@@ -14,8 +14,12 @@ tags:
   - "分解引导归约"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure-Aware Encodings of Argumentation Properties for Clique-width
 
+**网页版**: [https://papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/](https://papernotes.org/AAAI2026/others/structure-aware_encodings_of_argumentation_properties_for_clique-width/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10767](https://arxiv.org/abs/2511.10767)  
 **作者**: Yasir Mahmood (Paderborn University), Markus Hecher (CNRS/University of Artois), Johanna Groven (Linköping University), Johannes K. Fichte (Linköping University)

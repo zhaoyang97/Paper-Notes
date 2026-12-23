@@ -13,8 +13,12 @@ tags:
   - "可扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynamicScaler: Seamless and Scalable Video Generation for Panoramic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/](https://papernotes.org/CVPR2025/video_generation/dynamicscaler_panoramic_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11100](https://arxiv.org/abs/2412.11100)  
 **代码**: [https://dynamic-scaler.pages.dev/new](https://dynamic-scaler.pages.dev/new)  

@@ -14,8 +14,12 @@ tags:
   - "动态物体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLaVA-4D: Embedding SpatioTemporal Prompt into LMMs for 4D Scene Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/](https://papernotes.org/ICLR2026/multimodal_vlm/llava-4d_embedding_spatiotemporal_prompt_into_lmms_for_4d_scene_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=URpbmVEsqB](https://openreview.net/forum?id=URpbmVEsqB)  
 **代码**: [https://github.com/hyzhouboy/LLaVA-4D](https://github.com/hyzhouboy/LLaVA-4D)  

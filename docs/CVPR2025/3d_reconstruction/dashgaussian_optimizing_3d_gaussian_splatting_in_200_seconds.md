@@ -13,8 +13,12 @@ tags:
   - "自适应密度化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DashGaussian: Optimizing 3D Gaussian Splatting in 200 Seconds
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/](https://papernotes.org/CVPR2025/3d_reconstruction/dashgaussian_optimizing_3d_gaussian_splatting_in_200_seconds/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18402](https://arxiv.org/abs/2503.18402)  
 **代码**: [dashgaussian.github.io](https://dashgaussian.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "cognitive gap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamics of Spontaneous Topic Changes in Next Token Prediction with Self-Attention
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/](https://papernotes.org/NeurIPS2025/interpretability/dynamics_of_spontaneous_topic_changes_in_next_token_prediction_with_self-attenti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2501.06382](https://arxiv.org/abs/2501.06382)  
 **代码**: 无  

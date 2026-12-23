@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE：基于证据定位的多视频事件理解与声明生成
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/](https://papernotes.org/ACL2026/multimodal_vlm/trace_evidence_grounding-guided_multi-video_event_understanding_and_claim_genera/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.16740](https://arxiv.org/abs/2605.16740)  
 **代码**: https://github.com/pengyu965/TRACE  

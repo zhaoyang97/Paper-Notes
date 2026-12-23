@@ -13,8 +13,12 @@ tags:
   - "风格-概念生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoFuse: Training-free Riemannian Fusion of Orthogonal Style-Concept Adapters for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/](https://papernotes.org/CVPR2026/image_generation/orthofuse_training-free_riemannian_fusion_of_orthogonal_style-concept_adapters_f/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Aliev_OrthoFuse_Training-free_Riemannian_Fusion_of_Orthogonal_Style-Concept_Adapters_for_Diffusion_CVPR_2026_paper.html)  
 **代码**: https://github.com/ControlGenAI/OrthoFuse （有）  

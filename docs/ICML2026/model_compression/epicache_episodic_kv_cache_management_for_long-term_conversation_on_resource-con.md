@@ -13,8 +13,12 @@ tags:
   - "内存受限推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiCache: Episodic KV Cache Management for Long-Term Conversation on Resource-Constrained Environments
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/](https://papernotes.org/ICML2026/model_compression/epicache_episodic_kv_cache_management_for_long-term_conversation_on_resource-con/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.17396](https://arxiv.org/abs/2509.17396)  
 **代码**: 待确认  

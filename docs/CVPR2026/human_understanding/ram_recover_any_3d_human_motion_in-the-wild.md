@@ -13,8 +13,12 @@ tags:
   - "运动预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAM: Recover Any 3D Human Motion in-the-Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/](https://papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.19929](https://arxiv.org/abs/2603.19929)  
 **代码**: 无  

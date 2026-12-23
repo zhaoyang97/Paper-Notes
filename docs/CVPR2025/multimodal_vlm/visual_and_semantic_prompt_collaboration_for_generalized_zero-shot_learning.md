@@ -13,8 +13,12 @@ tags:
   - "知识迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual and Semantic Prompt Collaboration for Generalized Zero-Shot Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/](https://papernotes.org/CVPR2025/multimodal_vlm/visual_and_semantic_prompt_collaboration_for_generalized_zero-shot_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23030](https://arxiv.org/abs/2503.23030)  
 **代码**: 无  

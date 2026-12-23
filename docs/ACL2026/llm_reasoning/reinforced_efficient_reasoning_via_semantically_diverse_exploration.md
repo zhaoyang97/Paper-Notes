@@ -13,8 +13,12 @@ tags:
   - "分支策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforced Efficient Reasoning via Semantically Diverse Exploration
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/](https://papernotes.org/ACL2026/llm_reasoning/reinforced_efficient_reasoning_via_semantically_diverse_exploration/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05053](https://arxiv.org/abs/2601.05053)  
 **代码**: [https://github.com/ZiqiZhao1/ROSE-rl](https://github.com/ZiqiZhao1/ROSE-rl)  

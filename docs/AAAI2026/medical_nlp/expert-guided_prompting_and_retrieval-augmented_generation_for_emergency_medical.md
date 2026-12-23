@@ -13,8 +13,12 @@ tags:
   - "MCQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expert-Guided Prompting and Retrieval-Augmented Generation for Emergency Medical Service Question Answering
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/](https://papernotes.org/AAAI2026/medical_nlp/expert-guided_prompting_and_retrieval-augmented_generation_for_emergency_medical/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.10900](https://arxiv.org/abs/2511.10900)  
 **代码**: [EMSQA](https://uva-dsa.github.io/EMSQA)  

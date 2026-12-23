@@ -13,8 +13,12 @@ tags:
   - "难度感知增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepVideo-R1: Video Reinforcement Fine-Tuning via Difficulty-aware Regressive GRPO
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/](https://papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07464](https://arxiv.org/abs/2506.07464)  
 **代码**: [GitHub](https://github.com/mlvlab/DeepVideoR1)  

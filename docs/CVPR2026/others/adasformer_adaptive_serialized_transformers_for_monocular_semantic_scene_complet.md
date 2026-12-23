@@ -12,8 +12,12 @@ tags:
   - "单目RGB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaSFormer: Adaptive Serialized Transformers for Monocular Semantic Scene Completion from Indoor Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/](https://papernotes.org/CVPR2026/others/adasformer_adaptive_serialized_transformers_for_monocular_semantic_scene_complet/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25494](https://arxiv.org/abs/2603.25494)  
 **代码**: [https://github.com/alanWXZ/AdaSFormer](https://github.com/alanWXZ/AdaSFormer)  

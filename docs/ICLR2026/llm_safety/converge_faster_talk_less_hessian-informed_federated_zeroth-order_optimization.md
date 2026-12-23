@@ -13,8 +13,12 @@ tags:
   - "LLM 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Converge Faster, Talk Less: Hessian-Informed Federated Zeroth-Order Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/](https://papernotes.org/ICLR2026/llm_safety/converge_faster_talk_less_hessian-informed_federated_zeroth-order_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.02370](https://arxiv.org/abs/2506.02370)  
 **代码**: 待确认  

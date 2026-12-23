@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Active Cross-View Object Geo-Localization
 
+**网页版**: [https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/](https://papernotes.org/ICLR2027/remote_sensing/towards_active_cross-view_object_geo-localization/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.19662](https://arxiv.org/abs/2609.19662)  
 **OpenReview**: [https://openreview.net/forum?id=AMxZBBqCXB](https://openreview.net/forum?id=AMxZBBqCXB)  

@@ -13,8 +13,12 @@ tags:
   - "Zero-shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Transformers as Open-World Spatiotemporal Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/](https://papernotes.org/NeurIPS2025/time_series/diffusion_transformers_as_open-world_spatiotemporal_foundation_models/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2411.12164](https://arxiv.org/abs/2411.12164)  
 **代码**: [tsinghua-fib-lab/UrbanDiT](https://github.com/tsinghua-fib-lab/UrbanDiT)  

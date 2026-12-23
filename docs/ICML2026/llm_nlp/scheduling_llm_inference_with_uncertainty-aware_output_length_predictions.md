@@ -13,8 +13,12 @@ tags:
   - "CVaR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/](https://papernotes.org/ICML2026/llm_nlp/scheduling_llm_inference_with_uncertainty-aware_output_length_predictions/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.00499](https://arxiv.org/abs/2604.00499)  
 **代码**: https://github.com/Hyzheng-code/TIE  

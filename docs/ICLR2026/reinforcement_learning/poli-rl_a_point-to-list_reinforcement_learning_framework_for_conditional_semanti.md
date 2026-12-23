@@ -12,8 +12,12 @@ tags:
   - "cross-encoder"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PoLi-RL: A Point-to-List Reinforcement Learning Framework for Conditional Semantic Textual Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/](https://papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sLcRCH1U68](https://openreview.net/forum?id=sLcRCH1U68)  
 **代码**: https://github.com/ZBWpro/PoLi-RL  

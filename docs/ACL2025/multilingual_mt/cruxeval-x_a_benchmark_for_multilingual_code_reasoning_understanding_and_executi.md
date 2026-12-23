@@ -13,8 +13,12 @@ tags:
   - "跨语言泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CruxEval-X: A Benchmark for Multilingual Code Reasoning, Understanding and Execution
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/](https://papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/)  
 **会议**: ACL 2025  
 **arXiv**: [2408.13001](https://arxiv.org/abs/2408.13001)  
 **代码**: 有（数据集公开）  

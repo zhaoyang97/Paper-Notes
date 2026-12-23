@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniVerse: Revolutionizing Multi-Modal Retrieval-Augmented Generation with Cognitive Reflection and Geometric Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/](https://papernotes.org/CVPR2026/vlm_reasoning/cogniverse_revolutionizing_multi-modal_retrieval-augmented_generation_with_cogni/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.29602](https://arxiv.org/abs/2605.29602)  
 **代码**: 无（论文未提供）  

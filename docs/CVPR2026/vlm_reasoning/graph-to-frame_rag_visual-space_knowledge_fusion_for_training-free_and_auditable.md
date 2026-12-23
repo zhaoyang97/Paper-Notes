@@ -13,8 +13,12 @@ tags:
   - "免训练视频推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/graph-to-frame_rag_visual-space_knowledge_fusion_for_training-free_and_auditable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-to-Frame RAG: Visual-Space Knowledge Fusion for Training-Free and Auditable Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/graph-to-frame_rag_visual-space_knowledge_fusion_for_training-free_and_auditable/](https://papernotes.org/CVPR2026/vlm_reasoning/graph-to-frame_rag_visual-space_knowledge_fusion_for_training-free_and_auditable/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04372](https://arxiv.org/abs/2604.04372)  
 **代码**: 无  

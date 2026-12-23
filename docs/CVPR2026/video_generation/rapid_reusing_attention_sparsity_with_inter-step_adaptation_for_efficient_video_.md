@@ -13,8 +13,12 @@ tags:
   - "掩码复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAPID: Reusing Attention Sparsity with Inter-step Adaptation for Efficient Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/](https://papernotes.org/CVPR2026/video_generation/rapid_reusing_attention_sparsity_with_inter-step_adaptation_for_efficient_video_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lin_RAPID_Reusing_Attention_Sparsity_with_Inter-step_Adaptation_for_Efficient_Video_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "非接触检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/](https://papernotes.org/ICCV2025/audio_speech/learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.20757](https://arxiv.org/abs/2507.20757)  
 **代码**: [项目页面](https://matankic.github.io/see_inside_containers)  

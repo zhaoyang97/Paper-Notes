@@ -12,8 +12,12 @@ tags:
   - "Flow-Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/](https://papernotes.org/NeurIPS2026/robotics/evo_depth_a_lightweight_depth_enhanced_vision_language_action_model/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14950](https://arxiv.org/abs/2605.14950)  
 **代码**: [https://github.com/MINT-SJTU/Evo-Depth](https://github.com/MINT-SJTU/Evo-Depth)  

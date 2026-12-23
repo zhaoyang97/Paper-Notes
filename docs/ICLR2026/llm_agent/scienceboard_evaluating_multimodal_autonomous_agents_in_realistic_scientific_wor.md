@@ -13,8 +13,12 @@ tags:
   - "科学发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/](https://papernotes.org/ICLR2026/llm_agent/scienceboard_evaluating_multimodal_autonomous_agents_in_realistic_scientific_wor/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bJvwJahJeF](https://openreview.net/forum?id=bJvwJahJeF)  
 **代码**: ScienceBoard Homepage  

@@ -13,8 +13,12 @@ tags:
   - "动力学建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BHCast: Unlocking Black Hole Plasma Dynamics from a Single Blurry Image with Long-Term Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/](https://papernotes.org/CVPR2026/image_restoration/bhcast_unlocking_black_hole_plasma_dynamics_from_a_single_blurry_image_with_long/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.26777](https://arxiv.org/abs/2603.26777)  
 **代码**: 无  

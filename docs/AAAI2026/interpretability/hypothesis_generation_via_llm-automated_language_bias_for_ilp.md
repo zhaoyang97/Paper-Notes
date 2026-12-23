@@ -12,8 +12,12 @@ tags:
   - "Prolog"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hypothesis Generation via LLM-Automated Language Bias for ILP
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/](https://papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.21486](https://arxiv.org/abs/2505.21486)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with 0.1K Parameters
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/](https://papernotes.org/ICLR2026/time_series/mixlinear_extreme_low_resource_multivariate_time_series_forecasting_with_01k_par/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QUj0KuCumD](https://openreview.net/forum?id=QUj0KuCumD)  
 **代码**: 待确认  

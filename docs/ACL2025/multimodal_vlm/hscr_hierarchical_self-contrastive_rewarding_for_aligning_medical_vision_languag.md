@@ -13,8 +13,12 @@ tags:
   - "Hallucination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HSCR: Hierarchical Self-Contrastive Rewarding for Aligning Medical Vision Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/](https://papernotes.org/ACL2025/multimodal_vlm/hscr_hierarchical_self-contrastive_rewarding_for_aligning_medical_vision_languag/)  
 **会议**: ACL2025  
 **arXiv**: [2506.00805](https://arxiv.org/abs/2506.00805)  
 **代码**: [GitHub](https://github.com/jiangsongtao/HSCR)  

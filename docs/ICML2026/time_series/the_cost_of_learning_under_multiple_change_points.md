@@ -13,8 +13,12 @@ tags:
   - "内生混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Cost of Learning Under Multiple Change Points
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/](https://papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11406](https://arxiv.org/abs/2602.11406)  
 **代码**: 待确认  

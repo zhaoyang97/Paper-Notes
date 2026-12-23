@@ -12,8 +12,12 @@ tags:
   - "阅读行为建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Spatio-Temporal Point Process for Fine-Grained Modeling of Reading Behavior
 
+**网页版**: [https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/](https://papernotes.org/ACL2025/others/a_spatio-temporal_point_process_for_fine-grained_modeling_of_reading_behavior/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.19999](https://arxiv.org/abs/2506.19999)  
 **代码**: [GitHub](https://github.com/rycolab/spatio-temporal-reading)  

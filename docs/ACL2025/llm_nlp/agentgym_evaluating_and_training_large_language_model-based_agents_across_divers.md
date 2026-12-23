@@ -13,8 +13,12 @@ tags:
   - "AgentEvol"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentGym: Evolving Large Language Model-based Agents across Diverse Environments
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/](https://papernotes.org/ACL2025/llm_nlp/agentgym_evaluating_and_training_large_language_model-based_agents_across_divers/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.04151](https://arxiv.org/abs/2406.04151)  
 **代码**: [https://github.com/WooooDyy/AgentGym](https://github.com/WooooDyy/AgentGym)  

@@ -14,8 +14,12 @@ tags:
   - "拓扑描述子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FireGNN: Neuro-Symbolic Graph Neural Networks with Trainable Fuzzy Rules for Interpretable Medical Image Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/](https://papernotes.org/NeurIPS2025/medical_imaging/firegnn_neuro-symbolic_graph_neural_networks_with_trainable_fuzzy_rules_for_inte/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.10510](https://arxiv.org/abs/2509.10510)  
 **代码**: [GitHub](https://github.com/basiralab/FireGNN)  

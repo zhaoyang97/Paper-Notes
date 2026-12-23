@@ -13,8 +13,12 @@ tags:
   - "Bradley-Terry"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Omni-Reward: Towards Generalist Omni-Modal Reward Modeling with Free-Form Preferences
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/](https://papernotes.org/ICLR2026/llm_alignment/omni-reward_towards_generalist_omni-modal_reward_modeling_with_free-form_prefere/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9C4gVbPqSy](https://openreview.net/forum?id=9C4gVbPqSy)  
 **代码**: https://github.com/HongbangYuan/OmniReward  

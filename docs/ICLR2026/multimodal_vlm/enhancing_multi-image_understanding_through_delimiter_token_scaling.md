@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Multi-Image Understanding through Delimiter Token Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/](https://papernotes.org/ICLR2026/multimodal_vlm/enhancing_multi-image_understanding_through_delimiter_token_scaling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01984](https://arxiv.org/abs/2602.01984)  
 **代码**: [GitHub](https://github.com/MYMY-young/DelimScaling)  

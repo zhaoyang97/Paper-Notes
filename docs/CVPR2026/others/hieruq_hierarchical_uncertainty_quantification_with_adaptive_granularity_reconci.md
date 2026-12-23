@@ -12,8 +12,12 @@ tags:
   - "多目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierUQ: Hierarchical Uncertainty Quantification with Adaptive Granularity Reconciliation for Degraded Image Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/](https://papernotes.org/CVPR2026/others/hieruq_hierarchical_uncertainty_quantification_with_adaptive_granularity_reconci/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_HierUQ_Hierarchical_Uncertainty_Quantification_with_Adaptive_Granularity_Reconciliation_for_Degraded_CVPR_2026_paper.html)  
 **代码**: 无  

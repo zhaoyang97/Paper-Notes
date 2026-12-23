@@ -8,8 +8,12 @@ tags:
   - "VLM Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Driven Multimodal LLM for Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/](https://papernotes.org/ICLR2026/vlm_reasoning/reasoning-driven_multimodal_llm_for_domain_generalization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23777](https://arxiv.org/abs/2602.23777)  
 **单位**: 西安电子科技大学 / 微软亚洲研究院

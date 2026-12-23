@@ -14,8 +14,12 @@ tags:
   - "稳定性修正 SDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Interaction of Batch Noise, Adaptivity, and Compression, under $(L_0,L_1)$-Smoothness: An SDE Approach
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/](https://papernotes.org/ICML2026/optimization/on_the_interaction_of_batch_noise_adaptivity_and_compression_under_l_0l_1-smooth/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.00181](https://arxiv.org/abs/2506.00181)  
 **代码**: 待确认  

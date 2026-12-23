@@ -13,8 +13,12 @@ tags:
   - "表示多样性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PDD: Manifold-Prior Diverse Distillation for Medical Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/](https://papernotes.org/CVPR2026/medical_imaging/pdd_manifold-prior_diverse_distillation_for_medical_anomaly_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_PDD_Manifold-Prior_Diverse_Distillation_for_Medical_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: https://github.com/OxygenLu/PDD （作者称将开源）  

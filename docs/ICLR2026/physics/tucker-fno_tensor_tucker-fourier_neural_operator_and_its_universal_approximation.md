@@ -13,8 +13,12 @@ tags:
   - "隐式神经表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tucker-FNO: Tensor Tucker-Fourier Neural Operator and its Universal Approximation Theory
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/](https://papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJvkXnuozY](https://openreview.net/forum?id=UJvkXnuozY)  
 **代码**: https://github.com/GuanchengZhou/Tucker-FNO  

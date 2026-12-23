@@ -13,8 +13,12 @@ tags:
   - "合成语音对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vision-Speech Models: Teaching Speech Models to Converse about Images
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/](https://papernotes.org/CVPR2026/multimodal_vlm/vision-speech_models_teaching_speech_models_to_converse_about_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Royer_Vision-Speech_Models_Teaching_Speech_Models_to_Converse_about_Images_CVPR_2026_paper.html)  
 **领域**: 多模态VLM / 语音对话  

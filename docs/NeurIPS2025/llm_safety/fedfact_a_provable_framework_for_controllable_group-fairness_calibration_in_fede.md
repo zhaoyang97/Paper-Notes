@@ -13,8 +13,12 @@ tags:
   - "后处理校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedFACT: A Provable Framework for Controllable Group-Fairness Calibration in Federated Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/](https://papernotes.org/NeurIPS2025/llm_safety/fedfact_a_provable_framework_for_controllable_group-fairness_calibration_in_fede/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03777](https://arxiv.org/abs/2506.03777)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Content Fuzzing for Escaping Information Cocoons on Social Media
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/](https://papernotes.org/ACL2026/social_computing/content_fuzzing_for_escaping_information_cocoons_on_digital_social_media/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.05461](https://arxiv.org/abs/2604.05461)  
 **代码**: 无  

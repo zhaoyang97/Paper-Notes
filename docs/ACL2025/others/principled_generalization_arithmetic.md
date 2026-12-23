@@ -12,8 +12,12 @@ tags:
   - "理论分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Principled Understanding of Generalization for Generative Transformer Models in Arithmetic Reasoning Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/](https://papernotes.org/ACL2025/others/principled_generalization_arithmetic/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.17963](https://arxiv.org/abs/2407.17963)  
 **代码**: [https://github.com/xingchengxu/ArithmeticLLM](https://github.com/xingchengxu/ArithmeticLLM)  

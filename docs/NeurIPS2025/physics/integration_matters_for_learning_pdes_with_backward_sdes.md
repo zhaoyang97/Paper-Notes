@@ -13,8 +13,12 @@ tags:
   - "离散化偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integration Matters for Learning PDEs with Backward SDEs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/](https://papernotes.org/NeurIPS2025/physics/integration_matters_for_learning_pdes_with_backward_sdes/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.01078](https://arxiv.org/abs/2505.01078)  
 **代码**: [https://github.com/sungje-park/heunbsde](https://github.com/sungje-park/heunbsde)  

@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaMorph: Multimodal Understanding and Generation via Instruction Tuning
+
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/](https://papernotes.org/ICCV2025/multimodal_vlm/metamorph_multimodal_understanding_and_generation_via_instruction_tuning/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -13,8 +13,12 @@ tags:
   - "token级稠密奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # APPO: Attention-guided Perception Policy Optimization for Video Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/](https://papernotes.org/CVPR2026/llm_reasoning/appo_attention-guided_perception_policy_optimization_for_video_reasoning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Du_APPO_Attention-guided_Perception_Policy_Optimization_for_Video_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://github.com/GeWu-Lab/APPO  

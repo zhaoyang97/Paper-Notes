@@ -13,8 +13,12 @@ tags:
   - "Video LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VCBench: A Streaming Counting Benchmark for Spatial-Temporal State Maintenance in Long Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/](https://papernotes.org/CVPR2025/object_detection/vcbench_a_streaming_counting_benchmark_for_spatial-temporal_state_maintenance_in/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12703](https://arxiv.org/abs/2603.12703)  
 **代码**: GitHub (见项目页)  

@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Structure: Invariant Crystal Property Prediction with Pseudo-Particle Ray Diffraction
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/](https://papernotes.org/ICLR2026/physics/beyond_structure_invariant_crystal_property_prediction_with_pseudo-particle_ray_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OfmurJrzlT](https://openreview.net/forum?id=OfmurJrzlT)  
 **代码**: https://github.com/Bin-Cao/PRDNet  

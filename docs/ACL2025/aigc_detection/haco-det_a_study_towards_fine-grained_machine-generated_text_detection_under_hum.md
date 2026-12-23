@@ -12,8 +12,12 @@ tags:
   - "sequence labeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HACo-Det: A Study Towards Fine-Grained Machine-Generated Text Detection under Human-AI Coauthoring
 
+**网页版**: [https://papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/](https://papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/)  
 **会议/期刊**: ACL 2025  
 **arXiv**: [2506.02959](https://arxiv.org/abs/2506.02959)  
 **代码**: -  

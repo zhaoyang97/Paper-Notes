@@ -13,8 +13,12 @@ tags:
   - "多光谱数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Aligned RGB-NIR Stereo Imaging and Dataset for Robot Vision
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/](https://papernotes.org/CVPR2025/depth_stereo/pixel-aligned_rgb-nir_stereo_imaging_and_dataset_for_robot_vision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18025](https://arxiv.org/abs/2411.18025)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "注意力扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/](https://papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/)  
 **会议**: ICCV 2025  
 **arXiv**: [2603.00150](https://arxiv.org/abs/2603.00150)  
 **代码**: [https://github.com/zzzucf/Neural-Plagiarism](https://github.com/zzzucf/Neural-Plagiarism)  

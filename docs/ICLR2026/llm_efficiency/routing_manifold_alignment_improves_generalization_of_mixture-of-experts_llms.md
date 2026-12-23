@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routing Manifold Alignment Improves Generalization of Mixture-of-Experts LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/](https://papernotes.org/ICLR2026/llm_efficiency/routing_manifold_alignment_improves_generalization_of_mixture-of-experts_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3lskwxB653](https://openreview.net/forum?id=3lskwxB653)  
 **代码**: 有（论文提供链接）  

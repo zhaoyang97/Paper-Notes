@@ -13,8 +13,12 @@ tags:
   - "空间锚定表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAR2Net: Learning Spatially Anchored Representations for Retrieval-Guided Cross-Stain Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/](https://papernotes.org/CVPR2026/medical_imaging/sar2net_learning_spatially_anchored_representations_for_retrieval-guided_cross-s/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_SAR2Net_Learning_Spatially_Anchored_Representations_for_Retrieval-Guided_Cross-Stain_Alignment_CVPR_2026_paper.html)  
 **代码**: https://github.com/Shentl/SAR2Net  

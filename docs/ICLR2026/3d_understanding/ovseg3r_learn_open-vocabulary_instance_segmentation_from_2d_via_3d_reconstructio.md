@@ -13,8 +13,12 @@ tags:
   - "超点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OVSeg3R: Learn Open-vocabulary Instance Segmentation from 2D via 3D Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/](https://papernotes.org/ICLR2026/3d_understanding/ovseg3r_learn_open-vocabulary_instance_segmentation_from_2d_via_3d_reconstructio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rIMOXvaLAe](https://openreview.net/forum?id=rIMOXvaLAe)  
 **代码**: 待确认  

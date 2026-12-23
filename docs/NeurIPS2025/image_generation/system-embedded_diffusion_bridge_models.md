@@ -13,8 +13,12 @@ tags:
   - "伪逆重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/system-embedded_diffusion_bridge_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # System-Embedded Diffusion Bridge Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/system-embedded_diffusion_bridge_models/](https://papernotes.org/NeurIPS2025/image_generation/system-embedded_diffusion_bridge_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.23726](https://arxiv.org/abs/2506.23726)  
 **代码**: [https://github.com/sobieskibj/sdb](https://github.com/sobieskibj/sdb)  

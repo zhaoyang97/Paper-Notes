@@ -13,8 +13,12 @@ tags:
   - "置信度标定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Contrast: Modeling Continuous Skeleton Action Spaces with Transitional Anchors
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/](https://papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Beyond_Binary_Contrast_Modeling_Continuous_Skeleton_Action_Spaces_with_Transitional_CVPR_2026_paper.html)  
 **代码**: 待开源（论文称 Code will be made publicly available）  

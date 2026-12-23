@@ -14,8 +14,12 @@ tags:
   - "binary metrics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Evaluation of Large Language Model Behavior
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/](https://papernotes.org/NeurIPS2025/llm_evaluation/bayesian_evaluation_of_large_language_model_behavior/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10661](https://arxiv.org/abs/2511.10661)  
 **代码**: 待确认  

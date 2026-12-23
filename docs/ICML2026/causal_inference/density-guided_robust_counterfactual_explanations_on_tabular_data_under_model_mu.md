@@ -13,8 +13,12 @@ tags:
   - "密度引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/](https://papernotes.org/ICML2026/causal_inference/density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30901](https://arxiv.org/abs/2605.30901)  
 **代码**: https://github.com/G-AILab/DensityFlow (有)  

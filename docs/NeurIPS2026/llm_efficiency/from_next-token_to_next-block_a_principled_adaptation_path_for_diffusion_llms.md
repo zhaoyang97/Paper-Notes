@@ -14,8 +14,12 @@ tags:
   - "渐进式块扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Next-Token to Next-Block: A Principled Adaptation Path for Diffusion LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/](https://papernotes.org/NeurIPS2026/llm_efficiency/from_next-token_to_next-block_a_principled_adaptation_path_for_diffusion_llms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.06776](https://arxiv.org/abs/2512.06776)  
 **代码**: [https://github.com/YuchuanTian/NBDiff](https://github.com/YuchuanTian/NBDiff)  

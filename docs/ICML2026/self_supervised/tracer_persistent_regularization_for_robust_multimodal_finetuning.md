@@ -13,8 +13,12 @@ tags:
   - "WMA teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACER: 用 WMA teacher + 几何分解证明的鲁棒多模态微调
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/](https://papernotes.org/ICML2026/self_supervised/tracer_persistent_regularization_for_robust_multimodal_finetuning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29380](https://arxiv.org/abs/2605.29380)  
 **代码**: https://github.com/HesamAsad/TRACER  

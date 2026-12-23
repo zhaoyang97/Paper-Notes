@@ -13,8 +13,12 @@ tags:
   - "人脸合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AHS: Adaptive Head Synthesis via Synthetic Data Augmentations
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/](https://papernotes.org/CVPR2026/image_generation/ahs_adaptive_head_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.15857](https://arxiv.org/abs/2604.15857)  
 **代码**: 无  

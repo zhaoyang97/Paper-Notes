@@ -13,8 +13,12 @@ tags:
   - "一致性对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conditional Panoramic Image Generation via Masked Autoregressive Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/](https://papernotes.org/NeurIPS2025/image_generation/conditional_panoramic_image_generation_via_masked_autoregres/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16862](https://arxiv.org/abs/2505.16862)  
 **代码**: [https://wang-chaoyang.github.io/project/par](https://wang-chaoyang.github.io/project/par) (项目页)  

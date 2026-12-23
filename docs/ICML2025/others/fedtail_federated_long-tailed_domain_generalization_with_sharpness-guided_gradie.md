@@ -12,8 +12,12 @@ tags:
   - "Gradient Coherence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching
 
+**网页版**: [https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/](https://papernotes.org/ICML2025/others/fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08518](https://arxiv.org/abs/2506.08518)  
 **代码**: [https://github.com/sunnyinAI/FedTail](https://github.com/sunnyinAI/FedTail)  

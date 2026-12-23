@@ -13,8 +13,12 @@ tags:
   - "自适应路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/](https://papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Consensus_Entropy_Harnessing_Multi-VLM_Agreement_for_Self-Verifying_and_Self-Improving_OCR_CVPR_2026_paper.html)  
 **代码**: https://github.com/Aslanyulong/consensus-entropy  

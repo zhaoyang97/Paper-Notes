@@ -13,8 +13,12 @@ tags:
   - "grounding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounding-IQA: Grounding Multimodal Language Models for Image Quality Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/](https://papernotes.org/ICLR2026/multimodal_vlm/grounding-iqa_grounding_multimodal_language_model_for_image_quality_assessment/)  
 **会议**: ICLR 2026  
 **arXiv**: [2411.17237](https://arxiv.org/abs/2411.17237)  
 **代码**: [https://github.com/zhengchen1999/Grounding-IQA](https://github.com/zhengchen1999/Grounding-IQA)  

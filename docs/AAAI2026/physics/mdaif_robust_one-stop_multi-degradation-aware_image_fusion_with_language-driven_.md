@@ -13,8 +13,12 @@ tags:
   - "通道注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/](https://papernotes.org/AAAI2026/physics/mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12525](https://arxiv.org/abs/2511.12525)  
 **代码**: [https://github.com/doudou845133/MdaIF](https://github.com/doudou845133/MdaIF)  

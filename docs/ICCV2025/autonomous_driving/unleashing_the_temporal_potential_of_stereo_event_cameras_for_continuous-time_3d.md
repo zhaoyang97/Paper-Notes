@@ -13,8 +13,12 @@ tags:
   - "语义-几何双重滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing the Temporal Potential of Stereo Event Cameras for Continuous-Time 3D Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/](https://papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.02288](https://arxiv.org/abs/2508.02288)  
 **代码**: [GitHub](https://github.com/mickeykang16/Ev-Stereo3D)  

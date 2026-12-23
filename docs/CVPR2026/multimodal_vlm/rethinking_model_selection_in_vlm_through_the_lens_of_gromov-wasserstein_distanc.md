@@ -13,8 +13,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Model Selection in VLM Through the Lens of Gromov-Wasserstein Distance
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/](https://papernotes.org/CVPR2026/multimodal_vlm/rethinking_model_selection_in_vlm_through_the_lens_of_gromov-wasserstein_distanc/)  
 **会议**: CVPR 2026 (Highlight)  
 **arXiv**: [2605.01325](https://arxiv.org/abs/2605.01325)  
 **代码**: 无（论文未提供）  

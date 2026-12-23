@@ -12,8 +12,12 @@ tags:
   - "协方差对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adversarially Robust Distillation by Reducing the Student-Teacher Variance Gap
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/](https://papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 模型压缩  

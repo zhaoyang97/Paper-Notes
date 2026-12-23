@@ -15,8 +15,12 @@ tags:
   - "OOD 泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memorizing Long-tail Data Can Help Generalization Through Composition
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/](https://papernotes.org/ICLR2026/learning_theory/memorizing_long-tail_data_can_help_generalization_through_composition/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UBoCMU5iYV](https://openreview.net/forum?id=UBoCMU5iYV)  
 **代码**: [https://github.com/mhy-666/long-tail-memorization-composition](https://github.com/mhy-666/long-tail-memorization-composition)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaGuard: A Dynamic Guardian Model With User-Defined Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/](https://papernotes.org/ICLR2026/llm_safety/dynaguard_a_dynamic_guardian_model_with_user-defined_policies/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gc8Ylt0lbm](https://openreview.net/forum?id=gc8Ylt0lbm)  
 **代码**: 待确认  

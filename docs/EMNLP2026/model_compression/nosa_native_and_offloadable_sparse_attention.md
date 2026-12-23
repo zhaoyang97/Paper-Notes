@@ -13,8 +13,12 @@ tags:
   - "长文本推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOSA: Native and Offloadable Sparse Attention
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/](https://papernotes.org/EMNLP2026/model_compression/nosa_native_and_offloadable_sparse_attention/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.279.pdf)  
 **代码**: [https://github.com/thunlp/NOSA](https://github.com/thunlp/NOSA)  

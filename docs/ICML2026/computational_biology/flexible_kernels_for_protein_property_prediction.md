@@ -13,8 +13,12 @@ tags:
   - "结构条件核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flexible Kernels for Protein Property Prediction
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/](https://papernotes.org/ICML2026/computational_biology/flexible_kernels_for_protein_property_prediction/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.11057](https://arxiv.org/abs/2606.11057)  
 **代码**: https://github.com/generatebio/lock_gp  

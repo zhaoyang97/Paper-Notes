@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversity over Uniformity: Rethinking Representation in Generated Image Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/](https://papernotes.org/CVPR2026/image_generation/diversity_over_uniformity_rethinking_representation_in_generated_image_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00717](https://arxiv.org/abs/2603.00717)  
 **代码**: [GitHub](https://github.com/Yanmou-Hui/DoU)  

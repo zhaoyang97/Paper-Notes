@@ -14,8 +14,12 @@ tags:
   - "几何扭曲"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/nappure_adversarial_purification_for_robust_image_classification_under_non-addit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAPPure: Adversarial Purification for Robust Image Classification under Non-Additive Perturbations
 
+**网页版**: [https://papernotes.org/ICCV2025/others/nappure_adversarial_purification_for_robust_image_classification_under_non-addit/](https://papernotes.org/ICCV2025/others/nappure_adversarial_purification_for_robust_image_classification_under_non-addit/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 其他  

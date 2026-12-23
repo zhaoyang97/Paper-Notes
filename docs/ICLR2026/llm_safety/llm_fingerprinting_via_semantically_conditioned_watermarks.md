@@ -14,8 +14,12 @@ tags:
   - "隐蔽性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Fingerprinting via Semantically Conditioned Watermarks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/](https://papernotes.org/ICLR2026/llm_safety/llm_fingerprinting_via_semantically_conditioned_watermarks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=t38nZqqi3Z](https://openreview.net/forum?id=t38nZqqi3Z)  
 **代码**: 待确认  

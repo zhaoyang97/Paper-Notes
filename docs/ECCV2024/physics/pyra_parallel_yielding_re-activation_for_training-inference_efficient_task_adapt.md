@@ -13,8 +13,12 @@ tags:
   - "训练推理高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PYRA: Parallel Yielding Re-Activation for Training-Inference Efficient Task Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09192](https://arxiv.org/abs/2403.09192)  
 **代码**: [https://github.com/THU-MIG/PYRA](https://github.com/THU-MIG/PYRA)  

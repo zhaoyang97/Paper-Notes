@@ -15,8 +15,12 @@ tags:
   - "对偶拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revenue Guarantees of No-Swap-Regret Dynamics in First Price Auctions
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/](https://papernotes.org/ICML2026/learning_theory/revenue_guarantees_of_no-swap-regret_dynamics_in_first_price_auctions/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06085](https://arxiv.org/abs/2606.06085)  
 **代码**: 无（理论论文）  

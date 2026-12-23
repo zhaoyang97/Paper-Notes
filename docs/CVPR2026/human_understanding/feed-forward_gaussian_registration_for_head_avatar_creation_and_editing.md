@@ -13,8 +13,12 @@ tags:
   - "注册引导注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feed-forward Gaussian Registration for Head Avatar Creation and Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/](https://papernotes.org/CVPR2026/human_understanding/feed-forward_gaussian_registration_for_head_avatar_creation_and_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Prinzler_Feed-forward_Gaussian_Registration_for_Head_Avatar_Creation_and_Editing_CVPR_2026_paper.html)  
 **代码**: 有（项目主页发布代码与模型权重）  

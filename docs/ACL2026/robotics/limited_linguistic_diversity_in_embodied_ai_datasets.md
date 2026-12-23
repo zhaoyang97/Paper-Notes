@@ -13,8 +13,12 @@ tags:
   - "Open X-Embodiment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited Linguistic Diversity in Embodied AI Datasets
 
+**网页版**: [https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/](https://papernotes.org/ACL2026/robotics/limited_linguistic_diversity_in_embodied_ai_datasets/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03136](https://arxiv.org/abs/2601.03136)  
 **代码**: 待确认  

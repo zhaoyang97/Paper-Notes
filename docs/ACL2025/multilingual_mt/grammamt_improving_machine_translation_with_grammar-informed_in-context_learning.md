@@ -13,8 +13,12 @@ tags:
   - "语素间注释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GrammaMT: Improving Machine Translation with Grammar-Informed In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/](https://papernotes.org/ACL2025/multilingual_mt/grammamt_improving_machine_translation_with_grammar-informed_in-context_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.18702](https://arxiv.org/abs/2410.18702)  
 **代码**: 无  

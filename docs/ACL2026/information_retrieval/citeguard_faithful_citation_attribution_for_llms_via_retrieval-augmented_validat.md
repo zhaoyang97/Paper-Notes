@@ -13,8 +13,12 @@ tags:
   - "Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CiteGuard: Faithful Citation Attribution for LLMs via Retrieval-Augmented Validation
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/](https://papernotes.org/ACL2026/information_retrieval/citeguard_faithful_citation_attribution_for_llms_via_retrieval-augmented_validat/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.17853](https://arxiv.org/abs/2510.17853)  
 **代码**: [https://github.com/KathCYM/CiteGuard](https://github.com/KathCYM/CiteGuard)  

@@ -13,8 +13,12 @@ tags:
   - "3D姿态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Motifs: Self-Supervised Hierarchical Representation of Human Body Movements
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/](https://papernotes.org/CVPR2026/human_understanding/action_motifs_self-supervised_hierarchical_representation_of_human_body_movement/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kinoshita_Action_Motifs_Self-Supervised_Hierarchical_Representation_of_Human_Body_Movements_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://vision.ist.i.kyoto-u.ac.jp/ ）  

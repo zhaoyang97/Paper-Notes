@@ -13,8 +13,12 @@ tags:
   - "解耦图编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Import What You Need: Learning When and How to Augment EHR Graphs with External Knowledge
 
+**网页版**: [https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/](https://papernotes.org/EMNLP2026/graph_learning/import_what_you_need_learning_when_and_how_to_augment_ehr_graphs_with_external_k/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1022/)  
 **代码**: [https://github.com/ChenC2002/ReTA](https://github.com/ChenC2002/ReTA)  

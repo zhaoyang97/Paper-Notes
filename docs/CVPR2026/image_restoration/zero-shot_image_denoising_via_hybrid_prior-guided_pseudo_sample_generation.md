@@ -13,8 +13,12 @@ tags:
   - "频域损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Image Denoising via Hybrid Prior-Guided Pseudo Sample Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/](https://papernotes.org/CVPR2026/image_restoration/zero-shot_image_denoising_via_hybrid_prior-guided_pseudo_sample_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Zero-Shot_Image_Denoising_via_Hybrid_Prior-Guided_Pseudo_Sample_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认（论文称将开源）  

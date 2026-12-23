@@ -13,8 +13,12 @@ tags:
   - "成本-性能权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Aware LLM Routing with Multi-Level Task-Profile-Guided Data Synthesis for Cold-Start Scenarios
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/](https://papernotes.org/ACL2026/llm_efficiency/task-aware_llm_routing_with_multi-level_task-profile-guided_data_synthesis_for_c/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.09377](https://arxiv.org/abs/2604.09377)  
 **代码**: [GitHub](https://github.com/less-and-less-bugs/ColdStartLLMRouter)  

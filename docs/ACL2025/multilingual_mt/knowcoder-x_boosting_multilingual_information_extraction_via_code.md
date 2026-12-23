@@ -13,8 +13,12 @@ tags:
   - "平行数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowCoder-X: Boosting Multilingual Information Extraction via Code
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/](https://papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.04794](https://arxiv.org/abs/2411.04794)  
 **代码**: [ICT-GoKnow/KnowCoder](https://github.com/ICT-GoKnow/KnowCoder)  

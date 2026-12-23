@@ -12,8 +12,12 @@ tags:
 date: 2026-11-19
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSocialBench: Evaluating Privacy Risks in Human-Centered Agentic Social Networks
 
+**网页版**: [https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/](https://papernotes.org/EMNLP2026/social_computing/agentsocialbench_evaluating_privacy_risks_in_human-centered_agentic_social_netwo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1789/)  
 **代码**: [https://github.com/kingofspace0wzz/agentsocialbench](https://github.com/kingofspace0wzz/agentsocialbench)  

@@ -14,8 +14,12 @@ tags:
   - "线性模块更新"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeatCal: Feature Calibration for Post-Merging Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/](https://papernotes.org/NeurIPS2026/model_compression/featcal_feature_calibration_for_post_merging_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13030](https://arxiv.org/abs/2605.13030)  
 **代码**: [https://github.com/egangu/featcal](https://github.com/egangu/featcal)  

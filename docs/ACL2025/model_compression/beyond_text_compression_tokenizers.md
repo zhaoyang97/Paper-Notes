@@ -13,8 +13,12 @@ tags:
   - "text compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text Compression: Evaluating Tokenizers Across Scales
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/](https://papernotes.org/ACL2025/model_compression/beyond_text_compression_tokenizers/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03101](https://arxiv.org/abs/2506.03101)  
 **代码**: 无  

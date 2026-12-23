@@ -13,8 +13,12 @@ tags:
   - "中间候选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoundRL: Efficient Structured Text Segmentation through Reinforced Boundary Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/](https://papernotes.org/ACL2026/llm_nlp/boundrl_efficient_structured_text_segmentation_through_reinforced_boundary_gener/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.20151](https://arxiv.org/abs/2510.20151)  
 **代码**: 无  

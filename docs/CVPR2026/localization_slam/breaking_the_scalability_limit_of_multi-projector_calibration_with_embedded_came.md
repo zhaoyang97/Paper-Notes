@@ -13,8 +13,12 @@ tags:
   - "单应补偿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Scalability Limit of Multi-Projector Calibration with Embedded Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/](https://papernotes.org/CVPR2026/localization_slam/breaking_the_scalability_limit_of_multi-projector_calibration_with_embedded_came/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawano_Breaking_the_Scalability_Limit_of_Multi-Projector_Calibration_with_Embedded_Cameras_CVPR_2026_paper.html)  
 **代码**: 无  

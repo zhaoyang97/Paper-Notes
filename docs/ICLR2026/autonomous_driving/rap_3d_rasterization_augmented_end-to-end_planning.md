@@ -13,8 +13,12 @@ tags:
   - "闭环鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAP: 3D Rasterization Augmented End-to-End Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/](https://papernotes.org/ICLR2026/autonomous_driving/rap_3d_rasterization_augmented_end-to-end_planning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a9bOgeqbdB](https://openreview.net/forum?id=a9bOgeqbdB)  
 **论文**: [Project Page](https://alan-lanfeng.github.io/RAP/)  

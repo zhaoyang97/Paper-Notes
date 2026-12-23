@@ -13,8 +13,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Federated Finetuning of LLMs via Alternating Optimization of LoRA
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/](https://papernotes.org/NeurIPS2025/model_compression/robust_federated_finetuning_of_llms_via_alternating_optimization_of_lora/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.01755](https://arxiv.org/abs/2502.01755)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAK-UCB Contextual Bandit: An Online Learning Approach to Prompt-Aware Selection of Generative Models and LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/](https://papernotes.org/ICML2025/image_generation/pak-ucb_contextual_bandit_an_online_learning_approach_to_prompt-aware_selection_/)  
 **会议**: ICML2025  
 **arXiv**: [2410.13287](https://arxiv.org/abs/2410.13287)  
 **代码**: [github.com/yannxiaoyanhu/dgm-online-select](https://github.com/yannxiaoyanhu/dgm-online-select)  

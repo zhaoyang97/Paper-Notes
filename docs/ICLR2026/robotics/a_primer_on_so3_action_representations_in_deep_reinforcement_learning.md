@@ -14,8 +14,12 @@ tags:
   - "切空间动作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Primer on SO(3) Action Representations in Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/](https://papernotes.org/ICLR2026/robotics/a_primer_on_so3_action_representations_in_deep_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g4ZrpMQL1Z](https://openreview.net/forum?id=g4ZrpMQL1Z)  
 **代码**: [amacati.github.io/so3_primer](https://amacati.github.io/so3_primer)  

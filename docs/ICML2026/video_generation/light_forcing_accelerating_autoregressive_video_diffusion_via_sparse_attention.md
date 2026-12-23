@@ -12,8 +12,12 @@ tags:
   - "分层稀疏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Light Forcing: Accelerating Autoregressive Video Diffusion via Sparse Attention
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/](https://papernotes.org/ICML2026/video_generation/light_forcing_accelerating_autoregressive_video_diffusion_via_sparse_attention/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04789](https://arxiv.org/abs/2602.04789)  
 **代码**: 待确认  

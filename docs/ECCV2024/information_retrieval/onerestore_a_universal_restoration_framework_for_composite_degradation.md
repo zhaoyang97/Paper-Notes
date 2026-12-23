@@ -13,8 +13,12 @@ tags:
   - "contrastive loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneRestore: A Universal Restoration Framework for Composite Degradation
 
+**网页版**: [https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04621](https://arxiv.org/abs/2407.04621)  
 **代码**: [GitHub](https://github.com/gy65896/OneRestore)  

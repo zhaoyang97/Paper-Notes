@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/](https://papernotes.org/ICCV2025/audio_speech/25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.00958](https://arxiv.org/abs/2501.00958)  
 **代码**: [GitHub](https://github.com/DAMO-NLP-SG/multimodal_textbook) (已开源)  

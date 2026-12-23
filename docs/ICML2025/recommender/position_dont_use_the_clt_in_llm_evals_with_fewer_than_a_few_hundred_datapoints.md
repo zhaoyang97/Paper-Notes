@@ -15,8 +15,12 @@ tags:
   - "Bootstrap"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Don't Use the CLT in LLM Evals with Fewer Than a Few Hundred Datapoints
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/](https://papernotes.org/ICML2025/recommender/position_dont_use_the_clt_in_llm_evals_with_fewer_than_a_few_hundred_datapoints/)  
 **会议**: ICML 2025 (Spotlight Position Paper)
 
 **arXiv**: [2503.01747](https://arxiv.org/abs/2503.01747)

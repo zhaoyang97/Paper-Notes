@@ -13,8 +13,12 @@ tags:
   - "逆向工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structure from Collision
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/](https://papernotes.org/CVPR2025/3d_reconstruction/structure_from_collision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.21335](https://arxiv.org/abs/2505.21335)  
 **代码**: 无（项目页面: [https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/](https://www.kecl.ntt.co.jp/people/kaneko.takuhiro/projects/sfc/) ）  

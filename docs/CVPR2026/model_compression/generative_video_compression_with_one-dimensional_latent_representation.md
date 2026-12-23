@@ -13,8 +13,12 @@ tags:
   - "Token压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Video Compression with One-Dimensional Latent Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/](https://papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15302](https://arxiv.org/abs/2603.15302)  
 **代码**: [https://gvc1d.github.io/](https://gvc1d.github.io/)  

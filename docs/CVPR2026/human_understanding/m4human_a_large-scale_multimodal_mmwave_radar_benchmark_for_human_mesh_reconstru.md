@@ -13,8 +13,12 @@ tags:
   - "隐私保护感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M4Human: A Large-Scale Multimodal mmWave Radar Benchmark for Human Mesh Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/](https://papernotes.org/CVPR2026/human_understanding/m4human_a_large-scale_multimodal_mmwave_radar_benchmark_for_human_mesh_reconstru/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_M4Human_A_Large-Scale_Multimodal_mmWave_Radar_Benchmark_for_Human_Mesh_CVPR_2026_paper.html)  
 **代码/项目页**: https://fanjunqiao.github.io/M4Human-site/  

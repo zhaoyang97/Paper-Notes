@@ -13,8 +13,12 @@ tags:
   - "Interpretation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Explainable Machine Learning as Applied Statistics
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/](https://papernotes.org/ICML2025/interpretability/rethinking_explainable_machine_learning_as_applied_statistics/)  
 **会议**: ICML2025  
 **arXiv**: [2402.02870](https://arxiv.org/abs/2402.02870)  
 **代码**: 无（Position Paper，无代码实现）  

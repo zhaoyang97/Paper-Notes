@@ -1,5 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/intuitive_fine_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
 
+**网页版**: [https://papernotes.org/ACL2025/others/intuitive_fine_tuning/](https://papernotes.org/ACL2025/others/intuitive_fine_tuning/)  
 **论文**: [ACL Anthology](https://aclanthology.org/2025.acl-long.6/)
 
 | 会议 | 领域 | 关键词 |

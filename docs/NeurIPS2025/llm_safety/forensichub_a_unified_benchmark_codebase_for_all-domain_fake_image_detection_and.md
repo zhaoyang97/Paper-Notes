@@ -13,8 +13,12 @@ tags:
   - "文档篡改"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForensicHub: A Unified Benchmark & Codebase for All-Domain Fake Image Detection and Localization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/](https://papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.11003](https://arxiv.org/abs/2505.11003)  
 **代码**: [GitHub](https://github.com/scu-zjz/ForensicHub)  

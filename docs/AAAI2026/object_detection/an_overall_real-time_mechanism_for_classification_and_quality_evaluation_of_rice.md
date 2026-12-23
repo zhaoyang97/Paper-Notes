@@ -14,8 +14,12 @@ tags:
   - "ECA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Overall Real-Time Mechanism for Classification and Quality Evaluation of Rice
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/](https://papernotes.org/AAAI2026/object_detection/an_overall_real-time_mechanism_for_classification_and_quality_evaluation_of_rice/)  
 **会议**: AAAI2026  
 **arXiv**: [2502.13764](https://arxiv.org/abs/2502.13764)  
 **代码**: [数据集](https://huggingface.co/datasets/xwk25/RiceCC)  

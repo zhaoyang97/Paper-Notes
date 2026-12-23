@@ -14,8 +14,12 @@ tags:
   - "convergent thinking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/](https://papernotes.org/NeurIPS2025/vlm_reasoning/mm-opera_benchmarking_open-ended_association_reasoning_for_large_vision-language/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26937](https://arxiv.org/abs/2510.26937)  
 **代码**: [https://github.com/MM-OPERA-Bench/MM-OPERA](https://github.com/MM-OPERA-Bench/MM-OPERA)  

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebSailor-V2: Bridging the Chasm to Proprietary Agents via Synthetic Data and Scalable Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/](https://papernotes.org/ICLR2026/llm_agent/websailor-v2_bridging_the_chasm_to_proprietary_agents_via_synthetic_data_and_sca/)  
 **会议**: ICLR 2026  
 **论文**: Published as a conference paper at ICLR 2026  
 **代码**: 无（论文未给出明确链接，⚠️ 以原文为准）  

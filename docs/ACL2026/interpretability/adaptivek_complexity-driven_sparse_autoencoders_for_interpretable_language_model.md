@@ -13,8 +13,12 @@ tags:
   - "表征复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/](https://papernotes.org/ACL2026/interpretability/adaptivek_complexity-driven_sparse_autoencoders_for_interpretable_language_model/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.17320](https://arxiv.org/abs/2508.17320)  
 **代码**: https://github.com/hiyukie/adaptiveK  

@@ -13,8 +13,12 @@ tags:
   - "Best Buddies"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Best Segmentation Buddies for Image-Shape Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/](https://papernotes.org/CVPR2026/localization_slam/best_segmentation_buddies_for_image-shape_correspondence/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.18193](https://arxiv.org/abs/2605.18193)  
 **代码**: https://threedle.github.io/bsb/ (项目主页)  

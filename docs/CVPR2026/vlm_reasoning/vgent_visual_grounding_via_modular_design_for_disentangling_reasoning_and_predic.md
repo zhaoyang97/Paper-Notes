@@ -13,8 +13,12 @@ tags:
   - "强化学习推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/](https://papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_VGent_Visual_Grounding_via_Modular_Design_for_Disentangling_Reasoning_and_CVPR_2026_paper.html)  
 **代码**: 待确认  

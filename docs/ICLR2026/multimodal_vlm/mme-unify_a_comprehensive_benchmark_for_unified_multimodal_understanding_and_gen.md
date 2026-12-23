@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MME-Unify: A Comprehensive Benchmark for Unified Multimodal Understanding and Generation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/](https://papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7x6TxVIarj](https://openreview.net/forum?id=7x6TxVIarj)  
 **论文**: [MME-Unify Project](https://mme-unify.github.io/)  

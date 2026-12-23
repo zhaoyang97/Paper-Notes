@@ -14,8 +14,12 @@ tags:
   - "LLM 可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AbsTopK: Rethinking Sparse Autoencoders For Bidirectional Features
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/](https://papernotes.org/ICLR2026/interpretability/abstopk_rethinking_sparse_autoencoders_for_bidirectional_features/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EEs6I4cO7S](https://openreview.net/forum?id=EEs6I4cO7S)  
 **代码**: 待确认  

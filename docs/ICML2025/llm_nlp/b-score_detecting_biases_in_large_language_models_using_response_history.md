@@ -13,8 +13,12 @@ tags:
   - "答案验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # B-score: Detecting biases in large language models using response history
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/](https://papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.18545](https://arxiv.org/abs/2505.18545)  
 **代码**: [b-score.github.io](https://b-score.github.io/)  

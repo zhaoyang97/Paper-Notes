@@ -12,8 +12,12 @@ tags:
   - "paired data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Broadband Ground Motion Synthesis by Diffusion Model with Minimal Condition
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/](https://papernotes.org/ICML2025/image_generation/broadband_ground_motion_synthesis_by_diffusion_model_with_minimal_condition/)  
 **会议**: ICML2025  
 **arXiv**: [2412.17333](https://arxiv.org/abs/2412.17333)  
 **代码**: 未开源  

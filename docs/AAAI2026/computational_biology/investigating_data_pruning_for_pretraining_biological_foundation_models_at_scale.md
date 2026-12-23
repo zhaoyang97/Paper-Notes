@@ -15,8 +15,12 @@ tags:
   - "蛋白质语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Data Pruning for Pretraining Biological Foundation Models at Scale
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/](https://papernotes.org/AAAI2026/computational_biology/investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.12932](https://arxiv.org/abs/2512.12932)  
 **代码**: [github.com/victor-yifanwu/bio-coreset](https://github.com/victor-yifanwu/bio-coreset)  

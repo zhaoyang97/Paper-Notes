@@ -13,8 +13,12 @@ tags:
   - "工具变量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Effect Identification in lvLiNGAM from Higher-Order Cumulants
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/](https://papernotes.org/ICML2025/causal_inference/causal_effect_identification_in_lvlingam_from_higher-order_cumulants/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.05202](https://arxiv.org/abs/2506.05202)  
 **代码**: 无  

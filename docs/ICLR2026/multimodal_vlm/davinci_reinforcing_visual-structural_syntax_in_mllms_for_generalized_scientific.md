@@ -13,8 +13,12 @@ tags:
   - "矢量化奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DaVinci: Reinforcing Visual-Structural Syntax in MLLMs for Generalized Scientific Diagram Parsing
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/](https://papernotes.org/ICLR2026/multimodal_vlm/davinci_reinforcing_visual-structural_syntax_in_mllms_for_generalized_scientific/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OAXECnLxuk](https://openreview.net/forum?id=OAXECnLxuk)  
 **代码**: https://github.com/zengxingchen/Diagram-to-TikZCode  

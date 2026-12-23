@@ -13,8 +13,12 @@ tags:
   - "决策边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier Reconstruction Through Counterfactual-Aware Wasserstein Prototypes
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/](https://papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/)  
 **会议**: ICML 2025  
 **arXiv**: [2512.10878](https://arxiv.org/abs/2512.10878)  
 **代码**: 无  

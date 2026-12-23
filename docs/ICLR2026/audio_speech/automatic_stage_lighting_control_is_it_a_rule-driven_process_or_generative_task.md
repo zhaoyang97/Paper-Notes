@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Stage Lighting Control: Is it a Rule-Driven Process or Generative Task?
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/](https://papernotes.org/ICLR2026/audio_speech/automatic_stage_lighting_control_is_it_a_rule-driven_process_or_generative_task/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=a4Got6azjF](https://openreview.net/forum?id=a4Got6azjF)  
 **代码**: https://github.com/RS2002/Skip-BART  

@@ -13,8 +13,12 @@ tags:
   - "action group"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/](https://papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03253](https://arxiv.org/abs/2510.03253)  
 **代码**: 待确认  

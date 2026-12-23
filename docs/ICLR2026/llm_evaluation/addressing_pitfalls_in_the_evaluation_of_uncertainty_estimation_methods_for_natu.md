@@ -13,8 +13,12 @@ tags:
   - "Elo聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Pitfalls in the Evaluation of Uncertainty Estimation Methods for Natural Language Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/](https://papernotes.org/ICLR2026/llm_evaluation/addressing_pitfalls_in_the_evaluation_of_uncertainty_estimation_methods_for_natu/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OxWnOV5q8w](https://openreview.net/forum?id=OxWnOV5q8w)  
 **代码**: 随 OpenReview 补充材料提供  

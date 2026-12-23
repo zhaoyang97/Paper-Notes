@@ -13,8 +13,12 @@ tags:
   - "Over-Refusal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/](https://papernotes.org/ICML2026/llm_agent/safeharbor_hierarchical_memory-augmented_guardrail_for_llm_agent_safety/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05704](https://arxiv.org/abs/2605.05704)  
 **代码**: [ljj-cyber/SafeHarbor](https://github.com/ljj-cyber/SafeHarbor)  

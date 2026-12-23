@@ -12,8 +12,12 @@ tags:
   - "benign_relearning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Benign Relearning: Syntax as the Hidden Driver of Unlearning Failures
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/](https://papernotes.org/ICLR2026/llm_safety/rethinking_benign_relearning_syntax_as_the_hidden_driver_of_the_safety_tax/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.03379](https://arxiv.org/abs/2602.03379)  
 **代码**: 未公开  

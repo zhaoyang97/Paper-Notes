@@ -13,8 +13,12 @@ tags:
   - "运动估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VTinker: Guided Flow Upsampling and Texture Mapping for High-Resolution Video Frame Interpolation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/](https://papernotes.org/AAAI2026/video_understanding/vtinker_guided_flow_upsampling_and_texture_mapping_for_high-resolution_video_fra/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16124](https://arxiv.org/abs/2511.16124)  
 **代码**: [https://github.com/Wucy0519/VTinker](https://github.com/Wucy0519/VTinker)  

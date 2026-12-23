@@ -11,8 +11,12 @@ tags:
   - "continual learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Boosting Domain Incremental Learning: Selecting the Optimal Parameters Is All You Need
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/](https://papernotes.org/CVPR2025/object_detection/boosting_domain_incremental_learning_selecting_the_optimal_parameters_is_all_you/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.23744](https://arxiv.org/abs/2505.23744)  
 **代码**: 无  

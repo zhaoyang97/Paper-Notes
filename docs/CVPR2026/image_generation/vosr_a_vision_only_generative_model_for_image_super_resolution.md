@@ -13,8 +13,12 @@ tags:
   - "one-step distillation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VOSR: A Vision-Only Generative Model for Image Super-Resolution
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/](https://papernotes.org/CVPR2026/image_generation/vosr_a_vision_only_generative_model_for_image_super_resolution/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03225](https://arxiv.org/abs/2604.03225)  
 **代码**: [https://github.com/cswry/VOSR](https://github.com/cswry/VOSR)  

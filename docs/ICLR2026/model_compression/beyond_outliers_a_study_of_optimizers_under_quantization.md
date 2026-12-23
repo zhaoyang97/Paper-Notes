@@ -13,8 +13,12 @@ tags:
   - "缩放律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Outliers: A Study of Optimizers Under Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/](https://papernotes.org/ICLR2026/model_compression/beyond_outliers_a_study_of_optimizers_under_quantization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mVldAuDAn5](https://openreview.net/forum?id=mVldAuDAn5)  
 **代码**: 待确认  

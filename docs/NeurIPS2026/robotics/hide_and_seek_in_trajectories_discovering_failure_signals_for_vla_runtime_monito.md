@@ -13,8 +13,12 @@ tags:
   - "共形预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hide-and-Seek in Trajectories: Discovering Failure Signals for VLA Runtime Monitoring
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/](https://papernotes.org/NeurIPS2026/robotics/hide_and_seek_in_trajectories_discovering_failure_signals_for_vla_runtime_monito/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30834](https://arxiv.org/abs/2605.30834)  
 **代码**: [https://github.com/wisc-sharonli-lab/hide-and-seek](https://github.com/wisc-sharonli-lab/hide-and-seek)  

@@ -13,8 +13,12 @@ tags:
   - "无损加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SJD-PAC: Accelerating Speculative Jacobi Decoding via Proactive Drafting and Adaptive Continuation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/](https://papernotes.org/CVPR2026/image_generation/sjd-pac_accelerating_speculative_jacobi_decoding_via_proactive_drafting_and_adap/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18599](https://arxiv.org/abs/2603.18599)  
 **作者**: Jialiang Kang (北京大学), Han Shu, Wenshuo Li, Yingjie Zhai, Xinghao Chen (华为)

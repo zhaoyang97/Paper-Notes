@@ -15,8 +15,12 @@ tags:
   - "模型平均"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/](https://papernotes.org/ICLR2026/reinforcement_learning/goedel-prover-v2_scaling_formal_theorem_proving_with_scaffolded_data_synthesis_a/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j4C0nALrgK](https://openreview.net/forum?id=j4C0nALrgK)  
 **代码**: [https://github.com/Goedel-LM/Goedel-Prover-V2](https://github.com/Goedel-LM/Goedel-Prover-V2)  

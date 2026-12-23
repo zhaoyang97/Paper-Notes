@@ -12,8 +12,12 @@ tags:
   - "可见性掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/](https://papernotes.org/NeurIPS2026/autonomous_driving/universe_unified_video_action_models_for_autonomous_driving_with_flexible_mask-m/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.05133](https://arxiv.org/abs/2607.05133)  
 **OpenReview**: [https://openreview.net/forum?id=SfVDhDwIKG](https://openreview.net/forum?id=SfVDhDwIKG)  

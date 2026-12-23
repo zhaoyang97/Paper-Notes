@@ -13,8 +13,12 @@ tags:
   - "强化学习规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneStreamer: Continuous Scenario Generation as Next Token Group Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/](https://papernotes.org/ICLR2026/autonomous_driving/scenestreamer_continuous_scenario_generation_as_next_token_group_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IWt4ERrdYp](https://openreview.net/forum?id=IWt4ERrdYp)  
 **论文**: [项目页](https://vail-ucla.github.io/scenestreamer/)  

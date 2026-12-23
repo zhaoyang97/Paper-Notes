@@ -13,8 +13,12 @@ tags:
   - "逐层独立压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/](https://papernotes.org/ICML2026/model_compression/toast_token_channel_selection_and_structured_pruning_for_efficient_vit/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.15720](https://arxiv.org/abs/2602.15720)  
 **代码**: https://github.com/SHANNonLab-HUFS/ToaSt  

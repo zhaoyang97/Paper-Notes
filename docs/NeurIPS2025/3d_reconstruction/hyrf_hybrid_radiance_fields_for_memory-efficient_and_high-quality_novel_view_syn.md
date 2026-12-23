@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyRF: Hybrid Radiance Fields for Memory-efficient and High-quality Novel View Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/](https://papernotes.org/NeurIPS2025/3d_reconstruction/hyrf_hybrid_radiance_fields_for_memory-efficient_and_high-quality_novel_view_syn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17083](https://arxiv.org/abs/2509.17083)  
 **代码**: [项目主页](https://wzpscott.github.io/hyrf/)  

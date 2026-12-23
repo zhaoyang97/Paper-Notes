@@ -13,8 +13,12 @@ tags:
   - "MAUVE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hacking Generative Perplexity: Why Unconditional Text Evaluation Needs Distributional Metrics
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/](https://papernotes.org/ICML2026/llm_evaluation/hacking_generative_perplexity_why_unconditional_text_evaluation_needs_distributi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.08417](https://arxiv.org/abs/2606.08417)  
 **代码**: 待确认  

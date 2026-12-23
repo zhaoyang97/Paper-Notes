@@ -14,8 +14,12 @@ tags:
   - "语音评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-granularity Interactive Attention Framework for Residual Hierarchical Pronunciation Assessment
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/](https://papernotes.org/AAAI2026/audio_speech/multi-granularity_interactive_attention_framework_for_residual_hierarchical_pron/)  
 **会议**: AAAI2026  
 **arXiv**: [2601.01745](https://arxiv.org/abs/2601.01745)  
 **作者**: Hong Han, Hao-Chen Pei, Zhao-Zheng Nie, Xin Luo, Xin-Shun Xu  

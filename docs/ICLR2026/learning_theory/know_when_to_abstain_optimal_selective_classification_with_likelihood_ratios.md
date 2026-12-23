@@ -16,8 +16,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Know When to Abstain: Optimal Selective Classification with Likelihood Ratios
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/](https://papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RsfaFXBFzM](https://openreview.net/forum?id=RsfaFXBFzM)  
 **代码**: [https://github.com/clear-nus/sc-likelihood-ratios](https://github.com/clear-nus/sc-likelihood-ratios)  

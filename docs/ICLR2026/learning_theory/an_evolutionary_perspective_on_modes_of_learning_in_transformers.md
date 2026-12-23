@@ -14,8 +14,12 @@ tags:
   - "学习成本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An evolutionary perspective on modes of learning in Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/](https://papernotes.org/ICLR2026/learning_theory/an_evolutionary_perspective_on_modes_of_learning_in_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5ubZyHPhnK](https://openreview.net/forum?id=5ubZyHPhnK)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "NRP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/](https://papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2509.25827](https://arxiv.org/abs/2509.25827)  
 **代码**: [github.com/pixas/DECS](https://github.com/pixas/DECS)  

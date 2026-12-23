@@ -13,8 +13,12 @@ tags:
   - "过度思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\textbf{Re}^{2}$: Unlocking LLM Reasoning via Reinforcement Learning with Re-solving
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/](https://papernotes.org/ICLR2026/llm_reasoning/textbfre2_unlocking_llm_reasoning_via_reinforcement_learning_with_re-solving/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07197](https://arxiv.org/abs/2603.07197)  
 **代码**: [PinzhengWang322/rl-resolving](https://github.com/PinzhengWang322/rl-resolving)  

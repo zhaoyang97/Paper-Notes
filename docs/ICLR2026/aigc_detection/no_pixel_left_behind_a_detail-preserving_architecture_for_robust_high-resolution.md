@@ -14,8 +14,12 @@ tags:
   - "伪造定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No Pixel Left Behind: A Detail-Preserving Architecture for Robust High-Resolution AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/](https://papernotes.org/ICLR2026/aigc_detection/no_pixel_left_behind_a_detail-preserving_architecture_for_robust_high-resolution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9QQ3Kc2hj6](https://openreview.net/forum?id=9QQ3Kc2hj6)  
 **代码**: 待确认  

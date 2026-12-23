@@ -14,8 +14,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecEmb: Sparsity-Aware Secure Federated Learning of On-Device Recommender System with Large Embedding
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/](https://papernotes.org/ICML2025/llm_safety/secemb_sparsity-aware_secure_federated_learning_of_on-device_recommender_system_/)  
 **会议**: ICML2025  
 **arXiv**: [2505.12453](https://arxiv.org/abs/2505.12453)  
 **代码**: [NusIoraPrivacy/SecEmb](https://github.com/NusIoraPrivacy/SecEmb)  

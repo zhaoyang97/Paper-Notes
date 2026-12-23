@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Successor Measure and Online Policy Learning with Flow Matching-Based Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/](https://papernotes.org/ICLR2026/reinforcement_learning/bridging_successor_measure_and_online_policy_learning_with_flow_matching-based_r/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=jA3KmR18S7](https://openreview.net/forum?id=jA3KmR18S7)  
 **代码**: https://github.com/Shiien/successor-flow-representation-implementation  

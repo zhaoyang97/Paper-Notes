@@ -13,8 +13,12 @@ tags:
   - "VQ-VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/](https://papernotes.org/ICLR2026/self_supervised/diveq_differentiable_vector_quantization_using_the_reparameterization_trick/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KRVnpTbx7R](https://openreview.net/forum?id=KRVnpTbx7R)  
 **代码**: https://github.com/AaltoML/DiVeQ （另有 PyPI 包 `diveq`）  

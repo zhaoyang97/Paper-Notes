@@ -13,8 +13,12 @@ tags:
   - "Wilson 算法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Fields to Random Trees
 
+**网页版**: [https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/](https://papernotes.org/ICLR2026/others/from_fields_to_random_trees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5VN11Hd3uY](https://openreview.net/forum?id=5VN11Hd3uY)  
 **代码**: [https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees](https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees)  

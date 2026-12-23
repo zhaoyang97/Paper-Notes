@@ -13,8 +13,12 @@ tags:
   - "事实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArgHiTZ at ArchEHR-QA 2025: A Two-Step Divide and Conquer Approach to Patient Question Answering for Top Factuality
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/](https://papernotes.org/ACL2025/medical_nlp/arghitz_at_archehr-qa_2025_a_two-step_divide_and_conquer_approach_to_patient_que/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12886](https://arxiv.org/abs/2506.12886)  
 **代码**: [https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ](https://github.com/hitz-zentroa/ArchEHR-ArgHiTZ)  

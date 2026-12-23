@@ -13,8 +13,12 @@ tags:
   - "遥感影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Adaptive Diffusion for Dynamic Spatiotemporal Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/](https://papernotes.org/CVPR2026/remote_sensing/semantic-adaptive_diffusion_for_dynamic_spatiotemporal_fusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Semantic-Adaptive_Diffusion_for_Dynamic_Spatiotemporal_Fusion_CVPR_2026_paper.html)  
 **代码**: 无  

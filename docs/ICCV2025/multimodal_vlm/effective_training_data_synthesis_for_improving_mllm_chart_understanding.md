@@ -13,8 +13,12 @@ tags:
   - "数据质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Training Data Synthesis for Improving MLLM Chart Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/](https://papernotes.org/ICCV2025/multimodal_vlm/effective_training_data_synthesis_for_improving_mllm_chart_understanding/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.06492](https://arxiv.org/abs/2508.06492)  
 **代码**: [https://github.com/yuweiyang-anu/ECD](https://github.com/yuweiyang-anu/ECD)  

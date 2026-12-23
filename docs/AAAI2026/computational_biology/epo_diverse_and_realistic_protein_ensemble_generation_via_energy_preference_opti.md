@@ -13,8 +13,12 @@ tags:
   - "无MD模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/](https://papernotes.org/AAAI2026/computational_biology/epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10165](https://arxiv.org/abs/2511.10165)  
 **代码**: 无  

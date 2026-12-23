@@ -13,8 +13,12 @@ tags:
   - "免训练解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cracking the Code of Hallucination in LVLMs with Vision-aware Head Divergence
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/](https://papernotes.org/ACL2025/hallucination/cracking_hallucination_vhd/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13949](https://arxiv.org/abs/2412.13949)  
 **代码**: [VHR](https://github.com/jinghan1he/VHR)  

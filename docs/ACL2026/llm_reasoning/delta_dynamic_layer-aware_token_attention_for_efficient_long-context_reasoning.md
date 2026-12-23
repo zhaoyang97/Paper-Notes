@@ -13,8 +13,12 @@ tags:
   - "page-based selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DELTA: Dynamic Layer-Aware Token Attention for Efficient Long-Context Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/](https://papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.09883](https://arxiv.org/abs/2510.09883)  
 **代码**: https://github.com/hoenza/DELTA (有)  

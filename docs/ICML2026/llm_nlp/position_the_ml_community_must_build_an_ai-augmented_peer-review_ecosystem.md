@@ -13,8 +13,12 @@ tags:
   - "立场论文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/](https://papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/)  
 **会议**: ICML2026  
 **arXiv**: [2506.08134](https://arxiv.org/abs/2506.08134)  
 **代码**: 待确认  

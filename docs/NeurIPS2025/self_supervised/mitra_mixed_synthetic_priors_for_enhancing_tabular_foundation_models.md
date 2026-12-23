@@ -13,8 +13,12 @@ tags:
   - "先验混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitra: Mixed Synthetic Priors for Enhancing Tabular Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/](https://papernotes.org/NeurIPS2025/self_supervised/mitra_mixed_synthetic_priors_for_enhancing_tabular_foundation_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21204](https://arxiv.org/abs/2510.21204)  
 **代码**: 有（HuggingFace: autogluon/mitra-classifier, autogluon/mitra-regressor）  

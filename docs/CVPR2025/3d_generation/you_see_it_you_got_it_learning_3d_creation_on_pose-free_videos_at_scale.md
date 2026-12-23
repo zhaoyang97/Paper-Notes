@@ -13,8 +13,12 @@ tags:
   - "大规模学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You See it, You Got it: Learning 3D Creation on Pose-Free Videos at Scale
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/](https://papernotes.org/CVPR2025/3d_generation/you_see_it_you_got_it_learning_3d_creation_on_pose-free_videos_at_scale/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06699](https://arxiv.org/abs/2412.06699)  
 **代码**: [项目页面](https://vision.baai.ac.cn/see3d)  

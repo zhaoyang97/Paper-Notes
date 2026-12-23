@@ -13,8 +13,12 @@ tags:
   - "场景检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneGraphLoc: Cross-Modal Coarse Visual Localization on 3D Scene Graphs
 
+**网页版**: [https://papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/](https://papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.00469](https://arxiv.org/abs/2404.00469)  
 **代码**: 有 (scenegraphloc.github.io)  

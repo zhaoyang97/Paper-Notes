@@ -8,8 +8,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Videoshop: Localized Semantic Video Editing with Noise-Extrapolated Diffusion Inversion
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/](https://papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14617](https://arxiv.org/abs/2403.14617)  
 **领域**: 视频生成

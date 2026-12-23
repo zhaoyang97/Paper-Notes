@@ -13,8 +13,12 @@ tags:
   - "数据利用效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFTMix: Elevating Language Model Instruction Tuning with Mixup Recipe
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/](https://papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/)  
 **会议**: ACL 2026  
 **arXiv**: [2410.05248](https://arxiv.org/abs/2410.05248)  
 **代码**: 无  

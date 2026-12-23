@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanFoMa: A Lightweight Foundation Model and Benchmark for Pan-Cancer Pathology Image Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/](https://papernotes.org/AAAI2026/medical_imaging/panfoma_a_lightweight_foundation_model_and_benchmark_for_pan-cancer/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.03111](https://arxiv.org/abs/2512.03111)  
 **代码**: [GitHub](https://github.com/Xiaoshui-Huang/PanFoMa)  

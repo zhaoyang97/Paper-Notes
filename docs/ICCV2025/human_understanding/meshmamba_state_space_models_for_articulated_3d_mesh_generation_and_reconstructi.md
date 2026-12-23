@@ -13,8 +13,12 @@ tags:
   - "vertex serialization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeshMamba: State Space Models for Articulated 3D Mesh Generation and Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/](https://papernotes.org/ICCV2025/human_understanding/meshmamba_state_space_models_for_articulated_3d_mesh_generation_and_reconstructi/)  
 **会议**: ICCV2025  
 **arXiv**: [2507.15212](https://arxiv.org/abs/2507.15212)  
 **代码**: -  

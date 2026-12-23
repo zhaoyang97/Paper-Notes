@@ -13,8 +13,12 @@ tags:
   - "视角增广"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vivid4D: Improving 4D Reconstruction from Monocular Video by Video Inpainting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/](https://papernotes.org/ICCV2025/3d_reconstruction/vivid4d_improving_4d_reconstruction_from_monocular_video_by_video_inpainting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.11092](https://arxiv.org/abs/2504.11092)  
 **代码**: [https://xdimlab.github.io/Vivid4D/](https://xdimlab.github.io/Vivid4D/)  

@@ -14,8 +14,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Pose Refinement in 3D Gaussian Splatting under Pose Prior and Geometric Uncertainty
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/](https://papernotes.org/CVPR2026/localization_slam/rethinking_pose_refinement_in_3d_gaussian_splatting_under_pose_prior_and_geometr/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.16538](https://arxiv.org/abs/2603.16538)  
 **代码**: [项目主页](https://arxiv.org/abs/2603.16538)（代码已开源）  

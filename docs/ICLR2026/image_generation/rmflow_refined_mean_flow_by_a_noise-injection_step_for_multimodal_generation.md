@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMFlow: Refined Mean Flow by a Noise-Injection Step for Multimodal Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/](https://papernotes.org/ICLR2026/image_generation/rmflow_refined_mean_flow_by_a_noise-injection_step_for_multimodal_generation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.00849](https://arxiv.org/abs/2602.00849)  
 **代码**: 无  

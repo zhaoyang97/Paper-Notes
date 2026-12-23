@@ -13,8 +13,12 @@ tags:
   - "最大均值差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional value gradients for stochastic environments
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/](https://papernotes.org/ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6hZAo6fZvJ](https://openreview.net/forum?id=6hZAo6fZvJ)  
 **代码**: https://github.com/BaptisteDebes/Distributional-value-gradients （有，JAX）  

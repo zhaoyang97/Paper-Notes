@@ -13,8 +13,12 @@ tags:
   - "无训练方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CadLLM: Improving the Throughput of Diffusion-based LLMs via Training-Free Confidence-Aware Calibration
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/](https://papernotes.org/ACL2026/model_compression/improving_the_throughput_of_diffusion-based_large_language_models_via_a_training/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.07173](https://arxiv.org/abs/2512.07173)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "LLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALE-Bench: A Benchmark for Long-Horizon Objective-Driven Algorithm Engineering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/](https://papernotes.org/NeurIPS2025/image_generation/alebench_a_benchmark_for_longhorizon_objectivedriven_algorit/)  
 **会议**: NeurIPS 2025 (Datasets & Benchmarks Track)  
 **arXiv**: [2506.09050](https://arxiv.org/abs/2506.09050)  
 **代码**: [GitHub](https://github.com/SakanaAI/ALE-Bench)  

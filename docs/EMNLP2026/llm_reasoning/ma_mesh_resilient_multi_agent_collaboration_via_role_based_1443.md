@@ -14,8 +14,12 @@ tags:
   - "角色故障转移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MA-Mesh: Resilient Multi-Agent Collaboration via Role-based Self-Healing
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/](https://papernotes.org/EMNLP2026/llm_reasoning/ma_mesh_resilient_multi_agent_collaboration_via_role_based_1443/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1443/)  
 **领域**: LLM推理  

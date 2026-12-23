@@ -13,8 +13,12 @@ tags:
   - "计算效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OptScale: Probabilistic Optimality for Inference-time Scaling
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/](https://papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.22376](https://arxiv.org/abs/2506.22376)  
 **代码**: [GitHub](https://github.com/Albertwyk/OptScale)  

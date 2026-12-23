@@ -13,8 +13,12 @@ tags:
   - "稀疏优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Step to Decouple Optimization in 3DGS
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/](https://papernotes.org/ICLR2026/optimization/a_step_to_decouple_optimization_in_3dgs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.16736](https://arxiv.org/abs/2601.16736)  
 **代码**: [https://eliottdjay.github.io/adamwgs/](https://eliottdjay.github.io/adamwgs/)  

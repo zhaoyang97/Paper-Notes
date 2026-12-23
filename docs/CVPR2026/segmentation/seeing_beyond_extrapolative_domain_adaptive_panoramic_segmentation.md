@@ -13,8 +13,12 @@ tags:
   - "欧拉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Beyond: Extrapolative Domain Adaptive Panoramic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/](https://papernotes.org/CVPR2026/segmentation/seeing_beyond_extrapolative_domain_adaptive_panoramic_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15475](https://arxiv.org/abs/2603.15475)  
 **代码**: [有](https://github.com/zyfone/EDA-PSeg)  

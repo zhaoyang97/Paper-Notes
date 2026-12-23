@@ -12,8 +12,12 @@ tags:
   - "时间一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pathways on the Image Manifold: Image Editing via Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/](https://papernotes.org/CVPR2025/video_generation/pathways_on_the_image_manifold_image_editing_via_video_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16819](https://arxiv.org/abs/2411.16819)  
 **代码**: 无（项目主页可见）  

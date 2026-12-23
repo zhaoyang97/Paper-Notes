@@ -13,8 +13,12 @@ tags:
   - "平行刚性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solvability of the Viewing Graph Under the Affine Camera Model
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/](https://papernotes.org/CVPR2026/localization_slam/solvability_of_the_viewing_graph_under_the_affine_camera_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pedroni_Solvability_of_the_Viewing_Graph_Under_the_Affine_Camera_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/federica-arrigoni/affine-solvability  

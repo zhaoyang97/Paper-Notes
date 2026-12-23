@@ -13,8 +13,12 @@ tags:
   - "鲁棒性微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Distracting Effect: Understanding Irrelevant Passages in RAG
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/](https://papernotes.org/ACL2025/information_retrieval/the_distracting_effect_understanding_irrelevant_passages_in_rag/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.06914](https://arxiv.org/abs/2505.06914)  
 **代码**: 无  

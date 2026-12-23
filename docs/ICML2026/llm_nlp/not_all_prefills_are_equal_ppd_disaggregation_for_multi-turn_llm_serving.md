@@ -13,8 +13,12 @@ tags:
   - "SLO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Prefills Are Equal: PPD Disaggregation for Multi-turn LLM Serving
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/](https://papernotes.org/ICML2026/llm_nlp/not_all_prefills_are_equal_ppd_disaggregation_for_multi-turn_llm_serving/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.13358](https://arxiv.org/abs/2603.13358)  
 **代码**: 无（基于 vLLM disaggregated serving 原型）  

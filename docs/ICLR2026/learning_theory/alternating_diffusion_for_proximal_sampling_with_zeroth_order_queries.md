@@ -15,8 +15,12 @@ tags:
   - "朗之万采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alternating Diffusion for Proximal Sampling with Zeroth Order Queries
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/](https://papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjjRuJuMTd](https://openreview.net/forum?id=NjjRuJuMTd)  
 **代码**: 待确认  

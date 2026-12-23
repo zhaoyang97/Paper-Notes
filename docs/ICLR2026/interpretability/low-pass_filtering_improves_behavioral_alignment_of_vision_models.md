@@ -14,8 +14,12 @@ tags:
   - "model-vs-human"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Low-Pass Filtering Improves Behavioral Alignment of Vision Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/](https://papernotes.org/ICLR2026/interpretability/low-pass_filtering_improves_behavioral_alignment_of_vision_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YhgBy6jTR8](https://openreview.net/forum?id=YhgBy6jTR8)  
 **代码**: 基于 [model-vs-human](https://github.com/bethgelab/model-vs-human) 与 OpenCLIP  

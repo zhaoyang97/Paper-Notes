@@ -12,8 +12,12 @@ tags:
   - "计算复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/others/combining_shapes_and_rules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Combining Shapes and Rules
 
+**网页版**: [https://papernotes.org/AAAI2027/others/combining_shapes_and_rules/](https://papernotes.org/AAAI2027/others/combining_shapes_and_rules/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.11016](https://arxiv.org/abs/2612.11016)  
 **代码**: [https://github.com/cem-okulmus/shawellRules](https://github.com/cem-okulmus/shawellRules)  

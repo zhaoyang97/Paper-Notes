@@ -13,8 +13,12 @@ tags:
   - "无 critic 优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group-Normalized Implicit Value Optimization for Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/](https://papernotes.org/ICLR2026/llm_alignment/group-normalized_implicit_value_optimization_for_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eFXmrCun0c](https://openreview.net/forum?id=eFXmrCun0c)  
 **代码**: 待确认  

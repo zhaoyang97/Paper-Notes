@@ -13,8 +13,12 @@ tags:
   - "组合生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RePrompt: Reasoning-Augmented Reprompting for Text-to-Image Generation via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/](https://papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJ3vgg7TYQ](https://openreview.net/forum?id=HJ3vgg7TYQ)  
 **代码**: https://github.com/microsoft/DKI_LLM/tree/main/RePrompt  

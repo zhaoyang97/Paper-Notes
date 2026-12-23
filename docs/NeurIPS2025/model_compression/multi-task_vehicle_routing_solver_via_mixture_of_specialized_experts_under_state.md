@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Task Vehicle Routing Solver via Mixture of Specialized Experts under State-Decomposable MDP
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/](https://papernotes.org/NeurIPS2025/model_compression/multi-task_vehicle_routing_solver_via_mixture_of_specialized_experts_under_state/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21453](https://arxiv.org/abs/2510.21453)  
 **代码**: [github.com/panyxy/moses_vrp](https://github.com/panyxy/moses_vrp)  

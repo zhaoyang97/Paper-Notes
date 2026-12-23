@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Small and Large Models for Chinese Spelling Check
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/](https://papernotes.org/ACL2025/llm_nlp/mixture_of_small_and_large_models_for_chinese_spelling_check/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.06887](https://arxiv.org/abs/2506.06887)  
 **代码**: [https://github.com/zhqiao-nlp/MSLLM](https://github.com/zhqiao-nlp/MSLLM)  

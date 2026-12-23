@@ -13,8 +13,12 @@ tags:
   - "自动驾驶安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Entity Reflected Egocentric Traffic Accident Video Synthesis
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/](https://papernotes.org/ICCV2025/video_generation/causal-entity_reflected_egocentric_traffic_accident_video_synthesis/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23263](https://arxiv.org/abs/2506.23263)  
 **代码**: [项目主页](http://lotvsmmau.net/Causal-VidSyn)  

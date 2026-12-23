@@ -13,8 +13,12 @@ tags:
   - "文本引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SDUIE: Semi-Supervised Diffusion for Underwater Image Enhancement with Quant-Text Dual Control
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/](https://papernotes.org/CVPR2026/image_restoration/sduie_semi-supervised_diffusion_for_underwater_image_enhancement_with_quant-text/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_SDUIE_Semi-Supervised_Diffusion_for_Underwater_Image_Enhancement_with_Quant-Text_Dual_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xiaofeng-life/SDUIE  

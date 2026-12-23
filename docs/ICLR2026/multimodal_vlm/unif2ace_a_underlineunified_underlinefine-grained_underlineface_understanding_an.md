@@ -13,8 +13,12 @@ tags:
   - "细粒度人脸"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniF2ace: A Unified Fine-grained Face Understanding and Generation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/](https://papernotes.org/ICLR2026/multimodal_vlm/unif2ace_a_underlineunified_underlinefine-grained_underlineface_understanding_an/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LV01JdxARe](https://openreview.net/forum?id=LV01JdxARe)  
 **代码**: 有（论文称代码与数据集开源，见原文链接）  

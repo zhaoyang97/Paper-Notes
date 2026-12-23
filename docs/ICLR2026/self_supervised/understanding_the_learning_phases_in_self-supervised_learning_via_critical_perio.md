@@ -12,8 +12,12 @@ tags:
   - "checkpoint 选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Learning Phases in Self-Supervised Learning via Critical Periods
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/](https://papernotes.org/ICLR2026/self_supervised/understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UxIRc97ecL](https://openreview.net/forum?id=UxIRc97ecL)  
 **领域**: 自监督学习 / 表示学习  

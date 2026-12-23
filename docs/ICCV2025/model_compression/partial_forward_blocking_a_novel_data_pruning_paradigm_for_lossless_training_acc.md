@@ -13,8 +13,12 @@ tags:
   - "前向阻断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Forward Blocking: A Novel Data Pruning Paradigm for Lossless Training Acceleration
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/](https://papernotes.org/ICCV2025/model_compression/partial_forward_blocking_a_novel_data_pruning_paradigm_for_lossless_training_acc/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23674](https://arxiv.org/abs/2506.23674)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "deformable convolution"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/gyro-based_neural_single_image_deblurring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gyro-based Neural Single Image Deblurring
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/gyro-based_neural_single_image_deblurring/](https://papernotes.org/CVPR2025/image_restoration/gyro-based_neural_single_image_deblurring/)  
 **会议**: CVPR 2025  
 **arXiv**: [2404.00916](https://arxiv.org/abs/2404.00916)  
 **代码**: 待确认  

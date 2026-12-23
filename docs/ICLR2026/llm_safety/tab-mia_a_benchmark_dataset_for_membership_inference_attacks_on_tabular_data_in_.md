@@ -13,8 +13,12 @@ tags:
   - "隐私泄露"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tab-MIA: A Benchmark Dataset for Membership Inference Attacks on Tabular Data in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/](https://papernotes.org/ICLR2026/llm_safety/tab-mia_a_benchmark_dataset_for_membership_inference_attacks_on_tabular_data_in_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ioYdy7aghG](https://openreview.net/forum?id=ioYdy7aghG)  
 **领域**: AI安全 / LLM隐私  

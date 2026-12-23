@@ -12,8 +12,12 @@ tags:
   - "生理信号波形转换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lost in Time? A Meta-Learning Framework for Time-Shift-Tolerant Physiological Signal Transformation
 
+**网页版**: [https://papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/](https://papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.21500](https://arxiv.org/abs/2511.21500)  
 **代码**: [GitHub](https://github.com/HQ-LV/ShiftSyncNet)  

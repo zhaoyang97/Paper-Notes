@@ -13,8 +13,12 @@ tags:
   - "对应关系估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/face_anything_4d_face_reconstruction_from_any_image_sequence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Face Anything: 4D Face Reconstruction from Any Image Sequence
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/face_anything_4d_face_reconstruction_from_any_image_sequence/](https://papernotes.org/ECCV2026/human_understanding/face_anything_4d_face_reconstruction_from_any_image_sequence/)  
 **会议**: ECCV2026  
 **arXiv**: [2604.19702](https://arxiv.org/abs/2604.19702)  
 **代码**: 无  

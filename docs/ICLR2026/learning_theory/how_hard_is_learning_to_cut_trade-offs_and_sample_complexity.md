@@ -16,8 +16,12 @@ tags:
   - "fat-shattering 维"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How hard is learning to cut? Trade-offs and sample complexity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/](https://papernotes.org/ICLR2026/learning_theory/how_hard_is_learning_to_cut_trade-offs_and_sample_complexity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pc3ZW7lmaV](https://openreview.net/forum?id=pc3ZW7lmaV)  
 **代码**: 未公开  

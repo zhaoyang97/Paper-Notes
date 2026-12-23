@@ -13,8 +13,12 @@ tags:
   - "LLM标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrankenMotion: Part-level Human Motion Generation and Composition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/](https://papernotes.org/CVPR2026/human_understanding/frankenmotion_part-level_human_motion_generation_and_composition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_FrankenMotion_Part-level_Human_Motion_Generation_and_Composition_CVPR_2026_paper.html)  
 **代码**: https://coral79.github.io/frankenmotion/ （项目页，代码与数据称发表后开源）  

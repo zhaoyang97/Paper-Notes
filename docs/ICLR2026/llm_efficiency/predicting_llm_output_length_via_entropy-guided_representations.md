@@ -13,8 +13,12 @@ tags:
   - "RL 采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting LLM Output Length via Entropy-Guided Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/](https://papernotes.org/ICLR2026/llm_efficiency/predicting_llm_output_length_via_entropy-guided_representations/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3loQDtveWI](https://openreview.net/forum?id=3loQDtveWI)  
 **代码**: 待确认  

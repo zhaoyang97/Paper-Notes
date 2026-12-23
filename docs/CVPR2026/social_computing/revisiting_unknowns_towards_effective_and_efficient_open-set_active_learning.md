@@ -13,8 +13,12 @@ tags:
   - "detector-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Unknowns: Towards Effective and Efficient Open-Set Active Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/](https://papernotes.org/CVPR2026/social_computing/revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.07898](https://arxiv.org/abs/2603.07898)  
 **代码**: [github.com/chenchenzong/E2OAL](https://github.com/chenchenzong/E2OAL)  

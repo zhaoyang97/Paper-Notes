@@ -13,8 +13,12 @@ tags:
   - "HIPAA 合规"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedPriv-Bench: Benchmarking the Privacy-Utility Trade-off of Large Language Models in Healthcare
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/](https://papernotes.org/EMNLP2026/medical_nlp/medpriv_bench_benchmarking_the_privacy_utility_trade_off_of_lar/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1157/)  
 **代码**: [https://github.com/SpidermanGUAN/MedPriv-Bench](https://github.com/SpidermanGUAN/MedPriv-Bench)  

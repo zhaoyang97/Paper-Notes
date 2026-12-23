@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/](https://papernotes.org/NeurIPS2025/medical_nlp/time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.10412](https://arxiv.org/abs/2506.10412)  
 **代码**: [https://github.com/blacksnail789521/Time-IMM](https://github.com/blacksnail789521/Time-IMM)  

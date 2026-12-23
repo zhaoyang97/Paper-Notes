@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # scCBGM: Interpretable Single-Cell Counterfactual Editing
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/](https://papernotes.org/ICML2026/computational_biology/sccbgm_interpretable_single-cell_counterfactual_editing/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07760](https://arxiv.org/abs/2606.07760)  
 **代码**: 无（论文未提供开源链接）  

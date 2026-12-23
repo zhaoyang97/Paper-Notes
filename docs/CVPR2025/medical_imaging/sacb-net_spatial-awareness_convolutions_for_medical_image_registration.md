@@ -13,8 +13,12 @@ tags:
   - "3D配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SACB-Net: Spatial-Awareness Convolutions for Medical Image Registration
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/](https://papernotes.org/CVPR2025/medical_imaging/sacb-net_spatial-awareness_convolutions_for_medical_image_registration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.19592](https://arxiv.org/abs/2503.19592)  
 **代码**: [https://github.com/x-xc/SACB_Net](https://github.com/x-xc/SACB_Net)  

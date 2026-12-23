@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoPrivacy: What Your First-Person Camera Says About You?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/](https://papernotes.org/ICML2025/llm_safety/egoprivacy_what_your_first-person_camera_says_about_you/)  
 **会议**: ICML2025  
 **arXiv**: [2506.12258](https://arxiv.org/abs/2506.12258)  
 **代码**: [GitHub](https://github.com/williamium3000/ego-privacy)  

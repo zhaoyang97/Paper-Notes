@@ -13,8 +13,12 @@ tags:
   - "无监督强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason without External Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/](https://papernotes.org/ICLR2026/code_intelligence/learning_to_reason_without_external_rewards/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19590](https://arxiv.org/abs/2505.19590)  
 **代码**: [https://github.com/sunblaze-ucb/Intuitor](https://github.com/sunblaze-ucb/Intuitor)  

@@ -12,8 +12,12 @@ tags:
   - "trigger optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Stealth-Potency Trade-off in Clean-Image Backdoors with Generative Trigger Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/](https://papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2511.07210](https://arxiv.org/abs/2511.07210)  
 **代码**: [binyxu/GCB](https://github.com/binyxu/GCB)  

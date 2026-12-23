@@ -12,8 +12,12 @@ tags:
   - "Narrative Complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Video Thinking Test: A Holistic Benchmark for Advanced Video Reasoning and Understanding
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/](https://papernotes.org/ICCV2025/video_understanding/towards_video_thinking_test_a_holistic_benchmark_for_advanced_video_reasoning_an/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15028](https://arxiv.org/abs/2507.15028)  
 **代码**: [https://github.com/zhangyuanhan-ai/video-tt](https://github.com/zhangyuanhan-ai/video-tt)  

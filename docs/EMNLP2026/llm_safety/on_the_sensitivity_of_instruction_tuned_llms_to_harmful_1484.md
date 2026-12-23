@@ -14,8 +14,12 @@ tags:
   - "位置偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Sensitivity of Instruction-tuned LLMs to Harmful Sentences in Long Inputs
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/](https://papernotes.org/EMNLP2026/llm_safety/on_the_sensitivity_of_instruction_tuned_llms_to_harmful_1484/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1484/)  
 **代码**: [https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs](https://github.com/FaezeGhorbanpour/LLMsHarmSensitivityInLongInputs)  

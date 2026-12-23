@@ -13,8 +13,12 @@ tags:
   - "低秩梯度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangRef3DGS: Natural Language-Guided 3D Referential Segmentation from Partial Observations via 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/](https://papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_LangRef3DGS_Natural_Language-Guided_3D_Referential_Segmentation_from_Partial_Observations_via_CVPR_2026_paper.html)  
 **代码**: https://github.com/Tap12345/LangGS （有）  

@@ -13,8 +13,12 @@ tags:
   - "风险引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Bridge-Garden Dilemma in LLM Distillation: Why Mixing Hard and Soft Labels Works
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/](https://papernotes.org/ICML2026/model_compression/the_bridge-garden_dilemma_in_llm_distillation_why_mixing_hard_and_soft_labels_wo/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.26246](https://arxiv.org/abs/2605.26246)  
 **代码**: https://github.com/ghwang-s/bridge_garden_hybrid_kd_release  

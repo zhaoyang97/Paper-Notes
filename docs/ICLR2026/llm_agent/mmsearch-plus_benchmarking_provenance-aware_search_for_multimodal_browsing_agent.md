@@ -13,8 +13,12 @@ tags:
   - "MLLM Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/](https://papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VGYgG2GH0d](https://openreview.net/forum?id=VGYgG2GH0d)  
 **代码**: 待确认  

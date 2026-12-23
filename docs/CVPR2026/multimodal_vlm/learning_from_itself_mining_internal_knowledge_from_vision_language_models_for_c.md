@@ -13,8 +13,12 @@ tags:
   - "内部知识挖掘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from Itself: Mining Internal Knowledge from Vision Language Models for Continual Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/](https://papernotes.org/CVPR2026/multimodal_vlm/learning_from_itself_mining_internal_knowledge_from_vision_language_models_for_c/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gong_Learning_from_Itself_Mining_Internal_Knowledge_from_Vision_Language_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/jordangong/continual-learning ⚠️ 以原文为准  

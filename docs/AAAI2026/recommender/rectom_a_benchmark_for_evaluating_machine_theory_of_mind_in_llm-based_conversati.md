@@ -13,8 +13,12 @@ tags:
   - "行为预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RecToM: A Benchmark for Evaluating Machine Theory of Mind in LLM-based Conversational Recommender Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/](https://papernotes.org/AAAI2026/recommender/rectom_a_benchmark_for_evaluating_machine_theory_of_mind_in_llm-based_conversati/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22275](https://arxiv.org/abs/2511.22275)  
 **代码**: [github.com/CGCL-codes/RecToM](https://github.com/CGCL-codes/RecToM)  

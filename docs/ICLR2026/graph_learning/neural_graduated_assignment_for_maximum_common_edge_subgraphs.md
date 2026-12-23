@@ -14,8 +14,12 @@ tags:
   - "可学习温度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Graduated Assignment for Maximum Common Edge Subgraphs
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/](https://papernotes.org/ICLR2026/graph_learning/neural_graduated_assignment_for_maximum_common_edge_subgraphs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZVlTIyRe35](https://openreview.net/forum?id=ZVlTIyRe35)  
 **代码**: 待确认  

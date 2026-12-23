@@ -13,8 +13,12 @@ tags:
   - "Pontryagin's Maximum Principle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Reward-Guided Image Editing via Trajectory Optimal Control
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/](https://papernotes.org/ICLR2026/image_generation/training-free_reward-guided_image_editing_via_trajectory_optimal_control/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25845](https://arxiv.org/abs/2509.25845)  
 **代码**: 无  

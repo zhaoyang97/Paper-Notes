@@ -13,8 +13,12 @@ tags:
   - "模型级联"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predictable performance is suboptimal, and what it means for model routing
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/](https://papernotes.org/ICLR2027/llm_evaluation/predictable_performance_is_suboptimal_and_what_it_means_for_model_routing/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31428](https://arxiv.org/abs/2610.31428)  
 **OpenReview**: [https://openreview.net/forum?id=YESnLwnbDF](https://openreview.net/forum?id=YESnLwnbDF)  

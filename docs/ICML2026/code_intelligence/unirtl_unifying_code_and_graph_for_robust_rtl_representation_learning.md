@@ -13,8 +13,12 @@ tags:
   - "代码检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniRTL: 统一代码与图实现鲁棒 RTL 表示学习
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/](https://papernotes.org/ICML2026/code_intelligence/unirtl_unifying_code_and_graph_for_robust_rtl_representation_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31040](https://arxiv.org/abs/2605.31040)  
 **代码**: https://github.com/cure-lab/UniRTL  

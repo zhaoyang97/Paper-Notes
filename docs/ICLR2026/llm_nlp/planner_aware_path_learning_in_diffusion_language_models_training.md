@@ -13,8 +13,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Planner Aware Path Learning in Diffusion Language Models Training
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/](https://papernotes.org/ICLR2026/llm_nlp/planner_aware_path_learning_in_diffusion_language_models_training/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lAlI5FuIf7](https://openreview.net/forum?id=lAlI5FuIf7)  
 **代码**: https://github.com/pengzhangzhi/PAPL  

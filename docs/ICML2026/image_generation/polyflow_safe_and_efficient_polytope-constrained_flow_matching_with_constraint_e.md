@@ -13,8 +13,12 @@ tags:
   - "离散时间流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolyFlow: Safe and Efficient Polytope-Constrained Flow Matching with Constraint Embedding and Projection-free Update
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/](https://papernotes.org/ICML2026/image_generation/polyflow_safe_and_efficient_polytope-constrained_flow_matching_with_constraint_e/)  
 **会议**: ICML2026  
 **arXiv**: [2606.13400](https://arxiv.org/abs/2606.13400)  
 **代码**: 待确认  

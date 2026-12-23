@@ -13,8 +13,12 @@ tags:
   - "contrastive VQA pairs"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/](https://papernotes.org/ICLR2026/vlm_reasoning/through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2603.02556](https://arxiv.org/abs/2603.02556)  
 **代码**: [https://github.com/zhiyupan42/VC-STaR](https://github.com/zhiyupan42/VC-STaR)  

@@ -13,8 +13,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RehearseVLA: Simulated Post-Training for VLAs with Physically-Consistent World Model
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/](https://papernotes.org/CVPR2026/robotics/rehearsevla_simulated_post-training_for_vlas_with_physically-consistent_world_mo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.24948](https://arxiv.org/abs/2509.24948)  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_RehearseVLA_Simulated_Post-Training_for_VLAs_with_Physically-Consistent_World_Model_CVPR_2026_paper.html)  

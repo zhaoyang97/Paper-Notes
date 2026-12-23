@@ -13,8 +13,12 @@ tags:
   - "马尔可夫决策过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGPO: Temporal Grounded Policy Optimization for Signal Temporal Logic Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/](https://papernotes.org/NeurIPS2026/robotics/tgpo_temporal_grounded_policy_optimization_for_signal_temporal_logic_tasks/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.00225](https://arxiv.org/abs/2510.00225)  
 **代码**: [https://github.com/mengyuest/TGPO](https://github.com/mengyuest/TGPO)  

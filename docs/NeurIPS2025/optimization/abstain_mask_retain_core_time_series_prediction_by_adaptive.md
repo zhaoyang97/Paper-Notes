@@ -13,8 +13,12 @@ tags:
   - "redundant features"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Abstain Mask Retain Core: Time Series Prediction by Adaptive Masking Loss with Representation Consistency
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/](https://papernotes.org/NeurIPS2025/optimization/abstain_mask_retain_core_time_series_prediction_by_adaptive/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.19980](https://arxiv.org/abs/2510.19980)  
 **代码**: [GitHub](https://github.com/MazelTovy/AMRC)  

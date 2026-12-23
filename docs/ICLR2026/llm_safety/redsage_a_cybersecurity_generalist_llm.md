@@ -12,8 +12,12 @@ tags:
   - "安全评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RedSage: A Cybersecurity Generalist LLM
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/](https://papernotes.org/ICLR2026/llm_safety/redsage_a_cybersecurity_generalist_llm/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22159](https://arxiv.org/abs/2601.22159)  
 **代码**: [GitHub](https://github.com/AraLabs-AI/RedSage) (开源数据+模型+代码)  

@@ -13,8 +13,12 @@ tags:
   - "singular value decomposition"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Graph Classification Robustness with Singular Pooling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/](https://papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22643](https://arxiv.org/abs/2510.22643)  
 **代码**: [GitHub](https://github.com/king/rs-pool)  

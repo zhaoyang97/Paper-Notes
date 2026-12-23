@@ -13,8 +13,12 @@ tags:
   - "投影值范数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CriticalKV: Optimizing KV Cache Eviction from an Output Perturbation Perspective
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/](https://papernotes.org/ICML2026/llm_efficiency/criticalkv_optimizing_kv_cache_eviction_from_an_output_perturbation_perspective/)  
 **会议**: ICML 2026  
 **arXiv**: [2502.03805](https://arxiv.org/abs/2502.03805)  
 **代码**: https://github.com/FFY0/DefensiveKV (有)  

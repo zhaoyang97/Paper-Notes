@@ -13,8 +13,12 @@ tags:
   - "模型预测规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/](https://papernotes.org/ICLR2026/robotics/cosmos_policy_fine-tuning_video_models_for_visuomotor_control_and_planning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=wPEIStHxYH](https://openreview.net/forum?id=wPEIStHxYH)  
 **代码**: https://research.nvidia.com/labs/dir/cosmos-policy/  

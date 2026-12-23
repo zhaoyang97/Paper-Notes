@@ -13,8 +13,12 @@ tags:
   - "Pareto 优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph-Supported Dynamic Algorithm Configuration for Multi-Objective Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/](https://papernotes.org/ICML2025/reinforcement_learning/graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/)  
 **会议**: ICML2025  
 **arXiv**: [2505.16471](https://arxiv.org/abs/2505.16471)  
 **代码**: [GitHub](https://github.com/RobbertReijnen/GS-MODAC)  

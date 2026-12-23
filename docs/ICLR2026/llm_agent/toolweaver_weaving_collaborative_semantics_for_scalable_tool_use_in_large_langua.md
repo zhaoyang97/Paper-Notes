@@ -13,8 +13,12 @@ tags:
   - "生成式工具检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ToolWeaver: Weaving Collaborative Semantics for Scalable Tool Use in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/](https://papernotes.org/ICLR2026/llm_agent/toolweaver_weaving_collaborative_semantics_for_scalable_tool_use_in_large_langua/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21947](https://arxiv.org/abs/2601.21947)  
 **代码**: 有  

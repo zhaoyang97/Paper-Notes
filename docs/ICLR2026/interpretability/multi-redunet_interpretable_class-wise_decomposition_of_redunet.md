@@ -14,8 +14,12 @@ tags:
   - "Woodbury 恒等式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-ReduNet: Interpretable Class-Wise Decomposition of ReduNet
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/](https://papernotes.org/ICLR2026/interpretability/multi-redunet_interpretable_class-wise_decomposition_of_redunet/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wLcTAJ7DF9](https://openreview.net/forum?id=wLcTAJ7DF9)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "LLM偏好"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disambiguate First, Parse Later: Generating Interpretations for Ambiguity Resolution in Semantic Parsing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/](https://papernotes.org/ACL2025/llm_nlp/disambiguate_first_parse_later_generating_interpretations_for_ambiguity_resoluti/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18448](https://arxiv.org/abs/2502.18448)  
 **代码**: [github.com/saparina/disambiguate-then-parse](https://github.com/saparina/disambiguate-then-parse)  

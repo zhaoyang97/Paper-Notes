@@ -14,8 +14,12 @@ tags:
   - "创作者激励计划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conspiracy Theories and Where to Find Them on TikTok
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/](https://papernotes.org/ACL2025/social_computing/conspiracy_theories_and_where_to_find_them_on_tiktok/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.12545](https://arxiv.org/abs/2407.12545)  
 **代码**: [https://anonymous.4open.science/r/ct_tt-FC7E](https://anonymous.4open.science/r/ct_tt-FC7E)（脱水数据集+复现代码）  

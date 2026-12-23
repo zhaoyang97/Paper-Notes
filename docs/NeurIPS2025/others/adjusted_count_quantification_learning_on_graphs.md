@@ -12,8 +12,12 @@ tags:
   - "非同质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/adjusted_count_quantification_learning_on_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjusted Count Quantification Learning on Graphs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/adjusted_count_quantification_learning_on_graphs/](https://papernotes.org/NeurIPS2025/others/adjusted_count_quantification_learning_on_graphs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09395](https://arxiv.org/abs/2503.09395)  
 **代码**: 无  

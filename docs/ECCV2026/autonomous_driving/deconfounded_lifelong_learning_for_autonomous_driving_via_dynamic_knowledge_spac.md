@@ -13,8 +13,12 @@ tags:
   - "端到端自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/autonomous_driving/deconfounded_lifelong_learning_for_autonomous_driving_via_dynamic_knowledge_spac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deconfounded Lifelong Learning for Autonomous Driving via Dynamic Knowledge Spaces
 
+**网页版**: [https://papernotes.org/ECCV2026/autonomous_driving/deconfounded_lifelong_learning_for_autonomous_driving_via_dynamic_knowledge_spac/](https://papernotes.org/ECCV2026/autonomous_driving/deconfounded_lifelong_learning_for_autonomous_driving_via_dynamic_knowledge_spac/)  
 **会议**: ECCV2026  
 **arXiv**: [2603.14354](https://arxiv.org/abs/2603.14354)  
 **代码**: 待确认  

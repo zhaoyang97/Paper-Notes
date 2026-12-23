@@ -13,8 +13,12 @@ tags:
   - "大模型规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrajRAG: Retrieving Geometric-Semantic Experience for Zero-Shot Object Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/](https://papernotes.org/CVPR2026/robotics/trajrag_retrieving_geometric-semantic_experience_for_zero-shot_object_navigation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.01700](https://arxiv.org/abs/2605.01700)  
 **代码**: 待确认  

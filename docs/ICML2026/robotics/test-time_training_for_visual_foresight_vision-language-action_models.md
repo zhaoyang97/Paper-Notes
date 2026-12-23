@@ -13,8 +13,12 @@ tags:
   - "自适应筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Training for Visual Foresight Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/](https://papernotes.org/ICML2026/robotics/test-time_training_for_visual_foresight_vision-language-action_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.08215](https://arxiv.org/abs/2605.08215)  
 **代码**: https://github.com/sangwu99/T3VF.git  

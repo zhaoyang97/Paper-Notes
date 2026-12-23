@@ -13,8 +13,12 @@ tags:
   - "即插即用适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AttriCtrl: A Generalizable Framework for Controlling Semantic Attribute Intensity in Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/](https://papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/CD22104/AttriCtrl](https://github.com/CD22104/AttriCtrl)  
 **领域**: 图像生成 / 可控扩散  

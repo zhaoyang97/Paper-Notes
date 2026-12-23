@@ -13,8 +13,12 @@ tags:
   - "空间-通道交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoSemba: Reconstructing State Space Model for Cross Paradigm Representation in Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/](https://papernotes.org/CVPR2026/medical_imaging/geosemba_reconstructing_state_space_model_for_cross_paradigm_representation_in_m/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_GeoSemba_Reconstructing_State_Space_Model_for_Cross_Paradigm_Representation_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/Mrliujunwen/GeoSemba  

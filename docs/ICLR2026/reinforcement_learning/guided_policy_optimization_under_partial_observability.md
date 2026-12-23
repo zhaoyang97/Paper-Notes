@@ -14,8 +14,12 @@ tags:
   - "GPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guided Policy Optimization under Partial Observability
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/](https://papernotes.org/ICLR2026/reinforcement_learning/guided_policy_optimization_under_partial_observability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SYLarqWqVH](https://openreview.net/forum?id=SYLarqWqVH)  
 **代码**: 待确认  

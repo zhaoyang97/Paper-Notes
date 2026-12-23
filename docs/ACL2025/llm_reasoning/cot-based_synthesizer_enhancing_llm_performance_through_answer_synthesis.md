@@ -13,8 +13,12 @@ tags:
   - "reward model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoT-based Synthesizer: Enhancing LLM Performance through Answer Synthesis
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/](https://papernotes.org/ACL2025/llm_reasoning/cot-based_synthesizer_enhancing_llm_performance_through_answer_synthesis/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.01668](https://arxiv.org/abs/2501.01668)  
 **代码**: [https://github.com/RUCKBReasoning/CoT-based-Synthesizer](https://github.com/RUCKBReasoning/CoT-based-Synthesizer)  

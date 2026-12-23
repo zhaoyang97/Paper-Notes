@@ -12,8 +12,12 @@ tags:
   - "激活工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnSToM: Enhancing Dialogue Systems with Entropy-Scaled Steering Vectors for Topic Maintenance
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/](https://papernotes.org/ACL2025/llm_nlp/enstom_enhancing_dialogue_systems_with_entropy-scaled_steering_vectors_for_topic/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.16526](https://arxiv.org/abs/2505.16526)  
 **代码**: [https://github.com/linkyouhj/enstom](https://github.com/linkyouhj/enstom)  

@@ -13,8 +13,12 @@ tags:
   - "度量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Aware Multimodal Pretraining
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/](https://papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15099](https://arxiv.org/abs/2411.15099)  
 **代码**: 无  

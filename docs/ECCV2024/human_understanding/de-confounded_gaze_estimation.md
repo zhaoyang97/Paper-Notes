@@ -13,8 +13,12 @@ tags:
   - "混杂因子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # De-confounded Gaze Estimation
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/](https://papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解  

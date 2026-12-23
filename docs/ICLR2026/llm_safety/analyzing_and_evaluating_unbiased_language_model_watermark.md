@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing and Evaluating Unbiased Language Model Watermark
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/](https://papernotes.org/ICLR2026/llm_safety/analyzing_and_evaluating_unbiased_language_model_watermark/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6T4LR1oRwA](https://openreview.net/forum?id=6T4LR1oRwA)  
 **代码**: https://github.com/cavosamir/UWBench.git  

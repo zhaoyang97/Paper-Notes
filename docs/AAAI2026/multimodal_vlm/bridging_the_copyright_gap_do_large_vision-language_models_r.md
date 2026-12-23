@@ -13,8 +13,12 @@ tags:
   - "工具增强防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Copyright Gap: Do Large Vision-Language Models Recognize and Respect Copyrighted Content?
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/](https://papernotes.org/AAAI2026/multimodal_vlm/bridging_the_copyright_gap_do_large_vision-language_models_r/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.21871](https://arxiv.org/abs/2512.21871)  
 **代码**: [https://github.com/bluedream02/CopyGuard](https://github.com/bluedream02/CopyGuard)  

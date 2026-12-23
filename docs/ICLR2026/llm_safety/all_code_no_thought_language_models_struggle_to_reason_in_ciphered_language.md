@@ -13,8 +13,12 @@ tags:
   - "scaling laws"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Code, No Thought: Language Models Struggle to Reason in Ciphered Language
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/](https://papernotes.org/ICLR2026/llm_safety/all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yjFkeQ2ynQ](https://openreview.net/forum?id=yjFkeQ2ynQ)  
 **代码**: [https://github.com/safety-research/ciphered-reasoning-llms](https://github.com/safety-research/ciphered-reasoning-llms)  

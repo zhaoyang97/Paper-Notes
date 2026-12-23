@@ -12,8 +12,12 @@ tags:
   - "多维度评价指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WorldScore: A Unified Evaluation Benchmark for World Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/](https://papernotes.org/ICCV2025/video_generation/worldscore_a_unified_evaluation_benchmark_for_world_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.00983](https://arxiv.org/abs/2504.00983)  
 **代码**: [GitHub](https://haoyi-duan.github.io/WorldScore/)  

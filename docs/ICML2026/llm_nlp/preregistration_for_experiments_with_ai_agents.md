@@ -13,8 +13,12 @@ tags:
   - "立场论文"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preregistration for Experiments with AI Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/](https://papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/)  
 **会议**: ICML2026  
 **arXiv**: [2606.11217](https://arxiv.org/abs/2606.11217)  
 **代码**: 待确认  

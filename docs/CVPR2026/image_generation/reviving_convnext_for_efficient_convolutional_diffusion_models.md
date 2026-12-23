@@ -12,8 +12,12 @@ tags:
   - "高效生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reviving ConvNeXt for Efficient Convolutional Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/reviving_convnext_for_efficient_convolutional_diffusion_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09408](https://arxiv.org/abs/2603.09408)  
 **代码**: 有（官方实现已公开）  

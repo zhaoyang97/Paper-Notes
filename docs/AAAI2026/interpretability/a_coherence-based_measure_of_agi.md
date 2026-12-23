@@ -13,8 +13,12 @@ tags:
   - "非补偿性聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Coherence-Based Measure of AGI
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/](https://papernotes.org/AAAI2026/interpretability/a_coherence-based_measure_of_agi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2510.20784](https://arxiv.org/abs/2510.20784)  
 **代码**: 暂无  

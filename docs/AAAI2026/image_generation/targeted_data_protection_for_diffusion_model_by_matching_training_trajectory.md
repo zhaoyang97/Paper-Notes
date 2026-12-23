@@ -13,8 +13,12 @@ tags:
   - "目标化保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Targeted Data Protection for Diffusion Model by Matching Training Trajectory
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/](https://papernotes.org/AAAI2026/image_generation/targeted_data_protection_for_diffusion_model_by_matching_training_trajectory/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.10433](https://arxiv.org/abs/2512.10433)  
 **代码**: 无  

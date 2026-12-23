@@ -13,8 +13,12 @@ tags:
   - "高效渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Guided Bundle Sampling for Efficient Generalizable Neural Radiance Field Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/](https://papernotes.org/CVPR2025/3d_reconstruction/depth-guided_bundle_sampling_for_efficient_generalizable_neural_radiance_field_r/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.19793](https://arxiv.org/abs/2505.19793)  
 **代码**: [https://github.com/KLMAV-CUC/GDB-NeRF](https://github.com/KLMAV-CUC/GDB-NeRF)  

@@ -15,8 +15,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Much Can We Forget about Data Contamination?
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/](https://papernotes.org/ICML2025/llm_evaluation/how_much_can_we_forget_about_data_contamination/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.03249](https://arxiv.org/abs/2410.03249)  
 **代码**: [GitHub](https://github.com/tml-tuebingen/forgetting-contamination/)  

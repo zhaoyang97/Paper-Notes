@@ -12,8 +12,12 @@ tags:
   - "亚稳态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Phase Transition for Opinion Dynamics with Competing Biases
 
+**网页版**: [https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/](https://papernotes.org/AAAI2026/others/a_phase_transition_for_opinion_dynamics_with_competing_biase/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09434](https://arxiv.org/abs/2511.09434)  
 **代码**: 无  

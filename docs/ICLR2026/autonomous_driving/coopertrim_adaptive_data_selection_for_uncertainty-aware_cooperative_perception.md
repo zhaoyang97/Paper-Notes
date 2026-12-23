@@ -13,8 +13,12 @@ tags:
   - "共形预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COOPERTRIM: Adaptive Data Selection for Uncertainty-Aware Cooperative Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/](https://papernotes.org/ICLR2026/autonomous_driving/coopertrim_adaptive_data_selection_for_uncertainty-aware_cooperative_perception/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.13287](https://arxiv.org/abs/2602.13287)  
 **代码**: [https://cisl.ucr.edu/CooperTrim](https://cisl.ucr.edu/CooperTrim)  

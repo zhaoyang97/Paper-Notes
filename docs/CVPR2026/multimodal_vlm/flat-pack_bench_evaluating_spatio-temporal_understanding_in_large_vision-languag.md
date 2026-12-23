@@ -13,8 +13,12 @@ tags:
   - "细粒度追踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flat-Pack Bench: Evaluating Spatio-Temporal Understanding in Large Vision-Language Models through Furniture Assembly
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/](https://papernotes.org/CVPR2026/multimodal_vlm/flat-pack_bench_evaluating_spatio-temporal_understanding_in_large_vision-languag/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.21625](https://arxiv.org/abs/2605.21625)  
 **代码**: flat-pack-bench.github.io（项目主页，有 viewer / 样例）  

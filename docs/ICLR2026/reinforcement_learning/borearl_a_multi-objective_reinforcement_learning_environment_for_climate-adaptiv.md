@@ -13,8 +13,12 @@ tags:
   - "物理仿真环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BoreaRL: A Multi-Objective Reinforcement Learning Environment for Climate-Adaptive Boreal Forest Management
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/](https://papernotes.org/ICLR2026/reinforcement_learning/borearl_a_multi-objective_reinforcement_learning_environment_for_climate-adaptiv/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=750tza3sGf](https://openreview.net/forum?id=750tza3sGf)  
 **代码**: 已开源（论文声明 open-source BoreaRL，具体地址待确认）  

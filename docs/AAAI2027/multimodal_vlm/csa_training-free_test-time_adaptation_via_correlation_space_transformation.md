@@ -12,8 +12,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSA: Training-Free Test-Time Adaptation via Correlation Space Transformation
 
+**网页版**: [https://papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/](https://papernotes.org/AAAI2027/multimodal_vlm/csa_training-free_test-time_adaptation_via_correlation_space_transformation/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.04958](https://arxiv.org/abs/2612.04958)  
 **领域**: 多模态VLM  

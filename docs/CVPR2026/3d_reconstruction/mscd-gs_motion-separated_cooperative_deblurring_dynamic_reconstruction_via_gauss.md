@@ -13,8 +13,12 @@ tags:
   - "协同监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/](https://papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_MSCD-GS_Motion-Separated_Cooperative_Deblurring_Dynamic_Reconstruction_via_Gaussian_Splatting_CVPR_2026_paper.html)  
 **代码**: https://liaoyongjian1.github.io/MSCD-GS/ （项目主页）  

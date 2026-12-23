@@ -13,8 +13,12 @@ tags:
   - "奖励 hacking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Alignment of Text-to-Image Diffusion Models via Null-Text Embedding Optimisation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/](https://papernotes.org/CVPR2026/image_generation/test-time_alignment_of_text-to-image_diffusion_models_via_null-text_embedding_op/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Test-Time_Alignment_of_Text-to-Image_Diffusion_Models_via_Null-Text_Embedding_Optimisation_CVPR_2026_paper.html)  
 **代码**: 无  

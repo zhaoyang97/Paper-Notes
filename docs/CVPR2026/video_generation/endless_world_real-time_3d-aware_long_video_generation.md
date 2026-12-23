@@ -13,8 +13,12 @@ tags:
   - "注意力汇聚"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Endless World: Real-Time 3D-Aware Long Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/](https://papernotes.org/CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Endless_World_Real-Time_3D-Aware_Long_Video_Generation_CVPR_2026_paper.html)  
 **代码**: [项目页](https://bwgzk-keke.github.io/EndlessWorld/)（暂未见开源仓库）  

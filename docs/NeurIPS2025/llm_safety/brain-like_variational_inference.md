@@ -13,8 +13,12 @@ tags:
   - "Poisson VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Brain-like Variational Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/](https://papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.19315](https://arxiv.org/abs/2410.19315)  
 **代码**: [hadivafaii/IterativeVAE](https://github.com/hadivafaii/IterativeVAE)  

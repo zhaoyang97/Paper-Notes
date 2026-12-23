@@ -13,8 +13,12 @@ tags:
   - "LEGO generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Physically Stable and Buildable Brick Structures from Text
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/](https://papernotes.org/ICCV2025/3d_generation/generating_physically_stable_and_buildable_brick_structures_from_text/)  
 **会议**: ICCV2025  
 **arXiv**: [2505.05469](https://arxiv.org/abs/2505.05469)  
 **代码**: [项目主页](https://avalovelace1.github.io/BrickGPT/)  

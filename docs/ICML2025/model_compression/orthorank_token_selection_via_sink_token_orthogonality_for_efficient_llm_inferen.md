@@ -13,8 +13,12 @@ tags:
   - "动态剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/](https://papernotes.org/ICML2025/model_compression/orthorank_token_selection_via_sink_token_orthogonality_for_efficient_llm_inferen/)  
 **会议**: ICML2025  
 **arXiv**: [2507.03865](https://arxiv.org/abs/2507.03865)  
 **作者**: Seungjun Shin, Jaehoon Oh, Dokwan Oh

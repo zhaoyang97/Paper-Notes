@@ -12,8 +12,12 @@ tags:
   - "模型鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do ImageNet-trained Models Learn Shortcuts? The Impact of Frequency Shortcuts on Generalization
 
+**网页版**: [https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/](https://papernotes.org/CVPR2025/others/do_imagenet-trained_models_learn_shortcuts_the_impact_of_frequency_shortcuts_on_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03519](https://arxiv.org/abs/2503.03519)  
 **代码**: [https://github.com/nis-research/hfss](https://github.com/nis-research/hfss)  

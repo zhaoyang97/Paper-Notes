@@ -13,8 +13,12 @@ tags:
   - "自适应早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETR: Entropy Trend Reward for Efficient Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/](https://papernotes.org/ACL2026/llm_reasoning/etr_entropy_trend_reward_for_efficient_chain-of-thought_reasoning/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05355](https://arxiv.org/abs/2604.05355)  
 **代码**: https://github.com/Xuan1030/ETR  

@@ -13,8 +13,12 @@ tags:
   - "遥感图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Angle-Aware Autoencoder for Remote Sensing Images
 
+**网页版**: [https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.01946](https://arxiv.org/abs/2408.01946)  
 **代码**: [GitHub](https://github.com/benesakitam/MA3E)  

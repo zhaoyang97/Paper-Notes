@@ -15,8 +15,12 @@ tags:
   - "ASL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monte Carlo Expected Threat (MOCET) Scoring
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/](https://papernotes.org/NeurIPS2025/interpretability/monte_carlo_expected_threat_mocet_scoring/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16823](https://arxiv.org/abs/2511.16823)  
 **代码**: 按需提供 (available upon request)  

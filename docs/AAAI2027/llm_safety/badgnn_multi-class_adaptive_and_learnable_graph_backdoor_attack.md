@@ -12,8 +12,12 @@ tags:
   - "数据溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/](https://papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
 **会议**: AAAI 2027（录用仅据作者稿，未经独立核验）  
 **arXiv**: [2612.11681](https://arxiv.org/abs/2612.11681)  
 **领域**: 安全  

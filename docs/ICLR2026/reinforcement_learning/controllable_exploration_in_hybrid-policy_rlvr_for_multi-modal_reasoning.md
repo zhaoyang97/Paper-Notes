@@ -13,8 +13,12 @@ tags:
   - "可控探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Exploration in Hybrid-Policy RLVR for Multi-Modal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/controllable_exploration_in_hybrid-policy_rlvr_for_multi-modal_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.20197](https://arxiv.org/abs/2602.20197)  
 **代码**: [https://github.com/zhh6425/CalibRL](https://github.com/zhh6425/CalibRL)  

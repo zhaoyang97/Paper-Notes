@@ -13,8 +13,12 @@ tags:
   - "表示几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reevaluating the Intra-Modal Misalignment Hypothesis in CLIP
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/](https://papernotes.org/CVPR2026/multimodal_vlm/reevaluating_the_intra-modal_misalignment_hypothesis_in_clip/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Herzog_Reevaluating_the_Intra-Modal_Misalignment_Hypothesis_in_CLIP_CVPR_2026_paper.html)  
 **代码**: [项目页](https://vision-kek.github.io/IsCLIP-Really-Misaligned)  

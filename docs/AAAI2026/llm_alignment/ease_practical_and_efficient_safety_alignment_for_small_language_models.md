@@ -13,8 +13,12 @@ tags:
   - "越狱防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EASE: Practical and Efficient Safety Alignment for Small Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/](https://papernotes.org/AAAI2026/llm_alignment/ease_practical_and_efficient_safety_alignment_for_small_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06512](https://arxiv.org/abs/2511.06512)  
 **代码**: [https://github.com/horanshi/EASE](https://github.com/horanshi/EASE)  

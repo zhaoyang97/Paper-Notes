@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/](https://papernotes.org/ICLR2026/self_supervised/plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=22hBwIf7OC](https://openreview.net/forum?id=22hBwIf7OC)  
 **代码**: https://github.com/liaoweiduo/CompSLOT  

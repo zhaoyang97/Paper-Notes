@@ -13,8 +13,12 @@ tags:
   - "测试时扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Vision-language Models with Perception-centric Process Reward Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/](https://papernotes.org/CVPR2026/vlm_reasoning/improving_vision-language_models_with_perception-centric_process_reward_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Improving_Vision-language_Models_with_Perception-centric_Process_Reward_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/RUCAIBox/Perceval （待开源）  

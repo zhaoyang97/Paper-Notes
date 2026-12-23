@@ -13,8 +13,12 @@ tags:
   - "优势重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/](https://papernotes.org/ICML2026/interpretability/omnisapiens_a_foundation_model_for_social_behavior_processing_via_heterogeneity-/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10635](https://arxiv.org/abs/2602.10635)  
 **代码**: https://github.com/MIT-MI/human_behavior_atlas  

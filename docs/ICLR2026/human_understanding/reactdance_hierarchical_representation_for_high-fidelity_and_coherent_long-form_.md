@@ -13,8 +13,12 @@ tags:
   - "分类器自由引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReactDance: Hierarchical Representation for High-Fidelity and Coherent Long-Form Reactive Dance Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/](https://papernotes.org/ICLR2026/human_understanding/reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FvMyAMbbX0](https://openreview.net/forum?id=FvMyAMbbX0)  
 **论文**: [Project Page](https://ripemangobox.github.io/ReactDance)  

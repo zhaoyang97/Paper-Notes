@@ -13,8 +13,12 @@ tags:
   - "epistemic POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Horizon Model-Based Offline Reinforcement Learning Without Explicit Conservatism
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/](https://papernotes.org/ICML2026/reinforcement_learning/long-horizon_model-based_offline_reinforcement_learning_without_explicit_conserv/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.04341](https://arxiv.org/abs/2512.04341)  
 **代码**: https://github.com/twni2016/neubay (有)  

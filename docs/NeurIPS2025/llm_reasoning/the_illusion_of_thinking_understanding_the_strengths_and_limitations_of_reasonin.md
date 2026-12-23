@@ -13,8 +13,12 @@ tags:
   - "推理崩溃"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/](https://papernotes.org/NeurIPS2025/llm_reasoning/the_illusion_of_thinking_understanding_the_strengths_and_limitations_of_reasonin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06941](https://arxiv.org/abs/2506.06941)  
 **代码**: 暂未开源  

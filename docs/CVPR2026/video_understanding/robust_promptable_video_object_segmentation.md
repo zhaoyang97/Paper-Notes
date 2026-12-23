@@ -13,8 +13,12 @@ tags:
   - "门控低秩适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Promptable Video Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/](https://papernotes.org/CVPR2026/video_understanding/robust_promptable_video_object_segmentation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.12006](https://arxiv.org/abs/2605.12006)  
 **代码**: https://sohyun-l.github.io/RobustPVOS_project_page/ (项目页，benchmark 公开)  

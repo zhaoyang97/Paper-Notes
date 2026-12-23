@@ -13,8 +13,12 @@ tags:
   - "临床工作流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EndoBench: A Comprehensive Evaluation of Multi-Modal Large Language Models for Endoscopy Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/](https://papernotes.org/NeurIPS2025/medical_imaging/endobench_a_comprehensive_evaluation_of_multi-modal_large_language_models_for_en/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23601](https://arxiv.org/abs/2505.23601)  
 **代码**: 已公开（benchmark + 代码）  

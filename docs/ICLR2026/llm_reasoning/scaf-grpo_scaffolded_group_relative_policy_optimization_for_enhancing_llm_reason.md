@@ -13,8 +13,12 @@ tags:
   - "脚手架教学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaf-GRPO: Scaffolded Group Relative Policy Optimization for Enhancing LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/](https://papernotes.org/ICLR2026/llm_reasoning/scaf-grpo_scaffolded_group_relative_policy_optimization_for_enhancing_llm_reason/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19807](https://arxiv.org/abs/2510.19807)  
 **代码**: 无  

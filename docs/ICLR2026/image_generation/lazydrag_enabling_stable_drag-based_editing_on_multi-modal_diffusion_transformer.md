@@ -14,8 +14,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LazyDrag: Enabling Stable Drag-Based Editing on Multi-Modal Diffusion Transformers via Explicit Correspondence
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/](https://papernotes.org/ICLR2026/image_generation/lazydrag_enabling_stable_drag-based_editing_on_multi-modal_diffusion_transformer/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PHipCRoSyh](https://openreview.net/forum?id=PHipCRoSyh)  
 **代码**: 见项目主页（论文中给出 project website）  

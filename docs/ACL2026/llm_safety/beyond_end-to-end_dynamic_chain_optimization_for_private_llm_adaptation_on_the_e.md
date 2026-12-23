@@ -13,8 +13,12 @@ tags:
   - "适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond End-to-End: Dynamic Chain Optimization for Private LLM Adaptation on the Edge
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/](https://papernotes.org/ACL2026/llm_safety/beyond_end-to-end_dynamic_chain_optimization_for_private_llm_adaptation_on_the_e/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.06819](https://arxiv.org/abs/2604.06819)  
 **代码**: 无  

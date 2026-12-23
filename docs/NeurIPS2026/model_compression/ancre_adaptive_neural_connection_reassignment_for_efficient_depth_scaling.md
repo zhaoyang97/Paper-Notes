@@ -13,8 +13,12 @@ tags:
   - "基础模型预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ANCRe: Adaptive Neural Connection Reassignment for Efficient Depth Scaling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/](https://papernotes.org/NeurIPS2026/model_compression/ancre_adaptive_neural_connection_reassignment_for_efficient_depth_scaling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.09009](https://arxiv.org/abs/2602.09009)  
 **OpenReview**: [https://openreview.net/forum?id=PDLcIMayHD](https://openreview.net/forum?id=PDLcIMayHD)  

@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Events to Clarity: The Event-Guided Diffusion Framework for Dehazing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/](https://papernotes.org/CVPR2026/image_restoration/from_events_to_clarity_the_event-guided_diffusion_framework_for_dehazing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_From_Events_to_Clarity_The_Event-Guided_Diffusion_Framework_for_Dehazing_CVPR_2026_paper.html)  
 **代码**: 待确认（论文承诺开源数据集，未给出仓库链接）  

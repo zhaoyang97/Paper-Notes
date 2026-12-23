@@ -14,8 +14,12 @@ tags:
   - "实时语义建图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Online Language Splatting
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/](https://papernotes.org/ICCV2025/localization_slam/online_language_splatting/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.09447](https://arxiv.org/abs/2503.09447)  
 **代码**: [https://saimouli.github.io/onlineLang](https://saimouli.github.io/onlineLang)  

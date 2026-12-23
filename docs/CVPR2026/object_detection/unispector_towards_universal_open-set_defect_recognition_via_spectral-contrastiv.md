@@ -13,8 +13,12 @@ tags:
   - "工业质检"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSpector: Towards Universal Open-set Defect Recognition via Spectral-Contrastive Visual Prompting
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/](https://papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02905](https://arxiv.org/abs/2604.02905)  
 **代码**: [https://geonuk-kimmm.github.io/UniSpector](https://geonuk-kimmm.github.io/UniSpector)  

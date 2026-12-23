@@ -13,8 +13,12 @@ tags:
   - "收敛保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Recommendations with Sparse Comparison Data: Provably Fast Convergence for Nonconvex Matrix Factorization
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/](https://papernotes.org/ICML2025/recommender/recommendations_with_sparse_comparison_data_provably_fast_convergence_for_noncon/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.20033](https://arxiv.org/abs/2502.20033)  
 **代码**: 未公开  

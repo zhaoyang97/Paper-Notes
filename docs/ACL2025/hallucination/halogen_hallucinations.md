@@ -13,8 +13,12 @@ tags:
   - "多领域评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/halogen_hallucinations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HALoGEN: Fantastic LLM Hallucinations and Where to Find Them
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/halogen_hallucinations/](https://papernotes.org/ACL2025/hallucination/halogen_hallucinations/)  
 **会议**: ACL 2025 (Outstanding Paper)  
 **代码**: [有](https://github.com/google/halogen)  
 **领域**: 幻觉检测  

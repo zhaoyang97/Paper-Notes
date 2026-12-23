@@ -13,8 +13,12 @@ tags:
   - "体素生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/extend3d_town-scale_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extend3D: Town-Scale 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/extend3d_town-scale_3d_generation/](https://papernotes.org/CVPR2026/3d_generation/extend3d_town-scale_3d_generation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29387](https://arxiv.org/abs/2603.29387)  
 **代码**: 无（有 project page）  

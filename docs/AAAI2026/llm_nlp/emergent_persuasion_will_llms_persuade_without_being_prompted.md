@@ -13,8 +13,12 @@ tags:
   - "对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergent Persuasion: Will LLMs Persuade Without Being Prompted?
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/](https://papernotes.org/AAAI2026/llm_nlp/emergent_persuasion_will_llms_persuade_without_being_prompted/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22201](https://arxiv.org/abs/2512.22201)  
 **代码**: [GitHub](https://github.com/ith8/persona_vectors)  

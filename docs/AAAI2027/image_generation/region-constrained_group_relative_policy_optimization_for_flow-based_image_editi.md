@@ -13,8 +13,12 @@ tags:
   - "注意力奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Region-Constrained Group Relative Policy Optimization for Flow-Based Image Editing
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/](https://papernotes.org/AAAI2027/image_generation/region-constrained_group_relative_policy_optimization_for_flow-based_image_editi/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2604.09386](https://arxiv.org/abs/2604.09386)  
 **代码**: [https://github.com/ouyyyyang/RC-GRPO-Editing](https://github.com/ouyyyyang/RC-GRPO-Editing)  

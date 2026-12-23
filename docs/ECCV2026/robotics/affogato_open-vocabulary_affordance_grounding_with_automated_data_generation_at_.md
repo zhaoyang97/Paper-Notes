@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affogato: Open-Vocabulary Affordance Grounding with Automated Data Generation at Scale
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/](https://papernotes.org/ECCV2026/robotics/affogato_open-vocabulary_affordance_grounding_with_automated_data_generation_at_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2506.12009](https://arxiv.org/abs/2506.12009)  
 **项目页**: [https://junha-l.github.io/affogato/](https://junha-l.github.io/affogato/)  

@@ -13,8 +13,12 @@ tags:
   - "电影音频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Highlight Audio by Watching Movies
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/](https://papernotes.org/CVPR2025/audio_speech/learning_to_highlight_audio_by_watching_movies/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.12154](https://arxiv.org/abs/2505.12154)  
 **代码**: [https://wikichao.github.io/VisAH/](https://wikichao.github.io/VisAH/) (项目页)  

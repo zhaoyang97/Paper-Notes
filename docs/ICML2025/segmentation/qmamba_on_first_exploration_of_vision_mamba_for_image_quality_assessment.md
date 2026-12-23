@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QMamba: On First Exploration of Vision Mamba for Image Quality Assessment
 
+**网页版**: [https://papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/](https://papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/)  
 **会议**: ICML2025  
 **arXiv**: [2406.09546](https://arxiv.org/abs/2406.09546)  
 **代码**: [GitHub](https://github.com/bingo-G/QMamba)  

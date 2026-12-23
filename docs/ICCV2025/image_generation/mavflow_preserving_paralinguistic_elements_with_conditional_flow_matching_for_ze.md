@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVFlow: Preserving Paralinguistic Elements with Conditional Flow Matching for Zero-Shot AV2AV Multilingual Translation
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/](https://papernotes.org/ICCV2025/image_generation/mavflow_preserving_paralinguistic_elements_with_conditional_flow_matching_for_ze/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2503.11026](https://arxiv.org/abs/2503.11026)
 > **代码**: [GitHub](https://github.com/Peter-SungwooCho/MAVFlow)

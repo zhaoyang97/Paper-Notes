@@ -13,8 +13,12 @@ tags:
   - "视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do MLLMs Capture How Interfaces Guide User Behavior? A Benchmark for Multimodal UI/UX Design Understanding
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/](https://papernotes.org/ACL2026/multimodal_vlm/do_mllms_capture_how_interfaces_guide_user_behavior_a_benchmark_for_multimodal_u/)  
 **会议**: ACL2026  
 **arXiv**: [2505.05026](https://arxiv.org/abs/2505.05026)  
 **代码**: 未在 cache 中报告  

@@ -13,8 +13,12 @@ tags:
   - "edit reversal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing and Reversing Edits in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/](https://papernotes.org/ICLR2026/social_computing/tracing_and_reversing_edits_in_llms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.20819](https://arxiv.org/abs/2505.20819)  
 **代码**: [https://github.com/paulyoussef/trace-and-reverse/](https://github.com/paulyoussef/trace-and-reverse/)  

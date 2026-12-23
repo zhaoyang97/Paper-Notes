@@ -13,8 +13,12 @@ tags:
   - "Atari"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Confounding Robust Deep Reinforcement Learning: A Causal Approach
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/](https://papernotes.org/NeurIPS2025/reinforcement_learning/confounding_robust_deep_reinforcement_learning_a_causal_approach/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21110](https://arxiv.org/abs/2510.21110)  
 **代码**: 有（附补充材料含游戏视频）  

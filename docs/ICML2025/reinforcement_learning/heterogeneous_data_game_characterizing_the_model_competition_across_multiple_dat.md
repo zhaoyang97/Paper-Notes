@@ -13,8 +13,12 @@ tags:
   - "选择模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Data Game: Characterizing the Model Competition Across Multiple Data Sources
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/](https://papernotes.org/ICML2025/reinforcement_learning/heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.07688](https://arxiv.org/abs/2505.07688)  
 **代码**: 无  

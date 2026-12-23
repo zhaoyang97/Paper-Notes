@@ -14,8 +14,12 @@ tags:
   - "外推泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/](https://papernotes.org/AAAI2026/physics/scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.18403](https://arxiv.org/abs/2602.18403)  
 **作者**: Orfeas Bourchas, George Papalambrou

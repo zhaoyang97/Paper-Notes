@@ -13,8 +13,12 @@ tags:
   - "AUROC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotation-Efficient Honesty Alignment via Confidence Elicitation and Calibration
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/](https://papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cW6oDsPobl](https://openreview.net/forum?id=cW6oDsPobl)  
 **代码**: 待确认  

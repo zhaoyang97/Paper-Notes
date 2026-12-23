@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForestPersons: A Large-Scale Dataset for Under-Canopy Missing Person Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/](https://papernotes.org/ICLR2026/object_detection/forestpersons_a_large-scale_dataset_for_under-canopy_missing_person_detection/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02541](https://arxiv.org/abs/2603.02541)  
 **代码**: [https://huggingface.co/datasets/etri/ForestPersons](https://huggingface.co/datasets/etri/ForestPersons)  

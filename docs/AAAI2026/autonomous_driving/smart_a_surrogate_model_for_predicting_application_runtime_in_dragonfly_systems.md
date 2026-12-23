@@ -14,8 +14,12 @@ tags:
   - "运行时预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Smart: A Surrogate Model for Predicting Application Runtime in Dragonfly Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/](https://papernotes.org/AAAI2026/autonomous_driving/smart_a_surrogate_model_for_predicting_application_runtime_in_dragonfly_systems/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11111](https://arxiv.org/abs/2511.11111)  
 **代码**: [https://github.com/SPEAR-UIC/SMART](https://github.com/SPEAR-UIC/SMART)  

@@ -13,8 +13,12 @@ tags:
   - "室内场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Incremental 3D Object Detection in Dynamic Indoor Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/](https://papernotes.org/CVPR2026/3d_understanding/few-shot_incremental_3d_object_detection_in_dynamic_indoor_environments/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.07997](https://arxiv.org/abs/2604.07997)  
 **代码**: [https://github.com/zyrant/FI3Det](https://github.com/zyrant/FI3Det)  

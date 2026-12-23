@@ -14,8 +14,12 @@ tags:
   - "opacity prediction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DANCE: Density-Agnostic and Class-Aware Network for Point Cloud Completion
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/](https://papernotes.org/AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07978](https://arxiv.org/abs/2511.07978)  
 **代码**: [ayeong0909/DANCE](https://github.com/ayeong0909/DANCE)  

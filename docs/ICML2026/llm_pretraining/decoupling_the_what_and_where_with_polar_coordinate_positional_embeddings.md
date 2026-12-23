@@ -13,8 +13,12 @@ tags:
   - "自回归序列建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling the "What" and "Where" With Polar Coordinate Positional Embeddings
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/](https://papernotes.org/ICML2026/llm_pretraining/decoupling_the_what_and_where_with_polar_coordinate_positional_embeddings/)  
 **会议**: ICML2026  
 **arXiv**: [2509.10534](https://arxiv.org/abs/2509.10534)  
 **代码**: https://github.com/agopal42/pope  

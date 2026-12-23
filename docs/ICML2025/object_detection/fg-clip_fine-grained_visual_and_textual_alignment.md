@@ -14,8 +14,12 @@ tags:
   - "开放词汇检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FG-CLIP: Fine-Grained Visual and Textual Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/](https://papernotes.org/ICML2025/object_detection/fg-clip_fine-grained_visual_and_textual_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05071](https://arxiv.org/abs/2505.05071)  
 **代码**: [https://github.com/360CVGroup/FG-CLIP](https://github.com/360CVGroup/FG-CLIP)  

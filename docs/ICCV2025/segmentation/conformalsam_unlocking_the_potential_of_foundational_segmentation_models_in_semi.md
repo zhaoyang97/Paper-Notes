@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConformalSAM: Unlocking the Potential of Foundational Segmentation Models in Semi-Supervised Semantic Segmentation with Conformal Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/](https://papernotes.org/ICCV2025/segmentation/conformalsam_unlocking_the_potential_of_foundational_segmentation_models_in_semi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15803](https://arxiv.org/abs/2507.15803)  
 **代码**: 无  

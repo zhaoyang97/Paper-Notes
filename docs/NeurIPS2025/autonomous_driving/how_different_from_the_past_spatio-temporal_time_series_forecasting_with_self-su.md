@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Different from the Past? Spatio-Temporal Time Series Forecasting with Self-Supervised Deviation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/](https://papernotes.org/NeurIPS2025/autonomous_driving/how_different_from_the_past_spatio-temporal_time_series_forecasting_with_self-su/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04908](https://arxiv.org/abs/2510.04908)  
 **代码**: [GitHub](https://github.com/Jimmy-7664/ST-SSDL)  

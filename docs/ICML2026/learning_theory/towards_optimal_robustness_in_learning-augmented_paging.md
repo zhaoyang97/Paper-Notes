@@ -13,8 +13,12 @@ tags:
   - "robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Optimal Robustness in Learning-Augmented Paging
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/](https://papernotes.org/ICML2026/learning_theory/towards_optimal_robustness_in_learning-augmented_paging/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01342](https://arxiv.org/abs/2606.01342)  
 **代码**: 无  

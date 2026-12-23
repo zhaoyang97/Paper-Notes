@@ -13,8 +13,12 @@ tags:
   - "步态补偿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/](https://papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.03571](https://arxiv.org/abs/2511.03571)  
 **代码**: 有  

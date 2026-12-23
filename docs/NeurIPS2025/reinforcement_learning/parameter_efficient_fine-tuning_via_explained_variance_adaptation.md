@@ -13,8 +13,12 @@ tags:
   - "方差最优初始化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter Efficient Fine-tuning via Explained Variance Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/](https://papernotes.org/NeurIPS2025/reinforcement_learning/parameter_efficient_fine-tuning_via_explained_variance_adaptation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.07170](https://arxiv.org/abs/2410.07170)  
 **作者**: Fabian Paischer (JKU Linz), Lukas Hauzenberger (JKU Linz), Thomas Schmied, Benedikt Alkin, Marc Peter Deisenroth (UCL), Sepp Hochreiter (JKU Linz)

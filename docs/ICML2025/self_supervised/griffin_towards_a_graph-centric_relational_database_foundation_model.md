@@ -13,8 +13,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Griffin: Towards a Graph-Centric Relational Database Foundation Model
 
+**网页版**: [https://papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/](https://papernotes.org/ICML2025/self_supervised/griffin_towards_a_graph-centric_relational_database_foundation_model/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05568](https://arxiv.org/abs/2505.05568)  
 **代码**: [github.com/yanxwb/Griffin](https://github.com/yanxwb/Griffin)  

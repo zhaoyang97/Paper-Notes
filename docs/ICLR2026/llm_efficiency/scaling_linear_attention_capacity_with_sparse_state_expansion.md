@@ -13,8 +13,12 @@ tags:
   - "小模型推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Linear Attention Capacity with Sparse State Expansion
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_linear_attention_capacity_with_sparse_state_expansion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=R6DrJ4tnGV](https://openreview.net/forum?id=R6DrJ4tnGV)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-Aware Layer Pruning for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/](https://papernotes.org/ACL2026/multimodal_vlm/topology-aware_layer_pruning_for_large_vision-language_models/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16502](https://arxiv.org/abs/2604.16502)  
 **代码**: [GitHub](https://github.com/zpc456/TopoVLM)  

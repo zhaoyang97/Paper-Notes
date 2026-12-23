@@ -13,8 +13,12 @@ tags:
   - "对抗鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PSBD: Prediction Shift Uncertainty Unlocks Backdoor Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/](https://papernotes.org/CVPR2025/llm_safety/psbd_prediction_shift_uncertainty_unlocks_backdoor_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.05826](https://arxiv.org/abs/2406.05826)  
 **代码**: [GitHub](https://github.com/WL-619/PSBD)  

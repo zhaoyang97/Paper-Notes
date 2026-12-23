@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MV-Fashion: Towards Enabling Virtual Try-On and Size Estimation with Multi-View Paired Data
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/](https://papernotes.org/CVPR2026/human_understanding/mv-fashion_towards_enabling_virtual_try-on_and_size_estimation_with_multi-view_p/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Laczko_MV-Fashion_Towards_Enabling_Virtual_Try-On_and_Size_Estimation_with_Multi-View_CVPR_2026_paper.html)  
 **代码**: https://hunorlaczko.github.io/MV-Fashion (项目页/数据集主页)  

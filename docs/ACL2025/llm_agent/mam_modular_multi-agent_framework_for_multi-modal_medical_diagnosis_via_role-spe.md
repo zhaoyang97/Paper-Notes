@@ -13,8 +13,12 @@ tags:
   - "大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAM: Modular Multi-Agent Framework for Multi-Modal Medical Diagnosis via Role-Specialized Collaboration
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/](https://papernotes.org/ACL2025/llm_agent/mam_modular_multi-agent_framework_for_multi-modal_medical_diagnosis_via_role-spe/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.19835](https://arxiv.org/abs/2506.19835)  
 **代码**: [https://github.com/yczhou001/MAM](https://github.com/yczhou001/MAM)  

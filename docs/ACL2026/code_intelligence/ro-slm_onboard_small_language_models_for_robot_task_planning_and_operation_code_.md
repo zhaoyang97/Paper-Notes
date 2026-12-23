@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ro-SLM: Onboard Small Language Models for Robot Task Planning and Operation Code Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/](https://papernotes.org/ACL2026/code_intelligence/ro-slm_onboard_small_language_models_for_robot_task_planning_and_operation_code_/)  
 **会议**: ACL2026  
 **arXiv**: [2604.10929](https://arxiv.org/abs/2604.10929)  
 **代码**: https://github.com/ai-uavsec/Ro-SLM  

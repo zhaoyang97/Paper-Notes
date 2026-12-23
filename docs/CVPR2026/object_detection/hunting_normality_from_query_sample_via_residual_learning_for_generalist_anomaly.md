@@ -13,8 +13,12 @@ tags:
   - "正常性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hunting Normality from Query Sample via Residual Learning for Generalist Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/](https://papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Hunting_Normality_from_Query_Sample_via_Residual_Learning_for_Generalist_CVPR_2026_paper.html)  
 **代码**: 论文提及 "Code is available at HNQ-GAD"（⚠️ 完整仓库链接以原文/项目页为准）  

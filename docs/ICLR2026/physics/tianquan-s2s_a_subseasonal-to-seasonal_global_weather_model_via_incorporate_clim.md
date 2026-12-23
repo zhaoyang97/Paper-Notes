@@ -13,8 +13,12 @@ tags:
   - "ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TianQuan-S2S：通过引入气候态构建次季节-季节全球天气预报模型
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/](https://papernotes.org/ICLR2026/physics/tianquan-s2s_a_subseasonal-to-seasonal_global_weather_model_via_incorporate_clim/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Dvmq7MhwU](https://openreview.net/forum?id=7Dvmq7MhwU)  
 **代码**: https://github.com/zhangminglang42/TianQuan  

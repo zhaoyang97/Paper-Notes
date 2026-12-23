@@ -13,8 +13,12 @@ tags:
   - "实时生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalCine: Real-Time Autoregressive Generation for Multi-Shot Video Narratives
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/](https://papernotes.org/NeurIPS2026/video_generation/causalcine_real_time_autoregressive_generation_for_multi_shot_video_narratives/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12496](https://arxiv.org/abs/2605.12496)  
 **论文**: [https://arxiv.org/abs/2605.12496](https://arxiv.org/abs/2605.12496)  

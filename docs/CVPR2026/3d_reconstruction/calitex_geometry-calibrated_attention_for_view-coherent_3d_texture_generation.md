@@ -13,8 +13,12 @@ tags:
   - "部件先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaliTex: Geometry-Calibrated Attention for View-Coherent 3D Texture Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/](https://papernotes.org/CVPR2026/3d_reconstruction/calitex_geometry-calibrated_attention_for_view-coherent_3d_texture_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_CaliTex_Geometry-Calibrated_Attention_for_View-Coherent_3D_Texture_Generation_CVPR_2026_paper.html)  
 **代码**: 项目页 <https://calitex-project.github.io>（未见开源 repo）  

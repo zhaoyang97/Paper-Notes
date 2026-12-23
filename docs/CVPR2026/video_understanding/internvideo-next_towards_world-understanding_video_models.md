@@ -13,8 +13,12 @@ tags:
   - "视频基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InternVideo-Next: Towards World-Understanding Video Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/](https://papernotes.org/CVPR2026/video_understanding/internvideo-next_towards_world-understanding_video_models/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.html)  
 **代码**: https://github.com/OpenGVLab/InternVideo （论文称将发布）  

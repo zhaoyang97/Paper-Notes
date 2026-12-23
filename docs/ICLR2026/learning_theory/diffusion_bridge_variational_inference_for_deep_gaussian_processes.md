@@ -13,8 +13,12 @@ tags:
   - "摊销推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Bridge Variational Inference for Deep Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/diffusion_bridge_variational_inference_for_deep_gaussian_processes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zyRmy0Ch9a](https://openreview.net/forum?id=zyRmy0Ch9a)  
 **代码**: 待确认  

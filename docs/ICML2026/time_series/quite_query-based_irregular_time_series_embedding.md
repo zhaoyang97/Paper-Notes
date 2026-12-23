@@ -12,8 +12,12 @@ tags:
   - "查询令牌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuITE: Query-based Irregular Time Series Embedding
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/](https://papernotes.org/ICML2026/time_series/quite_query-based_irregular_time_series_embedding/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28166](https://arxiv.org/abs/2605.28166)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Masked Autoregressive Models with Low-Resolution Token Pivots
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/](https://papernotes.org/ICML2025/image_generation/hierarchical_masked_autoregressive_models_with_low-resolution_token_pivots/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.20288](https://arxiv.org/abs/2505.20288)  
 **代码**: [https://github.com/HiDream-ai/himar](https://github.com/HiDream-ai/himar)  

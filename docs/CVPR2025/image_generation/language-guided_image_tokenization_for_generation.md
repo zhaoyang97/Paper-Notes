@@ -13,8 +13,12 @@ tags:
   - "高效生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language-Guided Image Tokenization for Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/](https://papernotes.org/CVPR2025/image_generation/language-guided_image_tokenization_for_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05796](https://arxiv.org/abs/2412.05796)  
 **代码**: [https://kaiwenzha.github.io/textok/](https://kaiwenzha.github.io/textok/) (项目页)  

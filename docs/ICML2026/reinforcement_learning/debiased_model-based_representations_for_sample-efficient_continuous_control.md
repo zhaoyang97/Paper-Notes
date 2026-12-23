@@ -13,8 +13,12 @@ tags:
   - "primacy bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DR.Q: Debiased Model-based Representations for Sample-efficient Continuous Control
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/](https://papernotes.org/ICML2026/reinforcement_learning/debiased_model-based_representations_for_sample-efficient_continuous_control/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.11711](https://arxiv.org/abs/2605.11711)  
 **代码**: <https://github.com/dmksjfl/DR.Q>  

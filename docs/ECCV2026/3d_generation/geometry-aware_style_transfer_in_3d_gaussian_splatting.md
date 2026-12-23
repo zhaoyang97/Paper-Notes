@@ -13,8 +13,12 @@ tags:
   - "几何感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_generation/geometry-aware_style_transfer_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aware Style Transfer in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_generation/geometry-aware_style_transfer_in_3d_gaussian_splatting/](https://papernotes.org/ECCV2026/3d_generation/geometry-aware_style_transfer_in_3d_gaussian_splatting/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.24144](https://arxiv.org/abs/2606.24144)  
 **代码**: [https://github.com/oweixx/gast](https://github.com/oweixx/gast)  

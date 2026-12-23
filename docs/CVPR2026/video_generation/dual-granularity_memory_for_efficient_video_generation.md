@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Granularity Memory for Efficient Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/](https://papernotes.org/CVPR2026/video_generation/dual-granularity_memory_for_efficient_video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Dual-Granularity_Memory_for_Efficient_Video_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

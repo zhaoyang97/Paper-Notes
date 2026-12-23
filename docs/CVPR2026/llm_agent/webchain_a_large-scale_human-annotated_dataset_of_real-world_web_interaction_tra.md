@@ -13,8 +13,12 @@ tags:
   - "长程规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/](https://papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_WebChain_A_Large-Scale_Human-Annotated_Dataset_of_Real-World_Web_Interaction_Traces_CVPR_2026_paper.html)  
 **代码**: 待确认（作者声明全量开源数据、采集工具与 benchmark）  

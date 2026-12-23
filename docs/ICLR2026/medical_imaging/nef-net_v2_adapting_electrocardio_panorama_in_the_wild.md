@@ -13,8 +13,12 @@ tags:
   - "隐式心电场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nef-Net v2: Adapting Electrocardio Panorama in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/](https://papernotes.org/ICLR2026/medical_imaging/nef-net_v2_adapting_electrocardio_panorama_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JzZhhhxniR](https://openreview.net/forum?id=JzZhhhxniR)  
 **代码**: [https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2](https://github.com/HKUSTGZ-ML4Health-Lab/NEFNET-v2)  

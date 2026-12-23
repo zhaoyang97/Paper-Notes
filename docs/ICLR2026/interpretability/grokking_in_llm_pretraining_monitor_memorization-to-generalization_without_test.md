@@ -13,8 +13,12 @@ tags:
   - "pretraining dynamics"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grokking in LLM Pretraining? Monitor Memorization-to-Generalization without Test
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/](https://papernotes.org/ICLR2026/interpretability/grokking_in_llm_pretraining_monitor_memorization-to-generalization_without_test/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.21551](https://arxiv.org/abs/2506.21551)  
 **代码**: 无  

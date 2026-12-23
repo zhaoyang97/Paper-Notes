@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCB-Bench: Benchmarking LLMs for Printed Circuit Board Placement and Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/](https://papernotes.org/ICLR2026/llm_evaluation/pcb-bench_benchmarking_llms_for_printed_circuit_board_placement_and_routing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q5QLu7XTWx](https://openreview.net/forum?id=Q5QLu7XTWx)  
 **代码**: https://github.com/digailab/PCB-Bench  

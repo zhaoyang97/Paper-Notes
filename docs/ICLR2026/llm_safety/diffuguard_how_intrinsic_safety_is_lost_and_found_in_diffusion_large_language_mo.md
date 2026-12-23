@@ -13,8 +13,12 @@ tags:
   - "去噪路径依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffuGuard: How Intrinsic Safety is Lost and Found in Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/](https://papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPzxhso8M](https://openreview.net/forum?id=zBPzxhso8M)  
 **代码**: https://github.com/niez233/DiffuGuard  

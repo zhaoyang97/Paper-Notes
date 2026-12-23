@@ -13,8 +13,12 @@ tags:
   - "composite metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Hallucinations: A Composite Score for Measuring Reliability in Open-Source Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/](https://papernotes.org/AAAI2026/hallucination/beyond_hallucinations_a_composite_score_for_measuring_reliability_in_open-source/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.24058](https://arxiv.org/abs/2512.24058)  
 **代码**: [https://github.com/rohitsalla/CRS.git](https://github.com/rohitsalla/CRS.git)  

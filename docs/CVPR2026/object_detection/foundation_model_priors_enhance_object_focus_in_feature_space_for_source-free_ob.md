@@ -13,8 +13,12 @@ tags:
   - "Mean-Teacher"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Model Priors Enhance Object Focus in Feature Space for Source-Free Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/](https://papernotes.org/CVPR2026/object_detection/foundation_model_priors_enhance_object_focus_in_feature_space_for_source-free_ob/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.17514](https://arxiv.org/abs/2512.17514)  
 **代码**: 待确认  

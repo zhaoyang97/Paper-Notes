@@ -14,8 +14,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Digitizing Nepal's Written Heritage: A Comprehensive HTR Pipeline for Old Nepali Manuscripts
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/](https://papernotes.org/ACL2026/multilingual_mt/digitizing_nepals_written_heritage_a_comprehensive_htr_pipeline_for_old_nepali_m/)  
 **会议**: ACL 2026  
 **arXiv**: [2512.17111](https://arxiv.org/abs/2512.17111)  
 **代码**: https://github.com/anjalisarawgi/nepOCR/ (有)  

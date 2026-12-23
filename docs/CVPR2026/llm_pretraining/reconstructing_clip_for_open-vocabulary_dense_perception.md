@@ -13,8 +13,12 @@ tags:
   - "头选择门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing CLIP for Open-Vocabulary Dense Perception
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/](https://papernotes.org/CVPR2026/llm_pretraining/reconstructing_clip_for_open-vocabulary_dense_perception/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Reconstructing_CLIP_for_Open-Vocabulary_Dense_Perception_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "单图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VASA-3D: Lifelike Audio-Driven Gaussian Head Avatars from a Single Image
 
+**网页版**: [https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/](https://papernotes.org/NeurIPS2025/human_understanding/vasa-3d_lifelike_audio-driven_gaussian_head_avatars_from_a_single_image/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.14677](https://arxiv.org/abs/2512.14677)  
 **代码**: [项目页面](https://www.microsoft.com/en-us/research/project/vasa-3d/)  

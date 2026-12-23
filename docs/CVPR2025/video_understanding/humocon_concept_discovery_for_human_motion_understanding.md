@@ -14,8 +14,12 @@ tags:
   - "多模态LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HuMoCon: Concept Discovery for Human Motion Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/](https://papernotes.org/CVPR2025/video_understanding/humocon_concept_discovery_for_human_motion_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20920](https://arxiv.org/abs/2505.20920)  
 **代码**: 即将开源  

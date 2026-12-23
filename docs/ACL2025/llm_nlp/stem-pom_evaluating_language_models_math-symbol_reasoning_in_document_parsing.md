@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM-PoM: Evaluating Language Models Math-Symbol Reasoning in Document Parsing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/](https://papernotes.org/ACL2025/llm_nlp/stem-pom_evaluating_language_models_math-symbol_reasoning_in_document_parsing/)  
 **会议**: ACL2025  
 **arXiv**: [2411.00387](https://arxiv.org/abs/2411.00387)  
 **代码**: [jiaruzouu/STEM-PoM](https://github.com/jiaruzouu/STEM-PoM)  

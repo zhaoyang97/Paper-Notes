@@ -14,8 +14,12 @@ tags:
   - "MoE-LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M³E: Continual Vision-and-Language Navigation via Mixture of Macro and Micro Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/](https://papernotes.org/ICLR2026/robotics/m3e_continual_vision-and-language_navigation_via_mixture_of_macro_and_micro_expe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pFh5ygjN3V](https://openreview.net/forum?id=pFh5ygjN3V)  
 **代码**: [https://yongliangjiang.top/m3e](https://yongliangjiang.top/m3e)  

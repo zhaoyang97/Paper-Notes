@@ -13,8 +13,12 @@ tags:
   - "长输出推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/](https://papernotes.org/ICLR2026/llm_efficiency/louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6RJ8fZwm4P](https://openreview.net/forum?id=6RJ8fZwm4P)  
 **代码**: 待确认  

@@ -14,8 +14,12 @@ tags:
   - "端到端日志"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sortformer: A Novel Approach for Permutation-Resolved Speaker Supervision in Speech-to-Text Systems
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/](https://papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.06656](https://arxiv.org/abs/2409.06656)  
 **代码**: [NVIDIA NeMo Framework](https://huggingface.co/nvidia/diar_sortformer_4spk-v1)  

@@ -13,8 +13,12 @@ tags:
   - "顺序统计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INO-SGD: Addressing Utility Imbalance under Individualized Differential Privacy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/](https://papernotes.org/ICLR2026/llm_safety/ino-sgd_addressing_utility_imbalance_under_individualized_differential_privacy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HMapYMkcrl](https://openreview.net/forum?id=HMapYMkcrl)  
 **代码**: [https://github.com/snoidetx/ino-sgd](https://github.com/snoidetx/ino-sgd)  

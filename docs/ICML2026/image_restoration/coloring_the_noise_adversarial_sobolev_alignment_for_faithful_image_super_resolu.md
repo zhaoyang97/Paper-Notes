@@ -13,8 +13,12 @@ tags:
   - "频谱一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/](https://papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23264](https://arxiv.org/abs/2605.23264)  
 **代码**: https://github.com/wafer-bob/ASASR  

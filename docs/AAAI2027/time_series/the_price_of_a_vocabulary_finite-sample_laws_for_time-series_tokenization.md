@@ -13,8 +13,12 @@ tags:
   - "有限样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Price of a Vocabulary: Finite-Sample Laws for Time-Series Tokenization
 
+**网页版**: [https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/](https://papernotes.org/AAAI2027/time_series/the_price_of_a_vocabulary_finite-sample_laws_for_time-series_tokenization/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.05476](https://arxiv.org/abs/2612.05476)  
 **代码**: [https://github.com/Ringhu/price-of-a-vocabulary](https://github.com/Ringhu/price-of-a-vocabulary)  

@@ -13,8 +13,12 @@ tags:
   - "自然语言理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Explanations Improves the Robustness of In-Context Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/](https://papernotes.org/ACL2025/llm_nlp/exploring_explanations_improves_the_robustness_of_in-context_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02378](https://arxiv.org/abs/2506.02378)  
 **代码**: [https://github.com/CyberAgentAILab/x2-icl](https://github.com/CyberAgentAILab/x2-icl)  

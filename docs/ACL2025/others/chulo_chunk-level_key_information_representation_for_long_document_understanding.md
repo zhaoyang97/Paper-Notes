@@ -12,8 +12,12 @@ tags:
   - "命名实体识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChuLo: Chunk-Level Key Information Representation for Long Document Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/](https://papernotes.org/ACL2025/others/chulo_chunk-level_key_information_representation_for_long_document_understanding/)  
 **会议**: ACL2025  
 **arXiv**: [2410.11119](https://arxiv.org/abs/2410.11119)  
 **代码**: [adlnlp/Chulo](https://github.com/adlnlp/Chulo)  

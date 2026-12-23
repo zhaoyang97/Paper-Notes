@@ -12,8 +12,12 @@ tags:
   - "Video Condition Unit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VACE: All-in-One Video Creation and Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/](https://papernotes.org/ICCV2025/video_generation/vace_all-in-one_video_creation_and_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07598](https://arxiv.org/abs/2503.07598)  
 **代码**: [https://ali-vilab.github.io/VACE-Page/](https://ali-vilab.github.io/VACE-Page/)  

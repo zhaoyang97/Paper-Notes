@@ -13,8 +13,12 @@ tags:
   - "特征干扰"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expand Neurons, Not Parameters
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/](https://papernotes.org/ICML2026/interpretability/expand_neurons_not_parameters/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.04500](https://arxiv.org/abs/2510.04500)  
 **代码**: 未公开  

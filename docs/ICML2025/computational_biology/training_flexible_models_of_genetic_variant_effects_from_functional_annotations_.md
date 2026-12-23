@@ -13,8 +13,12 @@ tags:
   - "功能注释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Flexible Models of Genetic Variant Effects from Functional Annotations using Accelerated Linear Algebra
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/](https://papernotes.org/ICML2025/computational_biology/training_flexible_models_of_genetic_variant_effects_from_functional_annotations_/)  
 **会议**: ICML2025  
 **arXiv**: [2506.19598](https://arxiv.org/abs/2506.19598)  
 **代码**: [https://github.com/AlanNawzadAmin/DeepWAS](https://github.com/AlanNawzadAmin/DeepWAS)  

@@ -13,8 +13,12 @@ tags:
   - "实例分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangHOPS: Language Grounded Hierarchical Open-Vocabulary Part Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/](https://papernotes.org/NeurIPS2025/segmentation/langhops_language_grounded_hierarchical_open-vocabulary_part_segmentation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25263](https://arxiv.org/abs/2510.25263)  
 **代码**: 有（待发布）  

@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Crab: A Unified Audio-Visual Scene Understanding Model with Explicit Cooperation
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/](https://papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.13068](https://arxiv.org/abs/2503.13068)  
 **代码**: [GeWu-Lab/Crab](https://github.com/GeWu-Lab/Crab)  

@@ -13,8 +13,12 @@ tags:
   - "tool use"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning for Long-Horizon Multi-Turn Search Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcement_learning_for_long-horizon_multi-turn_search_agents/)  
 **会议**: NeurIPS 2025 Workshop  
 **arXiv**: [2510.24126](https://arxiv.org/abs/2510.24126)  
 **代码**: 无  

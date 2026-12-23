@@ -13,8 +13,12 @@ tags:
   - "bias benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BanStereoSet: A Dataset to Measure Stereotypical Social Biases in LLMs for Bangla
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/](https://papernotes.org/ACL2025/social_computing/banstereoset_a_dataset_to_measure_stereotypical_social_biases_in_llms_for_bangla/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.11638](https://arxiv.org/abs/2409.11638)  
 **代码**: [https://github.com/kamruzzaman15/BanStereoSet](https://github.com/kamruzzaman15/BanStereoSet)  

@@ -13,8 +13,12 @@ tags:
   - "姿态不变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic Alignment for Pose-Invariant Identity Preserving Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/](https://papernotes.org/CVPR2026/image_generation/semantic_alignment_for_pose-invariant_identity_preserving_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Semantic_Alignment_for_Pose-Invariant_Identity_Preserving_Diffusion_CVPR_2026_paper.html)  
 **代码**: [项目主页 jwonkm.github.io/SeAl](https://jwonkm.github.io/SeAl/)  

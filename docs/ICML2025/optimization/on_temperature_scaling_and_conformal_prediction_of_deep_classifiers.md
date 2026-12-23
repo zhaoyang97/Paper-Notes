@@ -14,8 +14,12 @@ tags:
   - "条件覆盖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Temperature Scaling and Conformal Prediction of Deep Classifiers
 
+**网页版**: [https://papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/](https://papernotes.org/ICML2025/optimization/on_temperature_scaling_and_conformal_prediction_of_deep_classifiers/)  
 **会议**: ICML2025  
 **arXiv**: [2402.05806](https://arxiv.org/abs/2402.05806)  
 **代码**: 未提供  

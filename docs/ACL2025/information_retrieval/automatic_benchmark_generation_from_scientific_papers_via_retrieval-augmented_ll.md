@@ -13,8 +13,12 @@ tags:
   - "评估数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Benchmark Generation from Scientific Papers via Retrieval-Augmented LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/](https://papernotes.org/ACL2025/information_retrieval/automatic_benchmark_generation_from_scientific_papers_via_retrieval-augmented_ll/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 信息检索  

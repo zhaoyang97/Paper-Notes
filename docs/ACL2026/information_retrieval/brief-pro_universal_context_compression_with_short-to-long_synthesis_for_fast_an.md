@@ -13,8 +13,12 @@ tags:
   - "用户可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIEF-Pro: Universal Context Compression with Short-to-Long Synthesis for Fast and Accurate Multi-Hop Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/](https://papernotes.org/ACL2026/information_retrieval/brief-pro_universal_context_compression_with_short-to-long_synthesis_for_fast_an/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2510.13799](https://arxiv.org/abs/2510.13799)  
 **代码**: https://github.com/JasonForJoy/BRIEF (有)  

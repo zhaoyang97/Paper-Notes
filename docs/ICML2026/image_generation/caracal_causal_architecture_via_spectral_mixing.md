@@ -13,8 +13,12 @@ tags:
   - "SSM 对比"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Caracal: Causal Architecture via Spectral Mixing
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/](https://papernotes.org/ICML2026/image_generation/caracal_causal_architecture_via_spectral_mixing/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00292](https://arxiv.org/abs/2605.00292)  
 **代码**: 见论文 Appendix E  

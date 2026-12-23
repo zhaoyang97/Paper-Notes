@@ -13,8 +13,12 @@ tags:
   - "可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/](https://papernotes.org/ICLR2026/causal_inference/causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mA78uXqcnl](https://openreview.net/forum?id=mA78uXqcnl)  
 **代码**: 待确认  

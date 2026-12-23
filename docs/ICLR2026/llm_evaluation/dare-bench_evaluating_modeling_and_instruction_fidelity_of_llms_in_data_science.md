@@ -13,8 +13,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARE-bench: Evaluating Modeling and Instruction Fidelity of LLMs in Data Science
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/](https://papernotes.org/ICLR2026/llm_evaluation/dare-bench_evaluating_modeling_and_instruction_fidelity_of_llms_in_data_science/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.24288](https://arxiv.org/abs/2602.24288)  
 **代码**: [https://github.com/Snowflake-Labs/dare-bench](https://github.com/Snowflake-Labs/dare-bench)  

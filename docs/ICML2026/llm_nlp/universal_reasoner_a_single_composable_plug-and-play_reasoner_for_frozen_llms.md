@@ -13,8 +13,12 @@ tags:
   - "可验证奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Reasoner: 冻结 LLM 的可组合即插即用推理器
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/](https://papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2505.19075](https://arxiv.org/abs/2505.19075)  
 **代码**: https://github.com/hangeol/UniR  

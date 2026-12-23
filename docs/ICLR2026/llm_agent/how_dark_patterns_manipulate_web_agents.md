@@ -13,8 +13,12 @@ tags:
   - "逆向缩放(Inverse Scaling)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Dark Patterns Manipulate Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/](https://papernotes.org/ICLR2026/llm_agent/how_dark_patterns_manipulate_web_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G7Dan0L7ho](https://openreview.net/forum?id=G7Dan0L7ho)  
 **代码**: 已开源（DECEPTICON benchmark，含任务与评测代码）  

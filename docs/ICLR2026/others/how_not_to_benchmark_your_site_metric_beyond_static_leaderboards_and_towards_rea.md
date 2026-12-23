@@ -13,8 +13,12 @@ tags:
   - "静态排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How NOT to benchmark your SITE metric: Beyond Static Leaderboards and Towards Realistic Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/](https://papernotes.org/ICLR2026/others/how_not_to_benchmark_your_site_metric_beyond_static_leaderboards_and_towards_rea/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZHKVPkJMSI](https://openreview.net/forum?id=ZHKVPkJMSI)  
 **代码**: 随补充材料提供（含复现脚本与 Jupyter notebook）  

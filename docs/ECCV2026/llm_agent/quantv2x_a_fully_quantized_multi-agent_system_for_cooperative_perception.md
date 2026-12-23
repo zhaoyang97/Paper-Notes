@@ -13,8 +13,12 @@ tags:
   - "码本通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuantV2X: A Fully Quantized Multi-Agent System for Cooperative Perception
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/](https://papernotes.org/ECCV2026/llm_agent/quantv2x_a_fully_quantized_multi-agent_system_for_cooperative_perception/)  
 **会议**: ECCV 2026  
 **arXiv**: [2509.03704](https://arxiv.org/abs/2509.03704)  
 **代码**: [https://github.com/ucla-mobility/QuantV2X](https://github.com/ucla-mobility/QuantV2X) (有)  

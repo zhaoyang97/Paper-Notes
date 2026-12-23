@@ -13,8 +13,12 @@ tags:
   - "KITTI counter-factual"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SplAttN: Bridging 2D and 3D with Gaussian Soft Splatting and Attention for Point Cloud Completion
 
+**网页版**: [https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/](https://papernotes.org/ICML2026/3d_generation/splattn_bridging_2d_and_3d_with_gaussian_soft_splatting_and_attention_for_point_/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.01466](https://arxiv.org/abs/2605.01466)  
 **代码**: https://github.com/zay002/SplAttN (有)  

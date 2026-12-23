@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtVIP: Articulated Digital Assets of Visual Realism, Modular Interaction, and Physical Fidelity for Robot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/](https://papernotes.org/ICLR2026/robotics/artvip_articulated_digital_assets_of_visual_realism_modular_interaction_and_phys/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SqPLEZ66BO](https://openreview.net/forum?id=SqPLEZ66BO)  
 **代码**: https://huggingface.co/datasets/x-humanoid-robomind/ArtVIP  

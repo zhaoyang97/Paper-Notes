@@ -13,8 +13,12 @@ tags:
   - "先验保留"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MusicInfuser: Making Video Diffusion Listen and Dance
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/](https://papernotes.org/CVPR2026/video_generation/musicinfuser_making_video_diffusion_listen_and_dance/)  
 **会议**: CVPR 2026  
 **arXiv**: [2503.14505](https://arxiv.org/abs/2503.14505)  
 **代码**: 有（项目主页，University of Washington）  

@@ -13,8 +13,12 @@ tags:
   - "正交投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SONA: Learning Conditional, Unconditional, and Matching-Aware Discriminator
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/](https://papernotes.org/ICLR2026/image_generation/sona_learning_conditional_unconditional_and_matching-aware_discriminator/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lymykMnKBS](https://openreview.net/forum?id=lymykMnKBS)  
 **代码**: 无  

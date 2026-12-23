@@ -13,8 +13,12 @@ tags:
   - "闭环驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Language-Action Understanding and Generation for Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/unifying_language-action_understanding_and_generation_for_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Unifying_Language-Action_Understanding_and_Generation_for_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: https://github.com/x1nyangwang/Link-VLA （有）  

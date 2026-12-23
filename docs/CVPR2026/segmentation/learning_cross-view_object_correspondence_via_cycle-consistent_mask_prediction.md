@@ -13,8 +13,12 @@ tags:
   - "自我中心视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/](https://papernotes.org/CVPR2026/segmentation/learning_cross-view_object_correspondence_via_cycle-consistent_mask_prediction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.18996](https://arxiv.org/abs/2602.18996)  
 **代码**: [GitHub](https://github.com/shannany0606/CCMP)  

@@ -13,8 +13,12 @@ tags:
   - "检测无关方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CA-I2P: Channel-Adaptive Registration Network with Global Optimal Selection
 
+**网页版**: [https://papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/](https://papernotes.org/ICCV2025/localization_slam/ca-i2p_channel-adaptive_registration_network_with_global_optimal_selection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.21364](https://arxiv.org/abs/2506.21364)  
 **代码**: 无  

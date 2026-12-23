@@ -13,8 +13,12 @@ tags:
   - "多模态预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Growth (InfoGrowth)
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)  
 **会议**: ECCV2024  
 **arXiv**: [2405.18347](https://arxiv.org/abs/2405.18347)  
 **代码**: [https://github.com/NUS-HPC-AI-Lab/InfoGrowth](https://github.com/NUS-HPC-AI-Lab/InfoGrowth)  

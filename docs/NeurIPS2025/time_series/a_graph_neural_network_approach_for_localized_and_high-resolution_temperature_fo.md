@@ -13,8 +13,12 @@ tags:
   - "气候公平"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Graph Neural Network Approach for Localized and High-Resolution Temperature Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/](https://papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.00546](https://arxiv.org/abs/2512.00546)  
 **代码**: 无  

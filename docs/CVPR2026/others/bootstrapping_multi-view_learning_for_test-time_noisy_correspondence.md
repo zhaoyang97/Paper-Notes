@@ -12,8 +12,12 @@ tags:
   - "揭示监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping Multi-view Learning for Test-time Noisy Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/](https://papernotes.org/CVPR2026/others/bootstrapping_multi-view_learning_for_test-time_noisy_correspondence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Bootstrapping_Multi-view_Learning_for_Test-time_Noisy_Correspondence_CVPR_2026_paper.html)  
 **代码**: https://github.com/XLearning-SCU/2026-CVPR-BML  

@@ -12,8 +12,12 @@ tags:
   - "分支定界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Condition: A Neural Heuristic for Scalable MPE Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/](https://papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25217](https://arxiv.org/abs/2509.25217)  
 **代码**: 无  

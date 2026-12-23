@@ -13,8 +13,12 @@ tags:
   - "文本嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Aware Privacy Mechanisms for Defending Embedding Inversion Attacks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/](https://papernotes.org/ICLR2026/llm_safety/concept-aware_privacy_mechanisms_for_defending_embedding_inversion_attacks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bcOD0CLgBb](https://openreview.net/forum?id=bcOD0CLgBb)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "Graph Coarsening"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving the Effective Receptive Field of Message-Passing Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/](https://papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23185](https://arxiv.org/abs/2505.23185)  
 **代码**: [https://github.com/BGU-CS-VIL/IM-MPNN](https://github.com/BGU-CS-VIL/IM-MPNN)  

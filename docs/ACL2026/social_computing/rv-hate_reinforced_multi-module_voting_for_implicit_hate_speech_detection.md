@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RV-HATE: Reinforced Multi-Module Voting for Implicit Hate Speech Detection
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/](https://papernotes.org/ACL2026/social_computing/rv-hate_reinforced_multi-module_voting_for_implicit_hate_speech_detection/)  
 **会议**: ACL2026  
 **arXiv**: [2510.10971](https://arxiv.org/abs/2510.10971)  
 **代码**: https://github.com/leeyejin1231/RV-HATE  

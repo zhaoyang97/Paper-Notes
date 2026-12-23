@@ -13,8 +13,12 @@ tags:
   - "CLIP适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STOP: Integrated Spatial-Temporal Dynamic Prompting for Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15973](https://arxiv.org/abs/2503.15973)  
 **代码**: [GitHub](https://github.com/zhoujiahuan1991/CVPR2025-STOP)  

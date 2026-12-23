@@ -13,8 +13,12 @@ tags:
   - "跨语言迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/](https://papernotes.org/ACL2025/llm_nlp/brighter_bridging_the_gap_in_human-annotated_textual_emotion_recognition_dataset/)  
 **会议**: ACL 2025 (Best Resource Paper)  
 **链接**: [ACL Anthology](https://aclanthology.org/2025.acl-long.436/)
 **代码**: 有（数据集公开发布）  

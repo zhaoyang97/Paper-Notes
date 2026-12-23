@@ -14,8 +14,12 @@ tags:
   - "physical constants"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pitfalls of Scale: Investigating the Inverse Task of Redefinition in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/](https://papernotes.org/ACL2025/llm_nlp/pitfalls_of_scale_investigating_the_inverse_task_of_redefinition_in_large_langua/)  
 **会议**: ACL 2025  
 **作者**: Elena Stringli, Maria Lymperaiou, Giorgos Filandrianos, Athanasios Voulodimos, Giorgos Stamou (NTUA)  
 **arXiv**: [2502.12821](https://arxiv.org/abs/2502.12821)  

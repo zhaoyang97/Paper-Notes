@@ -13,8 +13,12 @@ tags:
   - "补偿感知误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Residual Errors in Compensation-based LLM Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/](https://papernotes.org/ICLR2026/model_compression/rethinking_residual_errors_in_compensation-based_llm_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LWYZ1nNkJl](https://openreview.net/forum?id=LWYZ1nNkJl)  
 **代码**: https://github.com/list0830/ResComp  

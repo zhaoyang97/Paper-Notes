@@ -13,8 +13,12 @@ tags:
   - "强化学习剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-efficient Continual Learning for Enhancing Plasticity without Forgetting under Limited Model Capacity
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/](https://papernotes.org/CVPR2026/self_supervised/parameter-efficient_continual_learning_for_enhancing_plasticity_without_forgetti/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Parameter-efficient_Continual_Learning_for_Enhancing_Plasticity_without_Forgetting_under_Limited_CVPR_2026_paper.html)  
 **代码**: 待确认  

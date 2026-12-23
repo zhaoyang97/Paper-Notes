@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=pI9n8wAR80](https://openreview.net/forum?id=pI9n8wAR80)  
 **代码**: 待确认  

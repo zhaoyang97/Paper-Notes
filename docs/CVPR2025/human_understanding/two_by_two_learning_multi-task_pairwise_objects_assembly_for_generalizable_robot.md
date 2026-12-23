@@ -13,8 +13,12 @@ tags:
   - "机器人操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/](https://papernotes.org/CVPR2025/human_understanding/two_by_two_learning_multi-task_pairwise_objects_assembly_for_generalizable_robot/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.06961](https://arxiv.org/abs/2504.06961)  
 **代码**: [https://tea-lab.github.io/TwoByTwo/](https://tea-lab.github.io/TwoByTwo/)  

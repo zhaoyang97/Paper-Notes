@@ -12,8 +12,12 @@ tags:
   - "教学策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STEM Faculty Perspectives on Generative AI in Higher Education
 
+**网页版**: [https://papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/](https://papernotes.org/AAAI2026/others/stem_faculty_perspectives_on_generative_ai_in_higher_education/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.04001](https://arxiv.org/abs/2603.04001)  
 **代码**: 无  

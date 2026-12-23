@@ -13,8 +13,12 @@ tags:
   - "自适应特征选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implicit Bias Injection Attacks against Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.01819](https://arxiv.org/abs/2504.01819)  
 **代码**: [https://github.com/Hannah1102/IBI-attacks](https://github.com/Hannah1102/IBI-attacks)  

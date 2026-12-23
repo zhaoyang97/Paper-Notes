@@ -14,8 +14,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WISER: Wider Search, Deeper Thinking, and Adaptive Fusion for Training-Free Zero-Shot Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/](https://papernotes.org/CVPR2026/image_generation/wiser_wider_search_deeper_thinking_and_adaptive_fusion_for_training-free_zero-sh/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23029](https://arxiv.org/abs/2602.23029)  
 **代码**: [https://github.com/Physicsmile/WISER](https://github.com/Physicsmile/WISER)  

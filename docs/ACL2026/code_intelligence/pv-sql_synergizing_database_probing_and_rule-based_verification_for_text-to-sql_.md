@@ -13,8 +13,12 @@ tags:
   - "Agent框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PV-SQL: Synergizing Database Probing and Rule-based Verification for Text-to-SQL Agents
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/](https://papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.17653](https://arxiv.org/abs/2604.17653)  
 **代码**: [GitHub](https://github.com/magic-YuanTian/PV-SQL)  

@@ -13,8 +13,12 @@ tags:
   - "Lean 4 形式化验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/](https://papernotes.org/ICLR2027/optimization/altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.32995](https://arxiv.org/abs/2609.32995)  
 **OpenReview**: [https://openreview.net/forum?id=GCJ61TFZDZ](https://openreview.net/forum?id=GCJ61TFZDZ)  

@@ -13,8 +13,12 @@ tags:
   - "neopronouns"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gender Inclusivity Fairness Index (GIFI): A Multilevel Framework
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/](https://papernotes.org/ACL2025/llm_safety/gifi_gender_fairness/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15568](https://arxiv.org/abs/2506.15568)  
 **代码**: [https://github.com/ZhengyangShan/GIFI](https://github.com/ZhengyangShan/GIFI)  

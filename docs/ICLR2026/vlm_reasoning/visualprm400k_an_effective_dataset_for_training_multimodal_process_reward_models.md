@@ -13,8 +13,12 @@ tags:
   - "过程监督基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisualPRM400K: An Effective Dataset for Training Multimodal Process Reward Models
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/](https://papernotes.org/ICLR2026/vlm_reasoning/visualprm400k_an_effective_dataset_for_training_multimodal_process_reward_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IHyY6vdYZw](https://openreview.net/forum?id=IHyY6vdYZw)  
 **代码**: 模型、数据与基准承诺开源（论文中声明 will be released）  

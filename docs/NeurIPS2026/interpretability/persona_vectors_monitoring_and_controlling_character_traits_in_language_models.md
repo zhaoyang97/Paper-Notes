@@ -13,8 +13,12 @@ tags:
   - "数据筛选 (Data Screening)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # persona vectors: monitoring and controlling character traits in language models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/](https://papernotes.org/NeurIPS2026/interpretability/persona_vectors_monitoring_and_controlling_character_traits_in_language_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.21509](https://arxiv.org/abs/2507.21509)  
 **代码**: [https://github.com/safety-research/persona_vectors](https://github.com/safety-research/persona_vectors)  

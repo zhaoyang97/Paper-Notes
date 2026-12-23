@@ -13,8 +13,12 @@ tags:
   - "编码智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents
 
+**网页版**: [https://papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/](https://papernotes.org/AAAI2027/code_intelligence/opal_optimizing_proofs_at_library_scale_via_metric-driven_coding_agents/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2611.40707](https://arxiv.org/abs/2611.40707)  
 **代码**: [https://github.com/liuchengwucn/opal](https://github.com/liuchengwucn/opal)  

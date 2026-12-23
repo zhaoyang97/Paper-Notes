@@ -13,8 +13,12 @@ tags:
   - "开放式评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/](https://papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ErnvfmSX0P](https://openreview.net/forum?id=ErnvfmSX0P)  
 **数据**: https://huggingface.co/datasets/ScaleAI/researchrubrics  

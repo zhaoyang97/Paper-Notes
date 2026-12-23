@@ -13,8 +13,12 @@ tags:
   - "Classifier-Free Guidance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Privacy-Utility Trade-offs to Mitigate Memorization in Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/](https://papernotes.org/CVPR2025/image_generation/enhancing_privacy-utility_trade-offs_to_mitigate_memorization_in_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.18032](https://arxiv.org/abs/2504.18032)  
 **代码**: 无  

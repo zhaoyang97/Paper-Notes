@@ -13,8 +13,12 @@ tags:
   - "场景级理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointTPA: Dynamic Network Parameter Adaptation for 3D Scene Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/](https://papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.04933](https://arxiv.org/abs/2604.04933)  
 **代码**: [https://github.com/H-EmbodVis/PointTPA](https://github.com/H-EmbodVis/PointTPA)  

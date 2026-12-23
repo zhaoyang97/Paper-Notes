@@ -13,8 +13,12 @@ tags:
   - "LLM过度自信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConfTuner: Training Large Language Models to Express Their Confidence Verbally
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/](https://papernotes.org/NeurIPS2025/llm_evaluation/conftuner_training_large_language_models_to_express_their_confidence_verbally/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.18847](https://arxiv.org/abs/2508.18847)  
 **代码**: [GitHub](https://github.com/liushiliushi/ConfTuner)  

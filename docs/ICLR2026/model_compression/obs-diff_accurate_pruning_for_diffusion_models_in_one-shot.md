@@ -13,8 +13,12 @@ tags:
   - "免训练压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OBS-Diff: Accurate Pruning For Diffusion Models in One-Shot
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/](https://papernotes.org/ICLR2026/model_compression/obs-diff_accurate_pruning_for_diffusion_models_in_one-shot/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eYdPMpW5os](https://openreview.net/forum?id=eYdPMpW5os)  
 **代码**: https://github.com/Alrightlone/OBS-Diff  

@@ -13,8 +13,12 @@ tags:
   - "形式语义学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meaning Beyond Truth Conditions: Evaluating Discourse Level Understanding via Anaphora Accessibility
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/](https://papernotes.org/ACL2025/llm_nlp/meaning_beyond_truth_conditions_evaluating_discourse_level_understanding_via_ana/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.14119](https://arxiv.org/abs/2502.14119)  
 **代码**: 无  

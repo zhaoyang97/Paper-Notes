@@ -13,8 +13,12 @@ tags:
   - "内在维度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributional Autoencoders Know the Score
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/](https://papernotes.org/NeurIPS2025/interpretability/distributional_autoencoders_know_the_score/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.11583](https://arxiv.org/abs/2502.11583)  
 **代码**: [https://github.com/andleb/DistributionalAutoencodersScore](https://github.com/andleb/DistributionalAutoencodersScore)  

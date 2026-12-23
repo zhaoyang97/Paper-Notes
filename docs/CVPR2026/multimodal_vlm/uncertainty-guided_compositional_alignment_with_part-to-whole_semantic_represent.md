@@ -13,8 +13,12 @@ tags:
   - "蕴含损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-guided Compositional Alignment with Part-to-Whole Semantic Representativeness in Hyperbolic Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/](https://papernotes.org/CVPR2026/multimodal_vlm/uncertainty-guided_compositional_alignment_with_part-to-whole_semantic_represent/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.22042](https://arxiv.org/abs/2603.22042)  
 **代码**: [github.com/jeeit17/UNCHA](https://github.com/jeeit17/UNCHA)  

@@ -13,8 +13,12 @@ tags:
   - "涌现专业化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/](https://papernotes.org/NeurIPS2026/llm_agent/evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11136](https://arxiv.org/abs/2605.11136)  
 **OpenReview**: [https://openreview.net/forum?id=jNJFL5PPGJ](https://openreview.net/forum?id=jNJFL5PPGJ)  

@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoPrefer: Can Large Language Models Understand Human Emotion Preferences?
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/](https://papernotes.org/ICLR2026/human_understanding/emoprefer_can_large_language_models_understand_human_emotion_preferences/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EhA4znYsuG](https://openreview.net/forum?id=EhA4znYsuG)  
 **代码**: [zeroQiaoba/AffectGPT/EmoPrefer](https://github.com/zeroQiaoba/AffectGPT/tree/master/EmoPrefer)  

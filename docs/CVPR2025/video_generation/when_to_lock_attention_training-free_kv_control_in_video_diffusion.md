@@ -14,8 +14,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Lock Attention: Training-Free KV Control in Video Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/](https://papernotes.org/CVPR2025/video_generation/when_to_lock_attention_training-free_kv_control_in_video_diffusion/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.09657](https://arxiv.org/abs/2603.09657)  
 **代码**: 待确认  

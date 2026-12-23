@@ -13,8 +13,12 @@ tags:
   - "激活修补"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Latent-CoT Models Think Step-by-Step? A Mechanistic Study on Sequential Reasoning Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/](https://papernotes.org/NeurIPS2026/interpretability/do_latent-cot_models_think_step-by-step_a_mechanistic_study_on_sequential_reason/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00449](https://arxiv.org/abs/2602.00449)  
 **论文**: [arXiv](https://arxiv.org/abs/2602.00449)  

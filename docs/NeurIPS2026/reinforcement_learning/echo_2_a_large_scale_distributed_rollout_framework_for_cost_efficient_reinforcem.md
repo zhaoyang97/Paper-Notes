@@ -13,8 +13,12 @@ tags:
   - "对等管道广播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/](https://papernotes.org/NeurIPS2026/reinforcement_learning/echo_2_a_large_scale_distributed_rollout_framework_for_cost_efficient_reinforcem/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02192](https://arxiv.org/abs/2602.02192)  
 **代码**: [https://github.com/gradient-ai/echo-2](https://github.com/gradient-ai/echo-2)  

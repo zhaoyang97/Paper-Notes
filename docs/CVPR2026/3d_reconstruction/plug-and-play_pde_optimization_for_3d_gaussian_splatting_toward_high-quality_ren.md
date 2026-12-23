@@ -13,8 +13,12 @@ tags:
   - "表面重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Plug-and-Play PDE Optimization for 3D Gaussian Splatting: Toward High-Quality Rendering and Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/](https://papernotes.org/CVPR2026/3d_reconstruction/plug-and-play_pde_optimization_for_3d_gaussian_splatting_toward_high-quality_ren/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mo_Plug-and-Play_PDE_Optimization_for_3D_Gaussian_Splatting_Toward_High-Quality_Rendering_CVPR_2026_paper.html)  
 **代码**: 无  

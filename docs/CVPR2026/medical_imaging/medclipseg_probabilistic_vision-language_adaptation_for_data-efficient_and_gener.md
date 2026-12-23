@@ -14,8 +14,12 @@ tags:
   - "数据高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedCLIPSeg: Probabilistic Vision-Language Adaptation for Data-Efficient and Generalizable Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/](https://papernotes.org/CVPR2026/medical_imaging/medclipseg_probabilistic_vision-language_adaptation_for_data-efficient_and_gener/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20423](https://arxiv.org/abs/2602.20423)  
 **代码**: [HealthX-Lab/MedCLIPSeg](https://github.com/HealthX-Lab/MedCLIPSeg)  

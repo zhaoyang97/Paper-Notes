@@ -13,8 +13,12 @@ tags:
   - "事实溯源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/](https://papernotes.org/NeurIPS2025/social_computing/date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.09424](https://arxiv.org/abs/2507.09424)  
 **代码**: [GitHub](https://github.com/DataAttributionEval/DATE-LM)  

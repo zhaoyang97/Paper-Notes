@@ -13,8 +13,12 @@ tags:
   - "同伦延拓"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimal Constraint Relaxation for Multiview Autocalibration
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/](https://papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kosaka_Minimal_Constraint_Relaxation_for_Multiview_Autocalibration_CVPR_2026_paper.html)  
 **代码**: 有（论文称已在 GitHub 开源，未给出确切地址 ⚠️）  

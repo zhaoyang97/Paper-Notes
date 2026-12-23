@@ -13,8 +13,12 @@ tags:
   - "sample influence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gradient-Weight Alignment as a Train-Time Proxy for Generalization in Classification Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/](https://papernotes.org/NeurIPS2025/llm_pretraining/gradient-weight_alignment_as_a_train-time_proxy_for_generalization_in_classifica/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25480](https://arxiv.org/abs/2510.25480)  
 **代码**: [hlzl/gwa](https://github.com/hlzl/gwa)  

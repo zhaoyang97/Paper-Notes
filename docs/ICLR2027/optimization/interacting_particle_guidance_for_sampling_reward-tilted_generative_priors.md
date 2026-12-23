@@ -13,8 +13,12 @@ tags:
   - "再生核希尔伯特空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interacting Particle Guidance for Sampling Reward-tilted Generative Priors
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/](https://papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37227](https://arxiv.org/abs/2609.37227)  
 **OpenReview**: [https://openreview.net/forum?id=uVnBtqEgSk](https://openreview.net/forum?id=uVnBtqEgSk)  

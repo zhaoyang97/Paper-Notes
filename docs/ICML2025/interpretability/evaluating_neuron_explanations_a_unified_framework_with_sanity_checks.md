@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Neuron Explanations: A Unified Framework with Sanity Checks
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/](https://papernotes.org/ICML2025/interpretability/evaluating_neuron_explanations_a_unified_framework_with_sanity_checks/)  
 **会议**: ICML2025  
 **arXiv**: [2506.05774](https://arxiv.org/abs/2506.05774)  
 **代码**: [GitHub](https://github.com/Trustworthy-ML-Lab/Neuron_Eval)  

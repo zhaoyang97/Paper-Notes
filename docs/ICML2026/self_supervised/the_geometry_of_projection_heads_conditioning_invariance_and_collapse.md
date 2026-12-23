@@ -12,8 +12,12 @@ tags:
   - "不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Geometry of Projection Heads: Conditioning, Invariance and Collapse
 
+**网页版**: [https://papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/](https://papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.17180](https://arxiv.org/abs/2605.17180)  
 **代码**: 待确认  

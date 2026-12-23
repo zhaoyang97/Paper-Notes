@@ -13,8 +13,12 @@ tags:
   - "自条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/](https://papernotes.org/NeurIPS2026/llm_nlp/langflow_continuous_diffusion_rivals_discrete_in_language_modeling/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.11748](https://arxiv.org/abs/2604.11748)  
 **OpenReview**: [https://openreview.net/forum?id=fUzRdnKBK4](https://openreview.net/forum?id=fUzRdnKBK4)  

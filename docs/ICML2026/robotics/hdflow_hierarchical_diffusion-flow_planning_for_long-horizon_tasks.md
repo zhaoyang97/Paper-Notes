@@ -13,8 +13,12 @@ tags:
   - "流形投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/](https://papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.04525](https://arxiv.org/abs/2605.04525)  
 **代码**: https://hdflow-page.github.io/ (项目页)  

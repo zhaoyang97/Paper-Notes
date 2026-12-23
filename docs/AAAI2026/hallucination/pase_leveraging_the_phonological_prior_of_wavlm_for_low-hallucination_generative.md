@@ -13,8 +13,12 @@ tags:
   - "表示蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASE: Leveraging the Phonological Prior of WavLM for Low-Hallucination Generative Speech Enhancement
 
+**网页版**: [https://papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/](https://papernotes.org/AAAI2026/hallucination/pase_leveraging_the_phonological_prior_of_wavlm_for_low-hallucination_generative/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13300](https://arxiv.org/abs/2511.13300)  
 **代码**: [https://github.com/cisco-open/pase](https://github.com/cisco-open/pase)  

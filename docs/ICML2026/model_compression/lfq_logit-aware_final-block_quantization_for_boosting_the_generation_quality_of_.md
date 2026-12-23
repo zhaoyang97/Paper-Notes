@@ -13,8 +13,12 @@ tags:
   - "block-wise PTQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LFQ: Logit-aware Final-block Quantization for Boosting the Generation Quality of Low-Bit Quantized LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/](https://papernotes.org/ICML2026/model_compression/lfq_logit-aware_final-block_quantization_for_boosting_the_generation_quality_of_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29756](https://arxiv.org/abs/2605.29756)  
 **代码**: 无  

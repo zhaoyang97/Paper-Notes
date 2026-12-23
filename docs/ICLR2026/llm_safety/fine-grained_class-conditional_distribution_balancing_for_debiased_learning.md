@@ -13,8 +13,12 @@ tags:
   - "样本重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Class-Conditional Distribution Balancing for Debiased Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/](https://papernotes.org/ICLR2026/llm_safety/fine-grained_class-conditional_distribution_balancing_for_debiased_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NEFldJX4zb](https://openreview.net/forum?id=NEFldJX4zb)  
 **代码**: https://github.com/MiaoyunZhao/FG_CCDB  

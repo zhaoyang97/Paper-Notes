@@ -13,8 +13,12 @@ tags:
   - "条件分支剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent WARPP: Workflow Adherence via Runtime Parallel Personalization
 
+**网页版**: [https://papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/](https://papernotes.org/ICML2025/medical_nlp/agent_warpp_workflow_adherence_via_runtime_parallel_personalization/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.19543](https://arxiv.org/abs/2507.19543)  
 **代码**: 有（论文中提及已开源，具体链接见原文）  

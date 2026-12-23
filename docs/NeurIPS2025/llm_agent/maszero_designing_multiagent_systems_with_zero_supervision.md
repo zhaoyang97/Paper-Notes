@@ -13,8 +13,12 @@ tags:
   - "inference-time optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAS-ZERO: Designing Multi-Agent Systems with Zero Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/](https://papernotes.org/NeurIPS2025/llm_agent/maszero_designing_multiagent_systems_with_zero_supervision/)  
 **会议**: NeurIPS 2025 (SEA Workshop, Oral)  
 **arXiv**: [2505.14996](https://arxiv.org/abs/2505.14996)  
 **代码**: [https://github.com/SalesforceAIResearch/MAS-Zero](https://github.com/SalesforceAIResearch/MAS-Zero)  

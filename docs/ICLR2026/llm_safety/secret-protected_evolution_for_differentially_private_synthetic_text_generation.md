@@ -13,8 +13,12 @@ tags:
   - "高斯DP松弛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Secret-Protected Evolution for Differentially Private Synthetic Text Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/](https://papernotes.org/ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1vacZJxi56](https://openreview.net/forum?id=1vacZJxi56)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "Fake News Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Risk of Evidence Pollution for Malicious Social Text Detection in the Era of LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/](https://papernotes.org/ACL2025/llm_nlp/on_the_risk_of_evidence_pollution_for_malicious_social_text_detection_in_the_era/)  
 **会议**: ACL2025  
 **arXiv**: [2410.12600](https://arxiv.org/abs/2410.12600)  
 **代码**: [GitHub](https://github.com/whr000001/EvidencePollution)  

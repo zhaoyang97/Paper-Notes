@@ -14,8 +14,12 @@ tags:
   - "GPU 并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Submodular Maximization for Sums of Concave over Modular Functions
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/](https://papernotes.org/ICLR2026/optimization/efficient_submodular_maximization_for_sums_of_concave_over_modular_functions/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HIi4lNsvXW](https://openreview.net/forum?id=HIi4lNsvXW)  
 **代码**: [https://github.com/lvymath1/Efficient-Submodular-Maximization](https://github.com/lvymath1/Efficient-Submodular-Maximization)  

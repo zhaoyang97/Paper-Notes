@@ -13,8 +13,12 @@ tags:
   - "分子推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mol-LLaMA: Towards General Understanding of Molecules in Large Molecular Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/](https://papernotes.org/NeurIPS2025/computational_biology/mol-llama_towards_general_understanding_of_molecules_in_large_molecular_language/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.13449](https://arxiv.org/abs/2502.13449)  
 **代码**: [项目主页](https://mol-llama.github.io/)  

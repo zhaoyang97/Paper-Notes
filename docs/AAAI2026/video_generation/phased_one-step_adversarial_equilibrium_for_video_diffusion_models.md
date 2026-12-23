@@ -13,8 +13,12 @@ tags:
   - "采样加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Phased One-Step Adversarial Equilibrium for Video Diffusion Models
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/](https://papernotes.org/AAAI2026/video_generation/phased_one-step_adversarial_equilibrium_for_video_diffusion_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.21019](https://arxiv.org/abs/2508.21019)  
 **代码**: [https://v-pae.github.io/](https://v-pae.github.io/)  

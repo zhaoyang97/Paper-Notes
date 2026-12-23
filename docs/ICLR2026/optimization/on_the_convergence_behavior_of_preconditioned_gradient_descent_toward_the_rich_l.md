@@ -13,8 +13,12 @@ tags:
   - "Gauss-Newton"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Behavior of Preconditioned Gradient Descent Toward the Rich Learning Regime
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/](https://papernotes.org/ICLR2026/optimization/on_the_convergence_behavior_of_preconditioned_gradient_descent_toward_the_rich_l/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CXlsqTAf1E](https://openreview.net/forum?id=CXlsqTAf1E)  
 **代码**: 待开源（作者承诺发布于 https://github.com/sandialabs）  

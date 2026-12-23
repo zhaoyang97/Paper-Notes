@@ -15,8 +15,12 @@ tags:
   - "时序定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task Preference Optimization: Improving Multimodal Large Language Models with Vision Task Alignment
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/](https://papernotes.org/CVPR2025/multimodal_vlm/task_preference_optimization_improving_multimodal_large_language_models_with_vis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.19326](https://arxiv.org/abs/2412.19326)  
 **代码**: [https://github.com/OpenGVLab/TPO](https://github.com/OpenGVLab/TPO)  

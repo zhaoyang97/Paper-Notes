@@ -13,8 +13,12 @@ tags:
   - "线性加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/](https://papernotes.org/ICLR2027/optimization/plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07750](https://arxiv.org/abs/2610.07750)  
 **OpenReview**: [https://openreview.net/forum?id=HwXLxgDn5l](https://openreview.net/forum?id=HwXLxgDn5l)  

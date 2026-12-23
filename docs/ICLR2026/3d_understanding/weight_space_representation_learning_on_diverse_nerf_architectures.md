@@ -13,8 +13,12 @@ tags:
   - "architecture-agnostic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weight Space Representation Learning on Diverse NeRF Architectures
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/](https://papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.09623](https://arxiv.org/abs/2502.09623)  
 **代码**: 有（论文提供链接）  

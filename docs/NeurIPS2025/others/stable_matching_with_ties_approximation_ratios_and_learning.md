@@ -12,8 +12,12 @@ tags:
   - "多臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stable Matching with Ties: Approximation Ratios and Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/](https://papernotes.org/NeurIPS2025/others/stable_matching_with_ties_approximation_ratios_and_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2411.03270](https://arxiv.org/abs/2411.03270)  
 **代码**: 暂无  

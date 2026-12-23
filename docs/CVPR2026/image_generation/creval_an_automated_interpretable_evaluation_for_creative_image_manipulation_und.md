@@ -13,8 +13,12 @@ tags:
   - "基准构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CREval: An Automated Interpretable Evaluation for Creative Image Manipulation under Complex Instructions
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/](https://papernotes.org/CVPR2026/image_generation/creval_an_automated_interpretable_evaluation_for_creative_image_manipulation_und/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CREval_An_Automated_Interpretable_Evaluation_for_Creative_Image_Manipulation_under_CVPR_2026_paper.html)  
 **代码**: https://github.com/ChonghuinanWang/CREval  

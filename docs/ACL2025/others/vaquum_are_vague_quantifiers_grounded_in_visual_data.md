@@ -12,8 +12,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAQUUM: Are Vague Quantifiers Grounded in Visual Data?
 
+**网页版**: [https://papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/](https://papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11874](https://arxiv.org/abs/2502.11874)  
 **代码**: [https://github.com/hughmee/vaquum](https://github.com/hughmee/vaquum)  

@@ -13,8 +13,12 @@ tags:
   - "时序预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Non-Stationary Time Series Forecasting with Temporal Stabilization and Frequency Differencing
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/](https://papernotes.org/AAAI2026/time_series/towards_non-stationary_time_series_forecasting_with_temporal_stabilization_and_f/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08229](https://arxiv.org/abs/2511.08229)  
 **代码**: [https://github.com/decisionintelligence/DTAF](https://github.com/decisionintelligence/DTAF)  

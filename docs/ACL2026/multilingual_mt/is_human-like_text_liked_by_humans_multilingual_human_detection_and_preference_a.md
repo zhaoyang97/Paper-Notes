@@ -13,8 +13,12 @@ tags:
   - "偏好分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Human-Like Text Liked by Humans? Multilingual Human Detection and Preference Against AI
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/](https://papernotes.org/ACL2026/multilingual_mt/is_human-like_text_liked_by_humans_multilingual_human_detection_and_preference_a/)  
 **会议**: ACL 2026  
 **arXiv**: [2502.11614](https://arxiv.org/abs/2502.11614)  
 **代码**: https://github.com/xnlp-lab/HumanEval-MGT  

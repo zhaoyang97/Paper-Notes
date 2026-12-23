@@ -13,8 +13,12 @@ tags:
   - "可解释 AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From What to Why: A Multi-Agent System for Evidence-based Chemical Reaction Condition Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/](https://papernotes.org/ICLR2026/llm_agent/from_what_to_why_a_multi-agent_system_for_evidence-based_chemical_reaction_condi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Rh72R0VXPS](https://openreview.net/forum?id=Rh72R0VXPS)  
 **代码**: 待确认  

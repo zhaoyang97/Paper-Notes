@@ -14,8 +14,12 @@ tags:
   - "安全补偿向量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safe Delta: Consistently Preserving Safety when Fine-Tuning LLMs on Diverse Datasets
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/](https://papernotes.org/ICML2025/llm_nlp/safe_delta_consistently_preserving_safety_when_fine-tuning_llms_on_diverse_datas/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.12038](https://arxiv.org/abs/2505.12038)  
 **领域**: LLM/NLP  

@@ -15,8 +15,12 @@ tags:
   - "自动评分器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/](https://papernotes.org/ICLR2026/llm_evaluation/gdpval_evaluating_ai_model_performance_on_real-world_economically_valuable_tasks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hcuEdq6eKD](https://openreview.net/forum?id=hcuEdq6eKD)  
 **代码/数据**: [Hugging Face dataset: GDPval](https://huggingface.co/datasets/openai/gdpval) ；自动评分服务 evals.openai.com  

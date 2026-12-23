@@ -13,8 +13,12 @@ tags:
   - "图文匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximal Matching Matters: Preventing Representation Collapse for Robust Cross-Modal Retrieval
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/](https://papernotes.org/ACL2025/multimodal_vlm/maximal_matching_matters_preventing_representation_collapse_for_robust_cross-mod/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.21538](https://arxiv.org/abs/2506.21538)  
 **代码**: 无  

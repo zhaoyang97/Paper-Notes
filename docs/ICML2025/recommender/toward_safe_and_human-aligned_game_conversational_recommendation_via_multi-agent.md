@@ -13,8 +13,12 @@ tags:
   - "可解释推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/](https://papernotes.org/ICML2025/recommender/toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.20094](https://arxiv.org/abs/2504.20094)  
 **代码**: 无（Roblox 内部系统）  

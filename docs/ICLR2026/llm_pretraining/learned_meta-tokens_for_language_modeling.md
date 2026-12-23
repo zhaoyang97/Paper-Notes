@@ -14,8 +14,12 @@ tags:
   - "rate-distortion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learned Meta-Tokens for Language Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/](https://papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eZ5jtFuk3e](https://openreview.net/forum?id=eZ5jtFuk3e)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # An Invariant Latent Space Perspective on Language Model Inversion
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/](https://papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.19569v1](https://arxiv.org/abs/2511.19569v1)  
 **代码**: [https://github.com/yyy01/Invariant_Attacker](https://github.com/yyy01/Invariant_Attacker)  

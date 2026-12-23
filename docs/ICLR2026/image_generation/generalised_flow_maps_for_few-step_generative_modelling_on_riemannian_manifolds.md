@@ -14,8 +14,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalised Flow Maps for Few-Step Generative Modelling on Riemannian Manifolds
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/](https://papernotes.org/ICLR2026/image_generation/generalised_flow_maps_for_few-step_generative_modelling_on_riemannian_manifolds/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1YHF7B8Yjk](https://openreview.net/forum?id=1YHF7B8Yjk)  
 **代码**: 待确认  

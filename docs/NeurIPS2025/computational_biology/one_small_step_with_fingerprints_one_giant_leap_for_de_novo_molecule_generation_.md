@@ -13,8 +13,12 @@ tags:
   - "MIST"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Small Step with Fingerprints, One Giant Leap for De Novo Molecule Generation from Mass Spectra
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/](https://papernotes.org/NeurIPS2025/computational_biology/one_small_step_with_fingerprints_one_giant_leap_for_de_novo_molecule_generation_/)  
 **会议**: NeurIPS 2025 (AI4Mat Workshop)  
 **arXiv**: [2508.04180](https://arxiv.org/abs/2508.04180)  
 **代码**: 有（使用开源 MIST + MolForge）  

@@ -12,8 +12,12 @@ tags:
   - "混合位置编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Query-Driven Generation of Parametric CAD Sketch
 
+**网页版**: [https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/](https://papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Bidirectional_Query-Driven_Generation_of_Parametric_CAD_Sketch_CVPR_2026_paper.html)  
 **代码**: 无（未公开）  

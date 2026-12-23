@@ -13,8 +13,12 @@ tags:
   - "近端算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/](https://papernotes.org/ICLR2026/llm_alignment/comal_a_convergent_meta-algorithm_for_aligning_llms_with_general_preferences/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OsrE5DJ9Fu](https://openreview.net/forum?id=OsrE5DJ9Fu)  
 **代码**: 待确认  

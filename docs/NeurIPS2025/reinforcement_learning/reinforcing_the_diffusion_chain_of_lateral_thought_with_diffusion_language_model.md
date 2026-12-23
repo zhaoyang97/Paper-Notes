@@ -12,8 +12,12 @@ tags:
   - "Plackett-Luce"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcing the Diffusion Chain of Lateral Thought with Diffusion Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/](https://papernotes.org/NeurIPS2025/reinforcement_learning/reinforcing_the_diffusion_chain_of_lateral_thought_with_diffusion_language_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.10446](https://arxiv.org/abs/2505.10446)  
 **代码**: [GitHub](https://github.com/maple-research-lab/LLaDOU)  

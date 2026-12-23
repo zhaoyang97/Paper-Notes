@@ -13,8 +13,12 @@ tags:
   - "预算分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TGV-KV: Text-Grounded KV Eviction for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/tgv-kv_text-grounded_kv_eviction_for_vision-language_models/)  
 **会议**: ICML2026  
 **arXiv**: [2606.03075](https://arxiv.org/abs/2606.03075)  
 **代码**: 论文中提供 "Code Link"，正式仓库待开源  

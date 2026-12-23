@@ -13,8 +13,12 @@ tags:
   - "map code"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACE-G: Improving Generalization of Scene Coordinate Regression Through Query Pre-Training
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/](https://papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.11605](https://arxiv.org/abs/2510.11605)  
 **代码**: [nianticspatial/ace-g](https://github.com/nianticspatial/ace-g) (有，含预训练模型)  

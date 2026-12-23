@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Text-to-Speech for Vietnamese
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/](https://papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01322](https://arxiv.org/abs/2506.01322)  
 **代码**: [https://huggingface.co/datasets/thivux/phoaudiobook（数据集）](https://huggingface.co/datasets/thivux/phoaudiobook（数据集）)  

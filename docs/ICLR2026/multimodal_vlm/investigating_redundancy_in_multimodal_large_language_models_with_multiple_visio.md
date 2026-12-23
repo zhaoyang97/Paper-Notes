@@ -13,8 +13,12 @@ tags:
   - "信息差(IG)"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Redundancy in Multimodal Large Language Models with Multiple Vision Encoders
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/](https://papernotes.org/ICLR2026/multimodal_vlm/investigating_redundancy_in_multimodal_large_language_models_with_multiple_visio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cAopJVLKvi](https://openreview.net/forum?id=cAopJVLKvi)  
 **代码**: [https://github.com/MaoSong2022/Encoder-Redundancy](https://github.com/MaoSong2022/Encoder-Redundancy)  

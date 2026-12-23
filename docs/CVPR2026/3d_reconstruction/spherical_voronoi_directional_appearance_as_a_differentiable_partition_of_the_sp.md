@@ -13,8 +13,12 @@ tags:
   - "可微分Voronoi"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spherical Voronoi: Directional Appearance as a Differentiable Partition of the Sphere
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/](https://papernotes.org/CVPR2026/3d_reconstruction/spherical_voronoi_directional_appearance_as_a_differentiable_partition_of_the_sp/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Di_Sario_Spherical_Voronoi_Directional_Appearance_as_a_Differentiable_Partition_of_the_CVPR_2026_paper.html)  
 **代码**: 无  

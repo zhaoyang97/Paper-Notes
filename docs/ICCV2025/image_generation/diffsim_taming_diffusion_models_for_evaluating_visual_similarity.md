@@ -13,8 +13,12 @@ tags:
   - "风格相似度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffSim: Taming Diffusion Models for Evaluating Visual Similarity
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/](https://papernotes.org/ICCV2025/image_generation/diffsim_taming_diffusion_models_for_evaluating_visual_similarity/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.14580](https://arxiv.org/abs/2412.14580)  
 **代码**: [https://github.com/showlab/DiffSim](https://github.com/showlab/DiffSim)  

@@ -13,8 +13,12 @@ tags:
   - "前馈式重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/](https://papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.14621](https://arxiv.org/abs/2403.14621)  
 **代码**: [https://justimyhxu.github.io/projects/grm/](https://justimyhxu.github.io/projects/grm/)  

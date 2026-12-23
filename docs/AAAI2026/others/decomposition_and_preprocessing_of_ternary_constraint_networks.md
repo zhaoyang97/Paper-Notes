@@ -12,8 +12,12 @@ tags:
   - "MiniZinc"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposition and Preprocessing of Ternary Constraint Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/](https://papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11872](https://arxiv.org/abs/2511.11872)  
 **代码**: [Turbo solver](https://github.com/ptal/turbo)  

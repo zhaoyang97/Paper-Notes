@@ -13,8 +13,12 @@ tags:
   - "OpenDocVQA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/](https://papernotes.org/CVPR2025/information_retrieval/vdocrag_retrieval-augmented_generation_over_visually-rich_documents/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.09795](https://arxiv.org/abs/2504.09795)  
 **代码**: [https://vdocrag.github.io](https://vdocrag.github.io)  

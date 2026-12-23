@@ -13,8 +13,12 @@ tags:
   - "穿搭风格控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PROMO: Promptable Outfitting for Efficient High-Fidelity Virtual Try-On
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/](https://papernotes.org/CVPR2026/image_generation/promo_promptable_virtual_tryon_efficient/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.11675](https://arxiv.org/abs/2603.11675)  
 **代码**: 无（小红书团队）  

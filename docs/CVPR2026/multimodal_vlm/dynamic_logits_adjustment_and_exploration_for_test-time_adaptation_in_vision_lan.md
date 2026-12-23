@@ -13,8 +13,12 @@ tags:
   - "缓存机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Logits Adjustment and Exploration for Test-Time Adaptation in Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/](https://papernotes.org/CVPR2026/multimodal_vlm/dynamic_logits_adjustment_and_exploration_for_test-time_adaptation_in_vision_lan/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Dynamic_Logits_Adjustment_and_Exploration_for_Test-Time_Adaptation_in_Vision_CVPR_2026_paper.html)  
 **代码**: 待确认（原文称 "Code is available here"，未给出具体链接）  

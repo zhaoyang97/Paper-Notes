@@ -13,8 +13,12 @@ tags:
   - "残差向量量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Miburi: Towards Expressive Interactive Gesture Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/](https://papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03282](https://arxiv.org/abs/2603.03282)  
 **代码**: [项目主页](https://vcai.mpi-inf.mpg.de/projects/MIBURI)  

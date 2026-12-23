@@ -13,8 +13,12 @@ tags:
   - "期望分位数回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Adversarial Reinforcement Learning in Stochastic Games via Sequence Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/](https://papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11877](https://arxiv.org/abs/2510.11877)  
 **代码**: 暂无  

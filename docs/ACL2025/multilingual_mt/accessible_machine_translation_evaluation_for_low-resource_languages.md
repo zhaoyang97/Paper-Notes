@@ -13,8 +13,12 @@ tags:
   - "多语言NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accessible Machine Translation Evaluation For Low-Resource Languages
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/](https://papernotes.org/ACL2025/multilingual_mt/accessible_machine_translation_evaluation_for_low-resource_languages/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 多语言翻译  

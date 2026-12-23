@@ -13,8 +13,12 @@ tags:
   - "自演化蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing 3D Generative Model for Autoregressive Layout Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/](https://papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Repurposing_3D_Generative_Model_for_Autoregressive_Layout_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/fenghora/LaviGen  

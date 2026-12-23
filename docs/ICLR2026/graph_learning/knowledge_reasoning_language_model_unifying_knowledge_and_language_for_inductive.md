@@ -13,8 +13,12 @@ tags:
   - "知识互蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Reasoning Language Model: Unifying Knowledge and Language for Inductive Knowledge Graph Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/](https://papernotes.org/ICLR2026/graph_learning/knowledge_reasoning_language_model_unifying_knowledge_and_language_for_inductive/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2g8EmFwNTB](https://openreview.net/forum?id=2g8EmFwNTB)  
 **代码**: [https://github.com/lazyloafer/KRLM](https://github.com/lazyloafer/KRLM)  

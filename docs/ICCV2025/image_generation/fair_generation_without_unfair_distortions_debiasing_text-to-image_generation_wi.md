@@ -13,8 +13,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Generation without Unfair Distortions: Debiasing Text-to-Image Generation with Entanglement-Free Attention
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/](https://papernotes.org/ICCV2025/image_generation/fair_generation_without_unfair_distortions_debiasing_text-to-image_generation_wi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.13298](https://arxiv.org/abs/2506.13298)  
 **代码**: 无  

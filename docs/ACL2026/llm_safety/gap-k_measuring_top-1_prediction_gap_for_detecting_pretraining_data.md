@@ -13,8 +13,12 @@ tags:
   - "顺序平滑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gap-K%: Measuring Top-1 Prediction Gap for Detecting Pretraining Data
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/](https://papernotes.org/ACL2026/llm_safety/gap-k_measuring_top-1_prediction_gap_for_detecting_pretraining_data/)  
 **会议**: ACL2026  
 **arXiv**: [2601.19936](https://arxiv.org/abs/2601.19936)  
 **代码**: https://github.com/meaoww/gap-k  

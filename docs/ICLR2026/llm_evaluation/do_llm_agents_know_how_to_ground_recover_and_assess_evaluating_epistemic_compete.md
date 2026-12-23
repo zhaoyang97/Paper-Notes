@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLM Agents Know How to Ground, Recover, and Assess? Evaluating Epistemic Competence in Information-Seeking Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/](https://papernotes.org/ICLR2026/llm_evaluation/do_llm_agents_know_how_to_ground_recover_and_assess_evaluating_epistemic_compete/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=r0L9GwlnzP](https://openreview.net/forum?id=r0L9GwlnzP)  
 **代码**: https://github.com/SHAO-Jiaqi757/SeekBench  

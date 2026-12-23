@@ -13,8 +13,12 @@ tags:
   - "神经表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reanimating Images using Neural Representations of Dynamic Stimuli
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/](https://papernotes.org/CVPR2025/medical_imaging/reanimating_images_using_neural_representations_of_dynamic_stimuli/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.02659](https://arxiv.org/abs/2406.02659)  
 **代码**: [项目页面](https://brain-nrds.github.io/)  

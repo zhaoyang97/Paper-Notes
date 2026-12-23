@@ -13,8 +13,12 @@ tags:
   - "OOD 姿态泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tavatar: Topology-Aware Gaussian Attribute Derivation for Animatable Human Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/](https://papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Tavatar_Topology-Aware_Gaussian_Attribute_Derivation_for_Animatable_Human_Avatars_CVPR_2026_paper.html)  
 **代码**: 无（仅有项目页 https://hailin545.github.io/tavatar/）  

@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForensicZip: More Tokens are Better but Not Necessary in Forensic Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/](https://papernotes.org/CVPR2025/llm_safety/forensiczip_more_tokens_are_better_but_not_necessary_in_forensic_vision-language/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12208](https://arxiv.org/abs/2603.12208)  
 **代码**: [https://github.com/laiyingxin2/ForensicZip](https://github.com/laiyingxin2/ForensicZip)  

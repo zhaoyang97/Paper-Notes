@@ -13,8 +13,12 @@ tags:
   - "基准评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-Horizon Vision-Language Navigation: Platform, Benchmark and Method
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/](https://papernotes.org/CVPR2025/robotics/towards_long-horizon_vision-language_navigation_platform_benchmark_and_method/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09082](https://arxiv.org/abs/2412.09082)  
 **代码**: [https://hcplab-sysu.github.io/LH-VLN](https://hcplab-sysu.github.io/LH-VLN)  

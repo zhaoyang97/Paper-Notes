@@ -12,8 +12,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Does It Take to Build a Performant Selective Classifier?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/](https://papernotes.org/NeurIPS2025/others/what_does_it_take_to_build_a_performant_selective_classifier/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20242](https://arxiv.org/abs/2510.20242)  
 **代码**: 暂无  

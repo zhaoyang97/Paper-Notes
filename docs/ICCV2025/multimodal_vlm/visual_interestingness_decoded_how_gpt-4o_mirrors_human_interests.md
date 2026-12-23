@@ -13,8 +13,12 @@ tags:
   - "Learning to Rank"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Interestingness Decoded: How GPT-4o Mirrors Human Interests
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/](https://papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/)  
 **会议**: ICCV2025  
 **arXiv**: [2510.13316](https://arxiv.org/abs/2510.13316)  
 **代码**: [https://github.com/fiabdu/Visual-Interestingness-Decoded](https://github.com/fiabdu/Visual-Interestingness-Decoded)  

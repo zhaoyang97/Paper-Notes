@@ -15,8 +15,12 @@ tags:
   - "一比特反馈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Contextual Online Bilateral Trade
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/](https://papernotes.org/ICLR2026/learning_theory/nonparametric_contextual_online_bilateral_trade/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3IA5XRwP27](https://openreview.net/forum?id=3IA5XRwP27)  
 **代码**: 未开源（纯理论）  

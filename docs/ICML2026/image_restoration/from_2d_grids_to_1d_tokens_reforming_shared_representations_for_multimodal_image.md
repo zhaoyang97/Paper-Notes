@@ -13,8 +13,12 @@ tags:
   - "红外可见光融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From 2D Grids to 1D Tokens: Reforming Shared Representations for Multimodal Image Fusion
 
+**网页版**: [https://papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/](https://papernotes.org/ICML2026/image_restoration/from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12303](https://arxiv.org/abs/2606.12303)  
 **代码**: https://zju-xyc.github.io/1D-Fusion-Project-Page/ （项目页）  

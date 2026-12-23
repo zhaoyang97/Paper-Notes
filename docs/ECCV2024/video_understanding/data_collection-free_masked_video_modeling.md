@@ -13,8 +13,12 @@ tags:
   - "VideoMAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data Collection-Free Masked Video Modeling
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/](https://papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.06665](https://arxiv.org/abs/2409.06665)  
 **代码**: 无  

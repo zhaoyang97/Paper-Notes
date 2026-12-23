@@ -12,8 +12,12 @@ tags:
   - "测地约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching DINOv3 About Partial 3D Geometry: A Self-Supervised Geometry-Aware Approach
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/](https://papernotes.org/CVPR2026/self_supervised/teaching_dinov3_about_partial_3d_geometry_a_self-supervised_geometry-aware_appro/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ehm_Teaching_DINOv3_About_Partial_3D_Geometry_A_Self-Supervised_Geometry-Aware_Approach_CVPR_2026_paper.html)  
 **代码**: https://github.com/vikiehm/geo-lora  

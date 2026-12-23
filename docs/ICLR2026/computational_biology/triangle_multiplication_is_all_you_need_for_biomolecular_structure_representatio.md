@@ -13,8 +13,12 @@ tags:
   - "蛋白质设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Triangle Multiplication is All You Need for Biomolecular Structure Representations
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/](https://papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CrXcfMLR9q](https://openreview.net/forum?id=CrXcfMLR9q)  
 **代码**: https://github.com/genesistherapeutics/pairmixer  

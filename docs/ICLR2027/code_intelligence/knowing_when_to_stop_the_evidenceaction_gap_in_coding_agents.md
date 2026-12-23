@@ -13,8 +13,12 @@ tags:
   - "人工接管"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing When to Stop: The Evidence–Action Gap in Coding Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/](https://papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.31895](https://arxiv.org/abs/2610.31895)  
 **OpenReview**: [https://openreview.net/forum?id=M8J1WmXMo5](https://openreview.net/forum?id=M8J1WmXMo5)  

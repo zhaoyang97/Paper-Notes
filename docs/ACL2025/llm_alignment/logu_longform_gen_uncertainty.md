@@ -13,8 +13,12 @@ tags:
   - "事实准确性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoGU: Long-form Generation with Uncertainty Expressions
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/](https://papernotes.org/ACL2025/llm_alignment/logu_longform_gen_uncertainty/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14309](https://arxiv.org/abs/2410.14309)  
 **代码**: [https://github.com/rhyang2021/LoGU](https://github.com/rhyang2021/LoGU)  

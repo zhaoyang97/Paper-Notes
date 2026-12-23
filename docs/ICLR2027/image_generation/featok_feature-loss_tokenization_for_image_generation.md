@@ -12,8 +12,12 @@ tags:
   - "预训练视觉特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FeaTok: Feature-Loss Tokenization for Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/](https://papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.22060](https://arxiv.org/abs/2610.22060)  
 **OpenReview**: [https://openreview.net/forum?id=lDmTLLH3lz](https://openreview.net/forum?id=lDmTLLH3lz)  

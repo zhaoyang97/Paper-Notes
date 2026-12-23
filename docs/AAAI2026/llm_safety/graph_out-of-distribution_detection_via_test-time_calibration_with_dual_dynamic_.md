@@ -13,8 +13,12 @@ tags:
   - "优先队列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Graph Out-of-Distribution Detection via Test-Time Calibration with Dual Dynamic Dictionaries
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/](https://papernotes.org/AAAI2026/llm_safety/graph_out-of-distribution_detection_via_test-time_calibration_with_dual_dynamic_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13541](https://arxiv.org/abs/2511.13541)  
 **代码**: 无  

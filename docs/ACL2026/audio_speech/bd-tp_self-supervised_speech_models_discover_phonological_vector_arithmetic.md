@@ -13,8 +13,12 @@ tags:
   - "跨语言泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # [b] = [d] − [t] + [p]: Self-supervised Speech Models Discover Phonological Vector Arithmetic
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/](https://papernotes.org/ACL2026/audio_speech/bd-tp_self-supervised_speech_models_discover_phonological_vector_arithmetic/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2602.18899](https://arxiv.org/abs/2602.18899)  
 **领域**: Audio & Speech / 语音表示学习  

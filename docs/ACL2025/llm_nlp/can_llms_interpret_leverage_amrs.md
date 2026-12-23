@@ -13,8 +13,12 @@ tags:
   - "零样本/少样本提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can LLMs Interpret and Leverage Structured Linguistic Representations? A Case Study with AMRs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/](https://papernotes.org/ACL2025/llm_nlp/can_llms_interpret_leverage_amrs/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.04745](https://arxiv.org/abs/2504.04745)  
 **代码**: 无  

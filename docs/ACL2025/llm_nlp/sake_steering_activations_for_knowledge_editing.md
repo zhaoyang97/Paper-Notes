@@ -12,8 +12,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAKE: Steering Activations for Knowledge Editing
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/](https://papernotes.org/ACL2025/llm_nlp/sake_steering_activations_for_knowledge_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01751](https://arxiv.org/abs/2503.01751)  
 **代码**: [axa-rev-research/knowledge-editing](https://github.com/axa-rev-research/knowledge-editing)  

@@ -13,8 +13,12 @@ tags:
   - "知识评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SANSKRITI: A Comprehensive Benchmark for Evaluating Language Models' Knowledge of Indian Culture
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/](https://papernotes.org/ACL2025/llm_evaluation/sanskriti_a_comprehensive_benchmark_for_evaluating_language_models_knowledge_of_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15355](https://arxiv.org/abs/2506.15355)  
 **代码**: 有 (HuggingFace: 13ari/Sanskriti)  

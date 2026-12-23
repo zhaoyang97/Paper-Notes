@@ -13,8 +13,12 @@ tags:
   - "网络剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Global Minimizers of ℓp-Regularized Objectives Yield the Sparsest ReLU Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/](https://papernotes.org/NeurIPS2025/model_compression/global_minimizers_of_ellp-regularized_objectives_yield_the_sparsest_relu_neural_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21791](https://arxiv.org/abs/2505.21791)  
 **代码**: 无  

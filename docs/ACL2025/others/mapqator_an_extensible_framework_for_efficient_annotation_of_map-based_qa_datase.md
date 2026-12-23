@@ -12,8 +12,12 @@ tags:
   - "工具增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MapQaTor: An Extensible Framework for Efficient Annotation of Map-Based QA Datasets
 
+**网页版**: [https://papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/](https://papernotes.org/ACL2025/others/mapqator_an_extensible_framework_for_efficient_annotation_of_map-based_qa_datase/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.21015](https://arxiv.org/abs/2412.21015)  
 **代码**: [有](https://github.com/mapqator/)  

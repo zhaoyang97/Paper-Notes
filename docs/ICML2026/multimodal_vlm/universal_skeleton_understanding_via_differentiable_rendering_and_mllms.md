@@ -13,8 +13,12 @@ tags:
   - "格式无关性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 通用骨架理解：可微渲染与 MLLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/](https://papernotes.org/ICML2026/multimodal_vlm/universal_skeleton_understanding_via_differentiable_rendering_and_mllms/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.18003](https://arxiv.org/abs/2603.18003)  
 **代码**: https://github.com/wangzy01/SkeletonLLM  

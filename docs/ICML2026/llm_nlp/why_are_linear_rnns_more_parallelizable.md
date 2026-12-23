@@ -13,8 +13,12 @@ tags:
   - "长上下文架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Are Linear RNNs More Parallelizable?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/](https://papernotes.org/ICML2026/llm_nlp/why_are_linear_rnns_more_parallelizable/)  
 **会议**: ICML2026  
 **arXiv**: [2603.03612](https://arxiv.org/abs/2603.03612)  
 **代码**: https://arg-git.informatik.uni-kl.de/pub/LinearRNN  

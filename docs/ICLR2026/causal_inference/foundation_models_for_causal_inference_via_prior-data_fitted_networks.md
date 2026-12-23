@@ -15,8 +15,12 @@ tags:
   - "前门调整"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foundation Models for Causal Inference via Prior-Data Fitted Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/](https://papernotes.org/ICLR2026/causal_inference/foundation_models_for_causal_inference_via_prior-data_fitted_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=d2L1ndOKjq](https://openreview.net/forum?id=d2L1ndOKjq)  
 **代码**: [https://github.com/yccm/CausalFM](https://github.com/yccm/CausalFM)  

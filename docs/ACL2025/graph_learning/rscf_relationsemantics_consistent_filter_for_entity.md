@@ -13,8 +13,12 @@ tags:
   - "plug-in"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSCF: Relation-Semantics Consistent Filter for Entity Embedding of Knowledge Graph
 
+**网页版**: [https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/](https://papernotes.org/ACL2025/graph_learning/rscf_relationsemantics_consistent_filter_for_entity/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20813](https://arxiv.org/abs/2505.20813)  
 **代码**: 有  

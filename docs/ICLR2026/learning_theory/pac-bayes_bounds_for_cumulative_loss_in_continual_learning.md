@@ -13,8 +13,12 @@ tags:
   - "风险证书"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC-Bayes Bounds for Cumulative Loss in Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/](https://papernotes.org/ICLR2026/learning_theory/pac-bayes_bounds_for_cumulative_loss_in_continual_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hWw269fPov](https://openreview.net/forum?id=hWw269fPov)  
 **领域**: 学习理论 / 持续学习 / PAC-Bayes  

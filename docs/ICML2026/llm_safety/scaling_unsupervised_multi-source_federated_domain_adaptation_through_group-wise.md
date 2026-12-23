@@ -13,8 +13,12 @@ tags:
   - "Digit-18"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Unsupervised Multi-Source Federated Domain Adaptation through Group-Wise Discrepancy Minimization
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/](https://papernotes.org/ICML2026/llm_safety/scaling_unsupervised_multi-source_federated_domain_adaptation_through_group-wise/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.08150](https://arxiv.org/abs/2510.08150)  
 **代码**: 论文未明示（推测 GitHub，需查作者主页）  

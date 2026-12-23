@@ -13,8 +13,12 @@ tags:
   - "linguistic evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Understand Honorific Systems in Javanese?
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/](https://papernotes.org/ACL2025/llm_nlp/do_language_models_understand_honorific_systems_in_javanese/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20864](https://arxiv.org/abs/2502.20864)  
 **代码**: [https://github.com/JavaneseHonorifics/Unggah-Ungguh](https://github.com/JavaneseHonorifics/Unggah-Ungguh)  

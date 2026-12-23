@@ -13,8 +13,12 @@ tags:
   - "预训练效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DataRater: Meta-Learned Dataset Curation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/](https://papernotes.org/NeurIPS2025/self_supervised/datarater_meta-learned_dataset_curation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.17895](https://arxiv.org/abs/2505.17895)  
 **代码**: 无  

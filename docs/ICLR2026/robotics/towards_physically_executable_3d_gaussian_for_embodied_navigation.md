@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Physically Executable 3D Gaussian for Embodied Navigation
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/](https://papernotes.org/ICLR2026/robotics/towards_physically_executable_3d_gaussian_for_embodied_navigation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HB6KvsqcAn](https://openreview.net/forum?id=HB6KvsqcAn)  
 **代码**: https://sage-3d.github.io  

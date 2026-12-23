@@ -13,8 +13,12 @@ tags:
   - "AI for Science"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioBench: A Blueprint to Move Beyond ImageNet for Scientific ML Benchmarks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/](https://papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.16315](https://arxiv.org/abs/2511.16315)  
 **代码**: [github.com/samuelstevens/biobench](https://github.com/samuelstevens/biobench)  

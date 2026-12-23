@@ -14,8 +14,12 @@ tags:
   - "语言特征分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stress-testing Machine Generated Text Detection: Shifting Language Models Writing Style to Fool Detectors
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/](https://papernotes.org/ACL2025/llm_nlp/stress-testing_machine_generated_text_detection_shifting_language_models_writing/)  
 **会议**: ACL2025  
 **arXiv**: [2505.24523](https://arxiv.org/abs/2505.24523)  
 **代码**: [gpucce/control_mgt](https://github.com/gpucce/control_mgt)  

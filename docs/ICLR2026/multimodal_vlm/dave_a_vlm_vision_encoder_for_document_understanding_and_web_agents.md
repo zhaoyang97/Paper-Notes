@@ -13,8 +13,12 @@ tags:
   - "模型合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DAVE: A VLM Vision Encoder for Document Understanding and Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/](https://papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kgk0NqjsoW](https://openreview.net/forum?id=kgk0NqjsoW)  
 **代码**: https://github.com/Brandon3964/DAVE  

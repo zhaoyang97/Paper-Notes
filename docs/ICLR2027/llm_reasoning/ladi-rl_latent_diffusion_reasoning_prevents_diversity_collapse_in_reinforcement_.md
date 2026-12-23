@@ -13,8 +13,12 @@ tags:
   - "LLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/](https://papernotes.org/ICLR2027/llm_reasoning/ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.01705](https://arxiv.org/abs/2602.01705)  
 **OpenReview**: [https://openreview.net/forum?id=8QDrmv2Qn9](https://openreview.net/forum?id=8QDrmv2Qn9)  

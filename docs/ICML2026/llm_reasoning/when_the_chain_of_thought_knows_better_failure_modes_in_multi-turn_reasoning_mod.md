@@ -13,8 +13,12 @@ tags:
   - "诊断数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/](https://papernotes.org/ICML2026/llm_reasoning/when_the_chain_of_thought_knows_better_failure_modes_in_multi-turn_reasoning_mod/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.10740](https://arxiv.org/abs/2606.10740)  
 **代码**: 数据集 gated 发布于 Hugging Face  

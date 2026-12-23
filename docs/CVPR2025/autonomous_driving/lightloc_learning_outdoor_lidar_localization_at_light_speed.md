@@ -14,8 +14,12 @@ tags:
   - "SLAM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightLoc: Learning Outdoor LiDAR Localization at Light Speed
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/](https://papernotes.org/CVPR2025/autonomous_driving/lightloc_learning_outdoor_lidar_localization_at_light_speed/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17814](https://arxiv.org/abs/2503.17814)  
 **代码**: [liw95/LightLoc](https://github.com/liw95/LightLoc)  

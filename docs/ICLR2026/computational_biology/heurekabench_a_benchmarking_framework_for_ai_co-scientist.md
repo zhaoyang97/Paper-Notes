@@ -13,8 +13,12 @@ tags:
   - "open-ended evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HeurekaBench: A Benchmarking Framework for AI Co-scientist
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/](https://papernotes.org/ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.01678](https://arxiv.org/abs/2601.01678)  
 **代码**: [brbiclab.epfl.ch/projects/heurekabench](https://brbiclab.epfl.ch/projects/heurekabench)  

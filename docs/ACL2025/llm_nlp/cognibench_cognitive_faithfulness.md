@@ -13,8 +13,12 @@ tags:
   - "knowledge-grounded dialogue"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogniBench: A Legal-inspired Framework and Dataset for Assessing Cognitive Faithfulness of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/](https://papernotes.org/ACL2025/llm_nlp/cognibench_cognitive_faithfulness/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20767](https://arxiv.org/abs/2505.20767)  
 **代码**: [GitHub](https://github.com/FUTUREEEEEE/CogniBench)  

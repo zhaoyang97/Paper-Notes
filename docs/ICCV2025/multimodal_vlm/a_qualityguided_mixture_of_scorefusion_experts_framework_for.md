@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Quality-Guided Mixture of Score-Fusion Experts Framework for Human Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/](https://papernotes.org/ICCV2025/multimodal_vlm/a_qualityguided_mixture_of_scorefusion_experts_framework_for/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.00053](https://arxiv.org/abs/2508.00053)  
 **代码**: [GitHub](https://github.com/jiezhu23/QME_ICCV25)  

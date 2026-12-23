@@ -13,8 +13,12 @@ tags:
   - "categorical value loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Improving Hyperbolic Deep Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.14202](https://arxiv.org/abs/2512.14202)  
 **代码**: [GitHub](https://github.com/Probabilistic-and-Interactive-ML/hyper-rl)  

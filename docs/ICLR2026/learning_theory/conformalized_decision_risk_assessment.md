@@ -15,8 +15,12 @@ tags:
   - "生成式模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformalized Decision Risk Assessment
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/](https://papernotes.org/ICLR2026/learning_theory/conformalized_decision_risk_assessment/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xRjOrcj08o](https://openreview.net/forum?id=xRjOrcj08o)  
 **代码**: 补充材料含匿名代码库（正式仓库待确认）  

@@ -14,8 +14,12 @@ tags:
   - "open-vocabulary"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/test-time_3d_occupancy_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TT-Occ: Test-Time 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/test-time_3d_occupancy_prediction/](https://papernotes.org/CVPR2026/autonomous_driving/test-time_3d_occupancy_prediction/)  
 **会议**: CVPR2026  
 **arXiv**: [2503.08485](https://arxiv.org/abs/2503.08485)  
 **代码**: [Xian-Bei/TT-Occ](https://github.com/Xian-Bei/TT-Occ)  

@@ -13,8 +13,12 @@ tags:
   - "视角重要性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DSA: Multi-view 3D Human Pose Estimation With 3D Space Attention Mechanisms
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/](https://papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 人体理解  

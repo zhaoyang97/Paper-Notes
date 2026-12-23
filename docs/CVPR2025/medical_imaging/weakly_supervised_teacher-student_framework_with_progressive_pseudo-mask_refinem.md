@@ -13,8 +13,12 @@ tags:
   - "结直肠癌"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Weakly Supervised Teacher-Student Framework with Progressive Pseudo-mask Refinement for Gland Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/](https://papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.08605](https://arxiv.org/abs/2603.08605)  
 **代码**: 无  

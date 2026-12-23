@@ -13,8 +13,12 @@ tags:
   - "抓放规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/](https://papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.04581](https://arxiv.org/abs/2612.04581)  
 **领域**: 机器人  

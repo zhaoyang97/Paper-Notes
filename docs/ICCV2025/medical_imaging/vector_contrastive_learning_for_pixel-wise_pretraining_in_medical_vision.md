@@ -13,8 +13,12 @@ tags:
   - "过度分散问题"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vector Contrastive Learning for Pixel-wise Pretraining in Medical Vision
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/](https://papernotes.org/ICCV2025/medical_imaging/vector_contrastive_learning_for_pixel-wise_pretraining_in_medical_vision/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.20850](https://arxiv.org/abs/2506.20850)  
 **代码**: [GitHub](https://github.com/YutingHe-list/COVER)  

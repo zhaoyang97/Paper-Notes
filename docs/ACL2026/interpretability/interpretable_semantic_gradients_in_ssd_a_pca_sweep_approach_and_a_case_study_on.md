@@ -13,8 +13,12 @@ tags:
   - "研究者自由度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interpretable Semantic Gradients in SSD: A PCA Sweep Approach and a Case Study on AI Discourse
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/](https://papernotes.org/ACL2026/interpretability/interpretable_semantic_gradients_in_ssd_a_pca_sweep_approach_and_a_case_study_on/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.13038](https://arxiv.org/abs/2603.13038)  
 **代码**: 待确认  

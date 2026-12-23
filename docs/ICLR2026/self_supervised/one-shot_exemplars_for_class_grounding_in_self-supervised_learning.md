@@ -12,8 +12,12 @@ tags:
   - "插值一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Shot Exemplars for Class Grounding in Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/](https://papernotes.org/ICLR2026/self_supervised/one-shot_exemplars_for_class_grounding_in_self-supervised_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Anv4gdNFaL](https://openreview.net/forum?id=Anv4gdNFaL)  
 **代码**: 无  

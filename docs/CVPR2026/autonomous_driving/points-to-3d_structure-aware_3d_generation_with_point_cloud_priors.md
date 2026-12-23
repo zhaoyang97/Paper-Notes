@@ -13,8 +13,12 @@ tags:
   - "几何可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Points-to-3D: Structure-Aware 3D Generation with Point Cloud Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/](https://papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.18782](https://arxiv.org/abs/2603.18782)  
 **代码**: [项目页面](https://jiatongxia.github.io/points2-3D/)  

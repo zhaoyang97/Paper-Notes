@@ -13,8 +13,12 @@ tags:
   - "SE(3)不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Molecular Chirality via Chiral Determinant Kernels
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/](https://papernotes.org/ICLR2026/computational_biology/learning_molecular_chirality_via_chiral_determinant_kernels/)  
 **会议**: ICLR2026  
 **arXiv**: [2602.07415](https://arxiv.org/abs/2602.07415)  
 **代码**: 待确认  

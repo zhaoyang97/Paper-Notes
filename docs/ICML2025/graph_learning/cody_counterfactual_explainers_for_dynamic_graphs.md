@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDy: Counterfactual Explainers for Dynamic Graphs
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/](https://papernotes.org/ICML2025/graph_learning/cody_counterfactual_explainers_for_dynamic_graphs/)  
 **会议**: ICML 2025  
 **arXiv**: [2403.16846](https://arxiv.org/abs/2403.16846)  
 **代码**: [https://github.com/daniel-gomm/CoDy](https://github.com/daniel-gomm/CoDy)  

@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Early Timestep Zero-Shot Candidate Selection for Instruction-Guided Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/](https://papernotes.org/ICCV2025/image_generation/early_timestep_zero-shot_candidate_selection_for_instruction-guided_image_editin/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.13490](https://arxiv.org/abs/2504.13490)  
 **代码**: [https://github.com/Joow0n-Kim/ELECT](https://github.com/Joow0n-Kim/ELECT)  

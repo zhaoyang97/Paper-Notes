@@ -13,8 +13,12 @@ tags:
   - "NAVSIM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveDPO: Policy Learning via Safety DPO For End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/](https://papernotes.org/NeurIPS2025/autonomous_driving/drivedpo_policy_learning_via_safety_dpo_for_end-to-end_autonomous_driving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17940](https://arxiv.org/abs/2509.17940)  
 **代码**: 无  

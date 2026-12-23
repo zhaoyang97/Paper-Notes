@@ -13,8 +13,12 @@ tags:
   - "层次化路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mamba Goes HoME: Hierarchical Soft Mixture-of-Experts for 3D Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/](https://papernotes.org/NeurIPS2025/medical_imaging/mamba_goes_home_hierarchical_soft_mixture-of-experts_for_3d_medical_image_segmen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.06363](https://arxiv.org/abs/2507.06363)  
 **代码**: [github.com/gmum/MambaHoME](https://github.com/gmum/MambaHoME)  

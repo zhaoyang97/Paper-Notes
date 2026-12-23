@@ -13,8 +13,12 @@ tags:
   - "稀疏自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multilingual Language Models Encode Script Over Linguistic Structure
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/](https://papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.05090](https://arxiv.org/abs/2604.05090)  
 **代码**: [GitHub](https://github.com/loadthecode0/multilingual-interpretability)  

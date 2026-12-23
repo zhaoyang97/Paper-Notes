@@ -13,8 +13,12 @@ tags:
   - "SiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRA 2: Variational Autoencoder Self-Representation Alignment for Efficient Diffusion Training
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/](https://papernotes.org/CVPR2026/image_generation/sra_2_variational_autoencoder_self-representation_alignment_for_efficient_diffus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SRA_2_Variational_Autoencoder_Self-Representation_Alignment__for_Efficient_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "automated pipeline"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/](https://papernotes.org/ICML2025/multimodal_vlm/what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/)  
 **会议**: ICML 2025 (Oral)  
 **arXiv**: [2506.08933](https://arxiv.org/abs/2506.08933)  
 **代码**: [https://omni-bench.github.io/](https://omni-bench.github.io/)  

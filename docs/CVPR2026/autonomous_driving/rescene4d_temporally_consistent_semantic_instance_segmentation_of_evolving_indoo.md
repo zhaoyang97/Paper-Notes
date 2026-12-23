@@ -13,8 +13,12 @@ tags:
   - "时空查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReScene4D: Temporally Consistent Semantic Instance Segmentation of Evolving Indoor 3D Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/](https://papernotes.org/CVPR2026/autonomous_driving/rescene4d_temporally_consistent_semantic_instance_segmentation_of_evolving_indoo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.11508](https://arxiv.org/abs/2601.11508)  
 **代码**: [项目主页](https://www.easteine.com/rescene4d/)  

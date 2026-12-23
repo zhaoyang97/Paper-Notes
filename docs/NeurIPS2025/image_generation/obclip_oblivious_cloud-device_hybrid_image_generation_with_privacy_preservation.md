@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ObCLIP: Oblivious Cloud-Device Hybrid Image Generation with Privacy Preservation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/](https://papernotes.org/NeurIPS2025/image_generation/obclip_oblivious_cloud-device_hybrid_image_generation_with_privacy_preservation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04153](https://arxiv.org/abs/2510.04153)  
 **代码**: 暂无  

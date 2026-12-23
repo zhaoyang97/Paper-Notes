@@ -13,8 +13,12 @@ tags:
   - "混合高斯分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coherent Multi-Agent Trajectory Forecasting in Team Sports with CausalTraj
 
+**网页版**: [https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/](https://papernotes.org/AAAI2026/time_series/coherent_multi-agent_trajectory_forecasting_in_team_sports_with_causaltraj/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18248](https://arxiv.org/abs/2511.18248)  
 **作者**: Wei Zhen Teoh

@@ -12,8 +12,12 @@ tags:
   - "可扩展训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STiV: Scalable Text and Image Conditioned Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/](https://papernotes.org/ICCV2025/video_generation/stiv_scalable_text_and_image_conditioned_video_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.07730](https://arxiv.org/abs/2412.07730)  
 **代码**: 无  

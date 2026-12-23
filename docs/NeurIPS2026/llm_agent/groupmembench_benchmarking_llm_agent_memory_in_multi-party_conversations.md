@@ -13,8 +13,12 @@ tags:
   - "对抗性评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/](https://papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.14498](https://arxiv.org/abs/2605.14498)  
 **代码**: [https://github.com/microsoft/GroupMemBench](https://github.com/microsoft/GroupMemBench)  

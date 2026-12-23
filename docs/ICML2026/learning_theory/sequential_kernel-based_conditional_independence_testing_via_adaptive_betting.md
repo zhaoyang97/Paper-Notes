@@ -14,8 +14,12 @@ tags:
   - "Model-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Kernel-based Conditional Independence Testing via Adaptive Betting
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/](https://papernotes.org/ICML2026/learning_theory/sequential_kernel-based_conditional_independence_testing_via_adaptive_betting/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.18993](https://arxiv.org/abs/2606.18993)  
 **代码**: [github.com/he-zh/SKCI](https://github.com/he-zh/SKCI)  

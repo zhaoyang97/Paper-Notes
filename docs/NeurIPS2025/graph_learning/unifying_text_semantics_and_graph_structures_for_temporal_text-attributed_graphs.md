@@ -13,8 +13,12 @@ tags:
   - "Cross框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Text Semantics and Graph Structures for Temporal Text-attributed Graphs with LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/](https://papernotes.org/NeurIPS2025/graph_learning/unifying_text_semantics_and_graph_structures_for_temporal_text-attributed_graphs/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.14411](https://arxiv.org/abs/2503.14411)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数学物理推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMSciBench: Benchmarking Language Models on Chinese Multimodal Scientific Problems
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/](https://papernotes.org/ACL2025/multimodal_vlm/mmscibench_benchmarking_language_models_on_chinese_multimodal_scientific_problem/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.01891](https://arxiv.org/abs/2503.01891)  
 **代码**: [GitHub](https://github.com/xinwuye/MMSciBench-code) | [HuggingFace](https://huggingface.co/datasets/XinwuYe/MMSciBench)  

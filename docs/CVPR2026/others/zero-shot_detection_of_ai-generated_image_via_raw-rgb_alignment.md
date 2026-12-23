@@ -12,8 +12,12 @@ tags:
   - "ISP流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-shot Detection of AI-Generated Image via RAW-RGB Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/](https://papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.html)  
 **关键词**: AI生成图像检测, 图像取证, 零样本, RAW信号, ISP流水线

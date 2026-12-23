@@ -14,8 +14,12 @@ tags:
   - "MoE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conservation Laws for Modern Neural Architectures
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/](https://papernotes.org/ICML2026/optimization/conservation_laws_for_modern_neural_architectures/)  
 **会议**: ICML2026  
 **arXiv**: [2606.17816](https://arxiv.org/abs/2606.17816)  
 **代码**: 待确认  

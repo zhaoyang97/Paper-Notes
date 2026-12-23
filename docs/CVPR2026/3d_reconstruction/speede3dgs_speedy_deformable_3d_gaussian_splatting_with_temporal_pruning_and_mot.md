@@ -13,8 +13,12 @@ tags:
   - "形变场"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeeDe3DGS: Speedy Deformable 3D Gaussian Splatting with Temporal Pruning and Motion Grouping
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/](https://papernotes.org/CVPR2026/3d_reconstruction/speede3dgs_speedy_deformable_3d_gaussian_splatting_with_temporal_pruning_and_mot/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_SpeeDe3DGS_Speedy_Deformable_3D_Gaussian_Splatting_with_Temporal_Pruning_and_CVPR_2026_paper.html)  
 **代码**: https://speede3dgs.github.io （项目页）  

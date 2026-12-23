@@ -13,8 +13,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KeyDiff: Key Similarity-Based KV Cache Eviction for Long-Context LLM Inference in Resource-Constrained Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/](https://papernotes.org/NeurIPS2025/model_compression/keydiff_key_similarity-based_kv_cache_eviction_for_long-context_llm_inference_in/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.15364](https://arxiv.org/abs/2504.15364)  
 **代码**: 无  

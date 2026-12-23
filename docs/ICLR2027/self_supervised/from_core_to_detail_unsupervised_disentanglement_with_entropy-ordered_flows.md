@@ -13,8 +13,12 @@ tags:
   - "非线性主成分分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Core to Detail: Unsupervised Disentanglement with Entropy-Ordered Flows
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/](https://papernotes.org/ICLR2027/self_supervised/from_core_to_detail_unsupervised_disentanglement_with_entropy-ordered_flows/)  
 **会议**: ICLR 2027  
 **arXiv**: [2602.06940](https://arxiv.org/abs/2602.06940)  
 **OpenReview**: [https://openreview.net/forum?id=gXi2tEYJiw](https://openreview.net/forum?id=gXi2tEYJiw)  

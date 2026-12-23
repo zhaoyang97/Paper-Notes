@@ -13,8 +13,12 @@ tags:
   - "多选项比较"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/preference-based_reinforcement_learning_beyond_pairwise_comparisons_benefits_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference-based Reinforcement Learning beyond Pairwise Comparisons: Benefits of Multiple Options
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/preference-based_reinforcement_learning_beyond_pairwise_comparisons_benefits_of_/](https://papernotes.org/NeurIPS2025/llm_nlp/preference-based_reinforcement_learning_beyond_pairwise_comparisons_benefits_of_/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.18713](https://arxiv.org/abs/2510.18713)

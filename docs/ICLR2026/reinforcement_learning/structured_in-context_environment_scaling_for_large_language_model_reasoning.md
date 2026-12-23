@@ -13,8 +13,12 @@ tags:
   - "泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structured In-context Environment Scaling for Large Language Model Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/](https://papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CicK2lJMUy](https://openreview.net/forum?id=CicK2lJMUy)  
 **代码**: https://github.com/PursuitYP/SIE_ICLR  

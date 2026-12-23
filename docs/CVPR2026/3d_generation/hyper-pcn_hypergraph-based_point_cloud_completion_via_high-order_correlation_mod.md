@@ -13,8 +13,12 @@ tags:
   - "3D 形状重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyper-PCN: Hypergraph-Based Point Cloud Completion via High-Order Correlation Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/](https://papernotes.org/CVPR2026/3d_generation/hyper-pcn_hypergraph-based_point_cloud_completion_via_high-order_correlation_mod/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Hyper-PCN_Hypergraph-Based_Point_Cloud_Completion_via_High-Order_Correlation_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/Rinfly/Hyper-PCN  

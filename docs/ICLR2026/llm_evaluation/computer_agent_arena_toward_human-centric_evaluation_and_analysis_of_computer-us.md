@@ -14,8 +14,12 @@ tags:
   - "OSWorld"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Computer Agent Arena: Toward Human-Centric Evaluation and Analysis of Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/](https://papernotes.org/ICLR2026/llm_evaluation/computer_agent_arena_toward_human-centric_evaluation_and_analysis_of_computer-us/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3x4SDbXbgl](https://openreview.net/forum?id=3x4SDbXbgl)  
 **代码**: [https://github.com/xlang-ai/computer-agent-arena](https://github.com/xlang-ai/computer-agent-arena)  

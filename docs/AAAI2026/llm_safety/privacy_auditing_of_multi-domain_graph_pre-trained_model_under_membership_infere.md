@@ -7,8 +7,12 @@ tags:
   - "安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Privacy Auditing of Multi-Domain Graph Pre-Trained Model under Membership Inference Attack
 
+- **网页版**: [https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/](https://papernotes.org/AAAI2026/llm_safety/privacy_auditing_of_multi-domain_graph_pre-trained_model_under_membership_infere/)
 - **会议**: AAAI 2026
 - **arXiv**: [2511.17989](https://arxiv.org/abs/2511.17989)
 - **代码**: [RingBDStack/MGP-MIA](https://github.com/RingBDStack/MGP-MIA)

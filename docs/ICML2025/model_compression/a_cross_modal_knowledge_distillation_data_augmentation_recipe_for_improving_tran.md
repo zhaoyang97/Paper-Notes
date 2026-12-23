@@ -13,8 +13,12 @@ tags:
   - "弱配对学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cross Modal Knowledge Distillation & Data Augmentation Recipe for Improving Transcriptomics Representations through Morphological Features
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/](https://papernotes.org/ICML2025/model_compression/a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.21317](https://arxiv.org/abs/2505.21317)  
 **代码**: 无  

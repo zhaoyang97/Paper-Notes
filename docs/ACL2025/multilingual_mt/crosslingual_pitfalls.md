@@ -13,8 +13,12 @@ tags:
   - "语言亲缘性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Lingual Pitfalls: Automatic Probing Cross-Lingual Weakness of Multilingual Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/](https://papernotes.org/ACL2025/multilingual_mt/crosslingual_pitfalls/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18673](https://arxiv.org/abs/2505.18673)  
 **代码**: [GitHub](https://github.com/xzx34/Cross-Lingual-Pitfalls)  

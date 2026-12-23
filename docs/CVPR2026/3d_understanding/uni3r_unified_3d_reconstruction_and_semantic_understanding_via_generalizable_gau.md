@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uni3R: Unified 3D Reconstruction and Semantic Understanding via Generalizable Gaussian Splatting from Unposed Multi-View Images
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/](https://papernotes.org/CVPR2026/3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Uni3R_Unified_3D_Reconstruction_and_Semantic_Understanding_via_Generalizable_Gaussian_CVPR_2026_paper.html)  
 **代码**: https://horizonrobotics.github.io/robot_lab/uni3R/ （项目页）  

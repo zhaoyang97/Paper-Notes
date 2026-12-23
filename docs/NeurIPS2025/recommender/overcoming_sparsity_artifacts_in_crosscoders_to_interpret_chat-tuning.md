@@ -8,8 +8,12 @@ tags:
   - "推荐系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/](https://papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.02922](https://arxiv.org/abs/2504.02922)  
 **作者**: Julian Minder, Clément Dumas, Caden Juang, Bilal Chughtai, Neel Nanda  

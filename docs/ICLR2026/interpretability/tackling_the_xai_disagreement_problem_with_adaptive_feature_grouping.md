@@ -13,8 +13,12 @@ tags:
   - "faithfulness 评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling the XAI Disagreement Problem with Adaptive Feature Grouping
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/](https://papernotes.org/ICLR2026/interpretability/tackling_the_xai_disagreement_problem_with_adaptive_feature_grouping/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RClKXngVN8](https://openreview.net/forum?id=RClKXngVN8)  
 **代码**: https://github.com/thalesgroup/AGREED  

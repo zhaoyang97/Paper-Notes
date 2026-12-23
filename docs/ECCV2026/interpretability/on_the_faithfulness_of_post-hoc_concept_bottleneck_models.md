@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Faithfulness of Post-Hoc Concept Bottleneck Models
 
+**网页版**: [https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/](https://papernotes.org/ECCV2026/interpretability/on_the_faithfulness_of_post-hoc_concept_bottleneck_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30498](https://arxiv.org/abs/2606.30498)  
 **项目页**: [https://posthoc-cbm-faithfulness.github.io/](https://posthoc-cbm-faithfulness.github.io/)  

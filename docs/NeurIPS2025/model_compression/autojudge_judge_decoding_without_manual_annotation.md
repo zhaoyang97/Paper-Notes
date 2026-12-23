@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoJudge: Judge Decoding Without Manual Annotation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/](https://papernotes.org/NeurIPS2025/model_compression/autojudge_judge_decoding_without_manual_annotation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.20039](https://arxiv.org/abs/2504.20039)  
 **代码**: [https://github.com/garipovroma/autojudge](https://github.com/garipovroma/autojudge)  

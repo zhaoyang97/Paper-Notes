@@ -13,8 +13,12 @@ tags:
   - "神经 UCB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-POP: Test-Time Personalization with Online Preference Feedback
 
+**网页版**: [https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/](https://papernotes.org/ICML2026/recommender/t-pop_test-time_personalization_with_online_preference_feedback/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.24696](https://arxiv.org/abs/2509.24696)  
 **代码**: https://github.com/QuZikun/T-POP (有)  

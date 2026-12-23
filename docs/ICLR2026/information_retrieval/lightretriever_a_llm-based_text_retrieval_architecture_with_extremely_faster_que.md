@@ -13,8 +13,12 @@ tags:
   - "嵌入缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightRetriever: A LLM-based Text Retrieval Architecture with Extremely Faster Query Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/](https://papernotes.org/ICLR2026/information_retrieval/lightretriever_a_llm-based_text_retrieval_architecture_with_extremely_faster_que/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.12260](https://arxiv.org/abs/2505.12260)  
 **代码**: [GitHub](https://github.com/caskcsg/lightretriever)  

@@ -13,8 +13,12 @@ tags:
   - "REINFORCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/on_the_design_of_kl-regularized_policy_gradient_algorithms_for_llm_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.17508](https://arxiv.org/abs/2505.17508)  
 **代码**: [https://github.com/complex-reasoning/RPG](https://github.com/complex-reasoning/RPG)  

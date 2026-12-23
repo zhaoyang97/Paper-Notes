@@ -12,8 +12,12 @@ tags:
   - "logit分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EpiCoDe: Boosting Model Performance Beyond Training with Extrapolation and Contrastive Decoding
 
+**网页版**: [https://papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/](https://papernotes.org/ACL2025/others/epicode_boosting_model_performance_beyond_training_with_extrapolation_and_contra/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03489](https://arxiv.org/abs/2506.03489)  
 **代码**: 无  

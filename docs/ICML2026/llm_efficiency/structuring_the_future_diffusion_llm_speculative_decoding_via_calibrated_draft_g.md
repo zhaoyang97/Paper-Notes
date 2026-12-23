@@ -13,8 +13,12 @@ tags:
   - "离线校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Structuring The Future: Diffusion LLM Speculative Decoding via Calibrated Draft Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/](https://papernotes.org/ICML2026/llm_efficiency/structuring_the_future_diffusion_llm_speculative_decoding_via_calibrated_draft_g/)  
 **会议**: ICML2026  
 **arXiv**: [2509.18085](https://arxiv.org/abs/2509.18085)  
 **代码**: 待确认  

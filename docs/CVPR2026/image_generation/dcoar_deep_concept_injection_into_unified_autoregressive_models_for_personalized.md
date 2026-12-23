@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCoAR: Deep Concept Injection into Unified Autoregressive Models for Personalized Text-to-Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/](https://papernotes.org/CVPR2026/image_generation/dcoar_deep_concept_injection_into_unified_autoregressive_models_for_personalized/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_DCoAR_Deep_Concept_Injection_into_Unified_Autoregressive_Models_for_Personalized_CVPR_2026_paper.html)  
 **代码**: 待确认  

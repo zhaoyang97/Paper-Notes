@@ -13,8 +13,12 @@ tags:
   - "DA-GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/](https://papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/)  
 **会议**: ICML2026  
 **arXiv**: [2605.25707](https://arxiv.org/abs/2605.25707)  
 **代码**: https://AgentHijack.github.io  

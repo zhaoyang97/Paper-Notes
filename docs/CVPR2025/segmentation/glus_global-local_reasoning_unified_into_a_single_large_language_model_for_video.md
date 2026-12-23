@@ -13,8 +13,12 @@ tags:
   - "参考视频分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GLUS: Global-Local Reasoning Unified into A Single Large Language Model for Video Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/](https://papernotes.org/CVPR2025/segmentation/glus_global-local_reasoning_unified_into_a_single_large_language_model_for_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.07962](https://arxiv.org/abs/2504.07962)  
 **代码**: [https://glus-video.github.io/](https://glus-video.github.io/) (项目页)  

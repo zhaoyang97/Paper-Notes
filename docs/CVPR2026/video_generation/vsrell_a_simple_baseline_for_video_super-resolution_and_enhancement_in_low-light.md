@@ -13,8 +13,12 @@ tags:
   - "同步解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VSRELL: A Simple Baseline for Video Super-Resolution and Enhancement in Low-Light Environment
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/](https://papernotes.org/CVPR2026/video_generation/vsrell_a_simple_baseline_for_video_super-resolution_and_enhancement_in_low-light/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hui_VSRELL_A_Simple_Baseline_for_Video_Super-Resolution_and_Enhancement_in_CVPR_2026_paper.html)  
 **代码**: https://github.com/373hdj/VSRELL  

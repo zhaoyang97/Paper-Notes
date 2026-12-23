@@ -13,8 +13,12 @@ tags:
   - "在线聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Routers Learn the Geometry of Their Experts: Geometric Coupling in Sparse Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/](https://papernotes.org/NeurIPS2026/llm_efficiency/routers_learn_the_geometry_of_their_experts_geometric_coupling_in_sparse_mixture/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12476](https://arxiv.org/abs/2605.12476)  
 **OpenReview**: [https://openreview.net/forum?id=yMEUNfh0H7](https://openreview.net/forum?id=yMEUNfh0H7)  

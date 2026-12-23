@@ -13,8 +13,12 @@ tags:
   - "高精度操作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fourier Features Let Agents Learn High Precision Policies with Imitation Learning
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/](https://papernotes.org/ICML2026/robotics/fourier_features_let_agents_learn_high_precision_policies_with_imitation_learnin/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12334](https://arxiv.org/abs/2606.12334)  
 **代码**: https://fourier-il.github.io/fourier-il （项目页，含代码与视频）  

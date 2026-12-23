@@ -12,8 +12,12 @@ tags:
   - "混合策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/](https://papernotes.org/ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23008](https://arxiv.org/abs/2602.23008)  
 **代码**: [https://github.com/agent-lightning/empo2](https://github.com/agent-lightning/empo2)  

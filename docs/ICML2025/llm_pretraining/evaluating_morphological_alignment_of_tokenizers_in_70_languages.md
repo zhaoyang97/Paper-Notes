@@ -14,8 +14,12 @@ tags:
   - "语言模型性能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Morphological Alignment of Tokenizers in 70 Languages
 
+**网页版**: [https://papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/](https://papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.06378](https://arxiv.org/abs/2507.06378)  
 **代码**: [GitHub](https://github.com/catherinearnett/morphscore)  

@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Product of Experts for Visual Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/](https://papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dTYbqgvZmc](https://openreview.net/forum?id=dTYbqgvZmc)  
 **代码**: [项目页](https://product-of-experts.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "代码生成评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CrossPL: Systematic Evaluation of Large Language Models for Cross Programming Language Interoperating Code Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/](https://papernotes.org/ICLR2026/code_intelligence/crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p4ERSIzHdL](https://openreview.net/forum?id=p4ERSIzHdL)  
 **代码**: https://github.com/newxzh/crosspl （有）  

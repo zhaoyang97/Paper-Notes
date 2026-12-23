@@ -13,8 +13,12 @@ tags:
   - "时空表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral-Guided Physical Dynamics Distillation
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/](https://papernotes.org/ICLR2026/physics/spectral-guided_physical_dynamics_distillation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P6F4MxtOKp](https://openreview.net/forum?id=P6F4MxtOKp)  
 **领域**: 物理动力学建模 / 知识蒸馏  

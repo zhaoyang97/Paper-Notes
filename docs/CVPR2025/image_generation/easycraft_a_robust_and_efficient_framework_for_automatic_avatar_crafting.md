@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyCraft: A Robust and Efficient Framework for Automatic Avatar Crafting
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/](https://papernotes.org/CVPR2025/image_generation/easycraft_a_robust_and_efficient_framework_for_automatic_avatar_crafting/)  
 
 ## 一句话总结
 

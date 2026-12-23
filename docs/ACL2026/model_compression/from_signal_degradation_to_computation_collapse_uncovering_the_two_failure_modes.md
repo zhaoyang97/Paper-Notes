@@ -15,8 +15,12 @@ tags:
   - "PTQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Signal Degradation to Computation Collapse: Uncovering the Two Failure Modes of LLM Quantization
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/](https://papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19884](https://arxiv.org/abs/2604.19884)  
 **代码**: 无  

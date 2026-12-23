@@ -16,8 +16,12 @@ tags:
   - "gating mechanism"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Expressive Power of Mixture-of-Experts for Structured Complex Tasks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/](https://papernotes.org/NeurIPS2025/llm_efficiency/on_the_expressive_power_of_mixture-of-experts_for_structured_complex_tasks/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.24205](https://arxiv.org/abs/2505.24205)  
 **代码**: 无  

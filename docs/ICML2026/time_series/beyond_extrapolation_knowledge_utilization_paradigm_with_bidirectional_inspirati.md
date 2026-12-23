@@ -13,8 +13,12 @@ tags:
   - "门控融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Extrapolation: Knowledge Utilization Paradigm with Bidirectional Inspiration for Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/](https://papernotes.org/ICML2026/time_series/beyond_extrapolation_knowledge_utilization_paradigm_with_bidirectional_inspirati/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.19249](https://arxiv.org/abs/2605.19249)  
 **代码**: 待确认  

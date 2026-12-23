@@ -13,8 +13,12 @@ tags:
   - "记忆化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Local Hessian Spectral Filtering for Robust Intrinsic Dimension Estimation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/](https://papernotes.org/ICML2026/image_generation/local_hessian_spectral_filtering_for_robust_intrinsic_dimension_estimation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01221](https://arxiv.org/abs/2605.01221)  
 **代码**: 无  

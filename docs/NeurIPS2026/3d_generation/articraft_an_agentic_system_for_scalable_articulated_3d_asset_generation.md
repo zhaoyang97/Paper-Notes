@@ -13,8 +13,12 @@ tags:
   - "物理仿真数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/](https://papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15187](https://arxiv.org/abs/2605.15187)  
 **OpenReview**: [https://openreview.net/forum?id=5ygNle8IdK](https://openreview.net/forum?id=5ygNle8IdK)  

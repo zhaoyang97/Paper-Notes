@@ -13,8 +13,12 @@ tags:
   - "上下文感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cape: Context-Aware Prompt Perturbation Mechanism with Differential Privacy
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/](https://papernotes.org/ICML2025/llm_safety/cape_context-aware_prompt_perturbation_mechanism_with_differential_privacy/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.05922](https://arxiv.org/abs/2505.05922)  
 **代码**: 无  

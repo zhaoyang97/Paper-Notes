@@ -14,8 +14,12 @@ tags:
   - "mode-covering/mode-seeking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AMiD: Knowledge Distillation for LLMs with $\alpha$-mixture Assistant Distribution
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/](https://papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7WPJ0EgPdW](https://openreview.net/forum?id=7WPJ0EgPdW)  
 **代码**: [https://github.com/aailab-kaist/AMiD](https://github.com/aailab-kaist/AMiD)  

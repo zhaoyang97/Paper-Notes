@@ -14,8 +14,12 @@ tags:
   - "点云特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CATSplat: Context-Aware Transformer with Spatial Guidance for Generalizable 3D Gaussian Splatting from A Single-View Image
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/](https://papernotes.org/ICCV2025/3d_reconstruction/catsplat_contextaware_transformer_with_spatial_guidance_for/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.12906](https://arxiv.org/abs/2412.12906)  
 **代码**: [项目页](https://kuai-lab.github.io/catsplat2025)  

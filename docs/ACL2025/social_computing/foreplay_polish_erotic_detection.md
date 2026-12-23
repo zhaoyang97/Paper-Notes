@@ -13,8 +13,12 @@ tags:
   - "dataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Behind Closed Words: Creating and Investigating the forePLay Annotated Dataset for Polish Erotic Discourse
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/](https://papernotes.org/ACL2025/social_computing/foreplay_polish_erotic_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.17533](https://arxiv.org/abs/2412.17533)  
 **代码**: [GitHub](https://github.com/ZILiAT-NASK/ForePLay)  

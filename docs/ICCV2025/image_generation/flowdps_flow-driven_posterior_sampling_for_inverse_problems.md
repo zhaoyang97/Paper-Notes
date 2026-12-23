@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowDPS: Flow-Driven Posterior Sampling for Inverse Problems
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/](https://papernotes.org/ICCV2025/image_generation/flowdps_flow-driven_posterior_sampling_for_inverse_problems/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.08136](https://arxiv.org/abs/2503.08136)  
 **代码**: [GitHub](https://github.com/FlowDPS-Inverse/FlowDPS)  

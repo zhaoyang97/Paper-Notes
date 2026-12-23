@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thermally Activated Dual-Modal Adversarial Clothing against AI Surveillance Systems
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/](https://papernotes.org/CVPR2026/llm_safety/thermally_activated_dual-modal_adversarial_clothing_against_ai_surveillance_syst/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.09829](https://arxiv.org/abs/2511.09829)  
 **代码**: 无（仅补充材料含视频 demo）  

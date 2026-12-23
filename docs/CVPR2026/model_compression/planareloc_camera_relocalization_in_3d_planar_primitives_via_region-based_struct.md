@@ -13,8 +13,12 @@ tags:
   - "轻量化地图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanaReLoc: Camera Relocalization in 3D Planar Primitives via Region-Based Structure Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/](https://papernotes.org/CVPR2026/model_compression/planareloc_camera_relocalization_in_3d_planar_primitives_via_region-based_struct/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.20818](https://arxiv.org/abs/2603.20818)  
 **代码**: [https://github.com/3dv-casia/PlanaReLoc](https://github.com/3dv-casia/PlanaReLoc) (有，代码六月发布，数据集已发布)  

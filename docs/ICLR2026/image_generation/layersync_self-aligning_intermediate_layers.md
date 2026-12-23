@@ -13,8 +13,12 @@ tags:
   - "表征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayerSync: Self-aligning Intermediate Layers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/](https://papernotes.org/ICLR2026/image_generation/layersync_self-aligning_intermediate_layers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4itprlvbRQ](https://openreview.net/forum?id=4itprlvbRQ)  
 **代码**: https://github.com/vita-epfl/LayerSync.git  

@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAWM-Mamba: A Unified Model for Infrared-Visible Image Fusion and Compound Adverse Weather Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/](https://papernotes.org/CVPR2025/autonomous_driving/cawm-mamba_a_unified_model_for_infrared-visible_image_fusion_and_compound_advers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.02560](https://arxiv.org/abs/2603.02560)  
 **代码**: [GitHub](https://github.com/Feecuin/CAWM-Mamba)  

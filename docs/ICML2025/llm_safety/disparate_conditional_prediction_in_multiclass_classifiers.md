@@ -13,8 +13,12 @@ tags:
   - "线性规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disparate Conditional Prediction in Multiclass Classifiers
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/](https://papernotes.org/ICML2025/llm_safety/disparate_conditional_prediction_in_multiclass_classifiers/)  
 **会议**: ICML 2025  
 **arXiv**: [2206.03234](https://arxiv.org/abs/2206.03234)  
 **代码**: [sivansabato/DCPmulticlass](https://github.com/sivansabato/DCPmulticlass)  

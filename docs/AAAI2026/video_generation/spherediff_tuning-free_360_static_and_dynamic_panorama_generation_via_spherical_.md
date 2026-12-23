@@ -12,8 +12,12 @@ tags:
   - "VR/AR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/](https://papernotes.org/AAAI2026/video_generation/spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2504.14396](https://arxiv.org/abs/2504.14396)  
 **代码**: [https://github.com/pmh9960/SphereDiff](https://github.com/pmh9960/SphereDiff)  

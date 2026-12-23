@@ -13,8 +13,12 @@ tags:
   - "音频大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Cross-Species Neural Foundation Model for End-to-End Speech Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/](https://papernotes.org/ICLR2026/computational_biology/a_cross-species_neural_foundation_model_for_end-to-end_speech_decoding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Lp1noMpMUG](https://openreview.net/forum?id=Lp1noMpMUG)  
 **领域**: 计算神经科学 / 脑机接口 / 多模态对齐  

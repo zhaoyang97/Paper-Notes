@@ -13,8 +13,12 @@ tags:
   - "20 Questions"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BED-LLM: Intelligent Information Gathering with LLMs and Bayesian Experimental Design
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/](https://papernotes.org/ICLR2026/llm_agent/bed-llm_intelligent_information_gathering_with_llms_and_bayesian_experimental_de/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qyylZMLYT8](https://openreview.net/forum?id=qyylZMLYT8)  
 **代码**: 待确认  

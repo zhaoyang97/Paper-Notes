@@ -13,8 +13,12 @@ tags:
   - "相位转变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Language Models Use Their Depth Efficiently?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/](https://papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.13898](https://arxiv.org/abs/2505.13898)  
 **代码**: [https://github.com/robertcsordas/llm_effective_depth](https://github.com/robertcsordas/llm_effective_depth)  

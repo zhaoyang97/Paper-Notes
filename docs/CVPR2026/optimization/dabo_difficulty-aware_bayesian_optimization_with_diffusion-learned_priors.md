@@ -13,8 +13,12 @@ tags:
   - "PFN 代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DABO: Difficulty-Aware Bayesian Optimization with Diffusion-Learned Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/](https://papernotes.org/CVPR2026/optimization/dabo_difficulty-aware_bayesian_optimization_with_diffusion-learned_priors/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_DABO_Difficulty-Aware_Bayesian_Optimization_with_Diffusion-Learned_Priors_CVPR_2026_paper.html)  
 **代码**: 未公开  

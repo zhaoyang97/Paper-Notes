@@ -13,8 +13,12 @@ tags:
   - "蒙特卡洛推断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Shoot First, Ask Questions Later? Building Rational Agents that Explore and Act Like People
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/](https://papernotes.org/ICLR2026/llm_agent/shoot_first_ask_questions_later_building_rational_agents_that_explore_and_act_li/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.20886](https://arxiv.org/abs/2510.20886)  
 **代码**: [项目页面](https://gabegrand.github.io/battleship)  

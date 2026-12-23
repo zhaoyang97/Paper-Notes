@@ -13,8 +13,12 @@ tags:
   - "视图合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations
 
+**网页版**: [https://papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/](https://papernotes.org/AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.11255](https://arxiv.org/abs/2612.11255)  
 **代码**: [https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project](https://machineperceptionlab.github.io/FlowPlanar-SLAM-Project)  

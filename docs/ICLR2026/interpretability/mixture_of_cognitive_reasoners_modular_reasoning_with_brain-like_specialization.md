@@ -13,8 +13,12 @@ tags:
   - "因果消融"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mixture of Cognitive Reasoners: Modular Reasoning with Brain-Like Specialization
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/](https://papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m3jztlHDmG](https://openreview.net/forum?id=m3jztlHDmG)  
 **代码**: [cognitive-reasoners.epfl.ch](https://cognitive-reasoners.epfl.ch)  

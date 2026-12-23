@@ -13,8 +13,12 @@ tags:
   - "coarse-to-fine"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient and Training-Free Single-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/efficient_and_training-free_single-image_diffusion_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2606.04299](https://arxiv.org/abs/2606.04299)  
 **代码**: https://haojunqiu.github.io/efficient-SID/ (有)  

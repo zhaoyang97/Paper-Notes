@@ -13,8 +13,12 @@ tags:
   - "缓解策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classifier-Free Guidance inside the Attraction Basin May Cause Memorization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/](https://papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.16738](https://arxiv.org/abs/2411.16738)  
 **代码**: [https://github.com/SonyResearch/mitigating_memorization](https://github.com/SonyResearch/mitigating_memorization)  

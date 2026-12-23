@@ -13,8 +13,12 @@ tags:
   - "Cold-start"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Radial Neighborhood Smoothing Recommender System
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/](https://papernotes.org/NeurIPS2025/recommender/radial_neighborhood_smoothing_recommender_system/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.09952](https://arxiv.org/abs/2507.09952)  
 **代码**: 待确认  

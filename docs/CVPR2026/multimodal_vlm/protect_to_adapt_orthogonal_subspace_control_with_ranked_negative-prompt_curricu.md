@@ -13,8 +13,12 @@ tags:
   - "少样本动作识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Protect to Adapt: Orthogonal Subspace Control with Ranked Negative-Prompt Curriculum for Few-Shot Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/](https://papernotes.org/CVPR2026/multimodal_vlm/protect_to_adapt_orthogonal_subspace_control_with_ranked_negative-prompt_curricu/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qi_Protect_to_Adapt_Orthogonal_Subspace_Control_with_Ranked_Negative-Prompt_Curriculum_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "视觉模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Asymmetric Quantization: Hidden Symmetry in Vision Model Weights
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/](https://papernotes.org/CVPR2026/vlm_efficiency/rethinking_asymmetric_quantization_hidden_symmetry_in_vision_model_weights/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mori_Rethinking_Asymmetric_Quantization_Hidden_Symmetry_in_Vision_Model_Weights_CVPR_2026_paper.html)  
 **代码**: 待确认  

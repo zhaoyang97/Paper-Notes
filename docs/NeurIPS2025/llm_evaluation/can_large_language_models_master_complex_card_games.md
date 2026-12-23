@@ -13,8 +13,12 @@ tags:
   - "通用能力保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Large Language Models Master Complex Card Games?
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/](https://papernotes.org/NeurIPS2025/llm_evaluation/can_large_language_models_master_complex_card_games/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.01328](https://arxiv.org/abs/2509.01328)  
 **代码**: [https://github.com/THUDM/LLM4CardGame](https://github.com/THUDM/LLM4CardGame)  

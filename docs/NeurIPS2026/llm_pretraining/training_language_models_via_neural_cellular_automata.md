@@ -13,8 +13,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training Language Models via Neural Cellular Automata
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/](https://papernotes.org/NeurIPS2026/llm_pretraining/training_language_models_via_neural_cellular_automata/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.10055](https://arxiv.org/abs/2603.10055)  
 **OpenReview**: [https://openreview.net/forum?id=3ryTlHkGEr](https://openreview.net/forum?id=3ryTlHkGEr)  

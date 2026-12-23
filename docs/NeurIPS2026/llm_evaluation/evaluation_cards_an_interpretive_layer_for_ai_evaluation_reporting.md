@@ -14,8 +14,12 @@ tags:
   - "评测卡片"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/](https://papernotes.org/NeurIPS2026/llm_evaluation/evaluation_cards_an_interpretive_layer_for_ai_evaluation_reporting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.09809](https://arxiv.org/abs/2606.09809)  
 **OpenReview**: [https://openreview.net/forum?id=jGvGY7wh7Q](https://openreview.net/forum?id=jGvGY7wh7Q)  

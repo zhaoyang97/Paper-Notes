@@ -14,8 +14,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Submodular Benchmark Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/](https://papernotes.org/NeurIPS2026/optimization/submodular_benchmark_selection/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.02209](https://arxiv.org/abs/2605.02209)  
 **OpenReview**: [https://openreview.net/forum?id=a2E0uvY4DZ](https://openreview.net/forum?id=a2E0uvY4DZ)  

@@ -13,8 +13,12 @@ tags:
   - "相机可控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image using Latent Video Diffusion
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12008](https://arxiv.org/abs/2403.12008)  
 **代码**: 有 (项目页面)  

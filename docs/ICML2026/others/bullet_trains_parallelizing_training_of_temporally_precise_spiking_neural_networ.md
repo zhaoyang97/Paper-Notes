@@ -12,8 +12,12 @@ tags:
   - "神经形态计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bullet Trains: Parallelizing Training of Temporally Precise Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/](https://papernotes.org/ICML2026/others/bullet_trains_parallelizing_training_of_temporally_precise_spiking_neural_networ/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.13283](https://arxiv.org/abs/2603.13283)  
 **代码**: https://github.com/ToddMorrill/snn-bullet-trains  

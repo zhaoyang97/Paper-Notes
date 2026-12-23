@@ -13,8 +13,12 @@ tags:
   - "多智能体协作"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/](https://papernotes.org/ICLR2027/llm_agent/evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.04280](https://arxiv.org/abs/2609.04280)  
 **OpenReview**: [https://openreview.net/forum?id=tNNCBiSaC9](https://openreview.net/forum?id=tNNCBiSaC9)  

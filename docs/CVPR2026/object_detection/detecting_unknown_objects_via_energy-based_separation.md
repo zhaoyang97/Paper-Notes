@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Unknown Objects via Energy-Based Separation for Open World Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/](https://papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29954](https://arxiv.org/abs/2603.29954)  
 **代码**: 无  

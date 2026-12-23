@@ -14,8 +14,12 @@ tags:
   - "Video-3D Unification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Sequence-to-Sequence Generative Neural Rendering
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/](https://papernotes.org/ICLR2026/3d_reconstruction/scaling_sequence-to-sequence_generative_neural_rendering/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04236](https://arxiv.org/abs/2510.04236)  
 **代码**: [Project Page](https://shikun.io/projects/kaleido)  

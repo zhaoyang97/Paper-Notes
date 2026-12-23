@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magical: Medical Lay Language Generation via Semantic Invariance and Layperson-tailored Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/](https://papernotes.org/NeurIPS2025/medical_imaging/magical_medical_lay_language_generation_via_semantic_invariance_and_layperson-ta/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.08730](https://arxiv.org/abs/2508.08730)  
 **代码**: [GitHub](https://github.com/tianlwang/Magical.git)  

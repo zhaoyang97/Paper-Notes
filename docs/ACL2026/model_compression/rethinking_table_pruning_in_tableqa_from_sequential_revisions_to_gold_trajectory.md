@@ -13,8 +13,12 @@ tags:
   - "beam search"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Table Pruning in TableQA: From Sequential Revisions to Gold Trajectory-Supervised Parallel Search
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/](https://papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2601.03851](https://arxiv.org/abs/2601.03851)  
 **代码**: 无  

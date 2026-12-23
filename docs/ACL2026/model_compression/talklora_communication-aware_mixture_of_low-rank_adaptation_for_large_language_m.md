@@ -14,8 +14,12 @@ tags:
   - "Talking Module"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TalkLoRA: Communication-Aware Mixture of Low-Rank Adaptation for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/](https://papernotes.org/ACL2026/model_compression/talklora_communication-aware_mixture_of_low-rank_adaptation_for_large_language_m/)  
 **会议**: ACL2026  
 **arXiv**: [2604.06291](https://arxiv.org/abs/2604.06291)  
 **代码**: [GitHub](https://github.com/why0129/TalkLoRA)  

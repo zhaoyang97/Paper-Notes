@@ -12,8 +12,12 @@ tags:
   - "内在动机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Empowered Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/](https://papernotes.org/ICLR2027/reinforcement_learning/scaling_empowered_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.13002](https://arxiv.org/abs/2610.13002)  
 **OpenReview**: [https://openreview.net/forum?id=xfUuHllNd9](https://openreview.net/forum?id=xfUuHllNd9)  

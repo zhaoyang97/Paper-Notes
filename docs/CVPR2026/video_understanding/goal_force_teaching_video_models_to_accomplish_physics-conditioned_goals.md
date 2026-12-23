@@ -13,8 +13,12 @@ tags:
   - "Causal Reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoalForce: Teaching Video Models to Accomplish Physics-Conditioned Goals
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/](https://papernotes.org/CVPR2026/video_understanding/goal_force_teaching_video_models_to_accomplish_physics-conditioned_goals/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.05848](https://arxiv.org/abs/2601.05848)  
 **代码**: [goal-force.github.io](https://goal-force.github.io/)  

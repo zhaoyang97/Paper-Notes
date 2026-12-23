@@ -13,8 +13,12 @@ tags:
   - "语音合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Audio Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/continuous_audio_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=MFrJ3NzA5H](https://openreview.net/forum?id=MFrJ3NzA5H)  
 **代码**: https://github.com/kyutai-labs/pocket-tts （Pocket TTS）  

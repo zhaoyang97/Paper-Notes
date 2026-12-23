@@ -13,8 +13,12 @@ tags:
   - "目标投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Listwise Policy Optimization: Group-based RLVR as Target-Projection on the LLM Response Simplex
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/](https://papernotes.org/NeurIPS2026/llm_reasoning/listwise_policy_optimization_group_based_rlvr_as_target_projection_on_the_l/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.06139](https://arxiv.org/abs/2605.06139)  
 **论文**: [https://arxiv.org/abs/2605.06139](https://arxiv.org/abs/2605.06139)  

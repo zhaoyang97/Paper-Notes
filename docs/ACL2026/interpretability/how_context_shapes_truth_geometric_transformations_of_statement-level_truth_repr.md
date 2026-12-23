@@ -13,8 +13,12 @@ tags:
   - "相对幅度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Context Shapes Truth: Geometric Transformations of Statement-level Truth Representations in LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/](https://papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/)  
 **会议**: ACL2026  
 **arXiv**: [2601.06599](https://arxiv.org/abs/2601.06599)  
 **代码**: 有（论文页脚注提供）  

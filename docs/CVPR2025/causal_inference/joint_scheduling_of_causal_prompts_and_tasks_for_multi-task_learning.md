@@ -13,8 +13,12 @@ tags:
   - "虚假相关消除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Scheduling of Causal Prompts and Tasks for Multi-Task Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/](https://papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/)  
 **会议**: CVPR 2025  
 **代码**: 未公开  
 **领域**: 因果推理 / 多任务学习 / 视觉语言模型  

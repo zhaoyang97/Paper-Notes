@@ -13,8 +13,12 @@ tags:
   - "免训练采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative View Stitching
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/](https://papernotes.org/ICLR2026/video_generation/generative_view_stitching/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fpQpQbFPCU](https://openreview.net/forum?id=fpQpQbFPCU)  
 **代码**: [https://andrewsonga.github.io/gvs/](https://andrewsonga.github.io/gvs/)（项目主页，含视频结果）  

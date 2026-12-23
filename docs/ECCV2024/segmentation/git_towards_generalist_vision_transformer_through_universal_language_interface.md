@@ -13,8 +13,12 @@ tags:
   - "auto-regressive"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GiT: Towards Generalist Vision Transformer through Universal Language Interface
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.09394](https://arxiv.org/abs/2403.09394)  
 **代码**: [https://github.com/Haiyang-W/GiT](https://github.com/Haiyang-W/GiT)  

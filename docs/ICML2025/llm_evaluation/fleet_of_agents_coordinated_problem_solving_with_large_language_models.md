@@ -13,8 +13,12 @@ tags:
   - "探索利用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fleet of Agents: Coordinated Problem Solving with Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/](https://papernotes.org/ICML2025/llm_evaluation/fleet_of_agents_coordinated_problem_solving_with_large_language_models/)  
 **会议**: ICML2025  
 **arXiv**: [2405.06691](https://arxiv.org/abs/2405.06691)  
 **代码**: [GitHub - FoA](https://github.com/au-clan/FoA)  

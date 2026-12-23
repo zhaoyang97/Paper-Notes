@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ComparisonQA: Evaluating Factuality Robustness of LLMs Through Knowledge Frequency Control and Uncertainty
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/](https://papernotes.org/ACL2025/llm_safety/comparisonqa_evaluating_factuality_robustness_of_llms_through_knowledge_frequenc/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.20251](https://arxiv.org/abs/2412.20251)  
 **代码**: [https://github.com/HKUST-KnowComp/ComparisonQA](https://github.com/HKUST-KnowComp/ComparisonQA)  

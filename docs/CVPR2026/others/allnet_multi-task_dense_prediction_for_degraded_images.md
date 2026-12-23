@@ -12,8 +12,12 @@ tags:
   - "跨任务协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ALLNet: Multi-task Dense Prediction for Degraded Images
 
+**网页版**: [https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/](https://papernotes.org/CVPR2026/others/allnet_multi-task_dense_prediction_for_degraded_images/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_ALLNet_Multi-task_Dense_Prediction_for_Degraded_Images_CVPR_2026_paper.html)  
 **代码**: 未公开  

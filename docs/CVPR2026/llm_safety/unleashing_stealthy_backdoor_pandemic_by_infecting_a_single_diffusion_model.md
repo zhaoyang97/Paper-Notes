@@ -13,8 +13,12 @@ tags:
   - "触发器优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unleashing Stealthy Backdoor Pandemic by Infecting a Single Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/](https://papernotes.org/CVPR2026/llm_safety/unleashing_stealthy_backdoor_pandemic_by_infecting_a_single_diffusion_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Al_Nahian_Unleashing_Stealthy_Backdoor_Pandemic_by_Infecting_a_Single_Diffusion_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/ML-Security-Research-LAB/Eidolon  

@@ -7,7 +7,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Weight Regularization for Low-Rank Continual Learning
+
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/](https://papernotes.org/ICLR2026/model_compression/revisiting_weight_regularization_for_low-rank_continual_learning/)  
 
 ## 基本信息
 

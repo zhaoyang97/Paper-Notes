@@ -13,8 +13,12 @@ tags:
   - "环境光归一化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhaSR: Generalized Image Shadow Removal with Physically Aligned Priors
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/](https://papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.17470](https://arxiv.org/abs/2601.17470)  
 **代码**: [https://github.com/ming053l/PhaSR](https://github.com/ming053l/PhaSR)  

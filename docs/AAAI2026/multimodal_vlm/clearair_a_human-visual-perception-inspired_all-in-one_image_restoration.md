@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClearAIR: A Human-Visual-Perception-Inspired All-in-One Image Restoration
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/](https://papernotes.org/AAAI2026/multimodal_vlm/clearair_a_human-visual-perception-inspired_all-in-one_image_restoration/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.02763](https://arxiv.org/abs/2601.02763)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "损失掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning-Trace Collapse: Evaluating the Loss of Explicit Reasoning During Fine-Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/](https://papernotes.org/NeurIPS2026/llm_reasoning/reasoning-trace_collapse_evaluating_the_loss_of_explicit_reasoning_during_fine-t/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.21127](https://arxiv.org/abs/2605.21127)  
 **代码**: [https://github.com/itsluketwist/thinkpack](https://github.com/itsluketwist/thinkpack)  

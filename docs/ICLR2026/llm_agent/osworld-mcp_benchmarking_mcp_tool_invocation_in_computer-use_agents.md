@@ -13,8 +13,12 @@ tags:
   - "评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSWorld-MCP: Benchmarking MCP Tool Invocation in Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/osworld-mcp_benchmarking_mcp_tool_invocation_in_computer-use_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rceD6wwt4B](https://openreview.net/forum?id=rceD6wwt4B)  
 **代码**: https://osworld-mcp.github.io  

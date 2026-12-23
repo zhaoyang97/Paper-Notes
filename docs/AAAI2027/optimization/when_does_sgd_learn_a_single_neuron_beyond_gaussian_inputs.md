@@ -13,8 +13,12 @@ tags:
   - "零偏变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Does SGD Learn a Single Neuron beyond Gaussian Inputs?
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/](https://papernotes.org/AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs/)  
 **会议**: AAAI 2027（作者自报录用，未独立核实）  
 **arXiv**: [2612.11027](https://arxiv.org/abs/2612.11027)  
 **领域**: 优化/理论  

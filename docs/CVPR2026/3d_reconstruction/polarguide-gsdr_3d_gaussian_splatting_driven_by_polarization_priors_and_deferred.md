@@ -13,8 +13,12 @@ tags:
   - "法线估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PolarGuide-GSDR: 3D Gaussian Splatting Driven by Polarization Priors and Deferred Reflection for Real-World Reflective Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/](https://papernotes.org/CVPR2026/3d_reconstruction/polarguide-gsdr_3d_gaussian_splatting_driven_by_polarization_priors_and_deferred/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shan_PolarGuide-GSDR_3D_Gaussian_Splatting_Driven_by_Polarization_Priors_and_Deferred_CVPR_2026_paper.html)  
 **代码**: 待确认  

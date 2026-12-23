@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occlusion-Aware SORT: Observing Occlusion for Robust Multi-Object Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/](https://papernotes.org/CVPR2026/video_understanding/occlusion-aware_sort_observing_occlusion_for_robust_multi-object_tracking/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.06034](https://arxiv.org/abs/2603.06034)  
 **代码**: 无  

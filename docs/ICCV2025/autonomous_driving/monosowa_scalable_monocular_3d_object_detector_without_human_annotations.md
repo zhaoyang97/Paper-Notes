@@ -13,8 +13,12 @@ tags:
   - "无人工标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MonoSOWA: Scalable Monocular 3D Object Detector Without Human Annotations
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/](https://papernotes.org/ICCV2025/autonomous_driving/monosowa_scalable_monocular_3d_object_detector_without_human_annotations/)  
 **会议**: ICCV2025  
 **arXiv**: [2501.09481](https://arxiv.org/abs/2501.09481)  
 **代码**: [github.com/jskvrna/MonoSOWA](https://github.com/jskvrna/MonoSOWA)  

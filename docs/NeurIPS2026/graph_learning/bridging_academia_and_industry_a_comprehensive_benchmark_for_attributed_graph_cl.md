@@ -13,8 +13,12 @@ tags:
   - "无监督结构指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Academia and Industry: A Comprehensive Benchmark for Attributed Graph Clustering
 
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/](https://papernotes.org/NeurIPS2026/graph_learning/bridging_academia_and_industry_a_comprehensive_benchmark_for_attributed_graph_cl/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08519](https://arxiv.org/abs/2602.08519)  
 **OpenReview**: [https://openreview.net/forum?id=qBpyipVo0p](https://openreview.net/forum?id=qBpyipVo0p)  

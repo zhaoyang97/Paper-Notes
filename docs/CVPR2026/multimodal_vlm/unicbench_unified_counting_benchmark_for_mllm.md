@@ -13,8 +13,12 @@ tags:
   - "stratified difficulty"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNICBench: UNIfied Counting Benchmark for MLLM
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/](https://papernotes.org/CVPR2026/multimodal_vlm/unicbench_unified_counting_benchmark_for_mllm/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00595](https://arxiv.org/abs/2603.00595)  
 **代码**: 公开评估工具包  

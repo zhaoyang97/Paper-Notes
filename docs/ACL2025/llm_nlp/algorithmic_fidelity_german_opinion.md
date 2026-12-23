@@ -14,8 +14,12 @@ tags:
   - "political bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Algorithmic Fidelity of Large Language Models in Generating Synthetic German Public Opinions: A Case Study
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/](https://papernotes.org/ACL2025/llm_nlp/algorithmic_fidelity_german_opinion/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13169](https://arxiv.org/abs/2412.13169)  
 **代码**: [soda-lmu/llm-opinion-german](https://github.com/soda-lmu/llm-opinion-german)  

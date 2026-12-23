@@ -13,8 +13,12 @@ tags:
   - "随机环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResiliBench: Evaluating Agentic Workflow Adaptation in Stochastic Environments
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/](https://papernotes.org/ICLR2026/llm_evaluation/resilibench_evaluating_agentic_workflow_adaptation_in_stochastic_environments/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KTZ56LG7jZ](https://openreview.net/forum?id=KTZ56LG7jZ)  
 **代码**: https://github.com/Archer222arc/ResiliBench  

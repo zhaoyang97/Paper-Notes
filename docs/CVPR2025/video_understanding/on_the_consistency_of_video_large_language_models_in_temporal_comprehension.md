@@ -13,8 +13,12 @@ tags:
   - "指令微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Consistency of Video Large Language Models in Temporal Comprehension
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/](https://papernotes.org/CVPR2025/video_understanding/on_the_consistency_of_video_large_language_models_in_temporal_comprehension/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12951](https://arxiv.org/abs/2411.12951)  
 **代码**: [github](https://github.com/minjoong507/Consistency-of-Video-LLM)  

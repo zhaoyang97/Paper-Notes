@@ -14,8 +14,12 @@ tags:
   - "选择性分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Confidence Regularization for Multimodal Failure Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/](https://papernotes.org/CVPR2026/medical_imaging/adaptive_confidence_regularization_for_multimodal_failure_detection/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.02200](https://arxiv.org/abs/2603.02200)  
 **代码**: [mona4399/ACR](https://github.com/mona4399/ACR)  

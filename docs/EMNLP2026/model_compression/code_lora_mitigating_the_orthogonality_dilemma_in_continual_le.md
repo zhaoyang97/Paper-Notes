@@ -13,8 +13,12 @@ tags:
   - "语义路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDe-LoRA: Mitigating the Orthogonality Dilemma in Continual Learning of LLMs via Knowledge Consolidation and Decoupling
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/](https://papernotes.org/EMNLP2026/model_compression/code_lora_mitigating_the_orthogonality_dilemma_in_continual_le/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1188/)  
 **代码**: [https://github.com/Estrellajer/CoDe-LoRA](https://github.com/Estrellajer/CoDe-LoRA)  

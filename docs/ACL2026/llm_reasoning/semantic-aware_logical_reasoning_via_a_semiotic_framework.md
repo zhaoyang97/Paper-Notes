@@ -13,8 +13,12 @@ tags:
   - "多视角推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Aware Logical Reasoning via a Semiotic Framework
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/](https://papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.24765](https://arxiv.org/abs/2509.24765)  
 **代码**: [GitHub](https://github.com/AI4SS/Logic-Agent)  

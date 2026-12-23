@@ -14,8 +14,12 @@ tags:
   - "遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/](https://papernotes.org/ICLR2026/learning_theory/a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Lkndkxeemx](https://openreview.net/forum?id=Lkndkxeemx)  
 **代码**: 待确认（补充材料含源码）  

@@ -13,8 +13,12 @@ tags:
   - "合成噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-KFC: Data-Free Preconditioning for Privacy-Preserving Deep Learning
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/](https://papernotes.org/ICML2026/medical_imaging/dp-kfc_data-free_preconditioning_for_privacy-preserving_deep_learning/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13418](https://arxiv.org/abs/2605.13418)  
 **代码**: https://github.com/molinamarcvdb/DP-KFC （有）  

@@ -14,8 +14,12 @@ tags:
   - "ParaRL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMaDA-Parallel: Multimodal Large Diffusion Language Models for Thinking-Aware Editing and Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/](https://papernotes.org/ICLR2026/image_generation/mmada-parallel_multimodal_large_diffusion_language_models_for_thinking-aware_edi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mkQAd11ovn](https://openreview.net/forum?id=mkQAd11ovn)  
 **代码**: [MMaDA-Parallel (HuggingFace + GitHub)](https://huggingface.co/MMaDA-Parallel-Model)  

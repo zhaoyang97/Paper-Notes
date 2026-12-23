@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HoWToBench: Holistic Evaluation for LLM's Capability in Human-level Writing using Tree of Writing
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/](https://papernotes.org/ACL2026/llm_evaluation/howtobench_holistic_evaluation_for_llms_capability_in_human-level_writing_using_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.19071](https://arxiv.org/abs/2604.19071)  
 **代码**: https://github.com/ZhuoerFeng/ACL2026-Tree-of-Writing (有)  

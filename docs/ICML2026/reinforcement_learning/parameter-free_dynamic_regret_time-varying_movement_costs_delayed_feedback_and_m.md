@@ -13,8 +13,12 @@ tags:
   - "无约束 OCO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parameter-free Dynamic Regret: Time-varying Movement Costs, Delayed Feedback, and Memory
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/](https://papernotes.org/ICML2026/reinforcement_learning/parameter-free_dynamic_regret_time-varying_movement_costs_delayed_feedback_and_m/)  
 **会议**: ICML2026  
 **arXiv**: [2602.06902](https://arxiv.org/abs/2602.06902)  
 **代码**: 无（理论论文）  

@@ -13,8 +13,12 @@ tags:
   - "读取预算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WikiSetRisk: Bounded Graph-Conditioned Evidence-Set Retrieval for LLM-Compiled Wikis
 
+**网页版**: [https://papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/](https://papernotes.org/AAAI2027/information_retrieval/wikisetrisk_bounded_graph-conditioned_evidence-set_retrieval_for_llm-compiled_wi/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09466](https://arxiv.org/abs/2612.09466)  
 **领域**: 信息检索/RAG  

@@ -13,8 +13,12 @@ tags:
   - "linear synthesis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytica: Soft Propositional Reasoning for Robust and Scalable LLM-Driven Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/](https://papernotes.org/ICLR2026/llm_reasoning/analytica_soft_propositional_reasoning_for_robust_and_scalable_llm-driven_analys/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9cFT6u82uh](https://openreview.net/forum?id=9cFT6u82uh)  
 **代码**: [https://github.com/chengjunyan1/analytica](https://github.com/chengjunyan1/analytica)  

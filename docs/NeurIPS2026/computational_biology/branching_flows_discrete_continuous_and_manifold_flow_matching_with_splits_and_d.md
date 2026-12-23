@@ -13,8 +13,12 @@ tags:
   - "小分子生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Branching Flows: Discrete, Continuous, and Manifold Flow Matching with Splits and Deletions
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/](https://papernotes.org/NeurIPS2026/computational_biology/branching_flows_discrete_continuous_and_manifold_flow_matching_with_splits_and_d/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2511.09465](https://arxiv.org/abs/2511.09465)  
 **代码**: [https://github.com/MurrellGroup/Onion.jl](https://github.com/MurrellGroup/Onion.jl)  

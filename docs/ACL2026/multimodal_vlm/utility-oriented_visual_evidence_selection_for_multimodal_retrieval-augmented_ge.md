@@ -13,8 +13,12 @@ tags:
   - "检索重排"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/](https://papernotes.org/ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge/)  
 **会议**: ACL2026  
 **arXiv**: [2605.13277](https://arxiv.org/abs/2605.13277)  
 **代码**: https://github.com/Hcnaeg/utility-mrag  

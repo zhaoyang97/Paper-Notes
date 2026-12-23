@@ -13,8 +13,12 @@ tags:
   - "模型排行榜分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarks Are Not Atomic: Composition-Aware LLM Evaluation using BenchHub
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/](https://papernotes.org/NeurIPS2026/llm_evaluation/benchmarks_are_not_atomic_composition-aware_llm_evaluation_using_benchhub/)  
 **会议**: NeurIPS 2026 Datasets and Benchmarks Track  
 **arXiv**: [2506.00482](https://arxiv.org/abs/2506.00482)  
 **代码**: [https://github.com/rladmstn1714/BenchHub](https://github.com/rladmstn1714/BenchHub)  

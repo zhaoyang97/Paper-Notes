@@ -13,8 +13,12 @@ tags:
   - "Python代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAD-Recode: Reverse Engineering CAD Code from Point Clouds
 
+**网页版**: [https://papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/](https://papernotes.org/ICCV2025/interpretability/cad-recode_reverse_engineering_cad_code_from_point_clouds/)  
 **会议**: ICCV2025  
 **arXiv**: [2412.14042](https://arxiv.org/abs/2412.14042)  
 **代码**: [filaPro/cad-recode](https://github.com/filaPro/cad-recode)  

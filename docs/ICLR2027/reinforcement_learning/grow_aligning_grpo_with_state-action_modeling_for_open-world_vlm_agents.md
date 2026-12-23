@@ -13,8 +13,12 @@ tags:
   - "Minecraft"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/](https://papernotes.org/ICLR2027/reinforcement_learning/grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20246](https://arxiv.org/abs/2605.20246)  
 **OpenReview**: [https://openreview.net/forum?id=UTxsBmHmKL](https://openreview.net/forum?id=UTxsBmHmKL)  

@@ -13,8 +13,12 @@ tags:
   - "参考表达分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # F-LMM: Grounding Frozen Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/](https://papernotes.org/CVPR2025/segmentation/f-lmm_grounding_frozen_large_multimodal_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.05821](https://arxiv.org/abs/2406.05821)  
 **代码**: [https://github.com/wusize/F-LMM](https://github.com/wusize/F-LMM)  

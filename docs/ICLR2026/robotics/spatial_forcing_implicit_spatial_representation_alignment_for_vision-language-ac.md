@@ -13,8 +13,12 @@ tags:
   - "3D基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Forcing: Implicit Spatial Representation Alignment for Vision-language-action Model
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/](https://papernotes.org/ICLR2026/robotics/spatial_forcing_implicit_spatial_representation_alignment_for_vision-language-ac/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=euMVC1DO4k](https://openreview.net/forum?id=euMVC1DO4k)  
 **论文**: [https://spatial-forcing.github.io/](https://spatial-forcing.github.io/)  

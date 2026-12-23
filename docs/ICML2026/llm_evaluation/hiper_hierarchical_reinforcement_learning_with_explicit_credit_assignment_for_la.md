@@ -13,8 +13,12 @@ tags:
   - "GAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPER: Hierarchical Reinforcement Learning with Explicit Credit Assignment for Large Language Model Agents
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/](https://papernotes.org/ICML2026/llm_evaluation/hiper_hierarchical_reinforcement_learning_with_explicit_credit_assignment_for_la/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.16165](https://arxiv.org/abs/2602.16165)  
 **代码**: 论文提供 Project Page 与 Code 链接（具体仓库地址见原文）  

@@ -13,8 +13,12 @@ tags:
   - "Geometric Feature"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/back_to_point_exploring_point-language_models_for_zero-shot_3d_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Back to Point: Exploring Point-Language Models for Zero-Shot 3D Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/back_to_point_exploring_point-language_models_for_zero-shot_3d_anomaly_detection/](https://papernotes.org/CVPR2026/object_detection/back_to_point_exploring_point-language_models_for_zero-shot_3d_anomaly_detection/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.21511](https://arxiv.org/abs/2603.21511)  
 **代码**: [https://github.com/wistful-8029/BTP-3DAD](https://github.com/wistful-8029/BTP-3DAD)  

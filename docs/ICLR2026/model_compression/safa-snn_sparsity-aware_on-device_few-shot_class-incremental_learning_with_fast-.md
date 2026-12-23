@@ -13,8 +13,12 @@ tags:
   - "零阶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAFA-SNN: 面向端侧小样本类增量学习的稀疏感知快速自适应脉冲神经网络
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/](https://papernotes.org/ICLR2026/model_compression/safa-snn_sparsity-aware_on-device_few-shot_class-incremental_learning_with_fast-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9jcB40wjk3](https://openreview.net/forum?id=9jcB40wjk3)  
 **代码**: https://github.com/ZhangHuiJing2020/SAFA-SNN  

@@ -13,8 +13,12 @@ tags:
   - "潜在视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERUPT: Efficient Rendering with Unposed Patch Transformer
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/](https://papernotes.org/CVPR2025/3d_reconstruction/erupt_efficient_rendering_with_unposed_patch_transformer/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.24374](https://arxiv.org/abs/2503.24374)  
 **代码**: 无（提供数据集 MSVS-1M）  

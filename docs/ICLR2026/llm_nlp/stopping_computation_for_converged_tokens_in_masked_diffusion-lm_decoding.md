@@ -13,8 +13,12 @@ tags:
   - "KV Cache"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stopping Computation for Converged Tokens in Masked Diffusion-LM Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/](https://papernotes.org/ICLR2026/llm_nlp/stopping_computation_for_converged_tokens_in_masked_diffusion-lm_decoding/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.06412](https://arxiv.org/abs/2602.06412)  
 **代码**: [https://daioba.github.io/surelock](https://daioba.github.io/surelock)  

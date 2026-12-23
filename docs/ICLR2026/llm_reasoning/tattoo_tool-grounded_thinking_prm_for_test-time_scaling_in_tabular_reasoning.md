@@ -13,8 +13,12 @@ tags:
   - "奖励塑形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TATTOO: Tool-Grounded Thinking PRM for Test-Time Scaling in Tabular Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/tattoo_tool-grounded_thinking_prm_for_test-time_scaling_in_tabular_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zc1ezBrr5m](https://openreview.net/forum?id=zc1ezBrr5m)  
 **代码**: 无  

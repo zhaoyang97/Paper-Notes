@@ -13,8 +13,12 @@ tags:
   - "时空连续语义"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangField4D: Learning Identity-Adaptive and Spatio-Temporal Continuous 4D Language Fields for Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/](https://papernotes.org/CVPR2026/3d_understanding/langfield4d_learning_identity-adaptive_and_spatio-temporal_continuous_4d_languag/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_LangField4D_Learning_Identity-Adaptive_and_Spatio-Temporal_Continuous_4D_Language_Fields_for_CVPR_2026_paper.html)  
 **代码**: 待确认  

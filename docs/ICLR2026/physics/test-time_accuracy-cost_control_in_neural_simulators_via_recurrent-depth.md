@@ -13,8 +13,12 @@ tags:
   - "不动点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/](https://papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2j9ZNgHqw](https://openreview.net/forum?id=U2j9ZNgHqw)  
 **代码**: 无（论文承诺开源，发表时未给链接）  

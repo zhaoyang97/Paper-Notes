@@ -13,8 +13,12 @@ tags:
   - "MacroEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastKernels: Benchmarking GPU Kernel Generation in Production
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/](https://papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.23215](https://arxiv.org/abs/2605.23215)  
 **OpenReview**: [https://openreview.net/forum?id=ny2OH3jQ7q](https://openreview.net/forum?id=ny2OH3jQ7q)  

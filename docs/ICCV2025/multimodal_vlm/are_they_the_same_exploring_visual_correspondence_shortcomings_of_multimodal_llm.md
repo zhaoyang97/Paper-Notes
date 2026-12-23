@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are They the Same? Exploring Visual Correspondence Shortcomings of Multimodal LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/](https://papernotes.org/ICCV2025/multimodal_vlm/are_they_the_same_exploring_visual_correspondence_shortcomings_of_multimodal_llm/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.04670](https://arxiv.org/abs/2501.04670)  
 **代码**: [https://zhouyiks.github.io/projects/CoLVA/](https://zhouyiks.github.io/projects/CoLVA/)  

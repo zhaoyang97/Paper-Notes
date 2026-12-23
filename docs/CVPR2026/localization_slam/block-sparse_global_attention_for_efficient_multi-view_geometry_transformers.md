@@ -13,8 +13,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Block-Sparse Global Attention for Efficient Multi-View Geometry Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/](https://papernotes.org/CVPR2026/localization_slam/block-sparse_global_attention_for_efficient_multi-view_geometry_transformers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Block-Sparse_Global_Attention_for_Efficient_Multi-View_Geometry_Transformers_CVPR_2026_paper.html)  
 **代码**: 项目页 https://vision.rwth-aachen.de/sparse-vggt （未见公开代码仓库）  

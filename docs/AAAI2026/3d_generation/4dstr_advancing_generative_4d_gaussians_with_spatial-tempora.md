@@ -13,8 +13,12 @@ tags:
   - "自适应稠密化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 4DSTR: Advancing Generative 4D Gaussians with Spatial-Temporal Rectification for High-Quality and Consistent 4D Generation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/](https://papernotes.org/AAAI2026/3d_generation/4dstr_advancing_generative_4d_gaussians_with_spatial-tempora/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07241](https://arxiv.org/abs/2511.07241)  
 **代码**: 无  

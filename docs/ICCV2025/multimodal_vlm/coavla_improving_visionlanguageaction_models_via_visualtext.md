@@ -13,8 +13,12 @@ tags:
   - "affordance reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoA-VLA: Improving Vision-Language-Action Models via Visual-Textual Chain-of-Affordance
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/](https://papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.20451](https://arxiv.org/abs/2412.20451)  
 **代码**: [https://chain-of-affordance.github.io](https://chain-of-affordance.github.io)  

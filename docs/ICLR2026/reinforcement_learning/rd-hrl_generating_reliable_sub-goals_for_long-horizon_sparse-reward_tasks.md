@@ -13,8 +13,12 @@ tags:
   - "长程稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RD-HRL: Generating Reliable Sub-Goals for Long-Horizon Sparse-Reward Tasks
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/](https://papernotes.org/ICLR2026/reinforcement_learning/rd-hrl_generating_reliable_sub-goals_for_long-horizon_sparse-reward_tasks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5E5sd3TWGD](https://openreview.net/forum?id=5E5sd3TWGD)  
 **代码**: https://github.com/Looomo/RD-HRL-public  

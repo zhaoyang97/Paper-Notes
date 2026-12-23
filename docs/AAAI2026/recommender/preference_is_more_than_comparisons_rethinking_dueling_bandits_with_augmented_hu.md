@@ -13,8 +13,12 @@ tags:
   - "多目标优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference is More Than Comparisons: Rethinking Dueling Bandits with Augmented Human Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/](https://papernotes.org/AAAI2026/recommender/preference_is_more_than_comparisons_rethinking_dueling_bandits_with_augmented_hu/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09047](https://arxiv.org/abs/2511.09047)  
 **代码**: [COLA-Laboratory/IPEA-HF](https://github.com/COLA-Laboratory/IPEA-HF)  

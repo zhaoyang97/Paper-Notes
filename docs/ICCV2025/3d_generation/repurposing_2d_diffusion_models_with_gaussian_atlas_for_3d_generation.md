@@ -7,7 +7,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Repurposing 2D Diffusion Models with Gaussian Atlas for 3D Generation
+
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/](https://papernotes.org/ICCV2025/3d_generation/repurposing_2d_diffusion_models_with_gaussian_atlas_for_3d_generation/)  
 
 ## 元信息
 - **会议**: ICCV 2025

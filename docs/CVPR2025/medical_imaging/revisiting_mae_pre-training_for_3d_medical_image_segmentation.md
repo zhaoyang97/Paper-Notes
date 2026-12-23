@@ -13,8 +13,12 @@ tags:
   - "nnU-Net"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting MAE Pre-Training for 3D Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/](https://papernotes.org/CVPR2025/medical_imaging/revisiting_mae_pre-training_for_3d_medical_image_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2410.23132](https://arxiv.org/abs/2410.23132)  
 **代码**: 有（论文中提及公开代码和模型）  

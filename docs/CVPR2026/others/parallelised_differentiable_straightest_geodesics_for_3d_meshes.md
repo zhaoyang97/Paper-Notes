@@ -15,8 +15,12 @@ tags:
   - "测地线卷积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallelised Differentiable Straightest Geodesics for 3D Meshes
 
+**网页版**: [https://papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/](https://papernotes.org/CVPR2026/others/parallelised_differentiable_straightest_geodesics_for_3d_meshes/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15780](https://arxiv.org/abs/2603.15780)  
 **代码**: [circle-group/DSG](https://circle-group.github.io/research/DSG) (pip install digeo)  

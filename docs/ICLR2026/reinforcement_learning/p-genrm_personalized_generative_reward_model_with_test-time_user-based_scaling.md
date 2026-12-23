@@ -13,8 +13,12 @@ tags:
   - "协同过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P-GenRM: Personalized Generative Reward Model with Test-time User-based Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling/](https://papernotes.org/ICLR2026/reinforcement_learning/p-genrm_personalized_generative_reward_model_with_test-time_user-based_scaling/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2602.12116](https://arxiv.org/abs/2602.12116)  
 **代码**: [GitHub](https://github.com/Tongyi-ConvAI/Qwen-Character/tree/main/Character-GenRM)  

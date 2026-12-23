@@ -14,8 +14,12 @@ tags:
   - "对齐局限"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning to What? Limits to RLHF Based Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/](https://papernotes.org/ACL2025/llm_alignment/aligning_to_what_limits_to_rlhf_based_alignment/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.09025](https://arxiv.org/abs/2503.09025)  
 **代码**: 无  

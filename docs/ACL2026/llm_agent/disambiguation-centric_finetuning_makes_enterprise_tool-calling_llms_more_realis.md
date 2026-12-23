@@ -13,8 +13,12 @@ tags:
   - "微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disambiguation-Centric Finetuning Makes Enterprise Tool-Calling LLMs More Realistic and Less Risky
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/](https://papernotes.org/ACL2026/llm_agent/disambiguation-centric_finetuning_makes_enterprise_tool-calling_llms_more_realis/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.03336](https://arxiv.org/abs/2507.03336)  
 **代码**: [HuggingFace](https://huggingface.co/SAP/diaforge-utc-r-0725)  

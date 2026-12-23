@@ -13,8 +13,12 @@ tags:
   - "自车运动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LA-Pose: Latent Action Pretraining Meets Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/](https://papernotes.org/CVPR2026/autonomous_driving/la-pose_latent_action_pretraining_meets_pose_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_LA-Pose_Latent_Action_Pretraining_Meets_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: 无  

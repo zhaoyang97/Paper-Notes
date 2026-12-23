@@ -14,8 +14,12 @@ tags:
   - "intertwiner框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ECKConv: Learning Coordinate-based Convolutional Kernels for Continuous SE(3) Equivariant Point Cloud Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/](https://papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17538](https://arxiv.org/abs/2603.17538)  
 **代码**: 无  

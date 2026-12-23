@@ -13,8 +13,12 @@ tags:
   - "协同驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniOcc: A Unified Benchmark for Occupancy Forecasting and Prediction in Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/](https://papernotes.org/ICCV2025/autonomous_driving/uniocc_a_unified_benchmark_for_occupancy_forecasting_and_prediction_in_autonomou/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.24381](https://arxiv.org/abs/2503.24381)  
 **代码**: [uniocc.github.io](https://uniocc.github.io/)  

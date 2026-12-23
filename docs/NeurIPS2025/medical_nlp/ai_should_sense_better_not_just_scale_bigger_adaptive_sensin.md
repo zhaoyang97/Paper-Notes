@@ -13,8 +13,12 @@ tags:
   - "具身AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/](https://papernotes.org/NeurIPS2025/medical_nlp/ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07820](https://arxiv.org/abs/2507.07820)  
 **代码**: 无（Position Paper）  

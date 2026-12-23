@@ -13,8 +13,12 @@ tags:
   - "LLM agents"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Frameworks: Unpacking Collaboration Strategies in Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/](https://papernotes.org/ACL2025/llm_agent/beyond_frameworks_multi_agent_collaboration/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12467](https://arxiv.org/abs/2505.12467)  
 **代码**: 无  

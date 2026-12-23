@@ -15,8 +15,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Match-and-Fuse: Consistent Generation from Unstructured Image Sets
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/](https://papernotes.org/CVPR2026/image_generation/match-and-fuse_consistent_generation_from_unstructured_image_sets/)  
 **会议**: CVPR 2026  
 **arXiv**: [2511.22287](https://arxiv.org/abs/2511.22287)  
 **领域**: 图像生成 / 一致性生成  

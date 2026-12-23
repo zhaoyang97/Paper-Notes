@@ -14,8 +14,12 @@ tags:
   - "零样本迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACED: Transition-aware Regret Approximation with Co-learnability for Environment Design
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/](https://papernotes.org/ICLR2026/reinforcement_learning/traced_transition-aware_regret_approximation_with_co-learnability_for_environmen/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.19997](https://arxiv.org/abs/2506.19997)  
 **代码**: [https://github.com/Cho-Geonwoo/TRACED](https://github.com/Cho-Geonwoo/TRACED)  

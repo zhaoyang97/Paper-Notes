@@ -13,8 +13,12 @@ tags:
   - "忠实生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/](https://papernotes.org/ICLR2027/information_retrieval/spark_adaptive_parametric_knowledge_participation_for_faithful_retrieval-augment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.27786](https://arxiv.org/abs/2606.27786)  
 **OpenReview**: [https://openreview.net/forum?id=NDlFU2MnU9](https://openreview.net/forum?id=NDlFU2MnU9)  

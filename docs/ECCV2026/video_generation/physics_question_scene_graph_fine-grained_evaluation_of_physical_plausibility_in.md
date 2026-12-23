@@ -13,8 +13,12 @@ tags:
   - "VLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics Question Scene Graph: Fine-grained Evaluation of Physical Plausibility in Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/](https://papernotes.org/ECCV2026/video_generation/physics_question_scene_graph_fine-grained_evaluation_of_physical_plausibility_in/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.25306](https://arxiv.org/abs/2606.25306)  
 **代码**: [https://github.com/atinpothiraj/pqsg](https://github.com/atinpothiraj/pqsg)  

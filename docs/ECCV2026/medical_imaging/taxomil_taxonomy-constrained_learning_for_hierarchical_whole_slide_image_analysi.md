@@ -13,8 +13,12 @@ tags:
   - "计算病理学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/medical_imaging/taxomil_taxonomy-constrained_learning_for_hierarchical_whole_slide_image_analysi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TaxoMIL: Taxonomy-Constrained Learning for Hierarchical Whole Slide Image Analysis
 
+**网页版**: [https://papernotes.org/ECCV2026/medical_imaging/taxomil_taxonomy-constrained_learning_for_hierarchical_whole_slide_image_analysi/](https://papernotes.org/ECCV2026/medical_imaging/taxomil_taxonomy-constrained_learning_for_hierarchical_whole_slide_image_analysi/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31100](https://arxiv.org/abs/2606.31100)  
 **代码**: [https://github.com/QuIIL/TaxoMIL](https://github.com/QuIIL/TaxoMIL)  

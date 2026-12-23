@@ -13,8 +13,12 @@ tags:
   - "强对数凹分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Acceleration and its Limits in Gaussian Variational Inference
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/](https://papernotes.org/ICLR2027/optimization/acceleration_and_its_limits_in_gaussian_variational_inference/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.21020](https://arxiv.org/abs/2610.21020)  
 **OpenReview**: [https://openreview.net/forum?id=mKsRKa8Rbj](https://openreview.net/forum?id=mKsRKa8Rbj)  

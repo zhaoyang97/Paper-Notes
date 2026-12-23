@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V-LynX: Token Interface Alignment for VideoX LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/](https://papernotes.org/ICML2026/multimodal_vlm/v-lynx_token_interface_alignment_for_videox_llms/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.00508](https://arxiv.org/abs/2606.00508)  
 **代码**: 待确认  

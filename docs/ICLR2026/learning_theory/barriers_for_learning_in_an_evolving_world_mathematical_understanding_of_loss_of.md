@@ -15,8 +15,12 @@ tags:
   - "神经坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Barriers for Learning in an Evolving World: Mathematical Understanding of Loss of Plasticity
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/](https://papernotes.org/ICLR2026/learning_theory/barriers_for_learning_in_an_evolving_world_mathematical_understanding_of_loss_of/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=g6kof5fSba](https://openreview.net/forum?id=g6kof5fSba)  
 **代码**: https://github.com/ajoudaki/loss-of-plasticity  

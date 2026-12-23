@@ -13,8 +13,12 @@ tags:
   - "QAEdit基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Mirage of Model Editing: Revisiting Evaluation in the Wild
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/](https://papernotes.org/ACL2025/llm_nlp/the_mirage_of_model_editing_revisiting_evaluation_in_the_wild/)  
 **会议**: ACL 2025 Main  
 **arXiv**: [2502.11177](https://arxiv.org/abs/2502.11177)  
 **代码**: [GitHub](https://github.com/wanliyoung/revisit-editing-evaluation)  

@@ -13,8 +13,12 @@ tags:
   - "机制可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Language Pretraining Shapes a Generalizable Manifold: Insights into Cross-Modal Transfer to Time Series
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/](https://papernotes.org/ICLR2027/time_series/language_pretraining_shapes_a_generalizable_manifold_insights_into_cross-modal_t/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.20449](https://arxiv.org/abs/2605.20449)  
 **OpenReview**: [https://openreview.net/forum?id=4C7KaZ5JSA](https://openreview.net/forum?id=4C7KaZ5JSA)  

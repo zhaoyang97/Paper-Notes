@@ -12,8 +12,12 @@ tags:
   - "零样本方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DRS: Deep Question Reformulation With Structured Output
 
+**网页版**: [https://papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/](https://papernotes.org/ACL2025/others/drs_deep_question_reformulation_with_structured_output/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.17993](https://arxiv.org/abs/2411.17993)  
 **代码**: [有](https://github.com/Lizhecheng02/DRS)  

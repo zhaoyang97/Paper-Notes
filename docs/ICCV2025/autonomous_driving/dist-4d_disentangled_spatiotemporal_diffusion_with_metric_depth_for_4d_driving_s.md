@@ -12,8 +12,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiST-4D: Disentangled Spatiotemporal Diffusion with Metric Depth for 4D Driving Scene Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/](https://papernotes.org/ICCV2025/autonomous_driving/dist-4d_disentangled_spatiotemporal_diffusion_with_metric_depth_for_4d_driving_s/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.15208](https://arxiv.org/abs/2503.15208)  
 **代码**: [https://royalmelon0505.github.io/DiST-4D](https://royalmelon0505.github.io/DiST-4D)  

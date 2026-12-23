@@ -13,8 +13,12 @@ tags:
   - "preference learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AutoMixAlign: Adaptive Data Mixing for Multi-Task Preference Optimization in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/](https://papernotes.org/ACL2025/llm_alignment/automixalign_adaptive_data_mixing/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00569](https://arxiv.org/abs/2506.00569)  
 **代码**: 无  

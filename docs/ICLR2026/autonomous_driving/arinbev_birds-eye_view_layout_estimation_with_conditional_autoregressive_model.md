@@ -13,8 +13,12 @@ tags:
   - "多视角感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARINBEV: Bird's-Eye View Layout Estimation with Conditional Autoregressive Model
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/](https://papernotes.org/ICLR2026/autonomous_driving/arinbev_birds-eye_view_layout_estimation_with_conditional_autoregressive_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l9i6q2bXnj](https://openreview.net/forum?id=l9i6q2bXnj)  
 **代码**: 未提供公开代码  

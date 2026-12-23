@@ -13,8 +13,12 @@ tags:
   - "演化与安全权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/](https://papernotes.org/EMNLP2026/llm_safety/your_agent_their_asset_a_real_world_safety_analysis_of_openclaw/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.938/)  
 **领域**: 安全  

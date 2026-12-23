@@ -12,8 +12,12 @@ tags:
   - "语义引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEPA: Multi-Scale Representation Alignment for Visual Autoregressive Modeling with Mixture of Experts
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/](https://papernotes.org/ECCV2026/image_generation/mepa_multi-scale_representation_alignment_for_visual_autoregressive_modeling_wit/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00371](https://arxiv.org/abs/2607.00371)  
 **代码**: 无  

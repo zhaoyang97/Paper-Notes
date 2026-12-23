@@ -13,8 +13,12 @@ tags:
   - "外推基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/](https://papernotes.org/ICLR2027/time_series/whatif-bench_benchmarking_intervention-aware_time_series_forecasting/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26582](https://arxiv.org/abs/2610.26582)  
 **OpenReview**: [https://openreview.net/forum?id=d2mhNurONL](https://openreview.net/forum?id=d2mhNurONL)  

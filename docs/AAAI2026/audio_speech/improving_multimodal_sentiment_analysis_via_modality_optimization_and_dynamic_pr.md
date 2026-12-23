@@ -14,8 +14,12 @@ tags:
   - "sequence compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Multimodal Sentiment Analysis via Modality Optimization and Dynamic Primary Modality Selection
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/](https://papernotes.org/AAAI2026/audio_speech/improving_multimodal_sentiment_analysis_via_modality_optimization_and_dynamic_pr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06328](https://arxiv.org/abs/2511.06328)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "代理模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exoplanet Formation Inference Using Conditional Invertible Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/](https://papernotes.org/NeurIPS2025/physics/exoplanet_formation_inference_using_conditional_invertible_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05751](https://arxiv.org/abs/2512.05751)  
 **代码**: 无  

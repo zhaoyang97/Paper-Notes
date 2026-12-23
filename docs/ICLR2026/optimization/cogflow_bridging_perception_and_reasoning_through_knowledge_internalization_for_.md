@@ -13,8 +13,12 @@ tags:
   - "认知启发"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogFlow: Bridging Perception and Reasoning through Knowledge Internalization for Visual Mathematical Problem Solving
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/](https://papernotes.org/ICLR2026/optimization/cogflow_bridging_perception_and_reasoning_through_knowledge_internalization_for_/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.01874](https://arxiv.org/abs/2601.01874)  
 **代码**: [https://shchen233.github.io/cogflow/](https://shchen233.github.io/cogflow/)  

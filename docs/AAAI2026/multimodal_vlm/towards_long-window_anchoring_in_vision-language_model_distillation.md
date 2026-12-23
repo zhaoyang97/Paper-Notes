@@ -13,8 +13,12 @@ tags:
   - "上下文窗口扩展"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Long-window Anchoring in Vision-Language Model Distillation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/](https://papernotes.org/AAAI2026/multimodal_vlm/towards_long-window_anchoring_in_vision-language_model_distillation/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.21576](https://arxiv.org/abs/2512.21576)  
 **代码**: 无  

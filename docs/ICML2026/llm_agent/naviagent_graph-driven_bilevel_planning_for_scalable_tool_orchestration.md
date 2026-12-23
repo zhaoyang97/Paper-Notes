@@ -13,8 +13,12 @@ tags:
   - "闭环自适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NaviAgent: Graph-Driven Bilevel Planning for Scalable Tool Orchestration
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/](https://papernotes.org/ICML2026/llm_agent/naviagent_graph-driven_bilevel_planning_for_scalable_tool_orchestration/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.19500](https://arxiv.org/abs/2506.19500)  
 **代码**: 无  

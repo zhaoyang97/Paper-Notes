@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-correction Optimization for Interleaved Multimodal Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/](https://papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.10400](https://arxiv.org/abs/2610.10400)  
 **OpenReview**: [https://openreview.net/forum?id=MiA5ItRJ3E](https://openreview.net/forum?id=MiA5ItRJ3E)  

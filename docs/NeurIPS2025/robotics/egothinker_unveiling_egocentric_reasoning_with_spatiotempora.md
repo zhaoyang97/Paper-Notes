@@ -13,8 +13,12 @@ tags:
   - "大规模数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoThinker: Unveiling Egocentric Reasoning with Spatio-Temporal CoT
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/](https://papernotes.org/NeurIPS2025/robotics/egothinker_unveiling_egocentric_reasoning_with_spatiotempora/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23569](https://arxiv.org/abs/2510.23569)  
 **代码**: [https://github.com/InternRobotics/EgoThinker](https://github.com/InternRobotics/EgoThinker)  

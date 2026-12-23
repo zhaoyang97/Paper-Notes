@@ -8,8 +8,12 @@ arxiv: "2411.16154"
 code: "https://github.com/tardisblue9/DeDe"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeDe: Detecting Backdoor Samples for SSL Encoders via Decoders
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/](https://papernotes.org/CVPR2025/llm_safety/dede_detecting_backdoor_samples_for_ssl_encoders_via_decoders/)  
 **作者**: Yuwen Pu, Yue Zheng, Shiji Zhao 等  
 **机构**: HKUST / Southeast University  
 **会议**: CVPR 2025  

@@ -13,8 +13,12 @@ tags:
   - "小批量可训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expectation Consistency Loss: Rethink Confidence Calibration under Covariate Shift
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/](https://papernotes.org/ICML2026/learning_theory/expectation_consistency_loss_rethink_confidence_calibration_under_covariate_shif/)  
 **会议**: ICML2026  
 **arXiv**: [2605.21552](https://arxiv.org/abs/2605.21552)  
 **代码**: https://github.com/NeuroDong/ECL (有)  

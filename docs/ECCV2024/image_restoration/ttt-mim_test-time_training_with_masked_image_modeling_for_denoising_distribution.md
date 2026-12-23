@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TTT-MIM: Test-Time Training with Masked Image Modeling for Denoising Distribution Shifts
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/MLI-lab/TTT_Denoising](https://github.com/MLI-lab/TTT_Denoising)  
 **领域**: 图像复原  

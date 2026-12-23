@@ -13,8 +13,12 @@ tags:
   - "动态环境预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Flow-Equivariant World Models: Memory for Partially Observed Dynamic Environments
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/](https://papernotes.org/ICML2026/reinforcement_learning/flow_equivariant_world_models_memory_for_partially_observed_dynamic_environments/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.01075](https://arxiv.org/abs/2601.01075)  
 **代码**: 待确认  

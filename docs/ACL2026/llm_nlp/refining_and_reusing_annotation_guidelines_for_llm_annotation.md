@@ -13,8 +13,12 @@ tags:
   - "moderation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Refining and Reusing Annotation Guidelines for LLM Annotation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/](https://papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/)  
 **会议**: ACL2026  
 **arXiv**: [2605.20809](https://arxiv.org/abs/2605.20809)  
 **代码**: https://github.com/KonWooKim/llm-guideline-moderation  

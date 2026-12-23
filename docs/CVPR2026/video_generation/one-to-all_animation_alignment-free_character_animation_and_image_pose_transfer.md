@@ -13,8 +13,12 @@ tags:
   - "长视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-to-All Animation: Alignment-Free Character Animation and Image Pose Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/](https://papernotes.org/CVPR2026/video_generation/one-to-all_animation_alignment-free_character_animation_and_image_pose_transfer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_One-to-All_Animation_Alignment-Free_Character_Animation_and_Image_Pose_Transfer_CVPR_2026_paper.html)  
 **代码**: https://github.com/ssj9596/One-to-All-Animation  

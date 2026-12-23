@@ -13,8 +13,12 @@ tags:
   - "视频跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Track, Inpaint, Resplat: Subject-driven 3D and 4D Generation with Progressive Texture Infilling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/](https://papernotes.org/NeurIPS2025/image_generation/track_inpaint_resplat_subject-driven_3d_and_4d_generation_with_progressive_textu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23605](https://arxiv.org/abs/2510.23605)  
 **代码**: [项目页面](https://zsh2000.github.io/track-inpaint-resplat.github.io/)  

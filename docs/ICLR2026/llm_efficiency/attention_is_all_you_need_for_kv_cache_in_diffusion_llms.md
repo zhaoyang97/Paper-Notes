@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Is All You Need for KV Cache in Diffusion LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/](https://papernotes.org/ICLR2026/llm_efficiency/attention_is_all_you_need_for_kv_cache_in_diffusion_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zkUbhdAiFJ](https://openreview.net/forum?id=zkUbhdAiFJ)  
 **项目页**: [https://vila-lab.github.io/elastic-cache-webpage/](https://vila-lab.github.io/elastic-cache-webpage/)  

@@ -15,8 +15,12 @@ tags:
   - "图正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/](https://papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15311v2](https://arxiv.org/abs/2511.15311v2)  
 **代码**: [有](https://github.com/Mehran-TAM/Uni-Adapter)  

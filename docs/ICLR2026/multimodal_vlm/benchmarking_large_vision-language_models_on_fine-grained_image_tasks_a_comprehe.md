@@ -13,8 +13,12 @@ tags:
   - "模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Large Vision-Language Models on Fine-Grained Image Tasks: A Comprehensive Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/](https://papernotes.org/ICLR2026/multimodal_vlm/benchmarking_large_vision-language_models_on_fine-grained_image_tasks_a_comprehe/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cVc74MLspe](https://openreview.net/forum?id=cVc74MLspe)  
 **代码**: https://github.com/SEU-VIPGroup/FG-BMK  

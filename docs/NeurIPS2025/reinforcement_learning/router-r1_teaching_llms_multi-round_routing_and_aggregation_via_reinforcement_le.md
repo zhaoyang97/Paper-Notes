@@ -12,8 +12,12 @@ tags:
   - "成本优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Router-R1: Teaching LLMs Multi-Round Routing and Aggregation via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/](https://papernotes.org/NeurIPS2025/reinforcement_learning/router-r1_teaching_llms_multi-round_routing_and_aggregation_via_reinforcement_le/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09033](https://arxiv.org/abs/2506.09033)  
 **代码**: [GitHub](https://github.com/ulab-uiuc/Router-R1)  

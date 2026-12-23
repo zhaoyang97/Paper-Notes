@@ -13,8 +13,12 @@ tags:
   - "gender fairness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Confounding in Speech-Based Dementia Detection through Weight Masking
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/](https://papernotes.org/ACL2025/audio_speech/mitigating_confounding_in_speech-based_dementia_detection_through_weight_masking/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05610](https://arxiv.org/abs/2506.05610)  
 **代码**: [GitHub](https://github.com/LinguisticAnomalies/DualFilter.git)  

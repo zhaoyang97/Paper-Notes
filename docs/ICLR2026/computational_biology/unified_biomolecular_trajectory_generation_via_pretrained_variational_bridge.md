@@ -13,8 +13,12 @@ tags:
   - "强化学习微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Biomolecular Trajectory Generation via Pretrained Variational Bridge
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/](https://papernotes.org/ICLR2026/computational_biology/unified_biomolecular_trajectory_generation_via_pretrained_variational_bridge/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07588](https://arxiv.org/abs/2602.07588)  
 **代码**: 无  

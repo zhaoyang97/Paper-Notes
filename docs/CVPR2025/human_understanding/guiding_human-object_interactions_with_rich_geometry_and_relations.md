@@ -13,8 +13,12 @@ tags:
   - "运动生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Guiding Human-Object Interactions with Rich Geometry and Relations
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/](https://papernotes.org/CVPR2025/human_understanding/guiding_human-object_interactions_with_rich_geometry_and_relations/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.20172](https://arxiv.org/abs/2503.20172)  
 **代码**: [https://lalalfhdh.github.io/rog_page/](https://lalalfhdh.github.io/rog_page/)  

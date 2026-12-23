@@ -13,8 +13,12 @@ tags:
   - "over-parameterization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sharper Convergence Rates for Nonconvex Optimisation via Reduction Mappings
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/](https://papernotes.org/NeurIPS2025/optimization/sharper_convergence_rates_for_nonconvex_optimisation_via_reduction_mappings/)  
 **会议**: NeurIPS 2025 (**Spotlight**)  
 **arXiv**: [2506.08428](https://arxiv.org/abs/2506.08428)  
 **代码**: 无  

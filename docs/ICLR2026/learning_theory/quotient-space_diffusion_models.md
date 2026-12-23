@@ -15,8 +15,12 @@ tags:
   - "分子结构生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quotient-Space Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/quotient-space_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3JPAkwSVc4](https://openreview.net/forum?id=3JPAkwSVc4)  
 **代码**: 基于 https://github.com/shenoynikhil/ETFlow 复现（论文未单列官方仓库）  

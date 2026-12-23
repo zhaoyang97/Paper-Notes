@@ -13,8 +13,12 @@ tags:
   - "数据墙"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-objective Language Models: Training Efficiency Without Overfitting
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/](https://papernotes.org/ICLR2026/llm_pretraining/dual-objective_language_models_training_efficiency_without_overfitting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BrPt0GFgOM](https://openreview.net/forum?id=BrPt0GFgOM)  
 **代码**: https://github.com/ltgoslo/dual-language-models （有，模型也开源在 HuggingFace `ltg/dual-lm-470m`）  

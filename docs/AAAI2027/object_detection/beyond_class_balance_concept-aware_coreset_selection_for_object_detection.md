@@ -13,8 +13,12 @@ tags:
   - "次模优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Class Balance: Concept-Aware Coreset Selection for Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/](https://papernotes.org/AAAI2027/object_detection/beyond_class_balance_concept-aware_coreset_selection_for_object_detection/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2612.10905](https://arxiv.org/abs/2612.10905)  
 **领域**: 目标检测  

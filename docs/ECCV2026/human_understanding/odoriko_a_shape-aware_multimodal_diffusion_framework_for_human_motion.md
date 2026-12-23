@@ -13,8 +13,12 @@ tags:
   - "SMPL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Odoriko: A Shape-Aware Multimodal Diffusion Framework for Human Motion
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/](https://papernotes.org/ECCV2026/human_understanding/odoriko_a_shape-aware_multimodal_diffusion_framework_for_human_motion/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.21135](https://arxiv.org/abs/2606.21135)  
 **代码**: 待确认  

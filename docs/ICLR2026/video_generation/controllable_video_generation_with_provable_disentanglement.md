@@ -13,8 +13,12 @@ tags:
   - "GAN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Controllable Video Generation with Provable Disentanglement
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/](https://papernotes.org/ICLR2026/video_generation/controllable_video_generation_with_provable_disentanglement/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OcLNKpcY4J](https://openreview.net/forum?id=OcLNKpcY4J)  
 **代码**: 待确认  

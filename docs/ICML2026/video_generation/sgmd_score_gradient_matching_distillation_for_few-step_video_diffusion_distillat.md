@@ -12,8 +12,12 @@ tags:
   - "运动保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGMD: Score Gradient Matching Distillation for Few-Step Video Diffusion
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/](https://papernotes.org/ICML2026/video_generation/sgmd_score_gradient_matching_distillation_for_few-step_video_diffusion_distillat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30116](https://arxiv.org/abs/2605.30116)  
 **代码**: 待确认  

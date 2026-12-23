@@ -13,8 +13,12 @@ tags:
   - "狄利克雷过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonparametric Deep Fine-grained Clustering with Low-Rank Guided Vision-Language Model
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/](https://papernotes.org/CVPR2026/self_supervised/nonparametric_deep_fine-grained_clustering_with_low-rank_guided_vision-language_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_Nonparametric_Deep_Fine-grained_Clustering_with_Low-Rank_Guided_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: https://github.com/HenryWells02/VLMFine-Clustering  

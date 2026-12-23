@@ -12,8 +12,12 @@ tags:
   - "关键帧检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-MTR: Reinforced Multi-Turn Reasoning for Long Video Understanding
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/](https://papernotes.org/ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding/)  
 **会议**: ICML 2026  
 **arXiv**: [2508.20478](https://arxiv.org/abs/2508.20478)  
 **代码**: 待确认  

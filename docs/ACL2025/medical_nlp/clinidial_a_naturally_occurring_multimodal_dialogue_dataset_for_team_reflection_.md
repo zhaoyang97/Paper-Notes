@@ -12,8 +12,12 @@ tags:
   - "行为编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CliniDial: A Naturally Occurring Multimodal Dialogue Dataset for Team Reflection in Action During Clinical Operation
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/](https://papernotes.org/ACL2025/medical_nlp/clinidial_a_naturally_occurring_multimodal_dialogue_dataset_for_team_reflection_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12936](https://arxiv.org/abs/2506.12936)  
 **代码**: [https://github.com/MichiganNLP/CliniDial](https://github.com/MichiganNLP/CliniDial)  

@@ -7,7 +7,12 @@ tags:
   - "代码智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning
+
+**网页版**: [https://papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/](https://papernotes.org/AAAI2026/code_intelligence/towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/)  
 
 ## 元数据
 - **标题**: Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning

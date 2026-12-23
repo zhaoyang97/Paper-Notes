@@ -13,8 +13,12 @@ tags:
   - "Masked Autoencoder"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ghost-FWL: A Large-Scale Full-Waveform LiDAR Dataset for Ghost Detection and Removal
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/](https://papernotes.org/CVPR2026/autonomous_driving/ghost-fwl_a_large-scale_full-waveform_lidar_dataset_for_ghost_detection_and_remo/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28224](https://arxiv.org/abs/2603.28224)  
 **代码**: [https://keio-csg.github.io/Ghost-FWL/](https://keio-csg.github.io/Ghost-FWL/)  

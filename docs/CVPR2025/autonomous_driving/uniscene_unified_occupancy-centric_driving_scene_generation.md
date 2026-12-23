@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniScene: Unified Occupancy-centric Driving Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/](https://papernotes.org/CVPR2025/autonomous_driving/uniscene_unified_occupancy-centric_driving_scene_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.05435](https://arxiv.org/abs/2412.05435)  
 **代码**: [https://arlo0o.github.io/uniscene/](https://arlo0o.github.io/uniscene/) (项目主页)  

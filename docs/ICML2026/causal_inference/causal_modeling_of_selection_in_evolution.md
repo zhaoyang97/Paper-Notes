@@ -13,8 +13,12 @@ tags:
   - "条件独立"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Modeling of Selection in Evolution
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/](https://papernotes.org/ICML2026/causal_inference/causal_modeling_of_selection_in_evolution/)  
 **会议**: ICML2026  
 **arXiv**: [2606.05689](https://arxiv.org/abs/2606.05689)  
 **代码**: 待确认  

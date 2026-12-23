@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Stable is the Next Token? A Geometric View of LLM Prediction Stability
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/](https://papernotes.org/ICLR2026/interpretability/how_stable_is_the_next_token_a_geometric_view_of_llm_prediction_stability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zjz8F6gdrw](https://openreview.net/forum?id=Zjz8F6gdrw)  
 **代码**: 待确认  

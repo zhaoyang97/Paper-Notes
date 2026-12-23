@@ -13,8 +13,12 @@ tags:
   - "回放策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stacking Brick by Brick: Aligned Feature Isolation for Incremental Face Forgery Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/](https://papernotes.org/CVPR2025/llm_safety/stacking_brick_by_brick_aligned_feature_isolation_for_incremental_face_forgery_d/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.11396](https://arxiv.org/abs/2411.11396)  
 **代码**: [github](https://github.com/beautyremain/SUR-LID)  

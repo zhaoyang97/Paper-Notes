@@ -13,8 +13,12 @@ tags:
   - "音频驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.15264](https://arxiv.org/abs/2404.15264)  
 **代码**: 无  

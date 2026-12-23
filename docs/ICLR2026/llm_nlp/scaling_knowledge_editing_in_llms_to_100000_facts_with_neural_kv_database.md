@@ -12,8 +12,12 @@ tags:
   - "海量编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Knowledge Editing in LLMs to 100,000 Facts with Neural KV Database
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/](https://papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z0CX62CSJQ](https://openreview.net/forum?id=Z0CX62CSJQ)  
 **领域**: LLM 其他  

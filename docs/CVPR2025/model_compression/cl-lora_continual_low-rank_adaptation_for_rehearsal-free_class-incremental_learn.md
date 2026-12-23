@@ -13,8 +13,12 @@ tags:
   - "catastrophic forgetting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CL-LoRA: Continual Low-Rank Adaptation for Rehearsal-Free Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/](https://papernotes.org/CVPR2025/model_compression/cl-lora_continual_low-rank_adaptation_for_rehearsal-free_class-incremental_learn/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.24816](https://arxiv.org/abs/2505.24816)  
 **代码**: [JiangpengHe/CL-LoRA](https://github.com/JiangpengHe/CL-LoRA)  

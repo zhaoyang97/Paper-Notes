@@ -12,8 +12,12 @@ tags:
   - "认识论伙伴"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowing Isn't Understanding: Re-Grounding Generative Proactivity with Epistemic and Behavioral Insight
 
+**网页版**: [https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/](https://papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/)  
 **会议**: ICML2026 (Position Paper)  
 **arXiv**: [2602.15259](https://arxiv.org/abs/2602.15259)  
 **代码**: 无（立场论文）  

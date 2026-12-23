@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuadGPT: Native Quadrilateral Mesh Generation with Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/](https://papernotes.org/ICLR2026/3d_generation/quadgpt_native_quadrilateral_mesh_generation_with_autoregressive_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.21420](https://arxiv.org/abs/2509.21420)  
 **代码**: 无（计划公开 API）  

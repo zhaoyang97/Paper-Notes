@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StreamVLO: Streaming Visual-LiDAR Odometry with Cumulative Drift Compensation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/](https://papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StreamVLO_Streaming_Visual-LiDAR_Odometry_with_Cumulative_Drift_Compensation_CVPR_2026_paper.html)  
 **代码**: 无  

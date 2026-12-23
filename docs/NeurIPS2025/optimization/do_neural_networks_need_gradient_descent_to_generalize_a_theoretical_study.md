@@ -13,8 +13,12 @@ tags:
   - "implicit bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Neural Networks Need Gradient Descent to Generalize? A Theoretical Study
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/](https://papernotes.org/NeurIPS2025/optimization/do_neural_networks_need_gradient_descent_to_generalize_a_theoretical_study/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03931](https://arxiv.org/abs/2506.03931)  
 **代码**: 无  

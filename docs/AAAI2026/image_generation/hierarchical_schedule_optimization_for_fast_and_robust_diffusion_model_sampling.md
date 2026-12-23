@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Schedule Optimization for Fast and Robust Diffusion Model Sampling
+
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/](https://papernotes.org/AAAI2026/image_generation/hierarchical_schedule_optimization_for_fast_and_robust_diffusion_model_sampling/)  
 
 ## 论文信息
 

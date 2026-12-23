@@ -13,8 +13,12 @@ tags:
   - "泛化边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond IID: How General Are Tabular Foundation Models, Really?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/](https://papernotes.org/NeurIPS2026/self_supervised/beyond_iid_how_general_are_tabular_foundation_models_really/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.30410](https://arxiv.org/abs/2606.30410)  
 **OpenReview**: [https://openreview.net/forum?id=Mk0ohjszwO](https://openreview.net/forum?id=Mk0ohjszwO)  

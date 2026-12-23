@@ -13,8 +13,12 @@ tags:
   - "世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Video Prediction for World Modeling: An Evaluation Uncovering Intriguing Favorable Evidence
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/](https://papernotes.org/NeurIPS2026/video_understanding/latent_video_prediction_for_world_modeling_an_evaluation_uncovering_intriguing_f/)  
 **会议**: NeurIPS 2026 Evaluation and Dataset Track  
 **arXiv**: [2605.15618v2](https://arxiv.org/abs/2605.15618)  
 **领域**: 视频理解  

@@ -13,8 +13,12 @@ tags:
   - "提示鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Persona, Many Cues, Different Results: How Sociodemographic Cues Impact LLM Personalization
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/](https://papernotes.org/ACL2026/llm_nlp/one_persona_many_cues_different_results_how_sociodemographic_cues_impact_llm_per/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.18572](https://arxiv.org/abs/2601.18572)  
 **代码**: [GitHub](https://github.com/frawee/persona_cues)  

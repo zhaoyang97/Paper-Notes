@@ -13,8 +13,12 @@ tags:
   - "奖励黑客"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering Language Model Goals with Value Transplant
 
+**网页版**: [https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/](https://papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.34056](https://arxiv.org/abs/2609.34056)  
 **OpenReview**: [https://openreview.net/forum?id=vvqYd6B0M6](https://openreview.net/forum?id=vvqYd6B0M6)  

@@ -13,8 +13,12 @@ tags:
   - "组合性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PowerCLIP: Powerset Alignment for Contrastive Pre-Training
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/](https://papernotes.org/CVPR2026/multimodal_vlm/powerclip_powerset_alignment_for_contrastive_pre-training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kawamura_PowerCLIP_Powerset_Alignment_for_Contrastive_Pre-Training_CVPR_2026_paper.html)  
 **代码**: 作者声明将开源（论文未给出仓库链接）  

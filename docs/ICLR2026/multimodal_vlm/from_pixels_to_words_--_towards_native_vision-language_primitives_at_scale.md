@@ -14,8 +14,12 @@ tags:
   - "monolithic backbone"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Words -- Towards Native Vision-Language Primitives at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/](https://papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DF6udvxuvY](https://openreview.net/forum?id=DF6udvxuvY)  
 **代码**: [https://github.com/EvolvingLMMs-Lab/NEO](https://github.com/EvolvingLMMs-Lab/NEO)  

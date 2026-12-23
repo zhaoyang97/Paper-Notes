@@ -13,8 +13,12 @@ tags:
   - "扑克AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_pretraining/no-regret_strategy_solving_in_imperfect-information_games_via_pre-trained_embedd/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # No-Regret Strategy Solving in Imperfect-Information Games via Pre-Trained Embedding
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_pretraining/no-regret_strategy_solving_in_imperfect-information_games_via_pre-trained_embedd/](https://papernotes.org/AAAI2026/llm_pretraining/no-regret_strategy_solving_in_imperfect-information_games_via_pre-trained_embedd/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12083](https://arxiv.org/abs/2511.12083)  
 **代码**: [https://github.com/PhilEnchan/EmbeddingCFR](https://github.com/PhilEnchan/EmbeddingCFR)  

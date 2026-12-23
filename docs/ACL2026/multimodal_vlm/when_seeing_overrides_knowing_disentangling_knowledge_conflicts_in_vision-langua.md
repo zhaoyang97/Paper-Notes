@@ -13,8 +13,12 @@ tags:
   - "视觉归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Seeing Overrides Knowing: Disentangling Knowledge Conflicts in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/](https://papernotes.org/ACL2026/multimodal_vlm/when_seeing_overrides_knowing_disentangling_knowledge_conflicts_in_vision-langua/)  
 **会议**: ACL2026  
 **arXiv**: [2507.13868](https://arxiv.org/abs/2507.13868)  
 **代码**: https://github.com/francescortu/Seeing-Knowing  

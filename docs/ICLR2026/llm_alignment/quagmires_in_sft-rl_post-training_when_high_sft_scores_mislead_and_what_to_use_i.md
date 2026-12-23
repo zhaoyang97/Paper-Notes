@@ -13,8 +13,12 @@ tags:
   - "Pass@k"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/](https://papernotes.org/ICLR2026/llm_alignment/quagmires_in_sft-rl_post-training_when_high_sft_scores_mislead_and_what_to_use_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uLM3BfKo19](https://openreview.net/forum?id=uLM3BfKo19)  
 **代码**: https://github.com/feiyang-k/SFT-RL-ICLR  

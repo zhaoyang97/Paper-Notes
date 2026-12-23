@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OpenT2M: No-frill Motion Generation with Open-source, Large-scale, High-quality Data
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/](https://papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_OpenT2M_No-frill_Motion_Generation_with_Open-source_Large-scale_High-quality_Data_CVPR_2026_paper.html)  
 **代码**: 项目页 https://research.beingbeyond.com/opent2m （数据集开源）  

@@ -14,8 +14,12 @@ tags:
   - "cognitive maps"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Movement to Cognitive Maps: RNNs Reveal How Locomotor Development Shapes Hippocampal Spatial Coding
 
+**网页版**: [https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/](https://papernotes.org/ICLR2026/others/from_movement_to_cognitive_maps/)  
 **会议**: ICLR 2026 Oral  
 **OpenReview**: [https://openreview.net/forum?id=8bM7MkxJee](https://openreview.net/forum?id=8bM7MkxJee)  
 **代码**: 有  

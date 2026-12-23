@@ -13,8 +13,12 @@ tags:
   - "质量条件化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Ground-Truth: Leveraging Image Quality Priors for Real-World Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/](https://papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.29773](https://arxiv.org/abs/2603.29773)  
 **代码**: [https://github.com/fengyang1399-pixel/IQPIR](https://github.com/fengyang1399-pixel/IQPIR)  

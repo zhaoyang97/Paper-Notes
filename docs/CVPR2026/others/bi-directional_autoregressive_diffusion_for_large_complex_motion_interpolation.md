@@ -12,8 +12,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-directional Autoregressive Diffusion for Large Complex Motion Interpolation
 
+**网页版**: [https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/](https://papernotes.org/CVPR2026/others/bi-directional_autoregressive_diffusion_for_large_complex_motion_interpolation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Bi-directional_Autoregressive_Diffusion_for_Large_Complex_Motion_Interpolation_CVPR_2026_paper.html)  
 **代码**: 项目页提供（论文称 "Please visit the project page for the code"，具体仓库地址未在正文给出 ⚠️ 以原文为准）  

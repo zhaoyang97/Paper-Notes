@@ -15,8 +15,12 @@ tags:
   - "DiffFit"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Implementing Adaptations for Vision AutoRegressive Model
 
+**网页版**: [https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/](https://papernotes.org/ICML2025/medical_imaging/implementing_adaptations_for_vision_autoregressive_model/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.11441](https://arxiv.org/abs/2507.11441)  
 **代码**: [https://github.com/sprintml/finetuning_var_dp](https://github.com/sprintml/finetuning_var_dp)  

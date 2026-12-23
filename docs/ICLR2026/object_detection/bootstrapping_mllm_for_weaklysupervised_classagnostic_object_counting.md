@@ -13,8 +13,12 @@ tags:
   - "排序优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bootstrapping MLLM for Weakly-Supervised Class-Agnostic Object Counting
 
+**网页版**: [https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/](https://papernotes.org/ICLR2026/object_detection/bootstrapping_mllm_for_weaklysupervised_classagnostic_object_counting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QUE0CuClXe](https://openreview.net/forum?id=QUE0CuClXe)  
 **代码**: https://github.com/viscom-tongji/WS-COC  

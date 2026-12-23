@@ -13,8 +13,12 @@ tags:
   - "MeasEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MeasHalu: Mitigation of Scientific Measurement Hallucinations for LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/](https://papernotes.org/ACL2026/hallucination/meashalu_mitigation_of_scientific_measurement_hallucinations_for_large_language_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16929](https://arxiv.org/abs/2604.16929)  
 **代码**: [GitHub](https://github.com/CAS-SIAT-XinHai/MeasHalu)  

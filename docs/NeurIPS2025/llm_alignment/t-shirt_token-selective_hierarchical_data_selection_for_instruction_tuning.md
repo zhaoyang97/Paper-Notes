@@ -13,8 +13,12 @@ tags:
   - "IFD 分数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # T-SHIRT: Token-Selective Hierarchical Data Selection for Instruction Tuning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/](https://papernotes.org/NeurIPS2025/llm_alignment/t-shirt_token-selective_hierarchical_data_selection_for_instruction_tuning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01317](https://arxiv.org/abs/2506.01317)  
 **代码**: [GitHub](https://github.com/Dynamite321/T-SHIRT)  

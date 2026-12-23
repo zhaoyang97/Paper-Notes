@@ -13,8 +13,12 @@ tags:
   - "Riemannian metric"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsic Training Dynamics of Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/](https://papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2508.07370](https://arxiv.org/abs/2508.07370)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "ARM/DLM 通用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETS: Energy-Guided Test-Time Scaling for Training-Free RL Alignment
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/](https://papernotes.org/ICML2026/llm_reasoning/ets_energy-guided_test-time_scaling_for_training-free_rl_alignment/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.21484](https://arxiv.org/abs/2601.21484)  
 **代码**: https://github.com/sheriyuo/ETS (有)  

@@ -13,8 +13,12 @@ tags:
   - "表征发育时序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Disentangling the Factors of Convergence between Brains and DINOv3
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/](https://papernotes.org/ICLR2026/self_supervised/disentangling_the_factors_of_convergence_between_brains_and_dinov3/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i99ccgfad8](https://openreview.net/forum?id=i99ccgfad8)  
 **代码**: 无（基于开源 DINOv3、THINGS-MEG、Natural Scenes Dataset）  

@@ -12,8 +12,12 @@ tags:
   - "语义补偿"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Customized Fusion: A Closed-Loop Dynamic Network for Adaptive Multi-Task-Aware Infrared-Visible Image Fusion
 
+**网页版**: [https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/](https://papernotes.org/CVPR2026/others/customized_fusion_a_closed-loop_dynamic_network_for_adaptive_multi-task-aware_in/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.08924](https://arxiv.org/abs/2604.08924)  
 **代码**: https://github.com/YR0211/CLDyN (有)  

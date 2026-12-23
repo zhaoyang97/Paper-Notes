@@ -13,8 +13,12 @@ tags:
   - "反事实推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyEditBench: A Real-World Multi-Stage Benchmark for Physics-Aware Image Editing
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/](https://papernotes.org/ECCV2026/image_generation/phyeditbench_a_real-world_multi-stage_benchmark_for_physics-aware_image_editing/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.26551](https://arxiv.org/abs/2606.26551)  
 **代码**: [https://github.com/Previsior/PhyEditBench](https://github.com/Previsior/PhyEditBench) (有)  

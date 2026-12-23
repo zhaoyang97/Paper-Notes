@@ -13,8 +13,12 @@ tags:
   - "humanoid robot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionPRO: Exploring the Role of Pressure in Human MoCap and Beyond
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/](https://papernotes.org/CVPR2025/human_understanding/motionpro_exploring_the_role_of_pressure_in_human_mocap_and_beyond/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.05046](https://arxiv.org/abs/2504.05046)  
 **代码**: [项目页](https://nju-cite-mocaphumanoid.github.io/MotionPRO/)  

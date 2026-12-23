@@ -13,8 +13,12 @@ tags:
   - "知识融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UNIC: Universal Classification Models via Multi-teacher Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/](https://papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.05088](https://arxiv.org/abs/2408.05088)  
 **代码**: 有 (项目页面)  

@@ -12,8 +12,12 @@ tags:
   - "多模态采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerated Parallel Tempering via Neural Transports
 
+**网页版**: [https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/](https://papernotes.org/ICLR2026/others/accelerated_parallel_tempering_via_neural_transports/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CODnlyYUli](https://openreview.net/forum?id=CODnlyYUli)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "跨层级特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When MLLMs Meet Compression Distortion: A Coding Paradigm Tailored to MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/](https://papernotes.org/ICLR2026/multimodal_vlm/when_mllms_meet_compression_distortion_a_coding_paradigm_tailored_to_mllms/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/)（ICLR 2026 conference paper）  
 **代码**: https://github.com/jmliu206/CoTAM  

@@ -13,8 +13,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallel Tokenizers: Rethinking Vocabulary Design in Cross-Lingual Transfer of Low-Resource Languages
 
+**网页版**: [https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/](https://papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.117/)  
 **代码**: [https://github.com/](https://github.com/)  

@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeriesBench: A Benchmark for Narrative-Driven Drama Series Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/](https://papernotes.org/CVPR2025/video_understanding/seriesbench_a_benchmark_for_narrative-driven_drama_series_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.21435](https://arxiv.org/abs/2504.21435)  
 **代码**: [https://github.com/](https://github.com/) (GitHub仓库)  

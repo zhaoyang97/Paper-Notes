@@ -13,8 +13,12 @@ tags:
   - "记忆性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Membership Inference Attacks on In-Context Learning Recommendation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/](https://papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.18665](https://arxiv.org/abs/2508.18665)  
 **代码**: 待确认  

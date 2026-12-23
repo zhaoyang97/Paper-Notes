@@ -13,8 +13,12 @@ tags:
   - "最大熵强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/](https://papernotes.org/ICLR2027/reinforcement_learning/score-calibrated_flow_for_sampling_from_unnormalized_densities_with_applications/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.04696](https://arxiv.org/abs/2610.04696)  
 **OpenReview**: [https://openreview.net/forum?id=RSjldMHjsr](https://openreview.net/forum?id=RSjldMHjsr)  

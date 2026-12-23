@@ -13,8 +13,12 @@ tags:
   - "样本合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Coupling of Decoupled Informative Regions: Masked Attention Alignment for Data-Free Quantization of Vision Transformers
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/](https://papernotes.org/ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04373](https://arxiv.org/abs/2606.04373)  
 **代码**: https://github.com/hfutqian/MaskAQ  

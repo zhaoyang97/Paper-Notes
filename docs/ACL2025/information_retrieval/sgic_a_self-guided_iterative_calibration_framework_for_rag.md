@@ -13,8 +13,12 @@ tags:
   - "多跳QA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGIC: A Self-Guided Iterative Calibration Framework for RAG
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/](https://papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.16172](https://arxiv.org/abs/2506.16172)  
 **代码**: 无  

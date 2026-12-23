@@ -13,8 +13,12 @@ tags:
   - "生成式矫正"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QueryCDR: Query-based Controllable Distortion Rectification Network for Fisheye Images
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)  
 **会议**: ECCV 2024  
 **arXiv**: [2412.13496](https://arxiv.org/abs/2412.13496)  
 **代码**: [https://github.com/PbGuo/QueryCDR](https://github.com/PbGuo/QueryCDR)  

@@ -13,8 +13,12 @@ tags:
   - "concept erasure"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continual Unlearning for Text-to-Image Diffusion Models: A Regularization Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/](https://papernotes.org/ICLR2026/image_generation/continual_unlearning_for_text-to-image_diffusion_models_a_regularization_perspec/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.07970](https://arxiv.org/abs/2511.07970)  
 **代码**: [https://justinhylee135.github.io/CUIG_Project_Page/](https://justinhylee135.github.io/CUIG_Project_Page/)  

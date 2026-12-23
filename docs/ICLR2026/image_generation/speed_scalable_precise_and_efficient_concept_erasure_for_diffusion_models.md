@@ -13,8 +13,12 @@ tags:
   - "多概念擦除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPEED: Scalable, Precise, and Efficient Concept Erasure for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/speed_scalable_precise_and_efficient_concept_erasure_for_diffusion_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.07392](https://arxiv.org/abs/2503.07392)  
 **代码**: [GitHub](https://github.com/Ouxiang-Li/SPEED)  

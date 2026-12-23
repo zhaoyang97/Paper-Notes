@@ -14,8 +14,12 @@ tags:
   - "DataComp"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Matched Data, Better Models: Target Aligned Data Filtering with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/](https://papernotes.org/ICLR2026/optimization/matched_data_better_models_target_aligned_data_filtering_with_sparse_autoencoder/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgmo3v18sx](https://openreview.net/forum?id=cgmo3v18sx)  
 **代码**: 待确认  

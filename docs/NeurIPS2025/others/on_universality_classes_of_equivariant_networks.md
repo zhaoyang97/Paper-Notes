@@ -12,8 +12,12 @@ tags:
   - "通用性类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Universality Classes of Equivariant Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/](https://papernotes.org/NeurIPS2025/others/on_universality_classes_of_equivariant_networks/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.02293](https://arxiv.org/abs/2506.02293)  
 **代码**: 暂无  

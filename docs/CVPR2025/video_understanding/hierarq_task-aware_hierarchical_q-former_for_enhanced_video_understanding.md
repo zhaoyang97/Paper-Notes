@@ -12,8 +12,12 @@ tags:
   - "记忆库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierarQ: Task-Aware Hierarchical Q-Former for Enhanced Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/](https://papernotes.org/CVPR2025/video_understanding/hierarq_task-aware_hierarchical_q-former_for_enhanced_video_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08585](https://arxiv.org/abs/2503.08585)  
 **代码**: 无（有 Project page）  

@@ -13,8 +13,12 @@ tags:
   - "前提级对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedLA: A Logic-Driven Multi-Agent Framework for Complex Medical Reasoning with Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/](https://papernotes.org/AAAI2026/llm_agent/medla_a_logic-driven_multi-agent_framework_for_complex_medic/)  
 **会议**: AAAI 2026  
 **arXiv**: [2509.23725](https://arxiv.org/abs/2509.23725)  
 **代码**: [https://github.com/alexander2618/MedLA](https://github.com/alexander2618/MedLA)  

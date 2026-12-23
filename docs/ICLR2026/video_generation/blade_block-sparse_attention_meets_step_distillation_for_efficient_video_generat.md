@@ -13,8 +13,12 @@ tags:
   - "data-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BLADE: Block-Sparse Attention Meets Step Distillation for Efficient Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/](https://papernotes.org/ICLR2026/video_generation/blade_block-sparse_attention_meets_step_distillation_for_efficient_video_generat/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=O9J20MsmRl](https://openreview.net/forum?id=O9J20MsmRl)  
 **代码**: [项目主页 ziplab.co/BLADE-Homepage](http://ziplab.co/BLADE-Homepage/)  

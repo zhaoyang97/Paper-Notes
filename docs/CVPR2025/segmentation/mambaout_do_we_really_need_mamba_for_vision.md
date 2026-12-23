@@ -13,8 +13,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaOut: Do We Really Need Mamba for Vision?
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/](https://papernotes.org/CVPR2025/segmentation/mambaout_do_we_really_need_mamba_for_vision/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.07992](https://arxiv.org/abs/2405.07992)  
 **代码**: [https://github.com/yuweihao/MambaOut](https://github.com/yuweihao/MambaOut)  

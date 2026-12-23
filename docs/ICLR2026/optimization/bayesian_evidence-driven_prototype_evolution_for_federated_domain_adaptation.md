@@ -14,8 +14,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bayesian Evidence-Driven Prototype Evolution for Federated Domain Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/](https://papernotes.org/ICLR2026/optimization/bayesian_evidence-driven_prototype_evolution_for_federated_domain_adaptation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=plsgbZHX8A](https://openreview.net/forum?id=plsgbZHX8A)  
 **代码**: 待确认  

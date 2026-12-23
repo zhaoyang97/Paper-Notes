@@ -13,8 +13,12 @@ tags:
   - "过参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Entropic Confinement and Mode Connectivity in Overparameterized Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/](https://papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.06297](https://arxiv.org/abs/2512.06297)  
 **代码**: 无（论文承诺解盲后公开）  

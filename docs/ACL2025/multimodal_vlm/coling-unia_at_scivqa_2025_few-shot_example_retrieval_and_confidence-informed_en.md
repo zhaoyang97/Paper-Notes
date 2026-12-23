@@ -13,8 +13,12 @@ tags:
   - "模型校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # COLING-UniA at SciVQA 2025: Few-Shot Example Retrieval and Confidence-Informed Ensembling for Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/](https://papernotes.org/ACL2025/multimodal_vlm/coling-unia_at_scivqa_2025_few-shot_example_retrieval_and_confidence-informed_en/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.02357](https://arxiv.org/abs/2507.02357)  
 **代码**: [有](https://github.com/coling-unia/few-shot-scivqa2025)  

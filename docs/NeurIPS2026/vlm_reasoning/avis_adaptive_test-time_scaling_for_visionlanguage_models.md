@@ -13,8 +13,12 @@ tags:
   - "自洽性采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVIS: Adaptive Test-Time Scaling for Vision–Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/](https://papernotes.org/NeurIPS2026/vlm_reasoning/avis_adaptive_test-time_scaling_for_visionlanguage_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.11576](https://arxiv.org/abs/2606.11576)  
 **OpenReview**: [https://openreview.net/forum?id=k6TG2sm2Hc](https://openreview.net/forum?id=k6TG2sm2Hc)  

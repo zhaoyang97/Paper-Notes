@@ -13,8 +13,12 @@ tags:
   - "Mixup"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Domain Generalization to Multimodal Domain Generalization via Unified Representations
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/](https://papernotes.org/ICCV2025/robotics/bridging_domain_generalization_to_multimodal_domain_generalization_via_unified_r/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.03304](https://arxiv.org/abs/2507.03304)  
 **代码**: 无  

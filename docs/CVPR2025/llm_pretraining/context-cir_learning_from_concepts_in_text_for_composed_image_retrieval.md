@@ -13,8 +13,12 @@ tags:
   - "synthetic data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/](https://papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.20764](https://arxiv.org/abs/2505.20764)  
 **代码**: [mvrl/ConText-CIR](https://github.com/mvrl/ConText-CIR)  

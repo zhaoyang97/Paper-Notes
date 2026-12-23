@@ -13,8 +13,12 @@ tags:
   - "框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATGen: A Framework for Active Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/](https://papernotes.org/ACL2025/llm_nlp/atgen_a_framework_for_active_text_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.23342](https://arxiv.org/abs/2506.23342)  
 **代码**: [GitHub](https://github.com/Aktsvigun/atgen)  

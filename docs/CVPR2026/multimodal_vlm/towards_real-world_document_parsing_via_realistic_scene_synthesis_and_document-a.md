@@ -13,8 +13,12 @@ tags:
   - "真实场景鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/](https://papernotes.org/CVPR2026/multimodal_vlm/towards_real-world_document_parsing_via_realistic_scene_synthesis_and_document-a/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23885](https://arxiv.org/abs/2603.23885)  
 **代码**: 待开源  

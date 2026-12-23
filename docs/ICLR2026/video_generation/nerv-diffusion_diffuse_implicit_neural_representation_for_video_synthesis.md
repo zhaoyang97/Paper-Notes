@@ -14,8 +14,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NeRV-Diffusion: Diffuse Implicit Neural Representation for Video Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/](https://papernotes.org/ICLR2026/video_generation/nerv-diffusion_diffuse_implicit_neural_representation_for_video_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tX0cSOvBnS](https://openreview.net/forum?id=tX0cSOvBnS)  
 **项目主页**: [https://nerv-diffusion.github.io/](https://nerv-diffusion.github.io/)  

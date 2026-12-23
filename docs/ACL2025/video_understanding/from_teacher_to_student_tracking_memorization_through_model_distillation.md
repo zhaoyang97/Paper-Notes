@@ -13,8 +13,12 @@ tags:
   - "GPT-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Teacher to Student: Tracking Memorization Through Model Distillation
 
+**网页版**: [https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/](https://papernotes.org/ACL2025/video_understanding/from_teacher_to_student_tracking_memorization_through_model_distillation/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.16170](https://arxiv.org/abs/2506.16170)  
 **代码**: 无  

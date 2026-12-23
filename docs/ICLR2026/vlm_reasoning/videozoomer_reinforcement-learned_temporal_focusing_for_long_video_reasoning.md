@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ARHCFvgx6G](https://openreview.net/forum?id=ARHCFvgx6G)  
 **代码**: https://github.com/zsgvivo/VideoZoomer (有)  

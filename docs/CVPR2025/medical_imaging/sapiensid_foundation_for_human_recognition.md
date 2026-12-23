@@ -13,8 +13,12 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SapiensID: Foundation for Human Recognition
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/](https://papernotes.org/CVPR2025/medical_imaging/sapiensid_foundation_for_human_recognition/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.04708](https://arxiv.org/abs/2504.04708)  
 **代码**: 无（有 Project Link 但未给出具体 URL）  

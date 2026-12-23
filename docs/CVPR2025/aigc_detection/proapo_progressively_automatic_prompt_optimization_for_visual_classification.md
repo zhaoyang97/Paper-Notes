@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProAPO: Progressively Automatic Prompt Optimization for Visual Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/](https://papernotes.org/CVPR2025/aigc_detection/proapo_progressively_automatic_prompt_optimization_for_visual_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19844](https://arxiv.org/abs/2502.19844)  
 **代码**: 有  

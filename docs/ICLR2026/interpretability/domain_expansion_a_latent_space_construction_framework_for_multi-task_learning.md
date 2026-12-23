@@ -13,8 +13,12 @@ tags:
   - "可组合表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain Expansion: A Latent Space Construction Framework for Multi-Task Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/](https://papernotes.org/ICLR2026/interpretability/domain_expansion_a_latent_space_construction_framework_for_multi-task_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.20069](https://arxiv.org/abs/2601.20069)  
 **代码**: 待确认  

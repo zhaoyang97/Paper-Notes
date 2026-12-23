@@ -13,8 +13,12 @@ tags:
   - "多粒度对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Audio-Guided Video Representation with Gated Attention for Video-Text Retrieval
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/](https://papernotes.org/CVPR2025/video_understanding/learning_audio-guided_video_representation_with_gated_attention_for_video-text_r/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02397](https://arxiv.org/abs/2504.02397)  
 **代码**: [https://github.com/](https://github.com/) (项目主页: [http://cvlab.postech.ac.kr/research/AVIGATE](http://cvlab.postech.ac.kr/research/AVIGATE))  

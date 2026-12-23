@@ -13,8 +13,12 @@ tags:
   - "programmatic verification"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-CondChain: A Programmatically Verified Benchmark for Visually Grounded Deep Compositional Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/](https://papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12266](https://arxiv.org/abs/2603.12266)  
 **代码**: [GitHub](https://github.com/Accio-Lab/MM-CondChain)  

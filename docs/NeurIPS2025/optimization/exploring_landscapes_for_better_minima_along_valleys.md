@@ -13,8 +13,12 @@ tags:
   - "梯度差分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Landscapes for Better Minima along Valleys
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/](https://papernotes.org/NeurIPS2025/optimization/exploring_landscapes_for_better_minima_along_valleys/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27153](https://arxiv.org/abs/2510.27153)  
 **代码**: [PyPI](https://pypi.org/project/alto-optimizer/)  

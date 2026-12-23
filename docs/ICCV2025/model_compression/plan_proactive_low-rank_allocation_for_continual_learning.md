@@ -13,8 +13,12 @@ tags:
   - "子空间分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLAN: Proactive Low-Rank Allocation for Continual Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/](https://papernotes.org/ICCV2025/model_compression/plan_proactive_low-rank_allocation_for_continual_learning/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.21188](https://arxiv.org/abs/2510.21188)  
 **代码**: 无  

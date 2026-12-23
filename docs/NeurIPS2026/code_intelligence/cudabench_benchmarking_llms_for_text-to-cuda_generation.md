@@ -13,8 +13,12 @@ tags:
   - "顶棚模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CUDABench: Benchmarking LLMs for Text-to-CUDA Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/cudabench_benchmarking_llms_for_text-to-cuda_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02236](https://arxiv.org/abs/2603.02236)  
 **代码**: [https://github.com/CUDA-Bench/CUDABench](https://github.com/CUDA-Bench/CUDABench)  

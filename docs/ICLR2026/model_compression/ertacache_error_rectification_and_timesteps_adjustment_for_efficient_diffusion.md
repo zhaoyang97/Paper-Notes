@@ -14,8 +14,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ERTACache: Error Rectification and Timesteps Adjustment for Efficient Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/](https://papernotes.org/ICLR2026/model_compression/ertacache_error_rectification_and_timesteps_adjustment_for_efficient_diffusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=InvyBiYcK5](https://openreview.net/forum?id=InvyBiYcK5)  
 **代码**: 待确认  

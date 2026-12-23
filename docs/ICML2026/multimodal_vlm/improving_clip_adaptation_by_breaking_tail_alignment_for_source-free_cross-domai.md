@@ -13,8 +13,12 @@ tags:
   - "源数据无关适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATHA: 通过打破尾部对齐改进 CLIP 在源数据无关跨域小样本上的适配
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/](https://papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.29776](https://arxiv.org/abs/2605.29776)  
 **代码**: https://github.com/shuaiyi308/ATHA  

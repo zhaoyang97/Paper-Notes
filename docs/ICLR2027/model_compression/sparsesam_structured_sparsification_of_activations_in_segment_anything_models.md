@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseSAM: Structured Sparsification of Activations in Segment Anything Models
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/](https://papernotes.org/ICLR2027/model_compression/sparsesam_structured_sparsification_of_activations_in_segment_anything_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.17633](https://arxiv.org/abs/2605.17633)  
 **OpenReview**: [https://openreview.net/forum?id=B30R0qi7Dj](https://openreview.net/forum?id=B30R0qi7Dj)  

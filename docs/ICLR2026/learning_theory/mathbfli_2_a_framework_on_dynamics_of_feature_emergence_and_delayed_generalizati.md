@@ -16,8 +16,12 @@ tags:
   - "scaling law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # $\mathbf{Li_2}$：刻画特征涌现与延迟泛化动力学的理论框架
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/](https://papernotes.org/ICLR2026/learning_theory/mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ceIBRhJpUr](https://openreview.net/forum?id=ceIBRhJpUr)  
 **代码**: [github.com/yuandong-tian/understanding](https://github.com/yuandong-tian/understanding/tree/main/ssl/real-dataset/cogo)  

@@ -13,8 +13,12 @@ tags:
   - "nuScenes"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SToRe3D: Sparse Token Relevance in ViTs for Efficient Multi-View 3D Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/](https://papernotes.org/CVPR2026/autonomous_driving/store3d_sparse_token_relevance_in_vits_for_efficient_multi-view_3d_object_detect/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.14110](https://arxiv.org/abs/2605.14110)  
 **代码**: 待确认  

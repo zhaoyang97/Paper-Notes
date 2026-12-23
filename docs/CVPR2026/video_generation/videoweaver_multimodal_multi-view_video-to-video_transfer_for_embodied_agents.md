@@ -13,8 +13,12 @@ tags:
   - "域随机化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoWeaver: Multimodal Multi-View Video-to-Video Transfer for Embodied Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/](https://papernotes.org/CVPR2026/video_generation/videoweaver_multimodal_multi-view_video-to-video_transfer_for_embodied_agents/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Eskandar_VideoWeaver_Multimodal_Multi-View_Video-to-Video_Transfer_for_Embodied_Agents_CVPR_2026_paper.html)  
 **领域**: 视频生成 / 具身智能 / 视频到视频迁移  

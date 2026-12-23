@@ -13,8 +13,12 @@ tags:
   - "非线性运动模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Trackers Date Fish: A Benchmark and Framework for Underwater Multiple Fish Tracking
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/](https://papernotes.org/AAAI2026/object_detection/when_trackers_date_fish_a_benchmark_and_framework_for_underwater_multiple_fish_t/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2507.06400](https://arxiv.org/abs/2507.06400)  
 **代码**: [https://vranlee.github.io/SU-T/](https://vranlee.github.io/SU-T/)  

@@ -13,8 +13,12 @@ tags:
   - "卡尔曼滤波"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BA-GS: Bayesian Adaptive Gaussian Splatting for SFM-Free 3D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/](https://papernotes.org/CVPR2026/3d_reconstruction/ba-gs_bayesian_adaptive_gaussian_splatting_for_sfm-free_3d_reconstruction/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_BA-GS_Bayesian_Adaptive_Gaussian_Splatting_for_SFM-Free_3D_Reconstruction_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "统一内存架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipMoE: Efficient On-Device MoE Serving via Lossless Compression and Cache-Affinity Scheduling
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/](https://papernotes.org/ICML2026/model_compression/zipmoe_efficient_on-device_moe_serving_via_lossless_compression_and_cache-affini/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21198](https://arxiv.org/abs/2601.21198)  
 **代码**: https://github.com/npnothard/ZipMoE-ICML26  

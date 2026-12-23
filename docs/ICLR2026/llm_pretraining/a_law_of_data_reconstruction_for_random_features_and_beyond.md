@@ -13,8 +13,12 @@ tags:
   - "隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Law of Data Reconstruction for Random Features (and Beyond)
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/](https://papernotes.org/ICLR2026/llm_pretraining/a_law_of_data_reconstruction_for_random_features_and_beyond/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.22214](https://arxiv.org/abs/2509.22214)  
 **代码**: [https://github.com/iurada/data-reconstruction-law](https://github.com/iurada/data-reconstruction-law)  

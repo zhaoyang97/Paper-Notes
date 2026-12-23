@@ -13,8 +13,12 @@ tags:
   - "Adversarial Robustness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Alignment Can Be Not Superficial With Explicit Safety Signals
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/](https://papernotes.org/ICML2025/llm_safety/safety_alignment_can_be_not_superficial_with_explicit_safety_signals/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.17072](https://arxiv.org/abs/2505.17072)  
 **代码**: [https://sa-ess.github.io/](https://sa-ess.github.io/)  

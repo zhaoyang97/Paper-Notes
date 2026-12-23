@@ -13,8 +13,12 @@ tags:
   - "GPTQ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WUSH: Near-Optimal Adaptive Transforms for LLM Quantization
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/](https://papernotes.org/ICML2026/model_compression/wush_near-optimal_adaptive_transforms_for_llm_quantization/)  
 **会议**: ICML 2026  
 **arXiv**: [2512.00956](https://arxiv.org/abs/2512.00956)  
 **代码**: https://github.com/IST-DASLab/WUSH  

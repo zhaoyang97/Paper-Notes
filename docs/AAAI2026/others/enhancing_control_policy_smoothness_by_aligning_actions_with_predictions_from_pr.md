@@ -12,8 +12,12 @@ tags:
   - "机器人控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Control Policy Smoothness by Aligning Actions with Predictions from Preceding States
 
+**网页版**: [https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/](https://papernotes.org/AAAI2026/others/enhancing_control_policy_smoothness_by_aligning_actions_with_predictions_from_pr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.18479](https://arxiv.org/abs/2601.18479)  
 **代码**: [https://github.com/AIRLABkhu/ASAP](https://github.com/AIRLABkhu/ASAP)  

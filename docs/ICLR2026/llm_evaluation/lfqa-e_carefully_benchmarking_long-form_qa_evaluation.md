@@ -14,8 +14,12 @@ tags:
   - "Reward Model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LFQA-E: Carefully Benchmarking Long-form QA Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/lfqa-e_carefully_benchmarking_long-form_qa_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bJYm4v0Spr](https://openreview.net/forum?id=bJYm4v0Spr)  
 **代码**: [https://github.com/YuchenFan48/LFQA-E](https://github.com/YuchenFan48/LFQA-E)  

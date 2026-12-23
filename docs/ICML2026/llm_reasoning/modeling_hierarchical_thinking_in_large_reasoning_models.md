@@ -13,8 +13,12 @@ tags:
   - "推理可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modeling Hierarchical Thinking in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/](https://papernotes.org/ICML2026/llm_reasoning/modeling_hierarchical_thinking_in_large_reasoning_models/)  
 **会议**: ICML2026 Oral  
 **arXiv**: [2510.22437](https://arxiv.org/abs/2510.22437)  
 **代码**: https://github.com/shahariar-shibli/CoT-FSM (有)  

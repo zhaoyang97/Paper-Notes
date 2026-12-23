@@ -13,8 +13,12 @@ tags:
   - "度量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FinePseudo: Improving Pseudo-Labelling through Temporal-Alignability for Semi-Supervised Fine-Grained Action Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/](https://papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.01448](https://arxiv.org/abs/2409.01448)  
 **代码**: [有](https://daveishan.github.io/finepsuedo-webpage/)  

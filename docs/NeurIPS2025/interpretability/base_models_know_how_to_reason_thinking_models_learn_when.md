@@ -13,8 +13,12 @@ tags:
   - "基座模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Base Models Know How to Reason, Thinking Models Learn When
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/](https://papernotes.org/NeurIPS2025/interpretability/base_models_know_how_to_reason_thinking_models_learn_when/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.07364](https://arxiv.org/abs/2510.07364)  
 **代码**: [https://github.com/cvenhoff/thinking-llms-interp](https://github.com/cvenhoff/thinking-llms-interp)  

@@ -13,8 +13,12 @@ tags:
   - "视觉语言动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/](https://papernotes.org/ICLR2027/robotics/cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37721](https://arxiv.org/abs/2609.37721)  
 **OpenReview**: [https://openreview.net/forum?id=iLWD9TsyMO](https://openreview.net/forum?id=iLWD9TsyMO)  

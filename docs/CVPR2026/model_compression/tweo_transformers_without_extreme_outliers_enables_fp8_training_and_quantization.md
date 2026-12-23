@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TWEO: Transformers Without Extreme Outliers Enables FP8 Training And Quantization For Dummies
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/](https://papernotes.org/CVPR2026/model_compression/tweo_transformers_without_extreme_outliers_enables_fp8_training_and_quantization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_TWEO_Transformers_Without_Extreme_Outliers_Enables_FP8_Training_And_Quantization_CVPR_2026_paper.html)  
 **代码**: 待确认  

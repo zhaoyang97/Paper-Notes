@@ -13,8 +13,12 @@ tags:
   - "排列不变损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/](https://papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_SeeGroup_Multi-Layer_Depth_Estimation_of_Transparent_Surfaces_via_Self-Determined_Grouping_CVPR_2026_paper.html)  
 **代码**: 待确认  

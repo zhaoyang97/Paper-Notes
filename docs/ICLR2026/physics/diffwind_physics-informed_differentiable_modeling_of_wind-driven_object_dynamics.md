@@ -13,8 +13,12 @@ tags:
   - "Material Point Method"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiffWind: Physics-Informed Differentiable Modeling of Wind-Driven Object Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/](https://papernotes.org/ICLR2026/physics/diffwind_physics-informed_differentiable_modeling_of_wind-driven_object_dynamics/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.09668](https://arxiv.org/abs/2603.09668)  
 **代码**: 无（论文提及项目页面）  

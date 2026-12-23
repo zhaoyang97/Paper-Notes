@@ -13,8 +13,12 @@ tags:
   - "文生视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TS-Attn: Temporal-wise Separable Attention for Multi-Event Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/](https://papernotes.org/ICLR2026/video_generation/ts-attn_temporal-wise_separable_attention_for_multi-event_video_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QixNhagZ9t](https://openreview.net/forum?id=QixNhagZ9t)  
 **代码**: https://github.com/Hong-yu-Zhang/TS-Attn  

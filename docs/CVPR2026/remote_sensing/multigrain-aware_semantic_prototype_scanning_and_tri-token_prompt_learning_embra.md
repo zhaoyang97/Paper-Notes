@@ -13,8 +13,12 @@ tags:
   - "可逆神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multigrain-aware Semantic Prototype Scanning and Tri-Token Prompt Learning Embraced High-Order RWKV for Pan-Sharpening
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/](https://papernotes.org/CVPR2026/remote_sensing/multigrain-aware_semantic_prototype_scanning_and_tri-token_prompt_learning_embra/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Multigrain-aware_Semantic_Prototype_Scanning_and_Tri-Token_Prompt_Learning_Embraced_High-Order_CVPR_2026_paper.html)  
 **代码**: 未提及  

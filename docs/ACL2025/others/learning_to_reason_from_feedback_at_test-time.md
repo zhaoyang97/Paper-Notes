@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason from Feedback at Test-Time
 
+**网页版**: [https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/](https://papernotes.org/ACL2025/others/learning_to_reason_from_feedback_at_test-time/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.15771](https://arxiv.org/abs/2502.15771)  
 **代码**: 有  

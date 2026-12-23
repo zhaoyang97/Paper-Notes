@@ -12,8 +12,12 @@ tags:
   - "故障模式分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/](https://papernotes.org/NeurIPS2026/llm_agent/when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.07313](https://arxiv.org/abs/2605.07313)  
 **OpenReview**: [https://openreview.net/forum?id=LXvDQgan2w](https://openreview.net/forum?id=LXvDQgan2w)  

@@ -13,8 +13,12 @@ tags:
   - "流式视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling the Long Video Understanding of Multimodal Large Language Models via Visual Memory Mechanism
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/](https://papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.29252](https://arxiv.org/abs/2603.29252)  
 **代码**: [FlexMem](https://github.com/FlexMem)  

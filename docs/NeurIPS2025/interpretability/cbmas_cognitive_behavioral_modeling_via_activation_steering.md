@@ -13,8 +13,12 @@ tags:
   - "层敏感性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CBMAS: Cognitive Behavioral Modeling via Activation Steering
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/](https://papernotes.org/NeurIPS2025/interpretability/cbmas_cognitive_behavioral_modeling_via_activation_steering/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.06109](https://arxiv.org/abs/2601.06109)  
 **代码**: [有](https://github.com/shimamooo/CBMAS)  

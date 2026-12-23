@@ -13,8 +13,12 @@ tags:
   - "历史上下文选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hearing More with Less: Multi-Modal Retrieval-and-Selection Augmented Conversational LLM-Based ASR
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/](https://papernotes.org/AAAI2026/audio_speech/hearing_more_with_less_multi-modal_retrieval-and-selection_augmented_conversatio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.01166](https://arxiv.org/abs/2508.01166)  
 **代码**: 无  

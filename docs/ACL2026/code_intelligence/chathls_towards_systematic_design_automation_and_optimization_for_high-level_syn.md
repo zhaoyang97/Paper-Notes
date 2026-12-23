@@ -13,8 +13,12 @@ tags:
   - "自动调试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatHLS: Towards Systematic Design Automation and Optimization for High-Level Synthesis
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/](https://papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.00642](https://arxiv.org/abs/2507.00642)  
 **代码**: 无  

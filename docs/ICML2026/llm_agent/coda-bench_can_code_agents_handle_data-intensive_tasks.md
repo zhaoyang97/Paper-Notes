@@ -13,8 +13,12 @@ tags:
   - "Kaggle"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoDA-Bench: Can Code Agents Handle Data-Intensive Tasks?
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/](https://papernotes.org/ICML2026/llm_agent/coda-bench_can_code_agents_handle_data-intensive_tasks/)  
 **会议**: ICML2026  
 **arXiv**: [2606.15300](https://arxiv.org/abs/2606.15300)  
 **代码**: https://github.com/ruc-datalab/CoDA-Bench （数据 https://huggingface.co/datasets/RUC-DataLab/CoDA-Bench ，主页 https://coda-bench.github.io/）  

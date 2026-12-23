@@ -14,8 +14,12 @@ tags:
   - "real-time rendering"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InsTaG: Learning Personalized 3D Talking Head from Few-Second Video
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/](https://papernotes.org/CVPR2025/model_compression/instag_learning_personalized_3d_talking_head_from_few-second_video/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20387](https://arxiv.org/abs/2502.20387)  
 **代码**: [项目页面](https://fictionarry.github.io/InsTaG/)  

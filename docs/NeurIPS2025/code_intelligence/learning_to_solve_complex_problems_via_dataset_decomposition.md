@@ -13,8 +13,12 @@ tags:
   - "技能图谱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Solve Complex Problems via Dataset Decomposition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/](https://papernotes.org/NeurIPS2025/code_intelligence/learning_to_solve_complex_problems_via_dataset_decomposition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.20296](https://arxiv.org/abs/2602.20296)  
 **代码**: 无  

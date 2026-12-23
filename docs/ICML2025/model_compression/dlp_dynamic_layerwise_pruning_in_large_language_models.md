@@ -13,8 +13,12 @@ tags:
   - "高稀疏率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DLP: Dynamic Layerwise Pruning in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/](https://papernotes.org/ICML2025/model_compression/dlp_dynamic_layerwise_pruning_in_large_language_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.23807](https://arxiv.org/abs/2505.23807)  
 **代码**: [https://github.com/ironartisan/DLP](https://github.com/ironartisan/DLP)  

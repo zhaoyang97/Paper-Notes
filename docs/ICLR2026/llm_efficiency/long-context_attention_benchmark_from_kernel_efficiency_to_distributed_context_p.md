@@ -14,8 +14,12 @@ tags:
   - "Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/](https://papernotes.org/ICLR2026/llm_efficiency/long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=W7sVYFJAEp](https://openreview.net/forum?id=W7sVYFJAEp)  
 **代码**: [https://github.com/NJUDeepEngine/LongCA-bench](https://github.com/NJUDeepEngine/LongCA-bench)  

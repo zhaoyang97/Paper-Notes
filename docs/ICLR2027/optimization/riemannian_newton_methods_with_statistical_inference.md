@@ -13,8 +13,12 @@ tags:
   - "在线协方差估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Riemannian Newton Methods with Statistical Inference
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/](https://papernotes.org/ICLR2027/optimization/riemannian_newton_methods_with_statistical_inference/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.00949](https://arxiv.org/abs/2611.00949)  
 **OpenReview**: [https://openreview.net/forum?id=gDRLZbhBji](https://openreview.net/forum?id=gDRLZbhBji)  

@@ -13,8 +13,12 @@ tags:
   - "dependency analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/](https://papernotes.org/ACL2025/code_intelligence/benchmarking_long-context_language_models_on_long_code_understanding/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04359](https://arxiv.org/abs/2503.04359)  
 **代码**: 无  

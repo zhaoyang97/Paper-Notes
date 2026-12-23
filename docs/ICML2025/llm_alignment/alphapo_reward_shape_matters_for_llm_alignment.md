@@ -13,8 +13,12 @@ tags:
   - "Alpha Parameter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaPO: Reward Shape Matters for LLM Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/](https://papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.03884](https://arxiv.org/abs/2501.03884)  
 **代码**: 无  

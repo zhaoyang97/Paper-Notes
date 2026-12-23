@@ -13,8 +13,12 @@ tags:
   - "游戏模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration-Driven Generative Interactive Environments
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/](https://papernotes.org/CVPR2025/llm_pretraining/exploration-driven_generative_interactive_environments/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02515](https://arxiv.org/abs/2504.02515)  
 **代码**: [https://github.com/insait-institute/GenieRedux](https://github.com/insait-institute/GenieRedux)  

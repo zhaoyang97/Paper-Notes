@@ -13,8 +13,12 @@ tags:
   - "跨模型精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMARTER: A Data-efficient Framework to Improve Toxicity Detection with Explanation via Self-augmenting Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/](https://papernotes.org/ACL2026/social_computing/smarter_a_data-efficient_framework_to_improve_toxicity_detection_with_explanatio/)  
 **会议**: ACL2026  
 **arXiv**: [2509.15174](https://arxiv.org/abs/2509.15174)  
 **代码**: https://github.com/hnghiem-nlp/hate_dpo_public  

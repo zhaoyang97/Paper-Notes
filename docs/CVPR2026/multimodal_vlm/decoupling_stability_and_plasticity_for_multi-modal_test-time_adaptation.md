@@ -13,8 +13,12 @@ tags:
   - "灾难性遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Stability and Plasticity for Multi-Modal Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/](https://papernotes.org/CVPR2026/multimodal_vlm/decoupling_stability_and_plasticity_for_multi-modal_test-time_adaptation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00574](https://arxiv.org/abs/2603.00574)  
 **代码**: [GitHub](https://github.com/he4cs/DASP)  

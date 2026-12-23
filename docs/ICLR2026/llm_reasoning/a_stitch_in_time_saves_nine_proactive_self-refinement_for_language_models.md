@@ -13,8 +13,12 @@ tags:
   - "奖励设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Stitch in Time Saves Nine: Proactive Self-Refinement for Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/](https://papernotes.org/ICLR2026/llm_reasoning/a_stitch_in_time_saves_nine_proactive_self-refinement_for_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0GaCfBRFnf](https://openreview.net/forum?id=0GaCfBRFnf)  
 **代码**: https://github.com/JinyiHan99/Proactive-Self-Refine-in-LLMs/  

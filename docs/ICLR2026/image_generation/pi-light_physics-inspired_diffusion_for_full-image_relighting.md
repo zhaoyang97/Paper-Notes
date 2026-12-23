@@ -13,8 +13,12 @@ tags:
   - "内蕴分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PI-Light: Physics-Inspired Diffusion for Full-Image Relighting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/](https://papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22135](https://arxiv.org/abs/2601.22135)  
 **代码**: 无  

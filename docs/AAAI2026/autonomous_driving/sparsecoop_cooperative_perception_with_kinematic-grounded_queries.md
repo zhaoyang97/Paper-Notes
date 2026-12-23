@@ -13,8 +13,12 @@ tags:
   - "车路协同"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseCoop: Cooperative Perception with Kinematic-Grounded Queries
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/](https://papernotes.org/AAAI2026/autonomous_driving/sparsecoop_cooperative_perception_with_kinematic-grounded_queries/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.06838](https://arxiv.org/abs/2512.06838)  
 **代码**: [github.com/wang-jh18-SVM/SparseCoop](https://github.com/wang-jh18-SVM/SparseCoop)  

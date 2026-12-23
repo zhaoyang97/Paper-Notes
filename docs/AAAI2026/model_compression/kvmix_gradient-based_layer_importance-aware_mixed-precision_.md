@@ -14,8 +14,12 @@ tags:
   - "CUDA优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/kvmix_gradient-based_layer_importance-aware_mixed-precision_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KVmix: Gradient-Based Layer Importance-Aware Mixed-Precision Quantization for KV Cache
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/kvmix_gradient-based_layer_importance-aware_mixed-precision_/](https://papernotes.org/AAAI2026/model_compression/kvmix_gradient-based_layer_importance-aware_mixed-precision_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2506.08018](https://arxiv.org/abs/2506.08018)  
 **代码**: [LfLab-AI/KVmix](https://github.com/LfLab-AI/KVmix)  

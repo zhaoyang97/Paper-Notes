@@ -12,8 +12,12 @@ tags:
   - "贝叶斯风险分析与遗憾界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Objective Mismatch in Molecular Retrieval from Tandem Mass Spectrometry
 
+**网页版**: [https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/](https://papernotes.org/NeurIPS2026/computational_biology/on_objective_mismatch_in_molecular_retrieval_from_tandem_mass_spectrometry/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.16507](https://arxiv.org/abs/2602.16507)  
 **代码**: [https://github.com/gdewael/ms-mole](https://github.com/gdewael/ms-mole)  

@@ -12,8 +12,12 @@ tags:
   - "攻击 Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCP Security Bench (MSB): Benchmarking Attacks Against Model Context Protocol in LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/](https://papernotes.org/ICLR2026/llm_agent/mcp_security_bench_msb_benchmarking_attacks_against_model_context_protocol_in_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=irxxkFMrry](https://openreview.net/forum?id=irxxkFMrry)  
 **代码**: [https://github.com/dongsenzhang/MSB](https://github.com/dongsenzhang/MSB)  

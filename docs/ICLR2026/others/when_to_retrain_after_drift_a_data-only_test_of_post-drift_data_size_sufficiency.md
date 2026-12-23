@@ -13,8 +13,12 @@ tags:
   - "状态依赖"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When to Retrain after Drift: A Data-Only Test of Post-Drift Data Size Sufficiency
 
+**网页版**: [https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/](https://papernotes.org/ICLR2026/others/when_to_retrain_after_drift_a_data-only_test_of_post-drift_data_size_sufficiency/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.09024](https://arxiv.org/abs/2603.09024)  
 **代码**: 未提及  

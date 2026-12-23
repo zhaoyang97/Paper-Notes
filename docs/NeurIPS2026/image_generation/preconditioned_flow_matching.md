@@ -13,8 +13,12 @@ tags:
   - "各向异性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preconditioned Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/](https://papernotes.org/NeurIPS2026/image_generation/preconditioned_flow_matching/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.02337](https://arxiv.org/abs/2603.02337)  
 **OpenReview**: [https://openreview.net/forum?id=H9J2nlJCjx](https://openreview.net/forum?id=H9J2nlJCjx)  

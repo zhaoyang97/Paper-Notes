@@ -13,8 +13,12 @@ tags:
   - "CLIP 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 变分适配器跨模态相似度表示
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/](https://papernotes.org/ICML2026/optimization/variational_adapter_for_cross-modal_similarity_representation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30968](https://arxiv.org/abs/2605.30968)  
 **代码**: 待确认  

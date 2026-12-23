@@ -13,8 +13,12 @@ tags:
   - "pre-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)  
 **会议**: ECCV 2024  
 **arXiv**: [2401.09340](https://arxiv.org/abs/2401.09340)  
 **代码**: [https://scene-verse.github.io](https://scene-verse.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "3D一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pippo: High-Resolution Multi-View Humans from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/](https://papernotes.org/CVPR2025/image_generation/pippo_high-resolution_multi-view_humans_from_a_single_image/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.07785](https://arxiv.org/abs/2502.07785)  
 **代码**: [项目页面](http://yashkant.github.io/pippo)  

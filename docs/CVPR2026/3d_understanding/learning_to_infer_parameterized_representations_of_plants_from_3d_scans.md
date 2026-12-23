@@ -13,8 +13,12 @@ tags:
   - "点云"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Infer Parameterized Representations of Plants from 3D Scans
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/](https://papernotes.org/CVPR2026/3d_understanding/learning_to_infer_parameterized_representations_of_plants_from_3d_scans/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghrer_Learning_to_Infer_Parameterized_Representations_of_Plants_from_3D_Scans_CVPR_2026_paper.html)  
 **代码**: https://gitlab.inria.fr/sghrer/3d-L-plants  

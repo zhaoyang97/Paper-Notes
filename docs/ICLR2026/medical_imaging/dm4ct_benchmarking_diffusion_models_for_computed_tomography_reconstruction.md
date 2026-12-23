@@ -13,8 +13,12 @@ tags:
   - "稀疏视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DM4CT: Benchmarking Diffusion Models for Computed Tomography Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/](https://papernotes.org/ICLR2026/medical_imaging/dm4ct_benchmarking_diffusion_models_for_computed_tomography_reconstruction/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.18589](https://arxiv.org/abs/2602.18589)  
 **代码**: [有](https://github.com/DM4CT/DM4CT)  

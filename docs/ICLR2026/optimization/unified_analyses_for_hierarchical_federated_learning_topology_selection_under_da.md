@@ -13,8 +13,12 @@ tags:
   - "环形聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Analyses for Hierarchical Federated Learning: Topology Selection under Data Heterogeneity
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/](https://papernotes.org/ICLR2026/optimization/unified_analyses_for_hierarchical_federated_learning_topology_selection_under_da/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ojdYVjLX7S](https://openreview.net/forum?id=ojdYVjLX7S)  
 **领域**: 联邦学习 / 分布式优化理论  

@@ -13,8 +13,12 @@ tags:
   - "multilingual analysis"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks
 
+**网页版**: [https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/](https://papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.00024](https://arxiv.org/abs/2503.00024)  
 **代码**: [有](https://github.com/cyr19/argument_emotion_llm_manipulation)  

@@ -13,8 +13,12 @@ tags:
   - "迭代自引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Streaming Atomic Action Segmentation in Egocentric Videos via Iterative Boundary Refinement
 
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/](https://papernotes.org/EMNLP2026/video_understanding/streaming_atomic_action_segmentation_in_egocentric_videos_vi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1163/)  
 **领域**: 视频理解  

@@ -13,8 +13,12 @@ tags:
   - "查询生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spatial Matters: Position-Guided 3D Referring Expression Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/](https://papernotes.org/CVPR2026/3d_understanding/spatial_matters_position-guided_3d_referring_expression_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Spatial_Matters_Position-Guided_3D_Referring_Expression_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/LiJiaBei-7/Position3D  

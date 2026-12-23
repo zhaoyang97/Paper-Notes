@@ -13,8 +13,12 @@ tags:
   - "结构化稀疏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Training of Neural Networks at Arbitrary Precision and Sparsity
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/](https://papernotes.org/ICLR2026/model_compression/robust_training_of_neural_networks_at_arbitrary_precision_and_sparsity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=e6nZrzSccj](https://openreview.net/forum?id=e6nZrzSccj)  
 **代码**: 未提供（论文给出 PyTorch/JAX 伪代码片段）  

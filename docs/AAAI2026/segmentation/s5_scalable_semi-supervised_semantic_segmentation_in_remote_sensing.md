@@ -13,8 +13,12 @@ tags:
   - "mixture of experts"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S5: Scalable Semi-Supervised Semantic Segmentation in Remote Sensing
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/](https://papernotes.org/AAAI2026/segmentation/s5_scalable_semi-supervised_semantic_segmentation_in_remote_sensing/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2508.12409](https://arxiv.org/abs/2508.12409)  
 **代码**: [S5](https://github.com/lianglyu/S5)  

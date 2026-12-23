@@ -13,8 +13,12 @@ tags:
   - "动态场景重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACE: Learning 3D Gaussian Physical Dynamics from Multi-view Videos
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/](https://papernotes.org/ICCV2025/3d_reconstruction/trace_learning_3d_gaussian_physical_dynamics_from_multi-view_videos/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.09811](https://arxiv.org/abs/2508.09811)  
 **领域**: 重建与渲染  

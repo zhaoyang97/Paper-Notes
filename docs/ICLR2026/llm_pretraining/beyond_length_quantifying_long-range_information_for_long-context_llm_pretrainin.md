@@ -13,8 +13,12 @@ tags:
   - "KL散度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Length: Quantifying Long-Range Information for Long-Context LLM Pretraining Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/](https://papernotes.org/ICLR2026/llm_pretraining/beyond_length_quantifying_long-range_information_for_long-context_llm_pretrainin/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=C9TDQ8Wwx7](https://openreview.net/forum?id=C9TDQ8Wwx7)  
 **代码**: 待确认  

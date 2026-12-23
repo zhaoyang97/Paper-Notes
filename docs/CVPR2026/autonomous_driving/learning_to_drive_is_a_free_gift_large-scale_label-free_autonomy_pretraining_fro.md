@@ -13,8 +13,12 @@ tags:
   - "规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Drive is a Free Gift: Large-Scale Label-Free Autonomy Pretraining from Unposed In-The-Wild Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/](https://papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.22091](https://arxiv.org/abs/2602.22091)  
 **代码**: [项目页面](https://lfg-ai.github.io/)  

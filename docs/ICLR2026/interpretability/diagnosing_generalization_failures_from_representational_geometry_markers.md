@@ -15,8 +15,12 @@ tags:
   - "迁移学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diagnosing Generalization Failures from Representational Geometry Markers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/](https://papernotes.org/ICLR2026/interpretability/diagnosing_generalization_failures_from_representational_geometry_markers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c2fQBcoKhU](https://openreview.net/forum?id=c2fQBcoKhU)  
 **代码**: 待确认  

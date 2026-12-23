@@ -13,8 +13,12 @@ tags:
   - "检索增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MCHDoc: A Comprehensive Benchmark for Reading Multi-Carrier Chinese Historical Documents
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/](https://papernotes.org/CVPR2026/multimodal_vlm/mchdoc_a_comprehensive_benchmark_for_reading_multi-carrier_chinese_historical_do/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sheng_MCHDoc_A_Comprehensive_Benchmark_for_Reading_Multi-Carrier_Chinese_Historical_Documents_CVPR_2026_paper.html)  
 **代码**: https://github.com/blackprotoss/MCHDoc （论文承诺发布）  

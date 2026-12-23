@@ -13,8 +13,12 @@ tags:
   - "贫瘠高原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Layerwise Federated Learning for Heterogeneous Quantum Clients using Quorus
 
+**网页版**: [https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/](https://papernotes.org/ICLR2026/others/layerwise_federated_learning_for_heterogeneous_quantum_clients_using_quorus/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZwwFuVQv64](https://openreview.net/forum?id=ZwwFuVQv64)  
 **代码**: 待确认  

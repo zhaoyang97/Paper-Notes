@@ -13,8 +13,12 @@ tags:
   - "负引导调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Emergence of Distortions in High-Dimensional Guided Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/](https://papernotes.org/NeurIPS2026/image_generation/emergence_of_distortions_in_high-dimensional_guided_diffusion_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.00716](https://arxiv.org/abs/2602.00716)  
 **OpenReview**: [https://openreview.net/forum?id=TxAk7QpMRk](https://openreview.net/forum?id=TxAk7QpMRk)  

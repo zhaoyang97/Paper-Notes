@@ -13,8 +13,12 @@ tags:
   - "能效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STAA-SNN: Spatial-Temporal Attention Aggregator for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/](https://papernotes.org/CVPR2025/llm_nlp/staa-snn_spatial-temporal_attention_aggregator_for_spiking_neural_networks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.02689](https://arxiv.org/abs/2503.02689)  
 **代码**: 无  

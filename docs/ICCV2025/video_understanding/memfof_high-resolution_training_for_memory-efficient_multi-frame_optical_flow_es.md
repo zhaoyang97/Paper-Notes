@@ -13,8 +13,12 @@ tags:
   - "RAFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/](https://papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.23151](https://arxiv.org/abs/2506.23151)  
 **代码**: [https://github.com/msu-video-group/memfof](https://github.com/msu-video-group/memfof)  

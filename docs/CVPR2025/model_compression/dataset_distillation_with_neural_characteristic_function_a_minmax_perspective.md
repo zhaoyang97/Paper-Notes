@@ -13,8 +13,12 @@ tags:
   - "复平面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dataset Distillation with Neural Characteristic Function: A Minmax Perspective
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/](https://papernotes.org/CVPR2025/model_compression/dataset_distillation_with_neural_characteristic_function_a_minmax_perspective/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20653](https://arxiv.org/abs/2502.20653)  
 **代码**: 无  

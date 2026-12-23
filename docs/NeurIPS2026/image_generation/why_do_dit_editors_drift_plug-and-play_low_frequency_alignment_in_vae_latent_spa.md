@@ -12,8 +12,12 @@ tags:
   - "语义漂移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Do DiT Editors Drift? Plug-and-Play Low Frequency Alignment in VAE Latent Space
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/](https://papernotes.org/NeurIPS2026/image_generation/why_do_dit_editors_drift_plug-and-play_low_frequency_alignment_in_vae_latent_spa/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.08250](https://arxiv.org/abs/2605.08250)  
 **论文**: [https://arxiv.org/abs/2605.08250](https://arxiv.org/abs/2605.08250)  

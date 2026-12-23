@@ -14,8 +14,12 @@ tags:
   - "暴露偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/understanding_flatness_in_generative_models_its_role_and_benefits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Flatness in Generative Models: Its Role and Benefits
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/understanding_flatness_in_generative_models_its_role_and_benefits/](https://papernotes.org/ICCV2025/image_generation/understanding_flatness_in_generative_models_its_role_and_benefits/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11078](https://arxiv.org/abs/2503.11078)  
 **领域**: 扩散模型·图像生成  

@@ -13,8 +13,12 @@ tags:
   - "自回归生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are We Ready for RL in Text-to-3D Generation? A Progressive Investigation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/](https://papernotes.org/CVPR2026/3d_generation/are_we_ready_for_rl_in_text-to-3d_generation_a_progressive_investigation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Are_We_Ready_for_RL_in_Text-to-3D_Generation_A_Progressive_CVPR_2026_paper.html)  
 **代码**: https://github.com/Ivan-Tang3D/3DGen-R1  

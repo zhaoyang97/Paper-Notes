@@ -13,8 +13,12 @@ tags:
   - "安全监控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive-VP: A Framework for LLM-Based Virtual Patients that Adapts to Trainees' Dialogue to Facilitate Nurse Communication Training
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/](https://papernotes.org/ACL2025/medical_nlp/adaptive-vp_a_framework_for_llm-based_virtual_patients_that_adapts_to_trainees_d/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00386](https://arxiv.org/abs/2506.00386)  
 **代码**: [https://github.com/keyeun/adaptive-vp](https://github.com/keyeun/adaptive-vp)  

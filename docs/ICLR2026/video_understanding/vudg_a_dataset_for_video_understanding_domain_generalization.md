@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VUDG: A Dataset for Video Understanding Domain Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/](https://papernotes.org/ICLR2026/video_understanding/vudg_a_dataset_for_video_understanding_domain_generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0mUiXz1TNq](https://openreview.net/forum?id=0mUiXz1TNq)  
 **项目主页**: [https://VUDG-Video.github.io](https://VUDG-Video.github.io)  

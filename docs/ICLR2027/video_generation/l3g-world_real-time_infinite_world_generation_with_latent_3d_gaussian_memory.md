@@ -13,8 +13,12 @@ tags:
   - "实时生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/](https://papernotes.org/ICLR2027/video_generation/l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.40614](https://arxiv.org/abs/2610.40614)  
 **OpenReview**: [https://openreview.net/forum?id=Rf3L7Jkvg7](https://openreview.net/forum?id=Rf3L7Jkvg7)  

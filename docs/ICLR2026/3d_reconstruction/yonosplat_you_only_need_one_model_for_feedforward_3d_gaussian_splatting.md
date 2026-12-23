@@ -13,8 +13,12 @@ tags:
   - "内参预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # YoNoSplat: You Only Need One Model for Feedforward 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/](https://papernotes.org/ICLR2026/3d_reconstruction/yonosplat_you_only_need_one_model_for_feedforward_3d_gaussian_splatting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ImRhA9xmay](https://openreview.net/forum?id=ImRhA9xmay)  
 **项目页**: [botaoye.github.io/yonosplat](https://botaoye.github.io/yonosplat/)  

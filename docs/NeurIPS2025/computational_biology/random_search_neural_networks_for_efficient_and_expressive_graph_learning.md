@@ -14,8 +14,12 @@ tags:
   - "同构不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/random_search_neural_networks_for_efficient_and_expressive_graph_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Random Search Neural Networks for Efficient and Expressive Graph Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/random_search_neural_networks_for_efficient_and_expressive_graph_learning/](https://papernotes.org/NeurIPS2025/computational_biology/random_search_neural_networks_for_efficient_and_expressive_graph_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22520](https://arxiv.org/abs/2510.22520)  
 **作者**: Michael Ito, Danai Koutra, Jenna Wiens (University of Michigan)

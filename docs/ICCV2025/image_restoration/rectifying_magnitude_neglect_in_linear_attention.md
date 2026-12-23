@@ -13,8 +13,12 @@ tags:
   - "线性复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_restoration/rectifying_magnitude_neglect_in_linear_attention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rectifying Magnitude Neglect in Linear Attention
 
+**网页版**: [https://papernotes.org/ICCV2025/image_restoration/rectifying_magnitude_neglect_in_linear_attention/](https://papernotes.org/ICCV2025/image_restoration/rectifying_magnitude_neglect_in_linear_attention/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.00698](https://arxiv.org/abs/2507.00698)  
 **代码**: [https://github.com/qhfan/MALA](https://github.com/qhfan/MALA)  

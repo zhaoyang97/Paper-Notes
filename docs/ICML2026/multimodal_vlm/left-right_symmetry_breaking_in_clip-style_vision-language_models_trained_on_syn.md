@@ -13,8 +13,12 @@ tags:
   - "位置嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Left-Right Symmetry Breaking in CLIP-style Vision-Language Models Trained on Synthetic Spatial-Relation Data
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/](https://papernotes.org/ICML2026/multimodal_vlm/left-right_symmetry_breaking_in_clip-style_vision-language_models_trained_on_syn/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.12809](https://arxiv.org/abs/2601.12809)  
 **代码**: 无（基于 OpenAI CLIP 与 Sea-Snell/grokking 公开代码修改）  

@@ -13,8 +13,12 @@ tags:
   - "鲁棒损失"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/preference_learning_with_response_time_robust_losses_and_guarantees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Preference Learning with Response Time: Robust Losses and Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/preference_learning_with_response_time_robust_losses_and_guarantees/](https://papernotes.org/NeurIPS2025/optimization/preference_learning_with_response_time_robust_losses_and_guarantees/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2505.22820](https://arxiv.org/abs/2505.22820)

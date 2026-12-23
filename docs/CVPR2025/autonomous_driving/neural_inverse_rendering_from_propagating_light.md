@@ -13,8 +13,12 @@ tags:
   - "物理渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Inverse Rendering from Propagating Light
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/](https://papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.05347](https://arxiv.org/abs/2506.05347)  
 **代码**: [https://anaghmalik.com/InvProp](https://anaghmalik.com/InvProp)  

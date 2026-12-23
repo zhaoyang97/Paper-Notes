@@ -13,8 +13,12 @@ tags:
   - "蛋白质结合位点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AANet: Virtual Screening under Structural Uncertainty via Alignment and Aggregation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/](https://papernotes.org/NeurIPS2025/computational_biology/aanet_virtual_screening_under_structural_uncertainty_via_alignment_and_aggregati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.05768](https://arxiv.org/abs/2506.05768)  
 **代码**: [GitHub](https://github.com/Wiley-Z/AANet)  

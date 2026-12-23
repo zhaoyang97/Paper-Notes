@@ -13,8 +13,12 @@ tags:
   - "难例感知监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fill the GAP: A Granular Alignment Paradigm for Visual Reasoning in Multimodal Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/](https://papernotes.org/NeurIPS2026/vlm_reasoning/fill_the_gap_a_granular_alignment_paradigm_for_visual_reasoning_in_multimodal_la/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.12374](https://arxiv.org/abs/2605.12374)  
 **OpenReview**: [https://openreview.net/forum?id=sITfxatJtF](https://openreview.net/forum?id=sITfxatJtF)  

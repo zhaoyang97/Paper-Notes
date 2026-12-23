@@ -13,8 +13,12 @@ tags:
   - "跨模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/](https://papernotes.org/NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2607.06565](https://arxiv.org/abs/2607.06565)  
 **代码**: [https://plan-lab.github.io/elsa3D](https://plan-lab.github.io/elsa3D)  

@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Voxels Rasterization: Real-time High-fidelity Radiance Field Rendering
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/](https://papernotes.org/CVPR2025/3d_reconstruction/sparse_voxels_rasterization_real-time_high-fidelity_radiance_field_rendering/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04459](https://arxiv.org/abs/2412.04459)  
 **代码**: [https://github.com/NVlabs/svraster](https://github.com/NVlabs/svraster)  

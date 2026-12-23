@@ -14,8 +14,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fix-CLIP: Dual-Branch Hierarchical Contrastive Learning via Synthetic Captions for Better Understanding of Long Text
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/](https://papernotes.org/ICCV2025/image_generation/fix-clip_dual-branch_hierarchical_contrastive_learning_via_synthetic_captions_fo/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.10095](https://arxiv.org/abs/2507.10095)  
 **代码**: [GitHub](https://github.com/bcwang-sjtu/Fix-CLIP)  

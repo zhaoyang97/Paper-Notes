@@ -13,8 +13,12 @@ tags:
   - "几何锚点调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/](https://papernotes.org/ICLR2027/image_generation/geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33723](https://arxiv.org/abs/2609.33723)  
 **OpenReview**: [https://openreview.net/forum?id=JPPvmnym2h](https://openreview.net/forum?id=JPPvmnym2h)  

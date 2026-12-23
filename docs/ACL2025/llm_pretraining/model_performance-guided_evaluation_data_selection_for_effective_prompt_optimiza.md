@@ -13,8 +13,12 @@ tags:
   - "语义聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Model Performance-Guided Evaluation Data Selection for Effective Prompt Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/](https://papernotes.org/ACL2025/llm_pretraining/model_performance-guided_evaluation_data_selection_for_effective_prompt_optimiza/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10736](https://arxiv.org/abs/2505.10736)  
 **代码**: 无  

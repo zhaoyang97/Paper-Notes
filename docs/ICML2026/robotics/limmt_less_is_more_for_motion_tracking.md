@@ -13,8 +13,12 @@ tags:
   - "Less-is-More"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LIMMT: Less is More for Motion Tracking
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/](https://papernotes.org/ICML2026/robotics/limmt_less_is_more_for_motion_tracking/)  
 **会议**: ICML2026  
 **arXiv**: [2606.06953](https://arxiv.org/abs/2606.06953)  
 **代码**: https://giraffeguan.github.io/limmt/  

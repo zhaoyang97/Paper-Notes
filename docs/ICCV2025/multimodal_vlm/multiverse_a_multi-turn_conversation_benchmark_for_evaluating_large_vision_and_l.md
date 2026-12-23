@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiVerse: A Multi-Turn Conversation Benchmark for Evaluating Large Vision and Language Models
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/](https://papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.16641](https://arxiv.org/abs/2510.16641)  
 **代码**: [MultiVerse](https://passing2961.github.io/multiverse-project-page/)  

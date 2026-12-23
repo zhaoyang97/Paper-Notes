@@ -13,8 +13,12 @@ tags:
   - "反事实预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/](https://papernotes.org/ICLR2026/causal_inference/adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pYLoHuLV45](https://openreview.net/forum?id=pYLoHuLV45)  
 **代码**: 待确认  

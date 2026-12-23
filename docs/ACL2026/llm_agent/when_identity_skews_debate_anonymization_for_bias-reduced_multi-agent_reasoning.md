@@ -13,8 +13,12 @@ tags:
   - "自我偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Identity Skews Debate: Anonymization for Bias-Reduced Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/](https://papernotes.org/ACL2026/llm_agent/when_identity_skews_debate_anonymization_for_bias-reduced_multi-agent_reasoning/)  
 **会议**: ACL2026  
 **arXiv**: [2510.07517](https://arxiv.org/abs/2510.07517)  
 **代码**: https://github.com/deeplearning-wisc/MAD-identity-bias  

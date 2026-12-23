@@ -13,8 +13,12 @@ tags:
   - "人类驾驶分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPACeR: Self-Play Anchoring with Centralized Reference Models
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/](https://papernotes.org/ICLR2026/autonomous_driving/spacer_self-play_anchoring_with_centralized_reference_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.18060](https://arxiv.org/abs/2510.18060)  
 **代码**: 无  

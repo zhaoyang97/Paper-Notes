@@ -13,8 +13,12 @@ tags:
   - "梯度信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # L-SWAG: Layer-Sample Wise Activation with Gradients Information for Zero-Shot NAS on Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/](https://papernotes.org/CVPR2025/interpretability/l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/)  
 **会议**: CVPR 2025  
 **代码**: 无  
 **领域**: 零代价NAS  

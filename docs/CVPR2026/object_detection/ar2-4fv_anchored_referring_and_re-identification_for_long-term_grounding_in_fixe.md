@@ -13,8 +13,12 @@ tags:
   - "身份重识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AR²-4FV: Anchored Referring and Re-identification for Long-Term Grounding in Fixed-View Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/](https://papernotes.org/CVPR2026/object_detection/ar2-4fv_anchored_referring_and_re-identification_for_long-term_grounding_in_fixe/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07758](https://arxiv.org/abs/2603.07758)  
 **代码**: 待确认  

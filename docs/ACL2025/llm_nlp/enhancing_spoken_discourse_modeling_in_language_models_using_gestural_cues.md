@@ -13,8 +13,12 @@ tags:
   - "discourse markers"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Spoken Discourse Modeling in Language Models Using Gestural Cues
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/](https://papernotes.org/ACL2025/llm_nlp/enhancing_spoken_discourse_modeling_in_language_models_using_gestural_cues/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.03474](https://arxiv.org/abs/2503.03474)  
 **代码**: 无  

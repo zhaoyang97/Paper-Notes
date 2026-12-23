@@ -13,8 +13,12 @@ tags:
   - "多智能体交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRefiner: Soft-Braid Attention for Multi-Agent Trajectory Refinement
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/](https://papernotes.org/ICCV2025/autonomous_driving/srefiner_soft-braid_attention_for_multi-agent_trajectory_refinement/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.04263](https://arxiv.org/abs/2507.04263)  
 **代码**: [github.com/Liwen-Xiao/SRefiner](https://github.com/Liwen-Xiao/SRefiner)  

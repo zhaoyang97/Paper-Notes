@@ -13,8 +13,12 @@ tags:
   - "分布混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DP-Fusion: Token-Level Differentially Private Inference for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/](https://papernotes.org/ICLR2026/llm_safety/dp-fusion_token-level_differentially_private_inference_for_large_language_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WLK37mn0El](https://openreview.net/forum?id=WLK37mn0El)  
 **代码**: 有（GitHub 仓库 + PyPI 包 + 在线部署应用，论文中给出但未列具体 URL）  

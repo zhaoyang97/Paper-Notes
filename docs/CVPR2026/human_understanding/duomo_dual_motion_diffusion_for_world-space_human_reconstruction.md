@@ -13,8 +13,12 @@ tags:
   - "网格顶点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/duomo_dual_motion_diffusion_for_world-space_human_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DuoMo: Dual Motion Diffusion for World-Space Human Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/duomo_dual_motion_diffusion_for_world-space_human_reconstruction/](https://papernotes.org/CVPR2026/human_understanding/duomo_dual_motion_diffusion_for_world-space_human_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.03265](https://arxiv.org/abs/2603.03265)  
 **代码**: [项目页](https://yufu-wang.github.io/duomo/)  

@@ -13,8 +13,12 @@ tags:
   - "大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Interplay between Memorization and Learning in Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/](https://papernotes.org/NeurIPS2026/interpretability/understanding_the_interplay_between_memorization_and_learning_in_large_language_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2507.14777](https://arxiv.org/abs/2507.14777)  
 **代码**: [https://github.com/bishwamittra/formaLLM](https://github.com/bishwamittra/formaLLM)  

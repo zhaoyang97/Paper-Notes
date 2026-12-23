@@ -13,8 +13,12 @@ tags:
   - "物理先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAAT: 基于知识引导核回归的异构部分观测状态重建
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/](https://papernotes.org/ICML2026/interpretability/knowledge-informed_kernel_state_reconstruction_from_heterogeneous_partial_observ/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22328](https://arxiv.org/abs/2601.22328)  
 **代码**: 未公开  

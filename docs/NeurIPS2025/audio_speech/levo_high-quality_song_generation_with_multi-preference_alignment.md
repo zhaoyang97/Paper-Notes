@@ -13,8 +13,12 @@ tags:
   - "音乐编解码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeVo: High-Quality Song Generation with Multi-Preference Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/](https://papernotes.org/NeurIPS2025/audio_speech/levo_high-quality_song_generation_with_multi-preference_alignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07520](https://arxiv.org/abs/2506.07520)  
 **代码**: [GitHub](https://github.com/tencent-ailab/songgeneration)  

@@ -14,8 +14,12 @@ tags:
   - "DoS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LingoLoop Attack: Trapping MLLMs via Linguistic Context and State Entrapment into Endless Loops
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/](https://papernotes.org/ICLR2026/llm_safety/lingoloop_attack_trapping_mllms_via_linguistic_context_and_state_entrapment_into/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kxEM2vc7ne](https://openreview.net/forum?id=kxEM2vc7ne)  
 **代码**: 待确认  

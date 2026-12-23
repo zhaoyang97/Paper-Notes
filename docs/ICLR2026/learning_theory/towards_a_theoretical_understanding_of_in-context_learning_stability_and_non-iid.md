@@ -13,8 +13,12 @@ tags:
   - "误差累积"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Theoretical Understanding of In-Context Learning: Stability and Non-i.i.d. Generalisation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/](https://papernotes.org/ICLR2026/learning_theory/towards_a_theoretical_understanding_of_in-context_learning_stability_and_non-iid/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Y8oiuzaAxl](https://openreview.net/forum?id=Y8oiuzaAxl)  
 **代码**: 无  

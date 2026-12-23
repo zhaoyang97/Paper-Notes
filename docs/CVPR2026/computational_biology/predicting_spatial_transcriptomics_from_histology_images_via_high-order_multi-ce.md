@@ -13,8 +13,12 @@ tags:
   - "基因表达预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Spatial Transcriptomics from Histology Images via High-Order Multi-Cell Interaction Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/](https://papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Predicting_Spatial_Transcriptomics_from_Histology_Images_via_High-Order_Multi-Cell_Interaction_CVPR_2026_paper.html)  
 **代码**: 无（原文未提供）  

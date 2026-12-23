@@ -14,8 +14,12 @@ tags:
   - "检索无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cite Pretrain: Retrieval-Free Knowledge Attribution for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/](https://papernotes.org/ICLR2026/llm_nlp/cite_pretrain_retrieval-free_knowledge_attribution_for_large_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=D9bLUj7wUW](https://openreview.net/forum?id=D9bLUj7wUW)  
 **代码**: [https://github.com/kkkevinkkkkk/CitePretrain](https://github.com/kkkevinkkkkk/CitePretrain)  

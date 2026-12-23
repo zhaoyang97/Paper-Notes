@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefreshKV: Updating Small KV Cache During Long-form Generation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/](https://papernotes.org/ACL2025/llm_efficiency/refreshkv_updating_small_kv_cache_during_long-form_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.05787](https://arxiv.org/abs/2411.05787)  
 **代码**: [https://github.com/carriex/refreshkv](https://github.com/carriex/refreshkv)  

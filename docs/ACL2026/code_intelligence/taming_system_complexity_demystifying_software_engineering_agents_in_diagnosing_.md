@@ -13,8 +13,12 @@ tags:
   - "系统复杂性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming System Complexity: Demystifying Software Engineering Agents in Diagnosing Linux Kernel Faults
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/](https://papernotes.org/ACL2026/code_intelligence/taming_system_complexity_demystifying_software_engineering_agents_in_diagnosing_/)  
 **会议**: ACL2026  
 **arXiv**: [2505.19489](https://arxiv.org/abs/2505.19489)  
 **代码**: https://github.com/FudanSELab/LinuxFLBench  

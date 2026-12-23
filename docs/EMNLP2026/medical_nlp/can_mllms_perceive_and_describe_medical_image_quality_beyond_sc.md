@@ -14,8 +14,12 @@ tags:
   - "低层视觉推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?
 
+**网页版**: [https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/](https://papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1129/)  
 **代码**: [https://github.com/liujiyaoFDU/MedQ-Bench](https://github.com/liujiyaoFDU/MedQ-Bench)  

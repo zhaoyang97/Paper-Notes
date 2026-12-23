@@ -14,8 +14,12 @@ tags:
   - "鞍点逃逸"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Benefits of Weight Normalization for Overparameterized Matrix Sensing
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/](https://papernotes.org/ICLR2026/learning_theory/on_the_benefits_of_weight_normalization_for_overparameterized_matrix_sensing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JIMM5YLShy](https://openreview.net/forum?id=JIMM5YLShy)  
 **代码**: 待确认  

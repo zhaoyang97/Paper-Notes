@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GUDA: Counterfactual Group-wise Training Data Attribution for Diffusion Models via Unlearning
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/](https://papernotes.org/ICML2026/image_generation/guda_counterfactual_group-wise_training_data_attribution_for_diffusion_models_vi/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.22651](https://arxiv.org/abs/2601.22651)  
 **代码**: https://github.com/sony/guda (有)  

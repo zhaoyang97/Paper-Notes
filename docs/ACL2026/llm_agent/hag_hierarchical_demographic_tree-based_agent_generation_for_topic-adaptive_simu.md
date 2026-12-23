@@ -13,8 +13,12 @@ tags:
   - "Agent-Based Modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAG: Hierarchical Demographic Tree-based Agent Generation for Topic-Adaptive Simulation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/](https://papernotes.org/ACL2026/llm_agent/hag_hierarchical_demographic_tree-based_agent_generation_for_topic-adaptive_simu/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.05656](https://arxiv.org/abs/2601.05656)  
 **代码**: [https://github.com/Libra117/HAG](https://github.com/Libra117/HAG)  

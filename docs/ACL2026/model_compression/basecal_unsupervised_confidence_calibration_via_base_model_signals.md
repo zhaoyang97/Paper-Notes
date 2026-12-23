@@ -13,8 +13,12 @@ tags:
   - "无监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BaseCal: Unsupervised Confidence Calibration via Base Model Signals
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/](https://papernotes.org/ACL2026/model_compression/basecal_unsupervised_confidence_calibration_via_base_model_signals/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03042](https://arxiv.org/abs/2601.03042)  
 **代码**: https://github.com/Tan-Hexiang/BaseCal (有)  

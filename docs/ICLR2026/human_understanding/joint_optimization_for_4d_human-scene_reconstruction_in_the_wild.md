@@ -14,8 +14,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Optimization for 4D Human-Scene Reconstruction in the Wild
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/](https://papernotes.org/ICLR2026/human_understanding/joint_optimization_for_4d_human-scene_reconstruction_in_the_wild/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7eLE4mfEpz](https://openreview.net/forum?id=7eLE4mfEpz)  
 **代码**: [https://vail-ucla.github.io/JOSH/](https://vail-ucla.github.io/JOSH/)  

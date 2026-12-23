@@ -14,8 +14,12 @@ tags:
   - "minimax 率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Is Spurious Correlation Removal Always Learnable?
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/](https://papernotes.org/ICML2026/learning_theory/is_spurious_correlation_removal_always_learnable/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.12930](https://arxiv.org/abs/2606.12930)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "模型鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Doubly Robust Alignment for Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/](https://papernotes.org/NeurIPS2025/optimization/doubly_robust_alignment_for_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01183](https://arxiv.org/abs/2506.01183)  
 **代码**: [https://github.com/DRPO4LLM/DRPO4LLM](https://github.com/DRPO4LLM/DRPO4LLM)  

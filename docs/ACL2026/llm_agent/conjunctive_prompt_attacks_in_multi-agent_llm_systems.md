@@ -13,8 +13,12 @@ tags:
   - "供应链威胁"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conjunctive Prompt Attacks in Multi-Agent LLM Systems
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/](https://papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.16543](https://arxiv.org/abs/2604.16543)  
 **代码**: [GitHub](https://github.com/UCF-ML-Research/ConjunctiveAgents)  

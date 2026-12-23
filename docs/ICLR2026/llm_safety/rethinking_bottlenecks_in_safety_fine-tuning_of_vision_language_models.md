@@ -13,8 +13,12 @@ tags:
   - "数据集构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Bottlenecks in Safety Fine-Tuning of Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/](https://papernotes.org/ICLR2026/llm_safety/rethinking_bottlenecks_in_safety_fine-tuning_of_vision_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HcubxPWpw7](https://openreview.net/forum?id=HcubxPWpw7)  
 **项目主页**: https://dripnowhy.github.io/MIS/  

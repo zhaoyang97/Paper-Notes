@@ -13,8 +13,12 @@ tags:
   - "embedding 空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Code-Switching Information Retrieval: Benchmarks, Analysis, and the Limits of Current Retrievers
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/](https://papernotes.org/ACL2026/information_retrieval/code-switching_information_retrieval_benchmarks_analysis_and_the_limits_of_curre/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17632](https://arxiv.org/abs/2604.17632)  
 **代码**: GitHub + HuggingFace 数据集 (有)  

@@ -13,8 +13,12 @@ tags:
   - "density-coverage"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Pretty Isn't Useful: Investigating Why Modern Text-to-Image Models Fail as Reliable Training Data Generators
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/](https://papernotes.org/CVPR2026/image_generation/when_pretty_isnt_useful_investigating_why_modern_text-to-image_models_fail_as_re/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Adamkiewicz_When_Pretty_Isnt_Useful_Investigating_Why_Modern_Text-to-Image_Models_Fail_CVPR_2026_paper.html)  
 **代码**: 待确认  

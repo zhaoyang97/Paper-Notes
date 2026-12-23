@@ -12,8 +12,12 @@ tags:
   - "无预处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # S3 - Semantic Signal Separation
 
+**网页版**: [https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/](https://papernotes.org/ACL2025/others/s3_-_semantic_signal_separation/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.09556](https://arxiv.org/abs/2406.09556)  
 **代码**: [GitHub - Turftopic](https://github.com/x-tabdeveloping/turftopic)  

@@ -13,8 +13,12 @@ tags:
   - "机器人"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELEMENTAL: Interactive Learning from Demonstrations and Vision-Language Models for Reward Design in Robotics
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/](https://papernotes.org/ICML2025/multimodal_vlm/elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.18825](https://arxiv.org/abs/2411.18825)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "门控融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Text-Routed Sparse Mixture-of-Experts Model with Explanation and Temporal Alignment for Multi-Modal Sentiment Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/](https://papernotes.org/AAAI2026/audio_speech/text-routed_sparse_mixture-of-experts_model_with_explanation_and_temporal_alignm/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22741](https://arxiv.org/abs/2512.22741)  
 **作者**: Dongning Rao, Yunbiao Zeng, Zhihua Jiang, Jujian Lv

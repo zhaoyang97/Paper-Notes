@@ -13,8 +13,12 @@ tags:
   - "约束环境"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coordinated Manipulation of Hybrid Deformable-Rigid Objects in Constrained Environments
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/](https://papernotes.org/CVPR2025/robotics/coordinated_manipulation_hybrid_deformable_rigid_objects/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12940](https://arxiv.org/abs/2603.12940)  
 **代码**: 无  

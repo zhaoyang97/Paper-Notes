@@ -13,8 +13,12 @@ tags:
   - "交互式系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/](https://papernotes.org/ACL2026/recommender/decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.18122](https://arxiv.org/abs/2604.18122)  
 **代码**: 无  

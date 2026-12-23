@@ -13,8 +13,12 @@ tags:
   - "泛化界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Full-Graph vs. Mini-Batch Training: Comprehensive Analysis from a Batch Size and Fan-Out Size Perspective
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/](https://papernotes.org/ICLR2026/graph_learning/full-graph_vs_mini-batch_training_comprehensive_analysis_from_a_batch_size_and_f/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZSfgsh43vT](https://openreview.net/forum?id=ZSfgsh43vT)  
 **代码**: https://github.com/LIUMENGFAN-gif/GNN_fullgraph_minibatch_training (有)  

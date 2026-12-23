@@ -13,8 +13,12 @@ tags:
   - "特异速度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing the Local Density Field with Combined Convolutional and Point Cloud Architecture
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/](https://papernotes.org/NeurIPS2025/physics/reconstructing_the_local_density_field_with_combined_convolutional_and_point_clo/)  
 **会议**: NeurIPS 2025 (ML4PS Workshop)  
 **arXiv**: [2510.08573](https://arxiv.org/abs/2510.08573)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LN3Diff: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/](https://papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12019](https://arxiv.org/abs/2403.12019)  
 **代码**: [项目页面](https://nirvanalan.github.io/projects/ln3diff)  

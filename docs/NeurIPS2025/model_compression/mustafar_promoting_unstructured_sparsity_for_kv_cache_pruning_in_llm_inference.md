@@ -13,8 +13,12 @@ tags:
   - "稀疏格式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MUSTAFAR: Promoting Unstructured Sparsity for KV Cache Pruning in LLM Inference
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/](https://papernotes.org/NeurIPS2025/model_compression/mustafar_promoting_unstructured_sparsity_for_kv_cache_pruning_in_llm_inference/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22913](https://arxiv.org/abs/2505.22913)  
 **代码**: [GitHub](https://github.com/dhjoo98/mustafar)  

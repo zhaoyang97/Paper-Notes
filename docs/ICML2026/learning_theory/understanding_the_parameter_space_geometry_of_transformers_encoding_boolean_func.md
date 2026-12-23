@@ -16,8 +16,12 @@ tags:
   - "layer norm"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding the Parameter Space Geometry of Transformers Encoding Boolean Functions
 
+**网页版**: [https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/](https://papernotes.org/ICML2026/learning_theory/understanding_the_parameter_space_geometry_of_transformers_encoding_boolean_func/)  
 **会议**: ICML2026  
 **arXiv**: [2606.08768](https://arxiv.org/abs/2606.08768)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RRNCO: Towards Real-World Routing with Neural Combinatorial Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/](https://papernotes.org/ICLR2026/robotics/rrnco_towards_real-world_routing_with_neural_combinatorial_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.16159](https://arxiv.org/abs/2503.16159)  
 **代码**: [https://github.com/ai4co/real-routing-nco](https://github.com/ai4co/real-routing-nco)  

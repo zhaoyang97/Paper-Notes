@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/](https://papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.13157](https://arxiv.org/abs/2504.13157)  
 **代码**: [https://aerial-megadepth.github.io](https://aerial-megadepth.github.io)  

@@ -12,8 +12,12 @@ tags:
   - "忠实性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/](https://papernotes.org/ICLR2026/interpretability/toward_faithful_retrieval-augmented_generation_with_sparse_autoencoders/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.08892](https://arxiv.org/abs/2512.08892)  
 **代码**: [GitHub](https://github.com/Teddy-XiongGZ/RAGLens)  

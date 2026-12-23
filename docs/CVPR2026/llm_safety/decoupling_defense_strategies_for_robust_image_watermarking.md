@@ -14,8 +14,12 @@ tags:
   - "图像质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdvMark: Decoupling Defense Strategies for Robust Image Watermarking
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/](https://papernotes.org/CVPR2026/llm_safety/decoupling_defense_strategies_for_robust_image_watermarking/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.20053](https://arxiv.org/abs/2602.20053)  
 **代码**: 无  

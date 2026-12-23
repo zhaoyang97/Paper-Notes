@@ -13,8 +13,12 @@ tags:
   - "鲁棒验证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUCID: Learning-Enabled Uncertainty-Aware Certification of Stochastic Dynamical Systems
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/](https://papernotes.org/AAAI2026/medical_nlp/lucid_learning-enabled_uncertainty-aware_certification_of_stochastic_dynamical_s/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11750](https://arxiv.org/abs/2512.11750)  
 **代码**: 无  

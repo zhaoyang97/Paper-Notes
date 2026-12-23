@@ -14,8 +14,12 @@ tags:
   - "Atari"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of On-Policy Parallelized Data Collection on Deep Reinforcement Learning Networks
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/](https://papernotes.org/ICML2025/reinforcement_learning/the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.03404](https://arxiv.org/abs/2506.03404)  
 **作者**: Walter Mayor, Johan Obando-Ceron, Aaron Courville, Pablo Samuel Castro

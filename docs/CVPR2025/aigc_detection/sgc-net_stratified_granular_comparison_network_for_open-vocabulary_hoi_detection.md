@@ -13,8 +13,12 @@ tags:
   - "LLM辅助分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGC-Net: Stratified Granular Comparison Network for Open-Vocabulary HOI Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/](https://papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00414](https://arxiv.org/abs/2503.00414)  
 **代码**: 无（论文声明将在GitHub发布）  

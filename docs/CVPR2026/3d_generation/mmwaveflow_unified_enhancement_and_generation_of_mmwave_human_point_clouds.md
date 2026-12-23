@@ -13,8 +13,12 @@ tags:
   - "人体感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mmWaveFlow: Unified Enhancement and Generation of mmWave Human Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/](https://papernotes.org/CVPR2026/3d_generation/mmwaveflow_unified_enhancement_and_generation_of_mmwave_human_point_clouds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Su_mmWaveFlow_Unified_Enhancement_and_Generation_of_mmWave_Human_Point_Clouds_CVPR_2026_paper.html)  
 **代码**: https://github.com/suchang-99/mmWaveFlow  

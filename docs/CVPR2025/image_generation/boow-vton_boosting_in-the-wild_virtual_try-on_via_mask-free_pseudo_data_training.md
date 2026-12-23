@@ -13,8 +13,12 @@ tags:
   - "野外场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BooW-VTON: Boosting In-the-Wild Virtual Try-On via Mask-Free Pseudo Data Training
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/](https://papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.06047](https://arxiv.org/abs/2408.06047)  
 **代码**: 无（未提及）  

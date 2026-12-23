@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Anomalies with Normality Prior for Unsupervised Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/](https://papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/shyern/LANP-UVAD](https://github.com/shyern/LANP-UVAD)  
 **领域**: 视频理解 / 异常检测  

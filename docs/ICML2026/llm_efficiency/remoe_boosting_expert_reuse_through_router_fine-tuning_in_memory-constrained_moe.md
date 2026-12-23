@@ -13,8 +13,12 @@ tags:
   - "缓存命中"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoE: Boosting Expert Reuse through Router Fine-Tuning in Memory-Constrained MoE LLM Inference
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/](https://papernotes.org/ICML2026/llm_efficiency/remoe_boosting_expert_reuse_through_router_fine-tuning_in_memory-constrained_moe/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27081](https://arxiv.org/abs/2605.27081)  
 **代码**: https://github.com/BUAA-OSCAR/ReMoE (有)  

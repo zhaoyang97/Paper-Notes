@@ -14,8 +14,12 @@ tags:
   - "密度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDFlow: Building Invertible Layers with Circulant and Diagonal Matrices
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/](https://papernotes.org/NeurIPS2025/image_generation/cdflow_building_invertible_layers_with_circulant_and_diagonal_matrices/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25323](https://arxiv.org/abs/2510.25323)  
 **代码**: 待确认  

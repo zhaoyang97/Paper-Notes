@@ -13,8 +13,12 @@ tags:
   - "轨迹引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DragAnything: Motion Control for Anything using Entity Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.07420](https://arxiv.org/abs/2403.07420)  
 **代码**: [https://github.com/showlab/DragAnything](https://github.com/showlab/DragAnything)  

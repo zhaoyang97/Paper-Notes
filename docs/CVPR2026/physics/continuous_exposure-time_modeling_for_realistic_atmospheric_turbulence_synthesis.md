@@ -13,8 +13,12 @@ tags:
   - "湍流图像复原"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Exposure-Time Modeling for Realistic Atmospheric Turbulence Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/](https://papernotes.org/CVPR2026/physics/continuous_exposure-time_modeling_for_realistic_atmospheric_turbulence_synthesis/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01398](https://arxiv.org/abs/2603.01398)  
 **代码**: [有](https://github.com/Jun-Wei-Zeng/ET-Turb)  

@@ -12,8 +12,12 @@ tags:
   - "自适应正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedLAS: Feature-Modulated Bidirectional Label Smoothing for Neural Network Calibration  
 
+**网页版**: [https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/](https://papernotes.org/ECCV2026/others/fedlas_feature-modulated_bidirectional_label_smoothing_for_neural_network_calibr/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28654](https://arxiv.org/abs/2606.28654)  
 **代码**: [https://github.com/nadarasarbahavan/FEDLAS](https://github.com/nadarasarbahavan/FEDLAS)  

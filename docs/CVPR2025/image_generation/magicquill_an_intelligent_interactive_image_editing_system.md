@@ -14,8 +14,12 @@ tags:
   - "Draw&Guess"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MagicQuill: An Intelligent Interactive Image Editing System
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/](https://papernotes.org/CVPR2025/image_generation/magicquill_an_intelligent_interactive_image_editing_system/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.09703](https://arxiv.org/abs/2411.09703)  
 **代码**: [GitHub](https://magic-quill.github.io)  

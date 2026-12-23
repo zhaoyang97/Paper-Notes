@@ -13,8 +13,12 @@ tags:
   - "memory compression"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient-SAM2: Accelerating SAM2 with Object-Aware Visual Encoding and Memory Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/](https://papernotes.org/ICLR2026/segmentation/efficient-sam2_accelerating_sam2_with_object-aware_visual_encoding_and_memory_re/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08224](https://arxiv.org/abs/2602.08224)  
 **代码**: [GitHub](https://github.com/jingjing0419/Efficient-SAM2)  

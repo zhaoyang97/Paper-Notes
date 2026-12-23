@@ -12,8 +12,12 @@ tags:
   - "One-Shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OS-FED: One Snapshot Is All You Need
 
+**网页版**: [https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/](https://papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.html)  
 **代码**: 无  

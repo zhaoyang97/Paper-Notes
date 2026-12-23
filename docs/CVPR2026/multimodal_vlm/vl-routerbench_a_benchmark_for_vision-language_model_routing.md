@@ -13,8 +13,12 @@ tags:
   - "多模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VL-RouterBench: A Benchmark for Vision-Language Model Routing
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/](https://papernotes.org/CVPR2026/multimodal_vlm/vl-routerbench_a_benchmark_for_vision-language_model_routing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.23562](https://arxiv.org/abs/2512.23562)  
 **代码**: [https://github.com/VL-RouterBench](https://github.com/VL-RouterBench)  

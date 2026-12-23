@@ -13,8 +13,12 @@ tags:
   - "confidence-guided alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/](https://papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.19872](https://arxiv.org/abs/2602.19872)  
 **代码**: 无  

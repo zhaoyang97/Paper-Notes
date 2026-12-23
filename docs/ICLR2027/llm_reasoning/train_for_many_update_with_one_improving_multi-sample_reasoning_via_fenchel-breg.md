@@ -13,8 +13,12 @@ tags:
   - "IVON"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/](https://papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.17735](https://arxiv.org/abs/2610.17735)  
 **OpenReview**: [https://openreview.net/forum?id=Z046iwD4c6](https://openreview.net/forum?id=Z046iwD4c6)  

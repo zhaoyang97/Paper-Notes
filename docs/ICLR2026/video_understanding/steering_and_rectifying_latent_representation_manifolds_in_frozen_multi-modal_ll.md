@@ -13,8 +13,12 @@ tags:
   - "注意力头分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/](https://papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.24021](https://arxiv.org/abs/2602.24021)  
 **代码**: 待发布  

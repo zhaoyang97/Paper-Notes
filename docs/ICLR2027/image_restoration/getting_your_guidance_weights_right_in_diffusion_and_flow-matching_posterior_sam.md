@@ -13,8 +13,12 @@ tags:
   - "引导权重校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Getting Your Guidance Weights Right in diffusion and flow-matching posterior sampling
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/](https://papernotes.org/ICLR2027/image_restoration/getting_your_guidance_weights_right_in_diffusion_and_flow-matching_posterior_sam/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03503](https://arxiv.org/abs/2610.03503)  
 **OpenReview**: [https://openreview.net/forum?id=eD7cww8QVc](https://openreview.net/forum?id=eD7cww8QVc)  

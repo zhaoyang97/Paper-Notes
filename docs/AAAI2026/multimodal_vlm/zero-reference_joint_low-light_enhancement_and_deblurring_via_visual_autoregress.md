@@ -14,8 +14,12 @@ tags:
   - "频域相位调制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Reference Joint Low-Light Enhancement and Deblurring via Visual Autoregressive Modeling with VLM-Derived Modulation
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/](https://papernotes.org/AAAI2026/multimodal_vlm/zero-reference_joint_low-light_enhancement_and_deblurring_via_visual_autoregress/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.18591](https://arxiv.org/abs/2511.18591)  
 **作者**: Wei Dong, Han Zhou, Junwei Lin, Jun Chen

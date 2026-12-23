@@ -13,8 +13,12 @@ tags:
   - "VLM 可解释"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trustworthy Image Authentication using Forensic Knowledge Graphs
 
+**网页版**: [https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/](https://papernotes.org/ECCV2026/aigc_detection/trustworthy_image_authentication_using_forensic_knowledge_graphs/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.23917](https://arxiv.org/abs/2606.23917)  
 **代码**: 无  

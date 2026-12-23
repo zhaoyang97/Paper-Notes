@@ -13,8 +13,12 @@ tags:
   - "优势归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reinforced Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/](https://papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TX4k7BF6aO](https://openreview.net/forum?id=TX4k7BF6aO)  
 **代码**: https://github.com/RUC-NLPIR/ARPO  

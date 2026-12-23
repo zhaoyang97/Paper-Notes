@@ -13,8 +13,12 @@ tags:
   - "访问频率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoNE: Replacing Redundant Experts with Lightweight Novices for Structured Pruning of MoE
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/](https://papernotes.org/ICLR2026/model_compression/mone_replacing_redundant_experts_with_lightweight_novices_for_structured_pruning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.00390](https://arxiv.org/abs/2507.00390)  
 **代码**: [GitHub](https://github.com/zxgx/mode-pd)  

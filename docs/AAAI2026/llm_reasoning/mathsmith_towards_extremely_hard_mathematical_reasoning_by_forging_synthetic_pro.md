@@ -13,8 +13,12 @@ tags:
   - "难度控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathSmith: Towards Extremely Hard Mathematical Reasoning by Forging Synthetic Problems with a Reinforced Policy
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/](https://papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.05592](https://arxiv.org/abs/2508.05592)  
 **代码**: [https://github.com/Jasaxion/MathSmith](https://github.com/Jasaxion/MathSmith)  

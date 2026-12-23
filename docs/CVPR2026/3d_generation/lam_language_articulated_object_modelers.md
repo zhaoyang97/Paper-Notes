@@ -13,8 +13,12 @@ tags:
   - "URDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LAM: Language Articulated Object Modelers
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/](https://papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_LAM_Language_Articulated_Object_Modelers_CVPR_2026_paper.html)  
 **代码**: https://gaoypeng.github.io/LAM （项目页）  

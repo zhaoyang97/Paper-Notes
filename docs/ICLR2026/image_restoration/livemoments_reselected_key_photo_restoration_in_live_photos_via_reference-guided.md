@@ -14,8 +14,12 @@ tags:
   - "光流"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiveMoments: Reselected Key Photo Restoration in Live Photos via Reference-guided Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/](https://papernotes.org/ICLR2026/image_restoration/livemoments_reselected_key_photo_restoration_in_live_photos_via_reference-guided/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=02mgFnnfqG](https://openreview.net/forum?id=02mgFnnfqG)  
 **代码**: 待确认  

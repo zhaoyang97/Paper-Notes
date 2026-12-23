@@ -13,8 +13,12 @@ tags:
   - "物体幻觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/](https://papernotes.org/ICML2026/robotics/dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vision-language_decisi/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04046](https://arxiv.org/abs/2606.04046)  
 **代码**: https://future-item.github.io/SceneDiver (有)  

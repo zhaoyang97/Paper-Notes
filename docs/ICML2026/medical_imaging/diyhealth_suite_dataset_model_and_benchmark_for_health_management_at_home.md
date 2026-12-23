@@ -13,8 +13,12 @@ tags:
   - "超网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIYHealth Suite: Dataset, Model, and Benchmark for Health Management at Home
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/](https://papernotes.org/ICML2026/medical_imaging/diyhealth_suite_dataset_model_and_benchmark_for_health_management_at_home/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.07542](https://arxiv.org/abs/2606.07542)  
 **代码**: 待确认  

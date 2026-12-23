@@ -13,8 +13,12 @@ tags:
   - "人际动态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM-MC-Affect: LLM-Based Monte Carlo Modeling of Affective Trajectories and Latent Ambiguity for Interpersonal Dynamic Insight
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/](https://papernotes.org/ACL2026/audio_speech/llm-mc-affect_llm-based_monte_carlo_modeling_of_affective_trajectories_and_laten/)  
 **会议**: ACL2026  
 **arXiv**: [2601.03645](https://arxiv.org/abs/2601.03645)  
 **代码**: 未公开链接（缓存未给出代码地址）  

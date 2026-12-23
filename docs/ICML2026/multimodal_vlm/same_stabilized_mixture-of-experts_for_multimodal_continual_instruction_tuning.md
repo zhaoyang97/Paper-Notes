@@ -15,8 +15,12 @@ tags:
   - "自适应专家激活"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAME: Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/](https://papernotes.org/ICML2026/multimodal_vlm/same_stabilized_mixture-of-experts_for_multimodal_continual_instruction_tuning/)  
 **会议**: ICML2026  
 **arXiv**: [2602.01990](https://arxiv.org/abs/2602.01990)  
 **代码**: https://github.com/LAMDA-CL/Prism  

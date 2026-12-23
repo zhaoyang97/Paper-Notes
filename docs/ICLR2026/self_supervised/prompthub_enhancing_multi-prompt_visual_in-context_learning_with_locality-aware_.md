@@ -13,8 +13,12 @@ tags:
   - "交叉注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/](https://papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FBbO5I40VZ](https://openreview.net/forum?id=FBbO5I40VZ)  
 **代码**: https://github.com/luotc-why/ICLR26-PromptHub  

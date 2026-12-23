@@ -12,8 +12,12 @@ tags:
   - "创意生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PartCraft: Crafting Creative Objects by Parts
 
+**网页版**: [https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.04604](https://arxiv.org/abs/2407.04604)  
 **代码**: [https://github.com/kamwoh/partcraft](https://github.com/kamwoh/partcraft)  

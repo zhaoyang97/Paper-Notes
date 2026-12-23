@@ -13,8 +13,12 @@ tags:
   - "几何先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/multi-scale_object-aware_gaze_estimation_via_geometric_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-scale Object-Aware Gaze Estimation via Geometric Reasoning
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/multi-scale_object-aware_gaze_estimation_via_geometric_reasoning/](https://papernotes.org/ECCV2026/human_understanding/multi-scale_object-aware_gaze_estimation_via_geometric_reasoning/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.29334](https://arxiv.org/abs/2606.29334)  
 **代码**: 待确认  

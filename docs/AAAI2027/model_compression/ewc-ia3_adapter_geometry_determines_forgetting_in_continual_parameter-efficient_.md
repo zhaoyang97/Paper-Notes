@@ -13,8 +13,12 @@ tags:
   - "弹性权重固化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/](https://papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.04849](https://arxiv.org/abs/2612.04849)  
 **代码**: [https://github.com/atlas-luiss/EWC-IA3](https://github.com/atlas-luiss/EWC-IA3)  

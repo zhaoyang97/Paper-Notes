@@ -13,8 +13,12 @@ tags:
   - "身份混淆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Position Embedding as a Context Controller for Multi-Reference and Multi-Shot Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/](https://papernotes.org/CVPR2026/video_generation/rethinking_position_embedding_as_a_context_controller_for_multi-reference_and_mu/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03738](https://arxiv.org/abs/2604.03738)  
 **代码**: [https://poco-multiref-multishot.github.io/](https://poco-multiref-multishot.github.io/)  

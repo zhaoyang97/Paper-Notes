@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-party Collaborative Attention Control for Image Customization
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/](https://papernotes.org/CVPR2025/image_generation/multi-party_collaborative_attention_control_for_image_customization/)  
 
 ## 一句话总结
 

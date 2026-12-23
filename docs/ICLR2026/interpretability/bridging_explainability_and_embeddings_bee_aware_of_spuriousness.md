@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Explainability and Embeddings: BEE Aware of Spuriousness
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/](https://papernotes.org/ICLR2026/interpretability/bridging_explainability_and_embeddings_bee_aware_of_spuriousness/)  
 **会议**: ICLR 2026  
 **arXiv**: [2410.18970](https://arxiv.org/abs/2410.18970)  
 **代码**: [公开可用](https://arxiv.org/abs/2410.18970)  

@@ -13,8 +13,12 @@ tags:
   - "测试时对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARCANE: A Multi-Agent Framework for Interpretable and Configurable Alignment
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/](https://papernotes.org/AAAI2026/llm_agent/arcane_a_multi-agent_framework_for_interpretable_and_configurable_alignment/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.06196](https://arxiv.org/abs/2512.06196)  
 **代码**: [https://github.com/DeepFlow-research/manager_agent_gym](https://github.com/DeepFlow-research/manager_agent_gym)  

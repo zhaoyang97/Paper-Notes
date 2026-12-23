@@ -13,8 +13,12 @@ tags:
   - "跨模态生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Algorithm to Align Them All
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/](https://papernotes.org/CVPR2026/image_generation/one_algorithm_to_align_them_all/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pang_One_Algorithm_to_Align_Them_All_CVPR_2026_paper.html)  
 **代码**: [voyleg.github.io/atata](https://voyleg.github.io/atata/)（项目页）  

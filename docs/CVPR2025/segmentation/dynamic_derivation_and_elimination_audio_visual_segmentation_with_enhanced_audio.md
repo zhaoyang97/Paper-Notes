@@ -13,8 +13,12 @@ tags:
   - "多模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Derivation and Elimination: Audio Visual Segmentation with Enhanced Audio Semantics
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/](https://papernotes.org/CVPR2025/segmentation/dynamic_derivation_and_elimination_audio_visual_segmentation_with_enhanced_audio/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.12840](https://arxiv.org/abs/2503.12840)  
 **代码**: 有（GitHub 链接见论文）  

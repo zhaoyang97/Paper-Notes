@@ -13,8 +13,12 @@ tags:
   - "参数高效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analyzing the Rapid Generalization of SFT via the Perspective of Attention Head Activation Patterns
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/](https://papernotes.org/ACL2025/llm_nlp/analyzing_the_rapid_generalization_of_sft_via_the_perspective_of_attention_head_/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.15820](https://arxiv.org/abs/2409.15820)  
 **领域**: LLM / 微调机制分析  

@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Large Language Models to Measure Gender Representation Bias in Gendered Language Corpora
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/](https://papernotes.org/ACL2025/llm_nlp/leveraging_large_language_models_to_measure_gender_representation_bias_in_gender/)  
 
 | 信息 | 内容 |
 |------|------|

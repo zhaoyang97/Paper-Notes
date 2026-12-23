@@ -13,8 +13,12 @@ tags:
   - "工具调用优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMART: Self-Aware Agent for Tool Overuse Mitigation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/](https://papernotes.org/ACL2025/llm_agent/smart_self-aware_agent_for_tool_overuse_mitigation/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11435](https://arxiv.org/abs/2502.11435)  
 **代码**: [https://github.com/qiancheng0/Open-SMARTAgent](https://github.com/qiancheng0/Open-SMARTAgent)  

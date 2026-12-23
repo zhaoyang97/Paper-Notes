@@ -13,8 +13,12 @@ tags:
   - "派生提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Instructed Derived Prompt Generation Meets In-Context Learning: Unlocking New Potential of Black-Box LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/](https://papernotes.org/ACL2025/llm_nlp/self-instructed_derived_prompt_generation_meets_in-context_learning_unlocking_ne/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.01552](https://arxiv.org/abs/2409.01552)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "LLM可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Are Emotion and Rhetoric Neurons in LLM? Neuron Recognition and Adaptive Masking for Emotion-Rhetoric Prediction Steering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/](https://papernotes.org/ACL2026/llm_nlp/are_emotion_and_rhetoric_neurons_in_llm_neuron_recognition_and_adaptive_masking_/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.17255](https://arxiv.org/abs/2604.17255)  
 **代码**: 无  

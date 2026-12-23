@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/cb-slice_concept-based_interpretable_error_slice_discovery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CB-SLICE: Concept-Based Interpretable Error Slice Discovery
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/cb-slice_concept-based_interpretable_error_slice_discovery/](https://papernotes.org/ICML2026/interpretability/cb-slice_concept-based_interpretable_error_slice_discovery/)  
 **会议**: ICML2026  
 **arXiv**: [2605.29836](https://arxiv.org/abs/2605.29836)  
 **代码**: https://github.com/yaelkon/CB-SLICE  

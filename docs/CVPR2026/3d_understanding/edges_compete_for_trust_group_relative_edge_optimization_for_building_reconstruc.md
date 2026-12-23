@@ -13,8 +13,12 @@ tags:
   - "强化学习式训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Edges Compete for Trust: Group Relative Edge Optimization for Building Reconstruction from Point Clouds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/](https://papernotes.org/CVPR2026/3d_understanding/edges_compete_for_trust_group_relative_edge_optimization_for_building_reconstruc/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Edges_Compete_for_Trust_Group_Relative_Edge_Optimization_for_Building_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

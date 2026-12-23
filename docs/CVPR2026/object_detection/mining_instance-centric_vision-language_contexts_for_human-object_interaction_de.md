@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mining Instance-Centric Vision-Language Contexts for Human-Object Interaction Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/](https://papernotes.org/CVPR2026/object_detection/mining_instance-centric_vision-language_contexts_for_human-object_interaction_de/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02071](https://arxiv.org/abs/2604.02071)  
 **代码**: [https://github.com/nowuss/InCoM-Net](https://github.com/nowuss/InCoM-Net)  

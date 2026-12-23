@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolving High-Quality Rendering and Reconstruction in a Unified Framework with Contribution-Adaptive Regularization
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/](https://papernotes.org/CVPR2025/3d_reconstruction/evolving_high-quality_rendering_and_reconstruction_in_a_unified_framework_with_c/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00881](https://arxiv.org/abs/2503.00881)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "ANN 索引"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Dense Subset Index for Collective Query Coverage
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/](https://papernotes.org/ICLR2026/information_retrieval/a_dense_subset_index_for_collective_query_coverage/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cUdODCFjUM](https://openreview.net/forum?id=cUdODCFjUM)  
 **代码**: https://github.com/structlearning/DISCo  

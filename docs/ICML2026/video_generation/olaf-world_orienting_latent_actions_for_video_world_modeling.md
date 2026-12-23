@@ -12,8 +12,12 @@ tags:
   - "控制对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLAF-World: Orienting Latent Actions for Video World Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/](https://papernotes.org/ICML2026/video_generation/olaf-world_orienting_latent_actions_for_video_world_modeling/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10104](https://arxiv.org/abs/2602.10104)  
 **代码**: 待确认  

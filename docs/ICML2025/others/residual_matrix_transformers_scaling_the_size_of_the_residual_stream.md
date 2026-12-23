@@ -12,8 +12,12 @@ tags:
   - "方差传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Matrix Transformers: Scaling the Size of the Residual Stream
 
+**网页版**: [https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/](https://papernotes.org/ICML2025/others/residual_matrix_transformers_scaling_the_size_of_the_residual_stream/)  
 **会议**: ICML2025  
 **arXiv**: [2506.22696](https://arxiv.org/abs/2506.22696)  
 **代码**: [bmac3/residual-matrix-transformer](https://github.com/bmac3/residual-matrix-transformer)  

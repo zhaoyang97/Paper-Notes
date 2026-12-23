@@ -13,8 +13,12 @@ tags:
   - "球面投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/splat-loam_gaussian_splatting_lidar_odometry_and_mapping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Splat-LOAM: Gaussian Splatting LiDAR Odometry and Mapping
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/splat-loam_gaussian_splatting_lidar_odometry_and_mapping/](https://papernotes.org/ICCV2025/autonomous_driving/splat-loam_gaussian_splatting_lidar_odometry_and_mapping/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.17491](https://arxiv.org/abs/2503.17491)  
 **代码**: [GitHub](https://github.com/rvp-group/Splat-LOAM)  

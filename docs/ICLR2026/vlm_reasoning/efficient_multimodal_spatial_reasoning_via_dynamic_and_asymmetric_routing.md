@@ -13,8 +13,12 @@ tags:
   - "多模态空间推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/](https://papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BQASoLmREU](https://openreview.net/forum?id=BQASoLmREU)  
 **代码**: 无（论文正文未提供公开仓库链接）  

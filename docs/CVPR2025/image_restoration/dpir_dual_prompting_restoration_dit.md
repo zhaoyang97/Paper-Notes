@@ -13,8 +13,12 @@ tags:
   - "SD3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DPIR: Dual Prompting Image Restoration with Diffusion Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/](https://papernotes.org/CVPR2025/image_restoration/dpir_dual_prompting_restoration_dit/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.17825](https://arxiv.org/abs/2504.17825)  
 **代码**: 无  

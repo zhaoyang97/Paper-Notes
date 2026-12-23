@@ -13,8 +13,12 @@ tags:
   - "歌声合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adapting Speech Language Model to Singing Voice Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/](https://papernotes.org/NeurIPS2025/audio_speech/adapting_speech_language_model_to_singing_voice_synthesis/)  
 **会议**: NeurIPS 2025 (Workshop)  
 **arXiv**: [2512.14657](https://arxiv.org/abs/2512.14657)  
 **代码**: [https://tsukasane.github.io/SLMSVS/](https://tsukasane.github.io/SLMSVS/)  

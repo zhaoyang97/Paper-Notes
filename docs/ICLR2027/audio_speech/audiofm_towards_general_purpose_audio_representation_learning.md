@@ -13,8 +13,12 @@ tags:
   - "声音事件检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AudioFM: Towards General Purpose Audio Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/](https://papernotes.org/ICLR2027/audio_speech/audiofm_towards_general_purpose_audio_representation_learning/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.34183](https://arxiv.org/abs/2610.34183)  
 **OpenReview**: [https://openreview.net/forum?id=7RpZD4ii4y](https://openreview.net/forum?id=7RpZD4ii4y)  

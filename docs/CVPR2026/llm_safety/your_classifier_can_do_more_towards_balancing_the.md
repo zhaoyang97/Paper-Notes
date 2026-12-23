@@ -13,8 +13,12 @@ tags:
   - "generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Your Classifier Can Do More: Towards Balancing the Gaps in Classification, Robustness, and Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/](https://papernotes.org/CVPR2026/llm_safety/your_classifier_can_do_more_towards_balancing_the/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.19459](https://arxiv.org/abs/2505.19459)  
 **代码**: [GitHub](https://github.com/yujkc/EB-JDAT)  

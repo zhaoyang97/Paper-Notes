@@ -14,8 +14,12 @@ tags:
   - "闭源模型取证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every Language Model Has a Forgery-Resistant Signature
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/](https://papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vLFqOoMBol](https://openreview.net/forum?id=vLFqOoMBol)  
 **代码**: 待确认  

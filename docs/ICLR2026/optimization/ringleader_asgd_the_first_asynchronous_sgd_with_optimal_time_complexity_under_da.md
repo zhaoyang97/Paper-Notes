@@ -13,8 +13,12 @@ tags:
   - "延迟控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/](https://papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5wqTal0EuC](https://openreview.net/forum?id=5wqTal0EuC)  
 **代码**: 待确认  

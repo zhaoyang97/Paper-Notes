@@ -14,8 +14,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLARC: C/C++ Benchmark for Robust Code Search
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/](https://papernotes.org/ICLR2026/aigc_detection/clarc_cc_benchmark_for_robust_code_search/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.04484](https://arxiv.org/abs/2603.04484)  
 **代码**: [GitHub](https://github.com/ClarcTeam/CLARC) / [HuggingFace](https://huggingface.co/datasets/ClarcTeam/CLARC)  

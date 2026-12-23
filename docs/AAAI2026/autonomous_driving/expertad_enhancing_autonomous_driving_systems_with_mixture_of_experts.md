@@ -13,8 +13,12 @@ tags:
   - "推理效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExpertAD: Enhancing Autonomous Driving Systems with Mixture of Experts
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/](https://papernotes.org/AAAI2026/autonomous_driving/expertad_enhancing_autonomous_driving_systems_with_mixture_of_experts/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11740](https://arxiv.org/abs/2511.11740)  
 **代码**: 无  

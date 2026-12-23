@@ -13,8 +13,12 @@ tags:
   - "Qwen3-32B"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/](https://papernotes.org/ACL2026/aigc_detection/mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/)  
 **会议**: ACL 2026 (SemEval-2026 Task 10)  
 **arXiv**: [2605.02712](https://arxiv.org/abs/2605.02712)  
 **代码**: https://github.com/kinit-sk/mdok-style-psycomark2026 (有)  

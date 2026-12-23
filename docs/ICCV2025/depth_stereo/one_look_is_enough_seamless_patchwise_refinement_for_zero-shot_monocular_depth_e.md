@@ -7,7 +7,12 @@ tags:
   - "深度、法线与立体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Look is Enough: Seamless Patchwise Refinement for Zero-Shot Monocular Depth Estimation on High-Resolution Images
+
+**网页版**: [https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/](https://papernotes.org/ICCV2025/depth_stereo/one_look_is_enough_seamless_patchwise_refinement_for_zero-shot_monocular_depth_e/)  
 
 ## 论文信息
 - **会议**: ICCV 2025

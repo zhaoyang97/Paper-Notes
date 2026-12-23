@@ -13,8 +13,12 @@ tags:
   - "自主探索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/](https://papernotes.org/ICLR2027/robotics/foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.26395](https://arxiv.org/abs/2610.26395)  
 **OpenReview**: [https://openreview.net/forum?id=KH9izZNOKI](https://openreview.net/forum?id=KH9izZNOKI)  

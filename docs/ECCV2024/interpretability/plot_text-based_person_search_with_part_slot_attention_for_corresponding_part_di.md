@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PLOT: Text-based Person Search with Part Slot Attention for Corresponding Part Discovery
 
+**网页版**: [https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.13475](https://arxiv.org/abs/2409.13475)  
 **代码**: [https://cvlab.postech.ac.kr/research/PLOT](https://cvlab.postech.ac.kr/research/PLOT)  

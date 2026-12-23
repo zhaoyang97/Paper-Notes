@@ -13,8 +13,12 @@ tags:
   - "ControlNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Image Aesthetics with Dual-Conditioned Diffusion Models Guided by Multimodal Perception
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/](https://papernotes.org/CVPR2025/image_generation/enhancing_image_aesthetics_with_dual-conditioned_diffusion_models_guided_by_mult/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.11556](https://arxiv.org/abs/2603.11556)  
 **代码**: 待确认  

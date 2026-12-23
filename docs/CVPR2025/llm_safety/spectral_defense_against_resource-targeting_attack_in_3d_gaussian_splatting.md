@@ -13,8 +13,12 @@ tags:
   - "资源耗尽攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spectral Defense Against Resource-Targeting Attack in 3D Gaussian Splatting
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/](https://papernotes.org/CVPR2025/llm_safety/spectral_defense_against_resource-targeting_attack_in_3d_gaussian_splatting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12796](https://arxiv.org/abs/2603.12796)  
 **代码**: 待确认  

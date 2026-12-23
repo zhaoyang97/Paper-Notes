@@ -13,8 +13,12 @@ tags:
   - "多模态大语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedRegion-CT: Region-Aware Multimodal Large Language Model via SlowFast Tokenization and Pseudo-Mask Guidance for 3D CT Report Generation
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/](https://papernotes.org/ECCV2026/multimodal_vlm/region-aware_multimodal_large_language_model_via_slowfast_tokenization_and_pseud/)  
 **会议**: ECCV 2026  
 **arXiv**: [2506.23102](https://arxiv.org/abs/2506.23102)  
 **代码**: [https://github.com/babbu3682/MedRegion-CT](https://github.com/babbu3682/MedRegion-CT)  

@@ -13,8 +13,12 @@ tags:
   - "局部特征学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SiLC: Improving Vision Language Pretraining with Self-Distillation
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/](https://papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2310.13355](https://arxiv.org/abs/2310.13355)  
 **代码**: 无  

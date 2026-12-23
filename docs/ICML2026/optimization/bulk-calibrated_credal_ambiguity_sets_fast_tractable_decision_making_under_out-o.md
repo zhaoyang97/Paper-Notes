@@ -13,8 +13,12 @@ tags:
   - "决策鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bulk-Calibrated Credal Ambiguity Sets: Fast, Tractable Decision Making under Out-of-Sample Contamination
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/](https://papernotes.org/ICML2026/optimization/bulk-calibrated_credal_ambiguity_sets_fast_tractable_decision_making_under_out-o/)  
 **会议**: ICML2026  
 **arXiv**: [2601.21324](https://arxiv.org/abs/2601.21324)  
 **代码**: https://github.com/MengqiChenMC/credal-ambiguity-sets-code-repo  

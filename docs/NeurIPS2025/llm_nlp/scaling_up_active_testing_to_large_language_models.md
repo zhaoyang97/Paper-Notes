@@ -13,8 +13,12 @@ tags:
   - "label efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up Active Testing to Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/scaling_up_active_testing_to_large_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.09093](https://arxiv.org/abs/2508.09093)  
 **代码**: [GitHub](https://github.com/gabrielleberrada/scaling-up-active-testing)  

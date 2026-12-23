@@ -13,8 +13,12 @@ tags:
   - "推理期去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OBJECTION! Lawyer Agents Mitigate Guilty Bias in Legal Judgment Prediction
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/](https://papernotes.org/EMNLP2026/llm_reasoning/objection_lawyer_agents_mitigate_guilty_bias_in_legal_1497/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1497/)  
 **领域**: LLM推理  

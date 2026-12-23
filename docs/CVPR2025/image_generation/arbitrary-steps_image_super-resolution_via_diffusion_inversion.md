@@ -13,8 +13,12 @@ tags:
   - "任意步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Arbitrary-Steps Image Super-Resolution via Diffusion Inversion
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/](https://papernotes.org/CVPR2025/image_generation/arbitrary-steps_image_super-resolution_via_diffusion_inversion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.09013](https://arxiv.org/abs/2412.09013)  
 **代码**: [https://github.com/zsyOAOA/InvSR](https://github.com/zsyOAOA/InvSR)  

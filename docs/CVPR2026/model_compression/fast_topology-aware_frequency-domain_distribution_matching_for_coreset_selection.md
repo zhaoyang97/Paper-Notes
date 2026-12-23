@@ -13,8 +13,12 @@ tags:
   - "课程式采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAST: Topology-Aware Frequency-Domain Distribution Matching for Coreset Selection
 
+**网页版**: [https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/](https://papernotes.org/CVPR2026/model_compression/fast_topology-aware_frequency-domain_distribution_matching_for_coreset_selection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cui_FAST_Topology-Aware_Frequency-Domain_Distribution_Matching_for_Coreset_Selection_CVPR_2026_paper.html)  
 **代码**: https://github.com/CAGResearch/FAST-Coreset-Selection  

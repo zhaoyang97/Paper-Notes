@@ -13,8 +13,12 @@ tags:
   - "代码摘要"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEANCODE: Understanding Models Better for Code Simplification of Pre-trained Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/](https://papernotes.org/ACL2025/llm_pretraining/leancode_understanding_models_better_for_code_simplification_of_pre-trained_larg/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14759](https://arxiv.org/abs/2505.14759)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "RAG Evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIR-Bench: Automated Heterogeneous Information Retrieval Benchmark
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/](https://papernotes.org/ACL2025/information_retrieval/air-bench_automated_heterogeneous_information_retrieval_benchmark/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.13102](https://arxiv.org/abs/2412.13102)  
 **代码**: [GitHub](https://github.com/AIR-Bench/AIR-Bench)  

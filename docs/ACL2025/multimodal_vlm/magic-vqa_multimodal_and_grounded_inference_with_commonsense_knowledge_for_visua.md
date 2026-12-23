@@ -13,8 +13,12 @@ tags:
   - "大型视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGIC-VQA: Multimodal and Grounded Inference with Commonsense Knowledge for Visual Question Answering
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/](https://papernotes.org/ACL2025/multimodal_vlm/magic-vqa_multimodal_and_grounded_inference_with_commonsense_knowledge_for_visua/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.18491](https://arxiv.org/abs/2503.18491)  
 **作者**: Shuo Yang, Soyeon Caren Han (University of Melbourne), Siwen Luo (UWA), Eduard Hovy  

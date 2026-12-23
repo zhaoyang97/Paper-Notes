@@ -13,8 +13,12 @@ tags:
   - "自适应门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHICD: Self-Hallucination-Inducing Contrastive Decoding for Efficient LLM Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/](https://papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1519/)  
 **领域**: 多模态VLM  

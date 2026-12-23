@@ -13,8 +13,12 @@ tags:
   - "视觉先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARC Is a Vision Problem!
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/](https://papernotes.org/CVPR2026/multimodal_vlm/arc_is_a_vision_problem/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ARC_Is_a_Vision_Problem_CVPR_2026_paper.html)  
 **代码**: https://github.com/lillian039/VARC  

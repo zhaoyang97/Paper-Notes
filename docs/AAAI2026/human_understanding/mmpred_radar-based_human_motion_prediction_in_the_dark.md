@@ -13,8 +13,12 @@ tags:
   - "双域融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mmPred: Radar-based Human Motion Prediction in the Dark
 
+**网页版**: [https://papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/](https://papernotes.org/AAAI2026/human_understanding/mmpred_radar-based_human_motion_prediction_in_the_dark/)  
 **会议**: AAAI2026  
 **arXiv**: [2512.00345](https://arxiv.org/abs/2512.00345)  
 **作者**: Junqiao Fan, Haocong Rao, Jiarui Zhang, Jianfei Yang, Lihua Xie (南洋理工大学)  

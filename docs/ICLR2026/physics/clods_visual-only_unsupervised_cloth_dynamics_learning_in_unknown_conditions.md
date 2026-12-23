@@ -13,8 +13,12 @@ tags:
   - "直觉物理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CloDS: Visual-Only Unsupervised Cloth Dynamics Learning in Unknown Conditions
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/](https://papernotes.org/ICLR2026/physics/clods_visual-only_unsupervised_cloth_dynamics_learning_in_unknown_conditions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.01844](https://arxiv.org/abs/2602.01844)  
 **代码**: [https://github.com/whynot-zyl/CloDS](https://github.com/whynot-zyl/CloDS)  

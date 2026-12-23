@@ -13,8 +13,12 @@ tags:
   - "安全防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/uibdiffusion_universal_imperceptible_backdoor_attack_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UIBDiffusion: Universal Imperceptible Backdoor Attack for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/uibdiffusion_universal_imperceptible_backdoor_attack_for_diffusion_models/](https://papernotes.org/CVPR2025/image_generation/uibdiffusion_universal_imperceptible_backdoor_attack_for_diffusion_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.11441](https://arxiv.org/abs/2412.11441)  
 **代码**: 即将发布  

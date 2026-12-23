@@ -14,8 +14,12 @@ tags:
   - "预测区间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty Quantification for Reduced-Order Surrogate Models Applied to Cloud Microphysics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/](https://papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.04534](https://arxiv.org/abs/2511.04534)  
 **代码**: [GitHub](https://github.com/jonaskat87/UQ_AE-SINDy)  

@@ -13,8 +13,12 @@ tags:
   - "证明引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # P$^{3}$: Joint Program-and-Proof Planning for Verified Code Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/](https://papernotes.org/NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2608.09277](https://arxiv.org/abs/2608.09277)  
 **OpenReview**: [https://openreview.net/forum?id=hIC9ua4c4q](https://openreview.net/forum?id=hIC9ua4c4q)  

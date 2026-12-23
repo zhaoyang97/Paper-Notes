@@ -14,8 +14,12 @@ tags:
   - "学习行为模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/](https://papernotes.org/AAAI2026/self_supervised/towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.22879](https://arxiv.org/abs/2602.22879)  
 **领域**: 教育智能 / 知识追踪  

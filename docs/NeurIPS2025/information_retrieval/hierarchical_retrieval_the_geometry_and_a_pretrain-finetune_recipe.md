@@ -13,8 +13,12 @@ tags:
   - "远距离检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Retrieval: The Geometry and a Pretrain-Finetune Recipe
 
+**网页版**: [https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/](https://papernotes.org/NeurIPS2025/information_retrieval/hierarchical_retrieval_the_geometry_and_a_pretrain-finetune_recipe/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16411](https://arxiv.org/abs/2509.16411)  
 **代码**: 待确认  

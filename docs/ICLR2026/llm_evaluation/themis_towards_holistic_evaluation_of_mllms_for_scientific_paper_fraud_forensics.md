@@ -13,8 +13,12 @@ tags:
   - "多任务基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # THEMIS: Towards Holistic Evaluation of MLLMs for Scientific Paper Fraud Forensics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/](https://papernotes.org/ICLR2026/llm_evaluation/themis_towards_holistic_evaluation_of_mllms_for_scientific_paper_fraud_forensics/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=y3UkklvoW9](https://openreview.net/forum?id=y3UkklvoW9)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/THEMIS （含项目页与 HuggingFace 数据集）  

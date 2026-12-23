@@ -13,8 +13,12 @@ tags:
   - "编辑保真度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # V2V-Bench: A Comprehensive Benchmark for Video-to-Video Generation Evaluation
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/](https://papernotes.org/ICML2026/video_generation/v2v-bench_a_comprehensive_benchmark_for_video-to-video_generation_evaluation/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.05665](https://arxiv.org/abs/2606.05665)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ClozeMath: Improving Mathematical Reasoning in Language Models by Learning to Fill Equations
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/](https://papernotes.org/ACL2025/llm_reasoning/clozemath_improving_mathematical_reasoning_in_language_models_by_learning_to_fil/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.03763](https://arxiv.org/abs/2506.03763)  
 **代码**: 无（Qualcomm AI Research）  

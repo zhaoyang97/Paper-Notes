@@ -13,8 +13,12 @@ tags:
   - "System-2推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VipAct: Visual-Perception Enhancement via Specialized VLM Agent Collaboration and Tool-use
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/](https://papernotes.org/AAAI2026/multimodal_vlm/vipact_visual-perception_enhancement_via_specialized_vlm_age/)  
 **会议**: AAAI 2026  
 **arXiv**: [2410.16400](https://arxiv.org/abs/2410.16400)  
 **代码**: 无  

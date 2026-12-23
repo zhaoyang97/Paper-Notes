@@ -13,8 +13,12 @@ tags:
   - "3D 网格纹理生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/](https://papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/)  
 **会议**: ICLR 2027  
 **arXiv**: [2606.20404](https://arxiv.org/abs/2606.20404)  
 **OpenReview**: [https://openreview.net/forum?id=kCPZKv2VbP](https://openreview.net/forum?id=kCPZKv2VbP)  

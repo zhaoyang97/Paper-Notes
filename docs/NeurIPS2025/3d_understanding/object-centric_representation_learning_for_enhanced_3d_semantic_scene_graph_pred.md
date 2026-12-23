@@ -13,8 +13,12 @@ tags:
   - "关系预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric Representation Learning for Enhanced 3D Semantic Scene Graph Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/](https://papernotes.org/NeurIPS2025/3d_understanding/object-centric_representation_learning_for_enhanced_3d_semantic_scene_graph_pred/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.04714](https://arxiv.org/abs/2510.04714)  
 **代码**: [https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes](https://github.com/VisualScienceLab-KHU/OCRL-3DSSG-Codes)  

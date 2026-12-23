@@ -13,8 +13,12 @@ tags:
   - "预条件子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/](https://papernotes.org/ICML2026/reinforcement_learning/rl4rla_teaching_ml_to_discover_randomized_linear_algebra_algorithms_through_curr/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.18004](https://arxiv.org/abs/2605.18004)  
 **代码**: https://github.com/Tim-Xiong/RL4RLA  

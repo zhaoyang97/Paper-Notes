@@ -13,8 +13,12 @@ tags:
   - "W4A4G4"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metis: Training LLMs with FP4 Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/](https://papernotes.org/ICLR2026/model_compression/metis_training_llms_with_fp4_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I2ZrCi5O84](https://openreview.net/forum?id=I2ZrCi5O84)  
 **代码**: https://github.com/sii-research/Metis  

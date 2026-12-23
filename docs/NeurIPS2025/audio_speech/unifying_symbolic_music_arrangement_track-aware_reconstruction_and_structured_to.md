@@ -13,8 +13,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Symbolic Music Arrangement: Track-Aware Reconstruction and Structured Tokenization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/](https://papernotes.org/NeurIPS2025/audio_speech/unifying_symbolic_music_arrangement_track-aware_reconstruction_and_structured_to/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2408.15176](https://arxiv.org/abs/2408.15176)  
 **代码**: [https://www.oulongshen.xyz/automatic_arrangement](https://www.oulongshen.xyz/automatic_arrangement)  

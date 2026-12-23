@@ -13,8 +13,12 @@ tags:
   - "exponential family mixture"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cost Efficient Fairness Audit Under Partial Feedback
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/](https://papernotes.org/NeurIPS2025/llm_safety/cost_efficient_fairness_audit_under_partial_feedback/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03734](https://arxiv.org/abs/2510.03734)  
 **代码**: 随论文提供（supplementary）  

@@ -13,8 +13,12 @@ tags:
   - "多传感器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MOMO: Mars Orbital Model — Foundation Model for Mars Orbital Applications
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/](https://papernotes.org/CVPR2026/self_supervised/momo_mars_orbital_model_foundation_model_for_mars_orbital_applications/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02719](https://arxiv.org/abs/2604.02719)  
 **代码**: [https://github.com/kerner-lab/MOMO](https://github.com/kerner-lab/MOMO)  

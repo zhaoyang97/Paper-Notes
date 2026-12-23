@@ -13,8 +13,12 @@ tags:
   - "轨迹评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoReGen: Multi-Agent Motion-Reasoning Engine for Code-based Text-to-Video Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/](https://papernotes.org/CVPR2026/video_generation/moregen_multi-agent_motion-reasoning_engine_for_code-based_text-to-video_synthes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_MoReGen_Multi-Agent_Motion-Reasoning_Engine_for_Code-based_Text-to-Video_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无（论文称在 GitHub 主页提供 code/dataset，未给具体地址 ⚠️ 以原文为准）  

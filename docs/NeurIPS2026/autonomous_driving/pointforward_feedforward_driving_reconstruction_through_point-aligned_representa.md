@@ -12,8 +12,12 @@ tags:
   - "场景图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PointForward: Feedforward Driving Reconstruction through Point-Aligned Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/](https://papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11594](https://arxiv.org/abs/2605.11594)  
 **OpenReview**: [https://openreview.net/forum?id=yXM799qzPo](https://openreview.net/forum?id=yXM799qzPo)  

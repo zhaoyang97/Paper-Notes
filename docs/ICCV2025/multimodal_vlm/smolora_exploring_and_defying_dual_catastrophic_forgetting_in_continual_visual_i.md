@@ -13,8 +13,12 @@ tags:
   - "可分离路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SMoLoRA: Exploring and Defying Dual Catastrophic Forgetting in Continual Visual Instruction Tuning
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/](https://papernotes.org/ICCV2025/multimodal_vlm/smolora_exploring_and_defying_dual_catastrophic_forgetting_in_continual_visual_i/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.13949](https://arxiv.org/abs/2411.13949)  
 **代码**: [https://github.com/Minato-Zackie/SMoLoRA](https://github.com/Minato-Zackie/SMoLoRA)  

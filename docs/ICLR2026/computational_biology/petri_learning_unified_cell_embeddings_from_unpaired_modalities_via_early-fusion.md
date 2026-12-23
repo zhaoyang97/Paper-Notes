@@ -13,8 +13,12 @@ tags:
   - "扰动筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PETRI: Learning Unified Cell Embeddings from Unpaired Modalities via Early-Fusion Joint Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/](https://papernotes.org/ICLR2026/computational_biology/petri_learning_unified_cell_embeddings_from_unpaired_modalities_via_early-fusion/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vu8YXDooG5](https://openreview.net/forum?id=Vu8YXDooG5)  
 **代码**: 待确认（作者承诺公开代码与脱敏 HepG2 数据集）  

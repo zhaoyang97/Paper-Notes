@@ -13,8 +13,12 @@ tags:
   - "multi-scale optimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SGI: Structured 2D Gaussians for Efficient and Compact Large Image Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/](https://papernotes.org/CVPR2026/image_restoration/sgi_structured_2d_gaussians_for_efficient_and_compact_large_image_representation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.07789](https://arxiv.org/abs/2603.07789)  
 **代码**: 无  

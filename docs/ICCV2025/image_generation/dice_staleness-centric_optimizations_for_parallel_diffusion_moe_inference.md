@@ -13,8 +13,12 @@ tags:
   - "通信优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DICE: Staleness-Centric Optimizations for Parallel Diffusion MoE Inference
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/](https://papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16786](https://arxiv.org/abs/2411.16786)  
 **代码**: [https://github.com/Cobalt-27/DICE](https://github.com/Cobalt-27/DICE)  

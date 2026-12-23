@@ -13,8 +13,12 @@ tags:
   - "跳跃过程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Clean Generative Processes from Noisy Measurements
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/](https://papernotes.org/ICLR2027/image_generation/learning_clean_generative_processes_from_noisy_measurements/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.42036](https://arxiv.org/abs/2610.42036)  
 **OpenReview**: [https://openreview.net/forum?id=9N6imeDiHG](https://openreview.net/forum?id=9N6imeDiHG)  

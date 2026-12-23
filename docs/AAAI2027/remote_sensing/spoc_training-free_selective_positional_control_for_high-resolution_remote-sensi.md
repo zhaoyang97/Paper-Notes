@@ -12,8 +12,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion
 
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/](https://papernotes.org/AAAI2027/remote_sensing/spoc_training-free_selective_positional_control_for_high-resolution_remote-sensi/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.09512](https://arxiv.org/abs/2612.09512)  
 **代码**: [https://github.com/WangyiHeng03/SPoC](https://github.com/WangyiHeng03/SPoC)  

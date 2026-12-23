@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViKey: Enhancing Temporal Understanding in Videos via Visual Prompting
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/](https://papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23186](https://arxiv.org/abs/2603.23186)  
 **代码**: [https://github.com/MICV-yonsei/ViKey](https://github.com/MICV-yonsei/ViKey)  

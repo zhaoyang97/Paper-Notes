@@ -13,8 +13,12 @@ tags:
   - "轻量检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topic-Based Watermarks for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/](https://papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2404.02138](https://arxiv.org/abs/2404.02138)  
 **代码**: [GitHub](https://github.com/ANCP2021/Topic-Based-Watermarks)  

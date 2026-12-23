@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolve to Inspire: Novelty Search for Diverse Image Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/](https://papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00686](https://arxiv.org/abs/2511.00686)  
 **代码**: 未公开  

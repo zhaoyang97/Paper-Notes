@@ -13,8 +13,12 @@ tags:
   - "多轴多样性诊断"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/](https://papernotes.org/EMNLP2026/llm_agent/beneath_the_diff_diagnosing_and_mitigating_algorithmic_biases_in/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **代码**: [https://github.com/bowei-he/DAPS](https://github.com/bowei-he/DAPS)  

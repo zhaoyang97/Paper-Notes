@@ -13,8 +13,12 @@ tags:
   - "物理推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysInOne: Visual Physics Learning and Reasoning in One Suite
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/](https://papernotes.org/CVPR2026/vlm_reasoning/physisinone_visual_physics_learning_and_reasoning_in_one_suite/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.09415](https://arxiv.org/abs/2604.09415)  
 **代码**: [https://vlar-group.github.io/PhysInOne.html](https://vlar-group.github.io/PhysInOne.html)  

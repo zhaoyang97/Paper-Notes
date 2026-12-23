@@ -13,8 +13,12 @@ tags:
   - "tool-augmented learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/](https://papernotes.org/ICLR2026/causal_inference/on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/)  
 **会议**: ICLR2026  
 **arXiv**: [2505.11839](https://arxiv.org/abs/2505.11839)  
 **代码**: 待确认  

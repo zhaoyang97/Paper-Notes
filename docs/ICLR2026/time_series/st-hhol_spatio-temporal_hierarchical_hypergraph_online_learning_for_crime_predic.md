@@ -13,8 +13,12 @@ tags:
   - "部分冻结 LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ST-HHOL: Spatio-Temporal Hierarchical Hypergraph Online Learning for Crime Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/](https://papernotes.org/ICLR2026/time_series/st-hhol_spatio-temporal_hierarchical_hypergraph_online_learning_for_crime_predic/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nc3dl43s5Z](https://openreview.net/forum?id=Nc3dl43s5Z)  
 **代码**: https://github.com/777Rebecca/ST-HHOL  

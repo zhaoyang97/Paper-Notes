@@ -13,8 +13,12 @@ tags:
   - "推理时行为修改"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Weights to Activations: Is Steering the Next Frontier of Adaptation?
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/](https://papernotes.org/ACL2026/interpretability/from_weights_to_activations_is_steering_the_next_frontier_of_adaptation/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.14090](https://arxiv.org/abs/2604.14090)  
 **代码**: 无  

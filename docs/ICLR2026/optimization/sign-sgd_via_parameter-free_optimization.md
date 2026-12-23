@@ -13,8 +13,12 @@ tags:
   - "梯度压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sign-SGD via Parameter-Free Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/](https://papernotes.org/ICLR2026/optimization/sign-sgd_via_parameter-free_optimization/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=yDLD3D95w3](https://openreview.net/forum?id=yDLD3D95w3)  
 **代码**: https://github.com/brain-lab-research/ALIAS  

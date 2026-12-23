@@ -15,8 +15,12 @@ tags:
   - "球面分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tree-sliced Sobolev IPM
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/](https://papernotes.org/ICLR2026/learning_theory/tree-sliced_sobolev_ipm/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HHNQSXaLkF](https://openreview.net/forum?id=HHNQSXaLkF)  
 **代码**: https://github.com/thanhquangtran/TS-Sobolev  

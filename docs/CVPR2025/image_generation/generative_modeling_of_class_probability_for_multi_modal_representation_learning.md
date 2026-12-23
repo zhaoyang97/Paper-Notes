@@ -13,8 +13,12 @@ tags:
   - "跨模态生成建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Modeling of Class Probability for Multi-Modal Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/](https://papernotes.org/CVPR2025/image_generation/generative_modeling_of_class_probability_for_multi_modal_representation_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17417](https://arxiv.org/abs/2503.17417)  
 **代码**: 无  

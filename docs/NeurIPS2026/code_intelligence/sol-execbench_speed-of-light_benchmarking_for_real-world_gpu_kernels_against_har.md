@@ -12,8 +12,12 @@ tags:
   - "作弊防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/](https://papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.19173](https://arxiv.org/abs/2603.19173)  
 **OpenReview**: [https://openreview.net/forum?id=TE8B0CjNsw](https://openreview.net/forum?id=TE8B0CjNsw)  

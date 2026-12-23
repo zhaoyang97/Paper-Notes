@@ -13,8 +13,12 @@ tags:
   - "偏见缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FairQE: Multi-Agent Framework for Mitigating Gender Bias in Translation Quality Estimation
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/](https://papernotes.org/ACL2026/multilingual_mt/fairqe_multi-agent_framework_for_mitigating_gender_bias_in_translation_quality_e/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.21420](https://arxiv.org/abs/2604.21420)  
 **代码**: 无  

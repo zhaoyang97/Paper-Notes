@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A²LC: Active and Automated Label Correction for Semantic Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/](https://papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.11599](https://arxiv.org/abs/2506.11599)  
 **代码**: 无（论文声称接收后开源）  

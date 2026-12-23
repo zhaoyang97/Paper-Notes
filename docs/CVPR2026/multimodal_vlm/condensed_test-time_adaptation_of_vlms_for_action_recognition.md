@@ -13,8 +13,12 @@ tags:
   - "缓存适配器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Condensed Test-Time Adaptation of VLMs for Action Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/](https://papernotes.org/CVPR2026/multimodal_vlm/condensed_test-time_adaptation_of_vlms_for_action_recognition/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ge_Condensed_Test-Time_Adaptation_of_VLMs_for_Action_Recognition_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开仓库，方法 training-free）  

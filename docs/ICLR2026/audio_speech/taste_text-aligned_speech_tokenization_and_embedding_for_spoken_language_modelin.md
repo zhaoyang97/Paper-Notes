@@ -13,8 +13,12 @@ tags:
   - "speech reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TASTE: Text-Aligned Speech Tokenization and Embedding for Spoken Language Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/](https://papernotes.org/ICLR2026/audio_speech/taste_text-aligned_speech_tokenization_and_embedding_for_spoken_language_modelin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2504.07053](https://arxiv.org/abs/2504.07053)  
 **代码**: [GitHub](https://mtkresearch.github.io/TASTE-SpokenLM.github.io)  

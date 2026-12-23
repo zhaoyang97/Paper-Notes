@@ -14,8 +14,12 @@ tags:
   - "大语言模型参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Manifold Embedding: A Point-to-Hyperplane Approach
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/](https://papernotes.org/EMNLP2026/llm_reasoning/manifold_embedding_a_point_to_hyperplane_approach_1532/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1532/)  
 **代码**: [https://aclanthology.org/2026.emnlp-main.1532/](https://aclanthology.org/2026.emnlp-main.1532/)  

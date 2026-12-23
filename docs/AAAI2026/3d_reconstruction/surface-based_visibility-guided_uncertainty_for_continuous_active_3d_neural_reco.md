@@ -13,8 +13,12 @@ tags:
   - "可见性推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Surface-Based Visibility-Guided Uncertainty for Continuous Active 3D Neural Reconstruction
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/](https://papernotes.org/AAAI2026/3d_reconstruction/surface-based_visibility-guided_uncertainty_for_continuous_active_3d_neural_reco/)  
 **会议**: AAAI 2026  
 **arXiv**: [2405.02568](https://arxiv.org/abs/2405.02568)  
 **代码**: [https://github.com/hskAlena/Surface-Based-Visibility](https://github.com/hskAlena/Surface-Based-Visibility)  

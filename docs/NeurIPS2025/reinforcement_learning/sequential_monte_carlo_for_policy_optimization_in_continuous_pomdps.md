@@ -13,8 +13,12 @@ tags:
   - "Feynman-Kac"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequential Monte Carlo for Policy Optimization in Continuous POMDPs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/](https://papernotes.org/NeurIPS2025/reinforcement_learning/sequential_monte_carlo_for_policy_optimization_in_continuous_pomdps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16732](https://arxiv.org/abs/2505.16732)  
 **代码**: 无  

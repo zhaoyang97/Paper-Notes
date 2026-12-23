@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Optimal Multimodal Information Bottleneck Representations
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/](https://papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/)  
 **会议**: ICML2025  
 **arXiv**: [2505.19996](https://arxiv.org/abs/2505.19996)  
 **代码**: 未公开  

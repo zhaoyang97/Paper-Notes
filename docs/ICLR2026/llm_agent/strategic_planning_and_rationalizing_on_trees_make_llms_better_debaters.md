@@ -12,8 +12,12 @@ tags:
   - "说服力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Strategic Planning and Rationalizing on Trees Make LLMs Better Debaters
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/](https://papernotes.org/ICLR2026/llm_agent/strategic_planning_and_rationalizing_on_trees_make_llms_better_debaters/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=E1hbqtHrvg](https://openreview.net/forum?id=E1hbqtHrvg)  
 **代码**: https://github.com/LeiLiLab/TreeDebater  

@@ -13,8 +13,12 @@ tags:
   - "提示重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARPRT: Class-Aware Zero-Shot Prompt Reweighting for Vision-Language Model
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/](https://papernotes.org/ICLR2026/multimodal_vlm/carprt_class-aware_zero-shot_prompt_reweighting_for_vision-language_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AScQDQqVXY](https://openreview.net/forum?id=AScQDQqVXY)  
 **代码**: https://github.com/tmlr-group/CARPRT  

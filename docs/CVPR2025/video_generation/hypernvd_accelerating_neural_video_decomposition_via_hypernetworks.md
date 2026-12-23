@@ -14,8 +14,12 @@ tags:
   - "层分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperNVD: Accelerating Neural Video Decomposition via Hypernetworks
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/](https://papernotes.org/CVPR2025/video_generation/hypernvd_accelerating_neural_video_decomposition_via_hypernetworks/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17276](https://arxiv.org/abs/2503.17276)  
 **代码**: [https://hypernvd.github.io/](https://hypernvd.github.io/)  

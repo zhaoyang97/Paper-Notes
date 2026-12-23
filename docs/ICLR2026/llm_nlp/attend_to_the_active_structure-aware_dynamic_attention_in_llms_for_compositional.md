@@ -14,8 +14,12 @@ tags:
   - "推理时干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attend to the Active: Structure-Aware Dynamic Attention in LLMs for Compositional Instruction Following
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/](https://papernotes.org/ICLR2026/llm_nlp/attend_to_the_active_structure-aware_dynamic_attention_in_llms_for_compositional/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wwA0X3UfAn](https://openreview.net/forum?id=wwA0X3UfAn)  
 **代码**: 待确认  

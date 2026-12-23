@@ -14,8 +14,12 @@ tags:
   - "局部扩散解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Semantic-Acoustic Modeling via Semi-Discrete Residual Representations for Expressive End-to-End Speech Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/](https://papernotes.org/ICLR2026/audio_speech/hierarchical_semantic-acoustic_modeling_via_semi-discrete_residual_representatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=h5KLpGoqzC](https://openreview.net/forum?id=h5KLpGoqzC)  
 **代码**: [https://voxcpm.github.io/VoxCPM-demopage/](https://voxcpm.github.io/VoxCPM-demopage/)（VoxCPM，含 demo）  

@@ -13,8 +13,12 @@ tags:
   - "文本到图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT-Flow: Curvature-Adaptive sTeps for Flow Matching
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/](https://papernotes.org/ICLR2027/image_generation/cat-flow_curvature-adaptive_steps_for_flow_matching/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.01746](https://arxiv.org/abs/2609.01746)  
 **领域**: 图像生成  

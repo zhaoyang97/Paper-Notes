@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_safety/reshift_aha-moment-driven_reasoning-level_backdoor_attacks_on_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReShift: Aha-Moment-Driven Reasoning-Level Backdoor Attacks on Vision-Language Models
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_safety/reshift_aha-moment-driven_reasoning-level_backdoor_attacks_on_vision-language_mo/](https://papernotes.org/ECCV2026/llm_safety/reshift_aha-moment-driven_reasoning-level_backdoor_attacks_on_vision-language_mo/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00361](https://arxiv.org/abs/2607.00361)  
 **代码**: [https://github.com/AlbertZhaoCA/ReShift](https://github.com/AlbertZhaoCA/ReShift)  

@@ -13,8 +13,12 @@ tags:
   - "模态迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JALMBench: Benchmarking Jailbreak Vulnerabilities in Audio Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/](https://papernotes.org/ICLR2026/audio_speech/jalmbench_benchmarking_jailbreak_vulnerabilities_in_audio_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DJkQ236C8B](https://openreview.net/forum?id=DJkQ236C8B)  
 **代码**: [https://github.com/sfofgalaxy/JALMBench](https://github.com/sfofgalaxy/JALMBench)  

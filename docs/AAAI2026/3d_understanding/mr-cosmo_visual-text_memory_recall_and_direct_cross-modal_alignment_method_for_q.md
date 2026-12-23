@@ -13,8 +13,12 @@ tags:
   - "查询驱动分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MR-CoSMo: Visual-Text Memory Recall and Direct Cross-Modal Alignment Method for Query-Driven 3D Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/](https://papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
 **会议**: AAAI 2026  
 **arXiv**: [2506.20991](https://arxiv.org/abs/2506.20991)  
 **代码**: 无  

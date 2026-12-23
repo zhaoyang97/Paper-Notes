@@ -5,8 +5,12 @@ tags: [AI Agent, General Agent, Evaluation, Benchmark, MCP, Tool Calling, Code A
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # General Agent Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/](https://papernotes.org/NeurIPS2026/llm_agent/general_agent_evaluation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.22953](https://arxiv.org/abs/2602.22953)  
 **代码**: [https://www.exgentic.ai](https://www.exgentic.ai)  

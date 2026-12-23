@@ -13,8 +13,12 @@ tags:
   - "迭代推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pose Prior Learner: Unsupervised Categorical Prior Learning for Pose Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/](https://papernotes.org/ICLR2026/human_understanding/pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hPY2jwJzZ4](https://openreview.net/forum?id=hPY2jwJzZ4)  
 **代码**: 有（论文称已公开，见 OpenReview 页 link）  

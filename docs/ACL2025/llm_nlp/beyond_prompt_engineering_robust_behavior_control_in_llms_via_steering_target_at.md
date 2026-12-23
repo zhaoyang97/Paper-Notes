@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Prompt Engineering: Robust Behavior Control in LLMs via Steering Target Atoms
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/](https://papernotes.org/ACL2025/llm_nlp/beyond_prompt_engineering_robust_behavior_control_in_llms_via_steering_target_at/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20322](https://arxiv.org/abs/2505.20322)  
 **代码**: [https://github.com/zjunlp/steer-target-atoms](https://github.com/zjunlp/steer-target-atoms)  

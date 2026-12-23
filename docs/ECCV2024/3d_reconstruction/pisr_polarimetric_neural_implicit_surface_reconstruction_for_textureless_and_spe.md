@@ -13,8 +13,12 @@ tags:
   - "多视图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PISR: Polarimetric Neural Implicit Surface Reconstruction for Textureless and Specular Objects
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.14331](https://arxiv.org/abs/2409.14331)  
 **代码**: 有 ([https://github.com/GCChen97/PISR](https://github.com/GCChen97/PISR))  

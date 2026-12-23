@@ -13,8 +13,12 @@ tags:
   - "版式设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # POSTA: A Go-to Framework for Customized Artistic Poster Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/](https://papernotes.org/CVPR2025/segmentation/posta_a_go-to_framework_for_customized_artistic_poster_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.14908](https://arxiv.org/abs/2503.14908)  
 **代码**: [项目主页](https://haoyuchen.com/POSTA)  

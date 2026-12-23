@@ -13,8 +13,12 @@ tags:
   - "ControlNet 控制分支"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MotionV2V: Editing Motion in a Video
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/](https://papernotes.org/CVPR2026/video_generation/motionv2v_editing_motion_in_a_video/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Burgert_MotionV2V_Editing_Motion_in_a_Video_CVPR_2026_paper.html)  
 **代码**: 项目页 ryanndagreat.github.io/MotionV2V（论文中给出，未确认开源仓库）  

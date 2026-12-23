@@ -13,8 +13,12 @@ tags:
   - "时序一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-to-Bokeh: Arbitrary-Subject Video Refocusing with Video Diffusion Model
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/](https://papernotes.org/ICLR2026/video_generation/any-to-bokeh_arbitrary-subject_video_refocusing_with_video_diffusion_model/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h05AulYT7g](https://openreview.net/forum?id=h05AulYT7g)  
 **代码**: 待确认（论文提供 project page）  

@@ -13,8 +13,12 @@ tags:
   - "一致性微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVInverse: Feed-forward Multiview Inverse Rendering in Seconds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/](https://papernotes.org/CVPR2026/3d_reconstruction/mvinverse_feed-forward_multiview_inverse_rendering_in_seconds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_MVInverse_Feed-forward_Multiview_Inverse_Rendering_in_Seconds_CVPR_2026_paper.html)  
 **领域**: 重建与渲染  

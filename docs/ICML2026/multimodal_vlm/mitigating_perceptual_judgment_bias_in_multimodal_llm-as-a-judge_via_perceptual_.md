@@ -13,8 +13,12 @@ tags:
   - "批量排序奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mitigating Perceptual Judgment Bias in Multimodal LLM-as-a-Judge via Perceptual Perturbation and Reward Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/](https://papernotes.org/ICML2026/multimodal_vlm/mitigating_perceptual_judgment_bias_in_multimodal_llm-as-a-judge_via_perceptual_/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.02578](https://arxiv.org/abs/2606.02578)  
 **代码**: https://perception-judge.github.io/ (项目页)  

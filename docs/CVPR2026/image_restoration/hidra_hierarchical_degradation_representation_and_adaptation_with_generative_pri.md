@@ -13,8 +13,12 @@ tags:
   - "双层优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiDRA: Hierarchical Degradation Representation and Adaptation with Generative Priors for Enhancing Infrared Vision
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/](https://papernotes.org/CVPR2026/image_restoration/hidra_hierarchical_degradation_representation_and_adaptation_with_generative_pri/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_HiDRA_Hierarchical_Degradation_Representation_and_Adaptation_with_Generative_Priors_for_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZihangChen/HiDRA  

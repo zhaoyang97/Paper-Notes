@@ -13,8 +13,12 @@ tags:
   - "蛋白序列生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Speculative Masked Diffusions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/](https://papernotes.org/ICLR2026/llm_efficiency/self-speculative_masked_diffusions/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ogMTEtHO6M](https://openreview.net/forum?id=ogMTEtHO6M)  
 **代码**: 无公开代码  

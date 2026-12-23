@@ -13,8 +13,12 @@ tags:
   - "Mamba-2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/](https://papernotes.org/CVPR2025/computational_biology/unsupervised_foundation_model-agnostic_slide-level_representation_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.13623](https://arxiv.org/abs/2411.13623)  
 **代码**: [github](https://github.com/KatherLab/COBRA)  

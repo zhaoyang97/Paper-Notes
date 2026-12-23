@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target Refocusing via Attention Redistribution for Open-Vocabulary Semantic Segmentation: An Explainability Perspective
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/](https://papernotes.org/AAAI2026/segmentation/target_refocusing_via_attention_redistribution_for_open-vocabulary_semantic_segm/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16170](https://arxiv.org/abs/2511.16170)  
 **代码**: [github.com/liblacklucy/RF-CLIP](https://github.com/liblacklucy/RF-CLIP)  

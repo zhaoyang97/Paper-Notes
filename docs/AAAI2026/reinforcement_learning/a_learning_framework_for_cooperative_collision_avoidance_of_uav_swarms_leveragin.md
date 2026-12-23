@@ -13,8 +13,12 @@ tags:
   - "active contour model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Learning Framework For Cooperative Collision Avoidance of UAV Swarms Leveraging Domain Knowledge
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/](https://papernotes.org/AAAI2026/reinforcement_learning/a_learning_framework_for_cooperative_collision_avoidance_of_uav_swarms_leveragin/)  
 **会议**: AAAI 2026  
 **arXiv**: [2507.10913](https://arxiv.org/abs/2507.10913)  
 **代码**: 无  

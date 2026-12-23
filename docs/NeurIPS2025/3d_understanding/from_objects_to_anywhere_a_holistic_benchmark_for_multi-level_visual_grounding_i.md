@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Objects to Anywhere: A Holistic Benchmark for Multi-level Visual Grounding in 3D Scenes
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/](https://papernotes.org/NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04897](https://arxiv.org/abs/2506.04897)  
 **代码**: [https://anywhere-3d.github.io](https://anywhere-3d.github.io)  

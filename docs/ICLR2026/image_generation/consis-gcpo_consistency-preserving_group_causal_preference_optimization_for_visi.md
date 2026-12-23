@@ -13,8 +13,12 @@ tags:
   - "文本-参考解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consis-GCPO: Consistency-Preserving Group Causal Preference Optimization for Vision Customization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/](https://papernotes.org/ICLR2026/image_generation/consis-gcpo_consistency-preserving_group_causal_preference_optimization_for_visi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OswqOlTYR2](https://openreview.net/forum?id=OswqOlTYR2)  
 **代码**: 待确认  

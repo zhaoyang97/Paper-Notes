@@ -13,8 +13,12 @@ tags:
   - "自适应对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AGO: Adaptive Grounding for Open World 3D Occupancy Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/](https://papernotes.org/ICCV2025/autonomous_driving/ago_adaptive_grounding_for_open_world_3d_occupancy_predictio/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.10117](https://arxiv.org/abs/2504.10117)  
 **代码**: [https://github.com/EdwardLeeLPZ/AGO](https://github.com/EdwardLeeLPZ/AGO)  

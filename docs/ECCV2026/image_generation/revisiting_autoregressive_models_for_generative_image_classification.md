@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Autoregressive Models for Generative Image Classification
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/](https://papernotes.org/ECCV2026/image_generation/revisiting_autoregressive_models_for_generative_image_classification/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.19122](https://arxiv.org/abs/2603.19122)  
 **代码**: [https://github.com/yandex-research/ar-classifier](https://github.com/yandex-research/ar-classifier)  

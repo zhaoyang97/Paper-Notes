@@ -13,8 +13,12 @@ tags:
   - "长短程信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A General Graph Spectral Wavelet Convolution via Chebyshev Order Decomposition
 
+**网页版**: [https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/](https://papernotes.org/ICML2025/graph_learning/a_general_graph_spectral_wavelet_convolution_via_chebyshev_order_decomposition/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.13806](https://arxiv.org/abs/2405.13806)  
 **代码**: [https://github.com/liun-online/WaveGC](https://github.com/liun-online/WaveGC)  

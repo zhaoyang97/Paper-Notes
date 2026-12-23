@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAM! Bayesian Anything Model: a foundation model for generative computational imaging
 
+**网页版**: [https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/](https://papernotes.org/ICLR2027/image_restoration/bam_bayesian_anything_model_a_foundation_model_for_generative_computational_imag/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.39660](https://arxiv.org/abs/2609.39660)  
 **OpenReview**: [https://openreview.net/forum?id=yOjWFGknrm](https://openreview.net/forum?id=yOjWFGknrm)  

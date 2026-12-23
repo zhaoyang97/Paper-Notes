@@ -14,8 +14,12 @@ tags:
   - "深度剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/](https://papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07804](https://arxiv.org/abs/2602.07804)  
 **代码**: [GitHub](https://github.com/920927/Pruning_As_A_Cooperative_Game)  

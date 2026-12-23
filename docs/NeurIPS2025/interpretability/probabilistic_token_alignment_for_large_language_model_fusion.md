@@ -14,8 +14,12 @@ tags:
   - "Knowledge Fusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probabilistic Token Alignment for Large Language Model Fusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/](https://papernotes.org/NeurIPS2025/interpretability/probabilistic_token_alignment_for_large_language_model_fusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.17276](https://arxiv.org/abs/2509.17276)  
 **代码**: [runjia.tech/neurips_pta-llm](https://runjia.tech/neurips_pta-llm)  

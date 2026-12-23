@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability-Entropy Calibration: An Elastic Indicator for Adaptive Fine-tuning
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/](https://papernotes.org/ICML2026/code_intelligence/probability-entropy_calibration_an_elastic_indicator_for_adaptive_fine-tuning/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01745](https://arxiv.org/abs/2602.01745)  
 **代码**: https://github.com/LvAoAo/Ranktuner_VERL  

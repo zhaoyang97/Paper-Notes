@@ -14,8 +14,12 @@ tags:
   - "鲁棒估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Heuristic Prompting: A Concept-Guided Bayesian Framework for Zero-Shot Image Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/](https://papernotes.org/CVPR2026/multimodal_vlm/beyond_heuristic_prompting_a_concept-guided_bayesian_framework_for_zero-shot_ima/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.07911](https://arxiv.org/abs/2603.07911)  
 **代码**: [github.com/less-and-less-bugs/CGBC](https://github.com/less-and-less-bugs/CGBC)  

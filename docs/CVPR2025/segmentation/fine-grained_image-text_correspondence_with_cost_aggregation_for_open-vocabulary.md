@@ -13,8 +13,12 @@ tags:
   - "DINO结构引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-Grained Image-Text Correspondence with Cost Aggregation for Open-Vocabulary Part Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/](https://papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.09688](https://arxiv.org/abs/2501.09688)  
 **代码**: [https://github.com/jihochoi/PartCATSeg](https://github.com/jihochoi/PartCATSeg)  

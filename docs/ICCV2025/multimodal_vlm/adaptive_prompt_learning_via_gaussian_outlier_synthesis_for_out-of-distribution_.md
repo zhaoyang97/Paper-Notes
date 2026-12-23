@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Prompt Learning via Gaussian Outlier Synthesis for Out-of-Distribution Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/](https://papernotes.org/ICCV2025/multimodal_vlm/adaptive_prompt_learning_via_gaussian_outlier_synthesis_for_out-of-distribution_/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 多模态VLM  

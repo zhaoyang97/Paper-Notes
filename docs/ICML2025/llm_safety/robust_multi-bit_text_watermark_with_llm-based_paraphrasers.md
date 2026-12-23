@@ -13,8 +13,12 @@ tags:
   - "co-training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Multi-bit Text Watermark with LLM-based Paraphrasers
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/](https://papernotes.org/ICML2025/llm_safety/robust_multi-bit_text_watermark_with_llm-based_paraphrasers/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.03123](https://arxiv.org/abs/2412.03123)  
 **代码**: [github.com/xiaojunxu/multi-bit-text-watermark](https://github.com/xiaojunxu/multi-bit-text-watermark)  

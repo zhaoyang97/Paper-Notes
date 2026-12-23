@@ -13,8 +13,12 @@ tags:
   - "零样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSMR (Look on Demand): A Cognitive Scheduling Framework for Visual Evidence Acquisition in Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/](https://papernotes.org/ICML2026/vlm_reasoning/look_on_demand_a_cognitive_scheduling_framework_for_visual_evidence_acquisition_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28160](https://arxiv.org/abs/2605.28160)  
 **代码**: https://github.com/YangZhang2511/CSMR  

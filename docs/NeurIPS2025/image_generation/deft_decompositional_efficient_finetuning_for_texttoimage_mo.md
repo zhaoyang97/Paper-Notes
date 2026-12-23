@@ -13,8 +13,12 @@ tags:
   - "通用图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEFT: Decompositional Efficient Fine-Tuning for Text-to-Image Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/](https://papernotes.org/NeurIPS2025/image_generation/deft_decompositional_efficient_finetuning_for_texttoimage_mo/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.22793](https://arxiv.org/abs/2509.22793)  
 **代码**: [DEFT](https://github.com/DEFT)  

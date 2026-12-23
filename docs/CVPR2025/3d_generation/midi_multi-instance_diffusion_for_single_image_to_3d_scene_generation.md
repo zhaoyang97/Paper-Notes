@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIDI: Multi-Instance Diffusion for Single Image to 3D Scene Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/](https://papernotes.org/CVPR2025/3d_generation/midi_multi-instance_diffusion_for_single_image_to_3d_scene_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03558](https://arxiv.org/abs/2412.03558)  
 **代码**: [https://github.com/huanngzh/MIDI-Page](https://github.com/huanngzh/MIDI-Page) (项目页面)  

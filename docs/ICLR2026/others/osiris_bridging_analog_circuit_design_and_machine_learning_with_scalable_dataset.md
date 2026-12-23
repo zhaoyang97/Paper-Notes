@@ -12,8 +12,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSIRIS: Bridging Analog Circuit Design and Machine Learning with Scalable Dataset Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/](https://papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIDaHgj0Yj](https://openreview.net/forum?id=TIDaHgj0Yj)  
 **代码**: https://huggingface.co/datasets/hardware-fab/osiris  

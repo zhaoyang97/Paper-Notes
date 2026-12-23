@@ -13,8 +13,12 @@ tags:
   - "离散-连续优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Adversarial Clothing Evades Visible-Thermal Detectors via Non-Overlapping RGB-T Pattern
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/](https://papernotes.org/CVPR2026/llm_safety/physical_adversarial_clothing_evades_visible-thermal_detectors_via_non-overlappi/)  
 **会议**: CVPR2026  
 **arXiv**: [2605.04675](https://arxiv.org/abs/2605.04675)  
 **代码**: https://github.com/zxp555/RGBT-Clothing  

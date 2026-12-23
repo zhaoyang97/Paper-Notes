@@ -13,8 +13,12 @@ tags:
   - "因果局部性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AnyEdit++: Adaptive Long-Form Knowledge Editing via Bayesian Surprise
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/](https://papernotes.org/ICML2026/llm_nlp/anyedit_adaptive_long-form_knowledge_editing_via_bayesian_surprise/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.01053](https://arxiv.org/abs/2606.01053)  
 **代码**: 论文称 GitHub 可用，但本地缓存未包含具体 URL  

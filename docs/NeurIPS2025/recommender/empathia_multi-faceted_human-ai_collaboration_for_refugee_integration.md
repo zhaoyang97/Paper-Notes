@@ -13,8 +13,12 @@ tags:
   - "伦理AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMPATHIA: Multi-Faceted Human-AI Collaboration for Refugee Integration
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/](https://papernotes.org/NeurIPS2025/recommender/empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.07671](https://arxiv.org/abs/2508.07671)  
 **代码**: [KurbanIntelligenceLab/empathia](https://github.com/KurbanIntelligenceLab/empathia)  

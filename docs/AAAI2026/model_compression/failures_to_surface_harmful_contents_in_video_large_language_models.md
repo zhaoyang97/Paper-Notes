@@ -13,8 +13,12 @@ tags:
   - "多模态安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Failures to Surface Harmful Contents in Video Large Language Models
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/](https://papernotes.org/AAAI2026/model_compression/failures_to_surface_harmful_contents_in_video_large_language_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.10974](https://arxiv.org/abs/2508.10974)  
 **代码**: [https://github.com/yuxincao22/VideoLLM-Failures](https://github.com/yuxincao22/VideoLLM-Failures)  

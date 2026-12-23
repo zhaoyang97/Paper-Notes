@@ -13,8 +13,12 @@ tags:
   - "inference-time intervention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Diverse Generation Paths via Inference-time Stiefel Activation Steering
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/](https://papernotes.org/ICLR2026/optimization/exploring_diverse_generation_paths_via_inference-time_stiefel_activation_steerin/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.22010](https://arxiv.org/abs/2601.22010)  
 **代码**: [https://github.com/lythk88/STARS](https://github.com/lythk88/STARS)  

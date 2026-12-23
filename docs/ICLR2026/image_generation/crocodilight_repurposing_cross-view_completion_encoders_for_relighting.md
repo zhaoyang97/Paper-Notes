@@ -14,8 +14,12 @@ tags:
   - "自监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CroCoDiLight: Repurposing Cross-View Completion Encoders for Relighting
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/](https://papernotes.org/ICLR2026/image_generation/crocodilight_repurposing_cross-view_completion_encoders_for_relighting/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GKvb3HCyNk](https://openreview.net/forum?id=GKvb3HCyNk)  
 **代码**: [https://github.com/alistairfoggin/CroCoDiLight](https://github.com/alistairfoggin/CroCoDiLight)  

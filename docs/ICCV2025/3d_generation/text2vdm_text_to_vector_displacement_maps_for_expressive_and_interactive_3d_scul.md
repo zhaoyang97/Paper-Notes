@@ -13,8 +13,12 @@ tags:
   - "3D建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Text2VDM: Text to Vector Displacement Maps for Expressive and Interactive 3D Sculpting
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/](https://papernotes.org/ICCV2025/3d_generation/text2vdm_text_to_vector_displacement_maps_for_expressive_and_interactive_3d_scul/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.20045](https://arxiv.org/abs/2502.20045)  
 **代码**: 无  

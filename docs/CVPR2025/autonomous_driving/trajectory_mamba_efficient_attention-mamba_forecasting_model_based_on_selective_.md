@@ -12,8 +12,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Trajectory Mamba: Efficient Attention-Mamba Forecasting Model Based on Selective SSM
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/](https://papernotes.org/CVPR2025/autonomous_driving/trajectory_mamba_efficient_attention-mamba_forecasting_model_based_on_selective_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.10898](https://arxiv.org/abs/2503.10898)  
 **代码**: [GitHub](https://github.com/YiZhou-H/Trajectory-Mamba-CVPR)  

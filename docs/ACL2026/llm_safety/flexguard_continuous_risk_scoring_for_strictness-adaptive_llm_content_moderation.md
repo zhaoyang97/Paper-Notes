@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexGuard: Continuous Risk Scoring for Strictness-Adaptive LLM Content Moderation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/](https://papernotes.org/ACL2026/llm_safety/flexguard_continuous_risk_scoring_for_strictness-adaptive_llm_content_moderation/)  
 **会议**: ACL 2026  
 **arXiv**: [2602.23636](https://arxiv.org/abs/2602.23636)  
 **代码**: [GitHub](https://github.com/)  

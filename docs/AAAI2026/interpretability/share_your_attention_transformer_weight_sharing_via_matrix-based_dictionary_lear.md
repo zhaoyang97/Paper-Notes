@@ -13,8 +13,12 @@ tags:
   - "parameter efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Share Your Attention: Transformer Weight Sharing via Matrix-Based Dictionary Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/](https://papernotes.org/AAAI2026/interpretability/share_your_attention_transformer_weight_sharing_via_matrix-based_dictionary_lear/)  
 **会议**: AAAI 2026  
 **arXiv**: [2508.04581](https://arxiv.org/abs/2508.04581)  
 **代码**: [https://github.com/mts-ai/MASA](https://github.com/mts-ai/MASA)  

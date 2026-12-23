@@ -13,8 +13,12 @@ tags:
   - "广告横幅设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LayoutDETR: Detection Transformer Is a Good Multimodal Layout Designer
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/](https://papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)  
 **会议**: ECCV 2024  
 **arXiv**: [2212.09877](https://arxiv.org/abs/2212.09877)  
 **代码**: [有 (GitHub)](https://github.com/salesforce/LayoutDETR)  

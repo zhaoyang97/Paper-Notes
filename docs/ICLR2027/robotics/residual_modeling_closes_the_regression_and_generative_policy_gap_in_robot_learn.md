@@ -13,8 +13,12 @@ tags:
   - "视觉-语言-动作模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Residual Modeling Closes the Regression and Generative Policy Gap in Robot Learning
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/](https://papernotes.org/ICLR2027/robotics/residual_modeling_closes_the_regression_and_generative_policy_gap_in_robot_learn/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12231](https://arxiv.org/abs/2610.12231)  
 **OpenReview**: [https://openreview.net/forum?id=fKq8qGzBwD](https://openreview.net/forum?id=fKq8qGzBwD)  

@@ -13,8 +13,12 @@ tags:
   - "DAPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fine-R1: Make Multi-modal LLMs Excel in Fine-Grained Visual Recognition by Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/](https://papernotes.org/ICLR2026/llm_reasoning/fine-r1_make_multi-modal_llms_excel_in_fine-grained_visual_recognition_by_chain-/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07605](https://arxiv.org/abs/2602.07605)  
 **代码**: [https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026](https://github.com/PKU-ICST-MIPL/FineR1_ICLR2026)  

@@ -13,8 +13,12 @@ tags:
   - "选择性剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benford's Curse: Tracing Digit Bias to Numerical Hallucination in LLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/](https://papernotes.org/NeurIPS2025/hallucination/benfords_curse_tracing_digit_bias_to_numerical_hallucination_in_llms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01734](https://arxiv.org/abs/2506.01734)  
 **代码**: [https://github.com/shamy28/Benford-Curse](https://github.com/shamy28/Benford-Curse)  

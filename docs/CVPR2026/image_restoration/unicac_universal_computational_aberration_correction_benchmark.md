@@ -12,8 +12,12 @@ tags:
   - "自动光学设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/unicac_universal_computational_aberration_correction_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Universal Computational Aberration Correction in Photographic Cameras: A Comprehensive Benchmark Analysis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/unicac_universal_computational_aberration_correction_benchmark/](https://papernotes.org/CVPR2026/image_restoration/unicac_universal_computational_aberration_correction_benchmark/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12083](https://arxiv.org/abs/2603.12083)  
 **代码**: [https://github.com/XiaolongQian/UniCAC](https://github.com/XiaolongQian/UniCAC)  

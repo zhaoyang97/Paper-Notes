@@ -13,8 +13,12 @@ tags:
   - "多 LLM 集成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-LLM Adaptive Conformal Inference for Reliable LLM Responses
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/](https://papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=opuQH9Xyu9](https://openreview.net/forum?id=opuQH9Xyu9)  
 **代码**: [https://github.com/MLAI-Yonsei/MACI](https://github.com/MLAI-Yonsei/MACI)  

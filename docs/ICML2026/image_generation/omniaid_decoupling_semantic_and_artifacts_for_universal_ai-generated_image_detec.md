@@ -13,8 +13,12 @@ tags:
   - "Mirage 数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniAID: Decoupling Semantic and Artifacts for Universal AI-Generated Image Detection in the Wild
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/](https://papernotes.org/ICML2026/image_generation/omniaid_decoupling_semantic_and_artifacts_for_universal_ai-generated_image_detec/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.08423](https://arxiv.org/abs/2511.08423)  
 **代码**: https://github.com/yunncheng/OmniAID  

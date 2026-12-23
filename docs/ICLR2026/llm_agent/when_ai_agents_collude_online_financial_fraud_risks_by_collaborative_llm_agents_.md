@@ -13,8 +13,12 @@ tags:
   - "安全对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When AI Agents Collude Online: Financial Fraud Risks by Collaborative LLM Agents on Social Platforms
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/](https://papernotes.org/ICLR2026/llm_agent/when_ai_agents_collude_online_financial_fraud_risks_by_collaborative_llm_agents_/)  
 **会议**: ICLR 2026  
 **论文**: [Project page: MutiAgent4Fraud](https://github.com/zheng977/MutiAgent4Fraud)  
 **代码**: https://github.com/zheng977/MutiAgent4Fraud (有)  

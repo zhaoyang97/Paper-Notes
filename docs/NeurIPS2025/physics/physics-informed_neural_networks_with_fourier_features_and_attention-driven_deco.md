@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Neural Networks with Fourier Features and Attention-Driven Decoding
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/](https://papernotes.org/NeurIPS2025/physics/physics-informed_neural_networks_with_fourier_features_and_attention-driven_deco/)  
 **会议**: NeurIPS 2025 (AI for Science Workshop)  
 **arXiv**: [2510.05385](https://arxiv.org/abs/2510.05385)  
 **代码**: 已开源（论文中提供链接）  

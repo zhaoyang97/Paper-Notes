@@ -13,8 +13,12 @@ tags:
   - "目标定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cut out and Replay: A Simple yet Versatile Strategy for Multi-Label Online Continual Learning
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/](https://papernotes.org/ICML2025/llm_safety/cut_out_and_replay_a_simple_yet_versatile_strategy_for_multi-label_online_contin/)  
 **会议**: ICML 2025  
 **arXiv**: [2505.19680](https://arxiv.org/abs/2505.19680)  
 **代码**: [GitHub](https://github.com/wxr99/Cut-Replay)  

@@ -14,8 +14,12 @@ tags:
   - "过程式评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEXam: Benchmarking Legal Reasoning on 340 Law Exams
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/](https://papernotes.org/ICLR2026/llm_reasoning/lexam_benchmarking_legal_reasoning_on_340_law_exams/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xNhbMyXsJn](https://openreview.net/forum?id=xNhbMyXsJn)  
 **代码**: [https://lexam-benchmark.github.io/](https://lexam-benchmark.github.io/)  

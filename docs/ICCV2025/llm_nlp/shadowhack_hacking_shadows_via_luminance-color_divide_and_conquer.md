@@ -13,8 +13,12 @@ tags:
   - "分治策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShadowHack: Hacking Shadows via Luminance-Color Divide and Conquer
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/](https://papernotes.org/ICCV2025/llm_nlp/shadowhack_hacking_shadows_via_luminance-color_divide_and_conquer/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.02545](https://arxiv.org/abs/2412.02545)  
 **代码**: 即将公开  

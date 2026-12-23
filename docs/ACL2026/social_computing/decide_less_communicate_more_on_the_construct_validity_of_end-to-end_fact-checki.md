@@ -13,8 +13,12 @@ tags:
   - "通信模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decide less, communicate more: On the construct validity of end-to-end fact-checking in medicine
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/](https://papernotes.org/ACL2026/social_computing/decide_less_communicate_more_on_the_construct_validity_of_end-to-end_fact-checki/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2506.20876](https://arxiv.org/abs/2506.20876)  
 **代码**: https://github.com/SebaJoe/decide-less-communicate-more （有）  

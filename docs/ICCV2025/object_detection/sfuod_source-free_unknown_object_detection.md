@@ -13,8 +13,12 @@ tags:
   - "主轴伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SFUOD: Source-Free Unknown Object Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/](https://papernotes.org/ICCV2025/object_detection/sfuod_source-free_unknown_object_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.17373](https://arxiv.org/abs/2507.17373)  
 **代码**: [https://github.com/SFUOD](https://github.com/SFUOD) (待公开)  

@@ -13,8 +13,12 @@ tags:
   - "即插即用纠偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neutral-Reference Prompting for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/](https://papernotes.org/ICML2026/multimodal_vlm/neutral-reference_prompting_for_vision-language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15615](https://arxiv.org/abs/2605.15615)  
 **代码**: https://github.com/Sheldon04/NeRP (有)  

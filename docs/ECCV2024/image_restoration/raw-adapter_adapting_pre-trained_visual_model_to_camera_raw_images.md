@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAW-Adapter: Adapting Pre-trained Visual Model to Camera RAW Images
 
+**网页版**: [https://papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/](https://papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.14802](https://arxiv.org/abs/2408.14802)  
 **代码**: [有](https://github.com/cuiziteng/RAW-Adapter)  

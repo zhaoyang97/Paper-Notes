@@ -13,8 +13,12 @@ tags:
   - "视觉语义提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ColorFLUX: A Structure-Color Decoupling Framework for Old Photo Colorization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/](https://papernotes.org/CVPR2026/image_restoration/colorflux_a_structure-color_decoupling_framework_for_old_photo_colorization/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ColorFLUX_A_Structure-Color_Decoupling_Framework_for_Old_Photo_Colorization_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

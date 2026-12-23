@@ -13,8 +13,12 @@ tags:
   - "多模态理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VRR-QA: Visual Relational Reasoning in Videos Beyond Explicit Cues
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/](https://papernotes.org/CVPR2026/vlm_reasoning/vrr-qa_visual_relational_reasoning_in_videos_beyond_explicit_cues/)  
 **会议**: CVPR 2026  
 **arXiv**: [2506.21742](https://arxiv.org/abs/2506.21742)  
 **代码**: 有（数据集和数据收集框架已开源）  

@@ -13,8 +13,12 @@ tags:
   - "视觉模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Impact of Scaling Training Data on Adversarial Robustness
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/](https://papernotes.org/NeurIPS2025/robotics/the_impact_of_scaling_training_data_on_adversarial_robustness/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.25927](https://arxiv.org/abs/2509.25927)  
 **代码**: 无  

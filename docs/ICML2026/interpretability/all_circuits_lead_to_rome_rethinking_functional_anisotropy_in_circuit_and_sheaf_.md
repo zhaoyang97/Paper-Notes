@@ -13,8 +13,12 @@ tags:
   - "IOI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # All Circuits Lead to Rome: Rethinking Functional Anisotropy in Circuit and Sheaf Discovery for LLMs
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/](https://papernotes.org/ICML2026/interpretability/all_circuits_lead_to_rome_rethinking_functional_anisotropy_in_circuit_and_sheaf_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.12671](https://arxiv.org/abs/2605.12671)  
 **代码**: <https://github.com/TonyXiChen/OASR>  

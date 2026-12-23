@@ -13,8 +13,12 @@ tags:
   - "linear assignment problem"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AWM: Accurate Weight-Matrix Fingerprint for Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/](https://papernotes.org/ICLR2026/reinforcement_learning/awm_accurate_weight-matrix_fingerprint_for_large_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.06738](https://arxiv.org/abs/2510.06738)  
 **代码**: [https://github.com/LUMIA-Group/AWM](https://github.com/LUMIA-Group/AWM)  

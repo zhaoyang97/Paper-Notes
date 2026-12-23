@@ -13,8 +13,12 @@ tags:
   - "长程建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OccMamba: Semantic Occupancy Prediction with State Space Models
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/](https://papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.09859](https://arxiv.org/abs/2408.09859)  
 **代码**: [https://github.com/USTCLH/OccMamba](https://github.com/USTCLH/OccMamba)  

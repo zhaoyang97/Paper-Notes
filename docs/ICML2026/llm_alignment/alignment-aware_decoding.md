@@ -13,8 +13,12 @@ tags:
   - "偏好优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Alignment-Aware Decoding
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/](https://papernotes.org/ICML2026/llm_alignment/alignment-aware_decoding/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.26169](https://arxiv.org/abs/2509.26169)  
 **代码**: https://github.com/ETH-DISCO/alignment-aware-decoding  

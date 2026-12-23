@@ -13,8 +13,12 @@ tags:
   - "覆盖概率误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Accuracy of Uncertainty Estimation in Appearance-based Gaze Tracking with Probabilistic Evaluation and Calibration
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/](https://papernotes.org/CVPR2026/video_understanding/enhancing_accuracy_of_uncertainty_estimation_in_appearance-based_gaze_tracking_w/)  
 **会议**: CVPR 2026  
 **arXiv**: [2501.14894](https://arxiv.org/abs/2501.14894)  
 **代码**: 有（项目主页提供）  

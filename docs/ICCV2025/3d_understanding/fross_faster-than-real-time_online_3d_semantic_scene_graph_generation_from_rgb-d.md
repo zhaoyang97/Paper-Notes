@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FROSS: Faster-than-Real-Time Online 3D Semantic Scene Graph Generation from RGB-D Images
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/](https://papernotes.org/ICCV2025/3d_understanding/fross_faster-than-real-time_online_3d_semantic_scene_graph_generation_from_rgb-d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.19993](https://arxiv.org/abs/2507.19993)  
 **代码**: [有](https://github.com/Howardkhh/FROSS)  

@@ -13,8 +13,12 @@ tags:
   - "量化检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing Black-Box LLM APIs with a Rank-Based Uniformity Test
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/](https://papernotes.org/ICLR2026/llm_safety/auditing_black-box_llm_apis_with_a_rank-based_uniformity_test/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSIe9mmF7a](https://openreview.net/forum?id=PSIe9mmF7a)  
 **代码**: https://github.com/xyzhu123/RUT (有)  

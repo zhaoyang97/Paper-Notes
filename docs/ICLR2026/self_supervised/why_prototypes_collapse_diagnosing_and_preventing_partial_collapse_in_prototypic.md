@@ -12,8 +12,12 @@ tags:
   - "Gaussian mixture"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/](https://papernotes.org/ICLR2026/self_supervised/why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.20108](https://arxiv.org/abs/2510.20108)  
 **代码**: [GitHub](https://dsb-ifi.github.com/proto-decoupling)  

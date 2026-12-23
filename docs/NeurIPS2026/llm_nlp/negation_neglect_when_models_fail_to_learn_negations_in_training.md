@@ -12,8 +12,12 @@ tags:
   - "对齐安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Negation Neglect: When Models Fail to Learn Negations in Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/](https://papernotes.org/NeurIPS2026/llm_nlp/negation_neglect_when_models_fail_to_learn_negations_in_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.13829](https://arxiv.org/abs/2605.13829)  
 **OpenReview**: [https://openreview.net/forum?id=tGwFHphxHL](https://openreview.net/forum?id=tGwFHphxHL)  

@@ -13,8 +13,12 @@ tags:
   - "物理对抗样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cheating Stereo Matching in Full-Scale: Physical Adversarial Attack against Binocular Depth Estimation
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/](https://papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14386](https://arxiv.org/abs/2511.14386)  
 **代码**: 无  

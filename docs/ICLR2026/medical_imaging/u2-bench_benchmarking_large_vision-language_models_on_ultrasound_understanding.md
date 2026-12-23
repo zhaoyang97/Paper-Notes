@@ -13,8 +13,12 @@ tags:
   - "临床报告生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # U2-BENCH: Benchmarking Large Vision-Language Models on Ultrasound Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/](https://papernotes.org/ICLR2026/medical_imaging/u2-bench_benchmarking_large_vision-language_models_on_ultrasound_understanding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jU10qDevGg](https://openreview.net/forum?id=jU10qDevGg)  
 **代码**: https://dolphin-sound.github.io/u2-bench/ （数据集见 HuggingFace DolphinAI/u2-bench）  

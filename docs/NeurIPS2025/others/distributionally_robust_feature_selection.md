@@ -12,8 +12,12 @@ tags:
   - "模型无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distributionally Robust Feature Selection
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/](https://papernotes.org/NeurIPS2025/others/distributionally_robust_feature_selection/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21113](https://arxiv.org/abs/2510.21113)  
 **代码**: 有（论文中提供链接）  

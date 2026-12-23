@@ -13,8 +13,12 @@ tags:
   - "迭代优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A Category-Theoretic Framework for Measuring and Refining Multimodal Analogies
 
+**网页版**: [https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/](https://papernotes.org/ICLR2027/vlm_reasoning/prism_a_category-theoretic_framework_for_measuring_and_refining_multimodal_analo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01383](https://arxiv.org/abs/2610.01383)  
 **OpenReview**: [https://openreview.net/forum?id=yLeGwz8GDb](https://openreview.net/forum?id=yLeGwz8GDb)  

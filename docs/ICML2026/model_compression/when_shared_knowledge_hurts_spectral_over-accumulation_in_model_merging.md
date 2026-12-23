@@ -13,8 +13,12 @@ tags:
   - "数据无关后处理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Shared Knowledge Hurts: Spectral Over-Accumulation in Model Merging
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/](https://papernotes.org/ICML2026/model_compression/when_shared_knowledge_hurts_spectral_over-accumulation_in_model_merging/)  
 **会议**: ICML2026  
 **arXiv**: [2602.05536](https://arxiv.org/abs/2602.05536)  
 **代码**: https://github.com/lyymuwu/SVC  

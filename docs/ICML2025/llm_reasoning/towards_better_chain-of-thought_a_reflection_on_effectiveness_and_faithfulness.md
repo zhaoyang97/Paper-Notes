@@ -14,8 +14,12 @@ tags:
   - "归因分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Better Chain-of-Thought: A Reflection on Effectiveness and Faithfulness
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/](https://papernotes.org/ICML2025/llm_reasoning/towards_better_chain-of-thought_a_reflection_on_effectiveness_and_faithfulness/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.18915](https://arxiv.org/abs/2405.18915)  
 **代码**: [BugMakerzzz/better_cot](https://github.com/BugMakerzzz/better_cot)  

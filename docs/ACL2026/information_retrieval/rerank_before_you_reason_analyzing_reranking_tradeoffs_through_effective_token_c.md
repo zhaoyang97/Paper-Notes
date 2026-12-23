@@ -13,8 +13,12 @@ tags:
   - "检索增强推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rerank Before You Reason: Analyzing Reranking Tradeoffs through Effective Token Cost in Deep Search Agents
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/](https://papernotes.org/ACL2026/information_retrieval/rerank_before_you_reason_analyzing_reranking_tradeoffs_through_effective_token_c/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2601.14224](https://arxiv.org/abs/2601.14224)  
 **代码**: [https://github.com/sahel-sh/DeepHone](https://github.com/sahel-sh/DeepHone)  

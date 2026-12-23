@@ -13,8 +13,12 @@ tags:
   - "开源 VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MetaCaptioner: Towards Generalist Visual Captioning with Open-source Suites
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/](https://papernotes.org/ICLR2026/multimodal_vlm/metacaptioner_towards_generalist_visual_captioning_with_open-source_suites/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=fPXO6Jc8Xj](https://openreview.net/forum?id=fPXO6Jc8Xj)  
 **代码**: https://github.com/OpenGVLab/MetaCaptioner  

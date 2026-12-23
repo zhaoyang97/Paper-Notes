@@ -13,8 +13,12 @@ tags:
   - "可控扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Not All Birds Look The Same: Identity-Preserving Generation For Birds
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/](https://papernotes.org/CVPR2026/image_generation/not_all_birds_look_the_same_identity-preserving_generation_for_birds/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Not_All_Birds_Look_The_Same_Identity-Preserving_Generation_For_Birds_CVPR_2026_paper.html)  
 **代码**: https://github.com/cvl-umass/nabla  

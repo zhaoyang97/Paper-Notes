@@ -13,8 +13,12 @@ tags:
   - "copy-paste"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BootPlace: Bootstrapped Object Placement with Detection Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/](https://papernotes.org/CVPR2025/image_generation/bootplace_bootstrapped_object_placement_with_detection_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.21991](https://arxiv.org/abs/2503.21991)  
 **代码**: [https://github.com/RyanHangZhou/BOOTPLACE](https://github.com/RyanHangZhou/BOOTPLACE)  

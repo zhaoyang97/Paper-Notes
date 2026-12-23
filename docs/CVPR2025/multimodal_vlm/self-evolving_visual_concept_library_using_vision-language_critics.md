@@ -13,8 +13,12 @@ tags:
   - "细粒度分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Evolving Visual Concept Library using Vision-Language Critics
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/](https://papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00185](https://arxiv.org/abs/2504.00185)  
 **代码**: [https://trishullab.github.io/escher-web](https://trishullab.github.io/escher-web)  

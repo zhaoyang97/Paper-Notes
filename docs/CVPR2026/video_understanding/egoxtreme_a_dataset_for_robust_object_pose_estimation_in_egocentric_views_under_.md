@@ -13,8 +13,12 @@ tags:
   - "基准数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoXtreme: A Dataset for Robust Object Pose Estimation in Egocentric Views under Extreme Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/](https://papernotes.org/CVPR2026/video_understanding/egoxtreme_a_dataset_for_robust_object_pose_estimation_in_egocentric_views_under_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.25135](https://arxiv.org/abs/2603.25135)  
 **代码**: [https://taegyoun88.github.io/EgoXtreme/](https://taegyoun88.github.io/EgoXtreme/)  

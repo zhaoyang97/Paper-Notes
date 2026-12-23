@@ -13,8 +13,12 @@ tags:
   - "视觉理解与生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Show-o2: Improved Native Unified Multimodal Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/](https://papernotes.org/NeurIPS2025/image_generation/show-o2_improved_native_unified_multimodal_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.15564](https://arxiv.org/abs/2506.15564)  
 **代码**: [GitHub](https://github.com/showlab/Show-o)  

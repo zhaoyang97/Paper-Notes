@@ -13,8 +13,12 @@ tags:
   - "隐私保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/](https://papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09024](https://arxiv.org/abs/2506.09024)  
 **代码**: [GitHub](https://github.com/FelixWag/DIsoN)  

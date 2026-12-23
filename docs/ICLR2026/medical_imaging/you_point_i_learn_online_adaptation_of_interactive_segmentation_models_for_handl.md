@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # You Point, I Learn: Online Adaptation of Interactive Segmentation Models for Handling Distribution Shifts in Medical Imaging
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/](https://papernotes.org/ICLR2026/medical_imaging/you_point_i_learn_online_adaptation_of_interactive_segmentation_models_for_handl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=n0vHjCiLD2](https://openreview.net/forum?id=n0vHjCiLD2)  
 **代码**: https://github.com/WenTXuL/OAIMS （有）  

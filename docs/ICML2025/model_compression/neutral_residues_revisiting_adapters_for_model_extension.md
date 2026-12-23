@@ -14,8 +14,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neutral Residues: Revisiting Adapters for Model Extension
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/](https://papernotes.org/ICML2025/model_compression/neutral_residues_revisiting_adapters_for_model_extension/)  
 **会议**: ICML2025  
 **arXiv**: [2410.02744](https://arxiv.org/abs/2410.02744)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "成本-精度权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Cost-Effective LLM-as-a-Judge Improvement Techniques
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/](https://papernotes.org/ICML2026/llm_evaluation/on_cost-effective_llm-as-a-judge_improvement_techniques/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.13717](https://arxiv.org/abs/2604.13717)  
 **代码**: https://github.com/composo-ai/llm-judge-criteria-ensembling  

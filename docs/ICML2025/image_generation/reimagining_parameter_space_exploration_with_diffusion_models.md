@@ -13,8 +13,12 @@ tags:
   - "相机陷阱"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reimagining Parameter Space Exploration with Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/](https://papernotes.org/ICML2025/image_generation/reimagining_parameter_space_exploration_with_diffusion_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.17807](https://arxiv.org/abs/2506.17807)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "通用检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Magic-MM-Embedding: Towards Visual-Token-Efficient Universal Multimodal Embedding with MLLMs
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/](https://papernotes.org/ECCV2026/multimodal_vlm/magic-mm-embedding_towards_visual-token-efficient_universal_multimodal_embedding/)  
 **会议**: ECCV 2026  
 **arXiv**: [2602.05275](https://arxiv.org/abs/2602.05275)  
 **代码**: [https://github.com/xxx](https://github.com/xxx) (无)  

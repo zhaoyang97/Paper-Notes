@@ -13,8 +13,12 @@ tags:
   - "形式化证明"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Open Proof Corpus: A Large-Scale Study of LLM-Generated Mathematical Proofs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/](https://papernotes.org/ICLR2026/llm_evaluation/the_open_proof_corpus_a_large-scale_study_of_llm-generated_mathematical_proofs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a2XmC7rHIU](https://openreview.net/forum?id=a2XmC7rHIU)  
 **论文**: [Open Proof Corpus](https://proofcorpus.ai/)  

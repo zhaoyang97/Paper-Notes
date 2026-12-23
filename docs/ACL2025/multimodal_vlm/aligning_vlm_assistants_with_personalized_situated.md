@@ -13,8 +13,12 @@ tags:
   - "reward model"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aligning VLM Assistants with Personalized Situated Cognition
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/](https://papernotes.org/ACL2025/multimodal_vlm/aligning_vlm_assistants_with_personalized_situated/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.00930](https://arxiv.org/abs/2506.00930)  
 **代码**: [https://github.com/NLPGM/PCogAlign](https://github.com/NLPGM/PCogAlign)  

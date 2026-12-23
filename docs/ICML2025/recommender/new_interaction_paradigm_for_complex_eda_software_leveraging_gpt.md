@@ -13,8 +13,12 @@ tags:
   - "插件推荐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # New Interaction Paradigm for Complex EDA Software Leveraging GPT
 
+**网页版**: [https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/](https://papernotes.org/ICML2025/recommender/new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/)  
 **会议**: ICML 2025  
 **arXiv**: [2307.14740](https://arxiv.org/abs/2307.14740)  
 **代码**: 无  

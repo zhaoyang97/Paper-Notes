@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpecBound: Adaptive Bounded Self-Speculation with Layer-wise Confidence Calibration
 
+**网页版**: [https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/](https://papernotes.org/ACL2026/llm_efficiency/specbound_adaptive_bounded_self-speculation_with_layer-wise_confidence_calibrati/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.12247](https://arxiv.org/abs/2604.12247)  
 **代码**: [GitHub](https://github.com/ictnlp/SpecBound)  

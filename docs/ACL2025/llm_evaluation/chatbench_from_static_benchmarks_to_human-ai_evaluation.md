@@ -13,8 +13,12 @@ tags:
   - "动态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChatBench: From Static Benchmarks to Human-AI Evaluation
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/](https://papernotes.org/ACL2025/llm_evaluation/chatbench_from_static_benchmarks_to_human-ai_evaluation/)  
 **会议**: ACL 2025  
 **arXiv**: [2504.07114](https://arxiv.org/abs/2504.07114)  
 **代码**: [有](https://huggingface.co/datasets/microsoft/ChatBench)  

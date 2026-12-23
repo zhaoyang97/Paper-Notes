@@ -15,8 +15,12 @@ tags:
   - "PixArt-α"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Decentralized Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/](https://papernotes.org/CVPR2026/image_generation/heterogeneous_decentralized_diffusion_models/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.06741](https://arxiv.org/abs/2603.06741)  
 **代码**: 待确认  

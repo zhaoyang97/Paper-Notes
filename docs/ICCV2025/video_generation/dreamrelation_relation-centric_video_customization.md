@@ -13,8 +13,12 @@ tags:
   - "解耦学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DreamRelation: Relation-Centric Video Customization
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/](https://papernotes.org/ICCV2025/video_generation/dreamrelation_relation-centric_video_customization/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.07602](https://arxiv.org/abs/2503.07602)  
 **代码**: 有 (即将公开)  

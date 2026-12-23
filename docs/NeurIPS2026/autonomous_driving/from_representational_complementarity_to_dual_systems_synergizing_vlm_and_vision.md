@@ -14,8 +14,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/](https://papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.10719](https://arxiv.org/abs/2602.10719)  
 **代码**: [https://github.com/WilliamXuanYu/HybridDriveVLA](https://github.com/WilliamXuanYu/HybridDriveVLA)  

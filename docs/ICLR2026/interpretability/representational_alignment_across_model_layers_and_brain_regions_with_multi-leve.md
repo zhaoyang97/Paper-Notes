@@ -13,8 +13,12 @@ tags:
   - "旋转不变性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/](https://papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xz3hPommuG](https://openreview.net/forum?id=xz3hPommuG)  
 **代码**: 待确认  

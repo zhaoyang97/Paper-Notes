@@ -13,8 +13,12 @@ tags:
   - "块级分叉对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/ar-copo_align_autoregressive_video_generation_with_contrastive_policy_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AR-CoPO: Align Autoregressive Video Generation with Contrastive Policy Optimization
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/ar-copo_align_autoregressive_video_generation_with_contrastive_policy_optimizati/](https://papernotes.org/ECCV2026/video_generation/ar-copo_align_autoregressive_video_generation_with_contrastive_policy_optimizati/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.17461](https://arxiv.org/abs/2603.17461)  
 **代码**: 无  

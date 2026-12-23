@@ -13,8 +13,12 @@ tags:
   - "潜在混杂因子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Estimating Causal Effects in Gaussian Linear SCMs with Finite Data
 
+**网页版**: [https://papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/](https://papernotes.org/ICML2025/causal_inference/estimating_causal_effects_in_gaussian_linear_scms_with_finite_data/)  
 **会议**: ICML 2025  
 **arXiv**: [2601.04673](https://arxiv.org/abs/2601.04673)  
 **代码**: 无  

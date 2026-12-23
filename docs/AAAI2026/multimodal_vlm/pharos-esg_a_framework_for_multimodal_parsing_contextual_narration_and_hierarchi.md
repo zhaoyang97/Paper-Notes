@@ -13,8 +13,12 @@ tags:
   - "多级标签预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pharos-ESG: A Framework for Multimodal Parsing, Contextual Narration, and Hierarchical Labeling of ESG Reports
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/](https://papernotes.org/AAAI2026/multimodal_vlm/pharos-esg_a_framework_for_multimodal_parsing_contextual_narration_and_hierarchi/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.16417](https://arxiv.org/abs/2511.16417)  
 **代码**: [https://github.com/liucun-zy/Pharos-ESG](https://github.com/liucun-zy/Pharos-ESG)  

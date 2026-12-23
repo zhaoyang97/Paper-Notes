@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenDeg: Diffusion-based Degradation Synthesis for Generalizable All-In-One Image Restoration
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/](https://papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17687](https://arxiv.org/abs/2411.17687)  
 **代码**: [https://sudraj2002.github.io/gendegpage/](https://sudraj2002.github.io/gendegpage/) (项目页面)  

@@ -13,8 +13,12 @@ tags:
   - "通信"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think, Speak, Decide: Language-Augmented Multi-Agent Reinforcement Learning for Economic Decision-Making
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/](https://papernotes.org/AAAI2026/reinforcement_learning/think_speak_decide_language-augmented_multi-agent_reinforcement_learning_for_eco/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12876](https://arxiv.org/abs/2511.12876)  
 **代码**: [https://github.com/hey0223/LAMP](https://github.com/hey0223/LAMP)  

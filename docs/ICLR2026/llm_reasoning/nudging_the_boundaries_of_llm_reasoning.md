@@ -13,8 +13,12 @@ tags:
   - "近侧发展区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nudging the Boundaries of LLM Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25666](https://arxiv.org/abs/2509.25666)  
 **代码**: [GitHub](https://github.com/SalesforceAIResearch/NuRL)  

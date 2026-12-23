@@ -13,8 +13,12 @@ tags:
   - "agentic 控制层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hallucinations Undermine Trust; Metacognition is a Way Forward
 
+**网页版**: [https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/](https://papernotes.org/ICML2026/hallucination/hallucinations_undermine_trust_metacognition_is_a_way_forward/)  
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2605.01428](https://arxiv.org/abs/2605.01428)  
 **代码**: 无  

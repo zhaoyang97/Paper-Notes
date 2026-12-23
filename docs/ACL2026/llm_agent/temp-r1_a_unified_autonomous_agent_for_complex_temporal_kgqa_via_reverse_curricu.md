@@ -13,8 +13,12 @@ tags:
   - "工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Temp-R1: A Unified Autonomous Agent for Complex Temporal KGQA via Reverse Curriculum Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/](https://papernotes.org/ACL2026/llm_agent/temp-r1_a_unified_autonomous_agent_for_complex_temporal_kgqa_via_reverse_curricu/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.18296](https://arxiv.org/abs/2601.18296)  
 **代码**: https://github.com/zjukg/Temp-R1  

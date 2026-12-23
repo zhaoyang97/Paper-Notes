@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # mDP3: A Training-free Approach for List-wise Frame Selection in Video-LLMs
 
+**网页版**: [https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/](https://papernotes.org/ICCV2025/reinforcement_learning/mdp3_a_training-free_approach_for_list-wise_frame_selection_in_video-llms/)  
 **会议**: ICCV 2025  
 **arXiv**: [2501.02885](https://arxiv.org/abs/2501.02885)  
 **代码**: [github.com/sunh-23/MDP3](https://github.com/sunh-23/MDP3)  

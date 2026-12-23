@@ -13,8 +13,12 @@ tags:
   - "跨模态检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/ultrasound-clip_semantic-aware_contrastive_pre-training_for_ultrasound_image-tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ultrasound-CLIP: Semantic-Aware Contrastive Pre-training for Ultrasound Image-Text Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/ultrasound-clip_semantic-aware_contrastive_pre-training_for_ultrasound_image-tex/](https://papernotes.org/CVPR2026/medical_imaging/ultrasound-clip_semantic-aware_contrastive_pre-training_for_ultrasound_image-tex/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01749](https://arxiv.org/abs/2604.01749)  
 **代码**: [https://github.com/ZJUDataIntelligence/Ultrasound-CLIP](https://github.com/ZJUDataIntelligence/Ultrasound-CLIP)  

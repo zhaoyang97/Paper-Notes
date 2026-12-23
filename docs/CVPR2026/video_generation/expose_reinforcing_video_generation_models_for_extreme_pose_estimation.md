@@ -12,8 +12,12 @@ tags:
   - "中间帧插值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExPose: Reinforcing Video Generation Models for Extreme Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/](https://papernotes.org/CVPR2026/video_generation/expose_reinforcing_video_generation_models_for_extreme_pose_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yoon_ExPose_Reinforcing_Video_Generation_Models_for_Extreme_Pose_Estimation_CVPR_2026_paper.html)  
 **代码**: https://github.com/yh-yoon/ExPose  

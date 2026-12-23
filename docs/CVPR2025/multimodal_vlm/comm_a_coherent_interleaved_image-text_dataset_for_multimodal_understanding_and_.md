@@ -13,8 +13,12 @@ tags:
   - "偏好数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoMM: A Coherent Interleaved Image-Text Dataset for Multimodal Understanding and Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/](https://papernotes.org/CVPR2025/multimodal_vlm/comm_a_coherent_interleaved_image-text_dataset_for_multimodal_understanding_and_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.10462](https://arxiv.org/abs/2406.10462)  
 **代码**: [GitHub](https://github.com/HKUST-LongGroup/CoMM)  

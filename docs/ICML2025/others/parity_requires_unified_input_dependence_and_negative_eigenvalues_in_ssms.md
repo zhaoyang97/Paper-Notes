@@ -12,8 +12,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parity Requires Unified Input Dependence and Negative Eigenvalues in SSMs
 
+**网页版**: [https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/](https://papernotes.org/ICML2025/others/parity_requires_unified_input_dependence_and_negative_eigenvalues_in_ssms/)  
 **会议**: ICML2025  
 **arXiv**: [2508.07395](https://arxiv.org/abs/2508.07395)  
 **代码**: 无  

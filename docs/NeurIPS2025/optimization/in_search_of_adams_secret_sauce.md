@@ -14,8 +14,12 @@ tags:
   - "language modeling"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Search of Adam's Secret Sauce
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/](https://papernotes.org/NeurIPS2025/optimization/in_search_of_adams_secret_sauce/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.21829](https://arxiv.org/abs/2505.21829)  
 **代码**: [GitHub](https://github.com/aorvieto/SecretSauce)  

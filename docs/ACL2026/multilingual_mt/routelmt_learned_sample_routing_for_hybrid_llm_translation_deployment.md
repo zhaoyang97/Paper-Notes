@@ -13,8 +13,12 @@ tags:
   - "XCOMET"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteLMT: Learned Sample Routing for Hybrid LLM Translation Deployment
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/](https://papernotes.org/ACL2026/multilingual_mt/routelmt_learned_sample_routing_for_hybrid_llm_translation_deployment/)  
 **会议**: ACL2026  
 **arXiv**: [2604.22520](https://arxiv.org/abs/2604.22520)  
 **代码**: 未在论文中提供公开代码  

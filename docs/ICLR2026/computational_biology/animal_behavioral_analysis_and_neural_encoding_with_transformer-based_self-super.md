@@ -14,8 +14,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/animal_behavioral_analysis_and_neural_encoding_with_transformer-based_self-super/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Animal behavioral analysis and neural encoding with transformer-based self-supervised pretraining
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/animal_behavioral_analysis_and_neural_encoding_with_transformer-based_self-super/](https://papernotes.org/ICLR2026/computational_biology/animal_behavioral_analysis_and_neural_encoding_with_transformer-based_self-super/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AeqPIRKUni](https://openreview.net/forum?id=AeqPIRKUni)  
 **代码**: 待确认  

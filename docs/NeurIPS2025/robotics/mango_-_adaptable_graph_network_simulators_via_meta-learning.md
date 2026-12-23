@@ -13,8 +13,12 @@ tags:
   - "物理仿真"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mango_-_adaptable_graph_network_simulators_via_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaNGO: Adaptable Graph Network Simulators via Meta-Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mango_-_adaptable_graph_network_simulators_via_meta-learning/](https://papernotes.org/NeurIPS2025/robotics/mango_-_adaptable_graph_network_simulators_via_meta-learning/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2510.05874](https://arxiv.org/abs/2510.05874)

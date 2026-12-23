@@ -13,8 +13,12 @@ tags:
   - "IP-Adapter"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Vibe Spaces for Creatively Connecting and Expressing Visual Concepts
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/](https://papernotes.org/CVPR2026/image_generation/vibe_spaces_for_creatively_connecting_and_expressing_visual_concepts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Vibe_Spaces_for_Creatively_Connecting_and_Expressing_Visual_Concepts_CVPR_2026_paper.html)  
 **领域**: 图像生成 / 创意混合  

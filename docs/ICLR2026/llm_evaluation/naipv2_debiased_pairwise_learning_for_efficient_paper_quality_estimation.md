@@ -14,8 +14,12 @@ tags:
   - "点对点推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NAIPv2: Debiased Pairwise Learning for Efficient Paper Quality Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/](https://papernotes.org/ICLR2026/llm_evaluation/naipv2_debiased_pairwise_learning_for_efficient_paper_quality_estimation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rNl8XiSHiJ](https://openreview.net/forum?id=rNl8XiSHiJ)  
 **代码/主页**: [https://sway.cloud.microsoft/Pr42npP80MfPhvj8](https://sway.cloud.microsoft/Pr42npP80MfPhvj8)  

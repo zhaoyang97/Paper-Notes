@@ -12,8 +12,12 @@ tags:
   - "流分数匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STARFlow-V: End-to-End Video Generative Modeling with Autoregressive Normalizing Flows
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/](https://papernotes.org/CVPR2026/video_generation/starflow-v_end-to-end_video_generative_modeling_with_autoregressive_normalizing_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_STARFlow-V_End-to-End_Video_Generative_Modeling_with_Autoregressive_Normalizing_Flows_CVPR_2026_paper.html)  
 **代码**: https://github.com/apple/ml-starflow  

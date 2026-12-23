@@ -13,8 +13,12 @@ tags:
   - "LLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CortexDebate: Debating Sparsely and Equally for Multi-Agent Debate
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/](https://papernotes.org/ACL2025/llm_agent/cortexdebate_debating_sparsely_and_equally_for_multi-agent_debate/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.03928](https://arxiv.org/abs/2507.03928)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "科学文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/](https://papernotes.org/ACL2025/code_intelligence/texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.16990](https://arxiv.org/abs/2506.16990)  
 **代码**: [https://github.com/knowledge-verse-ai/TeXpert](https://github.com/knowledge-verse-ai/TeXpert)  

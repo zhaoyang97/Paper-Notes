@@ -13,8 +13,12 @@ tags:
   - "VLM Benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/crit_graph-based_automatic_data_synthesis_to_enhance_cross-modal_multi-hop_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CRIT: Graph-Based Automatic Data Synthesis to Enhance Cross-Modal Multi-Hop Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/crit_graph-based_automatic_data_synthesis_to_enhance_cross-modal_multi-hop_reaso/](https://papernotes.org/CVPR2026/vlm_reasoning/crit_graph-based_automatic_data_synthesis_to_enhance_cross-modal_multi-hop_reaso/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01634](https://arxiv.org/abs/2604.01634)  
 **代码**: 无  

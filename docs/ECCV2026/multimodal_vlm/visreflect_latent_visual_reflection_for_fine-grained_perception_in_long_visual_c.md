@@ -13,8 +13,12 @@ tags:
   - "LVLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisReflect: Latent Visual Reflection for Fine-Grained Perception in Long Visual Context
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/](https://papernotes.org/ECCV2026/multimodal_vlm/visreflect_latent_visual_reflection_for_fine-grained_perception_in_long_visual_c/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.30288](https://arxiv.org/abs/2606.30288)  
 **代码**: 无  

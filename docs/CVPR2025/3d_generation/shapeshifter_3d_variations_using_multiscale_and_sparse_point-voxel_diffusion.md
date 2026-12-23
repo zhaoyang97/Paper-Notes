@@ -13,8 +13,12 @@ tags:
   - "形状变体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeShifter: 3D Variations Using Multiscale and Sparse Point-Voxel Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/](https://papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.02187](https://arxiv.org/abs/2502.02187)  
 **代码**: [项目页面](https://nissimmaruani.github.io/ShapeShifter/)  

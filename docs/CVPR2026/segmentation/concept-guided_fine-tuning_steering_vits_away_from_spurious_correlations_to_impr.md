@@ -14,8 +14,12 @@ tags:
   - "OOD泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Concept-Guided Fine-Tuning: Steering ViTs away from Spurious Correlations to Improve Robustness
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/](https://papernotes.org/CVPR2026/segmentation/concept-guided_fine-tuning_steering_vits_away_from_spurious_correlations_to_impr/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.08309](https://arxiv.org/abs/2603.08309)  
 **代码**: [GitHub](https://github.com/yonisGit/cft)  

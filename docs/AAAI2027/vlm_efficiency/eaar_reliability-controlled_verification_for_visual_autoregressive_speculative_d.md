@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EAAR: Reliability-Controlled Verification for Visual Autoregressive Speculative Decoding
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/](https://papernotes.org/AAAI2027/vlm_efficiency/eaar_reliability-controlled_verification_for_visual_autoregressive_speculative_d/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.09566](https://arxiv.org/abs/2612.09566)  
 **领域**: VLM Efficiency  

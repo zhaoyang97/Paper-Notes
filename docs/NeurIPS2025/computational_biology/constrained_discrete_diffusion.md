@@ -14,8 +14,12 @@ tags:
   - "毒性缓解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constrained Discrete Diffusion
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/](https://papernotes.org/NeurIPS2025/computational_biology/constrained_discrete_diffusion/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.09790](https://arxiv.org/abs/2503.09790)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "开放词汇查询"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/](https://papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.07136](https://arxiv.org/abs/2507.07136)  
 **代码**: [项目主页](https://langsplat-v2.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "最近发展区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Path Recommendation via Self-Corrective Discrete Diffusion with Pedagogically Aware Guidance
 
+**网页版**: [https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/](https://papernotes.org/AAAI2027/recommender/learning_path_recommendation_via_self-corrective_discrete_diffusion_with_pedagog/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.10336](https://arxiv.org/abs/2612.10336)  
 **代码**: [https://github.com/HyeonGyu-Kang/LPR-Diff.git](https://github.com/HyeonGyu-Kang/LPR-Diff.git)  

@@ -15,8 +15,12 @@ tags:
   - "Sharpness-Aware Minimization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rényi Sharpness: A Novel Sharpness That Strongly Correlates with Generalization
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/](https://papernotes.org/ICLR2026/learning_theory/rényi_sharpness_a_novel_sharpness_that_strongly_correlates_with_generalization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rRIhUpobCv](https://openreview.net/forum?id=rRIhUpobCv)  
 **代码**: 有（论文中提供匿名链接）  

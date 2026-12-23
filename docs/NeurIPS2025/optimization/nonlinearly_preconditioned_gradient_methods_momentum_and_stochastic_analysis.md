@@ -13,8 +13,12 @@ tags:
   - "随机优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonlinearly Preconditioned Gradient Methods: Momentum and Stochastic Analysis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/](https://papernotes.org/NeurIPS2025/optimization/nonlinearly_preconditioned_gradient_methods_momentum_and_stochastic_analysis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.11312](https://arxiv.org/abs/2510.11312)  
 **代码**: [GitHub](https://github.com/JanQ/nonlin-prec-mom-stoch)  

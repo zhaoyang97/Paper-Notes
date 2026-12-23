@@ -7,7 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling
+
+**网页版**: [https://papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/](https://papernotes.org/ICCV2025/vlm_efficiency/matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/)  
 
 ## 元信息
 - **会议**: ICCV 2025

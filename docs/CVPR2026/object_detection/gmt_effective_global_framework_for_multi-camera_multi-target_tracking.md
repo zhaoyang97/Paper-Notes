@@ -13,8 +13,12 @@ tags:
   - "MCMT数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GMT: Effective Global Framework for Multi-Camera Multi-Target Tracking
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/](https://papernotes.org/CVPR2026/object_detection/gmt_effective_global_framework_for_multi-camera_multi-target_tracking/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhen_GMT_Effective_Global_Framework_for_Multi-Camera_Multi-Target_Tracking_CVPR_2026_paper.html)  
 **代码**: https://github.com/FoxCanned/GMT  

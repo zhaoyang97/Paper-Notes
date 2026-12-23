@@ -13,8 +13,12 @@ tags:
   - "代码基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeWiki: Evaluating AI's Ability to Generate Holistic Documentation for Large-Scale Codebases
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/](https://papernotes.org/ACL2026/code_intelligence/codewiki_evaluating_ai39s_ability_to_generate_holistic_documentation_for_large-s/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.24428](https://arxiv.org/abs/2510.24428)  
 **代码**: [GitHub](https://github.com/FSoft-AI4Code/CodeWiki)  

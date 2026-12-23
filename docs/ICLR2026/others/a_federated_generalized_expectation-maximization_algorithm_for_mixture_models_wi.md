@@ -12,8 +12,12 @@ tags:
   - "不确定性集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Federated Generalized Expectation-Maximization Algorithm for Mixture Models with an Unknown Number of Components
 
+**网页版**: [https://papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/](https://papernotes.org/ICLR2026/others/a_federated_generalized_expectation-maximization_algorithm_for_mixture_models_wi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.21160](https://arxiv.org/abs/2601.21160)  
 **代码**: 无  

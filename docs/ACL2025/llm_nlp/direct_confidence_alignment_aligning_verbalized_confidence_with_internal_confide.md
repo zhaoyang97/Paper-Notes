@@ -13,8 +13,12 @@ tags:
   - "LLM 可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Direct Confidence Alignment: Aligning Verbalized Confidence with Internal Confidence In Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/](https://papernotes.org/ACL2025/llm_nlp/direct_confidence_alignment_aligning_verbalized_confidence_with_internal_confide/)  
 **会议**: ACL 2025  
 **arXiv**: [2512.11998](https://arxiv.org/abs/2512.11998)  
 **代码**: 未公开  

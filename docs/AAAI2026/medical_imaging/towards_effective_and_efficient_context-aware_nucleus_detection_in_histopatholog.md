@@ -13,8 +13,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Effective and Efficient Context-aware Nucleus Detection in Histopathology Whole Slide Images
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/](https://papernotes.org/AAAI2026/medical_imaging/towards_effective_and_efficient_context-aware_nucleus_detection_in_histopatholog/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.05678](https://arxiv.org/abs/2503.05678)  
 **代码**: [https://github.com/windygoo/PathContext](https://github.com/windygoo/PathContext)  

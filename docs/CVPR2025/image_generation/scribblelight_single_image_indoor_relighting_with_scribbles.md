@@ -13,8 +13,12 @@ tags:
   - "内在图像分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ScribbleLight: Single Image Indoor Relighting with Scribbles
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/](https://papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.17696](https://arxiv.org/abs/2411.17696)  
 **代码**: 无（项目页: [https://chedgekorea.github.io/ScribbleLight/](https://chedgekorea.github.io/ScribbleLight/) ）  

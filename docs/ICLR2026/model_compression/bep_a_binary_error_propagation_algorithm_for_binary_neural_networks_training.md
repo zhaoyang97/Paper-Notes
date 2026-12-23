@@ -13,8 +13,12 @@ tags:
   - "边缘设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEP: A Binary Error Propagation Algorithm for Binary Neural Networks Training
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/](https://papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jxtCMoZIu8](https://openreview.net/forum?id=jxtCMoZIu8)  
 **代码**: https://github.com/AI-Tech-Research-Lab/BEP  

@@ -14,8 +14,12 @@ tags:
   - "VGGT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastAvatar: Towards Unified and Fast 3D Avatar Reconstruction with Large Gaussian Reconstruction Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/](https://papernotes.org/ICLR2026/human_understanding/fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=P7zBSCs4Xt](https://openreview.net/forum?id=P7zBSCs4Xt)  
 **代码**: [https://github.com/TyrionWuYue/FastAvatar](https://github.com/TyrionWuYue/FastAvatar)  

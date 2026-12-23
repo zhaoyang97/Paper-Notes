@@ -13,8 +13,12 @@ tags:
   - "异构精度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the MoE LLM Trilemma: Dynamic Expert Clustering with Structured Compression
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/](https://papernotes.org/ICML2026/model_compression/breaking_the_moe_llm_trilemma_dynamic_expert_clustering_with_structured_compress/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.02345](https://arxiv.org/abs/2510.02345)  
 **代码**: https://github.com/szdtzpj/Breaking_the_moe_trilemma (有)  

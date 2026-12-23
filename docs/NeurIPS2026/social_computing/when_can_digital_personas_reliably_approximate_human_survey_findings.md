@@ -12,8 +12,12 @@ tags:
   - "多维可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Can Digital Personas Reliably Approximate Human Survey Findings?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/](https://papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.10659](https://arxiv.org/abs/2605.10659)  
 **OpenReview**: [https://openreview.net/forum?id=CiNOusijuK](https://openreview.net/forum?id=CiNOusijuK)  

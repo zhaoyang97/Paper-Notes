@@ -13,8 +13,12 @@ tags:
   - "expressiveness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What One Cannot, Two Can: Two-Layer Transformers Provably Represent Induction Heads on Any-Order Markov Chains
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/](https://papernotes.org/NeurIPS2025/llm_nlp/what_one_cannot_two_can_two-layer_transformers_provably_represent_induction_head/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.07208](https://arxiv.org/abs/2508.07208)  
 **代码**: [GitHub](https://github.com/cekbote/two-layer-induction-heads)  

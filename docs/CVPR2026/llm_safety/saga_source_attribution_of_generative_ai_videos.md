@@ -13,8 +13,12 @@ tags:
   - "可解释性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAGA: Source Attribution of Generative AI Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/](https://papernotes.org/CVPR2026/llm_safety/saga_source_attribution_of_generative_ai_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kundu_SAGA_Source_Attribution_of_Generative_AI_Videos_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://rohit-kundu.github.io/SAGA ）  

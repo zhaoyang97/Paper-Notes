@@ -12,8 +12,12 @@ tags:
   - "置换一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Permutation-Consistent Variational Encoding for Incomplete Multi-View Multi-Label Classification
 
+**网页版**: [https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/](https://papernotes.org/ICLR2026/others/permutation-consistent_variational_encoding_for_incomplete_multi-view_multi-labe/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y4LyiOIOUn](https://openreview.net/forum?id=y4LyiOIOUn)  
 **代码**: 待确认  

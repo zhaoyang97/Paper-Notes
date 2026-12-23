@@ -13,8 +13,12 @@ tags:
   - "MLLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Imagination Helps Visual Reasoning, But Not Yet in Latent Space
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/](https://papernotes.org/ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space/)  
 **会议**: ICML2026  
 **arXiv**: [2602.22766](https://arxiv.org/abs/2602.22766)  
 **代码**: 已开源（论文标注 open-sourced）  

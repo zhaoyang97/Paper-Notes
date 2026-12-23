@@ -13,8 +13,12 @@ tags:
   - "多模态生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/](https://papernotes.org/NeurIPS2025/robotics/lumia_a_handheld_vision-to-music_system_for_real-time_embodied_composition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17228](https://arxiv.org/abs/2512.17228)  
 **代码**: [https://github.com/KidaGSD/LLOv2](https://github.com/KidaGSD/LLOv2)  

@@ -13,8 +13,12 @@ tags:
   - "用户差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Personalizing LLMs with Binary Feedback: A Preference-Corrected Optimization Framework
 
+**网页版**: [https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/](https://papernotes.org/ACL2026/recommender/personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/)  
 **会议**: ACL2026  
 **arXiv**: [2605.10043](https://arxiv.org/abs/2605.10043)  
 **代码**: 未公开  

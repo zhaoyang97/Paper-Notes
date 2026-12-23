@@ -13,8 +13,12 @@ tags:
   - "3DGS外观编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT2-GS: Geometry-aware Texture Transfer for Gaussian Splatting
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/](https://papernotes.org/AAAI2026/3d_reconstruction/gt2-gs_geometry-aware_texture_transfer_for_gaussian_splatting/)  
 **会议**: AAAI 2026  
 **arXiv**: [2505.15208](https://arxiv.org/abs/2505.15208)  
 **代码**: [https://vpx-ecnu.github.io/GT2-GS-website](https://vpx-ecnu.github.io/GT2-GS-website)  

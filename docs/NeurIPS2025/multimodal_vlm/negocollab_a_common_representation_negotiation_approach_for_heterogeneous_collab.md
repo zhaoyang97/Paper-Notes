@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NegoCollab: A Common Representation Negotiation Approach for Heterogeneous Collaborative Perception
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/](https://papernotes.org/NeurIPS2025/multimodal_vlm/negocollab_a_common_representation_negotiation_approach_for_heterogeneous_collab/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27647](https://arxiv.org/abs/2510.27647)  
 **代码**: 无  

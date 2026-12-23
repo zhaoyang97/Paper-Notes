@@ -13,8 +13,12 @@ tags:
   - "parameter efficiency"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiaBlo: Diagonal Blocks Are Sufficient For Finetuning
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/](https://papernotes.org/ICLR2026/code_intelligence/diablo_diagonal_blocks_are_sufficient_for_finetuning/)  
 **会议**: ICLR2026  
 **arXiv**: [2506.03230](https://arxiv.org/abs/2506.03230)  
 **代码**: [ziyangjoy/DiaBlo](https://github.com/ziyangjoy/DiaBlo)  

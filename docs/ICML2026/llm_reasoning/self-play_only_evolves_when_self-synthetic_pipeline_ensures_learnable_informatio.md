@@ -13,8 +13,12 @@ tags:
   - "自合成数据流水线"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Play Only Evolves When Self-Synthetic Pipeline Ensures Learnable Information Gain
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/](https://papernotes.org/ICML2026/llm_reasoning/self-play_only_evolves_when_self-synthetic_pipeline_ensures_learnable_informatio/)  
 **会议**: ICML 2026 (Position Paper)  
 **arXiv**: [2603.02218](https://arxiv.org/abs/2603.02218)  
 **代码**: 无  

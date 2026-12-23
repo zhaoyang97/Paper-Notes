@@ -13,8 +13,12 @@ tags:
   - "Flow Matching"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/](https://papernotes.org/ICLR2026/video_generation/editverse_unifying_image_and_video_editing_and_generation_with_in-context_learni/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=blJXE07r7I](https://openreview.net/forum?id=blJXE07r7I)  
 **代码**: 待确认（项目页见论文）  

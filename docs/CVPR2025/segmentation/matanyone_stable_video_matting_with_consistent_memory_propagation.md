@@ -13,8 +13,12 @@ tags:
   - "目标指定"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatAnyone: Stable Video Matting with Consistent Memory Propagation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/](https://papernotes.org/CVPR2025/segmentation/matanyone_stable_video_matting_with_consistent_memory_propagation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.14677](https://arxiv.org/abs/2501.14677)  
 **代码**: [https://pq-yang.github.io/projects/MatAnyone](https://pq-yang.github.io/projects/MatAnyone)  

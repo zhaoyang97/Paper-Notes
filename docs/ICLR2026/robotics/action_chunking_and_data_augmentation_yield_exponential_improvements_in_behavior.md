@@ -14,8 +14,12 @@ tags:
   - "增量稳定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/](https://papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jiWXDvw1Lf](https://openreview.net/forum?id=jiWXDvw1Lf)  
 **代码**: 待确认  

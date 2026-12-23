@@ -13,8 +13,12 @@ tags:
   - "几何不变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physics-Informed Audio-Geometry-Grid Representation Learning for Universal Sound Source Localization
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/](https://papernotes.org/ICLR2026/audio_speech/physics-informed_audio-geometry-grid_representation_learning_for_universal_sound/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bWXpJFesLS](https://openreview.net/forum?id=bWXpJFesLS)  
 **代码**: 待确认  

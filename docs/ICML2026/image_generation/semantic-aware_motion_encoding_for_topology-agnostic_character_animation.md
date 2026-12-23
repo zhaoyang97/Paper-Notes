@@ -13,8 +13,12 @@ tags:
   - "图自编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semantic-Aware Motion Encoding for Topology-Agnostic Character Animation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/](https://papernotes.org/ICML2026/image_generation/semantic-aware_motion_encoding_for_topology-agnostic_character_animation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.27055](https://arxiv.org/abs/2605.27055)  
 **代码**: https://github.com/zzysteve/SATA  

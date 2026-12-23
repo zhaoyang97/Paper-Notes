@@ -13,8 +13,12 @@ tags:
   - "路径剪枝"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DTKG: Dual-Track Knowledge Graph-Verified Reasoning Framework for Multi-Hop QA
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/](https://papernotes.org/ICML2026/graph_learning/dtkg_dual-track_knowledge_graph-verified_reasoning_framework_for_multi-hop_qa/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.16302](https://arxiv.org/abs/2510.16302)  
 **代码**: https://anonymous.4open.science/r/DTKG-621F  

@@ -13,8 +13,12 @@ tags:
   - "成本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/](https://papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3kvV1nfWVq](https://openreview.net/forum?id=3kvV1nfWVq)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "注意力增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChainMPQ: Interleaved Text-Image Reasoning Chains for Mitigating Relation Hallucinations
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/](https://papernotes.org/ICLR2026/hallucination/chainmpq_interleaved_text-image_reasoning_chains_for_mitigating_relation_halluci/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=x5UMMVUfkO](https://openreview.net/forum?id=x5UMMVUfkO)  
 **代码**: [项目页](https://yike-wu.github.io/chainmpq-project)  

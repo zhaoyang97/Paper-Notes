@@ -13,8 +13,12 @@ tags:
   - "互信息"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-modal Medical Image Registration via Invertible Translation
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)  
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/04467.pdf)
 **代码**: [https://github.com/MeggieGuo/INNReg](https://github.com/MeggieGuo/INNReg)  

@@ -13,8 +13,12 @@ tags:
   - "LoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/function-space_learning_rates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Function-Space Learning Rates
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/function-space_learning_rates/](https://papernotes.org/ICML2025/model_compression/function-space_learning_rates/)  
 **会议**: ICML2025  
 **arXiv**: [2502.17405](https://arxiv.org/abs/2502.17405)  
 **代码**: [GitHub](https://github.com/edwardmilsom/function-space-learning-rates-paper)  

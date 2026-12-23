@@ -13,8 +13,12 @@ tags:
   - "无回放缓冲"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning with Preserving for Continual Multitask Learning
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/](https://papernotes.org/AAAI2026/medical_imaging/learning_with_preserving_for_continual_multitask_learning/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.11676](https://arxiv.org/abs/2511.11676)  
 **代码**: [LwP](https://github.com/AICPS-Lab/lwp)  

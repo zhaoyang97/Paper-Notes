@@ -13,8 +13,12 @@ tags:
   - "自演化CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVL-Guard: Towards Unified Vision-Language Forgery Detection and Grounding via Balanced RL
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/](https://papernotes.org/ICML2026/llm_safety/omnivl-guard_towards_unified_vision-language_forgery_detection_and_grounding_via/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.10687](https://arxiv.org/abs/2602.10687)  
 **代码**: https://github.com/shen8424/OmniVL-Guard (有)  

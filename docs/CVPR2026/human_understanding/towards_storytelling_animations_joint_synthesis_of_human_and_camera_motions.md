@@ -13,8 +13,12 @@ tags:
   - "Toric 空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Storytelling Animations: Joint Synthesis of Human and Camera Motions
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/](https://papernotes.org/CVPR2026/human_understanding/towards_storytelling_animations_joint_synthesis_of_human_and_camera_motions/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Towards_Storytelling_Animations_Joint_Synthesis_of_Human_and_Camera_Motions_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -7,7 +7,12 @@ tags:
   - "LLM 其他"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PlanGenLLMs: A Modern Survey of LLM Planning Capabilities
+
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/](https://papernotes.org/ACL2025/llm_nlp/plangenllms_planning_survey/)  
 
 | 会议 | arXiv | 代码 | 领域 | 关键词 |
 |------|-------|------|------|--------|

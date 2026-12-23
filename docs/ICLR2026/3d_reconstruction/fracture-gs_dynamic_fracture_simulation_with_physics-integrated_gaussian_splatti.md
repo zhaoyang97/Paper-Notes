@@ -13,8 +13,12 @@ tags:
   - "物理渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fracture-GS: Dynamic Fracture Simulation with Physics-Integrated Gaussian Splatting
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/](https://papernotes.org/ICLR2026/3d_reconstruction/fracture-gs_dynamic_fracture_simulation_with_physics-integrated_gaussian_splatti/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zcAwK50ft0](https://openreview.net/forum?id=zcAwK50ft0)  
 **代码**: 待确认  

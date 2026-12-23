@@ -13,8 +13,12 @@ tags:
   - "单图重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Reconstruction of Animatable 3D Avatars with Cloth Dynamics from a Single Image
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/](https://papernotes.org/CVPR2026/human_understanding/zero-shot_reconstruction_of_animatable_3d_avatars_with_cloth_dynamics_from_a_sin/)  
 **会议**: CVPR2026  
 **arXiv**: [2603.14772](https://arxiv.org/abs/2603.14772)  
 **代码**: [https://juhyeon-kwon.github.io/DynaAvatar.github.io/](https://juhyeon-kwon.github.io/DynaAvatar.github.io/) (项目页)  

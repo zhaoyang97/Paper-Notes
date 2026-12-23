@@ -13,8 +13,12 @@ tags:
   - "Actor-Critic图表精炼"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal DeepResearcher: Generating Text-Chart Interleaved Reports From Scratch with Agentic Framework
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/](https://papernotes.org/AAAI2026/multimodal_vlm/multimodal_deepresearcher_generating_text-chart_interleaved_/)  
 **会议**: AAAI 2026 (Oral)  
 **arXiv**: [2506.02454](https://arxiv.org/abs/2506.02454)  
 **代码**: [https://github.com/rickyang1114/multimodal-deepresearcher](https://github.com/rickyang1114/multimodal-deepresearcher)  

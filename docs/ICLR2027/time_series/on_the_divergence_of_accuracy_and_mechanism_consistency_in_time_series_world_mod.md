@@ -13,8 +13,12 @@ tags:
   - "潜空间预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Divergence of Accuracy and Mechanism Consistency in Time Series World Models
 
+**网页版**: [https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/](https://papernotes.org/ICLR2027/time_series/on_the_divergence_of_accuracy_and_mechanism_consistency_in_time_series_world_mod/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.01842](https://arxiv.org/abs/2610.01842)  
 **OpenReview**: [https://openreview.net/forum?id=CU01X3V9Eo](https://openreview.net/forum?id=CU01X3V9Eo)  

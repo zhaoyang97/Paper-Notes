@@ -13,8 +13,12 @@ tags:
   - "embedding reconstruction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/](https://papernotes.org/NeurIPS2025/multilingual_mt/merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.03144](https://arxiv.org/abs/2506.03144)  
 **代码**: [https://github.com/weichow23/merit](https://github.com/weichow23/merit)  

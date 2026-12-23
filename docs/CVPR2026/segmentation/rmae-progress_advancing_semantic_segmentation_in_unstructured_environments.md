@@ -13,8 +13,12 @@ tags:
   - "MAE 编码器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RMAE-ProGRess: Advancing Semantic Segmentation in Unstructured Environments
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/](https://papernotes.org/CVPR2026/segmentation/rmae-progress_advancing_semantic_segmentation_in_unstructured_environments/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bhurtel_RMAE-ProGRess_Advancing_Semantic_Segmentation_in_Unstructured_Environments_CVPR_2026_paper.html)  
 **代码**: https://gitlab.com/coeaiml/rmae-progress  

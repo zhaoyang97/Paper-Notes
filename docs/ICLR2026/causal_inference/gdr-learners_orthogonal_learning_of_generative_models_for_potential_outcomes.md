@@ -13,8 +13,12 @@ tags:
   - "条件生成模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDR-learners: Orthogonal Learning of Generative Models for Potential Outcomes
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/](https://papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bbmcIaEmJG](https://openreview.net/forum?id=bbmcIaEmJG)  
 **代码**: [https://github.com/Valentyn1997/gdr-learners](https://github.com/Valentyn1997/gdr-learners)  

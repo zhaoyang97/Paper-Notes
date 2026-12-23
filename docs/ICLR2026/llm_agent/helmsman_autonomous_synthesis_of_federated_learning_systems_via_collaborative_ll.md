@@ -14,8 +14,12 @@ tags:
   - "AgentFL-Bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Helmsman: Autonomous Synthesis of Federated Learning Systems via Collaborative LLM Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/](https://papernotes.org/ICLR2026/llm_agent/helmsman_autonomous_synthesis_of_federated_learning_systems_via_collaborative_ll/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Voiy13SK3r](https://openreview.net/forum?id=Voiy13SK3r)  
 **代码**: [https://github.com/haoyuan-l/Helmsman](https://github.com/haoyuan-l/Helmsman)  

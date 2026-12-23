@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Retrieval-Based Approach to Medical Procedure Matching in Romanian
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/](https://papernotes.org/ACL2025/medical_nlp/a_retrieval-based_approach_to_medical_procedure_matching_in_romanian/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.20556](https://arxiv.org/abs/2503.20556)  
 **代码**: 无  

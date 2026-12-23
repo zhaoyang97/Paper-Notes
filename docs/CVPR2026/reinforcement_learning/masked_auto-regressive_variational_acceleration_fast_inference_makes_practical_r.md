@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Masked Auto-Regressive Variational Acceleration: Fast Inference Makes Practical Reinforcement Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/](https://papernotes.org/CVPR2026/reinforcement_learning/masked_auto-regressive_variational_acceleration_fast_inference_makes_practical_r/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gu_Masked_Auto-Regressive_Variational_Acceleration_Fast_Inference_Makes_Practical_Reinforcement_Learning_CVPR_2026_paper.html)  
 **代码**: 待确认（项目页 https://ai4scientificimaging.org/MARVAL-RL/）  

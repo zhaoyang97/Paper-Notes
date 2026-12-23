@@ -7,7 +7,12 @@ tags:
   - "人体理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RapVerse: Coherent Vocals and Whole-Body Motion Generation from Text
+
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/](https://papernotes.org/ICCV2025/human_understanding/rapverse_coherent_vocals_and_whole-body_motion_generation_from_text/)  
 
 ## 元信息
 - **会议**: ICCV 2025

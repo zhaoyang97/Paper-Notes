@@ -13,8 +13,12 @@ tags:
   - "SSM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Implicit Bias of Structured State Space Models Can Be Poisoned With Clean Labels
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/](https://papernotes.org/NeurIPS2025/optimization/the_implicit_bias_of_structured_state_space_models_can_be_poisoned_with_clean_la/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.10473](https://arxiv.org/abs/2410.10473)  
 **代码**: 无  

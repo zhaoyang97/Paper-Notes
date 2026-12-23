@@ -13,8 +13,12 @@ tags:
   - "同质性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Relatron: Automating Relational Machine Learning over Relational Databases
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/](https://papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.22552](https://arxiv.org/abs/2602.22552)  
 **代码**: [https://github.com/amazon-science/Automating-Relational-Machine-Learning](https://github.com/amazon-science/Automating-Relational-Machine-Learning)  

@@ -13,8 +13,12 @@ tags:
   - "癫痫检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODEBRAIN: Continuous-Time EEG Graph for Modeling Dynamic Brain Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/](https://papernotes.org/ICLR2026/medical_imaging/odebrain_continuous-time_eeg_graph_for_modeling_dynamic_brain_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9EjZGs8ube](https://openreview.net/forum?id=9EjZGs8ube)  
 **代码**: https://github.com/HHJIAnmo/ODEBRAIN (有)  

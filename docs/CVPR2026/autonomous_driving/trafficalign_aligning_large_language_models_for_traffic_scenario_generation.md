@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/](https://papernotes.org/CVPR2026/autonomous_driving/trafficalign_aligning_large_language_models_for_traffic_scenario_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_TrafficAlign_Aligning_Large_Language_Models_for_Traffic_Scenario_Generation_CVPR_2026_paper.html)  
 **代码**: https://github.com/TrafficComposer/TrafficAlign  

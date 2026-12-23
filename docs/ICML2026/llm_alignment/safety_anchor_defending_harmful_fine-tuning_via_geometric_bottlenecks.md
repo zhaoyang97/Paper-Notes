@@ -13,8 +13,12 @@ tags:
   - "RLHF 鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Safety Anchor: Defending Harmful Fine-tuning via Geometric Bottlenecks
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/](https://papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.05995](https://arxiv.org/abs/2605.05995)  
 **代码**: [soyoaaa/SBR](https://github.com/soyoaaa/SBR)  

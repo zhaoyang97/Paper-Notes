@@ -13,8 +13,12 @@ tags:
   - "文档问答"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/](https://papernotes.org/ACL2025/vlm_reasoning/longdocurl_multimodal_long_doc/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.18424](https://arxiv.org/abs/2412.18424)  
 **代码**: [dengc2023/LongDocURL](https://github.com/dengc2023/LongDocURL)  

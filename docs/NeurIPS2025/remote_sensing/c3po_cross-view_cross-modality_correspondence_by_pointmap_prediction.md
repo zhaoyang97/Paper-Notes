@@ -14,8 +14,12 @@ tags:
   - "structure-from-motion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/](https://papernotes.org/NeurIPS2025/remote_sensing/c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18559](https://arxiv.org/abs/2511.18559)  
 **代码**: 待确认  

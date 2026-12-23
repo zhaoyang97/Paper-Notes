@@ -13,8 +13,12 @@ tags:
   - "极线约束注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SatDreamer360: Multiview-Consistent Generation of Ground-Level Scenes from Satellite Imagery
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/](https://papernotes.org/ICLR2026/remote_sensing/satdreamer360_multiview-consistent_generation_of_ground-level_scenes_from_satell/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wmQoigkqUt](https://openreview.net/forum?id=wmQoigkqUt)  
 **代码**: 待发布  

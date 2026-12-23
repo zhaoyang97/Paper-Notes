@@ -13,8 +13,12 @@ tags:
   - "多模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Web-CogReasoner: Towards Multimodal Knowledge-Induced Cognitive Reasoning for Web Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/](https://papernotes.org/ICLR2026/llm_agent/web-cogreasoner_towards_multimodal_knowledge-induced_cognitive_reasoning_for_web/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=siXHlHBYIe](https://openreview.net/forum?id=siXHlHBYIe)  
 **项目页**: [https://Gnonymous.github.io/Web-CogReasoner](https://Gnonymous.github.io/Web-CogReasoner)  

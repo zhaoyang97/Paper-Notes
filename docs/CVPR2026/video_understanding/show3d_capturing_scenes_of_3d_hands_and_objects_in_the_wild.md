@@ -13,8 +13,12 @@ tags:
   - "手部姿态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHOW3D: Capturing Scenes of 3D Hands and Objects in the Wild
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/](https://papernotes.org/CVPR2026/video_understanding/show3d_capturing_scenes_of_3d_hands_and_objects_in_the_wild/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.28760](https://arxiv.org/abs/2603.28760)  
 **代码**: [https://show3d-dataset.github.io/](https://show3d-dataset.github.io/)  

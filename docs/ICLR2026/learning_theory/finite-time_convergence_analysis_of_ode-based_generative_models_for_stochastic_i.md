@@ -15,8 +15,12 @@ tags:
   - "扩散模型理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Finite-Time Convergence Analysis of ODE-based Generative Models for Stochastic Interpolants
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/](https://papernotes.org/ICLR2026/learning_theory/finite-time_convergence_analysis_of_ode-based_generative_models_for_stochastic_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VCStVrq0BZ](https://openreview.net/forum?id=VCStVrq0BZ)  
 **代码**: 待确认  

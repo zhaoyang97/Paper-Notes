@@ -13,8 +13,12 @@ tags:
   - "引导式生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/](https://papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2506.03517](https://arxiv.org/abs/2506.03517)  
 **代码**: [https://snap-research.github.io/DenseDPO/](https://snap-research.github.io/DenseDPO/)  

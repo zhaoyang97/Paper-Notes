@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stealthy Yet Effective: Distribution-Preserving Backdoor Attacks on Graph Classification
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/](https://papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26032](https://arxiv.org/abs/2509.26032)  
 **代码**: [有](https://github.com/TheCoderOfs/DPSBA)  

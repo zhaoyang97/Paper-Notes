@@ -13,8 +13,12 @@ tags:
   - "MoE路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # G-Merging: Graph Models Merging for Parameter-Efficient Multi-Task Knowledge Consolidation
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/](https://papernotes.org/ICLR2026/graph_learning/g-merging_graph_models_merging_for_parameter-efficient_multi-task_knowledge_cons/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=FoTtvLkkfU](https://openreview.net/forum?id=FoTtvLkkfU)  
 **代码**: https://github.com/cjcj46262/G-Merging  

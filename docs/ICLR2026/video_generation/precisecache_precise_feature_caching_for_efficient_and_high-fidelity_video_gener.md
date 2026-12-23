@@ -13,8 +13,12 @@ tags:
   - "块级缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreciseCache: Precise Feature Caching for Efficient and High-fidelity Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/](https://papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00976](https://arxiv.org/abs/2603.00976)  
 **代码**: 无  

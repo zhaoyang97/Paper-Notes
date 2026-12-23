@@ -13,8 +13,12 @@ tags:
   - "农作物分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resampling Augmentation for Time Series Contrastive Learning: Application to Remote Sensing
 
+**网页版**: [https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/](https://papernotes.org/ICML2025/remote_sensing/resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/)  
 **会议**: ICML2025  
 **arXiv**: [2506.18587](https://arxiv.org/abs/2506.18587)  
 **代码**: [GitHub - ts_ssl](https://github.com/antoinesaget/ts_ssl)  

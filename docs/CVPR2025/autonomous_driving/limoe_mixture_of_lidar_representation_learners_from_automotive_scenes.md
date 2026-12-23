@@ -13,8 +13,12 @@ tags:
   - "点云分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LiMoE: Mixture of LiDAR Representation Learners from Automotive Scenes
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/](https://papernotes.org/CVPR2025/autonomous_driving/limoe_mixture_of_lidar_representation_learners_from_automotive_scenes/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.04004](https://arxiv.org/abs/2501.04004)  
 **代码**: [https://github.com/Xiangxu-0103/LiMoE](https://github.com/Xiangxu-0103/LiMoE)  

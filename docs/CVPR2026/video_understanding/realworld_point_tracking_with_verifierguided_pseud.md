@@ -13,8 +13,12 @@ tags:
   - "sim-to-real adaptation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/realworld_point_tracking_with_verifierguided_pseud/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real-World Point Tracking with Verifier-Guided Pseudo-Labeling
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/realworld_point_tracking_with_verifierguided_pseud/](https://papernotes.org/CVPR2026/video_understanding/realworld_point_tracking_with_verifierguided_pseud/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12217](https://arxiv.org/abs/2603.12217)  
 **代码**: [kuis-ai.github.io/track_on_r](https://kuis-ai.github.io/track_on_r)  

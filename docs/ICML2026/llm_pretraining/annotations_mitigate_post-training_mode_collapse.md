@@ -13,8 +13,12 @@ tags:
   - "多样性-质量权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annotations Mitigate Post-Training Mode Collapse
 
+**网页版**: [https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/](https://papernotes.org/ICML2026/llm_pretraining/annotations_mitigate_post-training_mode_collapse/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.09995](https://arxiv.org/abs/2605.09995)  
 **代码**: 论文未明确公开  

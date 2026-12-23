@@ -13,8 +13,12 @@ tags:
   - "VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Symbolic Mechanisms: Emergent Symbol Processing in Vision Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/](https://papernotes.org/ICLR2026/multimodal_vlm/visual_symbolic_mechanisms_vlm/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2506.15871](https://arxiv.org/abs/2506.15871)  
 **代码**: 有（将开源数据集、分析和干预代码）  

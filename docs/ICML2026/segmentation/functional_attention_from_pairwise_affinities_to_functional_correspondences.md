@@ -13,8 +13,12 @@ tags:
   - "几何对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Functional Attention: From Pairwise Affinities to Functional Correspondences
 
+**网页版**: [https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/](https://papernotes.org/ICML2026/segmentation/functional_attention_from_pairwise_affinities_to_functional_correspondences/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.31559](https://arxiv.org/abs/2605.31559)  
 **代码**: https://github.com/xjffff/FUNCATTN  

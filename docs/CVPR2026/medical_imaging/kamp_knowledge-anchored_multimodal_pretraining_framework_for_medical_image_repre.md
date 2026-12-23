@@ -14,8 +14,12 @@ tags:
   - "few-shot"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KAMP: Knowledge-Anchored Multimodal Pretraining Framework for Medical Image Representation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/](https://papernotes.org/CVPR2026/medical_imaging/kamp_knowledge-anchored_multimodal_pretraining_framework_for_medical_image_repre/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_KAMP_Knowledge-Anchored_Multimodal_Pretraining_Framework_for_Medical_Image_Representation_CVPR_2026_paper.html)  
 **代码**: 待确认  

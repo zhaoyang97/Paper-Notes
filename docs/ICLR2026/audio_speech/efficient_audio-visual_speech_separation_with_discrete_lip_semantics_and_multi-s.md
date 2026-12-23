@@ -13,8 +13,12 @@ tags:
   - "轻量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Audio-Visual Speech Separation with Discrete Lip Semantics and Multi-Scale Global-Local Attention
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/](https://papernotes.org/ICLR2026/audio_speech/efficient_audio-visual_speech_separation_with_discrete_lip_semantics_and_multi-s/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.23610](https://arxiv.org/abs/2509.23610)  
 **代码**: 有（[https://cslikai.cn/Dolphin](https://cslikai.cn/Dolphin)）  

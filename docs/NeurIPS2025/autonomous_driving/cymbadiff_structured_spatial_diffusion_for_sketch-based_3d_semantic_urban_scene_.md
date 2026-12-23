@@ -13,8 +13,12 @@ tags:
   - "柱坐标Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CymbaDiff: Structured Spatial Diffusion for Sketch-based 3D Semantic Urban Scene Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/](https://papernotes.org/NeurIPS2025/autonomous_driving/cymbadiff_structured_spatial_diffusion_for_sketch-based_3d_semantic_urban_scene_/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.13245](https://arxiv.org/abs/2510.13245)  
 **代码**: [https://github.com/Lillian-research-hub/CymbaDiff](https://github.com/Lillian-research-hub/CymbaDiff)  

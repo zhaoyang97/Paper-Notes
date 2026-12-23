@@ -13,8 +13,12 @@ tags:
   - "纳什均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tackling Model Bias via Game-theoretic Multi-agent Collaboration Framework for Hateful Meme Classification
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/](https://papernotes.org/CVPR2026/multimodal_vlm/tackling_model_bias_via_game-theoretic_multi-agent_collaboration_framework_for_h/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_Tackling_Model_Bias_via_Game-theoretic_Multi-agent_Collaboration_Framework_for_Hateful_CVPR_2026_paper.html)  
 **代码**: https://github.com/NagisaG/GECO  

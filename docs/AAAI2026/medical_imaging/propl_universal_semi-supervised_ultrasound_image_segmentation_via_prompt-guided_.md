@@ -13,8 +13,12 @@ tags:
   - "超声图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProPL: Universal Semi-Supervised Ultrasound Image Segmentation via Prompt-Guided Pseudo-Labeling
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/](https://papernotes.org/AAAI2026/medical_imaging/propl_universal_semi-supervised_ultrasound_image_segmentation_via_prompt-guided_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.15057](https://arxiv.org/abs/2511.15057)  
 **代码**: [https://github.com/WUTCM-Lab/ProPL](https://github.com/WUTCM-Lab/ProPL)  

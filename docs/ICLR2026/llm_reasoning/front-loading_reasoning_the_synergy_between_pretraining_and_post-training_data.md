@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Front-Loading Reasoning: The Synergy between Pretraining and Post-Training Data
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/](https://papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VmEkhV2yCX](https://openreview.net/forum?id=VmEkhV2yCX)  
 **代码**: 待确认  

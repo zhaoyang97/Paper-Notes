@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When and How Much to Imagine: Adaptive Test-Time Scaling with World Models for Visual Spatial Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/](https://papernotes.org/NeurIPS2026/vlm_reasoning/when_and_how_much_to_imagine_adaptive_test-time_scaling_with_world_models_for_vi/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.08236](https://arxiv.org/abs/2602.08236)  
 **论文**: [https://arxiv.org/abs/2602.08236](https://arxiv.org/abs/2602.08236)  

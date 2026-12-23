@@ -13,8 +13,12 @@ tags:
   - "稠密对应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoWTracker: Tracking by Warping instead of Correlation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/](https://papernotes.org/CVPR2026/video_understanding/cowtracker_tracking_by_warping_instead_of_correlation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_CoWTracker_Tracking_by_Warping_instead_of_Correlation_CVPR_2026_paper.html)  
 **代码**: 项目页 https://cowtracker.github.io （代码待确认）  

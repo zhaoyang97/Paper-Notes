@@ -13,8 +13,12 @@ tags:
   - "占用预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAESTRO: Task-Relevant Optimization via Adaptive Feature Enhancement and Suppression for Multi-task 3D Perception
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/](https://papernotes.org/ICCV2025/autonomous_driving/maestro_task-relevant_optimization_via_adaptive_feature_enhancement_and_suppress/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.17462](https://arxiv.org/abs/2509.17462)  
 **代码**: 将公开  

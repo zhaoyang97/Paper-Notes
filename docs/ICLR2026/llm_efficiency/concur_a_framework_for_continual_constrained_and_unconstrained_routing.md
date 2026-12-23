@@ -13,8 +13,12 @@ tags:
   - "约束优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CONCUR: A Framework for Continual Constrained and Unconstrained Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/](https://papernotes.org/ICLR2026/llm_efficiency/concur_a_framework_for_continual_constrained_and_unconstrained_routing/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gCUY6QIv8r](https://openreview.net/forum?id=gCUY6QIv8r)
 **代码**: https://peterbaile.github.io/concur/  

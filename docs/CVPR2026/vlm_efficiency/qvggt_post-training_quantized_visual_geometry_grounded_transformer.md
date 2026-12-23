@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/](https://papernotes.org/CVPR2026/vlm_efficiency/qvggt_post-training_quantized_visual_geometry_grounded_transformer/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.31124](https://arxiv.org/abs/2605.31124)  
 **代码**: https://ddsacu.github.io/QVGGT/ (项目主页)  

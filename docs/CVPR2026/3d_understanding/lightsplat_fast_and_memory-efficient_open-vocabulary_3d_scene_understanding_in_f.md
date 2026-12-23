@@ -13,8 +13,12 @@ tags:
   - "聚类推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LightSplat: Fast and Memory-Efficient Open-Vocabulary 3D Scene Understanding in Five Seconds
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/](https://papernotes.org/CVPR2026/3d_understanding/lightsplat_fast_and_memory-efficient_open-vocabulary_3d_scene_understanding_in_f/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24146](https://arxiv.org/abs/2603.24146)  
 **代码**: [项目页面](https://vision3d-lab.github.io/lightsplat/)  

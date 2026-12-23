@@ -13,8 +13,12 @@ tags:
   - "移动相机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Leveraging Multispectral Sensors for Color Correction in Mobile Cameras
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/](https://papernotes.org/CVPR2026/image_generation/leveraging_multispectral_sensors_for_color_correction_in_mobile_cameras/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.08441](https://arxiv.org/abs/2512.08441)  
 **代码**: [项目页面](https://lucacogo.github.io/Mobile-Spectral-CC/)  

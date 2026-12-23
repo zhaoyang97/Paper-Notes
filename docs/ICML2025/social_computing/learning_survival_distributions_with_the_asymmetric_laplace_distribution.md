@@ -13,8 +13,12 @@ tags:
   - "最大似然估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Survival Distributions with the Asymmetric Laplace Distribution
 
+**网页版**: [https://papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/](https://papernotes.org/ICML2025/social_computing/learning_survival_distributions_with_the_asymmetric_laplace_distribution/)  
 **会议**: ICML2025  
 **arXiv**: [2505.03712](https://arxiv.org/abs/2505.03712)  
 **代码**: 论文附有补充材料代码  

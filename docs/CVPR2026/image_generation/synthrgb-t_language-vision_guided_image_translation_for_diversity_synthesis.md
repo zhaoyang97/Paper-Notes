@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SynthRGB-T: Language-Vision Guided Image Translation for Diversity Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/](https://papernotes.org/CVPR2026/image_generation/synthrgb-t_language-vision_guided_image_translation_for_diversity_synthesis/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ding_SynthRGB-T_Language-Vision_Guided_Image_Translation_for_Diversity_Synthesis_CVPR_2026_paper.html)  
 **代码**: 无  

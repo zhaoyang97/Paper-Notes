@@ -13,8 +13,12 @@ tags:
   - "图神经网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # xChemAgents: Agentic AI for Explainable Quantum Chemistry
 
+**网页版**: [https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/](https://papernotes.org/ICML2025/llm_agent/xchemagents_agentic_ai_for_explainable_quantum_chemistry/)  
 **会议**: ICML2025  
 **arXiv**: [2505.20574](https://arxiv.org/abs/2505.20574)  
 **代码**: [GitHub - xChemAgents](https://github.com/KurbanIntelligenceLab/xChemAgents)  

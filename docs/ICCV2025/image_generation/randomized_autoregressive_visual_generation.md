@@ -13,8 +13,12 @@ tags:
   - "ImageNet"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Randomized Autoregressive Visual Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/](https://papernotes.org/ICCV2025/image_generation/randomized_autoregressive_visual_generation/)  
 **会议**: ICCV2025  
 **arXiv**: [2411.00776](https://arxiv.org/abs/2411.00776)  
 **代码**: [bytedance/1d-tokenizer](https://github.com/bytedance/1d-tokenizer)  

@@ -8,8 +8,12 @@ tags:
   - "LLM对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probability-Consistent Preference Optimization for Enhanced LLM Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/](https://papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.23540](https://arxiv.org/abs/2505.23540)  
 **代码**: [https://github.com/YunqiaoYang/PCPO](https://github.com/YunqiaoYang/PCPO)  

@@ -13,8 +13,12 @@ tags:
   - "可识别性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARL: Preserving Causal Structure in Representation Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/](https://papernotes.org/ICLR2026/causal_inference/carl_preserving_causal_structure_in_representation_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=I43IOiimO6](https://openreview.net/forum?id=I43IOiimO6)  
 **代码**: 待确认  

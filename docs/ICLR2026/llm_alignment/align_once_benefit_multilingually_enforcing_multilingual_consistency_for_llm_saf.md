@@ -13,8 +13,12 @@ tags:
   - "DPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/](https://papernotes.org/ICLR2026/llm_alignment/align_once_benefit_multilingually_enforcing_multilingual_consistency_for_llm_saf/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16660](https://arxiv.org/abs/2602.16660)  
 **代码**: 无  

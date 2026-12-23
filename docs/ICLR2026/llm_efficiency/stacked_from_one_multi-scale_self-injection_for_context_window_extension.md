@@ -13,8 +13,12 @@ tags:
   - "自注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stacked From One: Multi-Scale Self-Injection for Context Window Extension
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/](https://papernotes.org/ICLR2026/llm_efficiency/stacked_from_one_multi-scale_self-injection_for_context_window_extension/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lh3Aa1u7kU](https://openreview.net/forum?id=lh3Aa1u7kU)  
 **代码**: https://github.com/Clement25/SharedLLM  

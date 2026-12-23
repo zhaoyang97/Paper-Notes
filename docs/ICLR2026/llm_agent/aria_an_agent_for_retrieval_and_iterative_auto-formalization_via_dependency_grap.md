@@ -13,8 +13,12 @@ tags:
   - "语义校验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Aria: an Agent for Retrieval and Iterative Auto-Formalization via Dependency Graph
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/](https://papernotes.org/ICLR2026/llm_agent/aria_an_agent_for_retrieval_and_iterative_auto-formalization_via_dependency_grap/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CPxZClPMiy](https://openreview.net/forum?id=CPxZClPMiy)  
 **代码**: 待确认  

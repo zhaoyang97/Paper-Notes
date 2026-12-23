@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment Anything Across Shots: A Method and Benchmark
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/](https://papernotes.org/AAAI2026/segmentation/segment_anything_across_shots_a_method_and_benchmark/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13715](https://arxiv.org/abs/2511.13715)  
 **代码**: [https://henghuiding.com/SAAS/](https://henghuiding.com/SAAS/)  

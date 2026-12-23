@@ -13,8 +13,12 @@ tags:
   - "Token 驱逐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A^3: Attention-Aware Accurate KV Cache Fusion for Fast Large Language Model Serving
 
+**网页版**: [https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/](https://papernotes.org/EMNLP2026/model_compression/a_3_attention_aware_accurate_kv_cache_fusion_for_fast_large_language_model_servi/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.113/)  
 **代码**: [https://github.com/yczhounlp/ragkv](https://github.com/yczhounlp/ragkv)  

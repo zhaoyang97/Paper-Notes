@@ -13,8 +13,12 @@ tags:
   - "分层控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/](https://papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Learning_to_Control_Physically-simulated_3D_Characters_via_Generating_and_Mimicking_CVPR_2026_paper.html)  
 **代码**: https://jiannli.github.io/mimic2dm/ （项目主页）  

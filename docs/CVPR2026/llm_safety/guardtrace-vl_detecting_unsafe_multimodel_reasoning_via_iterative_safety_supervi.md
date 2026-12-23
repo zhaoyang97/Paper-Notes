@@ -13,8 +13,12 @@ tags:
   - "越狱防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuardTrace-VL: Detecting Unsafe Multimodel Reasoning via Iterative Safety Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/](https://papernotes.org/CVPR2026/llm_safety/guardtrace-vl_detecting_unsafe_multimodel_reasoning_via_iterative_safety_supervi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_GuardTrace-VL_Detecting_Unsafe_Multimodel_Reasoning_via_Iterative_Safety_Supervision_CVPR_2026_paper.html)  
 **代码**: https://github.com/xiangyx2020/GuardTrace-VL  

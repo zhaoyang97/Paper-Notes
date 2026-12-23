@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Binary Preferences: A Principled Framework for Reward Modeling with Ordinal Feedback
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/](https://papernotes.org/ICLR2026/llm_alignment/beyond_binary_preferences_a_principled_framework_for_reward_modeling_with_ordina/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mteZOi0xyu](https://openreview.net/forum?id=mteZOi0xyu)  
 **代码**: 待确认（作者称基于 TRL 库扩展，验收后开源）  

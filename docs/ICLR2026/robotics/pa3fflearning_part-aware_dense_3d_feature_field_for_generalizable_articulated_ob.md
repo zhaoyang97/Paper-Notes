@@ -13,8 +13,12 @@ tags:
   - "扩散策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PA3FF：面向可泛化铰接物体操作的部件感知稠密 3D 特征场
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/](https://papernotes.org/ICLR2026/robotics/pa3fflearning_part-aware_dense_3d_feature_field_for_generalizable_articulated_ob/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qXfRXfAHOK](https://openreview.net/forum?id=qXfRXfAHOK)  
 **论文**: [Project Page](https://pa3ff.github.io/)  

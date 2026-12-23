@@ -13,8 +13,12 @@ tags:
   - "puzzle solving"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Puzzle Solutions in Natural Language: An Exploratory Study on 6×6 Sudoku
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/](https://papernotes.org/ACL2025/model_compression/explaining_puzzle_solutions_in_natural_language_an_exploratory_study_on_6x6_sudo/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.15993](https://arxiv.org/abs/2505.15993)  
 **代码**: 待公开  

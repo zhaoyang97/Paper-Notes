@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/responserank_data-efficient_reward_modeling_through_preference_strength_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResponseRank: Data-Efficient Reward Modeling through Preference Strength Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/responserank_data-efficient_reward_modeling_through_preference_strength_learning/](https://papernotes.org/NeurIPS2025/llm_alignment/responserank_data-efficient_reward_modeling_through_preference_strength_learning/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2512.25023](https://arxiv.org/abs/2512.25023)

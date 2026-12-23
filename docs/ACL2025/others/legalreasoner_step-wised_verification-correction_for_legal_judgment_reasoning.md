@@ -12,8 +12,12 @@ tags:
   - "争议焦点"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LegalReasoner: Step-wised Verification-Correction for Legal Judgment Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/](https://papernotes.org/ACL2025/others/legalreasoner_step-wised_verification-correction_for_legal_judgment_reasoning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07443](https://arxiv.org/abs/2506.07443)  
 **代码**: [LegalHK数据集](https://huggingface.co/datasets/weijiezz/LegalHK)  

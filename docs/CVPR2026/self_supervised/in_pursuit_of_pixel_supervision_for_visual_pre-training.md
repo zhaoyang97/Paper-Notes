@@ -13,8 +13,12 @@ tags:
   - "空间智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In Pursuit of Pixel Supervision for Visual Pre-training
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/](https://papernotes.org/CVPR2026/self_supervised/in_pursuit_of_pixel_supervision_for_visual_pre-training/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_In_Pursuit_of_Pixel_Supervision_for_Visual_Pre-training_CVPR_2026_paper.html)  
 **代码**: https://github.com/facebookresearch/pixio  

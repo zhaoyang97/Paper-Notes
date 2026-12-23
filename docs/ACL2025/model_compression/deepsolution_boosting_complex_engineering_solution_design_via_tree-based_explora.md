@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepSolution: Boosting Complex Engineering Solution Design via Tree-based Exploration and Bi-point Thinking
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/](https://papernotes.org/ACL2025/model_compression/deepsolution_boosting_complex_engineering_solution_design_via_tree-based_explora/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.20730](https://arxiv.org/abs/2502.20730)  
 **代码**: [GitHub](https://github.com/Li-Z-Q/DeepSolution)  

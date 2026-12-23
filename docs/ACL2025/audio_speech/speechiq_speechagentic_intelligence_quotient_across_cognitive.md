@@ -13,8 +13,12 @@ tags:
   - "voice understanding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpeechIQ: Speech-Agentic Intelligence Quotient Across Cognitive Levels in Voice Understanding by Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/](https://papernotes.org/ACL2025/audio_speech/speechiq_speechagentic_intelligence_quotient_across_cognitive/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.19361](https://arxiv.org/abs/2507.19361)  
 **代码**: [https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard](https://huggingface.co/spaces/nvidia/Speech-IQ-leaderboard)  

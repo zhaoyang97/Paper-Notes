@@ -13,8 +13,12 @@ tags:
   - "查询传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/](https://papernotes.org/ICCV2025/segmentation/towards_omnimodal_expressions_and_reasoning_in_referring_audio-visual_segmentati/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.22886](https://arxiv.org/abs/2507.22886)  
 **代码**: [OmniAVS](https://henghuiding.com/OmniAVS/)  

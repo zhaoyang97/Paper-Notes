@@ -13,8 +13,12 @@ tags:
   - "尾部质量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Countable Conflict Hypergraphs Characterize Hidden-Seed Randomized Multiclass Robustness
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/](https://papernotes.org/AAAI2027/optimization/countable_conflict_hypergraphs_characterize_hidden-seed_randomized_multiclass_ro/)  
 **会议**: AAAI 2027（作者自报录用）  
 **arXiv**: [2612.11274](https://arxiv.org/abs/2612.11274)  
 **领域**: 优化/理论  

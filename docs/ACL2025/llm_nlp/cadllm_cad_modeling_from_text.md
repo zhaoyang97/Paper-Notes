@@ -13,8 +13,12 @@ tags:
   - "computer-automated design"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated CAD Modeling Sequence Generation from Text Descriptions via Transformer-Based Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/](https://papernotes.org/ACL2025/llm_nlp/cadllm_cad_modeling_from_text/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.19490](https://arxiv.org/abs/2505.19490)  
 **代码**: [https://jianxliao.github.io/cadllm-page/](https://jianxliao.github.io/cadllm-page/)  

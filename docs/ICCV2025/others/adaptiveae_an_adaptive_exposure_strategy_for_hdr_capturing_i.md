@@ -12,8 +12,12 @@ tags:
   - "曝光融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptiveAE: An Adaptive Exposure Strategy for HDR Capturing in Dynamic Scenes
 
+**网页版**: [https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/](https://papernotes.org/ICCV2025/others/adaptiveae_an_adaptive_exposure_strategy_for_hdr_capturing_i/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.13503](https://arxiv.org/abs/2508.13503)  
 **代码**: 无（未公开）  

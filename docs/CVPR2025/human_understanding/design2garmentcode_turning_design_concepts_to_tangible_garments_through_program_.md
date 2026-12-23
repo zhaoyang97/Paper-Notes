@@ -13,8 +13,12 @@ tags:
   - "参数化版片"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Design2GarmentCode: Turning Design Concepts to Tangible Garments Through Program Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/](https://papernotes.org/CVPR2025/human_understanding/design2garmentcode_turning_design_concepts_to_tangible_garments_through_program_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08603](https://arxiv.org/abs/2412.08603)  
 **代码**: [https://style3d.github.io/design2garmentcode](https://style3d.github.io/design2garmentcode)  

@@ -13,8 +13,12 @@ tags:
   - "强化学习调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARROW: An Adaptive Rollout and Routing Method for Global Weather Forecasting
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/](https://papernotes.org/ICLR2026/physics/arrow_an_adaptive_rollout_and_routing_method_for_global_weather_forecasting/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Qs0BieWYEN](https://openreview.net/forum?id=Qs0BieWYEN)  
 **代码**: https://github.com/decisionintelligence/ARROW  

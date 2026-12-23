@@ -12,8 +12,12 @@ tags:
   - "判别器重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLR-GAN: Improving GANs Stability and Quality via Consistent Latent Representation and Reconstruction
 
+**网页版**: [https://papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/](https://papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/Petecheco/CLR-GAN](https://github.com/Petecheco/CLR-GAN)  
 **领域**: 其他  

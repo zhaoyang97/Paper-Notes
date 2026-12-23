@@ -13,8 +13,12 @@ tags:
   - "文本监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Depth Completion with Vision-Language Model
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/](https://papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Zero-Shot_Depth_Completion_with_Vision-Language_Model_CVPR_2026_paper.html)  
 **代码**: 待确认  

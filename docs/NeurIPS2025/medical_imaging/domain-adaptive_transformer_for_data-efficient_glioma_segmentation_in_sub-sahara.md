@@ -13,8 +13,12 @@ tags:
   - "BraTS-Africa"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Adaptive Transformer for Data-Efficient Glioma Segmentation in Sub-Saharan MRI
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/](https://papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.02928](https://arxiv.org/abs/2511.02928)  
 **代码**: 无  

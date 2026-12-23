@@ -13,8 +13,12 @@ tags:
   - "遗憾度度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/](https://papernotes.org/NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.15198](https://arxiv.org/abs/2602.15198)  
 **代码**: [https://github.com/umass-ai-safety/colosseum](https://github.com/umass-ai-safety/colosseum)  

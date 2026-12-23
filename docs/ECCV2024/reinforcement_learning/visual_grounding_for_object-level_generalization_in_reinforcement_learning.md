@@ -14,8 +14,12 @@ tags:
   - "intrinsic reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Visual Grounding for Object-Level Generalization in Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)  
 **会议**: ECCV2024  
 **arXiv**: [2408.01942](https://arxiv.org/abs/2408.01942)  
 **代码**: [PKU-RL/COPL](https://github.com/PKU-RL/COPL)  

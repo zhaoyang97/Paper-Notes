@@ -13,8 +13,12 @@ tags:
   - "token-level aggregation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficient Test-Time Scaling for Small Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/](https://papernotes.org/ICLR2026/llm_reasoning/efficient_test-time_scaling_for_small_vision-language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.03574](https://arxiv.org/abs/2510.03574)  
 **代码**: [GitHub](https://github.com/monurcan/efficient_test_time_scaling)  

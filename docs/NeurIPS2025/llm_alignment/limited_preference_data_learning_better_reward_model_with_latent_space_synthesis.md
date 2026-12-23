@@ -13,8 +13,12 @@ tags:
   - "RLHF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Limited Preference Data? Learning Better Reward Model with Latent Space Synthesis
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/](https://papernotes.org/NeurIPS2025/llm_alignment/limited_preference_data_learning_better_reward_model_with_latent_space_synthesis/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26074](https://arxiv.org/abs/2509.26074)  
 **代码**: [https://github.com/deeplearning-wisc/lens](https://github.com/deeplearning-wisc/lens)  

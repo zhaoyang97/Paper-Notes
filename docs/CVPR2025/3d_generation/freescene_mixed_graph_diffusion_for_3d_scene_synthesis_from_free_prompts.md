@@ -13,8 +13,12 @@ tags:
   - "可控生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeScene: Mixed Graph Diffusion for 3D Scene Synthesis from Free Prompts
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/](https://papernotes.org/CVPR2025/3d_generation/freescene_mixed_graph_diffusion_for_3d_scene_synthesis_from_free_prompts/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.02781](https://arxiv.org/abs/2506.02781)  
 **代码**: [https://cangmushui.github.io/FreeScene-io/](https://cangmushui.github.io/FreeScene-io/) (项目页)  

@@ -13,8 +13,12 @@ tags:
   - "视频重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comprehensive Relighting: Generalizable and Consistent Monocular Human Relighting and Harmonization
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/](https://papernotes.org/CVPR2025/image_generation/comprehensive_relighting_generalizable_and_consistent_monocular_human_relighting/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.03011](https://arxiv.org/abs/2504.03011)  
 **代码**: [https://junyingw.github.io/paper/relighting](https://junyingw.github.io/paper/relighting) (项目页)  

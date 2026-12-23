@@ -13,8 +13,12 @@ tags:
   - "Mamba"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PASS: Path-Selective State Space Model for Event-Based Recognition
 
+**网页版**: [https://papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/](https://papernotes.org/NeurIPS2025/video_understanding/pass_path-selective_state_space_model_for_event-based_recognition/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2409.16953](https://arxiv.org/abs/2409.16953)  
 **代码**: [GitHub](https://github.com/jiazhou-garland/PASS_Homepage)  

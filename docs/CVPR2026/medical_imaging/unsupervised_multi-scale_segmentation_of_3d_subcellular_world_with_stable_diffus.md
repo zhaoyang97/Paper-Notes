@@ -13,8 +13,12 @@ tags:
   - "亚细胞结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-Scale Segmentation of 3D Subcellular World with Stable Diffusion Foundation Model
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/](https://papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Uddin_Unsupervised_Multi-Scale_Segmentation_of_3D_Subcellular_World_with_Stable_Diffusion_CVPR_2026_paper.html)  
 **领域**: 医学图像  

@@ -13,8 +13,12 @@ tags:
   - "轻量网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-modal Frequency Decomposition Network for Semantic Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/](https://papernotes.org/CVPR2026/3d_understanding/multi-modal_frequency_decomposition_network_for_semantic_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_Multi-modal_Frequency_Decomposition_Network_for_Semantic_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 无  

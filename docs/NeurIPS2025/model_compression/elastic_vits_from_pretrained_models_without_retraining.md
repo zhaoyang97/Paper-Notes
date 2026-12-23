@@ -13,8 +13,12 @@ tags:
   - "自监督重要性评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic ViTs from Pretrained Models without Retraining
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/](https://papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17700](https://arxiv.org/abs/2510.17700)  
 **代码**: [elastic.ashita.nl](https://elastic.ashita.nl/)  

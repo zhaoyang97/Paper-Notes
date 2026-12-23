@@ -13,8 +13,12 @@ tags:
   - "分子设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Verifier-Constrained Flow Expansion for Discovery Beyond the Data
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/](https://papernotes.org/ICLR2026/computational_biology/verifier-constrained_flow_expansion_for_discovery_beyond_the_data/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.15984](https://arxiv.org/abs/2602.15984)  
 **代码**: 无  

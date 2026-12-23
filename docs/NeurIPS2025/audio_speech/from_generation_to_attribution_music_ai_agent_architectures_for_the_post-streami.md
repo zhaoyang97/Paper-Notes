@@ -13,8 +13,12 @@ tags:
   - "智能体架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Generation to Attribution: Music AI Agent Architectures for the Post-Streaming Era
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/](https://papernotes.org/NeurIPS2025/audio_speech/from_generation_to_attribution_music_ai_agent_architectures_for_the_post-streami/)  
 **会议**: NeurIPS 2025 (AI4Music Workshop)  
 **arXiv**: [2510.20276](https://arxiv.org/abs/2510.20276)  
 **代码**: 无  

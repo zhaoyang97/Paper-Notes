@@ -13,8 +13,12 @@ tags:
   - "MANO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EgoHandICL: Egocentric 3D Hand Reconstruction with In-Context Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/](https://papernotes.org/ICLR2026/multimodal_vlm/egohandicl_egocentric_3d_hand_reconstruction_with_in-context_learning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.19850](https://arxiv.org/abs/2601.19850)  
 **代码**: [有](https://github.com/Nicous20/EgoHandICL)  

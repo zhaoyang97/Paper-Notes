@@ -12,8 +12,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Faithful Reasoning in Remote Sensing: A Perceptually-Grounded Geospatial Chain-of-Thought for Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/](https://papernotes.org/ICLR2026/remote_sensing/towards_faithful_reasoning_in_remote_sensing_a_perceptually-grounded_geospatial_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lJ7zecny2e](https://openreview.net/forum?id=lJ7zecny2e)  
 **代码**: 暂未发布（作者称将在论文发表后释放 Geo-CoT380k 数据集与 RSThinker 模型）  

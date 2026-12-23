@@ -13,8 +13,12 @@ tags:
   - "分布类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Holistic Understanding of Selection Bias for Causal Effect Identification
 
+**网页版**: [https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/](https://papernotes.org/ICML2026/causal_inference/towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.13430](https://arxiv.org/abs/2605.13430)  
 **代码**: https://github.com/EvieQ01/causal_effect_id_selection_bias  

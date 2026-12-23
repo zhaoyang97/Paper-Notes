@@ -13,8 +13,12 @@ tags:
   - "模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Bias Mitigation Toward Fairness Without Harm from Vision to LVLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_bias_mitigation_toward_fairness_without_harm_from_vision_to_lvlms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GLPmZhhCAE](https://openreview.net/forum?id=GLPmZhhCAE)  
 **代码**: https://github.com/osu-srml/NH-Fair  

@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MIND: An Evidence-State Decision Interface for Criteria-Grounded Psychiatric Inquiry and Diagnosis
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/](https://papernotes.org/EMNLP2026/llm_reasoning/mind_an_evidence_state_decision_interface_for_criteria_grounded_1417/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1417/)  
 **代码**: [https://github.com/Lingxi-mental-health/MIND](https://github.com/Lingxi-mental-health/MIND)  

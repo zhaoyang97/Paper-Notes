@@ -13,8 +13,12 @@ tags:
   - "代码混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages
 
+**网页版**: [https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/](https://papernotes.org/AAAI2026/multilingual_mt/bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/)  
 **会议**: AAAI 2026  
 **arXiv**: [2602.13867](https://arxiv.org/abs/2602.13867)  
 **代码**: 无  

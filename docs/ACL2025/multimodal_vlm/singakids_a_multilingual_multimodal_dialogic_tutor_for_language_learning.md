@@ -13,8 +13,12 @@ tags:
   - "脚手架教学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SingaKids: A Multilingual Multimodal Dialogic Tutor for Language Learning
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/](https://papernotes.org/ACL2025/multimodal_vlm/singakids_a_multilingual_multimodal_dialogic_tutor_for_language_learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02412](https://arxiv.org/abs/2506.02412)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "GRPO强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DriveVLN: Towards Mapless Vision-and-Language Navigation in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/](https://papernotes.org/CVPR2026/autonomous_driving/drivevln_towards_mapless_vision-and-language_navigation_in_autonomous_driving/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_DriveVLN_Towards_Mapless_Vision-and-Language_Navigation_in_Autonomous_Driving_CVPR_2026_paper.html)  
 **代码**: 无（论文未公开）  

@@ -14,8 +14,12 @@ tags:
   - "Inductive/Transductive"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Stealing Graph Neural Network Models
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/](https://papernotes.org/AAAI2026/graph_learning/on_stealing_graph_neural_network_models/)  
 **会议**: AAAI2026  
 **arXiv**: [2511.07170](https://arxiv.org/abs/2511.07170)  
 **作者**: Marcin Podhajski, Jan Dubiński, Franziska Boenisch, Adam Dziedzic, Agnieszka Pręgowska, Tomasz P. Michalak  

@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding
 
+**网页版**: [https://papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/](https://papernotes.org/AAAI2026/video_generation/omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/)  
 **会议**: AAAI 2026  
 **arXiv**: [2504.10825](https://arxiv.org/abs/2504.10825)  
 **代码**: [https://tele-ai.github.io/OmniVDiff/](https://tele-ai.github.io/OmniVDiff/) (有项目页)  

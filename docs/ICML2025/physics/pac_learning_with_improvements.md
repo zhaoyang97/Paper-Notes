@@ -14,8 +14,12 @@ tags:
   - "zero-error"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PAC Learning with Improvements
 
+**网页版**: [https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/](https://papernotes.org/ICML2025/physics/pac_learning_with_improvements/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.03184](https://arxiv.org/abs/2503.03184)  
 **代码**: [https://github.com/idanattias/PAC-Learning-with-Improvements](https://github.com/idanattias/PAC-Learning-with-Improvements)  

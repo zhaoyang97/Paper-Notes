@@ -13,8 +13,12 @@ tags:
   - "评测盲区"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Token Away from Collapse: The Fragility of Instruction-Tuned Helpfulness
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/](https://papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
 **会议**: ICLR 2027  
 **arXiv**: [2604.13006](https://arxiv.org/abs/2604.13006)  
 **OpenReview**: [https://openreview.net/forum?id=Yw4tyBzytd](https://openreview.net/forum?id=Yw4tyBzytd)  

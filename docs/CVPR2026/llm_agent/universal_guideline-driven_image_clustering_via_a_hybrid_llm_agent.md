@@ -13,8 +13,12 @@ tags:
   - "免训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Guideline-Driven Image Clustering via a Hybrid LLM Agent
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/](https://papernotes.org/CVPR2026/llm_agent/universal_guideline-driven_image_clustering_via_a_hybrid_llm_agent/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_Universal_Guideline-Driven_Image_Clustering_via_a_Hybrid_LLM_Agent_CVPR_2026_paper.html)  
 **代码**: https://clustering-agent.github.io/ (项目页)  

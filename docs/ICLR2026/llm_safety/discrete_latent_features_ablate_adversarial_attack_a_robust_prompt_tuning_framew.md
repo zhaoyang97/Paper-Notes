@@ -13,8 +13,12 @@ tags:
   - "提示调优"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Discrete Latent Features Ablate Adversarial Attack: A Robust Prompt Tuning Framework for VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/](https://papernotes.org/ICLR2026/llm_safety/discrete_latent_features_ablate_adversarial_attack_a_robust_prompt_tuning_framew/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lZgORA63ew](https://openreview.net/forum?id=lZgORA63ew)  
 **代码**: https://github.com/cheny02/DEFEAT-ICLR2026  

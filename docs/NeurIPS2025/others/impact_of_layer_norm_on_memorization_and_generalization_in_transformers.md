@@ -12,8 +12,12 @@ tags:
   - "Post-LN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Impact of Layer Norm on Memorization and Generalization in Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/](https://papernotes.org/NeurIPS2025/others/impact_of_layer_norm_on_memorization_and_generalization_in_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.10566](https://arxiv.org/abs/2511.10566)  
 **代码**: [GitHub](https://github.com/JEKimLab/NeurIPS2025_LayernormMemorization)  

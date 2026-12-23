@@ -13,8 +13,12 @@ tags:
   - "自改进"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Adapt: Self-Improving Web Agent via Cognitive-Aware Exploration
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/](https://papernotes.org/CVPR2026/llm_agent/learning_to_adapt_self-improving_web_agent_via_cognitive-aware_exploration/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Learning_to_Adapt_Self-Improving_Web_Agent_via_Cognitive-Aware_Exploration_CVPR_2026_paper.html)  
 **代码**: 待确认  

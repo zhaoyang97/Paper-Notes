@@ -13,8 +13,12 @@ tags:
   - "鲁棒聚合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Delayed Momentum Aggregation: Communication-efficient Byzantine-robust Federated Learning with Partial Participation
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/](https://papernotes.org/ICML2026/optimization/delayed_momentum_aggregation_communication-efficient_byzantine-robust_federated_/)  
 **会议**: ICML 2026  
 **arXiv**: [2509.02970](https://arxiv.org/abs/2509.02970)  
 **代码**: 暂未公开  

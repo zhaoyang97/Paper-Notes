@@ -13,8 +13,12 @@ tags:
   - "语义场景补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Monocular Occupancy Prediction for Scalable Indoor Scenes
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/](https://papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.11730](https://arxiv.org/abs/2407.11730)  
 **代码**: [有](https://github.com/hongxiaoy/ISO.git)  

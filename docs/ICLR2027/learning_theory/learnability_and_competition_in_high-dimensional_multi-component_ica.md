@@ -13,8 +13,12 @@ tags:
   - "可学习性边界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnability and Competition in High-Dimensional Multi-Component ICA
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/](https://papernotes.org/ICLR2027/learning_theory/learnability_and_competition_in_high-dimensional_multi-component_ica/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.08552](https://arxiv.org/abs/2605.08552)  
 **OpenReview**: [https://openreview.net/forum?id=e3DQlvGOYa](https://openreview.net/forum?id=e3DQlvGOYa)  

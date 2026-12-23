@@ -7,8 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoLlama: Generating Endless and Coherent Panoramas with Next-Token-Prediction LLMs
 
+> **网页版**: [https://papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/](https://papernotes.org/ICCV2025/image_generation/panollama_generating_endless_and_coherent_panoramas_with_next-token-prediction_l/)  
 > **会议**: ICCV 2025
 > **arXiv**: [2411.15867](https://arxiv.org/abs/2411.15867)
 > **代码**: [GitHub](https://github.com/0606zt/PanoLlama)

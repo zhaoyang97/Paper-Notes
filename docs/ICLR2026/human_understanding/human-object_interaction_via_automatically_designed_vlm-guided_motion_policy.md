@@ -14,8 +14,12 @@ tags:
   - "长程交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/](https://papernotes.org/ICLR2026/human_understanding/human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LfkPlFTfe0](https://openreview.net/forum?id=LfkPlFTfe0)  
 **代码**: [https://vlm-rmd.github.io/](https://vlm-rmd.github.io/)  

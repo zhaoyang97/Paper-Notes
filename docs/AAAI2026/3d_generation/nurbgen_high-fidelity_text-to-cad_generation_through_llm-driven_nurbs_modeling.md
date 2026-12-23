@@ -13,8 +13,12 @@ tags:
   - "3D生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NURBGen: High-Fidelity Text-to-CAD Generation through LLM-Driven NURBS Modeling
 
+**网页版**: [https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/](https://papernotes.org/AAAI2026/3d_generation/nurbgen_high-fidelity_text-to-cad_generation_through_llm-driven_nurbs_modeling/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06194](https://arxiv.org/abs/2511.06194)  
 **代码**: 即将公开  

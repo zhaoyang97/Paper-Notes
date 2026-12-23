@@ -13,8 +13,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Multi-Agent Intelligence with Substrate-Centric Coordination
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/](https://papernotes.org/ICLR2027/llm_agent/scaling_multi-agent_intelligence_with_substrate-centric_coordination/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16120](https://arxiv.org/abs/2610.16120)  
 **OpenReview**: [https://openreview.net/forum?id=70D4hbURD3](https://openreview.net/forum?id=70D4hbURD3)  

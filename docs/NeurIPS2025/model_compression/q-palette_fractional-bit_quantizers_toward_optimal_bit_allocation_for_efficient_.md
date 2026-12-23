@@ -13,8 +13,12 @@ tags:
   - "CUDA优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/q-palette_fractional-bit_quantizers_toward_optimal_bit_allocation_for_efficient_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Q-Palette: Fractional-Bit Quantizers Toward Optimal Bit Allocation for Efficient LLM Deployment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/q-palette_fractional-bit_quantizers_toward_optimal_bit_allocation_for_efficient_/](https://papernotes.org/NeurIPS2025/model_compression/q-palette_fractional-bit_quantizers_toward_optimal_bit_allocation_for_efficient_/)  
 **会议**: NeurIPS 2025
 
 **arXiv**: [2509.20214](https://arxiv.org/abs/2509.20214)

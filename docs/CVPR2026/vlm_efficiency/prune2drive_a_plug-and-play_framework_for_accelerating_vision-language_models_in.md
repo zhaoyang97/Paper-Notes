@@ -13,8 +13,12 @@ tags:
   - "自动驾驶加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune2Drive: A Plug-and-Play Framework for Accelerating Vision-Language Models in Autonomous Driving
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/](https://papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/)  
 **会议**: CVPR 2026  
 **arXiv**: [2508.13305](https://arxiv.org/abs/2508.13305)  
 **代码**: [https://github.com/MinhaoXiong/Prune2Drive](https://github.com/MinhaoXiong/Prune2Drive)  

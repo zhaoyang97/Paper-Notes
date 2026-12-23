@@ -13,8 +13,12 @@ tags:
   - "语义检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Neurons to Semantics: Evaluating Cross-Linguistic Alignment Capabilities of Large Language Models via Neurons Alignment
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/](https://papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.14900](https://arxiv.org/abs/2507.14900)  
 **代码**: 无  

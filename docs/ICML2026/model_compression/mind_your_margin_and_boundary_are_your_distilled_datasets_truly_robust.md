@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind Your Margin and Boundary: Are Your Distilled Datasets Truly Robust?
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/](https://papernotes.org/ICML2026/model_compression/mind_your_margin_and_boundary_are_your_distilled_datasets_truly_robust/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.20606](https://arxiv.org/abs/2605.20606)  
 **代码**: https://github.com/SLGSP/CCR  

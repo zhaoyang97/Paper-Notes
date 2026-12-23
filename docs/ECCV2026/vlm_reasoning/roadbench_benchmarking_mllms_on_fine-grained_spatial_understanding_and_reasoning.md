@@ -13,8 +13,12 @@ tags:
   - "城市场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoadBench: Benchmarking MLLMs on Fine-Grained Spatial Understanding and Reasoning under Urban Road Scenarios
 
+**网页版**: [https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/](https://papernotes.org/ECCV2026/vlm_reasoning/roadbench_benchmarking_mllms_on_fine-grained_spatial_understanding_and_reasoning/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.18011](https://arxiv.org/abs/2511.18011)  
 **代码**: [https://github.com/tsinghua-fib-lab/RoadBench](https://github.com/tsinghua-fib-lab/RoadBench)  

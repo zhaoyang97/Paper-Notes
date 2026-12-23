@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MultiMed: Multilingual Medical Speech Recognition via Attention Encoder Decoder
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/](https://papernotes.org/ACL2025/audio_speech/multimed_multilingual_medical_speech_recognition_via_attention_encoder_decoder/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.14074](https://arxiv.org/abs/2409.14074)  
 **代码**: [GitHub](https://github.com/leduckhai/MultiMed/tree/master/MultiMed)  

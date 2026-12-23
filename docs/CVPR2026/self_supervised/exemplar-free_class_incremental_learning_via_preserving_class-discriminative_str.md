@@ -13,8 +13,12 @@ tags:
   - "预训练ViT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exemplar-Free Class Incremental Learning via Preserving Class-Discriminative Structure
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/](https://papernotes.org/CVPR2026/self_supervised/exemplar-free_class_incremental_learning_via_preserving_class-discriminative_str/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Exemplar-Free_Class_Incremental_Learning_via_Preserving_Class-Discriminative_Structure_CVPR_2026_paper.html)  
 **代码**: https://github.com/lambor9973/cds  

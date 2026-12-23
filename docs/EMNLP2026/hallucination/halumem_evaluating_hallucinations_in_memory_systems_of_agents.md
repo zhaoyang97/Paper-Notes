@@ -13,8 +13,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HaluMem: Evaluating Hallucinations in Memory Systems of Agents
 
+**网页版**: [https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/](https://papernotes.org/EMNLP2026/hallucination/halumem_evaluating_hallucinations_in_memory_systems_of_agents/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.220/)  
 **领域**: 幻觉检测  

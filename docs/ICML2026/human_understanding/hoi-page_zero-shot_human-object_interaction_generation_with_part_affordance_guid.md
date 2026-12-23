@@ -13,8 +13,12 @@ tags:
   - "零样本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOI-PAGE: Zero-Shot Human-Object Interaction Generation with Part Affordance Guidance
 
+**网页版**: [https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/](https://papernotes.org/ICML2026/human_understanding/hoi-page_zero-shot_human-object_interaction_generation_with_part_affordance_guid/)  
 **会议**: ICML 2026  
 **arXiv**: [2506.07209](https://arxiv.org/abs/2506.07209)  
 **代码**: https://craigleili.github.io/projects/hoipage (项目主页)  

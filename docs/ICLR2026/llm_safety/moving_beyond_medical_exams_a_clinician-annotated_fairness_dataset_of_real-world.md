@@ -13,8 +13,12 @@ tags:
   - "expert annotation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Moving Beyond Medical Exams: A Clinician-Annotated Fairness Dataset of Real-World Tasks and Ambiguity in Mental Healthcare
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/](https://papernotes.org/ICLR2026/llm_safety/moving_beyond_medical_exams_a_clinician-annotated_fairness_dataset_of_real-world/)  
 **会议**: ICLR 2026  
 **arXiv**: [2502.16051](https://arxiv.org/abs/2502.16051)  
 **代码**: [GitHub](https://github.com/maxlampe/mentat)（MIT许可）  

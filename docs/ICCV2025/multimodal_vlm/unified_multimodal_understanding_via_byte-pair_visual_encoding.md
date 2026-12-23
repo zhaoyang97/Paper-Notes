@@ -13,8 +13,12 @@ tags:
   - "Curriculum Training"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Multimodal Understanding via Byte-Pair Visual Encoding
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/](https://papernotes.org/ICCV2025/multimodal_vlm/unified_multimodal_understanding_via_byte-pair_visual_encoding/)  
 **会议**: ICCV2025  
 **arXiv**: [2506.23639](https://arxiv.org/abs/2506.23639)  
 **代码**: [https://beingbeyond.github.io/Being-VL-0.5](https://beingbeyond.github.io/Being-VL-0.5)  

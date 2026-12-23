@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EmoDiffTalk: Emotion-aware Diffusion for Editable 3D Gaussian Talking Head
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/](https://papernotes.org/CVPR2026/human_understanding/emodifftalk_emotion-aware_diffusion_for_editable_3d_gaussian_talking_head/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_EmoDiffTalk_Emotion-aware_Diffusion_for_Editable_3D_Gaussian_Talking_Head_CVPR_2026_paper.html)  
 **代码**: https://liuchang883.github.io/EmoDiffTalk/ (项目主页)  

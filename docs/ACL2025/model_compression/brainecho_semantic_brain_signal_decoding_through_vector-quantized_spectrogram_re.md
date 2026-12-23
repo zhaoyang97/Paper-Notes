@@ -13,8 +13,12 @@ tags:
   - "Whisper"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/](https://papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.14971](https://arxiv.org/abs/2410.14971)  
 **代码**: 无  

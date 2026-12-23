@@ -13,8 +13,12 @@ tags:
   - "熵过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TruthfulRAG: Resolving Factual-level Conflicts in Retrieval-Augmented Generation with Knowledge Graphs
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/](https://papernotes.org/AAAI2026/image_generation/truthfulrag_resolving_factual-level_conflicts_in_retrieval-augmented_generation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.10375](https://arxiv.org/abs/2511.10375)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "脑机接口"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MEGState: Phoneme Decoding from Magnetoencephalography Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/](https://papernotes.org/NeurIPS2025/medical_imaging/megstate_phoneme_decoding_from_magnetoencephalography_signals/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.17978](https://arxiv.org/abs/2512.17978)  
 **代码**: 无  

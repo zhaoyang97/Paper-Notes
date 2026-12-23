@@ -13,8 +13,12 @@ tags:
   - "凸包投影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turning Adaptation into Assets: Cross-Domain Bridging for Online Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/](https://papernotes.org/ICML2026/robotics/turning_adaptation_into_assets_cross-domain_bridging_for_online_vision-language_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23257](https://arxiv.org/abs/2605.23257)  
 **代码**: 无  

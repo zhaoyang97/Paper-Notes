@@ -13,8 +13,12 @@ tags:
   - "EDA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolving Graph Structured Programs for Circuit Generation with Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/](https://papernotes.org/ICLR2026/code_intelligence/evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DUtS9K9HH6](https://openreview.net/forum?id=DUtS9K9HH6)  
 **代码**: [MIRALab-USTC/CircuitEvo](https://github.com/MIRALab-USTC/CircuitEvo)  

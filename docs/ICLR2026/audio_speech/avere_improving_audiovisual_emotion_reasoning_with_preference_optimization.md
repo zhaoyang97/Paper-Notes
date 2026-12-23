@@ -13,8 +13,12 @@ tags:
   - "视听推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVERE: Improving Audiovisual Emotion Reasoning with Preference Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/](https://papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07054](https://arxiv.org/abs/2602.07054)  
 **代码**: [https://github.com/ihp-lab/AVERE](https://github.com/ihp-lab/AVERE)  

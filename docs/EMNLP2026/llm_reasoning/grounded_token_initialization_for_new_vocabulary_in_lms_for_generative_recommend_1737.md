@@ -13,8 +13,12 @@ tags:
   - "Grounded Token Initialization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Grounded Token Initialization for New Vocabulary in LMs for Generative Recommendation
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/](https://papernotes.org/EMNLP2026/llm_reasoning/grounded_token_initialization_for_new_vocabulary_in_lms_for_generative_recommend_1737/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1737/)  
 **领域**: LLM 推理  

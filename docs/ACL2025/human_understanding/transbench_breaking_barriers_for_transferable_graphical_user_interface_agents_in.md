@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments
 
+**网页版**: [https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/](https://papernotes.org/ACL2025/human_understanding/transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.17629](https://arxiv.org/abs/2505.17629)  
 **代码**: TransBench (将公开)  

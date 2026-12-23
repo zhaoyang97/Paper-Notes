@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Activation Function Design Sustains Plasticity in Continual Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/](https://papernotes.org/ICLR2026/optimization/activation_function_design_sustains_plasticity_in_continual_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XZf6wObHX4](https://openreview.net/forum?id=XZf6wObHX4)  
 **代码**: [https://github.com/lute47lillo/activations_plasticity](https://github.com/lute47lillo/activations_plasticity)  

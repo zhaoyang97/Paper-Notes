@@ -12,8 +12,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/private_evolution_converges/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Private Evolution Converges
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/private_evolution_converges/](https://papernotes.org/NeurIPS2025/others/private_evolution_converges/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.08312](https://arxiv.org/abs/2506.08312)  
 **代码**: 暂无  

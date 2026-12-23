@@ -13,8 +13,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/unlearning_as_ablation_toward_a_falsifiable_benchmark_for_generative_scientific_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlearning as Ablation: Toward a Falsifiable Benchmark for Generative Scientific Discovery
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/unlearning_as_ablation_toward_a_falsifiable_benchmark_for_generative_scientific_/](https://papernotes.org/NeurIPS2025/llm_safety/unlearning_as_ablation_toward_a_falsifiable_benchmark_for_generative_scientific_/)  
 **会议**: NeurIPS 2025 (AI4Science Workshop)  
 **arXiv**: [2508.17681](https://arxiv.org/abs/2508.17681)  
 **代码**: 无  

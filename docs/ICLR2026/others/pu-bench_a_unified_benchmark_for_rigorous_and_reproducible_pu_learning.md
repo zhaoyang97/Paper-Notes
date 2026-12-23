@@ -12,8 +12,12 @@ tags:
   - "选择偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PU-Bench：面向严谨可复现 PU 学习的统一基准
 
+**网页版**: [https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/](https://papernotes.org/ICLR2026/others/pu-bench_a_unified_benchmark_for_rigorous_and_reproducible_pu_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tb8DabMbMq](https://openreview.net/forum?id=tb8DabMbMq)  
 **代码**: https://github.com/XiXiphus/PU-Bench  

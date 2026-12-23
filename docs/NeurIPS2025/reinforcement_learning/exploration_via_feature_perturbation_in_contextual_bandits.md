@@ -13,8 +13,12 @@ tags:
   - "exploration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploration via Feature Perturbation in Contextual Bandits
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/](https://papernotes.org/NeurIPS2025/reinforcement_learning/exploration_via_feature_perturbation_in_contextual_bandits/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17390](https://arxiv.org/abs/2510.17390)  
 **代码**: 无  

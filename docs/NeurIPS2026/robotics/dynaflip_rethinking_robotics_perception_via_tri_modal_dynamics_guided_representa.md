@@ -13,8 +13,12 @@ tags:
   - "具身智能"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DynaFLIP: Rethinking Robotics Perception via Tri-Modal-Dynamics Guided Representation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/](https://papernotes.org/NeurIPS2026/robotics/dynaflip_rethinking_robotics_perception_via_tri_modal_dynamics_guided_representa/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30350](https://arxiv.org/abs/2605.30350)  
 **项目**: [https://dynaflip-robotics.github.io](https://dynaflip-robotics.github.io)  

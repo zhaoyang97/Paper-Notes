@@ -13,8 +13,12 @@ tags:
   - "收敛性分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Taming Score-Based Denoisers in ADMM: A Convergent Plug-and-Play Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/](https://papernotes.org/ICLR2026/image_restoration/taming_score-based_denoisers_in_admm_a_convergent_plug-and-play_framework/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BiXwSIIMIq](https://openreview.net/forum?id=BiXwSIIMIq)  
 **代码**: https://github.com/rajeshshrestha/ACDC.git  

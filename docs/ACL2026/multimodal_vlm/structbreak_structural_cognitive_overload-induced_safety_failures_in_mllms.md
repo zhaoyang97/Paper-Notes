@@ -14,8 +14,12 @@ tags:
   - "对齐失效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructBreak: Structural Cognitive Overload-Induced Safety Failures in MLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/](https://papernotes.org/ACL2026/multimodal_vlm/structbreak_structural_cognitive_overload-induced_safety_failures_in_mllms/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.25534](https://arxiv.org/abs/2605.25534)  
 **代码**: 待确认  

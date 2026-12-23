@@ -12,8 +12,12 @@ tags:
   - "图像检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StructGeo: Beyond Element Similarity via Scene Structure Consistency for UAV-Satellite Geo-Localization
 
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/](https://papernotes.org/AAAI2027/remote_sensing/structgeo_beyond_element_similarity_via_scene_structure_consistency_for_uav-sate/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.11223](https://arxiv.org/abs/2612.11223)  
 **领域**: 遥感  

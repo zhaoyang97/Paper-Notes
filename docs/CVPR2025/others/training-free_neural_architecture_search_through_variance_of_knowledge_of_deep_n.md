@@ -12,8 +12,12 @@ tags:
   - "评估指标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VKDNW: Training-free Neural Architecture Search through Variance of Knowledge of Deep Network Weights
 
+**网页版**: [https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/](https://papernotes.org/CVPR2025/others/training-free_neural_architecture_search_through_variance_of_knowledge_of_deep_n/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.04975](https://arxiv.org/abs/2502.04975)  
 **代码**: [GitHub](https://www.github.com/ondratybl/VKDNW)  

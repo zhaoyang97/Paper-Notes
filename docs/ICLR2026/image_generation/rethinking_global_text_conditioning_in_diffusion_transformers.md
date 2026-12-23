@@ -13,8 +13,12 @@ tags:
   - "训练无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Global Text Conditioning in Diffusion Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/](https://papernotes.org/ICLR2026/image_generation/rethinking_global_text_conditioning_in_diffusion_transformers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=65Ai8mLfjI](https://openreview.net/forum?id=65Ai8mLfjI)  
 **代码**: https://github.com/quickjkee/modulation-guidance  

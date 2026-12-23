@@ -12,8 +12,12 @@ tags:
   - "Feature Transferability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Supervision for Continual Representation Learning
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/](https://papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)  
 **会议**: ECCV 2024  
 **arXiv**: [2311.13321](https://arxiv.org/abs/2311.13321)  
 **代码**: [GitHub](https://github.com/danielm1405/sl-vs-ssl-cl)  

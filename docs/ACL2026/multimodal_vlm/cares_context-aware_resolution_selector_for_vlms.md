@@ -13,8 +13,12 @@ tags:
   - "连续路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CARES: Context-Aware Resolution Selector for VLMs
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/](https://papernotes.org/ACL2026/multimodal_vlm/cares_context-aware_resolution_selector_for_vlms/)  
 **会议**: ACL2026 Oral  
 **arXiv**: [2510.19496](https://arxiv.org/abs/2510.19496)  
 **代码**: https://mkimhi.github.io/CARES/  

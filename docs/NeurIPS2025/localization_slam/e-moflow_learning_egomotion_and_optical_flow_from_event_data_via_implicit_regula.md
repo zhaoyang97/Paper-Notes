@@ -14,8 +14,12 @@ tags:
   - "Neural ODE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/](https://papernotes.org/NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12753](https://arxiv.org/abs/2510.12753)  
 **代码**: [项目页面](https://akawincent.github.io/EMoFlow/)  

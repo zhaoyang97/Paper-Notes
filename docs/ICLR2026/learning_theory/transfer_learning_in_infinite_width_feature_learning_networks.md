@@ -14,8 +14,12 @@ tags:
   - "自适应核"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transfer Learning in Infinite Width Feature Learning Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/](https://papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oox4QOhmi9](https://openreview.net/forum?id=Oox4QOhmi9)  
 **领域**: 学习理论 / 无限宽网络 / 迁移学习  

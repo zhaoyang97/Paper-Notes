@@ -13,8 +13,12 @@ tags:
   - "LLM 安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/](https://papernotes.org/ICLR2027/llm_safety/darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.19829](https://arxiv.org/abs/2607.19829)  
 **代码**: [https://github.com/ZJU-LLM-Safety/DARWIN](https://github.com/ZJU-LLM-Safety/DARWIN)  

@@ -13,8 +13,12 @@ tags:
   - "理解与生成统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARGenSeg: Image Segmentation with Autoregressive Image Generation Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/](https://papernotes.org/NeurIPS2025/image_generation/argenseg_image_segmentation_with_autoregressive_image_generation_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.20803](https://arxiv.org/abs/2510.20803)  
 **代码**: 无  

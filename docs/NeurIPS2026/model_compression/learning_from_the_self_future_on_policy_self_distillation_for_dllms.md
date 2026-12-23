@@ -13,8 +13,12 @@ tags:
   - "推理能力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning from the Self-future: On-policy Self-distillation for dLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/](https://papernotes.org/NeurIPS2026/model_compression/learning_from_the_self_future_on_policy_self_distillation_for_dllms/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18195](https://arxiv.org/abs/2606.18195)  
 **代码**: [https://github.com/xingzhejun/d-OPSD](https://github.com/xingzhejun/d-OPSD)  

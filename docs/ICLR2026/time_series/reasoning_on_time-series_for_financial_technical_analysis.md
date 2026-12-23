@@ -13,8 +13,12 @@ tags:
   - "可解释预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning on Time-Series for Financial Technical Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/](https://papernotes.org/ICLR2026/time_series/reasoning_on_time-series_for_financial_technical_analysis/)  
 **会议**: ICLR2026  
 **arXiv**: [2511.08616](https://arxiv.org/abs/2511.08616)  
 **代码**: [chen-jan/VTA](https://github.com/chen-jan/VTA)  

@@ -13,8 +13,12 @@ tags:
   - "低资源"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Making LLMs Better Many-to-Many Speech-to-Text Translators with Curriculum Learning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/](https://papernotes.org/ACL2025/llm_pretraining/making_llms_better_many-to-many_speech-to-text_translators_with_curriculum_learn/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.19510](https://arxiv.org/abs/2409.19510)  
 **代码**: [有](https://github.com/yxduir/LLM-SRT)  

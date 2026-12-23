@@ -13,8 +13,12 @@ tags:
   - "HOI数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstructing In-the-Wild Open-Vocabulary Human-Object Interactions
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/](https://papernotes.org/CVPR2025/3d_reconstruction/reconstructing_in-the-wild_open-vocabulary_human-object_interactions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.15898](https://arxiv.org/abs/2503.15898)  
 **代码**: [GitHub](https://wenboran2002.github.io/3dhoi/)  

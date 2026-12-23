@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis
 
+**网页版**: [https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/](https://papernotes.org/ACL2025/human_understanding/beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 人体理解  

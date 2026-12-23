@@ -13,8 +13,12 @@ tags:
   - "chance adjustment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mapping Post-Training Forgetting in Language Models at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/](https://papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qCIg2WGudx](https://openreview.net/forum?id=qCIg2WGudx)  
 **代码**: [https://post-forget.github.io/](https://post-forget.github.io/)  

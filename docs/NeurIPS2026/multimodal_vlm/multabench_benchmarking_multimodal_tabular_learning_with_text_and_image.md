@@ -14,8 +14,12 @@ tags:
   - "表格基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MulTaBench: Benchmarking Multimodal Tabular Learning with Text and Image
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/](https://papernotes.org/NeurIPS2026/multimodal_vlm/multabench_benchmarking_multimodal_tabular_learning_with_text_and_image/)  
 **会议**: NeurIPS2026 Spotlight（按提供清单元数据）  
 **arXiv**: [2605.10616](https://arxiv.org/abs/2605.10616)  
 **论文**: [https://arxiv.org/abs/2605.10616](https://arxiv.org/abs/2605.10616)  

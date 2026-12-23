@@ -13,8 +13,12 @@ tags:
   - "表格数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffuse Everything: Multimodal Diffusion Models on Arbitrary State Spaces
 
+**网页版**: [https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/](https://papernotes.org/ICML2025/multimodal_vlm/diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.07903](https://arxiv.org/abs/2506.07903)  
 **代码**: [https://github.com/kevinjrojas/DiffuseEverything](https://github.com/kevinjrojas/DiffuseEverything)  

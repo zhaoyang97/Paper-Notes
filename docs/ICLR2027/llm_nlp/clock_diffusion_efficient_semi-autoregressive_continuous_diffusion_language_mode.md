@@ -13,8 +13,12 @@ tags:
   - "自推测解码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clock Diffusion: Efficient Semi-Autoregressive Continuous Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/](https://papernotes.org/ICLR2027/llm_nlp/clock_diffusion_efficient_semi-autoregressive_continuous_diffusion_language_mode/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.00894](https://arxiv.org/abs/2610.00894)  
 **OpenReview**: [https://openreview.net/forum?id=6mobCb4hQ7](https://openreview.net/forum?id=6mobCb4hQ7)  

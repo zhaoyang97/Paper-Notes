@@ -13,8 +13,12 @@ tags:
   - "SMPL-X"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3DFG-PIFu: 3D Feature Grids for Human Digitization from Sparse Views
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/kcyt/3DFG-PIFu](https://github.com/kcyt/3DFG-PIFu)  
 **领域**: 其他  

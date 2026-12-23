@@ -13,8 +13,12 @@ tags:
   - "局部 Lipschitz"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expressive Power of Implicit Models: Rich Equilibria and Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/](https://papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Pwnf1vsucu](https://openreview.net/forum?id=Pwnf1vsucu)  
 **代码**: https://github.com/liujl11git/IMP-Power  

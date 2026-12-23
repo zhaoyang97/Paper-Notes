@@ -13,8 +13,12 @@ tags:
   - "Token效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoARM: Agentic Reasoning over Hierarchical Memory for Long-Form Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/](https://papernotes.org/CVPR2026/vlm_reasoning/videoarm_agentic_reasoning_over_hierarchical_memory_for_long-form_video_understa/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.12360](https://arxiv.org/abs/2512.12360)  
 **代码**: [https://milvlg.github.io/videoarm/](https://milvlg.github.io/videoarm/)  

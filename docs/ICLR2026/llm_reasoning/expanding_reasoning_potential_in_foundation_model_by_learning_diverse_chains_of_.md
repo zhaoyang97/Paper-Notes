@@ -15,8 +15,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Expanding Reasoning Potential in Foundation Model by Learning Diverse Chains of Thought Patterns
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/](https://papernotes.org/ICLR2026/llm_reasoning/expanding_reasoning_potential_in_foundation_model_by_learning_diverse_chains_of_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3FQV4JHPpY](https://openreview.net/forum?id=3FQV4JHPpY)  
 **代码**: [rc314159-creator/CoTP](https://github.com/rc314159-creator/CoTP)  

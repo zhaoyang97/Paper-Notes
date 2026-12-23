@@ -13,8 +13,12 @@ tags:
   - "推理安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Resource Consumption Threats in Large Language Models: A Survey
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/](https://papernotes.org/EMNLP2026/llm_safety/resource_consumption_threats_in_large_language_models_a_1444/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1444/)  
 **代码**: [https://github.com/shuita2333/resource-consumption-threats-in-llms](https://github.com/shuita2333/resource-consumption-threats-in-llms)  

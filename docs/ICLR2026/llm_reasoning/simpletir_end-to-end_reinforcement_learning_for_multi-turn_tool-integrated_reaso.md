@@ -13,8 +13,12 @@ tags:
   - "轨迹过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/](https://papernotes.org/ICLR2026/llm_reasoning/simpletir_end-to-end_reinforcement_learning_for_multi-turn_tool-integrated_reaso/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EplNy91Xqh](https://openreview.net/forum?id=EplNy91Xqh)  
 **代码**: 待确认  

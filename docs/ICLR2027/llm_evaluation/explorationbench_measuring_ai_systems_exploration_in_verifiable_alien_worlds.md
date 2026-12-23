@@ -13,8 +13,12 @@ tags:
   - "闭卷迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/](https://papernotes.org/ICLR2027/llm_evaluation/explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.30199](https://arxiv.org/abs/2609.30199)  
 **OpenReview**: [https://openreview.net/forum?id=p2caASr8D3](https://openreview.net/forum?id=p2caASr8D3)  

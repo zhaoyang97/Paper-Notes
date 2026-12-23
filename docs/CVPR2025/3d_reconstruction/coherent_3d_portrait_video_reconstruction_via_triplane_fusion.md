@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Coherent 3D Portrait Video Reconstruction via Triplane Fusion
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/](https://papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.00794](https://arxiv.org/abs/2405.00794)  
 **代码**: [https://research.nvidia.com/labs/amri/projects/stable3d](https://research.nvidia.com/labs/amri/projects/stable3d)  

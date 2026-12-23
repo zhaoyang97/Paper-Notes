@@ -13,8 +13,12 @@ tags:
   - "视觉皮层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantifying Task-Relevant Representational Similarity Using Decision Variable Correlation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/](https://papernotes.org/NeurIPS2025/llm_pretraining/quantifying_task-relevant_representational_similarity_using_decision_variable_co/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.02164](https://arxiv.org/abs/2506.02164)  
 **代码**: [github.com/wei-bbc-lab/DVC](https://github.com/wei-bbc-lab/DVC)  

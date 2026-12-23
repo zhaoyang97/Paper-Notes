@@ -13,8 +13,12 @@ tags:
   - "混合范例检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E3-Rewrite: Learning to Rewrite SQL for Executability, Equivalence, and Efficiency
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/](https://papernotes.org/EMNLP2026/llm_reasoning/e3_rewrite_learning_to_rewrite_sql_for_executability_1493/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1493/)  
 **领域**: LLM推理  

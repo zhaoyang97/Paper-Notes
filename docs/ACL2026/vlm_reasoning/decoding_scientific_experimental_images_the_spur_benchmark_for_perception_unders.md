@@ -13,8 +13,12 @@ tags:
   - "PMC"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoding Scientific Experimental Images: The SPUR Benchmark for Perception, Understanding, and Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/](https://papernotes.org/ACL2026/vlm_reasoning/decoding_scientific_experimental_images_the_spur_benchmark_for_perception_unders/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.27604](https://arxiv.org/abs/2604.27604)  
 **代码**: https://github.com/BUPT-Reasoning-Lab/SPUR (有)  

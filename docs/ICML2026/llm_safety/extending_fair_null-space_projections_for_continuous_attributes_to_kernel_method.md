@@ -13,8 +13,12 @@ tags:
   - "SVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Extending Fair Null-Space Projections for Continuous Attributes to Kernel Methods
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/](https://papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/)  
 **会议**: ICML 2026  
 **arXiv**: [2511.03304](https://arxiv.org/abs/2511.03304)  
 **代码**: https://github.com/Felix-St/FairKernelDecomposition (有)  

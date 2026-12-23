@@ -14,8 +14,12 @@ tags:
   - "自监督预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CodeBrain: Bridging Decoupled Tokenizer and Multi-Scale Architecture for EEG Foundation Model
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/](https://papernotes.org/ICLR2026/medical_imaging/codebrain_bridging_decoupled_tokenizer_and_multi-scale_architecture_for_eeg_foun/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=msJgEkjwh5](https://openreview.net/forum?id=msJgEkjwh5)  
 **代码**: [https://github.com/jingyingma01/CodeBrain](https://github.com/jingyingma01/CodeBrain)  

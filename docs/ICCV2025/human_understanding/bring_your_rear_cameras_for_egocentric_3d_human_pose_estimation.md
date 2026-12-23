@@ -13,8 +13,12 @@ tags:
   - "头戴式设备"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bring Your Rear Cameras for Egocentric 3D Human Pose Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/](https://papernotes.org/ICCV2025/human_understanding/bring_your_rear_cameras_for_egocentric_3d_human_pose_estimation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.11652](https://arxiv.org/abs/2503.11652)  
 **代码**: [https://4dqv.mpi-inf.mpg.de/EgoRear/](https://4dqv.mpi-inf.mpg.de/EgoRear/)  

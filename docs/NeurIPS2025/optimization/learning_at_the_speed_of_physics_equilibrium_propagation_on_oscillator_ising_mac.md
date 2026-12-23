@@ -13,8 +13,12 @@ tags:
   - "local learning rule"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning at the Speed of Physics: Equilibrium Propagation on Oscillator Ising Machines
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/](https://papernotes.org/NeurIPS2025/optimization/learning_at_the_speed_of_physics_equilibrium_propagation_on_oscillator_ising_mac/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.12934](https://arxiv.org/abs/2510.12934)  
 **代码**: [alexgower/OIM-Equilibrium-Propagation](https://github.com/alexgower/OIM-Equilibrium-Propagation)  

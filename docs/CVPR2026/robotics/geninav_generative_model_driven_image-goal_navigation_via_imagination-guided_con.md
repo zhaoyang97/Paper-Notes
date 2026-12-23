@@ -13,8 +13,12 @@ tags:
   - "轨迹评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeniNav: Generative Model Driven Image-Goal Navigation via Imagination-Guided Consistency Flow Matching
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/](https://papernotes.org/CVPR2026/robotics/geninav_generative_model_driven_image-goal_navigation_via_imagination-guided_con/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GeniNav_Generative_Model_Driven_Image-Goal_Navigation_via_Imagination-Guided_Consistency_Flow_CVPR_2026_paper.html)  
 **代码**: 项目页 https://cyq638.github.io/geninav/（未见公开代码仓）  

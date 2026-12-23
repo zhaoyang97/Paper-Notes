@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoRet: Improved Retriever for Code Editing
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/](https://papernotes.org/ACL2025/code_intelligence/coret_improved_retriever_for_code_editing/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.24715](https://arxiv.org/abs/2505.24715)  
 **代码**: 无  

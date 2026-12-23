@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Kaputt: A Large-Scale Dataset for Visual Defect Detection
 
+**网页版**: [https://papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/](https://papernotes.org/ICCV2025/object_detection/kaputt_a_large-scale_dataset_for_visual_defect_detection/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.05903](https://arxiv.org/abs/2510.05903)  
 **代码**: [数据集](https://www.kaputt-dataset.com)  

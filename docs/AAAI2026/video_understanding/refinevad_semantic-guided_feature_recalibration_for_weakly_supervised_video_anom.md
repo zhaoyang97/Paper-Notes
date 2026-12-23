@@ -13,8 +13,12 @@ tags:
   - "类别原型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RefineVAD: Semantic-Guided Feature Recalibration for Weakly Supervised Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/](https://papernotes.org/AAAI2026/video_understanding/refinevad_semantic-guided_feature_recalibration_for_weakly_supervised_video_anom/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.13204](https://arxiv.org/abs/2511.13204)  
 **代码**: [GitHub](https://github.com/VisualScienceLab-KHU/RefineVAD)  

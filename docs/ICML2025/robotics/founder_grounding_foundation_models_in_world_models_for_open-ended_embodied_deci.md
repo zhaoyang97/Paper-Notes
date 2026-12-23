@@ -13,8 +13,12 @@ tags:
   - "Temporal Distance"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOUNDER: Grounding Foundation Models in World Models for Open-Ended Embodied Decision Making
 
+**网页版**: [https://papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/](https://papernotes.org/ICML2025/robotics/founder_grounding_foundation_models_in_world_models_for_open-ended_embodied_deci/)  
 **会议**: ICML 2025  
 **arXiv**: [2507.12496](https://arxiv.org/abs/2507.12496)  
 **代码**: [项目主页](https://sites.google.com/view/founder-rl)  

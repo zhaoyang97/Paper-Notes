@@ -13,8 +13,12 @@ tags:
   - "多智能体上下文管理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EntityBench: Towards Entity-Consistent Long-Range Multi-Shot Video Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/](https://papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15199](https://arxiv.org/abs/2605.15199)  
 **代码**: [https://github.com/catherinehe99/EntityBench](https://github.com/catherinehe99/EntityBench)  

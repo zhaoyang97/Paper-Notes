@@ -13,8 +13,12 @@ tags:
   - "CoT 退化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FREAK: A Fine-grained Hallucination Evaluation Benchmark for Advanced MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/](https://papernotes.org/ICLR2026/hallucination/freak_a_fine-grained_hallucination_evaluation_benchmark_for_advanced_mllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YeagC09j2K](https://openreview.net/forum?id=YeagC09j2K)  
 **代码**: 已开源（论文标注 GitHub，链接待确认）  

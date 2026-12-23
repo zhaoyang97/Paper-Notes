@@ -13,8 +13,12 @@ tags:
   - "推理感知评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persona2Web: Benchmarking Personalized Web Agents for Contextual Reasoning with User History
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/](https://papernotes.org/ICML2026/llm_agent/persona2web_benchmarking_personalized_web_agents_for_contextual_reasoning_with_u/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.17003](https://arxiv.org/abs/2602.17003)  
 **代码**: 待公布（论文标注 [CODE]）  

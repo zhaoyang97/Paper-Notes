@@ -13,8 +13,12 @@ tags:
   - "自适应策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Articulated Object Manipulation On The Fly with Foundation Model Reasoning and Part Grounding
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/](https://papernotes.org/ICCV2025/robotics/adaptive_articulated_object_manipulation_on_the_fly_with_foundation_model_reason/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18276](https://arxiv.org/abs/2507.18276)  
 **代码**: 无  

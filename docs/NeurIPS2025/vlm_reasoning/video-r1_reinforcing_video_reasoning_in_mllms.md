@@ -13,8 +13,12 @@ tags:
   - "思维链"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Video-R1: Reinforcing Video Reasoning in MLLMs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/](https://papernotes.org/NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.21776](https://arxiv.org/abs/2503.21776)  
 **代码**: [GitHub](https://github.com/tulerfeng/Video-R1)  

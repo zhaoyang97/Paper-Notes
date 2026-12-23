@@ -13,8 +13,12 @@ tags:
   - "残差预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TC-Padé: Trajectory-Consistent Padé Approximation for Diffusion Acceleration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/](https://papernotes.org/CVPR2026/image_generation/tc-padé_trajectory-consistent_padé_approximation_for_diffusion_acceleration/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02943](https://arxiv.org/abs/2603.02943)  
 **领域**: 图像生成  

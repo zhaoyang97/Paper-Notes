@@ -13,8 +13,12 @@ tags:
   - "动静分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-boosted Deformable 3D Gaussians for Dynamic Scene Reconstruction
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/](https://papernotes.org/ICCV2025/3d_reconstruction/event-boosted_deformable_3d_gaussians_for_dynamic_scene_reconstruction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2411.16180](https://arxiv.org/abs/2411.16180)  
 **代码**: 即将公开  

@@ -13,8 +13,12 @@ tags:
   - "人机动作迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AR-VRM: Imitating Human Motions for Visual Robot Manipulation with Analogical Reasoning
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/](https://papernotes.org/ICCV2025/human_understanding/ar-vrm_imitating_human_motions_for_visual_robot_manipulation_with_analogical_rea/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.07626](https://arxiv.org/abs/2508.07626)  
 **代码**: [https://github.com/idejie/ar](https://github.com/idejie/ar)  

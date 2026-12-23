@@ -13,8 +13,12 @@ tags:
   - "门控奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation
 
+**网页版**: [https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/](https://papernotes.org/ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.09810](https://arxiv.org/abs/2605.09810)  
 **代码**: https://huggingface.co/ChatterjeeLab/TD3B (有)  

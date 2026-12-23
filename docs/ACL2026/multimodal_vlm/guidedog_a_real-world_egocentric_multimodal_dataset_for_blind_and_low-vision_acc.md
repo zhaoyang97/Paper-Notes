@@ -13,8 +13,12 @@ tags:
   - "人机协同标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GuideDog: A Real-World Egocentric Multimodal Dataset for Blind and Low-Vision Accessibility-Aware Guidance
 
+**网页版**: [https://papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/](https://papernotes.org/ACL2026/multimodal_vlm/guidedog_a_real-world_egocentric_multimodal_dataset_for_blind_and_low-vision_acc/)  
 **会议**: ACL 2026  
 **arXiv**: [2503.12844](https://arxiv.org/abs/2503.12844)  
 **代码**: https://jun297.github.io/GuideDog/  

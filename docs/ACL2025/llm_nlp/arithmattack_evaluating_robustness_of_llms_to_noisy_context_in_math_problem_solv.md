@@ -13,8 +13,12 @@ tags:
   - "ArithmAttack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/](https://papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.08203](https://arxiv.org/abs/2501.08203)  
 **代码**: 无  

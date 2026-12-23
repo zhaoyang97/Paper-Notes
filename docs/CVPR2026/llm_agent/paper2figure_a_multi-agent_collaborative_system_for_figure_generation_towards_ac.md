@@ -13,8 +13,12 @@ tags:
   - "交互式编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Paper2Figure: A Multi-Agent Collaborative System for Figure Generation Towards Academic Research Paper
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/](https://papernotes.org/CVPR2026/llm_agent/paper2figure_a_multi-agent_collaborative_system_for_figure_generation_towards_ac/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Paper2Figure_A_Multi-Agent_Collaborative_System_for_Figure_Generation_Towards_Academic_CVPR_2026_paper.html)  
 **代码**: 待确认  

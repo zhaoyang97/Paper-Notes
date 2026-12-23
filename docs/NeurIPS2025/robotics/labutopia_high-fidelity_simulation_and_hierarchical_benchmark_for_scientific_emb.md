@@ -13,8 +13,12 @@ tags:
   - "imitation learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LabUtopia: High-Fidelity Simulation and Hierarchical Benchmark for Scientific Embodied Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/](https://papernotes.org/NeurIPS2025/robotics/labutopia_high-fidelity_simulation_and_hierarchical_benchmark_for_scientific_emb/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.22634](https://arxiv.org/abs/2505.22634)  
 **代码**: 有（项目主页）  

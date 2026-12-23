@@ -13,8 +13,12 @@ tags:
   - "奖励引导优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment
 
+**网页版**: [https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/](https://papernotes.org/ACL2026/graph_learning/ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11686](https://arxiv.org/abs/2604.11686)  
 **代码**: [GitHub](https://github.com/YXNan0110/EA-Agent)  

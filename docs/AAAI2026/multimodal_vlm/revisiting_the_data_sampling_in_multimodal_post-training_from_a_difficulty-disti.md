@@ -13,8 +13,12 @@ tags:
   - "数据筛选"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting the Data Sampling in Multimodal Post-training from a Difficulty-Distinguish View
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/](https://papernotes.org/AAAI2026/multimodal_vlm/revisiting_the_data_sampling_in_multimodal_post-training_from_a_difficulty-disti/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06722](https://arxiv.org/abs/2511.06722)  
 **代码**: [https://github.com/qijianyu277/DifficultySampling](https://github.com/qijianyu277/DifficultySampling)  

@@ -13,8 +13,12 @@ tags:
   - "概念移除"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MacPrompt: Maraconic-guided Jailbreak against Text-to-Image Models
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/](https://papernotes.org/AAAI2026/image_generation/macprompt_maraconic-guided_jailbreak_against_text-to-image_models/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.07141](https://arxiv.org/abs/2601.07141)  
 **代码**: 无  

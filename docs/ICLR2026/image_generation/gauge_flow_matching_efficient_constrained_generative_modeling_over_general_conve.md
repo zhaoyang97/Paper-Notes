@@ -13,8 +13,12 @@ tags:
   - "可行性保证"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gauge Flow Matching: Efficient Constrained Generative Modeling over General Convex Set and Beyond
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/](https://papernotes.org/ICLR2026/image_generation/gauge_flow_matching_efficient_constrained_generative_modeling_over_general_conve/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vxq1OnaAMq](https://openreview.net/forum?id=vxq1OnaAMq)  
 **代码**: 待确认  

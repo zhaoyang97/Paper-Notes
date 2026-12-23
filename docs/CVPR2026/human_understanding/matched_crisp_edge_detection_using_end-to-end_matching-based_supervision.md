@@ -13,8 +13,12 @@ tags:
   - "端到端训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatchED: Crisp Edge Detection Using End-to-End, Matching-based Supervision
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/](https://papernotes.org/CVPR2026/human_understanding/matched_crisp_edge_detection_using_end-to-end_matching-based_supervision/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.20689](https://arxiv.org/abs/2602.20689)  
 **代码**: [https://cvpr26-matched.github.io](https://cvpr26-matched.github.io)  

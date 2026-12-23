@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StoryTailor: A Zero-Shot Pipeline for Action-Rich Multi-Subject Visual Narratives
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/](https://papernotes.org/CVPR2026/video_generation/storytailora_zero-shot_pipeline_for_action-rich_multi-subject_visual_narratives/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.21273](https://arxiv.org/abs/2602.21273)  
 **代码**: 即将开源  

@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Factorize and Adapt: A Versatile Approach Toward Universal Spatio-Temporal Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/](https://papernotes.org/NeurIPS2025/model_compression/learning_to_factorize_and_adapt_a_versatile_approach_toward_universal_spatio-tem/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.12083](https://arxiv.org/abs/2601.12083)  
 **代码**: [GitHub](https://github.com/CityMind-Lab/FactoST)  

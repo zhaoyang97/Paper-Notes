@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/](https://papernotes.org/NeurIPS2026/model_compression/avsd_adaptive-view_self-distillation_by_balancing_consensus_and_teacher-specific/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20643](https://arxiv.org/abs/2605.20643)  
 **OpenReview**: [https://openreview.net/forum?id=fRtcETLCZ2](https://openreview.net/forum?id=fRtcETLCZ2)  

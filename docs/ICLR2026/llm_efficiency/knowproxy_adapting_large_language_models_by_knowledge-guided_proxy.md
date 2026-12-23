@@ -13,8 +13,12 @@ tags:
   - "uncertainty"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KnowProxy: Adapting Large Language Models by Knowledge-guided Proxy
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/](https://papernotes.org/ICLR2026/llm_efficiency/knowproxy_adapting_large_language_models_by_knowledge-guided_proxy/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=14f18NoEqO](https://openreview.net/forum?id=14f18NoEqO)  
 **代码**: [https://github.com/2gukhyeon/KnowProxy](https://github.com/2gukhyeon/KnowProxy)  

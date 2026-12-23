@@ -14,8 +14,12 @@ tags:
   - "LeRobotDataset"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeRobot: An Open-Source Library for End-to-End Robot Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/](https://papernotes.org/ICLR2026/robotics/lerobot_an_open-source_library_for_end-to-end_robot_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CiZMMAFQR3](https://openreview.net/forum?id=CiZMMAFQR3)  
 **代码**: [https://github.com/huggingface/lerobot](https://github.com/huggingface/lerobot)  

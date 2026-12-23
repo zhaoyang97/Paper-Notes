@@ -13,8 +13,12 @@ tags:
   - "dense retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QAEncoder: Towards Aligned Representation Learning in Question Answering Systems
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/](https://papernotes.org/ACL2025/self_supervised/qaencoder_aligned_representation/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.20434](https://arxiv.org/abs/2409.20434)  
 **代码**: [https://github.com/IAAR-Shanghai/QAEncoder](https://github.com/IAAR-Shanghai/QAEncoder)  

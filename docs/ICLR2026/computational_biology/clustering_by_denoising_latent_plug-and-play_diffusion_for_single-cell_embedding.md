@@ -15,8 +15,12 @@ tags:
   - "细胞聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Clustering by Denoising: Latent Plug-and-Play Diffusion for Single-Cell Embeddings
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/](https://papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zxlbh55PhC](https://openreview.net/forum?id=zxlbh55PhC)  
 **代码**: [https://github.com/dommeier/dice](https://github.com/dommeier/dice)  

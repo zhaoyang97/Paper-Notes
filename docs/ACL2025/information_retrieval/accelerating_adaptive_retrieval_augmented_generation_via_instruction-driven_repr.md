@@ -13,8 +13,12 @@ tags:
   - "检索增强生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Adaptive Retrieval Augmented Generation via Instruction-Driven Representation Reduction of Retrieval Overlaps
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/](https://papernotes.org/ACL2025/information_retrieval/accelerating_adaptive_retrieval_augmented_generation_via_instruction-driven_repr/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.12731](https://arxiv.org/abs/2505.12731)  
 **代码**: 无  

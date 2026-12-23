@@ -13,8 +13,12 @@ tags:
   - "PEFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Make LoRA Great Again: Boosting LoRA with Adaptive Singular Values and Mixture-of-Experts Optimization Alignment
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/](https://papernotes.org/ICML2025/model_compression/make_lora_great_again_boosting_lora_with_adaptive_singular_values_and_mixture-of/)  
 **会议**: ICML 2025  
 **arXiv**: [2502.16894](https://arxiv.org/abs/2502.16894)  
 **代码**: [https://github.com/Facico/GOAT-PEFT](https://github.com/Facico/GOAT-PEFT)  

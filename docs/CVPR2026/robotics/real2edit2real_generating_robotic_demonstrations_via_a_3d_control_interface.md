@@ -13,8 +13,12 @@ tags:
   - "空间泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/real2edit2real_generating_robotic_demonstrations_via_a_3d_control_interface/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Real2Edit2Real: Generating Robotic Demonstrations via a 3D Control Interface
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/real2edit2real_generating_robotic_demonstrations_via_a_3d_control_interface/](https://papernotes.org/CVPR2026/robotics/real2edit2real_generating_robotic_demonstrations_via_a_3d_control_interface/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.19402](https://arxiv.org/abs/2512.19402)  
 **代码**: [https://real2edit2real.github.io/](https://real2edit2real.github.io/) (有，项目主页)  

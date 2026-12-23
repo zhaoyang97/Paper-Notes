@@ -13,8 +13,12 @@ tags:
   - "渐进强度假设"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prune-then-Quantize or Quantize-then-Prune? Understanding the Impact of Compression Order in Joint Model Compression
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/](https://papernotes.org/ICLR2026/model_compression/prune-then-quantize_or_quantize-then-prune_understanding_the_impact_of_compressi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KWtOTMMvKU](https://openreview.net/forum?id=KWtOTMMvKU)  
 **代码**: https://github.com/snudatalab/PQQP  

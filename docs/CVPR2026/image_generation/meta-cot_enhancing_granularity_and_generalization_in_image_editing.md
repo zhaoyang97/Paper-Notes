@@ -13,8 +13,12 @@ tags:
   - "强化学习对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-CoT: Enhancing Granularity and Generalization in Image Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/](https://papernotes.org/CVPR2026/image_generation/meta-cot_enhancing_granularity_and_generalization_in_image_editing/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Meta-CoT_Enhancing_Granularity_and_Generalization_in_Image_Editing_CVPR_2026_paper.html)  
 **代码**: 已开源（论文称 code/benchmark/model 已 release，具体地址待确认）  

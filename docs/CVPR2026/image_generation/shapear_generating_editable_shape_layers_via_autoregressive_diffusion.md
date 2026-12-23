@@ -13,8 +13,12 @@ tags:
   - "RGBA 图层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ShapeAR: Generating Editable Shape Layers via Autoregressive Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/](https://papernotes.org/CVPR2026/image_generation/shapear_generating_editable_shape_layers_via_autoregressive_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chakraborty_ShapeAR_Generating_Editable_Shape_Layers_via_Autoregressive_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  

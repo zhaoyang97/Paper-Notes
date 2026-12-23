@@ -13,8 +13,12 @@ tags:
   - "后门水印"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evading Data Provenance in Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/](https://papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.01074](https://arxiv.org/abs/2508.01074)  
 **代码**: [GitHub](https://github.com/dbsxfz/EscapingDOV)  

@@ -12,8 +12,12 @@ tags:
   - "SmoothGrad"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaptGrad: Adaptive Sampling to Reduce Noise
 
+**网页版**: [https://papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/](https://papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2410.07711](https://arxiv.org/abs/2410.07711)  
 **代码**: [GitHub](https://github.com/AiShare-WHU/AdaptGrad)  

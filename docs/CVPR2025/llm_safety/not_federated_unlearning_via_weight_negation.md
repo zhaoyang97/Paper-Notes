@@ -13,8 +13,12 @@ tags:
   - "模型扰动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NoT: Federated Unlearning via Weight Negation
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/](https://papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.05657](https://arxiv.org/abs/2503.05657)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "风险估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unstitching the Chimera: Frame-Level Risk and Train-Free Mitigation for Video Hallucination
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/](https://papernotes.org/CVPR2026/video_understanding/unstitching_the_chimera_frame-level_risk_and_train-free_mitigation_for_video_hal/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unstitching_the_Chimera_Frame-Level_Risk_and_Train-Free_Mitigation_for_Video_CVPR_2026_paper.html)  
 **领域**: 视频理解 / 多模态VLM / 幻觉缓解  

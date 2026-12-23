@@ -13,8 +13,12 @@ tags:
   - "多语言翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scalable Multilingual Multimodal Machine Translation with Speech-Text Fusion
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/](https://papernotes.org/ICLR2026/audio_speech/scalable_multilingual_multimodal_machine_translation_with_speech-text_fusion/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.21646](https://arxiv.org/abs/2602.21646)  
 **代码**: [https://github.com/yxduir/LLM-SRT](https://github.com/yxduir/LLM-SRT)  

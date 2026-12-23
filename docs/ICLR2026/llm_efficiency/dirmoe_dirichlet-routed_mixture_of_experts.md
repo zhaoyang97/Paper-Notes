@@ -14,8 +14,12 @@ tags:
   - "专家特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DirMoE: Dirichlet-Routed Mixture of Experts
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/](https://papernotes.org/ICLR2026/llm_efficiency/dirmoe_dirichlet-routed_mixture_of_experts/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.09001](https://arxiv.org/abs/2602.09001)  
 **OpenReview**: [https://openreview.net/forum?id=a15cDnzr6r](https://openreview.net/forum?id=a15cDnzr6r)  

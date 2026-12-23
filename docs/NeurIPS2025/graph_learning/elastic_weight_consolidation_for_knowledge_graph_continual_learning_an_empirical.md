@@ -13,8 +13,12 @@ tags:
   - "链接预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Elastic Weight Consolidation for Knowledge Graph Continual Learning: An Empirical Evaluation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/](https://papernotes.org/NeurIPS2025/graph_learning/elastic_weight_consolidation_for_knowledge_graph_continual_learning_an_empirical/)  
 **会议**: NeurIPS 2025 (NORA Workshop)  
 **arXiv**: [2512.01890](https://arxiv.org/abs/2512.01890)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "硬件软件协同设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Otters: An Energy-Efficient Spiking Transformer via Optical Time-to-First-Spike Encoding
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/](https://papernotes.org/ICLR2026/model_compression/otters_an_energy-efficient_spiking_transformer_via_optical_time-to-first-spike_e/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oK0ISeb5Dw](https://openreview.net/forum?id=oK0ISeb5Dw)  
 **代码**: https://github.com/zhangluyan9/ICLR26Otters  

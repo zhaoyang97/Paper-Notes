@@ -13,8 +13,12 @@ tags:
   - "样本评分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Parameter Dynamics to Risk Scoring: Quantifying Sample-Level Safety Degradation in LLM Fine-tuning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/](https://papernotes.org/ICML2026/llm_safety/from_parameter_dynamics_to_risk_scoring_quantifying_sample-level_safety_degradat/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.04572](https://arxiv.org/abs/2605.04572)  
 **代码**: https://github.com/(repo) (有)  

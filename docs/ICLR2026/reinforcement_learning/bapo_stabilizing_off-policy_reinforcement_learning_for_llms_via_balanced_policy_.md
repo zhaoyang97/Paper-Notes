@@ -14,8 +14,12 @@ tags:
   - "LLM 推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BAPO: Stabilizing Off-Policy Reinforcement Learning for LLMs via Balanced Policy Optimization with Adaptive Clipping
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/](https://papernotes.org/ICLR2026/reinforcement_learning/bapo_stabilizing_off-policy_reinforcement_learning_for_llms_via_balanced_policy_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jIeJJqG7dz](https://openreview.net/forum?id=jIeJJqG7dz)  
 **代码**: [https://github.com/WooooDyy/BAPO](https://github.com/WooooDyy/BAPO)  

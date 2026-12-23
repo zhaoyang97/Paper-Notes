@@ -14,8 +14,12 @@ tags:
   - "安全人机交互"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Embodiment Gaps: Deploying Vision-Language-Action Models on Soft Robots
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/](https://papernotes.org/NeurIPS2025/robotics/bridging_embodiment_gaps_deploying_vision-language-action_models_on_soft_robots/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17369](https://arxiv.org/abs/2510.17369)  
 **代码**: [https://huggingface.co/HCSuMoss](https://huggingface.co/HCSuMoss) （开源了首个软体机器人操纵示范数据集）  

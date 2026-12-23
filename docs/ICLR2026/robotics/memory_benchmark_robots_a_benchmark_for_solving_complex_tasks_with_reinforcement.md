@@ -13,8 +13,12 @@ tags:
   - "Partial Observability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Memory, Benchmark & Robots: A Benchmark for Solving Complex Tasks with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/](https://papernotes.org/ICLR2026/robotics/memory_benchmark_robots_a_benchmark_for_solving_complex_tasks_with_reinforcement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9cLPurIZMj](https://openreview.net/forum?id=9cLPurIZMj)  
 **代码**: [https://tinyurl.com/membenchrobots](https://tinyurl.com/membenchrobots) (`pip install mikasa-robo-suite`, MIT)  

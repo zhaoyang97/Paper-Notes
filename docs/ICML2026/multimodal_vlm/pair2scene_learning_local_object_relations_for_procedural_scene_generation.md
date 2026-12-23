@@ -14,8 +14,12 @@ tags:
   - "拒绝采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pair2Scene: Learning Local Object Relations for Procedural Scene Generation
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/](https://papernotes.org/ICML2026/multimodal_vlm/pair2scene_learning_local_object_relations_for_procedural_scene_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2604.11808](https://arxiv.org/abs/2604.11808)  
 **代码**: 无（仅 Project Page）  

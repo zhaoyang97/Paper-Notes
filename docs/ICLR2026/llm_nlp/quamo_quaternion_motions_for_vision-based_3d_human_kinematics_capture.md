@@ -13,8 +13,12 @@ tags:
   - "系统提示引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ConflictScope: Generative Value Conflicts Reveal LLM Priorities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/](https://papernotes.org/ICLR2026/llm_nlp/quamo_quaternion_motions_for_vision-based_3d_human_kinematics_capture/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25369](https://arxiv.org/abs/2509.25369)  
 **代码**: [GitHub](https://github.com/andyjliu/conflictscope)  

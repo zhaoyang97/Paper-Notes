@@ -13,8 +13,12 @@ tags:
   - "DINOv2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Implicit Aggregation: Robust Image Representation for Place Recognition in the Transformer Era
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/](https://papernotes.org/NeurIPS2025/llm_nlp/towards_implicit_aggregation_robust_image_representation_for_place_recognition_i/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06024](https://arxiv.org/abs/2511.06024)  
 **代码**: [GitHub](https://github.com/lu-feng/image)  

@@ -14,8 +14,12 @@ tags:
   - "全原子模拟"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSim: A Unified Simulator for Time-Coarsened Dynamics of Biomolecules
 
+**网页版**: [https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/](https://papernotes.org/ICML2025/computational_biology/unisim_a_unified_simulator_for_time-coarsened_dynamics_of_biomolecules/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.03157](https://arxiv.org/abs/2506.03157)  
 **代码**: [https://github.com/yaledeus/UniSim](https://github.com/yaledeus/UniSim)  

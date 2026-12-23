@@ -14,8 +14,12 @@ tags:
   - "伪有限空间"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconstruction and Secrecy under Approximate Distance Queries
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/](https://papernotes.org/NeurIPS2025/llm_safety/reconstruction_and_secrecy_under_approximate_distance_queries/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.06461](https://arxiv.org/abs/2511.06461)  
 **作者**: Shay Moran (Technion & Google Research), Elizaveta Nesterova (Technion)  

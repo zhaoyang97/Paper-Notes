@@ -13,8 +13,12 @@ tags:
   - "黑盒攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Untraceable DeepFakes via Traceable Fingerprint Elimination
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/](https://papernotes.org/ICLR2026/aigc_detection/untraceable_deepfakes_via_traceable_fingerprint_elimination/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LkWsQ3Tawx](https://openreview.net/forum?id=LkWsQ3Tawx)  
 **领域**: AIGC检测 / 深度伪造溯源 / 对抗攻击  

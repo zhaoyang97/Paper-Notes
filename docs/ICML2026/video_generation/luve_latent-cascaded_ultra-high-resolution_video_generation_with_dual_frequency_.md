@@ -13,8 +13,12 @@ tags:
   - "级联架构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LuVe: Latent-Cascaded Ultra-High-Resolution Video Generation with Dual Frequency Experts
 
+**网页版**: [https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/](https://papernotes.org/ICML2026/video_generation/luve_latent-cascaded_ultra-high-resolution_video_generation_with_dual_frequency_/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11564](https://arxiv.org/abs/2602.11564)  
 **代码**: 待确认  

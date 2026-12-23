@@ -13,8 +13,12 @@ tags:
   - "稀疏化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/stun_moe_pruning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STUN: Structured-Then-Unstructured Pruning for Scalable MoE Pruning
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/stun_moe_pruning/](https://papernotes.org/ACL2025/model_compression/stun_moe_pruning/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.06211](https://arxiv.org/abs/2409.06211)  
 **代码**: [https://github.com/thnkinbtfly/STUN](https://github.com/thnkinbtfly/STUN)  

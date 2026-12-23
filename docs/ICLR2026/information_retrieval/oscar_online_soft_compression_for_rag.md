@@ -13,8 +13,12 @@ tags:
   - "重排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSCAR: Online Soft Compression for RAG
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/](https://papernotes.org/ICLR2026/information_retrieval/oscar_online_soft_compression_for_rag/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ideKAUWvFE](https://openreview.net/forum?id=ideKAUWvFE)  
 **代码**: https://github.com/naver/pisco （模型权重 naver/oscar）  

@@ -12,8 +12,12 @@ tags:
   - "跨任务泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors
 
+**网页版**: [https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/](https://papernotes.org/AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核验）  
 **arXiv**: [2612.10898](https://arxiv.org/abs/2612.10898)  
 **领域**: 计算生物学  

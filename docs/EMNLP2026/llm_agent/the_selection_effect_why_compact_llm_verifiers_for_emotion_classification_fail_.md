@@ -13,8 +13,12 @@ tags:
   - "分流共形预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Selection Effect: Why Compact LLM Verifiers for Emotion Classification Fail Behind Encoder Confidence Gates
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/](https://papernotes.org/EMNLP2026/llm_agent/the_selection_effect_why_compact_llm_verifiers_for_emotion_classification_fail_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1049/)  
 **代码**: [https://github.com/tikhomirovd/selective-emotion-classification](https://github.com/tikhomirovd/selective-emotion-classification)  

@@ -13,8 +13,12 @@ tags:
   - "缺失模态"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCER: Robust Multimodal Fusion via Dual-Stage Compression and Energy-Based Reconstruction
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/](https://papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04904](https://arxiv.org/abs/2602.04904)  
 **代码**: 即将在 GitHub 开源（论文承诺）  

@@ -12,8 +12,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdaDrive: Self-Adaptive Slow-Fast System for Language-Grounded Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/](https://papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/)  
 **会议**: ICCV 2025  
 **arXiv**: [2511.06253](https://arxiv.org/abs/2511.06253)  
 **代码**: [https://github.com/ReaFly/AdaDrive](https://github.com/ReaFly/AdaDrive)  

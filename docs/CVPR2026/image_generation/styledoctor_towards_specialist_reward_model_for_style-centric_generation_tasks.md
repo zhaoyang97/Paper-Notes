@@ -13,8 +13,12 @@ tags:
   - "偏好学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleDoctor: Towards Specialist Reward Model for Style-centric Generation Tasks
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/](https://papernotes.org/CVPR2026/image_generation/styledoctor_towards_specialist_reward_model_for_style-centric_generation_tasks/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_StyleDoctor_Towards_Specialist_Reward_Model_for_Style-centric_Generation_Tasks_CVPR_2026_paper.html)  
 **代码**: https://github.com/Xilin-He/StyleDoctor （论文标注「Dataset and code are available」，仓库地址 ⚠️ 以原文为准）  

@@ -13,8 +13,12 @@ tags:
   - "3D对应关系"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geo-ID: Test-Time Geometric Consensus for Cross-View Consistent Intrinsics
 
+**网页版**: [https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/](https://papernotes.org/ECCV2026/3d_reconstruction/geo-id_test-time_geometric_consensus_for_cross-view_consistent_intrinsics/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.13859](https://arxiv.org/abs/2603.13859)  
 **代码**: 无（项目页含待发布说明 [https://alaradirik.github.io/geoid/](https://alaradirik.github.io/geoid/)）  

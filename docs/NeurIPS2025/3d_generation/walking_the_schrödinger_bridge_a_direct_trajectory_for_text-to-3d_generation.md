@@ -13,8 +13,12 @@ tags:
   - "3D高斯溅射"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking the Schrödinger Bridge: A Direct Trajectory for Text-to-3D Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/](https://papernotes.org/NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.05609](https://arxiv.org/abs/2511.05609)  
 **代码**: [GitHub](https://github.com/emmaleee789/TraCe.git)  

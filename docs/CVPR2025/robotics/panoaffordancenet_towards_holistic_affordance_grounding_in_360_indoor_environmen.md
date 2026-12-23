@@ -13,8 +13,12 @@ tags:
   - "one-shot学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PanoAffordanceNet: Towards Holistic Affordance Grounding in 360° Indoor Environments
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/](https://papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.09760](https://arxiv.org/abs/2603.09760)  
 **代码**: [https://github.com/GL-ZHU925/PanoAffordanceNet](https://github.com/GL-ZHU925/PanoAffordanceNet)  

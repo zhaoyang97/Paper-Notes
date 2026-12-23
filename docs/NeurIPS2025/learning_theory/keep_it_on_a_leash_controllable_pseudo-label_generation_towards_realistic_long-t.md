@@ -13,8 +13,12 @@ tags:
   - "Logit Adjustment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/](https://papernotes.org/NeurIPS2025/learning_theory/keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.03993](https://arxiv.org/abs/2510.03993)  
 **代码**: [https://github.com/yaxinhou/CPG](https://github.com/yaxinhou/CPG)  

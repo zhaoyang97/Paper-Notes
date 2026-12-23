@@ -13,8 +13,12 @@ tags:
   - "梯度猜想"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Convergence Direction of Gradient Descent
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/](https://papernotes.org/ICLR2026/optimization/on_the_convergence_direction_of_gradient_descent/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3U6wH7uAPZ](https://openreview.net/forum?id=3U6wH7uAPZ)  
 **代码**: 待确认  

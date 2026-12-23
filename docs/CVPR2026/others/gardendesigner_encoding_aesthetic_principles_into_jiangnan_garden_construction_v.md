@@ -12,8 +12,12 @@ tags:
   - "布局优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GardenDesigner: Encoding Aesthetic Principles into Jiangnan Garden Construction via a Chain of Agents
 
+**网页版**: [https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/](https://papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.01777](https://arxiv.org/abs/2604.01777)  
 **代码**: [https://github.com/monad-cube/GardenDesigner](https://github.com/monad-cube/GardenDesigner)  

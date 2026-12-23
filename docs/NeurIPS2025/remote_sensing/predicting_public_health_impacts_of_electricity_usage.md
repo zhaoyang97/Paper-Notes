@@ -13,8 +13,12 @@ tags:
   - "电动汽车充电优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Predicting Public Health Impacts of Electricity Usage
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/](https://papernotes.org/NeurIPS2025/remote_sensing/predicting_public_health_impacts_of_electricity_usage/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.22031](https://arxiv.org/abs/2511.22031)  
 **代码**: [https://github.com/Ren-Research/Health-Impact-Predictor](https://github.com/Ren-Research/Health-Impact-Predictor)  

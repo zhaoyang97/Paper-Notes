@@ -12,8 +12,12 @@ tags:
   - "工作记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harnessing MLLMs through Stateful Active Perception for 3D Fine-Grained Embodied Reasoning
 
+**网页版**: [https://papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/](https://papernotes.org/AAAI2027/vlm_reasoning/harnessing_mllms_through_stateful_active_perception_for_3d_fine-grained_embodied/)  
 **会议**: AAAI2027  
 **arXiv**: [2612.07823](https://arxiv.org/abs/2612.07823)  
 **领域**: VLM Reasoning  

@@ -13,8 +13,12 @@ tags:
   - "深度估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVSMamba: Multi-View Stereo with State Space Model
 
+**网页版**: [https://papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/](https://papernotes.org/NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.01315](https://arxiv.org/abs/2511.01315)  
 **代码**: [https://github.com/JianfeiJ/MVSMamba](https://github.com/JianfeiJ/MVSMamba)  

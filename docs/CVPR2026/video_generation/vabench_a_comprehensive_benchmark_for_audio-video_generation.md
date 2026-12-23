@@ -13,8 +13,12 @@ tags:
   - "MLLM 评判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VABench: A Comprehensive Benchmark for Audio-Video Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/](https://papernotes.org/CVPR2026/video_generation/vabench_a_comprehensive_benchmark_for_audio-video_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hua_VABench_A_Comprehensive_Benchmark_for_Audio-Video_Generation_CVPR_2026_paper.html)  
 **代码**: 待确认  

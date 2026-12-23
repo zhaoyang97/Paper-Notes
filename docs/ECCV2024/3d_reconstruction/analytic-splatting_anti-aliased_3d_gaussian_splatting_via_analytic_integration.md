@@ -13,8 +13,12 @@ tags:
   - "Multi-Scale"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Analytic-Splatting: Anti-Aliased 3D Gaussian Splatting via Analytic Integration
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/](https://papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11056](https://arxiv.org/abs/2403.11056)  
 **代码**: [https://lzhnb.github.io/project-pages/analytic-splatting/](https://lzhnb.github.io/project-pages/analytic-splatting/)  

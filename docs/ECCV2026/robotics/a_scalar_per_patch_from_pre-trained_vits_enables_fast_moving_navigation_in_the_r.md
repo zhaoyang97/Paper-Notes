@@ -13,8 +13,12 @@ tags:
   - "sim2real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A scalar per patch from pre-trained ViTs enables fast moving navigation in the real world
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/](https://papernotes.org/ECCV2026/robotics/a_scalar_per_patch_from_pre-trained_vits_enables_fast_moving_navigation_in_the_r/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.21216](https://arxiv.org/abs/2606.21216)   
 **代码**: 未在正文提及  

@@ -13,8 +13,12 @@ tags:
   - "信息混合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LeapFactual: Reliable Visual Counterfactual Explanation Using Conditional Flow Matching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/](https://papernotes.org/NeurIPS2025/image_generation/leapfactual_reliable_visual_counterfactual_explanation_using_conditional_flow_ma/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.14623](https://arxiv.org/abs/2510.14623)  
 **代码**: [GitHub](https://github.com/caicairay/LeapFactual)  

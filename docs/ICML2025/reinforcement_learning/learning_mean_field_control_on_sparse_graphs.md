@@ -12,8 +12,12 @@ tags:
   - "graphon"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Mean Field Control on Sparse Graphs
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/](https://papernotes.org/ICML2025/reinforcement_learning/learning_mean_field_control_on_sparse_graphs/)  
 **会议**: ICML2025  
 **arXiv**: [2501.17079](https://arxiv.org/abs/2501.17079)  
 **作者**: Christian Fabian, Kai Cui, Heinz Koeppl (TU Darmstadt)

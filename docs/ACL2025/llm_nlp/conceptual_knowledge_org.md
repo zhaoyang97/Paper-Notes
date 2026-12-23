@@ -13,8 +13,12 @@ tags:
   - "Cognitive Plausibility"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Humans and LLMs Organize Conceptual Knowledge: Exploring Subordinate Categories in Italian
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/](https://papernotes.org/ACL2025/llm_nlp/conceptual_knowledge_org/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21301](https://arxiv.org/abs/2505.21301)  
 **代码**: 无（数据集公开在 GitHub 和 OSF）  

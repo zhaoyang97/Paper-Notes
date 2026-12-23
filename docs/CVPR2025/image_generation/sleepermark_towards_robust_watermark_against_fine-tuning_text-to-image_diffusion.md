@@ -13,8 +13,12 @@ tags:
   - "黑盒检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-Image Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/](https://papernotes.org/CVPR2025/image_generation/sleepermark_towards_robust_watermark_against_fine-tuning_text-to-image_diffusion/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.04852](https://arxiv.org/abs/2412.04852)  
 **代码**: [https://github.com/taco-group/SleeperMark](https://github.com/taco-group/SleeperMark)  

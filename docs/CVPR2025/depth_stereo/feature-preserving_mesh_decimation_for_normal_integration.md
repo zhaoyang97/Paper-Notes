@@ -13,8 +13,12 @@ tags:
   - "Delaunay triangulation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Feature-Preserving Mesh Decimation for Normal Integration
 
+**网页版**: [https://papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/](https://papernotes.org/CVPR2025/depth_stereo/feature-preserving_mesh_decimation_for_normal_integration/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.00867](https://arxiv.org/abs/2504.00867)  
 **代码**: [https://moritzheep.github.io/anisotropic-screen-meshing](https://moritzheep.github.io/anisotropic-screen-meshing)  

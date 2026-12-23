@@ -13,8 +13,12 @@ tags:
   - "少步推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zero-Shot Image Restoration Using Few-Step Guidance of Consistency Models (and Beyond)
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/](https://papernotes.org/CVPR2025/image_generation/zero-shot_image_restoration_using_few-step_guidance_of_consistency_models_and_be/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.20596](https://arxiv.org/abs/2412.20596)  
 **代码**: [https://github.com/tirer-lab/CM4IR](https://github.com/tirer-lab/CM4IR)  

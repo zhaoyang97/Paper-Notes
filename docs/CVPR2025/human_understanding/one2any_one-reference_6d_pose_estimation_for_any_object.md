@@ -13,8 +13,12 @@ tags:
   - "VQVAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One2Any: One-Reference 6D Pose Estimation for Any Object
 
+**网页版**: [https://papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/](https://papernotes.org/CVPR2025/human_understanding/one2any_one-reference_6d_pose_estimation_for_any_object/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.04109](https://arxiv.org/abs/2505.04109)  
 **代码**: [https://github.com/lmy1001/One2Any](https://github.com/lmy1001/One2Any)  

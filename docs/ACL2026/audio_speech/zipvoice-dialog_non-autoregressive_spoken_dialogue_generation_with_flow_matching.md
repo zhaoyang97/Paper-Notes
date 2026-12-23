@@ -13,8 +13,12 @@ tags:
   - "课程学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ZipVoice-Dialog: Non-Autoregressive Spoken Dialogue Generation with Flow Matching
 
+**网页版**: [https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/](https://papernotes.org/ACL2026/audio_speech/zipvoice-dialog_non-autoregressive_spoken_dialogue_generation_with_flow_matching/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2507.09318](https://arxiv.org/abs/2507.09318)  
 **代码**: [https://github.com/k2-fsa/ZipVoice](https://github.com/k2-fsa/ZipVoice)  

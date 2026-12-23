@@ -12,8 +12,12 @@ tags:
   - "gated delta rule"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GDKVM: Echocardiography Video Segmentation via Spatiotemporal Key-Value Memory with Gated Delta Rule
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/](https://papernotes.org/ICCV2025/medical_imaging/gdkvm_echocardiography_video_segmentation_via_spatiotemporal_key-value_memory_wi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2512.10252](https://arxiv.org/abs/2512.10252)  
 **代码**: [https://github.com/wangrui2025/GDKVM](https://github.com/wangrui2025/GDKVM)  

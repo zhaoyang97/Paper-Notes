@@ -12,8 +12,12 @@ tags:
   - "Actor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deep Learning for Continuous-Time Stochastic Control with Jumps
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/](https://papernotes.org/NeurIPS2025/others/deep_learning_for_continuous-time_stochastic_control_with_jumps/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.15602](https://arxiv.org/abs/2505.15602)  
 **代码**: [GitHub](https://github.com/jdupret97/Deep-Learning-for-CT-Stochastic-Control-with-Jumps)  

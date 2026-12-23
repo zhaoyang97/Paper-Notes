@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Partial Action Replacement: Tackling Distribution Shift in Offline MARL
 
+**网页版**: [https://papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/](https://papernotes.org/AAAI2026/reinforcement_learning/partial_action_replacement_tackling_distribution_shift_in_offline_marl/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07629](https://arxiv.org/abs/2511.07629)  
 **代码**: 无  

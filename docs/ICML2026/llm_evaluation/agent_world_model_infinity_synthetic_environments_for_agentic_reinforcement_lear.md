@@ -13,8 +13,12 @@ tags:
   - "可执行世界模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/](https://papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/)  
 **会议**: ICML2026  
 **arXiv**: [2602.10090](https://arxiv.org/abs/2602.10090)  
 **代码**: https://github.com/Snowflake-Labs/agent-world-model  

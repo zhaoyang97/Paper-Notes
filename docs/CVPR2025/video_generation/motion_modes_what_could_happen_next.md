@@ -13,8 +13,12 @@ tags:
   - "图像到视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Modes: What Could Happen Next?
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/](https://papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00148](https://arxiv.org/abs/2412.00148)  
 **代码**: [https://motionmodes.github.io](https://motionmodes.github.io)  

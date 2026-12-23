@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HierEdit: Region-Aware Hierarchical Diffusion for Efficient High-Resolution Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/](https://papernotes.org/CVPR2026/image_generation/hieredit_region-aware_hierarchical_diffusion_for_efficient_high-resolution_editi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_HierEdit_Region-Aware_Hierarchical_Diffusion_for_Efficient_High-Resolution_Editing_CVPR_2026_paper.html)  
 **代码**: 待确认（论文提供 Project Page）  

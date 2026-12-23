@@ -13,8 +13,12 @@ tags:
   - "MLLM微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Guided Mixing for MLLM Adaptation
 
+**网页版**: [https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/](https://papernotes.org/ECCV2026/multimodal_vlm/curvature-guided_mixing_for_mllm_adaptation/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.24963](https://arxiv.org/abs/2606.24963)  
 **代码**: [https://github.com/zzsyjl/CGM-ECCV-2026](https://github.com/zzsyjl/CGM-ECCV-2026)  

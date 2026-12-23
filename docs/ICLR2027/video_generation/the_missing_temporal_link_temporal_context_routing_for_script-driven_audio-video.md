@@ -13,8 +13,12 @@ tags:
   - "跨模态注意力偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation
 
+**网页版**: [https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/](https://papernotes.org/ICLR2027/video_generation/the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.02367](https://arxiv.org/abs/2609.02367)  
 **OpenReview**: [https://openreview.net/forum?id=c0FkT35ydc](https://openreview.net/forum?id=c0FkT35ydc)  

@@ -13,8 +13,12 @@ tags:
   - "流式KV缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/teaching_video_generators_to_remember_eliciting_dynamic_memory_for_out-of-sight_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Video Generators to Remember: Eliciting Dynamic Memory for Out-of-Sight State Evolution
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/teaching_video_generators_to_remember_eliciting_dynamic_memory_for_out-of-sight_/](https://papernotes.org/NeurIPS2026/video_generation/teaching_video_generators_to_remember_eliciting_dynamic_memory_for_out-of-sight_/)  
 **会议**: NeurIPS2026  
 **arXiv**: [2605.25333](https://arxiv.org/abs/2605.25333)  
 **领域**: 视频生成  

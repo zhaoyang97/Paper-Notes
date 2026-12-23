@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EEdit: Rethinking the Spatial and Temporal Redundancy for Efficient Image Editing
+
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/](https://papernotes.org/ICCV2025/image_generation/eedit_rethinking_the_spatial_and_temporal_redundancy_for_efficient_image_editing/)  
 
 ## 元信息
 - **会议**: ICCV 2025

@@ -16,8 +16,12 @@ tags:
   - "对角线性网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Never Saddle for Reparameterized Steepest Descent as Mirror Flow
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/](https://papernotes.org/ICLR2026/optimization/never_saddle_for_reparameterized_steepest_descent_as_mirror_flow/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YgudIlQ9nC](https://openreview.net/forum?id=YgudIlQ9nC)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "流式传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Motion Matters: Compact Gaussian Streaming for Free-Viewpoint Video Reconstruction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/](https://papernotes.org/NeurIPS2025/3d_reconstruction/motion_matters_compact_gaussian_streaming_for_free-viewpoint_video_reconstructio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.16533](https://arxiv.org/abs/2505.16533)  
 **代码**: [项目主页](https://chenjiacong-1005.github.io/ComGS/)  

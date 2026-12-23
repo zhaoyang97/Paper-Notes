@@ -13,8 +13,12 @@ tags:
   - "稀疏计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/](https://papernotes.org/ACL2026/vlm_efficiency/regate_learning_faster_and_better_with_fewer_tokens_in_mllms/)  
 **会议**: ACL 2026  
 **arXiv**: [2507.21420](https://arxiv.org/abs/2507.21420)  
 **代码**: https://people-robots.github.io/regate (项目页)  

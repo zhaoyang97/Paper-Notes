@@ -13,8 +13,12 @@ tags:
   - "OLMo 2"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/](https://papernotes.org/ICLR2027/llm_safety/olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.02986](https://arxiv.org/abs/2610.02986)  
 **OpenReview**: [https://openreview.net/forum?id=YD3P9EI37h](https://openreview.net/forum?id=YD3P9EI37h)  

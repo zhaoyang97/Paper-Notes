@@ -13,8 +13,12 @@ tags:
   - "结构平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data
 
+**网页版**: [https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/](https://papernotes.org/ICLR2027/self_supervised/rethinking_representation_geometry_in_supervised_contrastive_learning_under_long/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.32039](https://arxiv.org/abs/2610.32039)  
 **OpenReview**: [https://openreview.net/forum?id=1gOKz5MrW4](https://openreview.net/forum?id=1gOKz5MrW4)  

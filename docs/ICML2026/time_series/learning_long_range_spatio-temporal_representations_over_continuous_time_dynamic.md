@@ -12,8 +12,12 @@ tags:
   - "时空表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Long Range Spatio-Temporal Representations over Continuous Time Dynamic Graphs with State Space Models
 
+**网页版**: [https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/](https://papernotes.org/ICML2026/time_series/learning_long_range_spatio-temporal_representations_over_continuous_time_dynamic/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.04672](https://arxiv.org/abs/2606.04672)  
 **代码**: 待确认  

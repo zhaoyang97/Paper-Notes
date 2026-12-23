@@ -13,8 +13,12 @@ tags:
   - "训练-推理差异"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context-Enhanced Memory-Refined Transformer for Online Action Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/](https://papernotes.org/CVPR2025/video_understanding/context-enhanced_memory-refined_transformer_for_online_action_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18359](https://arxiv.org/abs/2503.18359)  
 **代码**: [GitHub](https://github.com/pangzhan27/CMeRT)  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineMatch: Aspect-based Fine-grained Image and Text Mismatch Detection and Correction
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)  
 **会议**: ECCV 2024  
 **arXiv**: [2404.14715](https://arxiv.org/abs/2404.14715)  
 **代码**: [项目页](https://hanghuacs.github.io/finematch/)  

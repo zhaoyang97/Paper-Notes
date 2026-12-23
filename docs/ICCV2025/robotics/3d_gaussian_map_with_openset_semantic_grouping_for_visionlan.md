@@ -13,8 +13,12 @@ tags:
   - "场景表示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/](https://papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/)  
 **会议**: ICCV 2025  
 **CVF**: [论文PDF](https://openaccess.thecvf.com/content/ICCV2025/papers/Gao_3D_Gaussian_Map_with_Open-Set_Semantic_Grouping_for_Vision-Language_Navigation_ICCV_2025_paper.pdf)  
 **代码**: [GitHub](https://github.com/Gaozzzz/3D-Gaussian-Map-VLN)（代码暂未释放，仅README）  

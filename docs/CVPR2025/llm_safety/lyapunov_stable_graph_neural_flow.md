@@ -13,8 +13,12 @@ tags:
   - "控制理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyapunov Stable Graph Neural Flow
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/](https://papernotes.org/CVPR2025/llm_safety/lyapunov_stable_graph_neural_flow/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12557](https://arxiv.org/abs/2603.12557)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "提示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReCall: Library-Like Behavior In Language Models is Enhanced by Self-Referencing Causal Cycles
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/](https://papernotes.org/ACL2025/llm_nlp/library-like_behavior_in_language_models_is_enhanced_by_self-referencing_causal_/)  
 **会议**: ACL2025  
 **arXiv**: [2501.13491](https://arxiv.org/abs/2501.13491)  
 **代码**: [samunaai/remember](https://github.com/samunaai/remember)  

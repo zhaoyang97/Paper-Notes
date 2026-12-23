@@ -13,8 +13,12 @@ tags:
   - "基准评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02024](https://arxiv.org/abs/2603.02024)  
 **代码**: [项目页面](https://mmr-life-bench.github.io/)  

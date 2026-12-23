@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DySeT: A Dynamic Masked Self-distillation Approach for Robust Trajectory Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/](https://papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 自动驾驶  

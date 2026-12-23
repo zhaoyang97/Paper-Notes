@@ -13,8 +13,12 @@ tags:
   - "关系数据库"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models are Good Relational Learners
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/](https://papernotes.org/ACL2025/llm_nlp/large_language_models_are_good_relational_learners/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.05725](https://arxiv.org/abs/2506.05725)  
 **代码**: [GitHub](https://github.com/smiles724/Rel-LLM)  

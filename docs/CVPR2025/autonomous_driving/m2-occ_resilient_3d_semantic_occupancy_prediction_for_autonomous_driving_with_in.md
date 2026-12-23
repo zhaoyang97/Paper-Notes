@@ -14,8 +14,12 @@ tags:
   - "环视相机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M²-Occ: Resilient 3D Semantic Occupancy Prediction for Autonomous Driving with Incomplete Camera Inputs
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/](https://papernotes.org/CVPR2025/autonomous_driving/m2-occ_resilient_3d_semantic_occupancy_prediction_for_autonomous_driving_with_in/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.09737](https://arxiv.org/abs/2603.09737)  
 **代码**: [GitHub](https://github.com/qixi7up/M2-Occ)  

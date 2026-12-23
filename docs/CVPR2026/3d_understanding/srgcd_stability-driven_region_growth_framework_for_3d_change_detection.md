@@ -13,8 +13,12 @@ tags:
   - "受控注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SRGCD: Stability-Driven Region Growth Framework for 3D Change Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/](https://papernotes.org/CVPR2026/3d_understanding/srgcd_stability-driven_region_growth_framework_for_3d_change_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_SRGCD_Stability-Driven_Region_Growth_Framework_for_3D_Change_Detection_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "重光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARM: Appearance Reconstruction Model for Relightable 3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/](https://papernotes.org/CVPR2025/3d_reconstruction/arm_appearance_reconstruction_model_for_relightable_3d_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.10825](https://arxiv.org/abs/2411.10825)  
 **代码**: [https://arm-aigc.github.io](https://arm-aigc.github.io)  

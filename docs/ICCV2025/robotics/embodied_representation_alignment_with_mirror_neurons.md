@@ -13,8 +13,12 @@ tags:
   - "对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Representation Alignment with Mirror Neurons
 
+**网页版**: [https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/](https://papernotes.org/ICCV2025/robotics/embodied_representation_alignment_with_mirror_neurons/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.21136](https://arxiv.org/abs/2509.21136)  
 **代码**: 无  

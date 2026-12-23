@@ -13,8 +13,12 @@ tags:
   - "端到端对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMoVA: Empowering Language Models to See, Hear and Speak with Vivid Emotions
 
+**网页版**: [https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/](https://papernotes.org/CVPR2025/audio_speech/emova_empowering_language_models_to_see_hear_and_speak_with_vivid_emotions/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.18042](https://arxiv.org/abs/2409.18042)  
 **代码**: [https://emova-ollm.github.io/](https://emova-ollm.github.io/)  

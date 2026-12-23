@@ -13,8 +13,12 @@ tags:
   - "Matbench-Discovery"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MatRIS: Toward Reliable and Efficient Pretrained Machine Learning Interatomic Potentials
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/](https://papernotes.org/ICLR2026/physics/matris_toward_reliable_and_efficient_pretrained_machine_learning_interatomic_pot/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5xBT5Ziute](https://openreview.net/forum?id=5xBT5Ziute)  
 **代码**: 待确认  

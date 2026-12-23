@@ -13,8 +13,12 @@ tags:
   - "度量学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Debiased Dual-Invariant Defense for Adversarially Robust Person Re-Identification
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/](https://papernotes.org/AAAI2026/autonomous_driving/debiased_dual-invariant_defense_for_adversarially_robust_person_re-identificatio/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.09933](https://arxiv.org/abs/2511.09933)  
 **代码**: [有](https://github.com/zchuanqi/DDDefense-ReID)  

@@ -12,8 +12,12 @@ tags:
   - "任务特化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression of Vision Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/](https://papernotes.org/ICLR2027/model_compression/carve_vfm_carving_specialists_out_of_generalists_automatic_task-specific_compres/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16813](https://arxiv.org/abs/2610.16813)  
 **OpenReview**: [https://openreview.net/forum?id=mztlVxoA85](https://openreview.net/forum?id=mztlVxoA85)  

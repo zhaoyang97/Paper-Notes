@@ -13,8 +13,12 @@ tags:
   - "黑盒LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Textual Bayes: Quantifying Prompt Uncertainty in LLM-based Systems
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/](https://papernotes.org/ICLR2026/llm_evaluation/textual_bayes_quantifying_prompt_uncertainty_in_llm-based_systems/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VPmsAr1OTl](https://openreview.net/forum?id=VPmsAr1OTl)  
 **领域**: LLM评估 / 不确定性量化  

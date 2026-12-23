@@ -13,8 +13,12 @@ tags:
   - "UCB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIT-BO: High-Dimensional Bayesian Optimization with Tabular Foundation Models
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/](https://papernotes.org/ICLR2026/optimization/git-bo_high-dimensional_bayesian_optimization_with_tabular_foundation_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9iTdKS4SRQ](https://openreview.net/forum?id=9iTdKS4SRQ)  
 **代码**: 待公开  

@@ -13,8 +13,12 @@ tags:
   - "SAM适配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SegAnyPET: Universal Promptable Segmentation from Positron Emission Tomography Images
 
+**网页版**: [https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/](https://papernotes.org/ICCV2025/medical_imaging/seganypet_universal_promptable_segmentation_from_positron_emission_tomography_im/)  
 **会议**: ICCV 2025  
 **arXiv**: [2502.14351](https://arxiv.org/abs/2502.14351)  
 **代码**: [https://github.com/](https://github.com/) (项目页面将公开)  

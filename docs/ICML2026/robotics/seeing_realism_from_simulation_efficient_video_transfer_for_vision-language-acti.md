@@ -13,8 +13,12 @@ tags:
   - "Coreset 采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Seeing Realism from Simulation: Efficient Video Transfer for Vision-Language-Action Data Augmentation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/](https://papernotes.org/ICML2026/robotics/seeing_realism_from_simulation_efficient_video_transfer_for_vision-language-acti/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.02757](https://arxiv.org/abs/2605.02757)  
 **代码**: 公开（论文末附 CODE 链接）  

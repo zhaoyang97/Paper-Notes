@@ -13,8 +13,12 @@ tags:
   - "自适应损失重加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3A-VLA: Abstraction-Aligned Action Learning for Vision-Language Agents in 3D Game Worlds
 
+**网页版**: [https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/](https://papernotes.org/NeurIPS2026/multimodal_vlm/3a_vla_abstraction_aligned_action_learni/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.02212](https://arxiv.org/abs/2602.02212)  
 **项目主页**: [https://3a-vla.github.io/](https://3a-vla.github.io/)  

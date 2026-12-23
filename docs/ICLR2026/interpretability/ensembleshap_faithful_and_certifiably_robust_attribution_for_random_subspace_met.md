@@ -13,8 +13,12 @@ tags:
   - "解释保持攻击"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EnsembleSHAP: Faithful and Certifiably Robust Attribution for Random Subspace Method
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/](https://papernotes.org/ICLR2026/interpretability/ensembleshap_faithful_and_certifiably_robust_attribution_for_random_subspace_met/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u0UjdCMPLc](https://openreview.net/forum?id=u0UjdCMPLc)  
 **代码**: https://github.com/Wang-Yanting/EnsembleSHAP  

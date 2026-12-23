@@ -13,8 +13,12 @@ tags:
   - "代码评测基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/](https://papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.37233](https://arxiv.org/abs/2609.37233)  
 **OpenReview**: [https://openreview.net/forum?id=gQNIsKfOh5](https://openreview.net/forum?id=gQNIsKfOh5)  

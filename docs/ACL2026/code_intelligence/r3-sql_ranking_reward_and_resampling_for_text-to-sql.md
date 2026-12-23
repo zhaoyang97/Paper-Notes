@@ -13,8 +13,12 @@ tags:
   - "位置偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R$^3$-SQL: Ranking Reward and Resampling for Text-to-SQL
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/](https://papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2604.25325](https://arxiv.org/abs/2604.25325)  
 **代码**: 未开源  

@@ -13,8 +13,12 @@ tags:
   - "Nash均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Solving Continuous Mean Field Games: Deep Reinforcement Learning for Non-Stationary Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/](https://papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.22158](https://arxiv.org/abs/2510.22158)  
 **代码**: 暂无  

@@ -13,8 +13,12 @@ tags:
   - "contextual blindness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # M2S: Multi-turn to Single-turn jailbreak in Red Teaming for LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/](https://papernotes.org/ACL2025/llm_alignment/m2s_multiturn_to_singleturn_jailbreak_in/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04856](https://arxiv.org/abs/2503.04856)  
 **代码**: [https://github.com/Junuha/M2S_DATA](https://github.com/Junuha/M2S_DATA)  

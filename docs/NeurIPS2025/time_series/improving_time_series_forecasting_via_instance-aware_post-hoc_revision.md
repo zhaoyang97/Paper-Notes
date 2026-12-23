@@ -13,8 +13,12 @@ tags:
   - "长尾分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Time Series Forecasting via Instance-aware Post-hoc Revision (PIR)
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/](https://papernotes.org/NeurIPS2025/time_series/improving_time_series_forecasting_via_instance-aware_post-hoc_revision/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.23583](https://arxiv.org/abs/2505.23583)  
 **代码**: [https://github.com/icantnamemyself/PIR](https://github.com/icantnamemyself/PIR)  

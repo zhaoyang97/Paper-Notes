@@ -13,8 +13,12 @@ tags:
   - "文本到视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoDPO: Omni-Preference Alignment for Video Diffusion Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/](https://papernotes.org/CVPR2025/video_generation/videodpo_omni-preference_alignment_for_video_diffusion_generation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.14167](https://arxiv.org/abs/2412.14167)  
 **代码**: [https://videodpo.github.io/](https://videodpo.github.io/)  

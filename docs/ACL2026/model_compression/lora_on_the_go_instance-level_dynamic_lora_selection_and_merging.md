@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA on the Go: Instance-level Dynamic LoRA Selection and Merging
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/](https://papernotes.org/ACL2026/model_compression/lora_on_the_go_instance-level_dynamic_lora_selection_and_merging/)  
 **会议**: ACL 2026  
 **arXiv**: [2511.07129](https://arxiv.org/abs/2511.07129)  
 **代码**: [GitHub](https://github.com/archon159/LoGo)  

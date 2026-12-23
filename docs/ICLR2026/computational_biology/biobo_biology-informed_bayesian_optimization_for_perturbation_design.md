@@ -14,8 +14,12 @@ tags:
   - "CRISPR Screen"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BioBO: Biology-informed Bayesian Optimization for Perturbation Design
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/](https://papernotes.org/ICLR2026/computational_biology/biobo_biology-informed_bayesian_optimization_for_perturbation_design/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CF3kJrAwmV](https://openreview.net/forum?id=CF3kJrAwmV)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "跨距离检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Walking Further: Semantic-aware Multimodal Gait Recognition Under Long-Range Conditions
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/](https://papernotes.org/AAAI2026/autonomous_driving/walking_further_semantic-aware_multimodal_gait_recognition_under_long-range_cond/)  
 **会议**: AAAI 2026  
 **arXiv**: [2603.14189](https://arxiv.org/abs/2603.14189)  
 **代码**: [github.com/O-VIGIA/LRGait](https://github.com/O-VIGIA/LRGait)  

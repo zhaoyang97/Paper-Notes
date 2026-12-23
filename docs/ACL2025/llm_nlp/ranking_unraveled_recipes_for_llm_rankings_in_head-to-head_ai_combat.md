@@ -15,8 +15,12 @@ tags:
   - "Chatbot Arena"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ranking Unraveled: Recipes for LLM Rankings in Head-to-Head AI Combat
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/](https://papernotes.org/ACL2025/llm_nlp/ranking_unraveled_recipes_for_llm_rankings_in_head-to-head_ai_combat/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.14483](https://arxiv.org/abs/2411.14483)  
 **代码**: 已开源（论文中提到release all code, data, and models）  

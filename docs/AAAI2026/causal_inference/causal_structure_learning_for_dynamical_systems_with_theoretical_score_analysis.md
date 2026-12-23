@@ -13,8 +13,12 @@ tags:
   - "不规则采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaDyT: Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis
 
+**网页版**: [https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/](https://papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2512.14361](https://arxiv.org/abs/2512.14361)  
 **代码**: 附录提供  

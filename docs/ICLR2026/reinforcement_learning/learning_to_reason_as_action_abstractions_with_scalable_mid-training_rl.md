@@ -15,8 +15,12 @@ tags:
   - "代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Reason as Action Abstractions with Scalable Mid-Training RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/](https://papernotes.org/ICLR2026/reinforcement_learning/learning_to_reason_as_action_abstractions_with_scalable_mid-training_rl/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uWd9A1zp0Y](https://openreview.net/forum?id=uWd9A1zp0Y)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "OoD风险"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/](https://papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21991](https://arxiv.org/abs/2510.21991)  
 **代码**: 无  

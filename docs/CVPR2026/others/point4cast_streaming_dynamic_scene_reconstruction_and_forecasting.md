@@ -13,8 +13,12 @@ tags:
   - "前馈3D"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point4Cast: Streaming Dynamic Scene Reconstruction and Forecasting
 
+**网页版**: [https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/](https://papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Point4Cast_Streaming_Dynamic_Scene_Reconstruction_and_Forecasting_CVPR_2026_paper.html)  
 **代码**: 项目页 https://merl.com/research/highlights/point4cast （未明确开源代码）  

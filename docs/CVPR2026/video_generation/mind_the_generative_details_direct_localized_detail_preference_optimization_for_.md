@@ -13,8 +13,12 @@ tags:
   - "时空掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LocalDPO: Direct Localized Detail Preference Optimization for Video Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/](https://papernotes.org/CVPR2026/video_generation/mind_the_generative_details_direct_localized_detail_preference_optimization_for_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.04068](https://arxiv.org/abs/2601.04068)  
 **代码**: 有  

@@ -13,8 +13,12 @@ tags:
   - "模型知识产权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Split Adaptation for Pre-trained Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/](https://papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.00441](https://arxiv.org/abs/2503.00441)  
 **代码**: [https://github.com/conditionWang/Split_Adaptation](https://github.com/conditionWang/Split_Adaptation)  

@@ -13,8 +13,12 @@ tags:
   - "防御机制评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/](https://papernotes.org/ICLR2027/llm_safety/infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.20776](https://arxiv.org/abs/2610.20776)  
 **OpenReview**: [https://openreview.net/forum?id=TedbeCjpkV](https://openreview.net/forum?id=TedbeCjpkV)  

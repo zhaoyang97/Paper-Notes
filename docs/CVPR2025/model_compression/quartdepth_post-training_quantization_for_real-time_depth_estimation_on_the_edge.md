@@ -13,8 +13,12 @@ tags:
   - "4-bit量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # QuartDepth: Post-Training Quantization for Real-Time Depth Estimation on the Edge
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/](https://papernotes.org/CVPR2025/model_compression/quartdepth_post-training_quantization_for_real-time_depth_estimation_on_the_edge/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.16709](https://arxiv.org/abs/2503.16709)  
 **代码**: [GitHub](https://github.com/shawnricecake/quart-depth)  

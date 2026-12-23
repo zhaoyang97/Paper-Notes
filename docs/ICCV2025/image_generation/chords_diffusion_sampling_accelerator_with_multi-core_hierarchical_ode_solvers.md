@@ -13,8 +13,12 @@ tags:
   - "视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CHORDS: Diffusion Sampling Accelerator with Multi-Core Hierarchical ODE Solvers
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/](https://papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15260](https://arxiv.org/abs/2507.15260)  
 **代码**: [项目页面](https://hanjq17.github.io/CHORDS)  

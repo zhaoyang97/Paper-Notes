@@ -13,8 +13,12 @@ tags:
   - "概率预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TEDM: 用阐明化扩散模型做时间序列预测
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/](https://papernotes.org/ICLR2026/time_series/tedm_time_series_forecasting_with_elucidated_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kQee8MObMc](https://openreview.net/forum?id=kQee8MObMc)  
 **代码**: https://gitlab.com/dlr-dw/tedm  

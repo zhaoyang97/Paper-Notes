@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarking Stochastic Approximation Algorithms for Fairness-Constrained Training of Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/](https://papernotes.org/ICLR2026/llm_safety/benchmarking_stochastic_approximation_algorithms_for_fairness-constrained_traini/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JxmjzC6syB](https://openreview.net/forum?id=JxmjzC6syB)  
 **代码**: https://github.com/humancompatible/train  

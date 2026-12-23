@@ -12,8 +12,12 @@ tags:
   - "安全关键系统"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.07263](https://arxiv.org/abs/2403.07263)  
 **代码**: [https://github.com/alextimans/conformal-od](https://github.com/alextimans/conformal-od)  

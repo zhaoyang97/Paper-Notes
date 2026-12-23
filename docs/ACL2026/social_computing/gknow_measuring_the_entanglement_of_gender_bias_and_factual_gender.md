@@ -13,8 +13,12 @@ tags:
   - "EAP-IG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GKnow: Measuring the Entanglement of Gender Bias and Factual Gender
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/](https://papernotes.org/ACL2026/social_computing/gknow_measuring_the_entanglement_of_gender_bias_and_factual_gender/)  
 **会议**: ACL 2026  
 **arXiv**: [2605.12299](https://arxiv.org/abs/2605.12299)  
 **代码**: https://github.com/leonorv/gknow  

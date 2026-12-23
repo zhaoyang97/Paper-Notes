@@ -12,8 +12,12 @@ tags:
   - "LLM评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sleepless Nights, Sugary Days: Creating Synthetic Users with Health Conditions for Realistic Coaching Agent Interactions
 
+**网页版**: [https://papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/](https://papernotes.org/ACL2025/others/sleepless_nights_sugary_days_creating_synthetic_users_with_health_conditions_for/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.13135](https://arxiv.org/abs/2502.13135)  
 **代码**: [有](https://anonymous.4open.science/r/sleepless_nights)  

@@ -12,8 +12,12 @@ tags:
   - "Dirichlet 分裂"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Epistemic Uncertainty of Overparametrized Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/](https://papernotes.org/ICML2026/others/on_the_epistemic_uncertainty_of_overparametrized_neural_networks/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25234](https://arxiv.org/abs/2605.25234)  
 **代码**: 无  

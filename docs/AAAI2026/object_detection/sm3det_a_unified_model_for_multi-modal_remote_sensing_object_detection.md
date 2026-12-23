@@ -12,9 +12,13 @@ tags:
   - "统一模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 <!-- SM3Det 论文笔记 -->
 # SM3Det: A Unified Model for Multi-Modal Remote Sensing Object Detection
 
+**网页版**: [https://papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/](https://papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/)  
 **会议**: AAAI2026 Oral  
 **arXiv**: [2412.20665](https://arxiv.org/abs/2412.20665)  
 **代码**: [github.com/zcablii/SM3Det](https://github.com/zcablii/SM3Det)  

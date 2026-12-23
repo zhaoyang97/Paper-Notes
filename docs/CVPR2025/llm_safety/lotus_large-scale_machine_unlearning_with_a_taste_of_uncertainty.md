@@ -13,8 +13,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoTUS: Large-Scale Machine Unlearning with a Taste of Uncertainty
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/](https://papernotes.org/CVPR2025/llm_safety/lotus_large-scale_machine_unlearning_with_a_taste_of_uncertainty/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.18314](https://arxiv.org/abs/2503.18314)  
 **代码**: [https://github.com/cspartalis/LoTUS](https://github.com/cspartalis/LoTUS)  

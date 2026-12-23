@@ -13,8 +13,12 @@ tags:
   - "单目视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos
 
+**网页版**: [https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/](https://papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13185](https://arxiv.org/abs/2603.13185)  
 **代码**: [https://github.com/rohithpeddi/WorldSGG](https://github.com/rohithpeddi/WorldSGG)  

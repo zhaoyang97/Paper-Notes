@@ -13,8 +13,12 @@ tags:
   - "新视角合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoundHand: Large-Scale Domain-Specific Learning for Controllable Hand Image Generation
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/](https://papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.02690](https://arxiv.org/abs/2412.02690)  
 **代码**: [https://ivl.cs.brown.edu/research/foundhand.html](https://ivl.cs.brown.edu/research/foundhand.html)  

@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Text-Only: Towards Multimodal Table Retrieval in Open-World
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/](https://papernotes.org/ICLR2026/information_retrieval/beyond_text-only_towards_multimodal_table_retrieval_in_open-world/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4QPgqdQmYn](https://openreview.net/forum?id=4QPgqdQmYn)  
 **代码**: https://github.com/Trustworthy-Information-Access/Tab-ViR  

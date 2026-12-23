@@ -13,8 +13,12 @@ tags:
   - "五大挑战"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Social Simulations Are a Promising Research Method
 
+**网页版**: [https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/](https://papernotes.org/ICML2025/llm_nlp/llm_social_simulations_are_a_promising_research_method/)  
 **会议**: ICML 2025  
 **arXiv**: [2504.02234](https://arxiv.org/abs/2504.02234)  
 **代码**: 无  

@@ -12,8 +12,12 @@ tags:
   - "MAP estimation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stage-wise Distortion-Perception Traversal in Zero-shot Inverse Problems with Diffusion Models
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/](https://papernotes.org/ICML2026/image_generation/stage-wise_distortion-perception_traversal_in_zero-shot_inverse_problems_with_di/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.28711](https://arxiv.org/abs/2605.28711)  
 **代码**: https://github.com/weigerzan/MAP_RPS (有)  

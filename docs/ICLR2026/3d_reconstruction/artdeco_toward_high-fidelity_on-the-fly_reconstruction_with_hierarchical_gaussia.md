@@ -13,8 +13,12 @@ tags:
   - "Level-of-Detail"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ARTDECO：用分层高斯结构 + 前馈先验做高保真在线 3D 重建
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/](https://papernotes.org/ICLR2026/3d_reconstruction/artdeco_toward_high-fidelity_on-the-fly_reconstruction_with_hierarchical_gaussia/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QxvDyJP7g9](https://openreview.net/forum?id=QxvDyJP7g9)  
 **代码**: [https://city-super.github.io/artdeco/](https://city-super.github.io/artdeco/)（项目主页，承诺录用后开源）  

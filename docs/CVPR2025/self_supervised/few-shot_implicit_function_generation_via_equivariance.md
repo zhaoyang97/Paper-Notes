@@ -13,8 +13,12 @@ tags:
   - "SDF"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Few-Shot Implicit Function Generation via Equivariance
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/](https://papernotes.org/CVPR2025/self_supervised/few-shot_implicit_function_generation_via_equivariance/)  
 **会议**: CVPR 2025  
 **arXiv**: [2501.01601](https://arxiv.org/abs/2501.01601)  
 **代码**: 无  

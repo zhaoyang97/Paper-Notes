@@ -12,8 +12,12 @@ tags:
   - "插值方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Limitations and Power of NP-Oracle-Based Functional Synthesis Techniques
 
+**网页版**: [https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/](https://papernotes.org/AAAI2026/others/the_limitations_and_power_of_np-oracle-based_functional_synthesis_techniques/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.20572](https://arxiv.org/abs/2512.20572)  
 **代码**: 无  

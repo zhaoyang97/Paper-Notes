@@ -13,8 +13,12 @@ tags:
   - "文图对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Consolidating Reinforcement Learning for Multimodal Discrete Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/consolidating_reinforcement_learning_for_multimodal_discrete_diffusion_models/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9nxCJP4q0i](https://openreview.net/forum?id=9nxCJP4q0i)  
 **代码**: https://github.com/martian422/MaskGRPO  

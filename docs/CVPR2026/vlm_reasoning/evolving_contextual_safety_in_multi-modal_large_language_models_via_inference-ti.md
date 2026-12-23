@@ -13,8 +13,12 @@ tags:
   - "安全基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evolving Contextual Safety in Multi-Modal Large Language Models via Inference-Time Self-Reflective Memory
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/](https://papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.15800](https://arxiv.org/abs/2603.15800)  
 **代码**: [https://EchoSafe-mllm.github.io](https://EchoSafe-mllm.github.io)  

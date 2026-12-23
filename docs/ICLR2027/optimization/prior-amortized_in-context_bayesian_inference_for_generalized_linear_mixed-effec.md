@@ -13,8 +13,12 @@ tags:
   - "独立 Metropolis-Hastings"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/](https://papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.24422](https://arxiv.org/abs/2609.24422)  
 **OpenReview**: [https://openreview.net/forum?id=4pw2hIrq0U](https://openreview.net/forum?id=4pw2hIrq0U)  

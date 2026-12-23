@@ -13,8 +13,12 @@ tags:
   - "能效"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpikCommander: A High-Performance Spiking Transformer with Multi-View Learning for Efficient Speech Command Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/](https://papernotes.org/AAAI2026/audio_speech/spikcommander_a_high-performance_spiking_transformer_with_multi-view_learning_fo/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07883](https://arxiv.org/abs/2511.07883)  
 **代码**: [https://github.com/JackieWang9811/SCommander](https://github.com/JackieWang9811/SCommander)  

@@ -13,8 +13,12 @@ tags:
   - "偏见分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JuStRank: Benchmarking LLM Judges for System Ranking
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/](https://papernotes.org/ACL2025/llm_evaluation/justrank_llm_judge_system_ranking/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.09569](https://arxiv.org/abs/2412.09569)  
 **代码**: [JuStRank Data](https://github.com/IBM/JuStRank)  

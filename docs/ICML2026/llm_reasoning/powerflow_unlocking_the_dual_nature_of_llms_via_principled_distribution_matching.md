@@ -13,8 +13,12 @@ tags:
   - "创造性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PowerFlow: Unlocking the Dual Nature of LLMs via Principled Distribution Matching
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/](https://papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.18363](https://arxiv.org/abs/2603.18363)  
 **代码**: https://github.com/Chenruishuo/PowerFlow (有)  

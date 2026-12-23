@@ -13,8 +13,12 @@ tags:
   - "自适应提示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mind the Divergence: Divergence-Guided Reliability-Aware Fusion and Adaptive LLM Prompting for Conversational Emotion Recognition
 
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/](https://papernotes.org/AAAI2027/audio_speech/mind_the_divergence_divergence-guided_reliability-aware_fusion_and_adaptive_llm_/)  
 **会议**: AAAI 2027（录用仅作者自报）  
 **arXiv**: [2611.08860](https://arxiv.org/abs/2611.08860)  
 **代码**: [https://github.com/ECNU-RAIL/MiD-ERC-AAAI2027](https://github.com/ECNU-RAIL/MiD-ERC-AAAI2027)  

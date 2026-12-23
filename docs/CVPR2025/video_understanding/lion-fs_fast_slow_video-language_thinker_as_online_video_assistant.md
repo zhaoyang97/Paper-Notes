@@ -13,8 +13,12 @@ tags:
   - "第一人称视频"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LION-FS: Fast & Slow Video-Language Thinker as Online Video Assistant
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/](https://papernotes.org/CVPR2025/video_understanding/lion-fs_fast_slow_video-language_thinker_as_online_video_assistant/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03663](https://arxiv.org/abs/2503.03663)  
 **代码**: [https://github.com/JiuTian-VL/LION-FS](https://github.com/JiuTian-VL/LION-FS)  

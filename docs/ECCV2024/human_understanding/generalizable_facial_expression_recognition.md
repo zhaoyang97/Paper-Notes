@@ -13,8 +13,12 @@ tags:
   - "领域泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalizable Facial Expression Recognition
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/](https://papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)  
 **会议**: ECCV 2024  
 **arXiv**: [2408.10614](https://arxiv.org/abs/2408.10614)  
 **代码**: [有](https://github.com/zyh-uaiaaaa/Generalizable-FER)  

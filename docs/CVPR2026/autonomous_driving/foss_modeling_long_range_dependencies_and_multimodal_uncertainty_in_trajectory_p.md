@@ -13,8 +13,12 @@ tags:
   - "多模态预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FoSS: Modeling Long-Range Dependencies and Multimodal Uncertainty in Trajectory Prediction via Fourier–State Space Integration
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/](https://papernotes.org/CVPR2026/autonomous_driving/foss_modeling_long_range_dependencies_and_multimodal_uncertainty_in_trajectory_p/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.01284](https://arxiv.org/abs/2603.01284)  
 **代码**: 无  

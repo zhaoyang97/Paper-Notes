@@ -12,8 +12,12 @@ tags:
   - "选择性升级"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries
 
+**网页版**: [https://papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/](https://papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.11599](https://arxiv.org/abs/2612.11599)  
 **代码**: [https://github.com/turainXW/LoTIS](https://github.com/turainXW/LoTIS)  

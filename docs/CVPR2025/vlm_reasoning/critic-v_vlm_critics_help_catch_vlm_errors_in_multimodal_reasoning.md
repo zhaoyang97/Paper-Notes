@@ -13,8 +13,12 @@ tags:
   - "多模态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Critic-V: VLM Critics Help Catch VLM Errors in Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/](https://papernotes.org/CVPR2025/vlm_reasoning/critic-v_vlm_critics_help_catch_vlm_errors_in_multimodal_reasoning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.18203](https://arxiv.org/abs/2411.18203)  
 **代码**: [GitHub](https://github.com/kyrieLei/Critic-V)  

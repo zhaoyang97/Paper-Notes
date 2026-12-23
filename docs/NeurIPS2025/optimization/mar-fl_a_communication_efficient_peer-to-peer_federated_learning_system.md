@@ -13,8 +13,12 @@ tags:
   - "知识蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAR-FL: A Communication Efficient Peer-to-Peer Federated Learning System
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/](https://papernotes.org/NeurIPS2025/optimization/mar-fl_a_communication_efficient_peer-to-peer_federated_learning_system/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.05234](https://arxiv.org/abs/2512.05234)  
 **代码**: [https://github.com/felix-fjm/mar-fl](https://github.com/felix-fjm/mar-fl)  

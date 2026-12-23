@@ -13,8 +13,12 @@ tags:
   - "大视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CLIP Tricks You: Training-free Token Pruning for Efficient Pixel Grounding in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/](https://papernotes.org/ICML2026/vlm_efficiency/clip_tricks_you_training-free_token_pruning_for_efficient_pixel_grounding_in_lar/)  
 **会议**: ICML2026  
 **arXiv**: [2605.13178](https://arxiv.org/abs/2605.13178)  
 **代码**: https://github.com/sejong-rcv/LiteLVLM  

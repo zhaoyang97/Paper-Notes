@@ -13,8 +13,12 @@ tags:
   - "均衡聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # e-means: Outperforming k-means (in one-tenth the epochs)
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/](https://papernotes.org/ICLR2027/optimization/e-means_outperforming_k-means_in_one-tenth_the_epochs/)  
 **会议**: ICLR 2027  
 **arXiv**: [2611.09501](https://arxiv.org/abs/2611.09501)  
 **OpenReview**: [https://openreview.net/forum?id=pt14gnV3dl](https://openreview.net/forum?id=pt14gnV3dl)  

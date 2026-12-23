@@ -13,8 +13,12 @@ tags:
   - "对齐审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Alignment Auditor: A Bayesian Framework for Verifying and Refining LLM Objectives
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/](https://papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CH7TfRLqSF](https://openreview.net/forum?id=CH7TfRLqSF)  
 **代码**: https://github.com/ai4ai-lab/IRL-Alignment-Auditor  

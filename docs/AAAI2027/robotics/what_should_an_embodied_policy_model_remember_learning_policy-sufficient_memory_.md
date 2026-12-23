@@ -12,8 +12,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control
 
+**网页版**: [https://papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/](https://papernotes.org/AAAI2027/robotics/what_should_an_embodied_policy_model_remember_learning_policy-sufficient_memory_/)  
 **会议**: AAAI 2027（录用仅据作者自报）  
 **arXiv**: [2612.05151](https://arxiv.org/abs/2612.05151)  
 **代码**: [https://github.com/VDIGPKU/PSM](https://github.com/VDIGPKU/PSM)  

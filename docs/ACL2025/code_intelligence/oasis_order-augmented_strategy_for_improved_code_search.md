@@ -14,8 +14,12 @@ tags:
   - "相似度精调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OASIS: Order-Augmented Strategy for Improved Code Search
 
+**网页版**: [https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/](https://papernotes.org/ACL2025/code_intelligence/oasis_order-augmented_strategy_for_improved_code_search/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.08161](https://arxiv.org/abs/2503.08161)  
 **代码**: [HuggingFace](https://huggingface.co/Kwaipilot/OASIS-code-embedding-1.5B)  

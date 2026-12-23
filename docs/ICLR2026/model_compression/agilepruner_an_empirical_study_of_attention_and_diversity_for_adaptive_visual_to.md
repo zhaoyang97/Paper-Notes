@@ -12,8 +12,12 @@ tags:
   - "hallucination"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgilePruner: An Empirical Study of Attention and Diversity for Adaptive Visual Token Pruning in LVLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/](https://papernotes.org/ICLR2026/model_compression/agilepruner_an_empirical_study_of_attention_and_diversity_for_adaptive_visual_to/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.01236](https://arxiv.org/abs/2603.01236)  
 **代码**: [https://cvsp-lab.github.io/AgilePruner](https://cvsp-lab.github.io/AgilePruner)  

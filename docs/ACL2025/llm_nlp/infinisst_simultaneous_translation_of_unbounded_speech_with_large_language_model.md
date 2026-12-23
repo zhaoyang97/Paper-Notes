@@ -13,8 +13,12 @@ tags:
   - "unbounded input"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # InfiniSST: Simultaneous Translation of Unbounded Speech with Large Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/](https://papernotes.org/ACL2025/llm_nlp/infinisst_simultaneous_translation_of_unbounded_speech_with_large_language_model/)  
 **会议**: ACL 2025  
 **作者**: Siqi Ouyang, Xi Xu, Lei Li (CMU)  
 **arXiv**: [2503.02969](https://arxiv.org/abs/2503.02969)  

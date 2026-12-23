@@ -13,8 +13,12 @@ tags:
   - "高效推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VLog: Video-Language Models by Generative Retrieval of Narration Vocabulary
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/](https://papernotes.org/CVPR2025/image_generation/vlog_video-language_models_by_generative_retrieval_of_narration_vocabulary/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.09402](https://arxiv.org/abs/2503.09402)  
 **代码**: [GitHub](https://github.com/showlab/VLog)  

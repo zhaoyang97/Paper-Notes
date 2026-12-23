@@ -13,8 +13,12 @@ tags:
   - "覆盖率均等"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Improving Fairness of Large Language Models in Multi-document Summarization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/](https://papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07479](https://arxiv.org/abs/2506.07479)  
 **代码**: [GitHub](https://github.com/leehaoyuan/coverage_fairness)  

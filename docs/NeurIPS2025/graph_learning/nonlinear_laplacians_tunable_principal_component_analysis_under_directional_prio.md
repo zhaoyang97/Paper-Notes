@@ -13,8 +13,12 @@ tags:
   - "方向先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/nonlinear_laplacians_tunable_principal_component_analysis_under_directional_prio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nonlinear Laplacians: Tunable Principal Component Analysis under Directional Prior Information
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/nonlinear_laplacians_tunable_principal_component_analysis_under_directional_prio/](https://papernotes.org/NeurIPS2025/graph_learning/nonlinear_laplacians_tunable_principal_component_analysis_under_directional_prio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12528](https://arxiv.org/abs/2505.12528)  
 **代码**: 无  

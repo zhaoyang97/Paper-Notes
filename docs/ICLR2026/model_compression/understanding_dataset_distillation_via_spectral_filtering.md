@@ -13,8 +13,12 @@ tags:
   - "unified framework"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Dataset Distillation via Spectral Filtering
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/](https://papernotes.org/ICLR2026/model_compression/understanding_dataset_distillation_via_spectral_filtering/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.01212](https://arxiv.org/abs/2503.01212)  
 **代码**: 未提供  

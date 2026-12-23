@@ -13,8 +13,12 @@ tags:
   - "奇异值分解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-for-More: Continual Diffusion Model for Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/](https://papernotes.org/CVPR2025/object_detection/one-for-more_continual_diffusion_model_for_anomaly_detection/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19848](https://arxiv.org/abs/2502.19848)  
 **代码**: [https://github.com/FuNz-0/One-for-More](https://github.com/FuNz-0/One-for-More)  

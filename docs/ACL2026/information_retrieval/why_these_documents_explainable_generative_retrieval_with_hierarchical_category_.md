@@ -13,8 +13,12 @@ tags:
   - "路径感知排序"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why These Documents? Explainable Generative Retrieval with Hierarchical Category Paths
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/](https://papernotes.org/ACL2026/information_retrieval/why_these_documents_explainable_generative_retrieval_with_hierarchical_category_/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2411.05572](https://arxiv.org/abs/2411.05572)  
 **代码**: [GitHub](https://augustinlib.github.io/HyPE/)  

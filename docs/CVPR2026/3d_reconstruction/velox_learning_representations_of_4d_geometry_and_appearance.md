@@ -13,8 +13,12 @@ tags:
   - "3D高斯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Velox: Learning Representations of 4D Geometry and Appearance
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/](https://papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.04527](https://arxiv.org/abs/2605.04527)  
 **代码**: https://apple.github.io/ml-velox (项目主页)  

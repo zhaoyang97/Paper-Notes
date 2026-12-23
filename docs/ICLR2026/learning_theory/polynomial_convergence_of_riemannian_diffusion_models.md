@@ -14,8 +14,12 @@ tags:
   - "离散化误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Polynomial Convergence of Riemannian Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/](https://papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lL0FR3UPhZ](https://openreview.net/forum?id=lL0FR3UPhZ)  
 **代码**: 无（纯理论分析）  

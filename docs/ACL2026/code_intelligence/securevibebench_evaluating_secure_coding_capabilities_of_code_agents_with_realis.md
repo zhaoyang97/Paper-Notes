@@ -13,8 +13,12 @@ tags:
   - "仓库级代码生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SecureVibeBench: Evaluating Secure Coding Capabilities of Code Agents with Realistic Vulnerability Scenarios
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/](https://papernotes.org/ACL2026/code_intelligence/securevibebench_evaluating_secure_coding_capabilities_of_code_agents_with_realis/)  
 **会议**: ACL 2026  
 **arXiv**: [2509.22097](https://arxiv.org/abs/2509.22097)  
 **代码**: [GitHub](https://github.com/iCSawyer/SecureVibeBench)  

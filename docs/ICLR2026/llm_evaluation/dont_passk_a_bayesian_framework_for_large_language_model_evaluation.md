@@ -14,8 +14,12 @@ tags:
   - "计算高效评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Don't Pass@k: A Bayesian Framework for Large Language Model Evaluation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/](https://papernotes.org/ICLR2026/llm_evaluation/dont_passk_a_bayesian_framework_for_large_language_model_evaluation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PTXi3Ef4sT](https://openreview.net/forum?id=PTXi3Ef4sT)  
 **代码**: [https://github.com/mohsenhariri/scorio](https://github.com/mohsenhariri/scorio)  

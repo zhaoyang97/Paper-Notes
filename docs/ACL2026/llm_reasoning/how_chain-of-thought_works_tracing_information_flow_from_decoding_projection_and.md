@@ -13,8 +13,12 @@ tags:
   - "mechanistic interpretability"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Chain-of-Thought Works? Tracing Information Flow from Decoding, Projection, and Activation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/](https://papernotes.org/ACL2026/llm_reasoning/how_chain-of-thought_works_tracing_information_flow_from_decoding_projection_and/)  
 **会议**: ACL2026  
 **arXiv**: [2507.20758](https://arxiv.org/abs/2507.20758)  
 **代码**: https://github.com/How-Young-X/cot  

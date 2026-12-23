@@ -13,8 +13,12 @@ tags:
   - "元评论生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decomposed Opinion Summarization with Verified Aspect-Aware Modules
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/](https://papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.17191](https://arxiv.org/abs/2501.17191)  
 **代码**: 无  

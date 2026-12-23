@@ -13,8 +13,12 @@ tags:
   - "聚合噪声"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/](https://papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.16936](https://arxiv.org/abs/2602.16936)  
 **代码**: [GitHub](https://github.com/TNI-playground/Fed-PLoRA)  

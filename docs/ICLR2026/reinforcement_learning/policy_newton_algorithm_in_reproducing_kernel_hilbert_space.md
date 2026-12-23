@@ -13,8 +13,12 @@ tags:
   - "二次收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Policy Newton Algorithm in Reproducing Kernel Hilbert Space
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/](https://papernotes.org/ICLR2026/reinforcement_learning/policy_newton_algorithm_in_reproducing_kernel_hilbert_space/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PYnLd91wZY](https://openreview.net/forum?id=PYnLd91wZY)  
 **代码**: 待确认（论文附匿名补充材料，含完整实现）  

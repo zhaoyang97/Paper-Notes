@@ -13,8 +13,12 @@ tags:
   - "SWE-bench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/](https://papernotes.org/ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=O6stE173BD](https://openreview.net/forum?id=O6stE173BD)  
 **代码**: https://github.com/iamxjy/BOAD-SWE-Agent  

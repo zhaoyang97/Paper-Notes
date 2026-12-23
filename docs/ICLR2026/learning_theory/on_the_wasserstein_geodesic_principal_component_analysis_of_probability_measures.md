@@ -14,8 +14,12 @@ tags:
   - "Riemannian几何"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Wasserstein Geodesic Principal Component Analysis of probability measures
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/](https://papernotes.org/ICLR2026/learning_theory/on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OJupg4mDjS](https://openreview.net/forum?id=OJupg4mDjS)  
 **代码**: Gaussian 实验 https://github.com/alebrigant/bures-wasserstein-gpca；一般概率测度实现 https://github.com/nvesseron  

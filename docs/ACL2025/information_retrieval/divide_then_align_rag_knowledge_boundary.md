@@ -13,8 +13,12 @@ tags:
   - "RAFT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/](https://papernotes.org/ACL2025/information_retrieval/divide_then_align_rag_knowledge_boundary/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20871](https://arxiv.org/abs/2505.20871)  
 **代码**: [https://github.com/Divide-Then-Align](https://github.com/Divide-Then-Align)  

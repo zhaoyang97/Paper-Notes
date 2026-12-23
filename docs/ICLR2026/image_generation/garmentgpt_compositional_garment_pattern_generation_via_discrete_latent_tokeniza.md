@@ -13,8 +13,12 @@ tags:
   - "服装数字化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GarmentGPT: Compositional Garment Pattern Generation via Discrete Latent Tokenization
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/](https://papernotes.org/ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XzXKnazRBF](https://openreview.net/forum?id=XzXKnazRBF)  
 **代码**: [https://github.com/ChimerAI-MMLab/Garment-GPT](https://github.com/ChimerAI-MMLab/Garment-GPT)  

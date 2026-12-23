@@ -13,8 +13,12 @@ tags:
   - "医学影像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedKCO: Medical Vision-Language Pretraining via Knowledge-Driven Cognitive Orchestration
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/](https://papernotes.org/CVPR2026/medical_imaging/medkco_medical_vision-language_pretraining_via_knowledge-driven_cognitive_orches/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.09101](https://arxiv.org/abs/2603.09101)  
 **代码**: [有](https://github.com/Mr-Talon/MedKCO)  

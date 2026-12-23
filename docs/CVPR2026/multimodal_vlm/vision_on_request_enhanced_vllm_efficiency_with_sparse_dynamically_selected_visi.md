@@ -13,8 +13,12 @@ tags:
   - "自注意力选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VISion On Request: Enhanced VLLM Efficiency with Sparse, Dynamically Selected, Vision-Language Interactions
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/](https://papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.23495](https://arxiv.org/abs/2603.23495)  
 **代码**: 无（基于 LLaVA-OV）  

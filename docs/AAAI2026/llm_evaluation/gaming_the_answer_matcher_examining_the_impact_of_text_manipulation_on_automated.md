@@ -13,8 +13,12 @@ tags:
   - "自动评判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/](https://papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.08849](https://arxiv.org/abs/2601.08849)  
 **代码**: [GitHub](https://github.com/KevorkSulahian/Gaming-the-Answer-Matcher)  

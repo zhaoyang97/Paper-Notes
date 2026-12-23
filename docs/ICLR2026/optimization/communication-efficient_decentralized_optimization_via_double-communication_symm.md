@@ -13,8 +13,12 @@ tags:
   - "线性收敛"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Communication-Efficient Decentralized Optimization via Double-Communication Symmetric ADMM
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/](https://papernotes.org/ICLR2026/optimization/communication-efficient_decentralized_optimization_via_double-communication_symm/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HZYuyNkBdD](https://openreview.net/forum?id=HZYuyNkBdD)  
 **代码**: 待确认  

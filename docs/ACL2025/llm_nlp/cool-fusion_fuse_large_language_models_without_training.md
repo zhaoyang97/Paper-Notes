@@ -13,8 +13,12 @@ tags:
   - "文本段对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cool-Fusion: Fuse Large Language Models without Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/](https://papernotes.org/ACL2025/llm_nlp/cool-fusion_fuse_large_language_models_without_training/)  
 **会议**: ACL 2025  
 **arXiv**: [2407.19807](https://arxiv.org/abs/2407.19807)  
 **代码**: 无  

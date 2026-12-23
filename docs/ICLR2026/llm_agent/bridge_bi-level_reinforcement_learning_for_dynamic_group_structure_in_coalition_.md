@@ -13,8 +13,12 @@ tags:
   - "MADDPG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BRIDGE: Bi-level Reinforcement Learning for Dynamic Group Structure in Coalition Formation Games
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/](https://papernotes.org/ICLR2026/llm_agent/bridge_bi-level_reinforcement_learning_for_dynamic_group_structure_in_coalition_/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kIIG4Km1lu](https://openreview.net/forum?id=kIIG4Km1lu)  
 **代码**: 待确认  

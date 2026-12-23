@@ -13,8 +13,12 @@ tags:
   - "视角感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empowering Large Language Models with 3D Situation Awareness
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/](https://papernotes.org/CVPR2025/3d_understanding/empowering_large_language_models_with_3d_situation_awareness/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.23024](https://arxiv.org/abs/2503.23024)  
 **代码**: 无  

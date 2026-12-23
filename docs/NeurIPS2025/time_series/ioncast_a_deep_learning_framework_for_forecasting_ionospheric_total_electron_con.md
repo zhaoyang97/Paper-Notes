@@ -14,8 +14,12 @@ tags:
   - "空间天气"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IonCast: A Deep Learning Framework for Forecasting Ionospheric Dynamics
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/](https://papernotes.org/NeurIPS2025/time_series/ioncast_a_deep_learning_framework_for_forecasting_ionospheric_total_electron_con/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.15004](https://arxiv.org/abs/2511.15004)  
 **代码**: [GitHub](https://github.com/FrontierDevelopmentLab/2025-HL-Ionosphere)  

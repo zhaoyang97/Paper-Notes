@@ -13,8 +13,12 @@ tags:
   - "梯度平衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Thermodynamics: Entropic Forces in Deep and Universal Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/](https://papernotes.org/NeurIPS2025/optimization/neural_thermodynamics_entropic_forces_in_deep_and_universal_representation_learn/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12387](https://arxiv.org/abs/2505.12387)  
 **代码**: 无  

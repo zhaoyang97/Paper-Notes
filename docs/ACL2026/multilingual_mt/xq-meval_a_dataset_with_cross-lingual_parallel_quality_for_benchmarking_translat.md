@@ -13,8 +13,12 @@ tags:
   - "指标校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XQ-MEval: A Dataset with Cross-lingual Parallel Quality for Benchmarking Translation Metrics
 
+**网页版**: [https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/](https://papernotes.org/ACL2026/multilingual_mt/xq-meval_a_dataset_with_cross-lingual_parallel_quality_for_benchmarking_translat/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.14934](https://arxiv.org/abs/2604.14934)  
 **代码**: [GitHub](https://github.com/zhiqu22/XQ-MEval)  

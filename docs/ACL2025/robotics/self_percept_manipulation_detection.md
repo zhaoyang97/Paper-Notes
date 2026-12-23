@@ -13,8 +13,12 @@ tags:
   - "Self-Perception Theory"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SELF-PERCEPT: Introspection Improves LLMs' Detection of Multi-Person Mental Manipulation in Conversations
 
+**网页版**: [https://papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/](https://papernotes.org/ACL2025/robotics/self_percept_manipulation_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.20679](https://arxiv.org/abs/2505.20679)  
 **代码**: [https://github.com/danushkhanna/self-percept](https://github.com/danushkhanna/self-percept)  

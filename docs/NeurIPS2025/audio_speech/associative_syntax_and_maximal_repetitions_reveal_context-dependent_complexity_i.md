@@ -13,8 +13,12 @@ tags:
   - "最大重复子序列"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Associative Syntax and Maximal Repetitions Reveal Context-Dependent Complexity in Fruit Bat Communication
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/](https://papernotes.org/NeurIPS2025/audio_speech/associative_syntax_and_maximal_repetitions_reveal_context-dependent_complexity_i/)  
 **会议**: NeurIPS 2025 (Workshop on AI for Non-Human Animal Communication)  
 **arXiv**: [2512.01033](https://arxiv.org/abs/2512.01033)  
 **代码**: [https://github.com/gg4u/decodingNonHumanCommunication](https://github.com/gg4u/decodingNonHumanCommunication)  

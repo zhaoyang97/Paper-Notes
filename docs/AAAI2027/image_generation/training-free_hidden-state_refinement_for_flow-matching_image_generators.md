@@ -13,8 +13,12 @@ tags:
   - "循环引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Training-Free Hidden-State Refinement for Flow-Matching Image Generators
 
+**网页版**: [https://papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/](https://papernotes.org/AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators/)  
 **会议**: AAAI 2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2608.29160](https://arxiv.org/abs/2608.29160)  
 **领域**: 图像生成  

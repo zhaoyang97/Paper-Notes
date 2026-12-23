@@ -14,8 +14,12 @@ tags:
   - "AIME"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Abstract to Contextual: What LLMs Still Cannot Do in Mathematics
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/](https://papernotes.org/ICLR2026/llm_reasoning/from_abstract_to_contextual_what_llms_still_cannot_do_in_math_word_problem_solvi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2601.23048](https://arxiv.org/abs/2601.23048)  
 **代码**: 未公开  

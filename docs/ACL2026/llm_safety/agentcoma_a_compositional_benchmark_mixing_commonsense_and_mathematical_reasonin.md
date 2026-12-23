@@ -13,8 +13,12 @@ tags:
   - "模型脆弱性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentCoMa: A Compositional Benchmark Mixing Commonsense and Mathematical Reasoning in Real-World Scenarios
 
+**网页版**: [https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/](https://papernotes.org/ACL2026/llm_safety/agentcoma_a_compositional_benchmark_mixing_commonsense_and_mathematical_reasonin/)  
 **会议**: ACL2026  
 **arXiv**: [2508.19988](https://arxiv.org/abs/2508.19988)  
 **代码**: https://agentcoma.github.io  

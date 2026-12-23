@@ -12,8 +12,12 @@ tags:
   - "离线重参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Intrinsically Stable Spiking Neural Networks: Overcoming the Performance Barrier in the Absence of Batch Normalization
 
+**网页版**: [https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/](https://papernotes.org/ECCV2026/others/intrinsically_stable_spiking_neural_networks_overcoming_the_performance_barrier_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.31695](https://arxiv.org/abs/2606.31695)  
 **代码**: [https://github.com/Ruichen0424/IS-SNN](https://github.com/Ruichen0424/IS-SNN)  

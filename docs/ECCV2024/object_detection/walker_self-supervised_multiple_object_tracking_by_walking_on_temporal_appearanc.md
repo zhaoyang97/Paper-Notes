@@ -13,8 +13,12 @@ tags:
   - "稀疏标注"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WALKER: Self-supervised Multiple Object Tracking by Walking on Temporal Appearance Graphs
 
+**网页版**: [https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.17221](https://arxiv.org/abs/2409.17221)  
 **代码**: 无  

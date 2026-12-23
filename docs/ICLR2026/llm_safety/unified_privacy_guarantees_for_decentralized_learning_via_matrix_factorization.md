@@ -13,8 +13,12 @@ tags:
   - "gossip协议"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unified Privacy Guarantees for Decentralized Learning via Matrix Factorization
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/](https://papernotes.org/ICLR2026/llm_safety/unified_privacy_guarantees_for_decentralized_learning_via_matrix_factorization/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.17480](https://arxiv.org/abs/2510.17480)  
 **代码**: 无  

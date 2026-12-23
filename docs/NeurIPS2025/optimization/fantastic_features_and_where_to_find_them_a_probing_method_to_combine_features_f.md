@@ -13,8 +13,12 @@ tags:
   - "model selection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fantastic Features and Where to Find Them: A Probing Method to Combine Features from Multiple Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/](https://papernotes.org/NeurIPS2025/optimization/fantastic_features_and_where_to_find_them_a_probing_method_to_combine_features_f/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01405](https://arxiv.org/abs/2512.01405)  
 **代码**: 有 (bramtoula.github.io/combo)  

@@ -13,8 +13,12 @@ tags:
   - "语义保持编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Precise Keyframes and Semantic Control via Multi-level Diffusion
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/](https://papernotes.org/CVPR2026/human_understanding/unifying_precise_keyframes_and_semantic_control_via_multi-level_diffusion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Unifying_Precise_Keyframes_and_Semantic_Control_via_Multi-level_Diffusion_CVPR_2026_paper.html)  
 **代码**: 无  

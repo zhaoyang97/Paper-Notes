@@ -13,8 +13,12 @@ tags:
   - "FID"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Group Diffusion: Enhancing Image Generation by Unlocking Cross-Sample Collaboration
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/](https://papernotes.org/CVPR2026/image_generation/group_diffusion_enhancing_image_generation_by_unlocking_cross-sample_collaborati/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mo_Group_Diffusion_Enhancing_Image_Generation_by_Unlocking_Cross-Sample_Collaboration_CVPR_2026_paper.html)  
 **代码**: [项目页](https://sichengmo.github.io/GroupDiff/)  

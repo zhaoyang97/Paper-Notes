@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/](https://papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.25390](https://arxiv.org/abs/2509.25390)  
 **代码**: [https://spinbench25.github.io/](https://spinbench25.github.io/)  

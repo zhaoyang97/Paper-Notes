@@ -13,8 +13,12 @@ tags:
   - "分布对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment
 
+**网页版**: [https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/](https://papernotes.org/ICLR2027/robotics/reactive_real-time_flow_policies_via_asynchronous_distribution_alignment/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.36540](https://arxiv.org/abs/2609.36540)  
 **OpenReview**: [https://openreview.net/forum?id=yfkWCScRbj](https://openreview.net/forum?id=yfkWCScRbj)  

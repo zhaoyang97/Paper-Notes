@@ -14,8 +14,12 @@ tags:
   - "不确定性建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting Nonstationary Kernel Design for Multi-Output Gaussian Processes
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/](https://papernotes.org/ICLR2026/learning_theory/revisiting_nonstationary_kernel_design_for_multi-output_gaussian_processes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vFfujX5Ygn](https://openreview.net/forum?id=vFfujX5Ygn)  
 **代码**: https://github.com/KrnteXu/MO-LRN  

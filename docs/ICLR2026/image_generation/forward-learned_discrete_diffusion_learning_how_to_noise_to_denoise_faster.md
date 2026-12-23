@@ -14,8 +14,12 @@ tags:
   - "REINFORCE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forward-Learned Discrete Diffusion: Learning how to noise to denoise faster
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/](https://papernotes.org/ICLR2026/image_generation/forward-learned_discrete_diffusion_learning_how_to_noise_to_denoise_faster/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=45EtKUdgbJ](https://openreview.net/forum?id=45EtKUdgbJ)  
 **代码**: 待确认  

@@ -12,8 +12,12 @@ tags:
   - "变深度网络"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResNets Are Deeper Than You Think
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/](https://papernotes.org/NeurIPS2025/others/resnets_are_deeper_than_you_think/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.14386](https://arxiv.org/abs/2506.14386)  
 **代码**: 暂无  

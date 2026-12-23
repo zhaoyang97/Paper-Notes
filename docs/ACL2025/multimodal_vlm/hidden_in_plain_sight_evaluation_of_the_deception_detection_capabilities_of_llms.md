@@ -13,8 +13,12 @@ tags:
   - "推理策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hidden in Plain Sight: Evaluation of the Deception Detection Capabilities of LLMs in Multimodal Settings
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/](https://papernotes.org/ACL2025/multimodal_vlm/hidden_in_plain_sight_evaluation_of_the_deception_detection_capabilities_of_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.09424](https://arxiv.org/abs/2506.09424)  
 **代码**: 无  

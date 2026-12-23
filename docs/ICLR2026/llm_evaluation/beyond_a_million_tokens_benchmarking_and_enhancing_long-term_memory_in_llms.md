@@ -13,8 +13,12 @@ tags:
   - "RAG"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/](https://papernotes.org/ICLR2026/llm_evaluation/beyond_a_million_tokens_benchmarking_and_enhancing_long-term_memory_in_llms/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=y59hf5lrMn](https://openreview.net/forum?id=y59hf5lrMn)  
 **代码**: https://github.com/mohammadtavakoli78/BEAM  

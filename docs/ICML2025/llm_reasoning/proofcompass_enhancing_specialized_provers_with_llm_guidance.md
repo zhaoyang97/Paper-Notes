@@ -14,8 +14,12 @@ tags:
   - "miniF2F"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProofCompass: Enhancing Specialized Provers with LLM Guidance
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/](https://papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/)  
 **会议**: ICML 2025 (AI for MATH Workshop)  
 **arXiv**: [2507.14335](https://arxiv.org/abs/2507.14335)  
 **代码**: —  

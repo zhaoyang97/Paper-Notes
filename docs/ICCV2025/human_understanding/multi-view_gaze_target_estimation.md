@@ -13,8 +13,12 @@ tags:
   - "不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-view Gaze Target Estimation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/](https://papernotes.org/ICCV2025/human_understanding/multi-view_gaze_target_estimation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.05857](https://arxiv.org/abs/2508.05857)  
 **代码**: [https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html](https://www3.cs.stonybrook.edu/~cvl/multiview_gte.html)  

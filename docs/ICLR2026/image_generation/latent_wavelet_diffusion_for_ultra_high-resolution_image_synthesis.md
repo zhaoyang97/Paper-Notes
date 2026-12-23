@@ -14,8 +14,12 @@ tags:
   - "VAE 微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Wavelet Diffusion for Ultra-High-Resolution Image Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/](https://papernotes.org/ICLR2026/image_generation/latent_wavelet_diffusion_for_ultra_high-resolution_image_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5og80LMVxG](https://openreview.net/forum?id=5og80LMVxG)  
 **代码**: [https://github.com/LuigiSigillo/LatentWaveletDiffusion](https://github.com/LuigiSigillo/LatentWaveletDiffusion)  

@@ -13,8 +13,12 @@ tags:
   - "共识误差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FAB: A First-Order AB-based Gradient Algorithm for Distributed Bilevel Optimization over Time-Varying Directed Graphs
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/](https://papernotes.org/ICML2026/reinforcement_learning/fab_a_first-order_ab-based_gradient_algorithm_for_distributed_bilevel_optimizati/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.06328](https://arxiv.org/abs/2605.06328)  
 **代码**: https://anonymous.4open.science/r/FAB-HE66 (匿名)  

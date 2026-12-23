@@ -13,8 +13,12 @@ tags:
   - "动画制作流程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Image Referenced Sketch Colorization Based on Animation Creation Workflow
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/](https://papernotes.org/CVPR2025/image_generation/image_referenced_sketch_colorization_based_on_animation_creation_workflow/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.19937](https://arxiv.org/abs/2502.19937)  
 **代码**: [https://github.com/tellurion-kanata/colorizeDiffusion](https://github.com/tellurion-kanata/colorizeDiffusion)  

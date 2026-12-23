@@ -13,8 +13,12 @@ tags:
   - "稀疏视角"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SurfSplat: Conquering Feedforward 2D Gaussian Splatting with Surface Continuity Priors
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/](https://papernotes.org/ICLR2026/3d_reconstruction/surfsplat_conquering_feedforward_2d_gaussian_splatting_with_surface_continuity_p/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.02000](https://arxiv.org/abs/2602.02000)  
 **代码**: [https://hebing-sjtu.github.io/SurfSplat-website/](https://hebing-sjtu.github.io/SurfSplat-website/)  

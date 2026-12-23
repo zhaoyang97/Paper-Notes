@@ -14,8 +14,12 @@ tags:
   - "颜色不确定性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Catalyst4D: High-Fidelity 3D-to-4D Scene Editing via Dynamic Propagation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/](https://papernotes.org/CVPR2026/3d_reconstruction/catalyst4d_highfidelity_3dto4d_scene_editing_via_d/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12766](https://arxiv.org/abs/2603.12766)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "DreamBooth"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RDFace: A Benchmark Dataset for Rare Disease Facial Image Analysis under Extreme Data Scarcity and Phenotype-Aware Synthetic Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/](https://papernotes.org/CVPR2026/medical_imaging/rdface_a_benchmark_dataset_for_rare_disease_facial_image_analysis_under_extreme_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.03454](https://arxiv.org/abs/2604.03454)  
 **代码**: [GitHub](https://github.com/Kkathyf/RDFace)  

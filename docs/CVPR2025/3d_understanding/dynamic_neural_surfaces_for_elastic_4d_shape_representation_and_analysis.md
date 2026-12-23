@@ -13,8 +13,12 @@ tags:
   - "弹性度量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Neural Surfaces for Elastic 4D Shape Representation and Analysis
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/](https://papernotes.org/CVPR2025/3d_understanding/dynamic_neural_surfaces_for_elastic_4d_shape_representation_and_analysis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.03132](https://arxiv.org/abs/2503.03132)  
 **代码**: [https://4d-dsns.github.io/DSNS/](https://4d-dsns.github.io/DSNS/)  

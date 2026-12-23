@@ -13,8 +13,12 @@ tags:
   - "环境光照"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ROGR: Relightable 3D Objects using Generative Relighting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/](https://papernotes.org/NeurIPS2025/3d_reconstruction/rogr_relightable_3d_objects_using_generative_relighting/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.03163](https://arxiv.org/abs/2510.03163)  
 **代码**: 有项目页面（Project Page）  

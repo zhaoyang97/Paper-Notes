@@ -14,8 +14,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unveiling the Ignorance of MLLMs: Seeing Clearly, Answering Incorrectly
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/](https://papernotes.org/CVPR2025/multimodal_vlm/unveiling_the_ignorance_of_mllms_seeing_clearly_answering_incorrectly/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.10638](https://arxiv.org/abs/2406.10638)  
 **代码**: [https://github.com/BAAI-DCAI/MMVU](https://github.com/BAAI-DCAI/MMVU)  

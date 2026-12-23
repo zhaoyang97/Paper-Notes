@@ -13,8 +13,12 @@ tags:
   - "测试时适应"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MuSix: Multi-scale Mixture of World Models for Embodied Agents in Evolving Environments
 
+**网页版**: [https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/](https://papernotes.org/ECCV2026/robotics/empathic_robots_exploring_the_role_of-empathy_in_vision-language_action_models/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00457](https://arxiv.org/abs/2607.00457)  
 **代码**: 无  

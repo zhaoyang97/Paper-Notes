@@ -14,8 +14,12 @@ tags:
   - "极小极大遗憾"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decision Aggregation under Quantal Response
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/](https://papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VtN1z92lvu](https://openreview.net/forum?id=VtN1z92lvu)  
 **代码**: 待确认  

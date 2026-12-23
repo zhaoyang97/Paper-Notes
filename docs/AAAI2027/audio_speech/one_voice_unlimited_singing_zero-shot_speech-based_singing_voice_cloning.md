@@ -12,8 +12,12 @@ tags:
   - "授权合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning
 
+**网页版**: [https://papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/](https://papernotes.org/AAAI2027/audio_speech/one_voice_unlimited_singing_zero-shot_speech-based_singing_voice_cloning/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核实）  
 **arXiv**: [2612.10275](https://arxiv.org/abs/2612.10275)  
 **领域**: 音频/语音  

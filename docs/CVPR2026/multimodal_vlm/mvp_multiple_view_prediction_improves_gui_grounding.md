@@ -13,8 +13,12 @@ tags:
   - "坐标聚类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MVP: Multiple View Prediction Improves GUI Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/](https://papernotes.org/CVPR2026/multimodal_vlm/mvp_multiple_view_prediction_improves_gui_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MVP_Multiple_View_Prediction_Improves_GUI_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZJUSCL/MVP （有）  

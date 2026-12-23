@@ -13,8 +13,12 @@ tags:
   - "对抗训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Segment-Level Diffusion: A Framework for Controllable Long-Form Generation with Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/](https://papernotes.org/ACL2025/llm_nlp/segment_level_diffusion/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.11333](https://arxiv.org/abs/2412.11333)  
 **代码**: [https://github.com/SpaceHunterInf/Segment_Level_Diffusion](https://github.com/SpaceHunterInf/Segment_Level_Diffusion)  

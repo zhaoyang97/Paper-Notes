@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benefits and Limitations of Communication in Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/](https://papernotes.org/ICLR2026/llm_agent/benefits_and_limitations_of_communication_in_multi-agent_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=0aPIVJUz5T](https://openreview.net/forum?id=0aPIVJUz5T)  
 **代码**: https://github.com/michaelrizvi/coa-algorithmic  

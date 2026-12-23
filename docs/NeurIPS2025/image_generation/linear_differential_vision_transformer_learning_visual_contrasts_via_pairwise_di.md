@@ -12,8 +12,12 @@ tags:
   - "图像分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Differential Vision Transformer: Learning Visual Contrasts via Pairwise Differentials
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/](https://papernotes.org/NeurIPS2025/image_generation/linear_differential_vision_transformer_learning_visual_contrasts_via_pairwise_di/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.00833](https://arxiv.org/abs/2511.00833)  
 **代码**: [https://github.com/LeapLabTHU/LinearDiff](https://github.com/LeapLabTHU/LinearDiff)  

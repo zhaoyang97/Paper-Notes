@@ -13,8 +13,12 @@ tags:
   - "多视角融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Double Entendre: Robust Audio-Based AI-Generated Lyrics Detection via Multi-View Fusion
 
+**网页版**: [https://papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/](https://papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.15981](https://arxiv.org/abs/2506.15981)  
 **代码**: [https://github.com/deezer/robust-AI-lyrics-detection](https://github.com/deezer/robust-AI-lyrics-detection)  

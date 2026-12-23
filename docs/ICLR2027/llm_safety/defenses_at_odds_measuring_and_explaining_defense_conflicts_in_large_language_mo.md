@@ -13,8 +13,12 @@ tags:
   - "机器遗忘"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/](https://papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.14514](https://arxiv.org/abs/2605.14514)  
 **OpenReview**: [https://openreview.net/forum?id=S3yiqSxOXG](https://openreview.net/forum?id=S3yiqSxOXG)  

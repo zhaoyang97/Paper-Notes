@@ -13,8 +13,12 @@ tags:
   - "信息瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiddenEcho: Mitigating Noise Amplification in Differentially Private LLMs with Hidden-State Correction
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/](https://papernotes.org/ICLR2026/llm_safety/hiddenecho_mitigating_noise_amplification_in_differentially_private_llms_with_hi/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ER9BElK8He](https://openreview.net/forum?id=ER9BElK8He)  
 **代码**: [https://github.com/liwh011/hidden-echo](https://github.com/liwh011/hidden-echo)  

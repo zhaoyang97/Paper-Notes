@@ -13,8 +13,12 @@ tags:
   - "在策略学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On-Policy Self-Alignment with Fine-grained Knowledge Feedback for Hallucination Mitigation
 
+**网页版**: [https://papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/](https://papernotes.org/ACL2025/hallucination/on-policy_self-alignment_with_fine-grained_knowledge_feedback_for_hallucination_/)  
 **会议**: ACL 2025  
 **arXiv**: [2406.12221](https://arxiv.org/abs/2406.12221)  
 **代码**: [有 (GitHub)](https://github.com/AlignRM/RLFH)  

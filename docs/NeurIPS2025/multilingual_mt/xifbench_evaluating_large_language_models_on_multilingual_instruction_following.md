@@ -13,8 +13,12 @@ tags:
   - "细粒度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XIFBench: Evaluating Large Language Models on Multilingual Instruction Following
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/](https://papernotes.org/NeurIPS2025/multilingual_mt/xifbench_evaluating_large_language_models_on_multilingual_instruction_following/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07539](https://arxiv.org/abs/2503.07539)  
 **作者**: Zhenyu Li, Kehai Chen (HIT Shenzhen), Yunfei Long (QMUL), Xuefeng Bai, Yaoyin Zhang, Xuchen Wei, Juntao Li (Soochow Univ.), Min Zhang  

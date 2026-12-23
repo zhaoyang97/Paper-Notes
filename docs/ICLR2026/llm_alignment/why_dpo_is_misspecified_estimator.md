@@ -13,8 +13,12 @@ tags:
   - "AuxDPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why DPO is a Misspecified Estimator and How to Fix It
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/](https://papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2510.20413](https://arxiv.org/abs/2510.20413)  
 **代码**: 有（基于 TRL 的 AuxDPOTrainer 实现）  

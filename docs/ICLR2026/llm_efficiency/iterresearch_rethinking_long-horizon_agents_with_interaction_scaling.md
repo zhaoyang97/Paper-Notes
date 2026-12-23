@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/](https://papernotes.org/ICLR2026/llm_efficiency/iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/)  
 **会议**: ICLR 2026  
 **arXiv**: [2511.07327](https://arxiv.org/abs/2511.07327)  
 **代码**: 有  

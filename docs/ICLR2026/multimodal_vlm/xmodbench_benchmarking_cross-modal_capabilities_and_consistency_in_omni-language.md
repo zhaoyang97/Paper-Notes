@@ -13,8 +13,12 @@ tags:
   - "模态偏置"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # XModBench: Benchmarking Cross-Modal Capabilities and Consistency in Omni-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/](https://papernotes.org/ICLR2026/multimodal_vlm/xmodbench_benchmarking_cross-modal_capabilities_and_consistency_in_omni-language/)  
 **会议**: ICLR 2026  
 **论文**: [Project Page](https://github.com/XingruiWang/XModBench)  
 **代码**: https://github.com/XingruiWang/XModBench (有)  

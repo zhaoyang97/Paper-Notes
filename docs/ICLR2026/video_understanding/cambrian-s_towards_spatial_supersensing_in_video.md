@@ -13,8 +13,12 @@ tags:
   - "流式记忆"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cambrian-S: Towards Spatial Supersensing in Video
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/](https://papernotes.org/ICLR2026/video_understanding/cambrian-s_towards_spatial_supersensing_in_video/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rBFDvZu6pb](https://openreview.net/forum?id=rBFDvZu6pb)  
 **代码**: 待确认  

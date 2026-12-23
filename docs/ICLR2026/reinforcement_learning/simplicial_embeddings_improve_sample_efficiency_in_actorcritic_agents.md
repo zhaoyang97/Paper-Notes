@@ -13,8 +13,12 @@ tags:
   - "FastTD3"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Simplicial Embeddings Improve Sample Efficiency in Actor-Critic Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/](https://papernotes.org/ICLR2026/reinforcement_learning/simplicial_embeddings_improve_sample_efficiency_in_actorcritic_agents/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mCpq1GCKxA](https://openreview.net/forum?id=mCpq1GCKxA)  
 **代码**: 待确认  

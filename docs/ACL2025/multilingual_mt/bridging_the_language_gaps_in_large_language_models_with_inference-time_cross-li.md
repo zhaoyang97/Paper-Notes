@@ -13,8 +13,12 @@ tags:
   - "低资源语言"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging the Language Gaps in Large Language Models with Inference-Time Cross-Lingual Intervention
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/](https://papernotes.org/ACL2025/multilingual_mt/bridging_the_language_gaps_in_large_language_models_with_inference-time_cross-li/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.12462](https://arxiv.org/abs/2410.12462)  
 **代码**: [https://github.com/weixuan-wang123/INCLINE](https://github.com/weixuan-wang123/INCLINE)  

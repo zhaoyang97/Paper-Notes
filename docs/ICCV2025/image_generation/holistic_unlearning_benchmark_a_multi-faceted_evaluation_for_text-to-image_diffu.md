@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Holistic Unlearning Benchmark: A Multi-Faceted Evaluation for Text-to-Image Diffusion Model Unlearning
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/](https://papernotes.org/ICCV2025/image_generation/holistic_unlearning_benchmark_a_multi-faceted_evaluation_for_text-to-image_diffu/)  
 **会议**: ICCV 2025  
 **arXiv**: [2410.05664](https://arxiv.org/abs/2410.05664)  
 **代码**: [GitHub](https://github.com/ml-postech/HUB)  

@@ -13,8 +13,12 @@ tags:
   - "chroma 旋律约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Harmonic Canvas: Inversion-Free Editing for Visually-Guided Music Style Transfer
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/](https://papernotes.org/CVPR2026/image_generation/harmonic_canvas_inversion-free_editing_for_visually-guided_music_style_transfer/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Harmonic_Canvas_Inversion-Free_Editing_for_Visually-Guided_Music_Style_Transfer_CVPR_2026_paper.html)  
 **代码**: 仅有在线 demo，未公开仓库  

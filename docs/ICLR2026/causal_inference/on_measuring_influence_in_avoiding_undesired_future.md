@@ -13,8 +13,12 @@ tags:
   - "蒙特卡洛树搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On Measuring Influence in Avoiding Undesired Future
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/](https://papernotes.org/ICLR2026/causal_inference/on_measuring_influence_in_avoiding_undesired_future/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VHdF91MvJq](https://openreview.net/forum?id=VHdF91MvJq)  
 **代码**: 待确认  

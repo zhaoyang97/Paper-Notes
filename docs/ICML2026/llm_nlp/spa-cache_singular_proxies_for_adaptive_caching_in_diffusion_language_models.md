@@ -13,8 +13,12 @@ tags:
   - "推理加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPA-Cache: Singular Proxies for Adaptive Caching in Diffusion Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/](https://papernotes.org/ICML2026/llm_nlp/spa-cache_singular_proxies_for_adaptive_caching_in_diffusion_language_models/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02544](https://arxiv.org/abs/2602.02544)  
 **代码**: https://github.com/wenhao728/spa-cache (有)  

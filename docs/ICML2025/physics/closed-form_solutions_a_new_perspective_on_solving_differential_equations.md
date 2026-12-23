@@ -13,8 +13,12 @@ tags:
   - "PINNs"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Closed-form Symbolic Solutions: A New Perspective on Solving Partial Differential Equations
 
+**网页版**: [https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/](https://papernotes.org/ICML2025/physics/closed-form_solutions_a_new_perspective_on_solving_differential_equations/)  
 **会议**: ICML 2025  
 **arXiv**: [2405.14620](https://arxiv.org/abs/2405.14620)  
 **代码**: 无  

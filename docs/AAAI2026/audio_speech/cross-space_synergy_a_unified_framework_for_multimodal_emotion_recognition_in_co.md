@@ -13,8 +13,12 @@ tags:
   - "对话情感"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Space Synergy: A Unified Framework for Multimodal Emotion Recognition in Conversation
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/](https://papernotes.org/AAAI2026/audio_speech/cross-space_synergy_a_unified_framework_for_multimodal_emotion_recognition_in_co/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.03521](https://arxiv.org/abs/2512.03521)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "扩散模型防御"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DCT-Shield: A Robust Frequency Domain Defense against Malicious Image Editing
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/](https://papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.17894](https://arxiv.org/abs/2504.17894)  
 **代码**: 无  

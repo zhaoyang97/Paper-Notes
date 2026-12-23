@@ -13,8 +13,12 @@ tags:
   - "关系补全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Weight Grafting: Localizing Finetuned Factual Knowledge in Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/](https://papernotes.org/ICLR2026/interpretability/dynamic_weight_grafting_localizing_finetuned_factual_knowledge_in_transformers/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=j5vRSKOHmO](https://openreview.net/forum?id=j5vRSKOHmO)  
 **代码**: https://github.com/toddnief/dynamic-weight-grafting  

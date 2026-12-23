@@ -13,8 +13,12 @@ tags:
   - "语言驱动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/](https://papernotes.org/CVPR2025/information_retrieval/retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.06786](https://arxiv.org/abs/2412.06786)  
 **代码**: 无  

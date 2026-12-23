@@ -13,8 +13,12 @@ tags:
   - "频域过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiGS: History-Guided Sampling for Plug-and-Play Enhancement of Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/higs_history-guided_sampling_for_plug-and-play_enhancement_of_diffusion_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cyQUZDMpg3](https://openreview.net/forum?id=cyQUZDMpg3)  
 **代码**: 未确认  

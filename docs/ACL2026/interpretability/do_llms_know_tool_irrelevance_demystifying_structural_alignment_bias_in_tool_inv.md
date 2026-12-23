@@ -12,8 +12,12 @@ tags:
   - "注意力归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do LLMs Know Tool Irrelevance? Demystifying Structural Alignment Bias in Tool Invocations
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/](https://papernotes.org/ACL2026/interpretability/do_llms_know_tool_irrelevance_demystifying_structural_alignment_bias_in_tool_inv/)  
 **会议**: ACL 2026  
 **arXiv**: [2604.11322](https://arxiv.org/abs/2604.11322)  
 **代码**: [GitHub](https://github.com/along-l/irrelevant-tool)  

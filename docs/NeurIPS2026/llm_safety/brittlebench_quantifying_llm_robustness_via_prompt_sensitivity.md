@@ -13,8 +13,12 @@ tags:
   - "脆性量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BrittleBench: Quantifying LLM Robustness via Prompt Sensitivity
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/](https://papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.13285](https://arxiv.org/abs/2603.13285)  
 **代码**: [https://github.com/facebookresearch/Brittlebench](https://github.com/facebookresearch/Brittlebench)  

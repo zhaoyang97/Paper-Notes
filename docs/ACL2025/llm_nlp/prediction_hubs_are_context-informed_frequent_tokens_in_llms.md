@@ -13,8 +13,12 @@ tags:
   - "词频分布"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prediction Hubs are Context-Informed Frequent Tokens in LLMs
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/](https://papernotes.org/ACL2025/llm_nlp/prediction_hubs_are_context-informed_frequent_tokens_in_llms/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.10201](https://arxiv.org/abs/2502.10201)  
 **代码**: 无  

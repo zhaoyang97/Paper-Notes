@@ -13,8 +13,12 @@ tags:
   - "数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoomTour3D: Geometry-Aware Video-Instruction Tuning for Embodied Navigation
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/](https://papernotes.org/CVPR2025/robotics/roomtour3d_geometry-aware_video-instruction_tuning_for_embodied_navigation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08591](https://arxiv.org/abs/2412.08591)  
 **代码**: [项目页面](https://roomtour3d.github.io)  

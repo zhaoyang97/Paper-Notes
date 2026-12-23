@@ -13,8 +13,12 @@ tags:
   - "preference conditioning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Amortized Active Generation of Pareto Sets
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/](https://papernotes.org/NeurIPS2025/computational_biology/amortized_active_generation_of_pareto_sets/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21052](https://arxiv.org/abs/2510.21052)  
 **代码**: 无  

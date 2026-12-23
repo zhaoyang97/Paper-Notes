@@ -13,8 +13,12 @@ tags:
   - "视觉基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gaze Target Estimation Anywhere with Concepts
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/](https://papernotes.org/CVPR2026/human_understanding/gaze_target_estimation_anywhere_with_concepts/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Gaze_Target_Estimation_Anywhere_with_Concepts_CVPR_2026_paper.html)  
 **代码**: https://github.com/IrohXu/GazeAnywhere (有)  

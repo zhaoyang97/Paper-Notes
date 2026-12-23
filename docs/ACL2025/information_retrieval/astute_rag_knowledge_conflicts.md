@@ -13,8 +13,12 @@ tags:
   - "imperfect retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Astute RAG: Overcoming Imperfect Retrieval Augmentation and Knowledge Conflicts for Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/](https://papernotes.org/ACL2025/information_retrieval/astute_rag_knowledge_conflicts/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.07176](https://arxiv.org/abs/2410.07176)  
 **代码**: 无（Google Cloud AI Research）  

@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Visual Pretraining for Learning Language Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/](https://papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Exploring_Visual_Pretraining_for_Learning_Language_Intelligence_CVPR_2026_paper.html)  
 **代码**: 待确认  

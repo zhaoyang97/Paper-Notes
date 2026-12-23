@@ -13,8 +13,12 @@ tags:
   - "运动估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FunREC: Reconstructing Functional 3D Scenes from Egocentric Interaction Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/](https://papernotes.org/CVPR2026/3d_reconstruction/funrec_reconstructing_functional_3d_scenes_from_egocentric_interaction_videos/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.05621](https://arxiv.org/abs/2604.05621)  
 **代码**: [https://functionalscenes.github.io/](https://functionalscenes.github.io/)  

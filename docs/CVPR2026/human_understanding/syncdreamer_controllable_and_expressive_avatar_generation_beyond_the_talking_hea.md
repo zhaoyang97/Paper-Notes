@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SyncDreamer: Controllable and Expressive Avatar Generation Beyond the Talking Head
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/](https://papernotes.org/CVPR2026/human_understanding/syncdreamer_controllable_and_expressive_avatar_generation_beyond_the_talking_hea/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nazarieh_SyncDreamer_Controllable_and_Expressive_Avatar_Generation_Beyond_the_Talking_Head_CVPR_2026_paper.html)  
 **代码**: 无（仅项目页 https://fnazarieh.github.io/SyncDreamerWeb/）  

@@ -13,8 +13,12 @@ tags:
   - "端到端"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CaptionFormer: Unified Segmentation, Tracking, and Captioning for Spatio-Temporal Objects
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/](https://papernotes.org/CVPR2026/video_understanding/captionformer_unified_segmentation_tracking_and_captioning_for_spatio-temporal_o/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fiastre_CaptionFormer_Unified_Segmentation_Tracking_and_Captioning_for_Spatio-Temporal_Objects_CVPR_2026_paper.html)  
 **代码**: https://www.gabriel.fiastre.fr/captionformer/  

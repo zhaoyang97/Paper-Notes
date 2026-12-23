@@ -13,8 +13,12 @@ tags:
   - "无偏恢复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Long-tailed Dataset Distillation: A Uni-Level Framework with Unbiased Recovery and Relabeling
 
+**网页版**: [https://papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/](https://papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.18858](https://arxiv.org/abs/2511.18858)  
 **代码**: 无  

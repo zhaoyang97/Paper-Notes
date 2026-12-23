@@ -13,8 +13,12 @@ tags:
   - "模型信念"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Unlearning with LLM Beliefs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/](https://papernotes.org/ICLR2026/llm_safety/llm_unlearning_with_llm_beliefs/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.19422](https://arxiv.org/abs/2510.19422)  
 **代码**: [OpenUnlearning](https://github.com/locuslab/openunlearning)  

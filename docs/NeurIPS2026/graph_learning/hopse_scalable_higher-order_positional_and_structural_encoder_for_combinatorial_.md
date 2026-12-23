@@ -13,8 +13,12 @@ tags:
   - "高阶消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HOPSE: Scalable Higher-Order Positional and Structural Encoder for Combinatorial Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/](https://papernotes.org/NeurIPS2026/graph_learning/hopse_scalable_higher-order_positional_and_structural_encoder_for_combinatorial_/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2505.15405](https://arxiv.org/abs/2505.15405)  
 **代码**: [https://github.com/geometric-intelligence/topobench.git](https://github.com/geometric-intelligence/topobench.git)  

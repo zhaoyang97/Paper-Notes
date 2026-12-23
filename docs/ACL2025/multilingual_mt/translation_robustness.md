@@ -7,8 +7,12 @@ tags:
   - "多语言/翻译"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Did Translation Models Get More Robust Without Anyone Even Noticing?
 
+- **网页版**: [https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/](https://papernotes.org/ACL2025/multilingual_mt/translation_robustness/)
 - **会议**: ACL 2025
 - **arXiv**: [2403.03923](https://arxiv.org/abs/2403.03923)
 - **代码**: [GitHub](https://github.com/utter-project/robust-mt)

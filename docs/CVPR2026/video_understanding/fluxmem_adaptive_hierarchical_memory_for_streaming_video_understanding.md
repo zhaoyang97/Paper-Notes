@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/](https://papernotes.org/CVPR2026/video_understanding/fluxmem_adaptive_hierarchical_memory_for_streaming_video_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.02096](https://arxiv.org/abs/2603.02096)  
 **代码**: [https://github.com/YiwengXie/FluxMem](https://github.com/YiwengXie/FluxMem)  

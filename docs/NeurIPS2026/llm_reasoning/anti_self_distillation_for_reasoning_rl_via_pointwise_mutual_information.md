@@ -13,8 +13,12 @@ tags:
   - "过程奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anti-Self-Distillation for Reasoning RL via Pointwise Mutual Information
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/](https://papernotes.org/NeurIPS2026/llm_reasoning/anti_self_distillation_for_reasoning_rl_via_pointwise_mutual_information/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11609](https://arxiv.org/abs/2605.11609)  
 **OpenReview**: [https://openreview.net/forum?id=m54c3b8Evb](https://openreview.net/forum?id=m54c3b8Evb)  

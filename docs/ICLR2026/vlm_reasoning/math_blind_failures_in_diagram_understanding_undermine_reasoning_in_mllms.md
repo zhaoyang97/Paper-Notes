@@ -14,8 +14,12 @@ tags:
   - "结构化图示"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Math Blind: Failures in Diagram Understanding Undermine Reasoning in MLLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/](https://papernotes.org/ICLR2026/vlm_reasoning/math_blind_failures_in_diagram_understanding_undermine_reasoning_in_mllms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RtvmTxdQV9](https://openreview.net/forum?id=RtvmTxdQV9)  
 **代码**: viocean/MATHEMETRIC（项目主页）  

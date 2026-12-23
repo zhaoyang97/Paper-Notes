@@ -13,8 +13,12 @@ tags:
   - "LLM agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ProFocus: Proactive Perception and Focused Reasoning in Vision-and-Language Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/](https://papernotes.org/CVPR2026/robotics/profocus_proactive_perception_and_focused_reasoning_in_vision-and-language_navig/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05530](https://arxiv.org/abs/2603.05530)  
 **代码**: 无  

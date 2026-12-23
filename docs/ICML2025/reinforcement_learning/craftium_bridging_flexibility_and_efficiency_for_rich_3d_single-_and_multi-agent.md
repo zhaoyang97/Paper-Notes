@@ -13,8 +13,12 @@ tags:
   - "环境创建框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Craftium: An Extensible Framework for Creating Reinforcement Learning Environments
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/](https://papernotes.org/ICML2025/reinforcement_learning/craftium_bridging_flexibility_and_efficiency_for_rich_3d_single-_and_multi-agent/)  
 **会议**: ICML 2025  
 **arXiv**: [2407.03969](https://arxiv.org/abs/2407.03969)  
 **代码**: [https://github.com/mikelma/craftium/](https://github.com/mikelma/craftium/)  

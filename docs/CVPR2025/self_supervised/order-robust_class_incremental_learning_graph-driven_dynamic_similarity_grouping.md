@@ -13,8 +13,12 @@ tags:
   - "NCM分类器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Order-Robust Class Incremental Learning: Graph-Driven Dynamic Similarity Grouping
 
+**网页版**: [https://papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/](https://papernotes.org/CVPR2025/self_supervised/order-robust_class_incremental_learning_graph-driven_dynamic_similarity_grouping/)  
 **会议**: CVPR 2025  
 **arXiv**: [2502.20032](https://arxiv.org/abs/2502.20032)  
 **代码**: [https://github.com/AIGNLAI/GDDSG](https://github.com/AIGNLAI/GDDSG)  

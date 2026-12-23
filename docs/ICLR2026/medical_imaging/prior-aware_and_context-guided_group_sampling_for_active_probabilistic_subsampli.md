@@ -13,8 +13,12 @@ tags:
   - "Lipschitz 平滑性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prior-aware and Context-guided Group Sampling for Active Probabilistic Subsampling
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/](https://papernotes.org/ICLR2026/medical_imaging/prior-aware_and_context-guided_group_sampling_for_active_probabilistic_subsampli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GMxQHTyO2T](https://openreview.net/forum?id=GMxQHTyO2T)  
 **代码**: https://github.com/B9Kang/PGADPS  

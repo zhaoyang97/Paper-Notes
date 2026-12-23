@@ -12,8 +12,12 @@ tags:
   - "probabilistic classifiers"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # To Each Metric Its Decoding: Post-Hoc Optimal Decision Rules of Probabilistic Hierarchical Classifiers
 
+**网页版**: [https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/](https://papernotes.org/ICML2025/others/to_each_metric_its_decoding_post-hoc_optimal_decision_rules_of_probabilistic_hie/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.01552](https://arxiv.org/abs/2506.01552)  
 **代码**: [https://github.com/RomanPlaud/hierarchical_decision_rules](https://github.com/RomanPlaud/hierarchical_decision_rules)  

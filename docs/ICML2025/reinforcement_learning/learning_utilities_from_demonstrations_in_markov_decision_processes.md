@@ -13,8 +13,12 @@ tags:
   - "MDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Utilities from Demonstrations in Markov Decision Processes
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/](https://papernotes.org/ICML2025/reinforcement_learning/learning_utilities_from_demonstrations_in_markov_decision_processes/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.17355](https://arxiv.org/abs/2409.17355)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "知识传播"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-modal Prompting for Balanced Incomplete Multi-modal Emotion Recognition
 
+**网页版**: [https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/](https://papernotes.org/AAAI2026/social_computing/cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.11239](https://arxiv.org/abs/2512.11239)  
 **代码**: [GitHub](https://github.com/WenjueHE/2026-AAAI-ComP)  

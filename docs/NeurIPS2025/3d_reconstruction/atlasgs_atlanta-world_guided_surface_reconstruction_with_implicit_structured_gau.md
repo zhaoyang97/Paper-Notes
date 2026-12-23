@@ -13,8 +13,12 @@ tags:
   - "室内/城市场景"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AtlasGS: Atlanta-world Guided Surface Reconstruction with Implicit Structured Gaussians
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/](https://papernotes.org/NeurIPS2025/3d_reconstruction/atlasgs_atlanta-world_guided_surface_reconstruction_with_implicit_structured_gau/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25129](https://arxiv.org/abs/2510.25129)  
 **代码**: 待确认  

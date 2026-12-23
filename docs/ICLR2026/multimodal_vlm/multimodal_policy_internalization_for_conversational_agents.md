@@ -14,8 +14,12 @@ tags:
   - "Tool-Use Agent"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Policy Internalization for Conversational Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/](https://papernotes.org/ICLR2026/multimodal_vlm/multimodal_policy_internalization_for_conversational_agents/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fSE0rUngCX](https://openreview.net/forum?id=fSE0rUngCX)  
 **代码**: 待确认（论文承诺开源数据集、训练配方与评测）  

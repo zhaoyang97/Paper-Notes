@@ -12,8 +12,12 @@ tags:
   - "自适应邻居发现"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Noise Resilience in Face Clustering via Sparse Differential Transformer
 
+**网页版**: [https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/](https://papernotes.org/AAAI2026/others/enhancing_noise_resilience_in_face_clustering_via_sparse_differential_transforme/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.22612](https://arxiv.org/abs/2512.22612)  
 **代码**: 无  

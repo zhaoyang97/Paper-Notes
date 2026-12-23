@@ -14,8 +14,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Properties of Activation Sparsity in Modern Large Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/](https://papernotes.org/ICLR2026/interpretability/universal_properties_of_activation_sparsity_in_modern_large_language_models/)  
 **会议**: ICLR2026  
 **arXiv**: [2509.00454](https://arxiv.org/abs/2509.00454)  
 **代码**: [GitHub](https://github.com/fszatkowski/activation-sparsity-benchmarking)  

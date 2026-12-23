@@ -12,8 +12,12 @@ tags:
   - "多模态大模型裁判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RISE-Video: Can Video Generators Decode Implicit World Rules?
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/](https://papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2602.05986](https://arxiv.org/abs/2602.05986)  
 **OpenReview**: [https://openreview.net/forum?id=LriqPuIS7K](https://openreview.net/forum?id=LriqPuIS7K)  

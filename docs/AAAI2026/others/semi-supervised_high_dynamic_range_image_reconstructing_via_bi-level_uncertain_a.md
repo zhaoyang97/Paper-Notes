@@ -12,8 +12,12 @@ tags:
   - "双层掩码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Semi-Supervised High Dynamic Range Image Reconstructing via Bi-Level Uncertain Area Masking
 
+**网页版**: [https://papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/](https://papernotes.org/AAAI2026/others/semi-supervised_high_dynamic_range_image_reconstructing_via_bi-level_uncertain_a/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12939](https://arxiv.org/abs/2511.12939)  
 **代码**: [https://github.com/JW20211/SmartHDR](https://github.com/JW20211/SmartHDR)  

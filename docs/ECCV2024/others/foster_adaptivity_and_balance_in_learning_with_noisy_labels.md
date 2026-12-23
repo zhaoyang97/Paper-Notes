@@ -12,8 +12,12 @@ tags:
   - "self-adaptive"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foster Adaptivity and Balance in Learning with Noisy Labels
 
+**网页版**: [https://papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/](https://papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.02778](https://arxiv.org/abs/2407.02778)  
 **代码**: [GitHub](https://github.com/NUST-Machine-Intelligence-Laboratory/SED)  

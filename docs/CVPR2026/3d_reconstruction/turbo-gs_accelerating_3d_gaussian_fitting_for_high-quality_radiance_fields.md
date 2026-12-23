@@ -13,8 +13,12 @@ tags:
   - "训练加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Turbo-GS: Accelerating 3D Gaussian Fitting for High-Resolution Radiance Fields
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/](https://papernotes.org/CVPR2026/3d_reconstruction/turbo-gs_accelerating_3d_gaussian_fitting_for_high-quality_radiance_fields/)  
 **会议**: CVPR 2026  
 **arXiv**: [2412.13547](https://arxiv.org/abs/2412.13547)  
 **代码**: https://ivl.cs.brown.edu/research/turbo-gs （项目主页）  

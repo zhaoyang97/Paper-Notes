@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparsity Outperforms Low-Rank Projections in Few-Shot Adaptation
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/](https://papernotes.org/ICCV2025/multimodal_vlm/sparsity_outperforms_low-rank_projections_in_few-shot_adaptation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.12436](https://arxiv.org/abs/2504.12436)  
 **代码**: [https://github.com/nairouz/SO](https://github.com/nairouz/SO)  

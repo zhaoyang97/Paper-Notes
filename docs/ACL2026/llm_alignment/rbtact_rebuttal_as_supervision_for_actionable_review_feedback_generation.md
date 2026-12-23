@@ -13,8 +13,12 @@ tags:
   - "同行评审数据集"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RbtAct: Rebuttal as Supervision for Actionable Review Feedback Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/](https://papernotes.org/ACL2026/llm_alignment/rbtact_rebuttal_as_supervision_for_actionable_review_feedback_generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2603.09723](https://arxiv.org/abs/2603.09723)  
 **代码**: arXiv 页面标注 RbtAct，缓存中未解析出公开仓库 URL  

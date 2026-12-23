@@ -14,8 +14,12 @@ tags:
   - "token extraction"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition
 
+**网页版**: [https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/](https://papernotes.org/ICCV2025/audio_speech/lyra_an_efficient_and_speechcentric_framework_for_omnicognit/)  
 **会议**: ICCV 2025  
 **arXiv**: [2412.09501](https://arxiv.org/abs/2412.09501)  
 **代码**: [https://github.com/dvlab-research/Lyra](https://github.com/dvlab-research/Lyra)  

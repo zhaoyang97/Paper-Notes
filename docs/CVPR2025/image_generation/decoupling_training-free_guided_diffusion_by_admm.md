@@ -13,8 +13,12 @@ tags:
   - "近端算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Decoupling Training-Free Guided Diffusion by ADMM
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/](https://papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.12773](https://arxiv.org/abs/2411.12773)  
 **代码**: 无  

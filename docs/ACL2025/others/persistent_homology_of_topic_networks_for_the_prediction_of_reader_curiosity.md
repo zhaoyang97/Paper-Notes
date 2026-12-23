@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Persistent Homology of Topic Networks for the Prediction of Reader Curiosity
+
+**网页版**: [https://papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/](https://papernotes.org/ACL2025/others/persistent_homology_of_topic_networks_for_the_prediction_of_reader_curiosity/)  
 
 | 信息 | 内容 |
 |------|------|

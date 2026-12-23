@@ -14,8 +14,12 @@ tags:
   - "航拍"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AeroDGS: Physically Consistent Dynamic Gaussian Splatting for Single-Sequence Aerial 4D Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/](https://papernotes.org/CVPR2026/3d_reconstruction/aerodgs_physically_consistent_dynamic_gaussian_splatting_for_single-sequence_aer/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.22376](https://arxiv.org/abs/2602.22376)  
 **作者**: Hanyang Liu, Rongjun Qin

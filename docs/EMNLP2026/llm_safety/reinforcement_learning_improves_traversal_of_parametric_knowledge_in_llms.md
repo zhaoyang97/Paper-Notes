@@ -14,8 +14,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reinforcement Learning Improves Traversal of Parametric Knowledge in LLMs
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/](https://papernotes.org/EMNLP2026/llm_safety/reinforcement_learning_improves_traversal_of_parametric_knowledge_in_llms/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1147/)  
 **领域**: 安全  

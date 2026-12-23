@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards in-the-wild Egocentric 3D Hand-Object Pose Estimation
 
+**网页版**: [https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/](https://papernotes.org/ECCV2026/human_understanding/towards_in-the-wild_egocentric_3d_hand-object_pose_estimation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.30598](https://arxiv.org/abs/2606.30598)  
 **代码**: [https://sid2697.github.io/epic-contact](https://sid2697.github.io/epic-contact)  

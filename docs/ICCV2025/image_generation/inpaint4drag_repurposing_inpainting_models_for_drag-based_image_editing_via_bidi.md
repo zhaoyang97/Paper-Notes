@@ -13,8 +13,12 @@ tags:
   - "像素空间变形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inpaint4Drag: Repurposing Inpainting Models for Drag-Based Image Editing via Bidirectional Warping
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/](https://papernotes.org/ICCV2025/image_generation/inpaint4drag_repurposing_inpainting_models_for_drag-based_image_editing_via_bidi/)  
 **会议**: ICCV 2025  
 **arXiv**: [2509.04582](https://arxiv.org/abs/2509.04582)  
 **代码**: [项目主页](https://visual-ai.github.io/inpaint4drag)  

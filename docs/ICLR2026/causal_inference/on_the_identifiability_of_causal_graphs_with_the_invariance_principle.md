@@ -13,8 +13,12 @@ tags:
   - "非线性 ICA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Identifiability of Causal Graphs with the Invariance Principle
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/](https://papernotes.org/ICLR2026/causal_inference/on_the_identifiability_of_causal_graphs_with_the_invariance_principle/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ta8BKRa1bl](https://openreview.net/forum?id=ta8BKRa1bl)  
 **代码**: https://github.com/francescomontagna/gaussian-multienv-cd.git  

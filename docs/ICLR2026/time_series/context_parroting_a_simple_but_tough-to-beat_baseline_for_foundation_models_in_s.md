@@ -13,8 +13,12 @@ tags:
   - "in-context scaling law"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Context parroting: A simple but tough-to-beat baseline for foundation models in scientific machine learning
 
+**网页版**: [https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/](https://papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUAXc9Hlvm](https://openreview.net/forum?id=EUAXc9Hlvm)  
 **代码**: https://github.com/y-z-zhang/parroting  

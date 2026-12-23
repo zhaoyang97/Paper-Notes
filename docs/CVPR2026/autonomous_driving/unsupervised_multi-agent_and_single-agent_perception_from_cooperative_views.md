@@ -13,8 +13,12 @@ tags:
   - "跨视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unsupervised Multi-agent and Single-agent Perception from Cooperative Views
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/](https://papernotes.org/CVPR2026/autonomous_driving/unsupervised_multi-agent_and_single-agent_perception_from_cooperative_views/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unsupervised_Multi-agent_and_Single-agent_Perception_from_Cooperative_Views_CVPR_2026_paper.html)  
 **领域**: 自动驾驶 / 车路协同感知 / 无监督 3D 检测  

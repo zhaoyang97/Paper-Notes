@@ -13,8 +13,12 @@ tags:
   - "向量量化码本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Topology-aware Feature Propagation for Unsupervised Non-rigid Point Cloud Correspondence
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/](https://papernotes.org/CVPR2026/localization_slam/topology-aware_feature_propagation_for_unsupervised_non-rigid_point_cloud_corres/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Topology-aware_Feature_Propagation_for_Unsupervised_Non-rigid_Point_Cloud_Correspondence_CVPR_2026_paper.html)  
 **领域**: 几何匹配与定位  

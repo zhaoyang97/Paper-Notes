@@ -13,8 +13,12 @@ tags:
   - "叙事生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViStoryBench: Comprehensive Benchmark Suite for Story Visualization
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/](https://papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/)  
 **会议**: CVPR 2026  
 **arXiv**: [2505.24862](https://arxiv.org/abs/2505.24862)  
 **代码**: [https://github.com/ViStoryBench/ViStoryBench](https://github.com/ViStoryBench/ViStoryBench)  

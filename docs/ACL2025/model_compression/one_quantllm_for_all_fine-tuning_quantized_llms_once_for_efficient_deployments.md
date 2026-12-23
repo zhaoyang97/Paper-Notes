@@ -1,4 +1,9 @@
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments
+
+**网页版**: [https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/](https://papernotes.org/ACL2025/model_compression/one_quantllm_for_all_fine-tuning_quantized_llms_once_for_efficient_deployments/)  
 
 ## 基本信息
 

@@ -13,8 +13,12 @@ tags:
   - "模仿学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DEMO: Reframing Dialogue Interaction with Fine-grained Element Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/](https://papernotes.org/ACL2025/llm_nlp/demo_reframing_dialogue_interaction_with_fine-grained_element_modeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.04905](https://arxiv.org/abs/2412.04905)  
 **代码**: [GitHub](https://github.com/MozerWang/DEMO)  

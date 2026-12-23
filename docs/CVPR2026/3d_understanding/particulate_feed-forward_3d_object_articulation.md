@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Particulate: Feed-Forward 3D Object Articulation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/](https://papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2512.11798](https://arxiv.org/abs/2512.11798)  
 **代码**: [https://ruiningli.com/particulate](https://ruiningli.com/particulate)  

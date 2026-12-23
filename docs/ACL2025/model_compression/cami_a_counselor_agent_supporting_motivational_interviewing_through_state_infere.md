@@ -13,8 +13,12 @@ tags:
   - "行为改变"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAMI: A Counselor Agent Supporting Motivational Interviewing through State Inference and Topic Exploration
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/](https://papernotes.org/ACL2025/model_compression/cami_a_counselor_agent_supporting_motivational_interviewing_through_state_infere/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.02807](https://arxiv.org/abs/2502.02807)  
 **代码**: 无  

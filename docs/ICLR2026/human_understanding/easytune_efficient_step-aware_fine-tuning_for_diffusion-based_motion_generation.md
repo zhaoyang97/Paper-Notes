@@ -13,8 +13,12 @@ tags:
   - "显存优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EasyTune: Efficient Step-Aware Fine-Tuning for Diffusion-Based Motion Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/](https://papernotes.org/ICLR2026/human_understanding/easytune_efficient_step-aware_fine-tuning_for_diffusion-based_motion_generation/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Fy1EoIaAzQ](https://openreview.net/forum?id=Fy1EoIaAzQ)  
 **代码**: 项目页（论文 abstract 中给出，具体地址待确认）  

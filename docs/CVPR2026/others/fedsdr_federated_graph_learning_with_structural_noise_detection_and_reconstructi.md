@@ -12,8 +12,12 @@ tags:
   - "图结构重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FedSDR: Federated Graph Learning with Structural Noise Detection and Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/](https://papernotes.org/CVPR2026/others/fedsdr_federated_graph_learning_with_structural_noise_detection_and_reconstructi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_FedSDR_Federated_Graph_Learning_with_Structural_Noise_Detection_and_Reconstruction_CVPR_2026_paper.html)  
 **代码**: https://github.com/Subtleazure/FedSDR  

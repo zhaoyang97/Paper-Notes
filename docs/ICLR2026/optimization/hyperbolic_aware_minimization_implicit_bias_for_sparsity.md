@@ -15,8 +15,12 @@ tags:
   - "过参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hyperbolic Aware Minimization: Implicit Bias for Sparsity
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/](https://papernotes.org/ICLR2026/optimization/hyperbolic_aware_minimization_implicit_bias_for_sparsity/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XKB5Hu0ACY](https://openreview.net/forum?id=XKB5Hu0ACY)  
 **代码**: 随论文附带（附录 G）  

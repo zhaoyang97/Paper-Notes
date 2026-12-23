@@ -12,8 +12,12 @@ tags:
   - "激励相容"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Level Strategic Classification: Incentivizing Improvement Through Promotion and Relegation Dynamics
 
+**网页版**: [https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/](https://papernotes.org/ICML2026/others/multi-level_strategic_classification_incentivizing_improvement_through_promotion/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11439](https://arxiv.org/abs/2602.11439)  
 **代码**: 无  

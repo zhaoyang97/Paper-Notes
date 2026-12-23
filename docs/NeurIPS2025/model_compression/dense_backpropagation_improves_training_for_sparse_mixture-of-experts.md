@@ -13,8 +13,12 @@ tags:
   - "TopK routing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dense Backpropagation Improves Training for Sparse Mixture-of-Experts
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/](https://papernotes.org/NeurIPS2025/model_compression/dense_backpropagation_improves_training_for_sparse_mixture-of-experts/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.12463](https://arxiv.org/abs/2504.12463)  
 **代码**: 有（已开源训练代码）  

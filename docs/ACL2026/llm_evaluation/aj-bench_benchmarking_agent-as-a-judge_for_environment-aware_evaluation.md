@@ -13,8 +13,12 @@ tags:
   - "基准测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AJ-Bench: Benchmarking Agent-as-a-Judge for Environment-Aware Evaluation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/](https://papernotes.org/ACL2026/llm_evaluation/aj-bench_benchmarking_agent-as-a-judge_for_environment-aware_evaluation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.18240](https://arxiv.org/abs/2604.18240)  
 **代码**: [https://aj-bench.github.io/](https://aj-bench.github.io/)  

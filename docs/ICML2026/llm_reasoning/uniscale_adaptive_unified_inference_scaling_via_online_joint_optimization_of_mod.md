@@ -13,8 +13,12 @@ tags:
   - "上下文多臂老虎机"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniScale：通过模型路由与测试时缩放在线联合优化的自适应统一推理缩放
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/](https://papernotes.org/ICML2026/llm_reasoning/uniscale_adaptive_unified_inference_scaling_via_online_joint_optimization_of_mod/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.30898](https://arxiv.org/abs/2605.30898)  
 **代码**: 待确认  

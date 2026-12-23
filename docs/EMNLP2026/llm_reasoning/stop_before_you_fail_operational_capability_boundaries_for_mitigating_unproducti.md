@@ -13,8 +13,12 @@ tags:
   - "早期截断与引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/](https://papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **代码**: [https://github.com/qj-zhang/capability_boundary](https://github.com/qj-zhang/capability_boundary)  

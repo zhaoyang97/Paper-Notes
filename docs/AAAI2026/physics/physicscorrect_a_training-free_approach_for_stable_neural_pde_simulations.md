@@ -13,8 +13,12 @@ tags:
   - "雅可比缓存"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations
 
+**网页版**: [https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/](https://papernotes.org/AAAI2026/physics/physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2507.02227](https://arxiv.org/abs/2507.02227)  
 **代码**: [https://github.com/summerwine668/PhysicsCorrect](https://github.com/summerwine668/PhysicsCorrect)  

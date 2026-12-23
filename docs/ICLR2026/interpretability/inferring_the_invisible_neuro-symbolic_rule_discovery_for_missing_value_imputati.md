@@ -13,8 +13,12 @@ tags:
   - "块坐标下降"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Inferring the Invisible: Neuro-Symbolic Rule Discovery for Missing Value Imputation
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/](https://papernotes.org/ICLR2026/interpretability/inferring_the_invisible_neuro-symbolic_rule_discovery_for_missing_value_imputati/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=26Msp6pV5i](https://openreview.net/forum?id=26Msp6pV5i)  
 **代码**: [https://github.com/conniemessi/infer_missing](https://github.com/conniemessi/infer_missing)  

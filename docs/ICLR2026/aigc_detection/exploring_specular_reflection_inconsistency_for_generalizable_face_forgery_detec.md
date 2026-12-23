@@ -13,8 +13,12 @@ tags:
   - "跨注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Specular Reflection Inconsistency for Generalizable Face Forgery Detection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/](https://papernotes.org/ICLR2026/aigc_detection/exploring_specular_reflection_inconsistency_for_generalizable_face_forgery_detec/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KwXkLYmZvR](https://openreview.net/forum?id=KwXkLYmZvR)  
 **代码**: 无  

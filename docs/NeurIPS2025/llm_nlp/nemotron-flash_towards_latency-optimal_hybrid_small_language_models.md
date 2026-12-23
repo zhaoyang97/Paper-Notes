@@ -12,8 +12,12 @@ tags:
   - "进化搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Nemotron-Flash: Towards Latency-Optimal Hybrid Small Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/](https://papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.18890](https://arxiv.org/abs/2511.18890)  
 **代码**: [Hugging Face模型卡](https://huggingface.co/nvidia/Nemotron-Flash-1B)  

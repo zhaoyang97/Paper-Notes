@@ -13,8 +13,12 @@ tags:
   - "Nyström 近似"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlattenGPT: Depth Compression for Transformer with Layer Flattening
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/](https://papernotes.org/ICML2026/model_compression/flattengpt_depth_compression_for_transformer_with_layer_flattening/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.08858](https://arxiv.org/abs/2602.08858)  
 **代码**: 未公开  

@@ -13,8 +13,12 @@ tags:
   - "DARPA Triage Challenge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Bayesian Network for Robust Assessment of Casualties in Autonomous Triage
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/](https://papernotes.org/NeurIPS2025/medical_imaging/multimodal_bayesian_network_for_robust_assessment_of_casualties_in_autonomous_tr/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.18908](https://arxiv.org/abs/2512.18908)  
 **代码**: 无  

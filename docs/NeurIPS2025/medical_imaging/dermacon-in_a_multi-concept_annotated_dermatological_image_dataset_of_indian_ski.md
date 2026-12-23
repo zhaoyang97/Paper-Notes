@@ -13,8 +13,12 @@ tags:
   - "可解释AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DermaCon-IN: A Multi-concept Annotated Dermatological Image Dataset of Indian Skin Disorders
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/](https://papernotes.org/NeurIPS2025/medical_imaging/dermacon-in_a_multi-concept_annotated_dermatological_image_dataset_of_indian_ski/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.06099](https://arxiv.org/abs/2506.06099)  
 **代码**: [GitHub](https://github.com/) / [Harvard Dataverse](https://dataverse.harvard.edu/)  

@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LINR-PCGC: Lossless Implicit Neural Representations for Point Cloud Geometry Compression
 
+**网页版**: [https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/](https://papernotes.org/ICCV2025/others/linr-pcgc_lossless_implicit_neural_representations_for_point_cloud_geometry_comp/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.15686](https://arxiv.org/abs/2507.15686)  
 **代码**: [https://huangwenjie2023.github.io/LINR-PCGC/](https://huangwenjie2023.github.io/LINR-PCGC/)  

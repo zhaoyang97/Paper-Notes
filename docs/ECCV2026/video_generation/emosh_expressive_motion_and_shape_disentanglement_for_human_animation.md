@@ -13,8 +13,12 @@ tags:
   - "置信感知跟踪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/emosh_expressive_motion_and_shape_disentanglement_for_human_animation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # EMOSH: Expressive Motion and Shape Disentanglement for Human Animation
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/emosh_expressive_motion_and_shape_disentanglement_for_human_animation/](https://papernotes.org/ECCV2026/video_generation/emosh_expressive_motion_and_shape_disentanglement_for_human_animation/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28026](https://arxiv.org/abs/2606.28026)  
 **代码**: 待确认  

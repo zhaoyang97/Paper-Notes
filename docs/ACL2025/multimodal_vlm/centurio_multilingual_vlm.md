@@ -13,8 +13,12 @@ tags:
   - "language fidelity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Centurio: On Drivers of Multilingual Ability of Large Vision-Language Model
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/](https://papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.05122](https://arxiv.org/abs/2501.05122)  
 **代码**: [gregor-ge.github.io/Centurio](https://gregor-ge.github.io/Centurio)  

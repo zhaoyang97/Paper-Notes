@@ -14,8 +14,12 @@ tags:
   - "多轮工具调用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AlphaAgentEvo: Evolution-Oriented Alpha Mining via Self-Evolving Agentic Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/](https://papernotes.org/ICLR2026/llm_agent/alphaagentevo_evolution-oriented_alpha_mining_via_self-evolving_agentic_reinforc/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lNmZrawUMu](https://openreview.net/forum?id=lNmZrawUMu)  
 **代码**: 待确认  

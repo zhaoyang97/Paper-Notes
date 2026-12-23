@@ -13,8 +13,12 @@ tags:
   - "metric learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Label Semantics: Language-Guided Action Anatomy for Few-shot Action Recognition
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/](https://papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.16287](https://arxiv.org/abs/2507.16287)  
 **代码**: 无  

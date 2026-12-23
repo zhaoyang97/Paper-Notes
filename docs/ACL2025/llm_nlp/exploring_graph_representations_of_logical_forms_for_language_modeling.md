@@ -13,8 +13,12 @@ tags:
   - "语言知识催化假说"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exploring Graph Representations of Logical Forms for Language Modeling
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/](https://papernotes.org/ACL2025/llm_nlp/exploring_graph_representations_of_logical_forms_for_language_modeling/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.14523](https://arxiv.org/abs/2505.14523)  
 **代码**: [https://github.com/mjs227/GFoLDS](https://github.com/mjs227/GFoLDS)  

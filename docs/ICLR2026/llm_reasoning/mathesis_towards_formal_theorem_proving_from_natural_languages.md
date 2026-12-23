@@ -14,8 +14,12 @@ tags:
   - "Lean 4"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mathesis: Towards Formal Theorem Proving from Natural Languages
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/](https://papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CJdX82odge](https://openreview.net/forum?id=CJdX82odge)  
 **代码**: [https://github.com/Huawei-AI4Math/Mathesis](https://github.com/Huawei-AI4Math/Mathesis)  

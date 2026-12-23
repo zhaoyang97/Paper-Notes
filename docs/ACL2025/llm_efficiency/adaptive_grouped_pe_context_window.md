@@ -14,8 +14,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LaMPE: Length-aware Multi-grained Positional Encoding for Adaptive Long-context Scaling Without Training
 
+**网页版**: [https://papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/](https://papernotes.org/ACL2025/llm_efficiency/adaptive_grouped_pe_context_window/)  
 **会议**: ACL 2025  
 **arXiv**: [2508.02308](https://arxiv.org/abs/2508.02308)  
 **代码**: [https://github.com/scar-on/LaMPE](https://github.com/scar-on/LaMPE)  

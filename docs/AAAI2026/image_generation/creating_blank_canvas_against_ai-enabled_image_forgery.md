@@ -13,8 +13,12 @@ tags:
   - "主动保护"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Creating Blank Canvas Against AI-Enabled Image Forgery
 
+**网页版**: [https://papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/](https://papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.22237](https://arxiv.org/abs/2511.22237)  
 **代码**: [GitHub](https://github.com/qsong2001/blank_canvas)  

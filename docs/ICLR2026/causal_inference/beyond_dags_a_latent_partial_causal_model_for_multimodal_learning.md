@@ -13,8 +13,12 @@ tags:
   - "CLIP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/](https://papernotes.org/ICLR2026/causal_inference/beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bZqCBgm2N0](https://openreview.net/forum?id=bZqCBgm2N0)  
 **论文**: [Project Page](https://sites.google.com/view/yuhangliu/projects/bedags)  

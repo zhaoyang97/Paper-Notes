@@ -13,8 +13,12 @@ tags:
   - "AutoMod"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/silencing_empowerment_allowing_bigotry_auditing_the_moderation_of_hate_speech_on/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Silencing Empowerment, Allowing Bigotry: Auditing the Moderation of Hate Speech on Twitch
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/silencing_empowerment_allowing_bigotry_auditing_the_moderation_of_hate_speech_on/](https://papernotes.org/ACL2025/social_computing/silencing_empowerment_allowing_bigotry_auditing_the_moderation_of_hate_speech_on/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07667](https://arxiv.org/abs/2506.07667)  
 **代码**: [有](https://github.com/weiyinc11/HateSpeechModerationTwitch)  

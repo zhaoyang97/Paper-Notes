@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TuCo: Measuring the Contribution of Fine-Tuning to Individual Responses of LLMs
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/](https://papernotes.org/ICML2025/llm_safety/tuco_measuring_the_contribution_of_fine-tuning_to_individual_responses_of_llms/)  
 **会议**: ICML2025  
 **arXiv**: [2506.23423](https://arxiv.org/abs/2506.23423)  
 **代码**: [github.com/FelipeNuti/tuning-contribution](https://github.com/FelipeNuti/tuning-contribution)  

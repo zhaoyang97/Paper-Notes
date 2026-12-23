@@ -13,8 +13,12 @@ tags:
   - "域泛化分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal-Tune: Mining Causal Factors from Vision Foundation Models for Domain Generalized Semantic Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/](https://papernotes.org/AAAI2026/segmentation/causal-tune_mining_causal_factors_from_vision_foundation_mod/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.16567](https://arxiv.org/abs/2512.16567)  
 **代码**: [https://github.com/zhangyin1996/Causal-Tune](https://github.com/zhangyin1996/Causal-Tune)  

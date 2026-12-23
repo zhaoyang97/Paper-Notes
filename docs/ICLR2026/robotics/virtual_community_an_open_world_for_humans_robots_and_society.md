@@ -13,8 +13,12 @@ tags:
   - "场景生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Virtual Community: An Open World for Humans, Robots, and Society
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/](https://papernotes.org/ICLR2026/robotics/virtual_community_an_open_world_for_humans_robots_and_society/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Qo0OZZoTLh](https://openreview.net/forum?id=Qo0OZZoTLh)  
 **论文**: [Project Page](https://virtual-community-ai.github.io/)  

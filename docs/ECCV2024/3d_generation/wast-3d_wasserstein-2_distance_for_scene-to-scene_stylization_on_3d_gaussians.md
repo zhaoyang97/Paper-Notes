@@ -8,8 +8,12 @@ tags:
   - "3D生成与编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WaSt-3D: Wasserstein-2 Distance for Scene-to-Scene Stylization on 3D Gaussians
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/](https://papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.17917](https://arxiv.org/abs/2409.17917)  
 **代码**: [项目页](https://compvis.github.io/wast3d/)  

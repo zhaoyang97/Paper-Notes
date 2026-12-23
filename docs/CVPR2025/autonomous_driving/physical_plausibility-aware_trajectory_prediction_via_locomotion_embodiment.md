@@ -13,8 +13,12 @@ tags:
   - "可微代理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Physical Plausibility-aware Trajectory Prediction via Locomotion Embodiment
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/](https://papernotes.org/CVPR2025/autonomous_driving/physical_plausibility-aware_trajectory_prediction_via_locomotion_embodiment/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.17267](https://arxiv.org/abs/2503.17267)  
 **代码**: [GitHub](https://github.com/ImIntheMiddle/EmLoco)  

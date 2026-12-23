@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # World Modeling Makes a Better Planner: Dual Preference Optimization for Embodied Task Planning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/](https://papernotes.org/ACL2025/llm_alignment/world_modeling_makes_a_better_planner_dual_preference_optimization_for_embodied_/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.10480](https://arxiv.org/abs/2503.10480)  
 **代码**: 无  

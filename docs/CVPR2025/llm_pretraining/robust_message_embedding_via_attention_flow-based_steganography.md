@@ -13,8 +13,12 @@ tags:
   - "鲁棒隐写"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Message Embedding via Attention Flow-Based Steganography
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/](https://papernotes.org/CVPR2025/llm_pretraining/robust_message_embedding_via_attention_flow-based_steganography/)  
 **会议**: CVPR 2025  
 **arXiv**: [2405.16414](https://arxiv.org/abs/2405.16414)  
 **代码**: 待确认  

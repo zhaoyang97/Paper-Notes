@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Pragmatic Jailbreak on Text-to-image Models
 
+**网页版**: [https://papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/](https://papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2409.19149](https://arxiv.org/abs/2409.19149)  
 **代码**: [multimodalpragmatic.github.io](https://multimodalpragmatic.github.io/)  

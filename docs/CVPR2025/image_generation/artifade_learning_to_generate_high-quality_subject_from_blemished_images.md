@@ -13,8 +13,12 @@ tags:
   - "扩散模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ArtiFade: Learning to Generate High-quality Subject from Blemished Images
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/](https://papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/)  
 **会议**: CVPR 2025  
 **arXiv**: [2409.03745](https://arxiv.org/abs/2409.03745)  
 **代码**: 无  

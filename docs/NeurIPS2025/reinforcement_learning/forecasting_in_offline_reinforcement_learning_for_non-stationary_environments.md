@@ -13,8 +13,12 @@ tags:
   - "状态估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Forecasting in Offline Reinforcement Learning for Non-stationary Environments
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/](https://papernotes.org/NeurIPS2025/reinforcement_learning/forecasting_in_offline_reinforcement_learning_for_non-stationary_environments/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.01987](https://arxiv.org/abs/2512.01987)  
 **代码**: 无  

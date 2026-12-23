@@ -13,8 +13,12 @@ tags:
   - "RURK"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/](https://papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2601.22359](https://arxiv.org/abs/2601.22359)  
 **代码**: 待确认  

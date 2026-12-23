@@ -13,8 +13,12 @@ tags:
   - "神经符号学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ESCA: Contextualizing Embodied Agents via Scene-Graph Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/](https://papernotes.org/NeurIPS2025/robotics/esca_contextualizing_embodied_agents_via_scene-graph_generation/)  
 **会议**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2510.15963](https://arxiv.org/abs/2510.15963)  
 **代码**: [SGCLIP](https://github.com/video-fm/LASER) / [ESCA](https://github.com/video-fm/ESCA)  

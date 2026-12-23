@@ -13,8 +13,12 @@ tags:
   - "open-domain generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TagRouter: Learning Route to LLMs through Tags for Open-Domain Text Generation Tasks
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/](https://papernotes.org/ACL2025/llm_nlp/tagrouter_learning_route_to_llms_through_tags_for_open-domain_text_generation_ta/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.12473](https://arxiv.org/abs/2506.12473)  
 **代码**: 无  

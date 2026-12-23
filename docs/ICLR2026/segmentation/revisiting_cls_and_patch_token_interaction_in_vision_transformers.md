@@ -13,8 +13,12 @@ tags:
   - "密集预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Revisiting [CLS] and Patch Token Interaction in Vision Transformers
 
+**网页版**: [https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/](https://papernotes.org/ICLR2026/segmentation/revisiting_cls_and_patch_token_interaction_in_vision_transformers/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08626](https://arxiv.org/abs/2602.08626)  
 **代码**: 无  

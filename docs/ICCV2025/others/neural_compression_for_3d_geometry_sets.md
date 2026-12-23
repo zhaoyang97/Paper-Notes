@@ -13,8 +13,12 @@ tags:
   - "几何集合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Neural Compression for 3D Geometry Sets
 
+**网页版**: [https://papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/](https://papernotes.org/ICCV2025/others/neural_compression_for_3d_geometry_sets/)  
 **会议**: ICCV 2025  
 **arXiv**: [2405.15034](https://arxiv.org/abs/2405.15034)  
 **代码**: [GitHub](https://github.com/rsy6318/NeCGS)  

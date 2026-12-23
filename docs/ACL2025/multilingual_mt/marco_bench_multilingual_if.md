@@ -13,8 +13,12 @@ tags:
   - "IFEval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/](https://papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.11882](https://arxiv.org/abs/2507.11882)  
 **代码**: [GitHub](https://github.com/AIDC-AI/Marco-Bench-MIF)  

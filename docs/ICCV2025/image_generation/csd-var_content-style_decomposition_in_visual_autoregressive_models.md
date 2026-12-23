@@ -13,8 +13,12 @@ tags:
   - "多尺度表征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CSD-VAR: Content-Style Decomposition in Visual Autoregressive Models
 
+**网页版**: [https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/](https://papernotes.org/ICCV2025/image_generation/csd-var_content-style_decomposition_in_visual_autoregressive_models/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.13984](https://arxiv.org/abs/2507.13984)  
 **代码**: 无  

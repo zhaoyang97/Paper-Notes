@@ -15,8 +15,12 @@ tags:
   - "cross-domain evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating Text Creativity across Diverse Domains: A Dataset and Large Language Model Evaluator
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/](https://papernotes.org/ICLR2026/llm_nlp/evaluating_text_creativity_across_diverse_domains_a_dataset_and_large_language_m/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.19236](https://arxiv.org/abs/2505.19236)  
 **代码**: [项目页面](https://creval-creative-evaluation.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "收敛复杂度下界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Stochastic Non-Smooth Convex Optimization with Unbounded Gradients
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/](https://papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
 **会议**: ICLR 2027  
 **arXiv**: [2605.15522](https://arxiv.org/abs/2605.15522)  
 **OpenReview**: [https://openreview.net/forum?id=wDgx4gxcxR](https://openreview.net/forum?id=wDgx4gxcxR)  

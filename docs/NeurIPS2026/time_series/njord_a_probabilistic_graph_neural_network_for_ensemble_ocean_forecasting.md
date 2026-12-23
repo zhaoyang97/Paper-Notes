@@ -13,8 +13,12 @@ tags:
   - "海冰物理约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Njord: A Probabilistic Graph Neural Network for Ensemble Ocean Forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/](https://papernotes.org/NeurIPS2026/time_series/njord_a_probabilistic_graph_neural_network_for_ensemble_ocean_forecasting/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.15470](https://arxiv.org/abs/2605.15470)  
 **OpenReview**: [https://openreview.net/forum?id=YgZlTScsDW](https://openreview.net/forum?id=YgZlTScsDW)  

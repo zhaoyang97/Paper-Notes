@@ -13,8 +13,12 @@ tags:
   - "跨被试建模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRIBE: Trimodal Brain Encoder for Whole-Brain fMRI Response Prediction
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/](https://papernotes.org/ICLR2026/computational_biology/tribe_trimodal_brain_encoder_for_whole-brain_fmri_response_prediction/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=biegtqdqmg](https://openreview.net/forum?id=biegtqdqmg)  
 **代码**: https://github.com/facebookresearch/algonauts-2025  

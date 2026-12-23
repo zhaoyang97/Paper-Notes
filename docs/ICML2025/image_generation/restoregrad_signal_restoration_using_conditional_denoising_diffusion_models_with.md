@@ -14,8 +14,12 @@ tags:
   - "图像修复"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RestoreGrad: Signal Restoration Using Conditional Denoising Diffusion Models with Jointly Learned Prior
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/](https://papernotes.org/ICML2025/image_generation/restoregrad_signal_restoration_using_conditional_denoising_diffusion_models_with/)  
 **会议**: ICML2025  
 **arXiv**: [2502.13574](https://arxiv.org/abs/2502.13574)  
 **代码**: 待确认  

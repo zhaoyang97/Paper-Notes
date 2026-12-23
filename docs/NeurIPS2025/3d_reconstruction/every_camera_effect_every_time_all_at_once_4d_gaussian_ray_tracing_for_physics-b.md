@@ -13,8 +13,12 @@ tags:
   - "Data Generation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Every Camera Effect, Every Time, All at Once: 4D Gaussian Ray Tracing for Physics-based Camera Effect Data Generation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/](https://papernotes.org/NeurIPS2025/3d_reconstruction/every_camera_effect_every_time_all_at_once_4d_gaussian_ray_tracing_for_physics-b/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.10759](https://arxiv.org/abs/2509.10759)  
 **代码**: [项目主页](https://shigon255.github.io/4DGRT-project-page)  

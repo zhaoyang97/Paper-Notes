@@ -13,8 +13,12 @@ tags:
   - "VLA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling up Memory for Robotic Control via Experience Retrieval
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/](https://papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1dH4ARGdwD](https://openreview.net/forum?id=1dH4ARGdwD)  
 **论文**: [Project Page](https://jen-pan.github.io/memer/)  

@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SemanticVLA: Towards Semantic Reasoning over Action Memorization via Synergistic Explicit Trace and Latent Action Planning
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/](https://papernotes.org/CVPR2026/robotics/semanticvla_towards_semantic_reasoning_over_action_memorization_via_synergistic_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html)  
 **代码**: 无  

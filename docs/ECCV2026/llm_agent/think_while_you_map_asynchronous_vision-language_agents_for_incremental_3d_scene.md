@@ -13,8 +13,12 @@ tags:
   - "语义闭环检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs
 
+**网页版**: [https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/](https://papernotes.org/ECCV2026/llm_agent/think_while_you_map_asynchronous_vision-language_agents_for_incremental_3d_scene/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.31471](https://arxiv.org/abs/2606.31471)  
 **项目页**: https://denizbickici.github.io/thinkgraphs/  

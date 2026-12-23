@@ -13,8 +13,12 @@ tags:
   - "Best-of-N"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Less Diverse, Less Safe: The Indirect But Pervasive Risk of Test-Time Scaling in Large Language Models
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/](https://papernotes.org/ICML2026/llm_reasoning/less_diverse_less_safe_the_indirect_but_pervasive_risk_of_test-time_scaling_in_l/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.08592](https://arxiv.org/abs/2510.08592)  
 **代码**: 无  

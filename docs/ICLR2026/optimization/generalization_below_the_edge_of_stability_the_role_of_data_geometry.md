@@ -13,8 +13,12 @@ tags:
   - "隐式正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generalization Below the Edge of Stability: The Role of Data Geometry
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/](https://papernotes.org/ICLR2026/optimization/generalization_below_the_edge_of_stability_the_role_of_data_geometry/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.18120](https://arxiv.org/abs/2510.18120)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "层选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReplaceMe: Network Simplification via Depth Pruning and Transformer Block Linearization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/](https://papernotes.org/NeurIPS2025/model_compression/replaceme_network_simplification_via_depth_pruning_and_transformer_block_lineari/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.02819](https://arxiv.org/abs/2505.02819)  
 **代码**: [https://github.com/mts-ai/ReplaceMe](https://github.com/mts-ai/ReplaceMe)  

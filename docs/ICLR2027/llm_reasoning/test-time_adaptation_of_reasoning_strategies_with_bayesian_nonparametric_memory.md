@@ -13,8 +13,12 @@ tags:
   - "在线策略检索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory
 
+**网页版**: [https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/](https://papernotes.org/ICLR2027/llm_reasoning/test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.06516](https://arxiv.org/abs/2610.06516)  
 **OpenReview**: [https://openreview.net/forum?id=1yBVddIkKK](https://openreview.net/forum?id=1yBVddIkKK)  

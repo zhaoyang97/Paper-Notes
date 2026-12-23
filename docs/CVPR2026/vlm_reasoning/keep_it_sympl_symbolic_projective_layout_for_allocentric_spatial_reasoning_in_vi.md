@@ -13,8 +13,12 @@ tags:
   - "VLM 提示重构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Keep it SymPL: Symbolic Projective Layout for Allocentric Spatial Reasoning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/](https://papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_Keep_it_SymPL_Symbolic_Projective_Layout_for_Allocentric_Spatial_Reasoning_CVPR_2026_paper.html)  
 **代码**: https://airlabkhu.github.io/SymPL/ (项目页)  

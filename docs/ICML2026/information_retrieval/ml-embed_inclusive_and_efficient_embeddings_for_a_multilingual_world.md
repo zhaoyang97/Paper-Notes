@@ -13,8 +13,12 @@ tags:
   - "decoder-based 嵌入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World
 
+**网页版**: [https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/](https://papernotes.org/ICML2026/information_retrieval/ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15081](https://arxiv.org/abs/2605.15081)  
 **代码**: https://github.com/codefuse-ai/CodeFuse-Embeddings  

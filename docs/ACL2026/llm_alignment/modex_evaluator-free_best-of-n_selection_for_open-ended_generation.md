@@ -13,8 +13,12 @@ tags:
   - "评估器无关"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ModeX: Evaluator-Free Best-of-N Selection for Open-Ended Generation
 
+**网页版**: [https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/](https://papernotes.org/ACL2026/llm_alignment/modex_evaluator-free_best-of-n_selection_for_open-ended_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.02535](https://arxiv.org/abs/2601.02535)  
 **代码**: https://github.com/deeplearning-wisc/ModeX  

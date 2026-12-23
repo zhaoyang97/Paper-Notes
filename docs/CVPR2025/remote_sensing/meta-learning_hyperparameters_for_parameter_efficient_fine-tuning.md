@@ -13,8 +13,12 @@ tags:
   - "遥感图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Meta-Learning Hyperparameters for Parameter Efficient Fine-Tuning
 
+**网页版**: [https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/](https://papernotes.org/CVPR2025/remote_sensing/meta-learning_hyperparameters_for_parameter_efficient_fine-tuning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.01759](https://arxiv.org/abs/2603.01759)  
 **代码**: [https://github.com/doem97/metalora](https://github.com/doem97/metalora)  

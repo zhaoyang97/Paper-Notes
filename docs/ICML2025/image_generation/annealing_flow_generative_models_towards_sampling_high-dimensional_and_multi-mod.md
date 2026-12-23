@@ -13,8 +13,12 @@ tags:
   - "高维采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Annealing Flow Generative Models Towards Sampling High-Dimensional and Multi-Modal Distributions
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/](https://papernotes.org/ICML2025/image_generation/annealing_flow_generative_models_towards_sampling_high-dimensional_and_multi-mod/)  
 **会议**: ICML 2025  
 **arXiv**: [2409.20547](https://arxiv.org/abs/2409.20547)  
 **代码**: 无  

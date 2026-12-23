@@ -13,8 +13,12 @@ tags:
   - "时空复用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 用带自突触的单个神经元重构脉冲神经网络
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/](https://papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Reconstructing_Spiking_Neural_Networks_Using_a_Single_Neuron_with_Autapses_CVPR_2026_paper.html)  
 **代码**: 无  

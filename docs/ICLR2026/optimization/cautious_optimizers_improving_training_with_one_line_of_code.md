@@ -13,8 +13,12 @@ tags:
   - "AdamW"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cautious Optimizers: Improving Training with One Line of Code
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/](https://papernotes.org/ICLR2026/optimization/cautious_optimizers_improving_training_with_one_line_of_code/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPZeRjfgu](https://openreview.net/forum?id=zBPZeRjfgu)  
 **代码**: 待确认  

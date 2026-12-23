@@ -13,8 +13,12 @@ tags:
   - "即插即用课程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Toward Diffusible High-Dimensional Latent Spaces: A Frequency Perspective
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/](https://papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Toward_Diffusible_High-Dimensional_Latent_Spaces_A_Frequency_Perspective_CVPR_2026_paper.html)  
 **代码**: 项目页 https://bolinlai.github.io/projects/FreqWarm （未见正式代码仓）  

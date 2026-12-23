@@ -12,8 +12,12 @@ tags:
   - "发射率估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dual-Band Thermal Videography: Separating Time-Varying Reflection and Emission Near Ambient Conditions
 
+**网页版**: [https://papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/](https://papernotes.org/CVPR2026/others/dual_band_thermal_videography_separating_time-varying_reflection_and_emission_ne/)  
 **会议**: CVPR 2026  
 **arXiv**: [2509.11334](https://arxiv.org/abs/2509.11334)  
 **代码**: [dual-band-thermal.github.io](https://dual-band-thermal.github.io)  

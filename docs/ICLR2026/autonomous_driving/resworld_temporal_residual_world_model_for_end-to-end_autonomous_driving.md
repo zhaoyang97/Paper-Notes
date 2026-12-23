@@ -13,8 +13,12 @@ tags:
   - "轨迹优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ResWorld: Temporal Residual World Model for End-to-End Autonomous Driving
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/](https://papernotes.org/ICLR2026/autonomous_driving/resworld_temporal_residual_world_model_for_end-to-end_autonomous_driving/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.10884](https://arxiv.org/abs/2602.10884)  
 **代码**: [https://github.com/mengtan00/ResWorld](https://github.com/mengtan00/ResWorld)  

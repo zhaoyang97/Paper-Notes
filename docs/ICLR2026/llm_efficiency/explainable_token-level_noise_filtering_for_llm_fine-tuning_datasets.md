@@ -13,8 +13,12 @@ tags:
   - "注意力打分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explainable Token-level Noise Filtering for LLM Fine-tuning Datasets
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/](https://papernotes.org/ICLR2026/llm_efficiency/explainable_token-level_noise_filtering_for_llm_fine-tuning_datasets/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WEEodalWQg](https://openreview.net/forum?id=WEEodalWQg)  
 **代码**: 待确认  

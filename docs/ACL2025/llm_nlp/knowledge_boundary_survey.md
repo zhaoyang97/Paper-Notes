@@ -13,8 +13,12 @@ tags:
   - "知识分类"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Boundary of Large Language Models: A Survey
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/](https://papernotes.org/ACL2025/llm_nlp/knowledge_boundary_survey/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.12472](https://arxiv.org/abs/2412.12472)  
 **代码**: [GitHub](https://github.com/li-moxin/knowledge_boundary_survey)  

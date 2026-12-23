@@ -14,8 +14,12 @@ tags:
   - "分块并行"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tiled Flash Linear Attention: More Efficient Linear RNN and xLSTM Kernels
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/](https://papernotes.org/NeurIPS2025/llm_efficiency/tiled_flash_linear_attention_more_efficient_linear_rnn_and_xlstm_kernels/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.14376](https://arxiv.org/abs/2503.14376)  
 **代码**: [github](https://github.com/NX-AI/mlstm_kernels)  

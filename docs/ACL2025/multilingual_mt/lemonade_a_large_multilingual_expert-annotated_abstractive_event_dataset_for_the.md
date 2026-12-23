@@ -13,8 +13,12 @@ tags:
   - "conflict data"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LEMONADE: A Large Multilingual Expert-Annotated Abstractive Event Dataset for the Real World
 
+**网页版**: [https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/](https://papernotes.org/ACL2025/multilingual_mt/lemonade_a_large_multilingual_expert-annotated_abstractive_event_dataset_for_the/)  
 **会议**: ACL 2025 (Findings)  
 **arXiv**: [2506.00980](https://arxiv.org/abs/2506.00980)  
 **代码**: [GitHub](https://github.com/stanford-oval/Lemonade)  

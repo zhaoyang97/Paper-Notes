@@ -14,8 +14,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CPRet: A Dataset, Benchmark, and Model for Retrieval in Competitive Programming
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/](https://papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.12925](https://arxiv.org/abs/2505.12925)  
 **代码**: [https://github.com/coldchair/CPRet](https://github.com/coldchair/CPRet)  

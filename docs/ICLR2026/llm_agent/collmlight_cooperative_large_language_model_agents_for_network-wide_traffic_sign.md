@@ -13,8 +13,12 @@ tags:
   - "成本感知优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CoLLMLight: Cooperative Large Language Model Agents for Network-Wide Traffic Signal Control
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/](https://papernotes.org/ICLR2026/llm_agent/collmlight_cooperative_large_language_model_agents_for_network-wide_traffic_sign/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=KeJqoEVOeY](https://openreview.net/forum?id=KeJqoEVOeY)  
 **代码**: 待确认  

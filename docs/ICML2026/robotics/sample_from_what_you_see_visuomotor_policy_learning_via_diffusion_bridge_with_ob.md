@@ -13,8 +13,12 @@ tags:
   - "随机最优控制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sample from What You See: Visuomotor Policy Learning via Diffusion Bridge with Observation-Embedded Stochastic Differential Equation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/](https://papernotes.org/ICML2026/robotics/sample_from_what_you_see_visuomotor_policy_learning_via_diffusion_bridge_with_ob/)  
 **会议**: ICML2026  
 **arXiv**: [2512.07212](https://arxiv.org/abs/2512.07212)  
 **代码**: https://jianghcsr.github.io/BridgePolicy_page/  

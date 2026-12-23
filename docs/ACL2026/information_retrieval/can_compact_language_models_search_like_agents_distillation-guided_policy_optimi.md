@@ -13,8 +13,12 @@ tags:
   - "PPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Can Compact Language Models Search Like Agents? Distillation-Guided Policy Optimization for Preserving Agentic RAG Capabilities
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/](https://papernotes.org/ACL2026/information_retrieval/can_compact_language_models_search_like_agents_distillation-guided_policy_optimi/)  
 **会议**: ACL 2026  
 **arXiv**: [2508.20324](https://arxiv.org/abs/2508.20324)  
 **代码**: https://github.com/omron-sinicx/dgpo  

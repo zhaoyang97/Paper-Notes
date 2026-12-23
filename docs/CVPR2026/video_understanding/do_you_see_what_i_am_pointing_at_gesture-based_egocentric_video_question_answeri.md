@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Do You See What I Am Pointing At? Gesture-Based Egocentric Video Question Answering
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/](https://papernotes.org/CVPR2026/video_understanding/do_you_see_what_i_am_pointing_at_gesture-based_egocentric_video_question_answeri/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.12533](https://arxiv.org/abs/2603.12533)  
 **代码**: [https://yuuraa.github.io/papers/choi2026egovqa](https://yuuraa.github.io/papers/choi2026egovqa) (即将发布)  

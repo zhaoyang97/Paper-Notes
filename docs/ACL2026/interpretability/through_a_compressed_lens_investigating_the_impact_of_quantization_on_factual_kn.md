@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Through a Compressed Lens: Investigating The Impact of Quantization on Factual Knowledge Recall
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/](https://papernotes.org/ACL2026/interpretability/through_a_compressed_lens_investigating_the_impact_of_quantization_on_factual_kn/)  
 **会议**: ACL 2026  
 **arXiv**: [2505.13963](https://arxiv.org/abs/2505.13963)  
 **代码**: 无公开代码 / 待确认  

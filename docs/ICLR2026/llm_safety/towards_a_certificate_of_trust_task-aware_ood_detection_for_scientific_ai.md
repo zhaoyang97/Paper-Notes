@@ -13,8 +13,12 @@ tags:
   - "科学计算回归"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/](https://papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2RuSWLQK82](https://openreview.net/forum?id=2RuSWLQK82)  
 **领域**: 安全  

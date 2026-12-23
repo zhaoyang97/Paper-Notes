@@ -13,8 +13,12 @@ tags:
   - "DAS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Addressing Divergent Representations from Causal Interventions on Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/](https://papernotes.org/ICLR2026/interpretability/addressing_divergent_representations_causal/)  
 **会议**: ICLR 2026 Oral  
 **arXiv**: [2511.04638](https://arxiv.org/abs/2511.04638)  
 **代码**: [GitHub](https://github.com/grantsrb/rep_divergence)  

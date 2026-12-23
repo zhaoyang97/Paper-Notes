@@ -14,8 +14,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Understanding How Knowledge Evolves in Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/towards_understanding_how_knowledge_evolves_in_large_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.02862](https://arxiv.org/abs/2504.02862)  
 **代码**: [https://github.com/XIAO4579/Vlm-interpretability](https://github.com/XIAO4579/Vlm-interpretability)  

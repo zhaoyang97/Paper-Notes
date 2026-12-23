@@ -13,8 +13,12 @@ tags:
   - "实时"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Realtime Video Frame Interpolation Using One-Step Diffusion Sampling
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/](https://papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OiWyf1BNtC](https://openreview.net/forum?id=OiWyf1BNtC)  
 **代码**: 见项目页（论文中提及，未给出明确仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "公平性约束"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Spectral Clustering under Fairness Constraints
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/](https://papernotes.org/ICML2025/llm_safety/accelerating_spectral_clustering_under_fairness_constraints/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.08143](https://arxiv.org/abs/2506.08143)  
 **代码**: 无  

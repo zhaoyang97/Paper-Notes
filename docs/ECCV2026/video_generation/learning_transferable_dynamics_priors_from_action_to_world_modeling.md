@@ -13,8 +13,12 @@ tags:
   - "多视角生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/learning_transferable_dynamics_priors_from_action_to_world_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Transferable Dynamics Priors from Action to World Modeling
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/learning_transferable_dynamics_priors_from_action_to_world_modeling/](https://papernotes.org/ECCV2026/video_generation/learning_transferable_dynamics_priors_from_action_to_world_modeling/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.29501](https://arxiv.org/abs/2606.29501)  
 **代码**: [https://github.com/LogosRoboticsGroup/A2World](https://github.com/LogosRoboticsGroup/A2World)  

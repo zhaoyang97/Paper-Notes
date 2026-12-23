@@ -12,8 +12,12 @@ tags:
   - "长视频理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/](https://papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11481](https://arxiv.org/abs/2403.11481)  
 **代码**: [https://github.com/YueFan1014/VideoAgent](https://github.com/YueFan1014/VideoAgent)  

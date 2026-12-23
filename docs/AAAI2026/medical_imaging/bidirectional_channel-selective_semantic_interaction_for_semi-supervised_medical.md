@@ -13,8 +13,12 @@ tags:
   - "弱到强一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bidirectional Channel-selective Semantic Interaction for Semi-Supervised Medical Segmentation
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/](https://papernotes.org/AAAI2026/medical_imaging/bidirectional_channel-selective_semantic_interaction_for_semi-supervised_medical/)  
 **会议**: AAAI 2026  
 **arXiv**: [2601.05855](https://arxiv.org/abs/2601.05855)  
 **代码**: [有](https://github.com/taozh2017/BCSI)  

@@ -13,8 +13,12 @@ tags:
   - "并行推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Think-While-Generating: On-the-Fly Reasoning for Personalized Long-Form Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/](https://papernotes.org/ICLR2026/llm_nlp/think-while-generating_on-the-fly_reasoning_for_personalized_long-form_generatio/)  
 **会议**: ICLR 2026  
 **arXiv**: [2512.06690](https://arxiv.org/abs/2512.06690)  
 **代码**: 无  

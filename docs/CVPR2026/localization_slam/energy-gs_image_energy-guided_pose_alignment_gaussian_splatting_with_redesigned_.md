@@ -13,8 +13,12 @@ tags:
   - "coarse-to-fine对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Energy-GS: Image Energy-guided Pose Alignment Gaussian Splatting with redesigned pose gradient flow
 
+**网页版**: [https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/](https://papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_Energy-GS_Image_Energy-guided_Pose_Alignment_Gaussian_Splatting_with_redesigned_pose_CVPR_2026_paper.html)  
 **代码**: https://github.com/SkylerGao/ENGS  

@@ -13,8 +13,12 @@ tags:
   - "泛化性保持"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MMRL: Multi-Modal Representation Learning for Vision-Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/](https://papernotes.org/CVPR2025/multimodal_vlm/mmrl_multi-modal_representation_learning_for_vision-language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.08497](https://arxiv.org/abs/2503.08497)  
 **代码**: [https://github.com/yunncheng/MMRL](https://github.com/yunncheng/MMRL)  

@@ -7,8 +7,12 @@ tags:
   - "多模态VLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MM-IFEngine: Towards Multimodal Instruction Following
 
+- **网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/](https://papernotes.org/ICCV2025/multimodal_vlm/mm-ifengine_towards_multimodal_instruction_following/)
 - **会议**: ICCV 2025
 - **arXiv**: [2504.07957](https://arxiv.org/abs/2504.07957)
 - **领域**: 多模态VLM

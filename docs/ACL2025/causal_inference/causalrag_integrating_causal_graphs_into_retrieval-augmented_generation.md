@@ -13,8 +13,12 @@ tags:
   - "图索引"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CausalRAG: Integrating Causal Graphs into Retrieval-Augmented Generation
 
+**网页版**: [https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/](https://papernotes.org/ACL2025/causal_inference/causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.19878](https://arxiv.org/abs/2503.19878)  
 **代码**: [https://github.com/Pwnb/CausalRAG](https://github.com/Pwnb/CausalRAG)  

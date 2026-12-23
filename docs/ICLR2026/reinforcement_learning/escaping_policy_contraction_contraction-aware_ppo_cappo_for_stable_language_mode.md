@@ -13,8 +13,12 @@ tags:
   - "熵调度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Escaping Policy Contraction: Contraction-Aware PPO (CaPPO) for Stable Language Model Fine-Tuning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/](https://papernotes.org/ICLR2026/reinforcement_learning/escaping_policy_contraction_contraction-aware_ppo_cappo_for_stable_language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vDlkJewkDu](https://openreview.net/forum?id=vDlkJewkDu)  
 **领域**: 对齐RLHF / 强化学习  

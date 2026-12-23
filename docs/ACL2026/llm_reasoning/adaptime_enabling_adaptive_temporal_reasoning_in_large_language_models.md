@@ -13,8 +13,12 @@ tags:
   - "无外部工具"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdapTime: Enabling Adaptive Temporal Reasoning in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/](https://papernotes.org/ACL2026/llm_reasoning/adaptime_enabling_adaptive_temporal_reasoning_in_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.24175](https://arxiv.org/abs/2604.24175)  
 **代码**: https://github.com/Applied-Machine-Learning-Lab/ACL2026-AdapTime  

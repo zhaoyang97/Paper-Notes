@@ -13,8 +13,12 @@ tags:
   - "特征图引导自训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D Test-time Adaptation via Graph Spectral Driven Point Shift
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/](https://papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.18225](https://arxiv.org/abs/2507.18225)  
 **代码**: 无（论文中未提供）  

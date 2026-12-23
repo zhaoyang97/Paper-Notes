@@ -13,8 +13,12 @@ tags:
   - "扩散模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning a Distance Measure from the Information-Estimation Geometry of Data
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/](https://papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.02514](https://arxiv.org/abs/2510.02514)  
 **代码**: [GitHub](https://github.com/ohayonguy/information-estimation-metric)  

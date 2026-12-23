@@ -13,8 +13,12 @@ tags:
   - "视觉-语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AddressCLIP: Empowering Vision-Language Models for City-wide Image Address Localization
 
+**网页版**: [https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08156](https://arxiv.org/abs/2407.08156)  
 **代码**: [GitHub](https://github.com/xsx1001/AddressCLIP)  

@@ -13,8 +13,12 @@ tags:
   - "跨粒度一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MG-RWKV: Multi-Grained Context-Aware RWKV for Temporal Forgery Localization
 
+**网页版**: [https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/](https://papernotes.org/ECCV2026/audio_speech/mg-rwkv_multi-grained_context-aware_rwkv_for_temporal_forgery_localization/)  
 **会议**: ECCV 2026  
 **arXiv**: [2607.00902](https://arxiv.org/abs/2607.00902)  
 **领域**: 多媒体安全 / 视频理解  

@@ -13,8 +13,12 @@ tags:
   - "图像上下文提取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GETReason: Enhancing Image Context Extraction through Hierarchical Multi-Agent Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/](https://papernotes.org/ACL2025/llm_agent/getreason_enhancing_image_context_extraction_through_hierarchical_multi-agent_re/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.21863](https://arxiv.org/abs/2505.21863)  
 **代码**: [github](https://coral-lab-asu.github.io/getreason/)  

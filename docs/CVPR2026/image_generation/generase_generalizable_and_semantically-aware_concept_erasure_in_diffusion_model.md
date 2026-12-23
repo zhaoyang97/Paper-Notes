@@ -13,8 +13,12 @@ tags:
   - "释义泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenErase: Generalizable and Semantically-Aware Concept Erasure in Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/](https://papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vardhana_GenErase_Generalizable_and_Semantically-Aware_Concept_Erasure_in_Diffusion_Models_CVPR_2026_paper.html)  
 **代码**: 待确认  

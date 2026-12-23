@@ -13,8 +13,12 @@ tags:
   - "风险分配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Conformal Prediction in The Loop: A Feedback-Based Uncertainty Model for Trajectory Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/](https://papernotes.org/NeurIPS2025/optimization/conformal_prediction_in_the_loop_a_feedback-based_uncertainty_model_for_trajecto/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.16376](https://arxiv.org/abs/2510.16376)  
 **代码**: [github.com/DOCU-Lab/Feedback-based_Conformal_Prediction](https://github.com/DOCU-Lab/Feedback-based_Conformal_Prediction)  

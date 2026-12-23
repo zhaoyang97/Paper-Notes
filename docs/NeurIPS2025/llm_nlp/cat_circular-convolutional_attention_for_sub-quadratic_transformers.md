@@ -13,8 +13,12 @@ tags:
   - "EIT框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CAT: Circular-Convolutional Attention for Sub-Quadratic Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/](https://papernotes.org/NeurIPS2025/llm_nlp/cat_circular-convolutional_attention_for_sub-quadratic_transformers/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.06704](https://arxiv.org/abs/2504.06704)  
 **代码**: 无（作者未公开）  

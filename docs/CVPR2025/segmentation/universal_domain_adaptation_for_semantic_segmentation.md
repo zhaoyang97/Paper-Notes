@@ -12,8 +12,12 @@ tags:
   - "伪标签"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Universal Domain Adaptation for Semantic Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/](https://papernotes.org/CVPR2025/segmentation/universal_domain_adaptation_for_semantic_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2505.22458](https://arxiv.org/abs/2505.22458)  
 **代码**: [https://github.com/KU-VGI/UniMAP](https://github.com/KU-VGI/UniMAP)  

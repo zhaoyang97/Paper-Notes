@@ -13,8 +13,12 @@ tags:
   - "token information density"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VQToken: Neural Discrete Token Representation Learning for Extreme Token Reduction in Video Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/](https://papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.16980](https://arxiv.org/abs/2503.16980)  
 **代码**: [https://github.com/](https://github.com/) (有，含 Homepage、GitHub、HuggingFace)  

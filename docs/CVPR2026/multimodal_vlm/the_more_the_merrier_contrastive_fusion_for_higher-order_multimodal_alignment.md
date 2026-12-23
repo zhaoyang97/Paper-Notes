@@ -13,8 +13,12 @@ tags:
   - "三模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The More, the Merrier: Contrastive Fusion for Higher-Order Multimodal Alignment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/](https://papernotes.org/CVPR2026/multimodal_vlm/the_more_the_merrier_contrastive_fusion_for_higher-order_multimodal_alignment/)  
 **会议**: CVPR2026  
 **arXiv**: [2511.21331](https://arxiv.org/abs/2511.21331)  
 **代码**: [github.com/estafons/confu](https://github.com/estafons/confu)  

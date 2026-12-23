@@ -14,8 +14,12 @@ tags:
   - "公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention Speaks Volumes: Localizing and Mitigating Bias in Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/](https://papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.22517](https://arxiv.org/abs/2410.22517)  
 **代码**: 未公开  

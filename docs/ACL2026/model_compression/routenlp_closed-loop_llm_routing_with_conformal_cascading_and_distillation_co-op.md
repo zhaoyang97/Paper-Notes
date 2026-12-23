@@ -13,8 +13,12 @@ tags:
   - "企业部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RouteNLP: Closed-Loop LLM Routing with Conformal Cascading and Distillation Co-Optimization
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/](https://papernotes.org/ACL2026/model_compression/routenlp_closed-loop_llm_routing_with_conformal_cascading_and_distillation_co-op/)  
 **会议**: ACL2026  
 **arXiv**: [2604.23577](https://arxiv.org/abs/2604.23577)  
 **代码**: https://github.com/bettyguo/RouteNLP  

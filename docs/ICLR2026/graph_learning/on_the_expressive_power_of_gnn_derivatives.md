@@ -12,8 +12,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On The Expressive Power of GNN Derivatives
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/](https://papernotes.org/ICLR2026/graph_learning/on_the_expressive_power_of_gnn_derivatives/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tvat33IDmK](https://openreview.net/forum?id=Tvat33IDmK)  
 **代码**: 无  

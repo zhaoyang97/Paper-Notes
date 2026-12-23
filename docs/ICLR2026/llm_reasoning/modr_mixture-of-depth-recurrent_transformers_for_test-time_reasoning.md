@@ -15,8 +15,12 @@ tags:
   - "测试时计算"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoDr: Mixture-of-Depth-Recurrent Transformers for Test-Time Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/](https://papernotes.org/ICLR2026/llm_reasoning/modr_mixture-of-depth-recurrent_transformers_for_test-time_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9Pba4rcQbE](https://openreview.net/forum?id=9Pba4rcQbE)  
 **代码**: [https://github.com/zhangxjohn/MoDr](https://github.com/zhangxjohn/MoDr)  

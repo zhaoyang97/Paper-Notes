@@ -13,8 +13,12 @@ tags:
   - "Kendall's τ"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Does Higher Interpretability Imply Better Utility? A Pairwise Analysis on Sparse Autoencoders
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/](https://papernotes.org/ICLR2026/interpretability/does_higher_interpretability_imply_better_utility_a_pairwise_analysis_on_sparse_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Q4ooLNOFeR](https://openreview.net/forum?id=Q4ooLNOFeR)  
 **代码**: [https://github.com/Xu0615/SAE4Steer](https://github.com/Xu0615/SAE4Steer)  

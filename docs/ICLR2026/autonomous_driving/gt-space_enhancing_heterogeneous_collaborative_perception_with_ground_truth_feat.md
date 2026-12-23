@@ -13,8 +13,12 @@ tags:
   - "BEV 检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GT-Space: Enhancing Heterogeneous Collaborative Perception with Ground Truth Feature Space
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/](https://papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fwTRpXMsxB](https://openreview.net/forum?id=fwTRpXMsxB)  
 **代码**: https://github.com/KingScar/GT-Space (有)  

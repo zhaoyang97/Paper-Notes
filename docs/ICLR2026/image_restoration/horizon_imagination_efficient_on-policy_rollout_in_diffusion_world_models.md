@@ -13,8 +13,12 @@ tags:
   - "Atari"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/](https://papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.08032](https://arxiv.org/abs/2602.08032)  
 **代码**: [https://github.com/leor-c/horizon-imagination](https://github.com/leor-c/horizon-imagination)  

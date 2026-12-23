@@ -13,8 +13,12 @@ tags:
   - "开放世界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometric-Aware Hypergraph Reasoning for Novel Class Discovery in Point Cloud Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/](https://papernotes.org/CVPR2026/3d_understanding/geometric-aware_hypergraph_reasoning_for_novel_class_discovery_in_point_cloud_se/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Geometric-Aware_Hypergraph_Reasoning_for_Novel_Class_Discovery_in_Point_Cloud_CVPR_2026_paper.html)  
 **代码**: https://github.com/2490o/HyperNCD  

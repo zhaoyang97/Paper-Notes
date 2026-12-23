@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BiCLIP: Bidirectional and Consistent Language-Image Processing for Robust Medical Image Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/](https://papernotes.org/CVPR2025/medical_imaging/biclip_bidirectional_and_consistent_language-image_processing_for_robust_medical/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.00156](https://arxiv.org/abs/2603.00156)  
 **代码**: 待确认  

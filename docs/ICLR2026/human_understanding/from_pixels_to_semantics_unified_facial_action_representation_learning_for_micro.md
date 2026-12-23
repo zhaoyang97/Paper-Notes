@@ -14,8 +14,12 @@ tags:
   - "稀疏注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Pixels to Semantics: Unified Facial Action Representation Learning for Micro-Expression Analysis
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/](https://papernotes.org/ICLR2026/human_understanding/from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yJFVKlratr](https://openreview.net/forum?id=yJFVKlratr)  
 **代码**: 已开源（GitHub，论文未给出具体链接）  

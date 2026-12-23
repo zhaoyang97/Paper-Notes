@@ -12,8 +12,12 @@ tags:
   - "反直觉"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evaluating In Silico Creativity: An Expert Review of AI Chess Compositions
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/](https://papernotes.org/NeurIPS2025/others/evaluating_in_silico_creativity_an_expert_review_of_ai_chess_compositions/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.23772](https://arxiv.org/abs/2510.23772)  
 **代码**: 无  

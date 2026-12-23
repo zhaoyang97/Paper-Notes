@@ -13,8 +13,12 @@ tags:
   - "Deepfake Detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Far are AI-generated Videos from Simulating the 3D Visual World: A Learned 3D Evaluation Approach
 
+**网页版**: [https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/](https://papernotes.org/ICCV2025/video_understanding/how_far_are_ai-generated_videos_from_simulating_the_3d_visual_world_a_learned_3d/)  
 **会议**: ICCV 2025  
 **arXiv**: [2406.19568](https://arxiv.org/abs/2406.19568)  
 **代码**: 未公开  

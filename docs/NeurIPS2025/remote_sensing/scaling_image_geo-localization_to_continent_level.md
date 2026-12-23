@@ -13,8 +13,12 @@ tags:
   - "大规模"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Image Geo-Localization to Continent Level
 
+**网页版**: [https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/](https://papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.26795](https://arxiv.org/abs/2510.26795)  
 **代码**: [https://scaling-geoloc.github.io](https://scaling-geoloc.github.io)  

@@ -13,8 +13,12 @@ tags:
   - "长程稀疏奖励"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAGE: Multi-scale Autoregressive Generation for Offline Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/](https://papernotes.org/ICLR2026/reinforcement_learning/mage_multi-scale_autoregressive_generation_for_offline_reinforcement_learning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=32BLpC50V0](https://openreview.net/forum?id=32BLpC50V0)  
 **代码**: [https://github.com/xmu-rl-3dv/MAGE](https://github.com/xmu-rl-3dv/MAGE)  

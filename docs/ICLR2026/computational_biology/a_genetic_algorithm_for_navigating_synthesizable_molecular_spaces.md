@@ -13,8 +13,12 @@ tags:
   - "构建块过滤"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Genetic Algorithm for Navigating Synthesizable Molecular Spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/](https://papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/)  
 **会议**: ICLR 2026  
 **arXiv**: [2509.20719](https://arxiv.org/abs/2509.20719)  
 **代码**: [https://github.com/alstonlo/synga](https://github.com/alstonlo/synga)  

@@ -13,8 +13,12 @@ tags:
   - "忠实度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Explaining Object Detectors via Collective Contribution of Pixels
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/](https://papernotes.org/CVPR2026/object_detection/explaining_object_detectors_via_collective_contribution_of_pixels/)  
 **会议**: CVPR 2026  
 **arXiv**: [2412.00666](https://arxiv.org/abs/2412.00666)  
 **代码**: https://github.com/tttt-0814/VX-CODE （有）  

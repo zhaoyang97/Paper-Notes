@@ -12,8 +12,12 @@ tags:
   - "transfusion"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniCom: Unified Multimodal Modeling via Compressed Continuous Semantic Representations
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/](https://papernotes.org/CVPR2025/image_generation/unicom_unified_multimodal_modeling_via_compressed_continuous_semantic_representa/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.10702](https://arxiv.org/abs/2603.10702)  
 **代码**: [Project Page](https://miazhao7708.github.io/UniComPage/)  

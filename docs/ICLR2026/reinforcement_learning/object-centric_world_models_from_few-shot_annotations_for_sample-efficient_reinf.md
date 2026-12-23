@@ -13,8 +13,12 @@ tags:
   - "视频分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Object-Centric World Models from Few-Shot Annotations for Sample-Efficient Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/](https://papernotes.org/ICLR2026/reinforcement_learning/object-centric_world_models_from_few-shot_annotations_for_sample-efficient_reinf/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qmEyJadwHA](https://openreview.net/forum?id=qmEyJadwHA)  
 **项目页**: [https://oc-storm.weipuzhang.com](https://oc-storm.weipuzhang.com)  

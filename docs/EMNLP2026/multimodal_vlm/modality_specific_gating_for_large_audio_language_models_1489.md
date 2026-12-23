@@ -13,8 +13,12 @@ tags:
   - "鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Modality-Specific Gating for Large Audio-Language Models
 
+**网页版**: [https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/](https://papernotes.org/EMNLP2026/multimodal_vlm/modality_specific_gating_for_large_audio_language_models_1489/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1489/)  
 **领域**: 多模态 VLM  

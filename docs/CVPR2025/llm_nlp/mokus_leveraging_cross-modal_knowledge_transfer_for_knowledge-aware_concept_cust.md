@@ -12,8 +12,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoKus: Leveraging Cross-Modal Knowledge Transfer for Knowledge-Aware Concept Customization
 
+**网页版**: [https://papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/](https://papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12743](https://arxiv.org/abs/2603.12743)  
 **代码**: [GitHub](https://chenyangzhu1.github.io/MoKus)  

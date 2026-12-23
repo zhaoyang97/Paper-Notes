@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Context Compositional Learning via Sparse Coding Transformer
 
+**网页版**: [https://papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/](https://papernotes.org/NeurIPS2025/multimodal_vlm/in-context_compositional_learning_via_sparse_coding_transformer/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.20194](https://arxiv.org/abs/2511.20194)  
 **代码**: 无  

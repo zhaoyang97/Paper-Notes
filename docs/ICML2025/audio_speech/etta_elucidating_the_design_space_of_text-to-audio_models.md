@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETTA: Elucidating the Design Space of Text-to-Audio Models
 
+**网页版**: [https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/](https://papernotes.org/ICML2025/audio_speech/etta_elucidating_the_design_space_of_text-to-audio_models/)  
 **会议**: ICML 2025  
 **arXiv**: [2412.19351](https://arxiv.org/abs/2412.19351)  
 **代码**: [https://github.com/NVIDIA/BigVGAN](https://github.com/NVIDIA/BigVGAN)  

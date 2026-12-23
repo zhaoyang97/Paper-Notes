@@ -7,8 +7,12 @@ tags:
   - "自监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction
 
+- **网页版**: [https://papernotes.org/ICCV2025/self_supervised/wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction/](https://papernotes.org/ICCV2025/self_supervised/wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction/)
 - **会议**: ICCV 2025
 - **arXiv**: 2505.04813
 - **代码**: 即将发布

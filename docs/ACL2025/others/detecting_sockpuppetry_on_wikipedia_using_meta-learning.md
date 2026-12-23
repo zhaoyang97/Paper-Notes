@@ -12,8 +12,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Detecting Sockpuppetry on Wikipedia Using Meta-Learning
 
+**网页版**: [https://papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/](https://papernotes.org/ACL2025/others/detecting_sockpuppetry_on_wikipedia_using_meta-learning/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10314](https://arxiv.org/abs/2506.10314)  
 **代码**: 无  

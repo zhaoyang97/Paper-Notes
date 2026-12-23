@@ -14,8 +14,12 @@ tags:
   - "后验采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Measurement Score-based Diffusion Model (MSM)
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/](https://papernotes.org/ICLR2026/image_generation/measurement_score-based_diffusion_model/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pFByPVh6bd](https://openreview.net/forum?id=pFByPVh6bd)  
 **代码**: [https://github.com/wustl-cig/MSM](https://github.com/wustl-cig/MSM)  

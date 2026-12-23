@@ -13,8 +13,12 @@ tags:
   - "CtRL-Sim"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scenario Dreamer: Vectorized Latent Diffusion for Generating Driving Simulation Environments
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/](https://papernotes.org/CVPR2025/autonomous_driving/scenario_dreamer_vectorized_latent_diffusion_for_generating_driving_simulation_e/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.22496](https://arxiv.org/abs/2503.22496)  
 **代码**: [https://princeton-computational-imaging.github.io/scenario-dreamer](https://princeton-computational-imaging.github.io/scenario-dreamer)  

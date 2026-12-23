@@ -14,8 +14,12 @@ tags:
   - "探索效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Simple "Motivation" Can Enhance Reinforcement Finetuning of Large Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/](https://papernotes.org/ICLR2026/llm_reasoning/a_simple_motivation_can_enhance_reinforcement_finetuning_of_large_reasoning_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3owSlsYDQf](https://openreview.net/forum?id=3owSlsYDQf)  
 **代码**: 待确认  

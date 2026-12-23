@@ -13,8 +13,12 @@ tags:
   - "内容准确性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond Isolated Words: Diffusion Brush for Handwritten Text-Line Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/](https://papernotes.org/ICCV2025/llm_nlp/beyond_isolated_words_diffusion_brush_for_handwritten_text-line_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.03256](https://arxiv.org/abs/2508.03256)  
 **代码**: [https://github.com/dailenson/DiffBrush](https://github.com/dailenson/DiffBrush)  

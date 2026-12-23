@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/](https://papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.html)  
 **代码**: https://amap-eai.github.io/SocialNav/ (项目页)  

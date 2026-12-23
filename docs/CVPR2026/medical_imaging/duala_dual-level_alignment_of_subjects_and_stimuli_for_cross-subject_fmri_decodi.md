@@ -13,8 +13,12 @@ tags:
   - "数据受限微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Duala: Dual-Level Alignment of Subjects and Stimuli for Cross-Subject fMRI Decoding
 
+**网页版**: [https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/](https://papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Duala_Dual-Level_Alignment_of_Subjects_and_Stimuli_for_Cross-Subject_fMRI_CVPR_2026_paper.html)  
 **代码**: https://github.com/ShumengLI/Duala  

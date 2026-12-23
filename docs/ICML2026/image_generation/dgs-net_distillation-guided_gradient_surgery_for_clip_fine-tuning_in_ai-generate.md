@@ -13,8 +13,12 @@ tags:
   - "蒸馏对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DGS-Net: Distillation-Guided Gradient Surgery for CLIP Fine-Tuning in AI-Generated Image Detection
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/](https://papernotes.org/ICML2026/image_generation/dgs-net_distillation-guided_gradient_surgery_for_clip_fine-tuning_in_ai-generate/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2511.13108](https://arxiv.org/abs/2511.13108)  
 **代码**: https://horizontel.github.io/DGS-Net/  

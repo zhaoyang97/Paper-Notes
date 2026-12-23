@@ -13,8 +13,12 @@ tags:
   - "软统一"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LogicReward: Incentivizing LLM Reasoning via Step-Wise Logical Supervision
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/](https://papernotes.org/ICLR2026/llm_reasoning/logicreward_incentivizing_llm_reasoning_via_step-wise_logical_supervision/)  
 **会议**: ICLR2026  
 **arXiv**: [2512.18196](https://arxiv.org/abs/2512.18196)  
 **代码**: [项目主页](https://llm-symbol.github.io/LogicReward)  

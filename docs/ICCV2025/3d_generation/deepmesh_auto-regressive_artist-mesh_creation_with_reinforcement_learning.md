@@ -14,8 +14,12 @@ tags:
   - "点云条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DeepMesh: Auto-Regressive Artist-Mesh Creation with Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/](https://papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/)  
 **会议**: ICCV 2025  
 **代码**: [https://zhaorw02.github.io/DeepMesh/](https://zhaorw02.github.io/DeepMesh/)  
 **领域**: 3D生成与编辑  

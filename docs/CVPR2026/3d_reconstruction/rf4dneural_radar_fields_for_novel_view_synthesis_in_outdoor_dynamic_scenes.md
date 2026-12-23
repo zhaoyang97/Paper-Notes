@@ -13,8 +13,12 @@ tags:
   - "占据估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RF4D: Neural Radar Fields for Novel View Synthesis in Outdoor Dynamic Scenes
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/](https://papernotes.org/CVPR2026/3d_reconstruction/rf4dneural_radar_fields_for_novel_view_synthesis_in_outdoor_dynamic_scenes/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_RF4DNeural_Radar_Fields_for_Novel_View_Synthesis_in_Outdoor_Dynamic_CVPR_2026_paper.html)  
 **代码**: https://zhan0618.github.io/RF4D  

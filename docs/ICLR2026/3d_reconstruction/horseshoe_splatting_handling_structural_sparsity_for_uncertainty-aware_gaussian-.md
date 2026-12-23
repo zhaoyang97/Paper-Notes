@@ -13,8 +13,12 @@ tags:
   - "结构稀疏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Horseshoe Splatting: Handling Structural Sparsity for Uncertainty-Aware Gaussian-Splatting Radiance Field Rendering
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/](https://papernotes.org/ICLR2026/3d_reconstruction/horseshoe_splatting_handling_structural_sparsity_for_uncertainty-aware_gaussian-/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NHuyk9KsG6](https://openreview.net/forum?id=NHuyk9KsG6)  
 **代码**: [https://github.com/HKU-MedAI/Horseshoe-Splatting](https://github.com/HKU-MedAI/Horseshoe-Splatting)  

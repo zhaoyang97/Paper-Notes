@@ -13,8 +13,12 @@ tags:
   - "置信度加权"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic Label Noise Suppression with Optimal Teacher Pool for Facial Expression Recognition
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/](https://papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Dynamic_Label_Noise_Suppression_with_Optimal_Teacher_Pool_for_Facial_CVPR_2026_paper.html)  
 **代码**: 无（论文未提供）  

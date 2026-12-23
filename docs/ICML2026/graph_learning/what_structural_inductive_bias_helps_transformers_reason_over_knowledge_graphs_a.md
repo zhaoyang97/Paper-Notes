@@ -13,8 +13,12 @@ tags:
   - "多跳推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Structural Inductive Bias Helps Transformers Reason Over Knowledge Graphs? A Study with Tabula RASA
 
+**网页版**: [https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/](https://papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/)  
 **会议**: ICML2026  
 **arXiv**: [2602.02834](https://arxiv.org/abs/2602.02834)  
 **代码**: 无公开代码  

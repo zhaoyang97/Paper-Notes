@@ -13,8 +13,12 @@ tags:
   - "文本条件生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GenM3: Generative Pretrained Multi-path Motion Model for Text Conditional Human Motion Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/](https://papernotes.org/ICCV2025/human_understanding/genm3_generative_pretrained_multi-path_motion_model_for_text_conditional_human_m/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.14919](https://arxiv.org/abs/2503.14919)  
 **代码**: 无  

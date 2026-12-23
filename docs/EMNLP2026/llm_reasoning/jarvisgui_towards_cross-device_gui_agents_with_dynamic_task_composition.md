@@ -15,8 +15,12 @@ tags:
 date: 2026-11-10
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # JARVISGUI: Towards Cross-Device GUI Agents with Dynamic Task Composition
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/](https://papernotes.org/EMNLP2026/llm_reasoning/jarvisgui_towards_cross-device_gui_agents_with_dynamic_task_composition/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1346/)  
 **领域**: LLM 推理 / GUI 智能体  

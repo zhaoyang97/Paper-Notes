@@ -13,8 +13,12 @@ tags:
   - "自适应风格注入"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MF-Speech: Achieving Fine-Grained and Compositional Control in Speech Generation via Factor Disentanglement
 
+**网页版**: [https://papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/](https://papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12074](https://arxiv.org/abs/2511.12074)  
 **代码**: [GitHub (Demo)](https://guoyang25.github.io/mf-speech/)  

@@ -14,8 +14,12 @@ tags:
   - "误差界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # On the Bayes Inconsistency of Disagreement Discrepancy Surrogates
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/](https://papernotes.org/ICLR2026/learning_theory/on_the_bayes_inconsistency_of_disagreement_discrepancy_surrogates/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VwCyRQJ51H](https://openreview.net/forum?id=VwCyRQJ51H)  
 **代码**: 复用 Rosenfeld & Garg (2023) 的实验代码，论文未给出独立仓库  

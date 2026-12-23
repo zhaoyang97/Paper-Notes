@@ -13,8 +13,12 @@ tags:
   - "Soft Actor-Critic"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dejavu: Towards Experience Feedback Learning for Embodied Intelligence
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/](https://papernotes.org/CVPR2026/robotics/dejavu_towards_experience_feedback_learning_for_embodied_intelligence/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Dejavu_Towards_Experience_Feedback_Learning_for_Embodied_Intelligence_CVPR_2026_paper.html)  
 **代码**: 项目页 https://dejavu2025.github.io/  

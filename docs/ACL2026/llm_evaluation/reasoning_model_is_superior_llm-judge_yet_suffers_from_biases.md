@@ -13,8 +13,12 @@ tags:
   - "BiasBench"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reasoning Model Is Superior LLM-Judge, Yet Suffers from Biases
 
+**网页版**: [https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/](https://papernotes.org/ACL2026/llm_evaluation/reasoning_model_is_superior_llm-judge_yet_suffers_from_biases/)  
 **会议**: ACL 2026  
 **arXiv**: [2601.03630](https://arxiv.org/abs/2601.03630)  
 **代码**: https://github.com/HuihuiChyan/LRM-Judge  

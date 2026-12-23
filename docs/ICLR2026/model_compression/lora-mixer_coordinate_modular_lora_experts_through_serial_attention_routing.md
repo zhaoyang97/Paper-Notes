@@ -14,8 +14,12 @@ tags:
   - "注意力投影层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LoRA-Mixer: Coordinate Modular LoRA Experts Through Serial Attention Routing
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/](https://papernotes.org/ICLR2026/model_compression/lora-mixer_coordinate_modular_lora_experts_through_serial_attention_routing/)  
 **会议**: ICLR 2026  
 **代码**: [https://github.com/hustcselwb/LoRA-Mixer](https://github.com/hustcselwb/LoRA-Mixer)  
 **领域**: 模型压缩 / 参数高效微调（LoRA-MoE）  

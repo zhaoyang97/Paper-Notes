@@ -13,8 +13,12 @@ tags:
   - "词元压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities
 
+**网页版**: [https://papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/](https://papernotes.org/AAAI2027/remote_sensing/ground3_large_multimodal_model_for_grounded_detection_across_optical_sar_and_tex/)  
 **会议**: AAAI 2027（录用仅据作者自报，未独立核验）  
 **arXiv**: [2612.11050](https://arxiv.org/abs/2612.11050)  
 **领域**: 遥感  

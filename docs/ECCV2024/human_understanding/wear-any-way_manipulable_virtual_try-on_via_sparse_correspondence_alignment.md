@@ -13,8 +13,12 @@ tags:
   - "可定制生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/](https://papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.12965](https://arxiv.org/abs/2403.12965)  
 **代码**: 未公开（项目页面: mengtingchen.github.io/wear-any-way-page）  

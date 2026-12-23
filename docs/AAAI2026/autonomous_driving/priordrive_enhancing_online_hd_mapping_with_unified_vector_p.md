@@ -13,8 +13,12 @@ tags:
   - "在线建图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PriorDrive: Enhancing Online HD Mapping with Unified Vector Priors
 
+**网页版**: [https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/](https://papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/)  
 **会议**: AAAI 2026  
 **arXiv**: [2409.05352](https://arxiv.org/abs/2409.05352)  
 **代码**: [https://github.com/MIV-XJTU/PriorDrive](https://github.com/MIV-XJTU/PriorDrive)  

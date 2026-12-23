@@ -14,8 +14,12 @@ tags:
   - "High-Dimensional"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Sorting Algorithms to Scalable Kernels: Bayesian Optimization in High-Dimensional Permutation Spaces
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/](https://papernotes.org/ICLR2026/optimization/from_sorting_algorithms_to_scalable_kernels_bayesian_optimization_in_high-dimens/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7QtKdabBP9](https://openreview.net/forum?id=7QtKdabBP9)  
 **代码**: [https://github.com/XieZikai/MergeBO](https://github.com/XieZikai/MergeBO)  

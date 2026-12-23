@@ -13,8 +13,12 @@ tags:
   - "real-time security"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Domain-Adapted Granger Causality for Real-Time Cross-Slice Attack Attribution in 6G Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/](https://papernotes.org/NeurIPS2025/causal_inference/domain-adapted_granger_causality_for_real-time_cross-slice_attack_attribution_in/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2510.05165](https://arxiv.org/abs/2510.05165)  
 **代码**: 待确认（作者声明将以 Apache 2.0 开源）  

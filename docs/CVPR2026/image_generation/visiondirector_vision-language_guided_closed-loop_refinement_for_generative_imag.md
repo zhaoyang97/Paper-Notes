@@ -13,8 +13,12 @@ tags:
   - "图像编辑"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VisionDirector: Vision-Language Guided Closed-Loop Refinement for Generative Image Synthesis
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/](https://papernotes.org/CVPR2026/image_generation/visiondirector_vision-language_guided_closed-loop_refinement_for_generative_imag/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chu_VisionDirector_Vision-Language_Guided_Closed-Loop_Refinement_for_Generative_Image_Synthesis_CVPR_2026_paper.html)  
 **领域**: 图像生成  

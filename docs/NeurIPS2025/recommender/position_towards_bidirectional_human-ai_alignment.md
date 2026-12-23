@@ -13,8 +13,12 @@ tags:
   - "系统综述"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Position: Towards Bidirectional Human-AI Alignment
 
+**网页版**: [https://papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/](https://papernotes.org/NeurIPS2025/recommender/position_towards_bidirectional_human-ai_alignment/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2406.09264](https://arxiv.org/abs/2406.09264)  
 **代码**: 无  

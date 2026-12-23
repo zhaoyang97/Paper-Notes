@@ -13,8 +13,12 @@ tags:
   - "Markov 毯"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embodied Interpretability: Linking Causal Understanding to Generalization in Vision-Language-Action Models
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/](https://papernotes.org/ICML2026/robotics/embodied_interpretability_linking_causal_understanding_to_generalization_in_visi/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00321](https://arxiv.org/abs/2605.00321)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "负载均衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/](https://papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rhD7ZuFAjU](https://openreview.net/forum?id=rhD7ZuFAjU)  
 **代码**: 待确认（论文称源码随补充材料提供）  

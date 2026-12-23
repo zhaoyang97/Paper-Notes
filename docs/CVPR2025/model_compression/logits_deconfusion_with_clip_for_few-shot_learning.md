@@ -14,8 +14,12 @@ tags:
   - "residual learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/model_compression/logits_deconfusion_with_clip_for_few-shot_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Logits DeConfusion with CLIP for Few-Shot Learning
 
+**网页版**: [https://papernotes.org/CVPR2025/model_compression/logits_deconfusion_with_clip_for_few-shot_learning/](https://papernotes.org/CVPR2025/model_compression/logits_deconfusion_with_clip_for_few-shot_learning/)  
 **会议**: CVPR 2025  
 **arXiv**: [2504.12104](https://arxiv.org/abs/2504.12104)  
 **代码**: [LiShuo1001/LDC](https://github.com/LiShuo1001/LDC)  

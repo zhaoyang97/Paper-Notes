@@ -13,8 +13,12 @@ tags:
   - "地标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UrbanNav: Learning Language-Guided Urban Navigation from Web-Scale Human Trajectories
 
+**网页版**: [https://papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/](https://papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/)  
 **会议**: AAAI 2026  
 **arXiv**: [2512.09607](https://arxiv.org/abs/2512.09607)  
 **代码**: [https://github.com/CASIA-IVA-Lab/UrbanNav](https://github.com/CASIA-IVA-Lab/UrbanNav)  

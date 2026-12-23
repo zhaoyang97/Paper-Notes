@@ -14,8 +14,12 @@ tags:
   - "process reward"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/](https://papernotes.org/ICLR2026/interpretability/latent_thinking_optimization_your_latent_reasoning_language_model_secretly_encod/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2jkAk3EP0v](https://openreview.net/forum?id=2jkAk3EP0v)  
 **代码**: 待确认  

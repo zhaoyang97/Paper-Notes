@@ -13,8 +13,12 @@ tags:
   - "结构迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VITAL: Vision-Encoder-centered Pre-training for LMMs in Visual Quality Assessment
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/](https://papernotes.org/CVPR2026/multimodal_vlm/vital_vision-encoder-centered_pre-training_for_lmms_in_visual_quality_assessment/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jia_VITAL_Vision-Encoder-centered_Pre-training_for_LMMs_in_Visual_Quality_Assessment_CVPR_2026_paper.html)  
 **代码**: https://github.com/jzhws/VITAL-Series （有）  

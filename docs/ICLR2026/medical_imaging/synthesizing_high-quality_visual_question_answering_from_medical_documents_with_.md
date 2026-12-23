@@ -13,8 +13,12 @@ tags:
   - "RLVR"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MedVLSynther：用「生成器–验证器」LMM 从医学文献合成高质量视觉问答
 
+**网页版**: [https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/](https://papernotes.org/ICLR2026/medical_imaging/synthesizing_high-quality_visual_question_answering_from_medical_documents_with_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ULMWcNduE3](https://openreview.net/forum?id=ULMWcNduE3)  
 **代码**: https://github.com/UCSC-VLAA/MedVLSynther  

@@ -13,8 +13,12 @@ tags:
   - "energy-efficient AI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Spikingformer: A Key Foundation Model for Spiking Neural Networks
 
+**网页版**: [https://papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/](https://papernotes.org/AAAI2026/self_supervised/spikingformer_a_key_foundation_model_for_spiking_neural_networks/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2304.11954](https://arxiv.org/abs/2304.11954)  
 **代码**: [GitHub](https://github.com/TheBrainLab/Spikingformer)  

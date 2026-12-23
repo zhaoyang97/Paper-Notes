@@ -12,8 +12,12 @@ tags:
   - "零样本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AddMe: Zero-Shot Group-Photo Synthesis by Inserting People Into Scenes
 
+**网页版**: [https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)  
 **会议**: ECCV 2024  
 **代码**: 无  
 **领域**: 其他  

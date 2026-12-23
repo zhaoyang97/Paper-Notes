@@ -14,8 +14,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SUGAR: A Scalable Human-Video-Driven Generalizable Humanoid Loco-Manipulation Learning Framework
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/](https://papernotes.org/NeurIPS2026/robotics/sugar_a_scalable_human-video-driven_generalizable_humanoid_loco-manipulation_lea/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.20373](https://arxiv.org/abs/2605.20373)  
 **OpenReview**: [https://openreview.net/forum?id=pgPiH1SLrT](https://openreview.net/forum?id=pgPiH1SLrT)  

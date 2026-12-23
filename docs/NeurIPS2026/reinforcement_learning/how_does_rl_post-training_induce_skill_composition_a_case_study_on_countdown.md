@@ -13,8 +13,12 @@ tags:
   - "前瞻瓶颈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Does RL Post-training Induce Skill Composition? A Case Study on Countdown
 
+**网页版**: [https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/](https://papernotes.org/NeurIPS2026/reinforcement_learning/how_does_rl_post-training_induce_skill_composition_a_case_study_on_countdown/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.01775](https://arxiv.org/abs/2512.01775)  
 **代码**: [https://github.com/princeton-pli/rl-skill-composition](https://github.com/princeton-pli/rl-skill-composition)  

@@ -13,8 +13,12 @@ tags:
   - "cross-domain generalization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Generalizable Shape Completion with SIM(3) Equivariance
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/](https://papernotes.org/NeurIPS2025/3d_understanding/learning_generalizable_shape_completion_with_sim3_equivariance/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.26631](https://arxiv.org/abs/2509.26631)  
 **代码**: [项目页](https://sime-completion.github.io)  

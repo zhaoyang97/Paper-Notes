@@ -13,8 +13,12 @@ tags:
   - "混合策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Selective Expert Guidance for Effective and Diverse Exploration in Reinforcement Learning of LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/](https://papernotes.org/ICLR2026/reinforcement_learning/selective_expert_guidance_for_effective_and_diverse_exploration_in_reinforcement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=axlFycAkoL](https://openreview.net/forum?id=axlFycAkoL)  
 **代码**: https://github.com/Jiangzs1028/MENTOR (有)  

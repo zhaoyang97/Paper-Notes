@@ -13,8 +13,12 @@ tags:
   - "视觉语言模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RAGNet: Large-scale Reasoning-based Affordance Segmentation Benchmark towards General Grasping
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/](https://papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.23734](https://arxiv.org/abs/2507.23734)  
 **代码**: [GitHub](https://github.com/DongmingWu/RAGNet)  

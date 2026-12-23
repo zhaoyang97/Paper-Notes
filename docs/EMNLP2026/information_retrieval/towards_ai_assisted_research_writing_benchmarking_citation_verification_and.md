@@ -13,8 +13,12 @@ tags:
   - "多维度评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards AI-Assisted Research Writing: Benchmarking Citation Verification and Claim Grounding
 
+**网页版**: [https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/](https://papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1288/)  
 **代码**: [https://kgarg8.github.io/emnlp26-sciig/](https://kgarg8.github.io/emnlp26-sciig/)  

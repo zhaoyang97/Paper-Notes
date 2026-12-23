@@ -13,8 +13,12 @@ tags:
   - "硬件感知量化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # µVLM: A Vision Language Model for µNPUs
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/](https://papernotes.org/CVPR2026/multimodal_vlm/mvlm_a_vision_language_model_for_mnpus/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_mVLM_A_Vision_Language_Model_for_mNPUs_CVPR_2026_paper.html)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "benchmark"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Autonomous Micromobility through Scalable Urban Simulation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/](https://papernotes.org/CVPR2025/autonomous_driving/towards_autonomous_micromobility_through_scalable_urban_simulation/)  
 **会议**: CVPR 2025 (Highlight)  
 **arXiv**: [2505.00690](https://arxiv.org/abs/2505.00690)  
 **代码**: 无（项目页面已下线）  

@@ -14,8 +14,12 @@ tags:
   - "sample complexity"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Interactive and Hybrid Imitation Learning: Provably Beating Behavior Cloning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/interactive_and_hybrid_imitation_learning_provably_beating_behavior_cloning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2412.07057](https://arxiv.org/abs/2412.07057)  
 **代码**: 无  

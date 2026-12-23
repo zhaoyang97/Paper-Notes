@@ -13,8 +13,12 @@ tags:
   - "QLoRA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Point of Order: Action-Aware LLM Persona Modeling for Realistic Civic Simulation
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/](https://papernotes.org/ACL2026/social_computing/point_of_order_action-aware_llm_persona_modeling_for_realistic_civic_simulation/)  
 **会议**: ACL2026  
 **arXiv**: [2511.17813](https://arxiv.org/abs/2511.17813)  
 **代码**: 未公开  

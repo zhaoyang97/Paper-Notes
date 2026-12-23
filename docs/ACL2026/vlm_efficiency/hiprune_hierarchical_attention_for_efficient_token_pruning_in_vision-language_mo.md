@@ -13,8 +13,12 @@ tags:
   - "VLM加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/](https://papernotes.org/ACL2026/vlm_efficiency/hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.00553](https://arxiv.org/abs/2508.00553)  
 **代码**: [GitHub](https://github.com/Danielement321/HiPrune)  

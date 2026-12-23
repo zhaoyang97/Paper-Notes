@@ -13,8 +13,12 @@ tags:
   - "Wild-Card Distractor"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WiCkeD: A Simple Method to Make Multiple Choice Benchmarks More Challenging
 
+**网页版**: [https://papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/](https://papernotes.org/ACL2025/llm_evaluation/wicked_a_simple_method_to_make_multiple_choice_benchmarks_more_challenging/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.18316](https://arxiv.org/abs/2502.18316)  
 **代码**: [github.com/ahmedselhady/wicked-benchmarks](https://github.com/ahmedselhady/wicked-benchmarks)  

@@ -13,8 +13,12 @@ tags:
   - "认知决策"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/ellmob_event-driven_human_mobility_generation_with_self-aligned_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ELLMob: Event-Driven Human Mobility Generation with Self-Aligned LLM Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/ellmob_event-driven_human_mobility_generation_with_self-aligned_language_models/](https://papernotes.org/ICLR2026/llm_nlp/ellmob_event-driven_human_mobility_generation_with_self-aligned_language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07946](https://arxiv.org/abs/2603.07946)  
 **代码**: [GitHub](https://github.com/deepkashiwa20/ELLMob)  

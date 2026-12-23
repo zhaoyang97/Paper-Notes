@@ -13,8 +13,12 @@ tags:
   - "自适应优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Subliminal Learning Is Steering Vector Distillation
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/](https://papernotes.org/NeurIPS2026/model_compression/subliminal_learning_is_steering_vector_distillation/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.00995](https://arxiv.org/abs/2606.00995)  
 **OpenReview**: [https://openreview.net/forum?id=HTU3jyiPs0](https://openreview.net/forum?id=HTU3jyiPs0)  

@@ -14,8 +14,12 @@ tags:
   - "Hadamard 旋转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DVD-Quant: Data-free Video Diffusion Transformers Quantization
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/](https://papernotes.org/ICLR2026/model_compression/dvd-quant_data-free_video_diffusion_transformers_quantization/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3AnRMvlVDw](https://openreview.net/forum?id=3AnRMvlVDw)  
 **代码**: 待开源（论文承诺 Code and models will be released）  

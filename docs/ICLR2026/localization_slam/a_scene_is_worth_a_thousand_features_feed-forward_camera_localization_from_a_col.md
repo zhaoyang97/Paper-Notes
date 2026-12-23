@@ -14,8 +14,12 @@ tags:
   - "多视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Scene is Worth a Thousand Features: Feed-Forward Camera Localization from a Collection of Image Features
 
+**网页版**: [https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/](https://papernotes.org/ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rmDA02o8MV](https://openreview.net/forum?id=rmDA02o8MV)  
 **项目主页**: [https://nianticspatial.github.io/fastforward/](https://nianticspatial.github.io/fastforward/)  

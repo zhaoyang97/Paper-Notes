@@ -13,8 +13,12 @@ tags:
   - "全局定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BEV-SLD: Self-Supervised Scene Landmark Detection for Global Localization with LiDAR Bird's-Eye View Images
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/](https://papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.17159](https://arxiv.org/abs/2603.17159)  
 **代码**: [davidskdds/BEV-SLD](https://github.com/davidskdds/BEV-SLD)  

@@ -13,8 +13,12 @@ tags:
   - "差分注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pay Less Attention to Function Words for Free Robustness of Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/](https://papernotes.org/ICLR2026/multimodal_vlm/pay_less_attention_to_function_words_for_free_robustness_of_vision-language_mode/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4K2NNr9W5C](https://openreview.net/forum?id=4K2NNr9W5C)  
 **代码**: https://github.com/michaeltian108/FDA  

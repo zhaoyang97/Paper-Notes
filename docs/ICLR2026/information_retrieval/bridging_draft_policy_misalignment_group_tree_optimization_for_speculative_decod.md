@@ -13,8 +13,12 @@ tags:
   - "接受长度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging Draft Policy Misalignment: Group Tree Optimization for Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/](https://papernotes.org/ICLR2026/information_retrieval/bridging_draft_policy_misalignment_group_tree_optimization_for_speculative_decod/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dwPdYFqVWO](https://openreview.net/forum?id=dwPdYFqVWO)  
 **代码**: https://github.com/hsj576/GTO  

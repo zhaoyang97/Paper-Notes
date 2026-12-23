@@ -13,8 +13,12 @@ tags:
   - "Chain-of-Thought"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking on the Fly: Test-Time Reasoning Enhancement via Latent Thought Policy Optimization
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/](https://papernotes.org/ICLR2026/reinforcement_learning/thinking_on_the_fly_test-time_reasoning_enhancement_via_latent_thought_policy_op/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04182](https://arxiv.org/abs/2510.04182)  
 **代码**: 无  

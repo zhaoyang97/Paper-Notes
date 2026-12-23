@@ -13,8 +13,12 @@ tags:
   - "鲁棒性工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Latent Geometry-Driven Network Automata for Complex Network Dismantling
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/](https://papernotes.org/ICLR2026/graph_learning/latent_geometry-driven_network_automata_for_complex_network_dismantling/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yz29QCGVzC](https://openreview.net/forum?id=yz29QCGVzC)  
 **代码**: 待确认  

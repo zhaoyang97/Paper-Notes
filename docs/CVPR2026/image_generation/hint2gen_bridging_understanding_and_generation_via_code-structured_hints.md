@@ -13,8 +13,12 @@ tags:
   - "FLUX.1 Kontext"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hint2Gen: Bridging Understanding and Generation via Code-structured Hints
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/](https://papernotes.org/CVPR2026/image_generation/hint2gen_bridging_understanding_and_generation_via_code-structured_hints/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_Hint2Gen_Bridging_Understanding_and_Generation_via_Code-structured_Hints_CVPR_2026_paper.html)  
 **代码**: https://hint2gen.github.io  

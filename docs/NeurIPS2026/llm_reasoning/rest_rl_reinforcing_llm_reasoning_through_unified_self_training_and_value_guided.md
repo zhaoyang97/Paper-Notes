@@ -13,8 +13,12 @@ tags:
   - "代码推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReST-RL: Reinforcing LLM Reasoning through Unified Self-Training and Value-Guided Search
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/](https://papernotes.org/NeurIPS2026/llm_reasoning/rest_rl_reinforcing_llm_reasoning_through_unified_self_training_and_value_guided/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2508.19576](https://arxiv.org/abs/2508.19576)  
 **代码**: [https://github.com/THUDM/ReST-RL](https://github.com/THUDM/ReST-RL)  

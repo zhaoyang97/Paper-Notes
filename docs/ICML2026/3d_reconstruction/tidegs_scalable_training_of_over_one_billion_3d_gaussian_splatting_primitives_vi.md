@@ -13,8 +13,12 @@ tags:
   - "轨迹差分流式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TideGS: Scalable Training of Over One Billion 3D Gaussian Splatting Primitives via Out-of-Core Optimization
 
+**网页版**: [https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/](https://papernotes.org/ICML2026/3d_reconstruction/tidegs_scalable_training_of_over_one_billion_3d_gaussian_splatting_primitives_vi/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2605.20150](https://arxiv.org/abs/2605.20150)  
 **代码**: 待确认  

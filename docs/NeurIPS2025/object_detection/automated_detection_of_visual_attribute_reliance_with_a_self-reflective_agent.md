@@ -13,8 +13,12 @@ tags:
   - "bias detection"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automated Detection of Visual Attribute Reliance with a Self-Reflective Agent
 
+**网页版**: [https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/](https://papernotes.org/NeurIPS2025/object_detection/automated_detection_of_visual_attribute_reliance_with_a_self-reflective_agent/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21704](https://arxiv.org/abs/2510.21704)  
 **代码**: [https://christykl.github.io/saia-website/](https://christykl.github.io/saia-website/)  

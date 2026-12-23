@@ -13,8 +13,12 @@ tags:
   - "knowledge graph"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Medical Dialogue Generation through Knowledge Refinement and Dynamic Prompt Adjustment
 
+**网页版**: [https://papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/](https://papernotes.org/ACL2025/medical_nlp/enhancing_medical_dialogue_generation_through_knowledge_refinement_and_dynamic_p/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.10877](https://arxiv.org/abs/2506.10877)  
 **代码**: [GitHub](https://github.com/simon-p-j-r/MedReF)  

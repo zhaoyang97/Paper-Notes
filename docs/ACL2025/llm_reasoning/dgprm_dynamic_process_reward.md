@@ -13,8 +13,12 @@ tags:
   - "dynamic evaluation"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Dynamic and Generalizable Process Reward Modeling (DG-PRM)
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/](https://papernotes.org/ACL2025/llm_reasoning/dgprm_dynamic_process_reward/)  
 **会议**: ACL 2025  
 **arXiv**: [2507.17849](https://arxiv.org/abs/2507.17849)  
 **代码**: 未公开  

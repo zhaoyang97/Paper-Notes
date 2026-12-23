@@ -13,8 +13,12 @@ tags:
   - "DDIM 逆向"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attack-Resistant Watermarking for AIGC Image Forensics via Diffusion-based Semantic Deflection
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/](https://papernotes.org/ICLR2026/aigc_detection/attack-resistant_watermarking_for_aigc_image_forensics_via_diffusion-based_seman/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wyucYNGPiW](https://openreview.net/forum?id=wyucYNGPiW)  
 **代码**: https://github.com/QingyuLiu/PAI  

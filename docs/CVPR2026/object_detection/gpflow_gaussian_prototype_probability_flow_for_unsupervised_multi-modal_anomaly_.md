@@ -13,8 +13,12 @@ tags:
   - "少样本"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GPFlow: Gaussian Prototype Probability Flow for Unsupervised Multi-Modal Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/](https://papernotes.org/CVPR2026/object_detection/gpflow_gaussian_prototype_probability_flow_for_unsupervised_multi-modal_anomaly_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_GPFlow_Gaussian_Prototype_Probability_Flow_for_Unsupervised_Multi-Modal_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 待确认  

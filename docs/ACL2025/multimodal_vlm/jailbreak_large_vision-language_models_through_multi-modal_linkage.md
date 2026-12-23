@@ -13,8 +13,12 @@ tags:
   - "对齐绕过"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Jailbreak Large Vision-Language Models Through Multi-Modal Linkage
 
+**网页版**: [https://papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/](https://papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/)  
 **会议**: ACL 2025  
 **arXiv**: [2412.00473](https://arxiv.org/abs/2412.00473)  
 **代码**: [github.com/wangyu-ovo/MML](https://github.com/wangyu-ovo/MML)  

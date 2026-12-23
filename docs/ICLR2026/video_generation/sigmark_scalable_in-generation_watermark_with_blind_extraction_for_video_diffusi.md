@@ -14,8 +14,12 @@ tags:
   - "可扩展性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SIGMark: Scalable In-Generation Watermark with Blind Extraction for Video Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/](https://papernotes.org/ICLR2026/video_generation/sigmark_scalable_in-generation_watermark_with_blind_extraction_for_video_diffusi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.02882](https://arxiv.org/abs/2603.02882)  
 **代码**: [https://github.com/JeremyZhao1998/SIGMark-release](https://github.com/JeremyZhao1998/SIGMark-release)  

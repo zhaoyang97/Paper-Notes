@@ -13,8 +13,12 @@ tags:
   - "对抗判别器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VDOT: Efficient Unified Video Creation via Optimal Transport Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/](https://papernotes.org/CVPR2026/video_generation/vdot_efficient_unified_video_creation_via_optimal_transport_distillation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_VDOT_Efficient_Unified_Video_Creation_via_Optimal_Transport_Distillation_CVPR_2026_paper.html)  
 **代码**: https://vdot-page.github.io （项目页）  

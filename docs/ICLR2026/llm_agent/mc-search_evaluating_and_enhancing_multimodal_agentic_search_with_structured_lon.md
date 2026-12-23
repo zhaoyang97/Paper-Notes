@@ -13,8 +13,12 @@ tags:
   - "检索增强推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MC-Search: Evaluating and Enhancing Multimodal Agentic Search with Structured Long Reasoning Chains
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/](https://papernotes.org/ICLR2026/llm_agent/mc-search_evaluating_and_enhancing_multimodal_agentic_search_with_structured_lon/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.00873](https://arxiv.org/abs/2603.00873)  
 **代码**: [https://mc-search-project.github.io](https://mc-search-project.github.io)  

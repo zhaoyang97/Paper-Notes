@@ -13,8 +13,12 @@ tags:
   - "运动鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ETAP: Event-based Tracking of Any Point
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/](https://papernotes.org/CVPR2025/video_understanding/etap_event-based_tracking_of_any_point/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00133](https://arxiv.org/abs/2412.00133)  
 **代码**: [https://github.com/tub-rip/ETAP](https://github.com/tub-rip/ETAP)  

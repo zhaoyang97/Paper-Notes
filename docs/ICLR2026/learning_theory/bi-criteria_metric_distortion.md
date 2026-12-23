@@ -14,8 +14,12 @@ tags:
   - "近似界"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bi-Criteria Metric Distortion
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/](https://papernotes.org/ICLR2026/learning_theory/bi-criteria_metric_distortion/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QBgHVmvN5S](https://openreview.net/forum?id=QBgHVmvN5S)  
 **代码**: 待确认  

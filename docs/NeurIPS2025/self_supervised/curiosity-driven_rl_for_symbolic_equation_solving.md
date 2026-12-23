@@ -13,8 +13,12 @@ tags:
   - "表达式树"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curiosity-driven RL for Symbolic Equation Solving
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/](https://papernotes.org/NeurIPS2025/self_supervised/curiosity-driven_rl_for_symbolic_equation_solving/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.17022](https://arxiv.org/abs/2510.17022)  
 **代码**: 无  

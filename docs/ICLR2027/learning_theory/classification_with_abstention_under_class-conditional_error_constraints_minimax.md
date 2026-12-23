@@ -13,8 +13,12 @@ tags:
   - "原始对偶优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Classification with Abstention under Class-Conditional Error Constraints: Minimax Rate and Algorithm
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/](https://papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.22632](https://arxiv.org/abs/2609.22632)  
 **OpenReview**: [https://openreview.net/forum?id=sRFfu07zKr](https://openreview.net/forum?id=sRFfu07zKr)  

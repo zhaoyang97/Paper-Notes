@@ -13,8 +13,12 @@ tags:
   - "样本效率"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PreLAR: World Model Pre-training with Learnable Action Representation
 
+**网页版**: [https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)  
 **会议**: ECCV 2024  
 **代码**: [https://github.com/zhanglixuan0720/PreLAR](https://github.com/zhanglixuan0720/PreLAR)  
 **领域**: LLM预训练  

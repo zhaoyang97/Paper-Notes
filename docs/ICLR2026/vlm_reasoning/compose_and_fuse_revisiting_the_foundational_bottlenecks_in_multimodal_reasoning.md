@@ -13,8 +13,12 @@ tags:
   - "注意力分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Compose and Fuse: Revisiting the Foundational Bottlenecks in Multimodal Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=oIvIsK5AwB](https://openreview.net/forum?id=oIvIsK5AwB)  
 **代码**: 待确认（论文称随附）  

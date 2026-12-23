@@ -14,8 +14,12 @@ tags:
   - "RL fine-tuning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/large_language_models_can_learn_and_generalize_steganographic_chain-of-thought_u/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Large Language Models Can Learn and Generalize Steganographic Chain-of-Thought under Process Supervision
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/large_language_models_can_learn_and_generalize_steganographic_chain-of-thought_u/](https://papernotes.org/NeurIPS2025/llm_reasoning/large_language_models_can_learn_and_generalize_steganographic_chain-of-thought_u/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.01926](https://arxiv.org/abs/2506.01926)  
 **代码**: 有（匿名 GitHub）  

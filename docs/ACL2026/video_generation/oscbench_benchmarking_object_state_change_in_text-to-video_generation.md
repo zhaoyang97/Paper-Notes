@@ -13,8 +13,12 @@ tags:
   - "多模态评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OSCBench: Benchmarking Object State Change in Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/](https://papernotes.org/ACL2026/video_generation/oscbench_benchmarking_object_state_change_in_text-to-video_generation/)  
 **会议**: ACL 2026  
 **arXiv**: [2603.11698](https://arxiv.org/abs/2603.11698)  
 **代码**: [项目页面](https://hanxjing.github.io/OSCBench)  

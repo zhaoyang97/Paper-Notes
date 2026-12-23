@@ -14,8 +14,12 @@ tags:
   - "词汇语法特征"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # How Human-Like Are Large Language Models? A Register-Aware Linguistic Evaluation Framework
 
+**网页版**: [https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/](https://papernotes.org/EMNLP2026/llm_evaluation/how_human_like_are_large_language_models_a_register_aware_linguistic_evaluation_/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.34/)  
 **代码**: [https://github.com/BjoernNieth/Register_Aware_LLMs](https://github.com/BjoernNieth/Register_Aware_LLMs)  

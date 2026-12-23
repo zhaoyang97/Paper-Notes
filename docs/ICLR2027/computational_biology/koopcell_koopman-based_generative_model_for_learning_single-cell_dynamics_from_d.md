@@ -13,8 +13,12 @@ tags:
   - "细胞发育分支"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/](https://papernotes.org/ICLR2027/computational_biology/koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.33350](https://arxiv.org/abs/2609.33350)  
 **OpenReview**: [https://openreview.net/forum?id=foEizau8LN](https://openreview.net/forum?id=foEizau8LN)  

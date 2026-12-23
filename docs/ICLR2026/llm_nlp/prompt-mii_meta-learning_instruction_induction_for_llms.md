@@ -13,8 +13,12 @@ tags:
   - "上下文学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Prompt-MII: Meta-Learning Instruction Induction for LLMs
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/](https://papernotes.org/ICLR2026/llm_nlp/prompt-mii_meta-learning_instruction_induction_for_llms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zD9fjEj4Oz](https://openreview.net/forum?id=zD9fjEj4Oz)  
 **代码**: https://github.com/millix19/promptmii  

@@ -14,8 +14,12 @@ tags:
   - "CTDE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Retaining Suboptimal Actions to Follow Shifting Optima in Multi-Agent RL
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/](https://papernotes.org/ICLR2026/reinforcement_learning/retaining_suboptimal_actions_to_follow_shifting_optima_in_multi-agent_reinforcem/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.17062](https://arxiv.org/abs/2602.17062)  
 **代码**: [GitHub](https://github.com/hyeon1996/S2Q)  

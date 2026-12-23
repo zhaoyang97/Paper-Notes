@@ -13,8 +13,12 @@ tags:
   - "set-level 策略优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse Video Generation with Determinantal Point Process-Guided Policy Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/](https://papernotes.org/CVPR2026/video_generation/diverse_video_generation_with_determinantal_point_process-guided_policy_optimiza/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kazimi_Diverse_Video_Generation_with_Determinantal_Point_Process-Guided_Policy_Optimization_CVPR_2026_paper.html)  
 **代码**: https://diverse-video.github.io （项目页，作者声明开源代码 + 30K prompt 基准）  

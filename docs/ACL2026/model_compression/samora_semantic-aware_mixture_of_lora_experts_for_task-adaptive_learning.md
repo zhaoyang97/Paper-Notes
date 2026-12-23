@@ -13,8 +13,12 @@ tags:
   - "多任务学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAMoRA: Semantic-Aware Mixture of LoRA Experts for Task-Adaptive Learning
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/](https://papernotes.org/ACL2026/model_compression/samora_semantic-aware_mixture_of_lora_experts_for_task-adaptive_learning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19048](https://arxiv.org/abs/2604.19048)  
 **代码**: [https://github.com/boyan-code/SAMoRA](https://github.com/boyan-code/SAMoRA)  

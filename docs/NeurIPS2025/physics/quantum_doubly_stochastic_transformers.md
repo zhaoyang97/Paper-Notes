@@ -13,8 +13,12 @@ tags:
   - "Birkhoff多面体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quantum Doubly Stochastic Transformers
 
+**网页版**: [https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/](https://papernotes.org/NeurIPS2025/physics/quantum_doubly_stochastic_transformers/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2504.16275](https://arxiv.org/abs/2504.16275)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "无标签蒸馏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Align Once to Explain: Feature Alignment for Scalable B-cosification of Foundational Vision Transformers
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/](https://papernotes.org/CVPR2026/interpretability/align_once_to_explain_feature_alignment_for_scalable_b-cosification_of_foundatio/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Maser_Align_Once_to_Explain_Feature_Alignment_for_Scalable_B-cosification_of_CVPR_2026_paper.html)  
 **代码**: https://github.com/rmaser/aloe  

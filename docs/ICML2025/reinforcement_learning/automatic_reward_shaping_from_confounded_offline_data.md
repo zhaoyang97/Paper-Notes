@@ -13,8 +13,12 @@ tags:
   - "offline RL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Automatic Reward Shaping from Confounded Offline Data
 
+**网页版**: [https://papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/](https://papernotes.org/ICML2025/reinforcement_learning/automatic_reward_shaping_from_confounded_offline_data/)  
 **会议**: ICML 2025  
 **作者**: Mingxuan Li, Junzhe Zhang, Elias Bareinboim (Columbia University)  
 **arXiv**: [2505.11478](https://arxiv.org/abs/2505.11478)  

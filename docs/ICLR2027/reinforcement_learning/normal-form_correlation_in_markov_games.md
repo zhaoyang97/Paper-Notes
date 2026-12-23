@@ -13,8 +13,12 @@ tags:
   - "PPAD 完备性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Normal-Form Correlation in Markov Games
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/](https://papernotes.org/ICLR2027/reinforcement_learning/normal-form_correlation_in_markov_games/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.03621](https://arxiv.org/abs/2610.03621)  
 **OpenReview**: [https://openreview.net/forum?id=Vt5LnRPZlE](https://openreview.net/forum?id=Vt5LnRPZlE)  

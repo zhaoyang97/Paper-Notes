@@ -13,8 +13,12 @@ tags:
   - "Grokking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Quiet Feature Learning in Algorithmic Tasks
 
+**网页版**: [https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/](https://papernotes.org/AAAI2026/interpretability/quiet_feature_learning_in_algorithmic_tasks/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2505.03997](https://arxiv.org/abs/2505.03997)  
 **代码**: [https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks](https://github.com/prudhvirajn/quiet-feature-learning-in-algorithmic-tasks)  

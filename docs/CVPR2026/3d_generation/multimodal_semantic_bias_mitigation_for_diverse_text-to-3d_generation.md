@@ -13,8 +13,12 @@ tags:
   - "数据增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multimodal Semantic Bias Mitigation for Diverse Text-To-3D Generation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/](https://papernotes.org/CVPR2026/3d_generation/multimodal_semantic_bias_mitigation_for_diverse_text-to-3d_generation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Min_Multimodal_Semantic_Bias_Mitigation_for_Diverse_Text-To-3D_Generation_CVPR_2026_paper.html)  
 **代码**: 无  

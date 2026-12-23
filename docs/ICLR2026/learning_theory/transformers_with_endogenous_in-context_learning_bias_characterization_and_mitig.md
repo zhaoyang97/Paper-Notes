@@ -14,8 +14,12 @@ tags:
   - "无梯度去偏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Transformers with Endogenous In-Context Learning: Bias Characterization and Mitigation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/](https://papernotes.org/ICLR2026/learning_theory/transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=guKWBA2HWf](https://openreview.net/forum?id=guKWBA2HWf)  
 **领域**: 学习理论 / In-Context Learning  

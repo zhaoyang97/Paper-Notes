@@ -13,8 +13,12 @@ tags:
   - "退化文档"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching VLMs to Admit Uncertainty in OCR from Lossy Visual Inputs
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/](https://papernotes.org/ICLR2026/multimodal_vlm/teaching_vlms_to_admit_uncertainty_in_ocr_from_lossy_visual_inputs/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zyCjizqOxB](https://openreview.net/forum?id=zyCjizqOxB)  
 **代码**: https://github.com/NikoGuan/Uncertainty_OCR  

@@ -15,8 +15,12 @@ tags:
   - "早停"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why Diffusion Models Don't Memorize: The Role of Implicit Dynamical Regularization in Training
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/](https://papernotes.org/NeurIPS2025/image_generation/why_diffusion_models_dont_memorize_the_role_of_implicit_dynamical_regularization/)  
 **会议**: NeurIPS2025 Oral  
 **arXiv**: [2505.17638](https://arxiv.org/abs/2505.17638)  
 **作者**: Tony Bonnaire, Raphaël Urfin, Giulio Biroli, Marc Mézard (LPENS/PSL Paris, Bocconi University)

@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPIKE-RL: Video-LLMs Meet Bayesian Surprise
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/](https://papernotes.org/ICLR2026/video_understanding/spike-rl_video-llms_meet_bayesian_surprise/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QLiXtWEAkq](https://openreview.net/forum?id=QLiXtWEAkq)  
 **代码**: https://github.com/sahithyaravi/SPIKE-RL  

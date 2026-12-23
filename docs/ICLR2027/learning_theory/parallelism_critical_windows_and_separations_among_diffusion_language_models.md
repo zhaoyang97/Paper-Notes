@@ -13,8 +13,12 @@ tags:
   - "查询复杂度"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Parallelism, critical windows, and separations among diffusion language models
 
+**网页版**: [https://papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/](https://papernotes.org/ICLR2027/learning_theory/parallelism_critical_windows_and_separations_among_diffusion_language_models/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.20539](https://arxiv.org/abs/2609.20539)  
 **OpenReview**: [https://openreview.net/forum?id=oH5aAnTAvR](https://openreview.net/forum?id=oH5aAnTAvR)  

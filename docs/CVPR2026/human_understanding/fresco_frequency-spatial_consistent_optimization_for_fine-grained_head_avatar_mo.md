@@ -13,8 +13,12 @@ tags:
   - "跨视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fresco: Frequency-Spatial Consistent Optimization for Fine-Grained Head Avatar Modeling
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/](https://papernotes.org/CVPR2026/human_understanding/fresco_frequency-spatial_consistent_optimization_for_fine-grained_head_avatar_mo/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Fresco_Frequency-Spatial_Consistent_Optimization_for_Fine-Grained_Head_Avatar_Modeling_CVPR_2026_paper.html)  
 **代码**: https://github.com/saralkun/Fresco  

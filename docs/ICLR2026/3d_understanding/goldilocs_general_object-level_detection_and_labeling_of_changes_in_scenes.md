@@ -13,8 +13,12 @@ tags:
   - "多视角一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GOLDILOCS: General Object-Level Detection and Labeling of Changes in Scenes
 
+**网页版**: [https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/](https://papernotes.org/ICLR2026/3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qbCceo3FBE](https://openreview.net/forum?id=qbCceo3FBE)  
 **代码**: 待发布  

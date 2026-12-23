@@ -13,8 +13,12 @@ tags:
   - "LLM公平性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Biases in the Blind Spot: Detecting What LLMs Fail to Mention
 
+**网页版**: [https://papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/](https://papernotes.org/ICML2026/llm_reasoning/biases_in_the_blind_spot_detecting_what_llms_fail_to_mention/)  
 **会议**: ICML2026  
 **arXiv**: [2602.10117](https://arxiv.org/abs/2602.10117)  
 **代码**: https://github.com/FlyingPumba/biases-in-the-blind-spot/  

@@ -13,8 +13,12 @@ tags:
   - "场景理解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Panoramic Multimodal Semantic Occupancy Prediction for Quadruped Robots
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/](https://papernotes.org/CVPR2025/autonomous_driving/panoramic_multimodal_semantic_occupancy_prediction_for_quadruped_robots/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13108](https://arxiv.org/abs/2603.13108)  
 **代码**: PanoMMOcc (待开源)  

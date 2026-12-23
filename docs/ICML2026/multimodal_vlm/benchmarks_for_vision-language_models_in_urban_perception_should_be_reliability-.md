@@ -13,8 +13,12 @@ tags:
   - "街景图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Benchmarks for Vision-Language Models in Urban Perception Should Be Reliability-Aware and Negotiated
 
+**网页版**: [https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/](https://papernotes.org/ICML2026/multimodal_vlm/benchmarks_for_vision-language_models_in_urban_perception_should_be_reliability-/)  
 **会议**: ICML2026  
 **arXiv**: [2606.00871](https://arxiv.org/abs/2606.00871)  
 **代码**: 无  

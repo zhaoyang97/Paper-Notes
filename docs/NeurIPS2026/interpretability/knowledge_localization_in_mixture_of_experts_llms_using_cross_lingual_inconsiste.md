@@ -12,8 +12,12 @@ tags:
   - "因果消融"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Knowledge Localization in Mixture-of-Experts LLMs Using Cross-Lingual Inconsistency
 
+**网页版**: [https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/](https://papernotes.org/NeurIPS2026/interpretability/knowledge_localization_in_mixture_of_experts_llms_using_cross_lingual_inconsiste/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.17102](https://arxiv.org/abs/2603.17102)  
 **领域**: 可解释性  

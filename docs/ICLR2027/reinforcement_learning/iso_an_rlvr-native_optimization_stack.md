@@ -13,8 +13,12 @@ tags:
   - "优化器设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ISO: An RLVR-Native Optimization Stack
 
+**网页版**: [https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/](https://papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
 **会议**: ICLR 2027  
 **arXiv**: [2607.19331](https://arxiv.org/abs/2607.19331)  
 **OpenReview**: [https://openreview.net/forum?id=7TlYUWak6o](https://openreview.net/forum?id=7TlYUWak6o)  

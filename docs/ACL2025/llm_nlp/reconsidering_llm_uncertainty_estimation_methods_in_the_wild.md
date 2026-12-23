@@ -13,8 +13,12 @@ tags:
   - "长文本生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Reconsidering LLM Uncertainty Estimation Methods in the Wild
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/](https://papernotes.org/ACL2025/llm_nlp/reconsidering_llm_uncertainty_estimation_methods_in_the_wild/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01114](https://arxiv.org/abs/2506.01114)  
 **代码**: [GitHub](https://github.com/duygunuryldz/uncertainty_in_the_wild)  

@@ -13,8 +13,12 @@ tags:
   - "半监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Exemplar-Free Continual Representation Learning via Learnable Drift Compensation
 
+**网页版**: [https://papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/](https://papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.08536](https://arxiv.org/abs/2407.08536)  
 **代码**: [https://github.com/alviur/ldc](https://github.com/alviur/ldc)  

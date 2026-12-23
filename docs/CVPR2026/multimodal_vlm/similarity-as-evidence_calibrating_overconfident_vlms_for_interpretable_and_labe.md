@@ -15,8 +15,12 @@ tags:
   - "校准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Similarity-as-Evidence: Calibrating Overconfident VLMs for Interpretable and Label-Efficient Medical Active Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/](https://papernotes.org/CVPR2026/multimodal_vlm/similarity-as-evidence_calibrating_overconfident_vlms_for_interpretable_and_labe/)  
 **会议**: CVPR2026  
 **arXiv**: [2602.18867](https://arxiv.org/abs/2602.18867)  
 **代码**: 待确认  

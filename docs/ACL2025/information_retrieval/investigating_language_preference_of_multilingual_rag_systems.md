@@ -13,8 +13,12 @@ tags:
   - "cross-lingual retrieval"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Investigating Language Preference of Multilingual RAG Systems
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/](https://papernotes.org/ACL2025/information_retrieval/investigating_language_preference_of_multilingual_rag_systems/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.11175](https://arxiv.org/abs/2502.11175)  
 **代码**: [GitHub](https://github.com/jeonghyunpark2002/LanguagePreference.git)  

@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The First Impression Problem: Internal Bias Triggers Overthinking in Reasoning Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/](https://papernotes.org/ICLR2026/llm_reasoning/the_first_impression_problem_internal_bias_triggers_overthinking_in_reasoning_mo/)  
 **会议**: ICLR 2026 (Poster)  
 **arXiv**: [2505.16448](https://arxiv.org/abs/2505.16448)  
 **作者**: Renfei Dang, Zhening Li, Shujian Huang, Jiajun Chen（南京大学）  

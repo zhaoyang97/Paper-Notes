@@ -13,8 +13,12 @@ tags:
   - "基准评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World
 
+**网页版**: [https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/](https://papernotes.org/CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.12746](https://arxiv.org/abs/2603.12746)  
 **代码**: [https://dyn-bench.github.io/](https://dyn-bench.github.io/)  

@@ -13,8 +13,12 @@ tags:
   - "语义分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ViT-Split: Unleashing the Power of Vision Foundation Models via Efficient Splitting Heads
 
+**网页版**: [https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/](https://papernotes.org/ICCV2025/self_supervised/vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/)  
 **会议**: ICCV 2025  
 **arXiv**: [2506.03433](https://arxiv.org/abs/2506.03433)  
 **代码**: [jackyfl.github.io/vitsplit.github.io](https://jackyfl.github.io/vitsplit.github.io/)  

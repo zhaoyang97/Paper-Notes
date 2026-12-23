@@ -13,8 +13,12 @@ tags:
   - "任意风格迁移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SCSA: A Plug-and-Play Semantic Continuous-Sparse Attention for Arbitrary Semantic Style Transfer
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/](https://papernotes.org/CVPR2025/image_generation/scsa_a_plug-and-play_semantic_continuous-sparse_attention_for_arbitrary_semantic/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.04119](https://arxiv.org/abs/2503.04119)  
 **代码**: [GitHub](https://github.com/scn-00/SCSA)  

@@ -13,8 +13,12 @@ tags:
   - "参数高效微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SparseLoRA: Accelerating LLM Fine-Tuning with Contextual Sparsity
 
+**网页版**: [https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/](https://papernotes.org/ICML2025/code_intelligence/sparselora_accelerating_llm_fine-tuning_with_contextual_sparsity/)  
 **会议**: ICML2025  
 **arXiv**: [2506.16500](https://arxiv.org/abs/2506.16500)  
 **代码**: [https://z-lab.ai/projects/sparselora](https://z-lab.ai/projects/sparselora)  

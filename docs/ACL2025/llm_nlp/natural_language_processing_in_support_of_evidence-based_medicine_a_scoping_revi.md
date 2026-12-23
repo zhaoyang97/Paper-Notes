@@ -15,8 +15,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Natural Language Processing in Support of Evidence-based Medicine: A Scoping Review
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/](https://papernotes.org/ACL2025/llm_nlp/natural_language_processing_in_support_of_evidence-based_medicine_a_scoping_revi/)  
 **会议**: ACL2025  
 **arXiv**: [2505.22280](https://arxiv.org/abs/2505.22280)  
 **代码**: [GitHub](https://github.com/bionlplab/awesome-nlp-in-ebm)  

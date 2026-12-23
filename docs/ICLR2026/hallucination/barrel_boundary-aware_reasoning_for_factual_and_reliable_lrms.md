@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BARREL: Boundary-Aware Reasoning for Factual and Reliable LRMs
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/](https://papernotes.org/ICLR2026/hallucination/barrel_boundary-aware_reasoning_for_factual_and_reliable_lrms/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lUEedsO2RO](https://openreview.net/forum?id=lUEedsO2RO)  
 **代码**: 待确认  

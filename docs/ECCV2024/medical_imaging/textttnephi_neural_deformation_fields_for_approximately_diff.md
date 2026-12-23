@@ -13,8 +13,12 @@ tags:
   - "多分辨率配准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NePhi: Neural Deformation Fields for Approximately Diffeomorphic Medical Image Registration
 
+**网页版**: [https://papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/](https://papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)  
 **会议**: ECCV 2024  
 **arXiv**: [2309.07322](https://arxiv.org/abs/2309.07322)  
 **代码**: [https://github.com/uncbiag/NePhi](https://github.com/uncbiag/NePhi)  

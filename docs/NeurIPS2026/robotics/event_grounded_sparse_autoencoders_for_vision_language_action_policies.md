@@ -13,8 +13,12 @@ tags:
   - "闭环因果干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Event-Grounded Sparse Autoencoders for Vision-Language-Action Policies
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/](https://papernotes.org/NeurIPS2026/robotics/event_grounded_sparse_autoencoders_for_vision_language_action_policies/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.17204](https://arxiv.org/abs/2605.17204)  
 **代码**: [https://github.com/xc-j/Event-SAE](https://github.com/xc-j/Event-SAE)  

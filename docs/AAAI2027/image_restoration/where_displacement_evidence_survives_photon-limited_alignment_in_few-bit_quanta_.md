@@ -13,8 +13,12 @@ tags:
   - "异构感知"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration
 
+**网页版**: [https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/](https://papernotes.org/AAAI2027/image_restoration/where_displacement_evidence_survives_photon-limited_alignment_in_few-bit_quanta_/)  
 **会议**: AAAI2027（录用仅作者自报，未独立核实）  
 **arXiv**: [2612.07646](https://arxiv.org/abs/2612.07646)  
 **代码**: [https://github.com/samuelthen/DualQuanta](https://github.com/samuelthen/DualQuanta)  

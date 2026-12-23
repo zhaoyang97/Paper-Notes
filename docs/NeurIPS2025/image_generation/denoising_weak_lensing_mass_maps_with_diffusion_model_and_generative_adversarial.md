@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Denoising Weak Lensing Mass Maps with Diffusion Model and Generative Adversarial Network
+
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/](https://papernotes.org/NeurIPS2025/image_generation/denoising_weak_lensing_mass_maps_with_diffusion_model_and_generative_adversarial/)  
 
 ## 基本信息
 - **arXiv**: 2511.16415

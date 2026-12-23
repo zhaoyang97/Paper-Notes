@@ -13,8 +13,12 @@ tags:
   - "训练后压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AIRE-Prune: Asymptotic Impulse-Response Energy for State Pruning in State Space Models
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/](https://papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLUxTl1Um6](https://openreview.net/forum?id=JLUxTl1Um6)  
 **代码**: https://github.com/falcon-arrow/AIRE-Prune （论文承诺释出）  

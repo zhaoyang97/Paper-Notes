@@ -15,8 +15,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Any-step Generation via N-th Order Recursive Consistent Velocity Field Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/](https://papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GnawtLKGkP](https://openreview.net/forum?id=GnawtLKGkP)  
 **代码**: [https://github.com/LINs-lab/RCGM](https://github.com/LINs-lab/RCGM)  

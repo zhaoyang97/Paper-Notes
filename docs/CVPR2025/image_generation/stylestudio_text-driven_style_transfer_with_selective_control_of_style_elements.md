@@ -13,8 +13,12 @@ tags:
   - "风格过拟合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # StyleStudio: Text-Driven Style Transfer with Selective Control of Style Elements
 
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/](https://papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.08503](https://arxiv.org/abs/2412.08503)  
 **代码**: [项目页面](https://stylestudio-official.github.io/)  

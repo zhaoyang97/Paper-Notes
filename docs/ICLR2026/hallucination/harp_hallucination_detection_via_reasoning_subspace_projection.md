@@ -12,8 +12,12 @@ tags:
   - "Unembedding层"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HARP: Hallucination Detection via Reasoning Subspace Projection
 
+**网页版**: [https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/](https://papernotes.org/ICLR2026/hallucination/harp_hallucination_detection_via_reasoning_subspace_projection/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ShEDWasmDG](https://openreview.net/forum?id=ShEDWasmDG)  
 **领域**: LLM幻觉检测 / 机制可解释性  

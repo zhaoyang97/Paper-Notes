@@ -14,8 +14,12 @@ tags:
 date: 2026-10-30
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FrontierOR: Benchmarking LLMs' Capacity for Efficient Algorithm Design in Large-Scale Optimization
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/](https://papernotes.org/NeurIPS2026/llm_evaluation/frontieror_benchmarking_llms_capacity_for_efficient_algorithm_design_in_large_sc/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.25246](https://arxiv.org/abs/2605.25246)  
 **代码**: [https://github.com/Minw913/FrontierOR](https://github.com/Minw913/FrontierOR)  

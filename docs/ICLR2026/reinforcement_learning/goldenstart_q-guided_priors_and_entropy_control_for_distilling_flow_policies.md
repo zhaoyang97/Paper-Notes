@@ -14,8 +14,12 @@ tags:
   - "conditional VAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GoldenStart: Q-Guided Priors and Entropy Control for Distilling Flow Policies
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/](https://papernotes.org/ICLR2026/reinforcement_learning/goldenstart_q-guided_priors_and_entropy_control_for_distilling_flow_policies/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UqF3d6yM0S](https://openreview.net/forum?id=UqF3d6yM0S)  
 **代码**: [https://github.com/ZhHe11/GSFlow-RL](https://github.com/ZhHe11/GSFlow-RL)  

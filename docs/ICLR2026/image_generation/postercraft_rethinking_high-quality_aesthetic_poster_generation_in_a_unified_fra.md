@@ -13,8 +13,12 @@ tags:
   - "统一框架"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PosterCraft: Rethinking High-Quality Aesthetic Poster Generation in a Unified Framework
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/](https://papernotes.org/ICLR2026/image_generation/postercraft_rethinking_high-quality_aesthetic_poster_generation_in_a_unified_fra/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GhqnOEXQh3](https://openreview.net/forum?id=GhqnOEXQh3)  
 **代码**: 待确认  

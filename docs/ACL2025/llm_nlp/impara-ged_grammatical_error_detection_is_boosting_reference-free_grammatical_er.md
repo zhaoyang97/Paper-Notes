@@ -13,8 +13,12 @@ tags:
   - "SEEDA"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # IMPARA-GED: Grammatical Error Detection is Boosting Reference-free Grammatical Error Quality Estimator
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/](https://papernotes.org/ACL2025/llm_nlp/impara-ged_grammatical_error_detection_is_boosting_reference-free_grammatical_er/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.02899](https://arxiv.org/abs/2506.02899)  
 **代码**: [HuggingFace](https://huggingface.co/naist-nlp/IMPARA-GED)  

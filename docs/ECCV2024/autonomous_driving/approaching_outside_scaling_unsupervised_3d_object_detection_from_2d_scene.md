@@ -12,8 +12,12 @@ tags:
   - "Pseudo Labels"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene
 
+**网页版**: [https://papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/](https://papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)  
 **会议**: ECCV2024  
 **arXiv**: [2407.08569](https://arxiv.org/abs/2407.08569)  
 **代码**: [GitHub](https://github.com/Ruiyang-061X/LiSe)  

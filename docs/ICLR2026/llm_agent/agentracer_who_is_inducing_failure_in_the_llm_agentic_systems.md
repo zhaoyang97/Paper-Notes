@@ -13,8 +13,12 @@ tags:
   - "强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgenTracer: Who Is Inducing Failure in the LLM Agentic Systems?
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/](https://papernotes.org/ICLR2026/llm_agent/agentracer_who_is_inducing_failure_in_the_llm_agentic_systems/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=l05DseqvuD](https://openreview.net/forum?id=l05DseqvuD)  
 **代码**: https://github.com/bingreeky/AgenTracer  

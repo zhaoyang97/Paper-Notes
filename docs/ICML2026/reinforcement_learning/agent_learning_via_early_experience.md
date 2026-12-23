@@ -13,8 +13,12 @@ tags:
   - "Agent 强化学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agent Learning via Early Experience
 
+**网页版**: [https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/](https://papernotes.org/ICML2026/reinforcement_learning/agent_learning_via_early_experience/)  
 **会议**: ICML2026  
 **arXiv**: [2510.08558](https://arxiv.org/abs/2510.08558)  
 **代码**: 无  

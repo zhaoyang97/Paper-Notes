@@ -13,8 +13,12 @@ tags:
   - "通用阈值"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Effective Model Pruning: Measure the Redundancy of Model Components
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/](https://papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/)  
 **会议**: ICML 2026 Spotlight  
 **arXiv**: [2509.25606](https://arxiv.org/abs/2509.25606)  
 **代码**: https://github.com/noMushroomw/Effective-model-pruning  

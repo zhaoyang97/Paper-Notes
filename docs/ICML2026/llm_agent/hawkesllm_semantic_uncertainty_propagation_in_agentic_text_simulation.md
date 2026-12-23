@@ -13,8 +13,12 @@ tags:
   - "记忆选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HawkesLLM: Semantic Uncertainty Propagation in Agentic Text Simulation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/](https://papernotes.org/ICML2026/llm_agent/hawkesllm_semantic_uncertainty_propagation_in_agentic_text_simulation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.23043](https://arxiv.org/abs/2605.23043)  
 **代码**: 待确认  

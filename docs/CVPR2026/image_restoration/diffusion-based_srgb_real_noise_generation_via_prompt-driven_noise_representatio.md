@@ -13,8 +13,12 @@ tags:
   - "metadata-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PNG: Diffusion-Based sRGB Real Noise Generation via Prompt-Driven Noise Representation Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/](https://papernotes.org/CVPR2026/image_restoration/diffusion-based_srgb_real_noise_generation_via_prompt-driven_noise_representatio/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.04870](https://arxiv.org/abs/2603.04870)  
 **代码**: 无  

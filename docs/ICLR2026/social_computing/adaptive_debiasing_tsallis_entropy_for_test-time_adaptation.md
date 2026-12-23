@@ -13,8 +13,12 @@ tags:
   - "不确定性估计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation
 
+**网页版**: [https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/](https://papernotes.org/ICLR2026/social_computing/adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.11743](https://arxiv.org/abs/2602.11743)  
 **代码**: [https://github.com/Jinx630/ADTE](https://github.com/Jinx630/ADTE)  

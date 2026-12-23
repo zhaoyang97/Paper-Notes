@@ -13,8 +13,12 @@ tags:
   - "统一参数"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniMRSeg: Unified Modality-Relax Segmentation via Hierarchical Self-Supervised Compensation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/](https://papernotes.org/NeurIPS2025/medical_imaging/unimrseg_unified_modality-relax_segmentation_via_hierarchical_self-supervised_co/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.16170](https://arxiv.org/abs/2509.16170)  
 **代码**: [GitHub](https://github.com/Xiaoqi-Zhao-DLUT/UniMRSeg)  

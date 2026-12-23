@@ -13,8 +13,12 @@ tags:
   - "VLM辅助"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhysHead: Simulation-Ready Gaussian Head Avatars
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/](https://papernotes.org/CVPR2026/human_understanding/physhead_simulation-ready_gaussian_head_avatars/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.06467](https://arxiv.org/abs/2604.06467)  
 **代码**: [https://phys-head.github.io](https://phys-head.github.io)  

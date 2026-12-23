@@ -13,8 +13,12 @@ tags:
   - "多会话对话"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHARE: Shared Memory-Aware Open-Domain Long-Term Dialogue Dataset Constructed from Movie Script
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/](https://papernotes.org/ACL2025/llm_nlp/share_shared_memory-aware_open-domain_long-term_dialogue_dataset_constructed_fro/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.20682](https://arxiv.org/abs/2410.20682)  
 **代码**: [github](https://github.com/e1kim/SHARE)  

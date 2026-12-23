@@ -13,8 +13,12 @@ tags:
   - "抽象推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Modular Dataset to Demonstrate LLM Abstraction Capability
 
+**网页版**: [https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/](https://papernotes.org/ACL2025/llm_nlp/a_modular_dataset_to_demonstrate_llm_abstraction_capability/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.17645](https://arxiv.org/abs/2503.17645)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自 refinement"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control
 
+**网页版**: [https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/](https://papernotes.org/ACL2026/aigc_detection/reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/)  
 **会议**: ACL2026  
 **arXiv**: [2511.20233](https://arxiv.org/abs/2511.20233)  
 **代码**: 论文称已开源，缓存未提供具体 URL  

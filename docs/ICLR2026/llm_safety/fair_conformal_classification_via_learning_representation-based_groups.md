@@ -13,8 +13,12 @@ tags:
   - "表示学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fair Conformal Classification via Learning Representation-Based Groups
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/](https://papernotes.org/ICLR2026/llm_safety/fair_conformal_classification_via_learning_representation-based_groups/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aa91WoBZeg](https://openreview.net/forum?id=aa91WoBZeg)  
 **代码**: https://github.com/Xusr1123/FaReG  

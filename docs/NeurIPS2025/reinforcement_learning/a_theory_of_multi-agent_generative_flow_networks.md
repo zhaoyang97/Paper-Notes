@@ -13,8 +13,12 @@ tags:
   - "cooperative decision-making"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Theory of Multi-Agent Generative Flow Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/](https://papernotes.org/NeurIPS2025/reinforcement_learning/a_theory_of_multi-agent_generative_flow_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.20408](https://arxiv.org/abs/2509.20408)  
 **代码**: 无  

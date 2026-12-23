@@ -14,8 +14,12 @@ tags:
   - "义务论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Many LLMs Are More Utilitarian Than One
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/](https://papernotes.org/NeurIPS2025/llm_reasoning/many_llms_are_more_utilitarian_than_one/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.00814](https://arxiv.org/abs/2507.00814)  
 **代码**: [GitHub](https://github.com/baltaci-r/MoralAgents)  

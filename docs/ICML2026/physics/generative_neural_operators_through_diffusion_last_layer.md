@@ -13,8 +13,12 @@ tags:
   - "Probabilistic Surrogate"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generative Neural Operators Through Diffusion Last Layer
 
+**网页版**: [https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/](https://papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.04139](https://arxiv.org/abs/2602.04139)  
 **代码**: https://github.com/sungwpark/dll-no  

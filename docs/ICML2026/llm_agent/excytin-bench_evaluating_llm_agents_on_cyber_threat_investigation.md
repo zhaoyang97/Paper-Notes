@@ -13,8 +13,12 @@ tags:
   - "ReAct"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ExCyTIn-Bench: Evaluating LLM Agents on Cyber Threat Investigation
 
+**网页版**: [https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/](https://papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/)  
 **会议**: ICML 2026  
 **arXiv**: [2507.14201](https://arxiv.org/abs/2507.14201)  
 **代码**: https://github.com/microsoft/ExCyTIn-Bench (SecRL)  

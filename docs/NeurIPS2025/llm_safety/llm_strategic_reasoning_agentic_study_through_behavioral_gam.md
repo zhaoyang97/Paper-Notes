@@ -13,8 +13,12 @@ tags:
   - "人口统计偏差"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LLM Strategic Reasoning: Agentic Study through Behavioral Game Theory
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/](https://papernotes.org/NeurIPS2025/llm_safety/llm_strategic_reasoning_agentic_study_through_behavioral_gam/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.20432](https://arxiv.org/abs/2502.20432)  
 **代码**: 无  

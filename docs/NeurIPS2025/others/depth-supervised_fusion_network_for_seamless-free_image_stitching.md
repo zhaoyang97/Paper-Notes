@@ -12,8 +12,12 @@ tags:
   - "重参数化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Depth-Supervised Fusion Network for Seamless-Free Image Stitching
 
+**网页版**: [https://papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/](https://papernotes.org/NeurIPS2025/others/depth-supervised_fusion_network_for_seamless-free_image_stitching/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.21396](https://arxiv.org/abs/2510.21396)  
 **代码**: [GitHub](https://github.com/DLUT-YRH/DSFN)  

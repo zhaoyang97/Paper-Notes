@@ -8,8 +8,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Pixel-Aware Stable Diffusion for Realistic Image Super-Resolution and Personalized Stylization
 
+**网页版**: [https://papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/](https://papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/)  
 **会议**: ECCV 2024  
 **arXiv**: [2308.14469](https://arxiv.org/abs/2308.14469)  
 **领域**: 图像复原

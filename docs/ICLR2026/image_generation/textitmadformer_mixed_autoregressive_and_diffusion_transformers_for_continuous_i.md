@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MADFormer: Mixed Autoregressive and Diffusion Transformers for Continuous Image Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/](https://papernotes.org/ICLR2026/image_generation/textitmadformer_mixed_autoregressive_and_diffusion_transformers_for_continuous_i/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9zUJbyR62q](https://openreview.net/forum?id=9zUJbyR62q)  
 **代码**: 公开发布（论文称 Code and models will be released upon publication）  

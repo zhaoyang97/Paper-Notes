@@ -13,8 +13,12 @@ tags:
   - "即插即用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TapSampling: Inference-Time Sampling with a Task-Progress-Understanding Verifier for Robotic Manipulation
 
+**网页版**: [https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/](https://papernotes.org/ICML2026/robotics/tapsampling_inference-time_sampling_with_a_task-progress-understanding_verifier_/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.25547](https://arxiv.org/abs/2605.25547)  
 **代码**: 项目主页（论文末尾标注，未在正文给出仓库地址）  

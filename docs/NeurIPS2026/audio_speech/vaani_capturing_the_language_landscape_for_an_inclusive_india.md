@@ -12,8 +12,12 @@ tags:
   - "语音识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VAANI: Capturing the Language Landscape for an Inclusive Digital India
 
+**网页版**: [https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/](https://papernotes.org/NeurIPS2026/audio_speech/vaani_capturing_the_language_landscape_for_an_inclusive_india/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.28714](https://arxiv.org/abs/2603.28714)  
 **论文**: [https://arxiv.org/abs/2603.28714](https://arxiv.org/abs/2603.28714)  

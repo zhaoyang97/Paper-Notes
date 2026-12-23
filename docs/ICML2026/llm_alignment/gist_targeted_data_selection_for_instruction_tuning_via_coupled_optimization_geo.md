@@ -13,8 +13,12 @@ tags:
   - "SVD"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIST: 用梯度子空间投影做 instruction tuning 的 targeted 数据选择
 
+**网页版**: [https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/](https://papernotes.org/ICML2026/llm_alignment/gist_targeted_data_selection_for_instruction_tuning_via_coupled_optimization_geo/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.18584](https://arxiv.org/abs/2602.18584)  
 **代码**: https://github.com/GuanghuiMin/GIST  

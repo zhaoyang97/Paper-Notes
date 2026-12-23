@@ -15,8 +15,12 @@ tags:
   - "UCB"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diversified Multinomial Logit Contextual Bandits
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/](https://papernotes.org/ICLR2026/learning_theory/diversified_multinomial_logit_contextual_bandits/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=swwelQtLRn](https://openreview.net/forum?id=swwelQtLRn)  
 **代码**: 待确认  

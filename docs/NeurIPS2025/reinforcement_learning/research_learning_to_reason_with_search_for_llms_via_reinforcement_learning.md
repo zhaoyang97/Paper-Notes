@@ -12,8 +12,12 @@ tags:
   - "无监督推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReSearch: Learning to Reason with Search for LLMs via Reinforcement Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/](https://papernotes.org/NeurIPS2025/reinforcement_learning/research_learning_to_reason_with_search_for_llms_via_reinforcement_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.19470](https://arxiv.org/abs/2503.19470)  
 **代码**: [GitHub](https://github.com/Agent-RL/ReSearch)  

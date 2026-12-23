@@ -12,8 +12,12 @@ tags:
   - "过对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Over-Alignment vs Over-Fitting: The Role of Feature Learning Strength in Generalization
 
+**网页版**: [https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/](https://papernotes.org/ICML2026/others/over-alignment_vs_over-fitting_the_role_of_feature_learning_strength_in_generali/)  
 **会议**: ICML2026  
 **arXiv**: [2602.00827](https://arxiv.org/abs/2602.00827)  
 **代码**: 待确认  

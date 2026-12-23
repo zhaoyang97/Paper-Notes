@@ -12,8 +12,12 @@ tags:
   - "reader calibration"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Metadata Predictability Is Not Evidence Dependence: An Intervention-Based Audit for Weak-Label Benchmarks
 
+**网页版**: [https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/](https://papernotes.org/ICML2026/others/metadata_predictability_is_not_evidence_dependence_an_intervention-based_audit_f/)  
 **会议**: ICML 2026 Workshop on Hypothesis Testing  
 **arXiv**: [2605.23701](https://arxiv.org/abs/2605.23701)  
 **代码**: 待确认  

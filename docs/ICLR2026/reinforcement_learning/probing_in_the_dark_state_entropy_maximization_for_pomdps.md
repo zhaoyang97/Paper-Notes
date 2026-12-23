@@ -13,8 +13,12 @@ tags:
   - "无奖励预训练"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Probing in the Dark: State Entropy Maximization for POMDPs
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/](https://papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kxzYGDL4fY](https://openreview.net/forum?id=kxzYGDL4fY)  
 **代码**: [https://github.com/JonathanAshlag/LatEnt](https://github.com/JonathanAshlag/LatEnt)  

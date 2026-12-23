@@ -13,8 +13,12 @@ tags:
   - "冷启动"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Querying with AI Persona Priors
 
+**网页版**: [https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/](https://papernotes.org/ICML2026/interpretability/adaptive_querying_with_ai_persona_priors/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.00696](https://arxiv.org/abs/2605.00696)  
 **代码**: https://github.com/yw3453/adaptive-query-ai-persona-priors (有)  

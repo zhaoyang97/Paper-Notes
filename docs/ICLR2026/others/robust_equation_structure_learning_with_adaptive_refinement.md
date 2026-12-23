@@ -12,8 +12,12 @@ tags:
   - "LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Robust Equation Structure Learning with Adaptive Refinement (RESTART)
 
+**网页版**: [https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/](https://papernotes.org/ICLR2026/others/robust_equation_structure_learning_with_adaptive_refinement/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z9TKJhLVKj](https://openreview.net/forum?id=z9TKJhLVKj)  
 **代码**: https://github.com/Liyunlun/RESTART  

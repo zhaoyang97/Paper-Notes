@@ -13,8 +13,12 @@ tags:
   - "自参照评审"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PhyCritic: Multimodal Critic Models for Physical AI
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/](https://papernotes.org/CVPR2026/multimodal_vlm/phycritic_multimodal_critic_models_for_physical_ai/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiong_PhyCritic_Multimodal_Critic_Models_for_Physical_AI_CVPR_2026_paper.html)  
 **代码**: 项目页 https://research.nvidia.com/labs/lpr/phycritic/  

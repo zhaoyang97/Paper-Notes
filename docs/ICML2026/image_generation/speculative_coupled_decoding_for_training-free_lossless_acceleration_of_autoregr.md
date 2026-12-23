@@ -13,8 +13,12 @@ tags:
   - "无损加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/](https://papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/)  
 **会议**: ICML 2026  
 **arXiv**: [2510.24211](https://arxiv.org/abs/2510.24211)  
 **代码**: https://github.com/junhyukso/SCD (有)  

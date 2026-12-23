@@ -13,8 +13,12 @@ tags:
   - "经济一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Embedding Foundation Model Predictions in Discrete-Choice Models with Structural Guarantees
 
+**网页版**: [https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/](https://papernotes.org/NeurIPS2026/learning_theory/embedding_foundation_model_predictions_in_discrete_choice_models_with_structural/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.26432](https://arxiv.org/abs/2606.26432)  
 **领域**: 学习理论  

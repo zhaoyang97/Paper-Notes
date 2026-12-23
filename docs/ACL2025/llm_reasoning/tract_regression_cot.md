@@ -13,8 +13,12 @@ tags:
   - "自生成CoT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TRACT: Regression-Aware Fine-tuning Meets Chain-of-Thought Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/](https://papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/)  
 **会议**: ACL 2025  
 **arXiv**: [2503.04381](https://arxiv.org/abs/2503.04381)  
 **代码**: [https://github.com/d223302/TRACT](https://github.com/d223302/TRACT)  

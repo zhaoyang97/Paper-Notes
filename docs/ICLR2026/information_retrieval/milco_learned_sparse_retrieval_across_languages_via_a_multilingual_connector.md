@@ -13,8 +13,12 @@ tags:
   - "LexEcho 双视图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MILCO: Learned Sparse Retrieval Across Languages via a Multilingual Connector
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/](https://papernotes.org/ICLR2026/information_retrieval/milco_learned_sparse_retrieval_across_languages_via_a_multilingual_connector/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6dVYEqurT](https://openreview.net/forum?id=Z6dVYEqurT)  
 **代码**: [https://github.com/thongnt99/milco](https://github.com/thongnt99/milco)  

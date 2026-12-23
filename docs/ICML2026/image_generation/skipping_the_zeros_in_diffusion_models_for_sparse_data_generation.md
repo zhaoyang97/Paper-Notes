@@ -13,8 +13,12 @@ tags:
   - "量能器图像"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Skipping the Zeros in Diffusion Models for Sparse Data Generation
 
+**网页版**: [https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/](https://papernotes.org/ICML2026/image_generation/skipping_the_zeros_in_diffusion_models_for_sparse_data_generation/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.01817](https://arxiv.org/abs/2605.01817)  
 **代码**: <https://github.com/PhilSid/sparsity-exploiting-diffusion>  

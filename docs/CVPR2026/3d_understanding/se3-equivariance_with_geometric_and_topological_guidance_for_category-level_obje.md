@@ -13,8 +13,12 @@ tags:
   - "机器人抓取"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SE(3)-Equivariance with Geometric and Topological Guidance for Category-Level Object Pose Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/](https://papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_SE3-Equivariance_with_Geometric_and_Topological_Guidance_for_Category-Level_Object_Pose_CVPR_2026_paper.html)  
 **代码**: 未提及  

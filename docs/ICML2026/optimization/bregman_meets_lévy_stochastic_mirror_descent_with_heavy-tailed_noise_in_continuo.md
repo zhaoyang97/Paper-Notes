@@ -13,8 +13,12 @@ tags:
   - "凸优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bregman meets Lévy: Stochastic Mirror Descent with Heavy-Tailed Noise in Continuous and Discrete Time
 
+**网页版**: [https://papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/](https://papernotes.org/ICML2026/optimization/bregman_meets_lévy_stochastic_mirror_descent_with_heavy-tailed_noise_in_continuo/)  
 **会议**: ICML 2026  
 **arXiv**: [2606.03769](https://arxiv.org/abs/2606.03769)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "非朗伯表面"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions
 
+**网页版**: [https://papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/](https://papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.16698](https://arxiv.org/abs/2407.16698)  
 **代码**: [https://diffusion4robustdepth.github.io/](https://diffusion4robustdepth.github.io/)  

@@ -14,8 +14,12 @@ tags:
   - "邻域类泄漏"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection
 
+**网页版**: [https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/](https://papernotes.org/ICML2026/object_detection/testing_the_test_score-direction_instability_in_class-split_anomaly_detection/)  
 **会议**: ICML2026  
 **arXiv**: [2606.02601](https://arxiv.org/abs/2606.02601)  
 **代码**: 无  

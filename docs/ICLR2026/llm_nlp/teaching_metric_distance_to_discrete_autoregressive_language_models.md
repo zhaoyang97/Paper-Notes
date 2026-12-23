@@ -13,8 +13,12 @@ tags:
   - "DIST2Loss"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Teaching Metric Distance to Discrete Autoregressive Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/](https://papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s0zLtkY7iu](https://openreview.net/forum?id=s0zLtkY7iu)  
 **代码**: 未见公开代码  

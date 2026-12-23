@@ -14,8 +14,12 @@ tags:
   - "算子学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Locally Subspace-Informed Neural Operators for Efficient Multiscale PDE Solving
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/](https://papernotes.org/ICLR2026/physics/locally_subspace-informed_neural_operators_for_efficient_multiscale_pde_solving/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RqXxkiCYip](https://openreview.net/forum?id=RqXxkiCYip)  
 **代码**: 待确认  

@@ -13,8 +13,12 @@ tags:
   - "数据合成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FLARE: Fully Integration of Vision-Language Representations for Deep Cross-Modal Understanding
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/](https://papernotes.org/ICLR2026/multimodal_vlm/flare_fully_integration_of_vision-language_representations_for_deep_cross-modal_/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=LWw9yLNQfx](https://openreview.net/forum?id=LWw9yLNQfx)  
 **代码**: 待开源（论文承诺释放 code/data/models）  

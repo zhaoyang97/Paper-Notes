@@ -14,8 +14,12 @@ tags:
   - "干预审计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Auditing Sybil: Explaining Deep Lung Cancer Risk Prediction Through Generative Interventional Attributions
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/](https://papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.02560](https://arxiv.org/abs/2602.02560)  
 **代码**: 暂未公开  

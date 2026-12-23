@@ -15,8 +15,12 @@ tags:
   - "长文本鲁棒性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MambaVoiceCloning: Efficient and Expressive Text-to-Speech via State-Space Modeling and Diffusion Control
 
+**网页版**: [https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/](https://papernotes.org/ICLR2026/audio_speech/mambavoicecloning_efficient_and_expressive_text-to-speech_via_state-space_modeli/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0oXyMbPMtP](https://openreview.net/forum?id=0oXyMbPMtP)  
 **代码**: [https://github.com/sahilkumar15/MVC](https://github.com/sahilkumar15/MVC)  

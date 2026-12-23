@@ -13,8 +13,12 @@ tags:
   - "泛化不对称"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TSM-Bench: Detecting LLM-Generated Text in Real-World Wikipedia Editing Practices
 
+**网页版**: [https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/](https://papernotes.org/ICLR2026/aigc_detection/tsm-bench_detecting_llm-generated_text_in_real-world_wikipedia_editing_practices/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zimuL7ZmIi](https://openreview.net/forum?id=zimuL7ZmIi)  
 **代码**: https://github.com (论文称已开源，仓库地址见正文)  

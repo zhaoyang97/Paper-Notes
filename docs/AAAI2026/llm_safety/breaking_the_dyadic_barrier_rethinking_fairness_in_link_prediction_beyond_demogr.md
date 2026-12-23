@@ -14,8 +14,12 @@ tags:
   - "NDKL"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Breaking the Dyadic Barrier: Rethinking Fairness in Link Prediction Beyond Demographic Parity
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/](https://papernotes.org/AAAI2026/llm_safety/breaking_the_dyadic_barrier_rethinking_fairness_in_link_prediction_beyond_demogr/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.06568](https://arxiv.org/abs/2511.06568)  
 **代码**: [joaopedromattos/MORAL](https://github.com/joaopedromattos/MORAL)  

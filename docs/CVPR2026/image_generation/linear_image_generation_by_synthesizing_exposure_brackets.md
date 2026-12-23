@@ -13,8 +13,12 @@ tags:
   - "高动态范围"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Image Generation by Synthesizing Exposure Brackets
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/](https://papernotes.org/CVPR2026/image_generation/linear_image_generation_by_synthesizing_exposure_brackets/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Dai_Linear_Image_Generation_by_Synthesizing_Exposure_Brackets_CVPR_2026_paper.html)  
 **代码**: 项目页 https://ykdai.github.io/projects/raw_gen  

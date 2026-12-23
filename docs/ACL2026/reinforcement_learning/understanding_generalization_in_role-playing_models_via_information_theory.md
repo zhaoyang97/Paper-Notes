@@ -12,8 +12,12 @@ tags:
   - "分布偏移"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding Generalization in Role-Playing Models via Information Theory
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/](https://papernotes.org/ACL2026/reinforcement_learning/understanding_generalization_in_role-playing_models_via_information_theory/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2512.17270](https://arxiv.org/abs/2512.17270)  
 **代码**: [GitHub](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/RPM-Generalization)  

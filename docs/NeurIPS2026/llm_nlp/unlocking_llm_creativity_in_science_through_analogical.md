@@ -13,8 +13,12 @@ tags:
   - "AI for Science"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unlocking LLM Creativity in Science through Analogical Reasoning
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/](https://papernotes.org/NeurIPS2026/llm_nlp/unlocking_llm_creativity_in_science_through_analogical/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.11258](https://arxiv.org/abs/2605.11258)  
 **代码**: [https://github.com/andrew7shen/ar_science](https://github.com/andrew7shen/ar_science)  

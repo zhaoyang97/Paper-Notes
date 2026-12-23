@@ -13,8 +13,12 @@ tags:
   - "多模态大模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_understanding/a_training-free_framework_for_long_video_understanding_via_video-query-options_s/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity
 
+**网页版**: [https://papernotes.org/ICLR2026/video_understanding/a_training-free_framework_for_long_video_understanding_via_video-query-options_s/](https://papernotes.org/ICLR2026/video_understanding/a_training-free_framework_for_long_video_understanding_via_video-query-options_s/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=hfMfYMoRLk](https://openreview.net/forum?id=hfMfYMoRLk)  
 **代码**: https://github.com/wuzhirong520/VTR-VLM  

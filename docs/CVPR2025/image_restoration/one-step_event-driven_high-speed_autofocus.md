@@ -13,8 +13,12 @@ tags:
   - "高速对焦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # One-Step Event-Driven High-Speed Autofocus
 
+**网页版**: [https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/](https://papernotes.org/CVPR2025/image_restoration/one-step_event-driven_high-speed_autofocus/)  
 **会议**: CVPR 2025  
 **arXiv**: [2503.01214](https://arxiv.org/abs/2503.01214)  
 **代码**: 将公开  

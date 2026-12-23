@@ -12,8 +12,12 @@ tags:
   - "点监督"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mahalanobis Distance-Based Multi-View Optimal Transport for Multi-View Crowd Localization
 
+**网页版**: [https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)  
 **会议**: ECCV 2024  
 **arXiv**: [2409.01726](https://arxiv.org/abs/2409.01726)  
 **代码**: 有 (项目页面)  

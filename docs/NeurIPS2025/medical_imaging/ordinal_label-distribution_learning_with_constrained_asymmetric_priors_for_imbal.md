@@ -13,8 +13,12 @@ tags:
   - "imbalanced learning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ordinal Label-Distribution Learning with Constrained Asymmetric Priors for Imbalanced Retinal Grading
 
+**网页版**: [https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/](https://papernotes.org/NeurIPS2025/medical_imaging/ordinal_label-distribution_learning_with_constrained_asymmetric_priors_for_imbal/)  
 **会议**: NeurIPS 2025 Workshop (GenAI for Health)  
 **arXiv**: [2509.26146](https://arxiv.org/abs/2509.26146)  
 **代码**: 无  

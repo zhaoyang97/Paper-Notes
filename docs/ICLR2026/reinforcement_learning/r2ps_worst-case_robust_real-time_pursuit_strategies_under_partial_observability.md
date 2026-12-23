@@ -13,8 +13,12 @@ tags:
   - "最坏情况鲁棒"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # R2PS: Worst-Case Robust Real-Time Pursuit Strategies under Partial Observability
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/](https://papernotes.org/ICLR2026/reinforcement_learning/r2ps_worst-case_robust_real-time_pursuit_strategies_under_partial_observability/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zqA7Q9Q21L](https://openreview.net/forum?id=zqA7Q9Q21L)  
 **代码**: https://github.com/Cahemgco/EPG_code  

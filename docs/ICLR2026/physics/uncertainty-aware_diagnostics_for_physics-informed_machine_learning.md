@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Uncertainty-Aware Diagnostics for Physics-Informed Machine Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/](https://papernotes.org/ICLR2026/physics/uncertainty-aware_diagnostics_for_physics-informed_machine_learning/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7PORoDlSS4](https://openreview.net/forum?id=7PORoDlSS4)  
 **代码**: 无  

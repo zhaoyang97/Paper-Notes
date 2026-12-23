@@ -14,8 +14,12 @@ tags:
   - "安全性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SPA: Achieving Consensus in LLM Alignment via Self-Priority Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/](https://papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.06222](https://arxiv.org/abs/2511.06222)  
 **代码**: 无  

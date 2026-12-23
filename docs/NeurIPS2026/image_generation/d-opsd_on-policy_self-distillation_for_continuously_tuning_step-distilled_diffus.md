@@ -12,8 +12,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # D-OPSD: On-Policy Self-Distillation for Continuously Tuning Step-Distilled Diffusion Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/](https://papernotes.org/NeurIPS2026/image_generation/d-opsd_on-policy_self-distillation_for_continuously_tuning_step-distilled_diffus/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.05204](https://arxiv.org/abs/2605.05204)  
 **论文**: [https://openreview.net/forum?id=HM5bMcRfJ3](https://openreview.net/forum?id=HM5bMcRfJ3)  

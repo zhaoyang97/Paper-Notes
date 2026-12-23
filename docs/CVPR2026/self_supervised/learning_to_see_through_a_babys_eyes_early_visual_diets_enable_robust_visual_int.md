@@ -12,8 +12,12 @@ tags:
   - "时间连续性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to See Through a Baby's Eyes: Early Visual Diets Enable Robust Visual Intelligence in Humans and Machines
 
+**网页版**: [https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/](https://papernotes.org/CVPR2026/self_supervised/learning_to_see_through_a_babys_eyes_early_visual_diets_enable_robust_visual_int/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Learning_to_See_Through_a_Babys_Eyes_Early_Visual_Diets_CVPR_2026_paper.html)  
 **代码**: 有（论文称代码/数据/模型在 GitHub 开源，⚠️ 具体地址以原文为准）  

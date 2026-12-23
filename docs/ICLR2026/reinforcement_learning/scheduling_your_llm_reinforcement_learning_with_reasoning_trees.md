@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scheduling Your LLM Reinforcement Learning with Reasoning Trees
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/](https://papernotes.org/ICLR2026/reinforcement_learning/scheduling_your_llm_reinforcement_learning_with_reasoning_trees/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V4zln7XiJj](https://openreview.net/forum?id=V4zln7XiJj)  
 **代码**: https://github.com/zz-haooo/Re-Schedule  

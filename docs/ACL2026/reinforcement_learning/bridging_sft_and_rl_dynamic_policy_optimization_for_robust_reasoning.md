@@ -13,8 +13,12 @@ tags:
   - "梯度方差缩减"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Bridging SFT and RL: Dynamic Policy Optimization for Robust Reasoning
 
+**网页版**: [https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/](https://papernotes.org/ACL2026/reinforcement_learning/bridging_sft_and_rl_dynamic_policy_optimization_for_robust_reasoning/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.08926](https://arxiv.org/abs/2604.08926)  
 **代码**: [GitHub](https://github.com/Tocci-Zhu/DYPO)  

@@ -13,8 +13,12 @@ tags:
   - "少样本学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # vMFCoOp: Towards Equilibrium on a Unified Hyperspherical Manifold for Prompting Biomedical VLMs
 
+**网页版**: [https://papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/](https://papernotes.org/AAAI2026/multimodal_vlm/vmfcoop_towards_equilibrium_on_a_unified_hyperspherical_manifold_for_prompting_b/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09540](https://arxiv.org/abs/2511.09540)  
 **代码**: [GitHub](https://github.com/VinyehShaw/UniEqui)  

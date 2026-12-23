@@ -13,8 +13,12 @@ tags:
   - "航空安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/graph_learning/notam-evolve_a_knowledge-guided_self-evolving_optimization_framework_with_llms_f/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NOTAM-Evolve: A Knowledge-Guided Self-Evolving Optimization Framework with LLMs for NOTAM Interpretation
 
+**网页版**: [https://papernotes.org/AAAI2026/graph_learning/notam-evolve_a_knowledge-guided_self-evolving_optimization_framework_with_llms_f/](https://papernotes.org/AAAI2026/graph_learning/notam-evolve_a_knowledge-guided_self-evolving_optimization_framework_with_llms_f/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.07982](https://arxiv.org/abs/2511.07982)  
 **代码**: [https://github.com/Estrellajer/NOTAM-Evolve](https://github.com/Estrellajer/NOTAM-Evolve)  

@@ -13,8 +13,12 @@ tags:
   - "动力学系统辨识"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space
 
+**网页版**: [https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/](https://papernotes.org/ICLR2027/physics/learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.07627](https://arxiv.org/abs/2610.07627)  
 **OpenReview**: [https://openreview.net/forum?id=Dtt178l9kS](https://openreview.net/forum?id=Dtt178l9kS)  

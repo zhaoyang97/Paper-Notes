@@ -13,8 +13,12 @@ tags:
   - "Fairness"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MAVias: Mitigate Any Visual Bias
 
+**网页版**: [https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/](https://papernotes.org/ICCV2025/multimodal_vlm/mavias_mitigate_any_visual_bias/)  
 **会议**: ICCV2025  
 **arXiv**: [2412.06632](https://arxiv.org/abs/2412.06632)  
 **代码**: [https://github.com/gsarridis/VB-Mitigator](https://github.com/gsarridis/VB-Mitigator) (VB-Mitigator library)  

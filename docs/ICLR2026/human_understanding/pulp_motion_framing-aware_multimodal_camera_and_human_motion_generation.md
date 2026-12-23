@@ -13,8 +13,12 @@ tags:
   - "电影摄影"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PulpMotion: Framing-Aware Multimodal Camera and Human Motion Generation
 
+**网页版**: [https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/](https://papernotes.org/ICLR2026/human_understanding/pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RRbnVt9c8t](https://openreview.net/forum?id=RRbnVt9c8t)  
 **代码**: 项目页（论文称 Code/models/data 已开源，具体地址见项目页）  

@@ -13,8 +13,12 @@ tags:
   - "端到端自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Road Ahead in Autonomous Driving: The KITScenes Multimodal Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/](https://papernotes.org/NeurIPS2026/autonomous_driving/the_road_ahead_in_autonomous_driving_the_kitscenes_multimodal_dataset/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.02956](https://arxiv.org/abs/2606.02956)  
 **论文**: [https://arxiv.org/abs/2606.02956](https://arxiv.org/abs/2606.02956)  

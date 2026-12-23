@@ -13,8 +13,12 @@ tags:
   - "多任务通用模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Deformation-based In-Context Learning for Point Cloud Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/](https://papernotes.org/CVPR2026/3d_understanding/deformation-based_in-context_learning_for_point_cloud_understanding/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.02845](https://arxiv.org/abs/2604.02845)  
 **代码**: [链接](https://github.com/linchengxing/DeformPIC)  

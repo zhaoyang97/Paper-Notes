@@ -13,8 +13,12 @@ tags:
   - "目标检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACAM-KD: Adaptive and Cooperative Attention Masking for Knowledge Distillation
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/](https://papernotes.org/ICCV2025/model_compression/acam-kd_adaptive_and_cooperative_attention_masking_for_knowledge_distillation/)  
 **会议**: ICCV 2025  
 **代码**: 无  
 **领域**: 自动驾驶  

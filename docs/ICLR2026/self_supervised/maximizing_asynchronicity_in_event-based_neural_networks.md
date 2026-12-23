@@ -13,8 +13,12 @@ tags:
   - "A2S"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Maximizing Asynchronicity in Event-based Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/](https://papernotes.org/ICLR2026/self_supervised/maximizing_asynchronicity_in_event-based_neural_networks/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.11165](https://arxiv.org/abs/2505.11165)  
 **代码**: [github.com/haohq19/eva](https://github.com/haohq19/eva)  

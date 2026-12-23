@@ -13,8 +13,12 @@ tags:
   - "测试时调控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fuel Gauge: Estimating Chain-of-Thought Length Ahead of Time in Large Multimodal Models
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/](https://papernotes.org/CVPR2026/vlm_reasoning/fuel_gauge_estimating_chain-of-thought_length_ahead_of_time_in_large_multimodal_/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Fuel_Gauge_Estimating_Chain-of-Thought_Length_Ahead_of_Time_in_Large_CVPR_2026_paper.html)  
 **代码**: 无  

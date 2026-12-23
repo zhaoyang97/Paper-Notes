@@ -12,8 +12,12 @@ tags:
   - "谈判"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Battling against Tough Resister: Strategy Planning with Adversarial Game for Non-collaborative Dialogues
 
+**网页版**: [https://papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/](https://papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: 其他  

@@ -13,8 +13,12 @@ tags:
   - "DCE-MRI"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential learning driven Breast Tumor Segmentation with Stage-divided Vision-Language Interaction
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/](https://papernotes.org/CVPR2025/medical_imaging/evidential_learning_driven_breast_tumor_segmentation_with_stage-divided_vision-l/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.11206](https://arxiv.org/abs/2603.11206)  
 **代码**: 待确认  

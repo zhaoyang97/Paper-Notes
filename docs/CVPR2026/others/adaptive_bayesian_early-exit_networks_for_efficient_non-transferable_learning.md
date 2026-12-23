@@ -12,8 +12,12 @@ tags:
   - "动态推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Adaptive Bayesian Early-Exit Networks for Efficient Non-Transferable Learning
 
+**网页版**: [https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/](https://papernotes.org/CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luan_Adaptive_Bayesian_Early-Exit_Networks_for_Efficient_Non-Transferable_Learning_CVPR_2026_paper.html)  
 **代码**: 未公开  

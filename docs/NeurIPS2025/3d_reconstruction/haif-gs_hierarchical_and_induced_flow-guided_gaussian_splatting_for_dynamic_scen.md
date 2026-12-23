@@ -13,8 +13,12 @@ tags:
   - "分层变形"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HAIF-GS: Hierarchical and Induced Flow-Guided Gaussian Splatting for Dynamic Scene
 
+**网页版**: [https://papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/](https://papernotes.org/NeurIPS2025/3d_reconstruction/haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.09518](https://arxiv.org/abs/2506.09518)  
 **代码**: 待确认  

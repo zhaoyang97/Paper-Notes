@@ -13,8 +13,12 @@ tags:
   - "patch选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Style-Editor: Text-driven Object-Centric Style Editing
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/](https://papernotes.org/CVPR2025/segmentation/style-editor_text-driven_object-centric_style_editing/)  
 **会议**: CVPR 2025  
 **arXiv**: [2408.08461](https://arxiv.org/abs/2408.08461)  
 **代码**: 无  

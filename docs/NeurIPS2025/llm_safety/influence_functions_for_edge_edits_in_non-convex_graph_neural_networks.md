@@ -13,8 +13,12 @@ tags:
   - "图重连"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Influence Functions for Edge Edits in Non-Convex Graph Neural Networks
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/](https://papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.04694](https://arxiv.org/abs/2506.04694)  
 **代码**: 无  

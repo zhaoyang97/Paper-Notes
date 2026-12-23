@@ -13,8 +13,12 @@ tags:
   - "少步采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distillation of Discrete Diffusion through Dimensional Correlations (Di4C)
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/](https://papernotes.org/ICML2025/image_generation/distillation_of_discrete_diffusion_through_dimensional_correlations/)  
 **会议**: ICML 2025  
 **arXiv**: [2410.08709](https://arxiv.org/abs/2410.08709)  
 **代码**: [sony/di4c](https://github.com/sony/di4c)  

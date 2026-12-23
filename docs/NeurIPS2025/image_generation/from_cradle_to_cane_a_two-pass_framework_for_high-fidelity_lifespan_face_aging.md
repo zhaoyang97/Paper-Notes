@@ -14,8 +14,12 @@ tags:
   - "年龄-身份权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Cradle to Cane: A Two-Pass Framework for High-Fidelity Lifespan Face Aging
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/](https://papernotes.org/NeurIPS2025/image_generation/from_cradle_to_cane_a_two-pass_framework_for_high-fidelity_lifespan_face_aging/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.20977](https://arxiv.org/abs/2506.20977)  
 **代码**: [https://github.com/byliutao/Cradle2Cane](https://github.com/byliutao/Cradle2Cane)  

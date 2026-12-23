@@ -14,8 +14,12 @@ tags:
   - "标度律"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoRA: Mobility as the Backbone for Geospatial Representation Learning at Scale
 
+**网页版**: [https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/](https://papernotes.org/ICLR2026/remote_sensing/mora_mobility_as_the_backbone_for_geospatial_representation_learning_at_scale/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IlBr5JJsCj](https://openreview.net/forum?id=IlBr5JJsCj)  
 **代码**: [https://github.com/ylzhouchris/MoRA](https://github.com/ylzhouchris/MoRA)  

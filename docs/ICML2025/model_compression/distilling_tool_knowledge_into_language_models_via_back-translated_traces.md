@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Distilling Tool Knowledge into Language Models via Back-Translated Traces
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/](https://papernotes.org/ICML2025/model_compression/distilling_tool_knowledge_into_language_models_via_back-translated_traces/)  
 **会议**: ICML 2025 (Workshop: Multi-Agent Systems in the Era of Foundation Models)  
 **arXiv**: [2506.19171](https://arxiv.org/abs/2506.19171)  
 **代码**: 无公开代码  

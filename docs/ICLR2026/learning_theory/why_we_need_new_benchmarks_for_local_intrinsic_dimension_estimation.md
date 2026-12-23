@@ -15,8 +15,12 @@ tags:
   - "压力测试"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Why We Need New Benchmarks for Local Intrinsic Dimension Estimation
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/](https://papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview / ICLR 2026 Conference Paper](https://openreview.net/)（⚠️ 具体链接以原文为准）  
 **代码**: https://github.com/DominikFilipiak/LID-Benchmarks (有)  

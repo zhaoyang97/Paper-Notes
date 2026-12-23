@@ -13,8 +13,12 @@ tags:
   - "公平性评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From If-Statements to ML Pipelines: Revisiting Bias in Code-Generation
 
+**网页版**: [https://papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/](https://papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.21716](https://arxiv.org/abs/2604.21716)  
 **代码**: [https://github.com/MinhDucBui/Code-Bias-ML-Pipelines](https://github.com/MinhDucBui/Code-Bias-ML-Pipelines)  

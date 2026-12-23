@@ -13,8 +13,12 @@ tags:
   - "长程任务基准"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/](https://papernotes.org/ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents/)  
 **会议**: ICLR 2026  
 **arXiv**: [2506.14205](https://arxiv.org/abs/2506.14205)  
 **代码**: [https://github.com/sunblaze-ucb/AgentSynth](https://github.com/sunblaze-ucb/AgentSynth)  

@@ -13,8 +13,12 @@ tags:
   - "training-free"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-Aug: Query and Entropy Adaptive Decoding for Large Vision-Language Models
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/](https://papernotes.org/ICLR2026/multimodal_vlm/self-aug_query_and_entropy_adaptive_decoding_for_large_vision-language_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.13315](https://arxiv.org/abs/2510.13315)  
 **代码**: [https://eunwooim.github.io/selfaug](https://eunwooim.github.io/selfaug)  

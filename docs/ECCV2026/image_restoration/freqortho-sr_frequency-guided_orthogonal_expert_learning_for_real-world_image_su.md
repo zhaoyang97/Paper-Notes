@@ -13,8 +13,12 @@ tags:
   - "扩散模型先验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreqOrtho-SR: Frequency-Guided Orthogonal Expert Learning for Real-World Image Super-Resolution
 
+**网页版**: [https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/](https://papernotes.org/ECCV2026/image_restoration/freqortho-sr_frequency-guided_orthogonal_expert_learning_for_real-world_image_su/)  
 **会议**: ECCV 2026  
 **arXiv**: [2606.28745](https://arxiv.org/abs/2606.28745)  
 **代码**: [https://github.com/sonhm3029/FreqOrtho-SR](https://github.com/sonhm3029/FreqOrtho-SR)  

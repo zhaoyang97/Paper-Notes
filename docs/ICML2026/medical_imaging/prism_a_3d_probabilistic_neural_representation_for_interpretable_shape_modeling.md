@@ -13,8 +13,12 @@ tags:
   - "异常检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PRISM: A 3D Probabilistic Neural Representation for Interpretable Shape Modeling
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/](https://papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.11467](https://arxiv.org/abs/2602.11467)  
 **代码**: https://github.com/uncbiag/PRISM  

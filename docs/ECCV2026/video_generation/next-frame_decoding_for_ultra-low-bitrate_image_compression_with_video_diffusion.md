@@ -13,8 +13,12 @@ tags:
   - "单步生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Next-Frame Decoding for Ultra-Low-Bitrate Image Compression with Video Diffusion Priors
 
+**网页版**: [https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/](https://papernotes.org/ECCV2026/video_generation/next-frame_decoding_for_ultra-low-bitrate_image_compression_with_video_diffusion/)  
 **会议**: ECCV 2026  
 **arXiv**: [2603.15129](https://arxiv.org/abs/2603.15129)  
 **代码**: [https://github.com/UnoC-727/NeFIC](https://github.com/UnoC-727/NeFIC) (有)  

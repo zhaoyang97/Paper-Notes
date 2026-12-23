@@ -13,8 +13,12 @@ tags:
   - "事件定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAIL: Similarity-Aware Guidance and Inter-Caption Augmentation-based Learning for Weakly-Supervised Dense Video Captioning
 
+**网页版**: [https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/](https://papernotes.org/CVPR2026/video_understanding/sail_similarity-aware_guidance_and_inter-caption_augmentation-based_learning_for/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.05437](https://arxiv.org/abs/2603.05437)  
 **代码**: 无  

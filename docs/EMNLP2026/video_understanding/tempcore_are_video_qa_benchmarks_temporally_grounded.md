@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # TempCore: Are Video QA Benchmarks Temporally Grounded?
 
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/](https://papernotes.org/EMNLP2026/video_understanding/tempcore_are_video_qa_benchmarks_temporally_grounded/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.125/)  
 **领域**: 视频理解  

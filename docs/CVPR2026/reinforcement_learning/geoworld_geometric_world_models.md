@@ -12,8 +12,12 @@ tags:
   - "长期规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GeoWorld: Geometric World Models
 
+**网页版**: [https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/](https://papernotes.org/CVPR2026/reinforcement_learning/geoworld_geometric_world_models/)  
 **会议**: CVPR 2026  
 **arXiv**: [2602.23058](https://arxiv.org/abs/2602.23058)  
 **代码**: [https://steve-zeyu-zhang.github.io/GeoWorld](https://steve-zeyu-zhang.github.io/GeoWorld)  

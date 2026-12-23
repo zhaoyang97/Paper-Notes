@@ -13,8 +13,12 @@ tags:
   - "几何条件算子"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning to Solve PDEs on Neural Shape Representations
 
+**网页版**: [https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/](https://papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
 **会议**: CVPR2026  
 **arXiv**: [2512.21311](https://arxiv.org/abs/2512.21311)  
 **代码**: [项目主页](https://welschinger.github.io/Learning-to-Solve-PDEs-on-Neural-Shape-Representations/)  

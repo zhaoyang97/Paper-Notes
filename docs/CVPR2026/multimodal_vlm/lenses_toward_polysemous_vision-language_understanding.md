@@ -13,8 +13,12 @@ tags:
   - "多正样本对比学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Lenses: Toward Polysemous Vision-Language Understanding
 
+**网页版**: [https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/](https://papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alomari_Lenses_Toward_Polysemous_Vision-Language_Understanding_CVPR_2026_paper.html)  
 **代码**: 无  

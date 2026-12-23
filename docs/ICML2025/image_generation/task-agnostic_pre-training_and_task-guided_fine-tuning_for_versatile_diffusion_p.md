@@ -14,8 +14,12 @@ tags:
   - "行为克隆正则化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Agnostic Pre-training and Task-Guided Fine-tuning for Versatile Diffusion Planner
 
+**网页版**: [https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/](https://papernotes.org/ICML2025/image_generation/task-agnostic_pre-training_and_task-guided_fine-tuning_for_versatile_diffusion_p/)  
 **会议**: ICML2025  
 **arXiv**: [2409.19949](https://arxiv.org/abs/2409.19949)  
 **代码**: 待确认  

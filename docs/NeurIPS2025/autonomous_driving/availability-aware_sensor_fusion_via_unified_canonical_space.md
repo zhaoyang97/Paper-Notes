@@ -13,8 +13,12 @@ tags:
   - "CASAP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Availability-aware Sensor Fusion via Unified Canonical Space
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/](https://papernotes.org/NeurIPS2025/autonomous_driving/availability-aware_sensor_fusion_via_unified_canonical_space/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2503.07029](https://arxiv.org/abs/2503.07029)  
 **代码**: [https://github.com/kaist-avelab/k-radar](https://github.com/kaist-avelab/k-radar)  

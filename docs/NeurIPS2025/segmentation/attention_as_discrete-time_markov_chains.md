@@ -13,8 +13,12 @@ tags:
   - "图像分割"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Attention (as Discrete-Time Markov) Chains
 
+**网页版**: [https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/](https://papernotes.org/NeurIPS2025/segmentation/attention_as_discrete-time_markov_chains/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2507.17657](https://arxiv.org/abs/2507.17657)  
 **代码**: [https://yoterel.github.io/attention_chains/](https://yoterel.github.io/attention_chains/)  

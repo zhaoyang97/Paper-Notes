@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # UniSH: Unifying Scene and Human Reconstruction in a Feed-Forward Pass
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/](https://papernotes.org/CVPR2026/human_understanding/unish_unifying_scene_and_human_reconstruction_in_a_feed-forward_pass/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_UniSH_Unifying_Scene_and_Human_Reconstruction_in_a_Feed-Forward_Pass_CVPR_2026_paper.html)  
 **代码**: 项目页 https://murphylmf.github.io/UniSH/（代码待确认）  

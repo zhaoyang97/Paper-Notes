@@ -13,8 +13,12 @@ tags:
   - "双向RNN"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Linear Attention for Efficient Bidirectional Sequence Modeling
 
+**网页版**: [https://papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/](https://papernotes.org/NeurIPS2025/model_compression/linear_attention_for_efficient_bidirectional_sequence_modeling/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2502.16249](https://arxiv.org/abs/2502.16249)  
 **代码**: [GitHub](https://github.com/LIONS-EPFL/Lion)  

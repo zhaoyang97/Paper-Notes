@@ -13,8 +13,12 @@ tags:
   - "合成数据微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PrivCode++: Latent-Conditioned Differentially Private Code Generation for Comprehensive Guarantees
 
+**网页版**: [https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/](https://papernotes.org/ICML2026/code_intelligence/privcode_latent-conditioned_differentially_private_code_generation_for_comprehen/)  
 **会议**: ICML2026  
 **arXiv**: [2606.09145](https://arxiv.org/abs/2606.09145)  
 **代码**: 有 [github.com/Liuzzyg/PrivCode_Plus](https://github.com/Liuzzyg/PrivCode_Plus)  

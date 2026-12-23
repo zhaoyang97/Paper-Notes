@@ -13,8 +13,12 @@ tags:
   - "reranking"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Enhancing Factuality through Consensus and Consistency in Summarization Using Minimum Bayes Risk Decoding
 
+**网页版**: [https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/](https://papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/)  
 **会议**: ACL2026 Findings  
 **arXiv**: [2605.29336](https://arxiv.org/abs/2605.29336)  
 **代码**: https://github.com/naist-nlp/ConSUM  

@@ -13,8 +13,12 @@ tags:
   - "数学推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback
 
+**网页版**: [https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/](https://papernotes.org/AAAI2026/llm_reasoning/in-token_rationality_optimization_towards_accurate_and_concise_llm_reasoning_via/)  
 **会议**: AAAI 2026 Oral  
 **arXiv**: [2511.09865](https://arxiv.org/abs/2511.09865)  
 **代码**: 无  

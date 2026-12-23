@@ -13,8 +13,12 @@ tags:
   - "组合式属性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FineCaption: Compositional Image Captioning Focusing on Wherever You Want at Any Granularity
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/](https://papernotes.org/CVPR2025/segmentation/finecaption_compositional_image_captioning_focusing_on_wherever_you_want_at_any_/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.15411](https://arxiv.org/abs/2411.15411)  
 **代码**: [https://hanghuacs.github.io/FineCaption/](https://hanghuacs.github.io/FineCaption/)  

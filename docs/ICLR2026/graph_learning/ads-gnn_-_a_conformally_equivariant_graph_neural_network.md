@@ -13,8 +13,12 @@ tags:
   - "消息传递"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AdS-GNN - a Conformally Equivariant Graph Neural Network
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/](https://papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EIyvsL5Cue](https://openreview.net/forum?id=EIyvsL5Cue)  
 **代码**: 待确认  

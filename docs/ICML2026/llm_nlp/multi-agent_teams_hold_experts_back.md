@@ -13,8 +13,12 @@ tags:
   - "对齐副作用"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Multi-Agent Teams Hold Experts Back: 自组织 LLM 团队为什么留不住「专家」
 
+**网页版**: [https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/](https://papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/)  
 **会议**: ICML 2026  
 **arXiv**: [2602.01011](https://arxiv.org/abs/2602.01011)  
 **代码**: https://github.com/apappu97/multi-agent-teams-hold-experts-back  

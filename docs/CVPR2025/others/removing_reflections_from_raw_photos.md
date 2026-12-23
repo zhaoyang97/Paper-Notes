@@ -12,8 +12,12 @@ tags:
   - "双摄像头"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Removing Reflections from RAW Photos
 
+**网页版**: [https://papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/](https://papernotes.org/CVPR2025/others/removing_reflections_from_raw_photos/)  
 **会议**: CVPR 2025  
 **arXiv**: [2404.14414](https://arxiv.org/abs/2404.14414)  
 **代码**: 有（推断）  

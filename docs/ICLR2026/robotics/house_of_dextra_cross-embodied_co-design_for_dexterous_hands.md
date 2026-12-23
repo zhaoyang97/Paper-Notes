@@ -13,8 +13,12 @@ tags:
   - "手内旋转"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # House Of Dextra : Cross-Embodied Co-Design for Dexterous Hands
 
+**网页版**: [https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/](https://papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=k8ovuXEQQu](https://openreview.net/forum?id=k8ovuXEQQu)  
 **代码**: 有，作者称完整框架与硬件设计开源，具体入口见论文项目页  

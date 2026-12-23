@@ -9,8 +9,12 @@ tags:
   - 时序建模
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Anomize: Better Open Vocabulary Video Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/](https://papernotes.org/CVPR2025/video_understanding/anomize_better_open_vocabulary_video_anomaly_detection/)  
 **会议**: CVPR 2025  
 **机构**: 武汉大学 / 复旦大学 / 北京大学  
 **关键词**: 视频异常检测、开放词汇、LSTM、GPT-4、双流架构  

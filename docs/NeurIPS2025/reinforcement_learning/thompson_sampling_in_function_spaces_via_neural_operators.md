@@ -13,8 +13,12 @@ tags:
   - "偏微分方程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Thompson Sampling in Function Spaces via Neural Operators
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/](https://papernotes.org/NeurIPS2025/reinforcement_learning/thompson_sampling_in_function_spaces_via_neural_operators/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.21894](https://arxiv.org/abs/2506.21894)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "自动微分"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Einstein Fields: A Neural Perspective To Computational General Relativity
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/](https://papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/)  
 **会议**: ICLR 2026  
 **arXiv**: [2507.11589](https://arxiv.org/abs/2507.11589)  
 **代码**: [github.com/AndreiB137/EinFields](https://github.com/AndreiB137/EinFields)  

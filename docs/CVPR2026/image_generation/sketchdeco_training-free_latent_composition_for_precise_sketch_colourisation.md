@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/sketchdeco_training-free_latent_composition_for_precise_sketch_colourisation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SketchDeco: Training-Free Latent Composition for Precise Sketch Colourisation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/sketchdeco_training-free_latent_composition_for_precise_sketch_colourisation/](https://papernotes.org/CVPR2026/image_generation/sketchdeco_training-free_latent_composition_for_precise_sketch_colourisation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2405.18716](https://arxiv.org/abs/2405.18716)  
 **代码**: 无  

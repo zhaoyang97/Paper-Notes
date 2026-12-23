@@ -13,8 +13,12 @@ tags:
   - "基因表达预测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference
 
+**网页版**: [https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/](https://papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.22821](https://arxiv.org/abs/2603.22821)  
 **代码**: [https://github.com/wenwenmin/SpaHGC](https://github.com/wenwenmin/SpaHGC)  

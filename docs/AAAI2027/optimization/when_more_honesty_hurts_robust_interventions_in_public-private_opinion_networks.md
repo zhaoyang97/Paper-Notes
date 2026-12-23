@@ -13,8 +13,12 @@ tags:
   - "树上动态规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When More Honesty Hurts: Robust Interventions in Public-Private Opinion Networks
 
+**网页版**: [https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/](https://papernotes.org/AAAI2027/optimization/when_more_honesty_hurts_robust_interventions_in_public-private_opinion_networks/)  
 **会议**: AAAI 2027（录用为作者自报，未独立核实）  
 **arXiv**: [2612.10514](https://arxiv.org/abs/2612.10514)  
 **代码**: [https://doi.org/10.5281/zenodo.24867469](https://doi.org/10.5281/zenodo.24867469)  

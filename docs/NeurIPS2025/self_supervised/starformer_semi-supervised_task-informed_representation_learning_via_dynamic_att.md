@@ -13,8 +13,12 @@ tags:
   - "不规则采样"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # STaRFormer: Semi-Supervised Task-Informed Representation Learning via Dynamic Attention-Based Regional Masking
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/](https://papernotes.org/NeurIPS2025/self_supervised/starformer_semi-supervised_task-informed_representation_learning_via_dynamic_att/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2504.10097](https://arxiv.org/abs/2504.10097)  
 **代码**: [https://star-former.github.io](https://star-former.github.io)  

@@ -12,8 +12,12 @@ tags:
   - "超参数重要性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HyperSHAP: Shapley Values and Interactions for Explaining Hyperparameter Optimization
 
+**网页版**: [https://papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/](https://papernotes.org/AAAI2026/others/hypershap_shapley_values_and_interactions_for_explaining_hyperparameter_optimiza/)  
 **会议**: AAAI 2026  
 **arXiv**: [2502.01276](https://arxiv.org/abs/2502.01276)  
 **代码**: [GitHub](https://github.com/automl/HyperSHAP)  

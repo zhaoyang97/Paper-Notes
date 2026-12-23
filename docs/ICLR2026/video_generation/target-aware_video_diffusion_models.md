@@ -13,8 +13,12 @@ tags:
   - "动作规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Target-Aware Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/](https://papernotes.org/ICLR2026/video_generation/target-aware_video_diffusion_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.18950](https://arxiv.org/abs/2503.18950)  
 **代码**: [taeksuu.github.io/tavid](https://taeksuu.github.io/tavid/)  

@@ -13,8 +13,12 @@ tags:
   - "局部差分隐私"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Label Smoothing Improves Machine Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/](https://papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X74KnsoYEM](https://openreview.net/forum?id=X74KnsoYEM)  
 **代码**: [https://github.com/UCSC-REAL/Label-Smoothing-Unlearn](https://github.com/UCSC-REAL/Label-Smoothing-Unlearn)  

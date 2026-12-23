@@ -13,8 +13,12 @@ tags:
   - "合成数据"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Instruction Tuning of Large Language Models for Tabular Data Generation—in One Day
 
+**网页版**: [https://papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/](https://papernotes.org/ICML2025/llm_alignment/instruction_tuning_of_large_language_models_for_tabular_data_generation-in_one_d/)  
 **会议**: ICML 2025  
 **arXiv**: [2511.23220](https://arxiv.org/abs/2511.23220)  
 **代码**: 无  

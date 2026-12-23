@@ -7,7 +7,12 @@ tags:
   - "医疗NLP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GEM: Generative Entropy-Guided Preference Modeling for Few-shot Alignment of LLMs
+
+**网页版**: [https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/](https://papernotes.org/AAAI2026/medical_nlp/gem_generative_entropy-guided_preference_modeling_for_few-shot_alignment_of_llms/)  
 
 ## 论文信息
 

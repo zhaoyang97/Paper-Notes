@@ -13,8 +13,12 @@ tags:
   - "推理策略"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FreeInit: Bridging Initialization Gap in Video Diffusion Models
 
+**网页版**: [https://papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/](https://papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)  
 **会议**: ECCV 2024  
 **arXiv**: [2312.07537](https://arxiv.org/abs/2312.07537)  
 **代码**: [项目主页](https://tianxingwu.github.io/pages/FreeInit/)  

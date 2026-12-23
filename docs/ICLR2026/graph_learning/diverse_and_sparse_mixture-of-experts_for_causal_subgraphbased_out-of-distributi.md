@@ -13,8 +13,12 @@ tags:
   - "稀疏门控"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diverse and Sparse Mixture-of-Experts for Causal Subgraph–Based Out-of-Distribution Graph Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/](https://papernotes.org/ICLR2026/graph_learning/diverse_and_sparse_mixture-of-experts_for_causal_subgraphbased_out-of-distributi/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=4XVczusV2K](https://openreview.net/forum?id=4XVczusV2K)  
 **代码**: 待确认  

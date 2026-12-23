@@ -13,8 +13,12 @@ tags:
   - "自动驾驶"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/patchscene_patch-based_voxel_diffusion_model_for_large-scale_scene_completion/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PatchScene: Patch-based Voxel Diffusion Model for Large-Scale Scene Completion
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/patchscene_patch-based_voxel_diffusion_model_for_large-scale_scene_completion/](https://papernotes.org/CVPR2026/autonomous_driving/patchscene_patch-based_voxel_diffusion_model_for_large-scale_scene_completion/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_PatchScene_Patch-based_Voxel_Diffusion_Model_for_Large-Scale_Scene_Completion_CVPR_2026_paper.html)  
 **代码**: 未公开  

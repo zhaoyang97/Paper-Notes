@@ -13,8 +13,12 @@ tags:
   - "Pareto-optimal"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion Blend: Inference-Time Multi-Preference Alignment for Diffusion Models
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/](https://papernotes.org/ICLR2026/image_generation/diffusion_blend_inference-time_multi-preference_alignment_for_diffusion_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2505.18547](https://arxiv.org/abs/2505.18547)  
 **代码**: 有（GitHub）  

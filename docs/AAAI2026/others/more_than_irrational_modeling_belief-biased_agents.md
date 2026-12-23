@@ -12,8 +12,12 @@ tags:
   - "自适应辅助"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # More Than Irrational: Modeling Belief-Biased Agents
 
+**网页版**: [https://papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/](https://papernotes.org/AAAI2026/others/more_than_irrational_modeling_belief-biased_agents/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.12359](https://arxiv.org/abs/2511.12359)  
 **代码**: [GitHub](https://github.com/Yifan-Zhu/More-Than-Irrational-Modeling-Belief-Biased-Agents)  

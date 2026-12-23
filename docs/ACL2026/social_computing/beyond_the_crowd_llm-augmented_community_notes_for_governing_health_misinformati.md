@@ -13,8 +13,12 @@ tags:
   - "LLM-as-judge"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Beyond the Crowd: LLM-Augmented Community Notes for Governing Health Misinformation
 
+**网页版**: [https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/](https://papernotes.org/ACL2026/social_computing/beyond_the_crowd_llm-augmented_community_notes_for_governing_health_misinformati/)  
 **会议**: ACL 2026  
 **arXiv**: [2510.11423](https://arxiv.org/abs/2510.11423)  
 **代码**: https://github.com/jiayingwu19/CrowdNotesPlus (有)  

@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RSONet: Region-guided Selective Optimization Network for RGB-T Salient Object Detection
 
+**网页版**: [https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/](https://papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.12685](https://arxiv.org/abs/2603.12685)  
 **代码**: 待确认  

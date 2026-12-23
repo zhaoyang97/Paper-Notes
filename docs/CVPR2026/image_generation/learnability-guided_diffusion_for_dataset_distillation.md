@@ -13,8 +13,12 @@ tags:
   - "冗余分析"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learnability-Guided Diffusion for Dataset Distillation
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/](https://papernotes.org/CVPR2026/image_generation/learnability-guided_diffusion_for_dataset_distillation/)  
 **会议**: CVPR 2026  
 **arXiv**: [2604.00519](https://arxiv.org/abs/2604.00519)  
 **代码**: [https://jachansantiago.github.io/learnability-guided-distillation/](https://jachansantiago.github.io/learnability-guided-distillation/)  

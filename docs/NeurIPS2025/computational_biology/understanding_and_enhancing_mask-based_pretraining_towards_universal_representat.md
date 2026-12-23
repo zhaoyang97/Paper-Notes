@@ -13,8 +13,12 @@ tags:
   - "R2MAE"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Understanding and Enhancing Mask-Based Pretraining towards Universal Representations
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/](https://papernotes.org/NeurIPS2025/computational_biology/understanding_and_enhancing_mask-based_pretraining_towards_universal_representat/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.21650](https://arxiv.org/abs/2509.21650)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "数据构建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ReMoT: Reinforcement Learning with Motion Contrast Triplets
 
+**网页版**: [https://papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/](https://papernotes.org/CVPR2026/autonomous_driving/remot_reinforcement_learning_with_motion_contrast_triplets/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.00461](https://arxiv.org/abs/2603.00461)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "概念干预"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Concept-based Interpretable Models
 
+**网页版**: [https://papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/](https://papernotes.org/ICLR2026/information_retrieval/hierarchical_concept-based_interpretable_models/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.23947](https://arxiv.org/abs/2602.23947)  
 **代码**: 无  

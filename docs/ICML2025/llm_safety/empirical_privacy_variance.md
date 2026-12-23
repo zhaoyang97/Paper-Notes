@@ -14,8 +14,12 @@ tags:
   - "语言模型微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Empirical Privacy Variance
 
+**网页版**: [https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/](https://papernotes.org/ICML2025/llm_safety/empirical_privacy_variance/)  
 **会议**: ICML2025  
 **arXiv**: [2503.12314](https://arxiv.org/abs/2503.12314)  
 **代码**: [empvv/empirical-privacy-variance](https://github.com/empvv/empirical-privacy-variance)  

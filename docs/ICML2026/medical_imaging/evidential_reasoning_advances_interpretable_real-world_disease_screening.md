@@ -13,8 +13,12 @@ tags:
   - "临床导向评测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Evidential Reasoning Advances Interpretable Real-World Disease Screening
 
+**网页版**: [https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/](https://papernotes.org/ICML2026/medical_imaging/evidential_reasoning_advances_interpretable_real-world_disease_screening/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.15171](https://arxiv.org/abs/2605.15171)  
 **代码**: https://github.com/DopamineLcy/EviScreen (有)  

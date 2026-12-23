@@ -14,8 +14,12 @@ tags:
   - "加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FastCAV: Efficient Computation of Concept Activation Vectors for Explaining Deep Neural Networks
 
+**网页版**: [https://papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/](https://papernotes.org/ICML2025/interpretability/fastcav_efficient_computation_of_concept_activation_vectors_for_explaining_deep_/)  
 **会议**: ICML2025  
 **arXiv**: [2505.17883](https://arxiv.org/abs/2505.17883)  
 **代码**: [fastcav.github.io](https://fastcav.github.io/)  

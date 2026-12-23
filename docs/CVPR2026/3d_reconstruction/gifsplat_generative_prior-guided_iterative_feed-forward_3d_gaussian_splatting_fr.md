@@ -13,8 +13,12 @@ tags:
   - "扩散增强"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # GIFSplat: Generative Prior-Guided Iterative Feed-Forward 3D Gaussian Splatting from Sparse Views
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/](https://papernotes.org/CVPR2026/3d_reconstruction/gifsplat_generative_prior-guided_iterative_feed-forward_3d_gaussian_splatting_fr/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_GIFSplat_Generative_Prior-Guided_Iterative_Feed-Forward_3D_Gaussian_Splatting_from_Sparse_CVPR_2026_paper.html)  
 **代码**: [项目页](https://terencepp.github.io/gifsplat-project-page/)  

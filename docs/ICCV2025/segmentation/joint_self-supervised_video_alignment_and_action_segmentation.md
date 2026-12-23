@@ -13,8 +13,12 @@ tags:
   - "Gromov-Wasserstein"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Joint Self-Supervised Video Alignment and Action Segmentation
 
+**网页版**: [https://papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/](https://papernotes.org/ICCV2025/segmentation/joint_self-supervised_video_alignment_and_action_segmentation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2503.16832](https://arxiv.org/abs/2503.16832)  
 **代码**: [https://retrocausal.ai/research/](https://retrocausal.ai/research/)  

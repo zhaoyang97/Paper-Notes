@@ -13,8 +13,12 @@ tags:
   - "3D重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MaRINeR: Enhancing Novel Views by Matching Rendered Images with Nearby References
 
+**网页版**: [https://papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/](https://papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)  
 **会议**: ECCV 2024  
 **arXiv**: [2407.13745](https://arxiv.org/abs/2407.13745)  
 **代码**: [项目页面](https://boelukas.github.io/mariner/)  

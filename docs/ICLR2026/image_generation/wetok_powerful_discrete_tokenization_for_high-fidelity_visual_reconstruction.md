@@ -13,8 +13,12 @@ tags:
   - "高保真重建"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # WeTok: Powerful Discrete Tokenization for High-Fidelity Visual Reconstruction
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/](https://papernotes.org/ICLR2026/image_generation/wetok_powerful_discrete_tokenization_for_high-fidelity_visual_reconstruction/)  
 **会议**: ICLR 2026  
 **论文**: [OpenReview](https://openreview.net/forum?id=wetok)（⚠️ 链接以原文为准）  
 **代码**: https://github.com/zhuangshaobin/WeTok  

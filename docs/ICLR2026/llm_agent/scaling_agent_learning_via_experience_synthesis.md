@@ -13,8 +13,12 @@ tags:
   - "sim-to-real"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Agent Learning via Experience Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/](https://papernotes.org/ICLR2026/llm_agent/scaling_agent_learning_via_experience_synthesis/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cf7qpBwttr](https://openreview.net/forum?id=cf7qpBwttr)  
 **领域**: LLM Agent / 强化学习 / 经验合成  

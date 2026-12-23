@@ -12,8 +12,12 @@ tags:
   - "滑动窗口重编码"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/](https://papernotes.org/NeurIPS2026/video_generation/roboalign-r1_distilled_multimodal_reward_alignment_for_robot_video_world_models/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.03821](https://arxiv.org/abs/2605.03821)  
 **OpenReview**: [https://openreview.net/forum?id=gDww59vSKZ](https://openreview.net/forum?id=gDww59vSKZ)  

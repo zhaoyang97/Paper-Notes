@@ -13,8 +13,12 @@ tags:
   - "流匹配"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Training-Free Scene Text Editing
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/](https://papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.24571](https://arxiv.org/abs/2603.24571)  
 **代码**: [https://github.com/lyb18758/TextFlow](https://github.com/lyb18758/TextFlow)  

@@ -14,8 +14,12 @@ tags:
   - "世界坐标系轨迹"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MolmoMotion: Forecasting Point Trajectories in 3D with Language Instruction
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/](https://papernotes.org/NeurIPS2026/robotics/molmomotion_forecasting_point_trajectories_in_3d_with_language_instruction/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2606.18558](https://arxiv.org/abs/2606.18558)  
 **代码**: [https://github.com/allenai/molmo-motion](https://github.com/allenai/molmo-motion)  

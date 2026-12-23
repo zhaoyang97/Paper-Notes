@@ -13,8 +13,12 @@ tags:
   - "主动视角选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Affostruction: 3D Affordance Grounding with Generative Reconstruction
 
+**网页版**: [https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/](https://papernotes.org/CVPR2026/robotics/affostruction_3d_affordance_grounding_with_generative_reconstruction/)  
 **会议**: CVPR 2026  
 **arXiv**: [2601.09211](https://arxiv.org/abs/2601.09211)  
 **代码**: [项目页面](https://chrockey.github.io/Affostruction/)  

@@ -13,8 +13,12 @@ tags:
   - "服务依赖图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChronoGraph: A Real-World Graph-Based Multivariate Time Series Dataset
 
+**网页版**: [https://papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/](https://papernotes.org/NeurIPS2025/autonomous_driving/chronograph_a_real-world_graph-based_multivariate_time_series_dataset/)  
 **会议**: NEURIPS2025  
 **arXiv**: [2509.04449](https://arxiv.org/abs/2509.04449)  
 **代码**: [https://github.com/bit-ml/ChronoGraph](https://github.com/bit-ml/ChronoGraph)  

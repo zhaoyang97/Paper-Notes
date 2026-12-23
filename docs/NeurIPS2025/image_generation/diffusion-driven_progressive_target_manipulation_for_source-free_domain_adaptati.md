@@ -13,8 +13,12 @@ tags:
   - "语义变换"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Driven Progressive Target Manipulation for Source-Free Domain Adaptation
 
+**网页版**: [https://papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/](https://papernotes.org/NeurIPS2025/image_generation/diffusion-driven_progressive_target_manipulation_for_source-free_domain_adaptati/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.25279](https://arxiv.org/abs/2510.25279)  
 **代码**: 无  

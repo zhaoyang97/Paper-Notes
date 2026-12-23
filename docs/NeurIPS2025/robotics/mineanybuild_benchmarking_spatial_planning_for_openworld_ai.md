@@ -13,8 +13,12 @@ tags:
   - "spatial intelligence"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MineAnyBuild: Benchmarking Spatial Planning for Open-world AI Agents
 
+**网页版**: [https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/](https://papernotes.org/NeurIPS2025/robotics/mineanybuild_benchmarking_spatial_planning_for_openworld_ai/)  
 **会议**: NeurIPS 2025 (Datasets & Benchmarks)  
 **arXiv**: [2505.20148](https://arxiv.org/abs/2505.20148)  
 **代码**: [项目主页](https://mineanybuild.github.io/)  

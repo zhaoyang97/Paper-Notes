@@ -13,8 +13,12 @@ tags:
   - "模型压缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SAQ-SAM: Semantically-Aligned Quantization for Segment Anything Model
 
+**网页版**: [https://papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/](https://papernotes.org/AAAI2026/segmentation/saq-sam_semantically-aligned_quantization_for_segment_anything_model/)  
 **会议**: AAAI 2026  
 **arXiv**: [2503.06515](https://arxiv.org/abs/2503.06515)  
 **代码**: [https://github.com/jingjing0419/SAQ-SAM](https://github.com/jingjing0419/SAQ-SAM)  

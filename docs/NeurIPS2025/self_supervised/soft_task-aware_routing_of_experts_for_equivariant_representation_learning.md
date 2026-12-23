@@ -12,8 +12,12 @@ tags:
   - "routing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Soft Task-Aware Routing of Experts for Equivariant Representation Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/](https://papernotes.org/NeurIPS2025/self_supervised/soft_task-aware_routing_of_experts_for_equivariant_representation_learning/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.27222](https://arxiv.org/abs/2510.27222)  
 **代码**: [https://github.com/YonseiML/star](https://github.com/YonseiML/star)  

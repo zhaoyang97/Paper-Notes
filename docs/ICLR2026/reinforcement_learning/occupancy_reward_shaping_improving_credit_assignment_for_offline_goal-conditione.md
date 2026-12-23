@@ -14,8 +14,12 @@ tags:
   - "最优传输"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Occupancy Reward Shaping: Improving Credit Assignment for Offline Goal-Conditioned Reinforcement Learning
 
+**网页版**: [https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/](https://papernotes.org/ICLR2026/reinforcement_learning/occupancy_reward_shaping_improving_credit_assignment_for_offline_goal-conditione/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EW8DskWQ1K](https://openreview.net/forum?id=EW8DskWQ1K)  
 **代码**: https://github.com/aravindvenu7/occupancy_reward_shaping (有)  

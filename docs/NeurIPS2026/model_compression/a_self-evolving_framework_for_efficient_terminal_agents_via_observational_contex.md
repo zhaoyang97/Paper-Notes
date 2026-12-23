@@ -13,8 +13,12 @@ tags:
   - "无监督学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/](https://papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2604.19572](https://arxiv.org/abs/2604.19572)  
 **OpenReview**: [https://openreview.net/forum?id=MMhankfnpV](https://openreview.net/forum?id=MMhankfnpV)  

@@ -13,8 +13,12 @@ tags:
   - "几何问题求解"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning
 
+**网页版**: [https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/](https://papernotes.org/ACL2025/vlm_reasoning/mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.10557](https://arxiv.org/abs/2505.10557)  
 **作者**: Ke Wang, Junting Pan, Linda Wei, Aojun Zhou, Weikang Shi, Zimu Lu, Han Xiao, Yunqiao Yang, Houxing Ren, Mingjie Zhan, Hongsheng Li (MMLab, CUHK)

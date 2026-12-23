@@ -13,8 +13,12 @@ tags:
   - "VLM推理"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Zebra-CoT: A Dataset for Interleaved Vision-Language Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/](https://papernotes.org/ICLR2026/vlm_reasoning/zebra-cot_a_dataset_for_interleaved_vision-language_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c6XIVI3TiQ](https://openreview.net/forum?id=c6XIVI3TiQ)  
 **代码**: https://github.com/multimodal-reasoning-lab/Bagel-Zebra-CoT  

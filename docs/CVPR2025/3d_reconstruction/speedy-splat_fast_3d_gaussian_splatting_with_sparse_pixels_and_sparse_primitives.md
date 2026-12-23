@@ -13,8 +13,12 @@ tags:
   - "实时渲染"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives
 
+**网页版**: [https://papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/](https://papernotes.org/CVPR2025/3d_reconstruction/speedy-splat_fast_3d_gaussian_splatting_with_sparse_pixels_and_sparse_primitives/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.00578](https://arxiv.org/abs/2412.00578)  
 **代码**: [项目主页](https://speedysplat.github.io)  

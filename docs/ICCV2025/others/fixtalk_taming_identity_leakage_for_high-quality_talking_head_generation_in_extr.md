@@ -12,8 +12,12 @@ tags:
   - "运动解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FixTalk: Taming Identity Leakage for High-Quality Talking Head Generation in Extreme Cases
 
+**网页版**: [https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/](https://papernotes.org/ICCV2025/others/fixtalk_taming_identity_leakage_for_high-quality_talking_head_generation_in_extr/)  
 **会议**: ICCV 2025  
 **arXiv**: [2507.01390](https://arxiv.org/abs/2507.01390)  
 **代码**: 无  

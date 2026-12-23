@@ -13,8 +13,12 @@ tags:
   - "算子相似性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Accelerating Eigenvalue Dataset Generation via Chebyshev Subspace Filter
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/](https://papernotes.org/ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rrbCQT7JKX](https://openreview.net/forum?id=rrbCQT7JKX)  
 **代码**: 待确认  

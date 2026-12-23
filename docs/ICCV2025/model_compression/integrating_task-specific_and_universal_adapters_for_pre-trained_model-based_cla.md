@@ -13,8 +13,12 @@ tags:
   - "持续学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Integrating Task-Specific and Universal Adapters for Pre-Trained Model-based Class-Incremental Learning
 
+**网页版**: [https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/](https://papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/)  
 **会议**: ICCV 2025  
 **arXiv**: [2508.08165](https://arxiv.org/abs/2508.08165)  
 **代码**: [https://github.com/LAMDA-CL/ICCV2025-TUNA](https://github.com/LAMDA-CL/ICCV2025-TUNA)  

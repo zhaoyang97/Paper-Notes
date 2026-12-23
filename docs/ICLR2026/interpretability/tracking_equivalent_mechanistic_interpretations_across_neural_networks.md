@@ -13,8 +13,12 @@ tags:
   - "Transformer"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracking Equivalent Mechanistic Interpretations Across Neural Networks
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/](https://papernotes.org/ICLR2026/interpretability/tracking_equivalent_mechanistic_interpretations_across_neural_networks/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9lycwRxAOI](https://openreview.net/forum?id=9lycwRxAOI)  
 **代码**: https://github.com/alansun17904/interp-equiv  

@@ -13,8 +13,12 @@ tags:
   - "稀疏路由"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Variational Routing: 校准 MoE Transformer 的可扩展贝叶斯框架
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/](https://papernotes.org/ICML2026/llm_efficiency/variational_routing_a_scalable_bayesian_framework_for_calibrated_mixture-of-expe/)  
 **会议**: ICML 2026  
 **arXiv**: [2603.09453](https://arxiv.org/abs/2603.09453)  
 **代码**: 待确认  

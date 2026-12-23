@@ -13,8 +13,12 @@ tags:
   - "边缘部署"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Fast Reasoning Segmentation for Images and Videos
 
+**网页版**: [https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/](https://papernotes.org/CVPR2026/vlm_reasoning/fast_reasoning_segmentation_for_images_and_videos/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shen_Fast_Reasoning_Segmentation_for_Images_and_Videos_CVPR_2026_paper.html)  
 **代码**: 未开源（论文未给出仓库链接）  

@@ -13,8 +13,12 @@ tags:
   - "heterophily"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Directional Sheaf Hypergraph Networks: Unifying Learning on Directed and Undirected Hypergraphs
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/](https://papernotes.org/ICLR2026/optimization/directional_sheaf_hypergraph_networks_unifying_learning_on_directed_and_undirect/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.04727](https://arxiv.org/abs/2510.04727)  
 **代码**: [GitHub](https://github.com/EmaMule/DirectionalSheafHypergraphs)  

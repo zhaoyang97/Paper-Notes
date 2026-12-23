@@ -13,8 +13,12 @@ tags:
   - "解码加速"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Attention Adaptation for Long Reasoning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/](https://papernotes.org/ICLR2026/llm_efficiency/sparse_attention_adaptation_for_long_reasoning/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c5BOcHM6J8](https://openreview.net/forum?id=c5BOcHM6J8)  
 **代码**: 待确认  

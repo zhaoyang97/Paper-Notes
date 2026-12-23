@@ -13,8 +13,12 @@ tags:
   - "归一化目标"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DemandCast: Global hourly electricity demand forecasting
 
+**网页版**: [https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/](https://papernotes.org/NeurIPS2025/time_series/demandcast_global_hourly_electricity_demand_forecasting/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2510.08000](https://arxiv.org/abs/2510.08000)  
 **代码**: [GitHub](https://github.com/open-energy-transition/demandcast)  

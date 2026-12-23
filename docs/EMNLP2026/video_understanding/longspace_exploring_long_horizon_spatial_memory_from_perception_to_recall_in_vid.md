@@ -12,8 +12,12 @@ tags:
 date: 2026-11-08
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # LongSpace: Exploring Long-Horizon Spatial Memory from Perception to Recall in Video
 
+**网页版**: [https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/](https://papernotes.org/EMNLP2026/video_understanding/longspace_exploring_long_horizon_spatial_memory_from_perception_to_recall_in_vid/)  
 **会议**: EMNLP 2026  
 **论文**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.227/)  
 **领域**: 视频理解  

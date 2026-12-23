@@ -12,8 +12,12 @@ tags:
   - "语言学理论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Minimal Pair-Based Evaluation of Code-Switching
 
+**网页版**: [https://papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/](https://papernotes.org/ACL2025/others/minimal_pair-based_evaluation_of_code-switching/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.01840](https://arxiv.org/abs/2506.01840)  
 **代码**: 无  

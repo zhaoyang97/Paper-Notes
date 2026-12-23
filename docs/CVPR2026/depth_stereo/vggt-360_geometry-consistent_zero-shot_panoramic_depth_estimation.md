@@ -13,8 +13,12 @@ tags:
   - "几何一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VGGT-360: Geometry-Consistent Zero-Shot Panoramic Depth Estimation
 
+**网页版**: [https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/](https://papernotes.org/CVPR2026/depth_stereo/vggt-360_geometry-consistent_zero-shot_panoramic_depth_estimation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_VGGT-360_Geometry-Consistent_Zero-Shot_Panoramic_Depth_Estimation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Yuanjiayii/VGGT-360  

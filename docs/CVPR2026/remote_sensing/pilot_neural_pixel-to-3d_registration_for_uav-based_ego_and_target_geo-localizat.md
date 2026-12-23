@@ -13,8 +13,12 @@ tags:
   - "目标地理定位"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PiLoT: Neural Pixel-to-3D Registration for UAV-based Ego and Target Geo-localization
 
+**网页版**: [https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/](https://papernotes.org/CVPR2026/remote_sensing/pilot_neural_pixel-to-3d_registration_for_uav-based_ego_and_target_geo-localizat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_PiLoT_Neural_Pixel-to-3D_Registration_for_UAV-based_Ego_and_Target_Geo-localization_CVPR_2026_paper.html)  
 **代码**: 无（项目页 https://nudt-sawlab.github.io/PiLoT/）  

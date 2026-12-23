@@ -13,8 +13,12 @@ tags:
   - "WEIRD 偏见"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Culture in Action: Evaluating Text-to-Image Models through Social Activities
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/](https://papernotes.org/ICLR2026/llm_evaluation/culture_in_action_evaluating_text-to-image_models_through_social_activities/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=opG4m2U0Oo](https://openreview.net/forum?id=opG4m2U0Oo)  
 **项目页**: https://sinamalakouti.github.io/AHEaD/  

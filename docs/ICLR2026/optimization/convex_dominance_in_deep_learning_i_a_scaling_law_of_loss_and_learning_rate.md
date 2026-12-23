@@ -13,8 +13,12 @@ tags:
   - "训练规划"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Convex Dominance in Deep Learning I: A Scaling Law of Loss and Learning Rate
 
+**网页版**: [https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/](https://papernotes.org/ICLR2026/optimization/convex_dominance_in_deep_learning_i_a_scaling_law_of_loss_and_learning_rate/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.07145](https://arxiv.org/abs/2602.07145)  
 **代码**: 未公开  

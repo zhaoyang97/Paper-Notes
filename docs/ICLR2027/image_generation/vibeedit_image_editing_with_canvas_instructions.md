@@ -13,8 +13,12 @@ tags:
   - "多目标指代消歧"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # VibeEdit: Image Editing with Canvas Instructions
 
+**网页版**: [https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/](https://papernotes.org/ICLR2027/image_generation/vibeedit_image_editing_with_canvas_instructions/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.12229](https://arxiv.org/abs/2610.12229)  
 **OpenReview**: [https://openreview.net/forum?id=mqfod2aQXG](https://openreview.net/forum?id=mqfod2aQXG)  

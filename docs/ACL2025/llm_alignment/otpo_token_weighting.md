@@ -13,8 +13,12 @@ tags:
   - "length bias"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_alignment/otpo_token_weighting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimal Transport-Based Token Weighting for Enhanced Preference Optimization
 
+**网页版**: [https://papernotes.org/ACL2025/llm_alignment/otpo_token_weighting/](https://papernotes.org/ACL2025/llm_alignment/otpo_token_weighting/)  
 **会议**: ACL 2025  
 **arXiv**: [2505.18720](https://arxiv.org/abs/2505.18720)  
 **代码**: [https://github.com/Mimasss2/OTPO](https://github.com/Mimasss2/OTPO)  

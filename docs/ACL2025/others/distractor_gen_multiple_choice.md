@@ -12,8 +12,12 @@ tags:
   - "教育评估"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/others/distractor_gen_multiple_choice/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Generating Plausible Distractors for Multiple-Choice Questions via Student Choice Prediction
 
+**网页版**: [https://papernotes.org/ACL2025/others/distractor_gen_multiple_choice/](https://papernotes.org/ACL2025/others/distractor_gen_multiple_choice/)  
 **会议**: ACL 2025  
 **arXiv**: [2501.13125](https://arxiv.org/abs/2501.13125)  
 **代码**: [GitHub](https://github.com/holi-lab/distractor-generator)  

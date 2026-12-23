@@ -13,8 +13,12 @@ tags:
   - "多智能体基准生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RoboWits: Unexpected Challenges for Robotic Creative Problem Solving
 
+**网页版**: [https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/](https://papernotes.org/NeurIPS2026/robotics/robowits_unexpected_challenges_for_robotic_creative_problem_solving/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2605.30326](https://arxiv.org/abs/2605.30326)  
 **OpenReview**: [https://openreview.net/forum?id=0dyy3qodV0](https://openreview.net/forum?id=0dyy3qodV0)  

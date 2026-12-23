@@ -13,8 +13,12 @@ tags:
   - "特征归因"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Tracing Relational Knowledge Recall in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/](https://papernotes.org/ACL2026/interpretability/tracing_relational_knowledge_recall_in_large_language_models/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2604.19934](https://arxiv.org/abs/2604.19934)  
 **代码**: [nicpopovic.com/publications/tracing](https://nicpopovic.com/publications/tracing)  

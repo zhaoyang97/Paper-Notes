@@ -14,8 +14,12 @@ tags:
   - "线性可分性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Heads Collapse, Features Stay: Why Replay Needs Big Buffers
 
+**网页版**: [https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/](https://papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IdW0d0mRnG](https://openreview.net/forum?id=IdW0d0mRnG)  
 **代码**: 待确认  

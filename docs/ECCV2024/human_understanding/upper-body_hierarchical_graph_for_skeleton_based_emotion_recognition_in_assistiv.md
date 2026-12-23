@@ -13,8 +13,12 @@ tags:
   - "层次图结构"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Upper-Body Hierarchical Graph for Skeleton Based Emotion Recognition in Assistive Driving
 
+**网页版**: [https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)  
 **会议**: ECCV 2024  
 **PDF**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03697.pdf)
 **代码**: [https://github.com/jerry-wjh/UbH-GCN](https://github.com/jerry-wjh/UbH-GCN)  

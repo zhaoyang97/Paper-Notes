@@ -13,8 +13,12 @@ tags:
   - "DiT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Timestep Embedding Tells: It's Time to Cache for Video Diffusion Model
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/](https://papernotes.org/CVPR2025/video_generation/timestep_embedding_tells_its_time_to_cache_for_video_diffusion_model/)  
 **会议**: CVPR 2025  
 **arXiv**: [2411.19108](https://arxiv.org/abs/2411.19108)  
 **代码**: [https://liewfeng.github.io/TeaCache](https://liewfeng.github.io/TeaCache)  

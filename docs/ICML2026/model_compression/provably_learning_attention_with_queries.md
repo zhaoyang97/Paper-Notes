@@ -13,8 +13,12 @@ tags:
   - "compressed sensing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Provably Learning Attention with Queries
 
+**网页版**: [https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/](https://papernotes.org/ICML2026/model_compression/provably_learning_attention_with_queries/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.16873](https://arxiv.org/abs/2601.16873)  
 **代码**: 无  

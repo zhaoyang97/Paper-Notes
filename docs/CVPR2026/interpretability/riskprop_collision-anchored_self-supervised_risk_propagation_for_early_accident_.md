@@ -13,8 +13,12 @@ tags:
   - "行车记录仪"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # RiskProp: Collision-Anchored Self-Supervised Risk Propagation for Early Accident Anticipation
 
+**网页版**: [https://papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/](https://papernotes.org/CVPR2026/interpretability/riskprop_collision-anchored_self-supervised_risk_propagation_for_early_accident_/)  
 **会议**: CVPR 2026  
 **arXiv**: [2603.27165](https://arxiv.org/abs/2603.27165)  
 **代码**: [https://github.com/xingyueye5/RiskProp/](https://github.com/xingyueye5/RiskProp/)  

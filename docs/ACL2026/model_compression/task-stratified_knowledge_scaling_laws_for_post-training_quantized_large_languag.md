@@ -13,8 +13,12 @@ tags:
   - "细粒度量化因素"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Task-Stratified Knowledge Scaling Laws for Post-Training Quantized LLMs
 
+**网页版**: [https://papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/](https://papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/)  
 **会议**: ACL 2026 Findings  
 **arXiv**: [2508.18609](https://arxiv.org/abs/2508.18609)  
 **代码**: 无  

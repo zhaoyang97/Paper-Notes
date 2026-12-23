@@ -13,8 +13,12 @@ tags:
   - "通用优化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Optimistic Online-to-Batch Conversions for Accelerated Convergence and Universality
 
+**网页版**: [https://papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/](https://papernotes.org/NeurIPS2025/optimization/optimistic_online-to-batch_conversions_for_accelerated_convergence_and_universal/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2511.06597](https://arxiv.org/abs/2511.06597)  
 **代码**: 无  

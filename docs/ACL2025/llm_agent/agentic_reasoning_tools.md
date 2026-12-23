@@ -14,8 +14,12 @@ tags:
   - "DeepSeek-R1"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Agentic Reasoning: A Streamlined Framework for Enhancing LLM Reasoning with Agentic Tools
 
+**网页版**: [https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/](https://papernotes.org/ACL2025/llm_agent/agentic_reasoning_tools/)  
 **会议**: ACL 2025  
 **arXiv**: [2502.04644](https://arxiv.org/abs/2502.04644)  
 **代码**: [https://github.com/theworldofagents/Agentic-Reasoning](https://github.com/theworldofagents/Agentic-Reasoning)  

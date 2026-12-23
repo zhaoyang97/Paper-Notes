@@ -14,8 +14,12 @@ tags:
   - "mBART-50"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Translate With Care: Addressing Gender Bias, Neutrality, and Reasoning in Large Language Model Translations
 
+**网页版**: [https://papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/](https://papernotes.org/ACL2025/social_computing/translate_with_care_addressing_gender_bias_neutrality_and_reasoning_in_large_lan/)  
 **会议**: ACL2025  
 **arXiv**: [2506.00748](https://arxiv.org/abs/2506.00748)  
 **代码**: [GitHub](https://github.com/PardisTagworksopen/TWC)  

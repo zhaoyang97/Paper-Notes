@@ -13,8 +13,12 @@ tags:
   - "块扩散"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Free Draft-and-Verification: Toward Lossless Parallel Decoding for Diffusion Large Language Models
 
+**网页版**: [https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/](https://papernotes.org/NeurIPS2026/code_intelligence/free_draft-and-verification_toward_lossless_parallel_decoding_for_diffusion_larg/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2510.00294](https://arxiv.org/abs/2510.00294)  
 **领域**: 代码智能  

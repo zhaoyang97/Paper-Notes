@@ -13,8 +13,12 @@ tags:
   - "Dec-POMDP"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_agent/communicating_plans_not_percepts_scalable_multi-agent_coordination_with_embodied/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Communicating Plans, Not Percepts: Scalable Multi-Agent Coordination with Embodied World Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_agent/communicating_plans_not_percepts_scalable_multi-agent_coordination_with_embodied/](https://papernotes.org/NeurIPS2025/llm_agent/communicating_plans_not_percepts_scalable_multi-agent_coordination_with_embodied/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2508.02912](https://arxiv.org/abs/2508.02912)  
 **代码**: 待确认  

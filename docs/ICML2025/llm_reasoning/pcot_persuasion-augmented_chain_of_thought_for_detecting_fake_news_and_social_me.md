@@ -13,8 +13,12 @@ tags:
   - "提示工程"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PCoT: Persuasion-Augmented Chain of Thought for Detecting Fake News and Social Media Disinformation
 
+**网页版**: [https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/](https://papernotes.org/ICML2025/llm_reasoning/pcot_persuasion-augmented_chain_of_thought_for_detecting_fake_news_and_social_me/)  
 **会议**: ICML 2025  
 **arXiv**: [2506.06842](https://arxiv.org/abs/2506.06842)  
 **代码**: [有](https://github.com/ArkadiusDS/PCoT)  

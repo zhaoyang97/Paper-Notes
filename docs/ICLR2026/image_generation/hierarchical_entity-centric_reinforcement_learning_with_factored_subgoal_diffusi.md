@@ -13,8 +13,12 @@ tags:
   - "子目标生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Hierarchical Entity-centric Reinforcement Learning with Factored Subgoal Diffusion
 
+**网页版**: [https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/](https://papernotes.org/ICLR2026/image_generation/hierarchical_entity-centric_reinforcement_learning_with_factored_subgoal_diffusi/)  
 **会议**: ICLR 2026  
 **arXiv**: [2602.02722](https://arxiv.org/abs/2602.02722)  
 **代码**: [GitHub](https://github.com/DanHrmti/HECRL)  

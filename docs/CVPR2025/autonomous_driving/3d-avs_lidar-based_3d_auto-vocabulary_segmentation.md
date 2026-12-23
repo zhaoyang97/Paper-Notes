@@ -13,8 +13,12 @@ tags:
   - "TPSS"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # 3D-AVS: LiDAR-based 3D Auto-Vocabulary Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/](https://papernotes.org/CVPR2025/autonomous_driving/3d-avs_lidar-based_3d_auto-vocabulary_segmentation/)  
 **会议**: CVPR 2025  
 **arXiv**: [2406.09126](https://arxiv.org/abs/2406.09126)  
 **代码**: [https://github.com/ozzyou/3D-AVS](https://github.com/ozzyou/3D-AVS)  

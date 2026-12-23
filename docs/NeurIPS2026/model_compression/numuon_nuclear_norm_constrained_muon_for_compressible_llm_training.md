@@ -12,8 +12,12 @@ tags:
   - "谱正交化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # NuMuon: Nuclear-Norm-Constrained Muon for Compressible LLM Training
 
+**网页版**: [https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/](https://papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2603.03597](https://arxiv.org/abs/2603.03597)  
 **领域**: 模型压缩  

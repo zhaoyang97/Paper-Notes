@@ -12,8 +12,12 @@ tags:
   - "VLM可靠性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # HalLoc: Token-Level Localization of Hallucinations for Vision Language Models
 
+**网页版**: [https://papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/](https://papernotes.org/CVPR2025/hallucination/halloc_token-level_localization_of_hallucinations_for_vision_language_models/)  
 **会议**: CVPR 2025  
 **arXiv**: [2506.10286](https://arxiv.org/abs/2506.10286)  
 **代码**: [GitHub](https://github.com/dbsltm/cvpr25_halloc)  

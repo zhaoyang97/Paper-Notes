@@ -13,8 +13,12 @@ tags:
   - "监督微调"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # When Reasoning Meets Its Laws
 
+**网页版**: [https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/](https://papernotes.org/NeurIPS2026/llm_reasoning/when_reasoning_meets_its_laws/)  
 **会议**: NeurIPS 2026  
 **arXiv**: [2512.17901](https://arxiv.org/abs/2512.17901)  
 **代码**: [https://github.com/ASTRAL-Group/LoRe](https://github.com/ASTRAL-Group/LoRe)  

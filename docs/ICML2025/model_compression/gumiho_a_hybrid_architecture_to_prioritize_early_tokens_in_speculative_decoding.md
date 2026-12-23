@@ -13,8 +13,12 @@ tags:
   - "注意力机制"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Gumiho: A Hybrid Architecture to Prioritize Early Tokens in Speculative Decoding
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/](https://papernotes.org/ICML2025/model_compression/gumiho_a_hybrid_architecture_to_prioritize_early_tokens_in_speculative_decoding/)  
 **会议**: ICML 2025  
 **arXiv**: [2503.10135](https://arxiv.org/abs/2503.10135)  
 **代码**: [有](https://github.com/AMD-AIG-AIMA/Gumiho)  

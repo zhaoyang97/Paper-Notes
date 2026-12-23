@@ -13,8 +13,12 @@ tags:
   - "异常感知注意力"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Geometry-Aligned and Anomaly-Aware Reconstruction for 3D Anomaly Detection
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/](https://papernotes.org/CVPR2026/3d_understanding/geometry-aligned_and_anomaly-aware_reconstruction_for_3d_anomaly_detection/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Geometry-Aligned_and_Anomaly-Aware_Reconstruction_for_3D_Anomaly_Detection_CVPR_2026_paper.html)  
 **代码**: 无  

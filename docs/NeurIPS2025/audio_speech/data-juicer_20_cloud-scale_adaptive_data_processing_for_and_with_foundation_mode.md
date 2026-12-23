@@ -13,8 +13,12 @@ tags:
   - "基础模型"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Data-Juicer 2.0: Cloud-Scale Adaptive Data Processing for and with Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/](https://papernotes.org/NeurIPS2025/audio_speech/data-juicer_20_cloud-scale_adaptive_data_processing_for_and_with_foundation_mode/)  
 **会议**: NeurIPS 2025 Spotlight  
 **arXiv**: [2501.14755](https://arxiv.org/abs/2501.14755)  
 **代码**: [GitHub](https://github.com/modelscope/data-juicer)  

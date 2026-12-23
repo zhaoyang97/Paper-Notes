@@ -13,8 +13,12 @@ tags:
   - "routing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MoQAE: Mixed-Precision Quantization for Long-Context LLM Inference via Mixture of Quantization-Aware Experts
 
+**网页版**: [https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/](https://papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/)  
 **会议**: ACL 2025  
 **arXiv**: [2506.07533](https://arxiv.org/abs/2506.07533)  
 **代码**: 无  

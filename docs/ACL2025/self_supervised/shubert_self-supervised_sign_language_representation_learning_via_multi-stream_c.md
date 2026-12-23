@@ -13,8 +13,12 @@ tags:
   - "HuBERT"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction
 
+**网页版**: [https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/](https://papernotes.org/ACL2025/self_supervised/shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/)  
 **会议**: ACL 2025  
 **arXiv**: [2411.16765](https://arxiv.org/abs/2411.16765)  
 **代码**: [http://shubert.pals.ttic.edu](http://shubert.pals.ttic.edu)  

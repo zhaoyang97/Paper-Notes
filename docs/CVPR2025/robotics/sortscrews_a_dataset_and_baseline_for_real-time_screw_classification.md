@@ -14,8 +14,12 @@ tags:
   - "Automated Sorting"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # SortScrews: A Dataset and Baseline for Real-time Screw Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/](https://papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/)  
 **会议**: CVPR 2025  
 **arXiv**: [2603.13027](https://arxiv.org/abs/2603.13027)  
 **代码**: [https://github.com/ATATC/SortScrews](https://github.com/ATATC/SortScrews)  

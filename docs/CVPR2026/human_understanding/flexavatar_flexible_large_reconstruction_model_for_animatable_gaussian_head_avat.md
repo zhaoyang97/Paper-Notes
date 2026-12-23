@@ -13,8 +13,12 @@ tags:
   - "测试时精修"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlexAvatar: Flexible Large Reconstruction Model for Animatable Gaussian Head Avatars with Detailed Deformation
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/](https://papernotes.org/CVPR2026/human_understanding/flexavatar_flexible_large_reconstruction_model_for_animatable_gaussian_head_avat/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Peng_FlexAvatar_Flexible_Large_Reconstruction_Model_for_Animatable_Gaussian_Head_Avatars_CVPR_2026_paper.html)  
 **代码**: 项目页 pengc02.github.io/flexavatar（暂未见开源仓库）  

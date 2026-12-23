@@ -13,8 +13,12 @@ tags:
   - "一致性"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # From Hallucination to Grounding: Diagnosing Visual Spatial Intelligence via CRISP
 
+**网页版**: [https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/](https://papernotes.org/ECCV2026/hallucination/from_hallucination_to_grounding_diagnosing_visual_spatial_intelligence_via_crisp/)  
 **会议**: ECCV2026  
 **arXiv**: [2606.26535](https://arxiv.org/abs/2606.26535)  
 **代码**: [https://github.com/iiyamayuki/CRISP-Bench](https://github.com/iiyamayuki/CRISP-Bench)  

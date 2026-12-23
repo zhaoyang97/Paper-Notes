@@ -13,8 +13,12 @@ tags:
   - "action reasoning"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ACPBench Hard: Unrestrained Reasoning about Action, Change, and Planning
 
+**网页版**: [https://papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/](https://papernotes.org/ICLR2026/model_compression/acpbench_hard_unrestrained_reasoning_about_action_change_and_planning/)  
 **会议**: ICLR 2026  
 **arXiv**: [2503.24378](https://arxiv.org/abs/2503.24378)  
 **代码**: [https://ibm.github.io/ACPBench](https://ibm.github.io/ACPBench)  

@@ -13,8 +13,12 @@ tags:
   - "无训练方法"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # The Tug of War Within: Mitigating the Fairness-Privacy Conflicts in Large Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/](https://papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.16672](https://arxiv.org/abs/2410.16672)  
 **代码**: [https://github.com/ChnQ/SPIN](https://github.com/ChnQ/SPIN)  

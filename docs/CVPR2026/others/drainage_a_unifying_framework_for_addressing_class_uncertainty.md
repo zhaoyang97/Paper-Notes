@@ -12,8 +12,12 @@ tags:
   - "开放集识别"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Drainage: A Unifying Framework for Addressing Class Uncertainty
 
+**网页版**: [https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/](https://papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taha_Drainage_A_Unifying_Framework_for_Addressing_Class_Uncertainty_CVPR_2026_paper.html)  
 **代码**: https://github.com/ZKI-PH-ImageAnalysis/Drainage  

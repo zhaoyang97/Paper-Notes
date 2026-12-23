@@ -13,8 +13,12 @@ tags:
   - "双重机器学习"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Causal Imitation Learning under Expert-Observable and Expert-Unobservable Confounding
 
+**网页版**: [https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/](https://papernotes.org/ICLR2026/causal_inference/causal_imitation_learning_under_expert-observable_and_expert-unobservable_confou/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WSCN3Jkebv](https://openreview.net/forum?id=WSCN3Jkebv)  
 **代码**: 待确认  

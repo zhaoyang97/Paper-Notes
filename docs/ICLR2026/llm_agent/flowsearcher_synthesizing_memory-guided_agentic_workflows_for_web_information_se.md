@@ -13,8 +13,12 @@ tags:
   - "Web 信息搜索"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FlowSearcher: Synthesizing Memory-Guided Agentic Workflows for Web Information Seeking
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/](https://papernotes.org/ICLR2026/llm_agent/flowsearcher_synthesizing_memory-guided_agentic_workflows_for_web_information_se/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=34v7DVz2l0](https://openreview.net/forum?id=34v7DVz2l0)  
 **代码**: https://github.com/XiangKeYiNTU/flowsearcher  

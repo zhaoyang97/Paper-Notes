@@ -13,8 +13,12 @@ tags:
   - "多智能体"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rate-Distortion Optimized Pragmatic Communication for Collaborative Perception
 
+**网页版**: [https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/](https://papernotes.org/ICLR2026/autonomous_driving/rate-distortion_optimized_pragmatic_communication_for_collaborative_perception/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=920RxFvsMx](https://openreview.net/forum?id=920RxFvsMx)  
 **代码**: https://github.com/gjliu9/RDcomm  

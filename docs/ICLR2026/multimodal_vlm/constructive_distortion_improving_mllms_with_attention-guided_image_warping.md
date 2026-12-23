@@ -13,8 +13,12 @@ tags:
   - "test-time intervention"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constructive Distortion: Improving MLLMs with Attention-Guided Image Warping
 
+**网页版**: [https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/](https://papernotes.org/ICLR2026/multimodal_vlm/constructive_distortion_improving_mllms_with_attention-guided_image_warping/)  
 **会议**: ICLR 2026  
 **arXiv**: [2510.09741](https://arxiv.org/abs/2510.09741)  
 **代码**: [项目页](https://dwipddalal.github.io/Attwarp/)  

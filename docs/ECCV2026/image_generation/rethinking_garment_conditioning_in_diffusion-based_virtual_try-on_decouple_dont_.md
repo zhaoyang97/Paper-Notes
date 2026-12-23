@@ -14,8 +14,12 @@ tags:
   - "DeCo-VTON"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2026/image_generation/rethinking_garment_conditioning_in_diffusion-based_virtual_try-on_decouple_dont_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Garment Conditioning in Diffusion-based Virtual Try-On: Decouple, Don't Denoise
 
+**网页版**: [https://papernotes.org/ECCV2026/image_generation/rethinking_garment_conditioning_in_diffusion-based_virtual_try-on_decouple_dont_/](https://papernotes.org/ECCV2026/image_generation/rethinking_garment_conditioning_in_diffusion-based_virtual_try-on_decouple_dont_/)  
 **会议**: ECCV 2026  
 **arXiv**: [2511.18775](https://arxiv.org/abs/2511.18775)  
 **代码**: 待确认（未见公开代码链接）  

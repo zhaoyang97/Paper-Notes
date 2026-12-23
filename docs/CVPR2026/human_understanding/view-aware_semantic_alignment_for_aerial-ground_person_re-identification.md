@@ -13,8 +13,12 @@ tags:
   - "特征解耦"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # View-Aware Semantic Alignment for Aerial-Ground Person Re-Identification
 
+**网页版**: [https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/](https://papernotes.org/CVPR2026/human_understanding/view-aware_semantic_alignment_for_aerial-ground_person_re-identification/)  
 **会议**: CVPR 2026  
 **arXiv**: [2605.18192](https://arxiv.org/abs/2605.18192)  
 **代码**: https://github.com/Cat-Zero/ViSA (有)  

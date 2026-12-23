@@ -13,8 +13,12 @@ tags:
   - "GRPO"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # AQuA: Toward Strategic Response Generation for Ambiguous Visual Questions
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/](https://papernotes.org/ICLR2026/llm_nlp/aqua_toward_strategic_response_generation_for_ambiguous_visual_questions/)  
 **会议**: ICLR 2026  
 **arXiv**: [2603.07394](https://arxiv.org/abs/2603.07394)  
 **代码**: [https://aqua-iclr2026.github.io/](https://aqua-iclr2026.github.io/)  

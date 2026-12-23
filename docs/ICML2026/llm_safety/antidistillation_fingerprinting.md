@@ -13,8 +13,12 @@ tags:
   - "统计假设检验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Antidistillation Fingerprinting
 
+**网页版**: [https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/](https://papernotes.org/ICML2026/llm_safety/antidistillation_fingerprinting/)  
 **会议**: ICML2026  
 **arXiv**: [2602.03812](https://arxiv.org/abs/2602.03812)  
 **代码**: https://github.com/YixuanEvenXu/antidistillation-fingerprinting  

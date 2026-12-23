@@ -15,8 +15,12 @@ tags:
   - "relearning attack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Downgrade to Upgrade: Optimizer Simplification Enhances Robustness in LLM Unlearning
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/](https://papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Sswng2ToR4](https://openreview.net/forum?id=Sswng2ToR4)  
 **代码**: [https://github.com/OPTML-Group/Unlearn_Optimizer](https://github.com/OPTML-Group/Unlearn_Optimizer)  

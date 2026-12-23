@@ -12,8 +12,12 @@ tags:
   - "几何细节"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Learning Compact Latent Space for Representing Neural Signed Distance Functions with High-fidelity Geometry Details
 
+**网页版**: [https://papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/](https://papernotes.org/AAAI2026/others/learning_compact_latent_space_for_representing_neural_signed_distance_functions_/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.14539](https://arxiv.org/abs/2511.14539)  
 **代码**: [GitHub](https://github.com/eoozbq/Compact-SDF)  

@@ -13,8 +13,12 @@ tags:
   - "超越数论"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture
 
+**网页版**: [https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/](https://papernotes.org/ICLR2027/graph_learning/constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture/)  
 **会议**: ICLR 2027  
 **arXiv**: [2610.16993](https://arxiv.org/abs/2610.16993)  
 **OpenReview**: [https://openreview.net/forum?id=NudM6zc90a](https://openreview.net/forum?id=NudM6zc90a)  

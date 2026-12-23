@@ -13,8 +13,12 @@ tags:
   - "遗忘-保留权衡"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Machine Unlearning via Adaptive Gradient Reweighting and Multi-stage Objective Optimization
 
+**网页版**: [https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/](https://papernotes.org/CVPR2026/llm_safety/machine_unlearning_via_adaptive_gradient_reweighting_and_multi-stage_objective_o/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Machine_Unlearning_via_Adaptive_Gradient_Reweighting_and_Multi-stage_Objective_Optimization_CVPR_2026_paper.html)  
 **代码**: 无  

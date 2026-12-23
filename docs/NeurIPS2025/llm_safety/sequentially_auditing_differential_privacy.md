@@ -13,8 +13,12 @@ tags:
   - "DP-SGD Auditing"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sequentially Auditing Differential Privacy
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/](https://papernotes.org/NeurIPS2025/llm_safety/sequentially_auditing_differential_privacy/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2509.07055](https://arxiv.org/abs/2509.07055)  
 **代码**: [有](https://github.com/google-research/google-research/tree/master/dp_sequential_test)  

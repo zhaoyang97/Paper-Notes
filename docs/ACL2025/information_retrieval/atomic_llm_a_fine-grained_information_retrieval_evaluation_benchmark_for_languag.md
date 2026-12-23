@@ -13,8 +13,12 @@ tags:
   - "事实核查"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Atomic LLM: A Fine-Grained Information Retrieval Evaluation Benchmark for Language Models
 
+**网页版**: [https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/](https://papernotes.org/ACL2025/information_retrieval/atomic_llm_a_fine-grained_information_retrieval_evaluation_benchmark_for_languag/)  
 **会议**: ACL 2025  
 **代码**: 无  
 **领域**: LLM评估 / 信息检索  

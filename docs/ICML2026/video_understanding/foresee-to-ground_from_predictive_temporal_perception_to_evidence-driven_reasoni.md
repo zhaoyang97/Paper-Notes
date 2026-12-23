@@ -13,8 +13,12 @@ tags:
   - "边界检测"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Foresee-to-Ground: From Predictive Temporal Perception to Evidence-Driven Reasoning
 
+**网页版**: [https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/](https://papernotes.org/ICML2026/video_understanding/foresee-to-ground_from_predictive_temporal_perception_to_evidence-driven_reasoni/)  
 **会议**: ICML 2026  
 **arXiv**: [2605.21973](https://arxiv.org/abs/2605.21973)  
 **代码**: 待确认  

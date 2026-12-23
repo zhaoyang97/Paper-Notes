@@ -13,8 +13,12 @@ tags:
   - "自适应 token 合并"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # CDBridge: A Cross-omics Post-training Bridge Strategy for Context-aware Biological Modeling
 
+**网页版**: [https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/](https://papernotes.org/ICLR2026/computational_biology/cdbridge_a_cross-omics_post-training_bridge_strategy_for_context-aware_biologica/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Hk4Fb6kaYF](https://openreview.net/forum?id=Hk4Fb6kaYF)  
 **代码**: 待确认  

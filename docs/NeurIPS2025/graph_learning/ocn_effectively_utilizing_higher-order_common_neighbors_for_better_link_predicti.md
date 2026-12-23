@@ -13,8 +13,12 @@ tags:
   - "资源分配启发式"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # OCN: Effectively Utilizing Higher-Order Common Neighbors for Better Link Prediction
 
+**网页版**: [https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/](https://papernotes.org/NeurIPS2025/graph_learning/ocn_effectively_utilizing_higher-order_common_neighbors_for_better_link_predicti/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.19719](https://arxiv.org/abs/2505.19719)  
 **代码**: [GitHub](https://github.com/qingpingmo/OCN)  

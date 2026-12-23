@@ -13,8 +13,12 @@ tags:
   - "不完美回忆博弈"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Certifying Concavity and Monotonicity in Games via Sum-of-Squares Hierarchies
 
+**网页版**: [https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/](https://papernotes.org/NeurIPS2025/reinforcement_learning/certifying_concavity_and_monotonicity_in_games_via_sum-of-squares_hierarchies/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2512.10292](https://arxiv.org/abs/2512.10292)  
 **代码**: 无  

@@ -13,8 +13,12 @@ tags:
   - "零样本泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ATOM: A Pretrained Neural Operator for Multitask Molecular Dynamics
 
+**网页版**: [https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/](https://papernotes.org/ICLR2026/physics/atom_a_pretrained_neural_operator_for_multitask_molecular_dynamics/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=e9cV4xSjbR](https://openreview.net/forum?id=e9cV4xSjbR)  
 **代码**: 待确认（论文称已开源仓库）  

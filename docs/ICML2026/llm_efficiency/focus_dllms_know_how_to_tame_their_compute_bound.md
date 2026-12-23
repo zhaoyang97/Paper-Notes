@@ -13,8 +13,12 @@ tags:
   - "吞吐量"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # FOCUS: DLLMs Know How to Tame Their Compute Bound
 
+**网页版**: [https://papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/](https://papernotes.org/ICML2026/llm_efficiency/focus_dllms_know_how_to_tame_their_compute_bound/)  
 **会议**: ICML 2026  
 **arXiv**: [2601.23278](https://arxiv.org/abs/2601.23278)  
 **代码**: https://github.com/sands-lab/FOCUS  

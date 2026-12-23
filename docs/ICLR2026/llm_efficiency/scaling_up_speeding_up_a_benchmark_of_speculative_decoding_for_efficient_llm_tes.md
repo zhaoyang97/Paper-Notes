@@ -13,8 +13,12 @@ tags:
   - "多轮思考"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Scaling Up, Speeding Up: A Benchmark of Speculative Decoding for Efficient LLM Test-Time Scaling
 
+**网页版**: [https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/](https://papernotes.org/ICLR2026/llm_efficiency/scaling_up_speeding_up_a_benchmark_of_speculative_decoding_for_efficient_llm_tes/)  
 **会议**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DjOmnwX4wJ](https://openreview.net/forum?id=DjOmnwX4wJ)  
 **代码**: https://github.com/sunshy-1/SpecTTS-Bench (有)  

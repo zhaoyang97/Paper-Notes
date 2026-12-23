@@ -13,8 +13,12 @@ tags:
   - "模型选择"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction
 
+**网页版**: [https://papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/](https://papernotes.org/ICCV2025/llm_evaluation/odp-bench_benchmarking_out-of-distribution_performance_prediction/)  
 **会议**: ICCV 2025  
 **arXiv**: [2510.27263](https://arxiv.org/abs/2510.27263)  
 **代码**: [https://github.com/h-yu16/Performance_Prediction/](https://github.com/h-yu16/Performance_Prediction/)  

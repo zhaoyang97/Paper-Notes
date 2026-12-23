@@ -7,7 +7,12 @@ tags:
 
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Sparse Training from Random Initialization: Aligning Lottery Ticket Masks using Weight Symmetry
+
+**网页版**: [https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/](https://papernotes.org/ICML2025/others/sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w/)  
 
 ## 元信息
 - **会议**: ICML 2025

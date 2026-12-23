@@ -12,8 +12,12 @@ tags:
   - "分布外泛化"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # A Hypertoroidal Covering for Perfect Color Equivariance
 
+**网页版**: [https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/](https://papernotes.org/ICML2026/others/a_hypertoroidal_covering_for_perfect_color_equivariance/)  
 **会议**: ICML2026  
 **arXiv**: [2603.04256](https://arxiv.org/abs/2603.04256)  
 **代码**: 论文未提供代码  

@@ -13,8 +13,12 @@ tags:
   - "层次化图"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Towards Multiscale Graph-based Protein Learning with Geometric Secondary Structural Motifs
 
+**网页版**: [https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/](https://papernotes.org/NeurIPS2025/computational_biology/towards_multiscale_graph-based_protein_learning_with_geometric_secondary_structu/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2602.00862](https://arxiv.org/abs/2602.00862)  
 **代码**: 暂无  

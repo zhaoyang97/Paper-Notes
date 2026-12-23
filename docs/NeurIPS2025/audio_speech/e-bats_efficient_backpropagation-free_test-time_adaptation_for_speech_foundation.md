@@ -13,8 +13,12 @@ tags:
   - "CMA-ES"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # E-BATS: Efficient Backpropagation-Free Test-Time Adaptation for Speech Foundation Models
 
+**网页版**: [https://papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/](https://papernotes.org/NeurIPS2025/audio_speech/e-bats_efficient_backpropagation-free_test-time_adaptation_for_speech_foundation/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2506.07078](https://arxiv.org/abs/2506.07078)  
 **代码**: [JiahengDong/E-BATS](https://github.com/JiahengDong/E-BATS)  

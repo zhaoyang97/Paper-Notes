@@ -12,8 +12,12 @@ tags:
   - "材料科学"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # MicroEvoEval: A Systematic Evaluation Framework for Image-Based Microstructure Evolution Prediction
 
+**网页版**: [https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/](https://papernotes.org/AAAI2026/others/microevoeval_a_systematic_evaluation_framework_for_image-based_microstructure_ev/)  
 **会议**: AAAI 2026  
 **arXiv**: [2511.08955](https://arxiv.org/abs/2511.08955)  
 **代码**: [GitHub](https://github.com/ArcueidCroft/MircoEvoEval)  

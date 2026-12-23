@@ -13,8 +13,12 @@ tags:
   - "表征坍缩"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Comparing the learning dynamics of in-context learning and fine-tuning in language models
 
+**网页版**: [https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/](https://papernotes.org/ICLR2026/interpretability/comparing_the_learning_dynamics_of_in-context_learning_and_fine-tuning_in_langua/)  
 **会议**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cJAtzOcAnd](https://openreview.net/forum?id=cJAtzOcAnd)
 **代码**: https://github.com/basile6/ICLvsSFT  

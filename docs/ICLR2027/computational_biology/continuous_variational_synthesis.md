@@ -13,8 +13,12 @@ tags:
   - "蛋白质与调控元件设计"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Continuous Variational Synthesis
 
+**网页版**: [https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/](https://papernotes.org/ICLR2027/computational_biology/continuous_variational_synthesis/)  
 **会议**: ICLR 2027  
 **arXiv**: [2609.35083](https://arxiv.org/abs/2609.35083)  
 **OpenReview**: [https://openreview.net/forum?id=mYDDvIglKc](https://openreview.net/forum?id=mYDDvIglKc)  

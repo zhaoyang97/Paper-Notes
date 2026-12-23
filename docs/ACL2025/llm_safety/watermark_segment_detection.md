@@ -13,8 +13,12 @@ tags:
   - "watermark localization"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Efficiently Identifying Watermarked Segments in Mixed-Source Texts
 
+**网页版**: [https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/](https://papernotes.org/ACL2025/llm_safety/watermark_segment_detection/)  
 **会议**: ACL 2025  
 **arXiv**: [2410.03600](https://arxiv.org/abs/2410.03600)  
 **代码**: [https://github.com/XuandongZhao/llm-watermark-location](https://github.com/XuandongZhao/llm-watermark-location)  

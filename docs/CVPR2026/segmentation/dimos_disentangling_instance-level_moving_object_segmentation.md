@@ -13,8 +13,12 @@ tags:
   - "跨模态对齐"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DIMOS: Disentangling Instance-level Moving Object Segmentation
 
+**网页版**: [https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/](https://papernotes.org/CVPR2026/segmentation/dimos_disentangling_instance-level_moving_object_segmentation/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_DIMOS_Disentangling_Instance-level_Moving_Object_Segmentation_CVPR_2026_paper.html)  
 **代码**: https://github.com/Neuromorphic-Electronics-Photonics-Lab/DIMOS-Moving-Instance-Segmentation-CVPR2026  

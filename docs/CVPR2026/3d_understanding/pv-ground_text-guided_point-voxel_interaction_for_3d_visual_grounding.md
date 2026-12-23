@@ -13,8 +13,12 @@ tags:
   - "多模态融合"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # PV-Ground: Text-Guided Point-Voxel Interaction for 3D Visual Grounding
 
+**网页版**: [https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/](https://papernotes.org/CVPR2026/3d_understanding/pv-ground_text-guided_point-voxel_interaction_for_3d_visual_grounding/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shang_PV-Ground_Text-Guided_Point-Voxel_Interaction_for_3D_Visual_Grounding_CVPR_2026_paper.html)  
 **代码**: https://github.com/AaNnWwTt/PV-Ground  

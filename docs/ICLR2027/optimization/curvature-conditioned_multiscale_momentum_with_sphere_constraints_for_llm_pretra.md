@@ -13,8 +13,12 @@ tags:
   - "Muon 优化器"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining
 
+**网页版**: [https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/](https://papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
 **会议**: ICLR 2027  
 **arXiv**: [2608.28442](https://arxiv.org/abs/2608.28442)  
 **OpenReview**: [https://openreview.net/forum?id=C6FKzgeUB4](https://openreview.net/forum?id=C6FKzgeUB4)  

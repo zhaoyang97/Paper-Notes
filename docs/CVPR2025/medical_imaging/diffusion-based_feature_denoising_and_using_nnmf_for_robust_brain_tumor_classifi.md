@@ -13,8 +13,12 @@ tags:
   - "AutoAttack"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Diffusion-Based Feature Denoising and Using NNMF for Robust Brain Tumor Classification
 
+**网页版**: [https://papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/](https://papernotes.org/CVPR2025/medical_imaging/diffusion-based_feature_denoising_and_using_nnmf_for_robust_brain_tumor_classifi/)  
 **会议**: CVPR2025  
 **arXiv**: [2603.13182](https://arxiv.org/abs/2603.13182)  
 **代码**: 待确认  

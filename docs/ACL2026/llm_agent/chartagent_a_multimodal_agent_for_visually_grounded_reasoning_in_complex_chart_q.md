@@ -13,8 +13,12 @@ tags:
   - "视觉自校验"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # ChartAgent: A Multimodal Agent for Visually Grounded Reasoning in Complex Chart Question Answering
 
+**网页版**: [https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/](https://papernotes.org/ACL2026/llm_agent/chartagent_a_multimodal_agent_for_visually_grounded_reasoning_in_complex_chart_q/)  
 **会议**: ACL2026  
 **arXiv**: [2510.04514](https://arxiv.org/abs/2510.04514)  
 **代码**: 待确认  

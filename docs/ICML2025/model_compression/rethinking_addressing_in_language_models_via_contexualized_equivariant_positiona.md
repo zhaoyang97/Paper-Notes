@@ -13,8 +13,12 @@ tags:
   - "long context"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Rethinking Addressing in Language Models via Contextualized Equivariant Positional Encoding
 
+**网页版**: [https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/](https://papernotes.org/ICML2025/model_compression/rethinking_addressing_in_language_models_via_contexualized_equivariant_positiona/)  
 **会议**: ICML 2025  
 **arXiv**: [2501.00712](https://arxiv.org/abs/2501.00712)  
 **代码**: [github.com/VITA-Group/TAPE](https://github.com/VITA-Group/TAPE)  

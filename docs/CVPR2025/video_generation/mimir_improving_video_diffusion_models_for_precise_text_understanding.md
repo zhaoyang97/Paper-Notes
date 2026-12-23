@@ -12,8 +12,12 @@ tags:
   - "Decoder-only LLM"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Mimir: Improving Video Diffusion Models for Precise Text Understanding
 
+**网页版**: [https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/](https://papernotes.org/CVPR2025/video_generation/mimir_improving_video_diffusion_models_for_precise_text_understanding/)  
 **会议**: CVPR 2025  
 **arXiv**: [2412.03085](https://arxiv.org/abs/2412.03085)  
 **代码**: [https://lucaria-academy.github.io/Mimir/](https://lucaria-academy.github.io/Mimir/)  

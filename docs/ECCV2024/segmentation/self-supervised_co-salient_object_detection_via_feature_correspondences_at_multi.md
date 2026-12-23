@@ -13,8 +13,12 @@ tags:
   - "Adaptive Thresholding"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Self-supervised Co-salient Object Detection via Feature Correspondences at Multiple Scales
 
+**网页版**: [https://papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/](https://papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)  
 **会议**: ECCV 2024  
 **arXiv**: [2403.11107](https://arxiv.org/abs/2403.11107)  
 **代码**: [https://github.com/sourachakra/SCoSPARC](https://github.com/sourachakra/SCoSPARC)  

@@ -7,7 +7,12 @@ tags:
   - "图像生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2025/image_generation/dual-interrelated_diffusion_model_for_few-shot_anomaly_image_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # DualAnoDiff: Dual-Interrelated Diffusion Model for Few-Shot Anomaly Image Generation
+
+**网页版**: [https://papernotes.org/CVPR2025/image_generation/dual-interrelated_diffusion_model_for_few-shot_anomaly_image_generation/](https://papernotes.org/CVPR2025/image_generation/dual-interrelated_diffusion_model_for_few-shot_anomaly_image_generation/)  
 
 ## 一句话总结
 

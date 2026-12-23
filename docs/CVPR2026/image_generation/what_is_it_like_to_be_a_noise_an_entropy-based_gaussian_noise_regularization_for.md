@@ -13,8 +13,12 @@ tags:
   - "奖励引导"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # What Is It Like to Be a Noise? An Entropy-based Gaussian Noise Regularization for Diffusion Models
 
+**网页版**: [https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/](https://papernotes.org/CVPR2026/image_generation/what_is_it_like_to_be_a_noise_an_entropy-based_gaussian_noise_regularization_for/)  
 **会议**: CVPR 2026  
 **论文**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chang_What_Is_It_Like_to_Be_a_Noise_An_Entropy-based_CVPR_2026_paper.html)  
 **代码**: 无  

@@ -14,8 +14,12 @@ tags:
   - "alignment"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Unifying Attention Heads and Task Vectors via Hidden State Geometry in In-Context Learning
 
+**网页版**: [https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/](https://papernotes.org/NeurIPS2025/llm_nlp/unifying_attention_heads_and_task_vectors_via_hidden_state_geometry_in_in-contex/)  
 **会议**: NeurIPS 2025  
 **arXiv**: [2505.18752](https://arxiv.org/abs/2505.18752)  
 **代码**: [https://github.com/HLYang2001/ICL_Hidden_Geometry](https://github.com/HLYang2001/ICL_Hidden_Geometry)  

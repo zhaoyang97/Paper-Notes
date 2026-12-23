@@ -13,8 +13,12 @@ tags:
   - "长视频生成"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing
 
+**网页版**: [https://papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/](https://papernotes.org/ICML2025/video_generation/ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/)  
 **会议**: ICML 2025  
 **arXiv**: [2411.16375](https://arxiv.org/abs/2411.16375)  
 **代码**: [https://github.com/Dawn-LX/CausalCache-VDM](https://github.com/Dawn-LX/CausalCache-VDM)  

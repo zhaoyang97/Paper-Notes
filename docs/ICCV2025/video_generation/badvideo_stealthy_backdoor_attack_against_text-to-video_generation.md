@@ -13,8 +13,12 @@ tags:
   - "内容安全"
 ---
 
+> [!TIP]
+> 在 [papernotes.org](https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/) 阅读本文：支持目录导航、公式/图表渲染与全站搜索。
+
 # BadVideo: Stealthy Backdoor Attack against Text-to-Video Generation
 
+**网页版**: [https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/](https://papernotes.org/ICCV2025/video_generation/badvideo_stealthy_backdoor_attack_against_text-to-video_generation/)  
 **会议**: ICCV 2025  
 **arXiv**: [2504.16907](https://arxiv.org/abs/2504.16907)  
 **代码**: [https://wrt2000.github.io/BadVideo2025/](https://wrt2000.github.io/BadVideo2025/) （项目主页）  
